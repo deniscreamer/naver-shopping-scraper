@@ -5226,6 +5226,53 @@
       "notPrecededBy": []
      }
     ]
+   },
+   {
+    "code": "refurbished",
+    "why": "2026-11-28 (Golf Travel Covers, the pilot of 30's review): a refurbished second or a defect, display or scratched piece is not sold as a new cover. MacKulty 13156779017 sold '썬셋 오렌지 (리퍼브제품)' and '모로코 핑크 (리퍼브제품)' (W50,000 less; its description: withdrawn from regular sale for a print bleed that may not come off) beside its new colours, all four at $249. In a variant's option value (CategoryRules.variant_drop) that variant is left out, the new ones sold; a title naming one (a seconds listing) is left out. The shoes' own SECONDS_RE (shoe_sizes.py) is wider (중고, 리퍼, 전시 alone) and would read '중고등용' and 'E. 페리퍼플' (prepared values of the shop's other categories), so these are written whole: 리퍼브, 리퍼제품 / 리퍼상품, B급, 하자 / 전시 / 스크래치 / 반품 상품.",
+    "tokens": [
+     {
+      "text": "리퍼브",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리퍼제품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리퍼상품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "b급",
+      "boundary": "latin-word",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "하자상품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전시상품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스크래치상품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "반품상품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
    }
   ]
  },

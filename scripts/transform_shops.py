@@ -276,11 +276,12 @@ RULES = {
             # say 항공|여행|travel and 커버|백|cover|bag; hard-shell cases left out, wheeled covers kept: "1 и 2 да").
             # As the stand bags: paid variants sold (a size or a wheeled model costs more), paid add-ons not (a name
             # tag), the images read (the cover's weight and folded size: ONBOARDING.md E1); a hard case, a protector or
-            # packing pouches sold as a variant of a cover left out
+            # packing pouches sold as a variant of a cover left out; so is a refurbished second sold beside new ones
+            # (2026-11-28, the pilot of 30's review: MacKulty 13156779017 "썬셋 오렌지 (리퍼브제품)" at the new $249)
             "50002793": CategoryRules(
                 paid_variants=True, paid_addons=False, description_images=True, gift_axis_out=True,
                 no_choice_out=True, own_brand_wordmark=True,
-                variant_drop=("hard_case", "club_protector", "packing_pouch"),
+                variant_drop=("hard_case", "club_protector", "packing_pouch", "refurbished"),
                 reviewed=False),      # a new category: DRAFT until the pilots' review and the owner's activation
         }),
 }

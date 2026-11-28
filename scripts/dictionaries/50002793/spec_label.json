@@ -1,0 +1,14 @@
+{
+ "format": "dictionary/1",
+ "kind": "spec_label",
+ "backed_up": "2026-11-28T12:55:33Z",
+ "entries": {
+  "모델명": "Model",
+  "브랜드": "Brand",
+  "성별": "Gender",
+  "소재": "Material",
+  "원산지": "Country of Origin",
+  "제조사": "Manufacturer",
+  "형태": "Type"
+ }
+}

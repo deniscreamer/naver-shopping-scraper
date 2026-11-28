@@ -1293,13 +1293,104 @@ def test_stand_bag_unisex_title_over_a_one_gender_row():  # 10714810361 "남성 
     assert {"label_ko": "성별", "value_ko": "여성용"} in p["product"]["specs"]
 
 
+# ---- Golf Travel Covers' option values (50002793, the pilot of 30's review, 2026-11-28) --------------------------
+
+def _travel_cover(name, values, title="골프 여행용 항공커버"):
+    """12945108653's line as a travel cover (50002793) with one option `name` of `values`."""
+    def change(line):
+        line["specs"]["category"] = {"id": "50002793", "name": "골프백커버", "path": [], "path_ids": []}
+        line["details"]["name"] = title
+        line["specs"]["specs"] = [r for r in line["specs"]["specs"] if r["label"] != "모델명"]
+        line["specs"]["options"]["option_groups"] = [{"id": "1", "name": name, "type": "COMBINATION"}]
+        base = line["specs"]["options"]["variants"][0]
+        line["specs"]["options"]["variants"] = [{**base, "id": f"v{k}", "name": v, "options": [v], "extra_price": 0}
+                                                for k, v in enumerate(values)]
+        line["details"].pop("option_groups", None)
+        line["details"].pop("variants", None)
+    return prep("12945108653", change)
+
+
+def test_travel_cover_value_wrapped_in_brackets():        # Callaway 7868705192: "(블랙)" went out as "(Black)"
+    p = _travel_cover("색상", ["(블랙)"], title="캘러웨이/트래블 항공커버")
+    assert p["product"]["facts"] == [{"label_ko": "색상", "value_ko": "블랙"}]
+    p = _travel_cover("색상", ["(블랙)", "(네이비)"])
+    assert p["product"]["options"] == [{"name_ko": "색상", "values_ko": ["블랙", "네이비"]}]
+    assert p["product"]["variants"][0]["source_id"] == 'observed:["(블랙)"]'           # the SKU keeps the raw
+    assert transform._unwrapped("블랙(무광)") == "블랙(무광)"                       # a bracket inside: kept
+    assert transform._unwrapped_all(["(블랙)", "블랙"]) is None                      # two values would be one
+
+
+def test_travel_cover_doubled_bracket_after_a_shared_tag():   # VOLVIK 10655682668: "(ALL))아이언맨" -> ")Iron Man"
+    assert transform._unnumbered(["(ALL))아이언맨", "(ALL)캡틴아메리카"]) == ["아이언맨", "캡틴아메리카"]
+    p = _travel_cover("항공커버", ["(ALL))아이언맨", "(ALL)캡틴아메리카"],
+                      title="볼빅 VOLVIK 캡틴 아메리카 마블 아이언맨 여행 항공커버")
+    assert p["product"]["options"] == [{"name_ko": "항공커버", "values_ko": ["아이언맨", "캡틴아메리카"]}]
+    assert "title_names_one_variant" not in {n["code"] for n in p["notes"]}     # the title names both designs
+
+
+def test_travel_cover_brand_and_name_out_of_colour_values():  # Glen 9440018039 / 9440018045: "Men's: Glen Travel ..."
+    title = "글렌 Glen 골프 여행용 항공커버 초경량 항공가방 트래블커버"
+    values = ["글렌 항공커버 블랙", "글렌 항공커버 그린", "글렌 항공커버 그레이"]
+    for name in ("글렌 남성용", "글렌 항공커버 블랙"):
+        p = _travel_cover(name, values, title=title)
+        assert p["product"]["options"] == [{"name_ko": "컬러", "values_ko": ["블랙", "그린", "그레이"]}]
+        assert p["product"]["variants"][0]["source_id"] == 'observed:["글렌 항공커버 블랙"]'
+    p = _travel_cover("색상", values, title=title)                                # a colour name stays
+    assert p["product"]["options"][0]["name_ko"] == "색상"
+    assert transform._without_shared_head(values, "골프 여행용 항공커버") is None    # 글렌 not in the title
+    assert transform._without_shared_head(["카르쉐 치퍼 골드 35도", "카르쉐 치퍼 블랙 35도"], "카르쉐 치퍼") is None
+    assert transform._without_shared_head(["사계절 남성 그레이 2XL", "사계절 남성 네이비 2XL"], "사계절 남성") is None
+
+
+@pytest.mark.parametrize("values, title, category_id", [
+    (["M 블랙", "M 화이트"], "M 골프 항공커버", "50002793"),                    # a size every value shares
+    (["XL 블랙", "XL 화이트"], "골프 항공커버 XL", "50002793"),
+    (["21102 백세트 그린", "21102 백세트 브라운"],                                  # 13022246464: a code, the bag set
+     "엠유스포츠 디바X 여성 풀세트 골프클럽 힐크릭 21102 백세트 포함", "50002793"),
+    (["스탠드백 바퀴형 블랙", "스탠드백 바퀴형 네이비", "스탠드백 바퀴형 그레이"],         # 13527955870: the set's bag
+     "마루망 2W 풀세트 여성 10개세트 마제스티코리아 바퀴형스탠드백포함", "50002793"),
+    (["글렌 항공커버 블랙", "글렌 항공커버 그린"], "글렌 Glen 골프 여행용 항공커버", "50002788"),   # never in full sets
+])
+def test_shared_head_only_brand_and_product_words(values, title, category_id):
+    # the review of the first fix (2026-11-28): the head went on sizes, codes and the full sets' bag choice too
+    # ("골프백선택: 스탠드백 바퀴형 블랙" -> "컬러: 블랙", 13527955870; "옵션: 21102 백세트 그린", 13022246464)
+    assert transform._without_shared_head(values, title, category_id) is None
+
+
+def test_shared_head_kept_on_a_bag_choice():            # 13527955870's values: the bag's choice, as sold
+    p = _travel_cover("골프백선택", ["스탠드백 바퀴형 블랙", "스탠드백 바퀴형 네이비", "스탠드백 바퀴형 그레이"],
+                      title="마루망 2W 풀세트 여성 10개세트 마제스티코리아 바퀴형스탠드백포함")
+    assert p["product"]["options"][0]["values_ko"] == ["스탠드백 바퀴형 블랙", "스탠드백 바퀴형 네이비",
+                                                       "스탠드백 바퀴형 그레이"]
+    assert transform._without_shared_head(["글렌 항공커버 블랙", "글렌 항공커버 그린"],
+                                          "글렌 Glen 골프 여행용 항공커버", "50002793") == ["블랙", "그린"]
+
+
+def test_travel_cover_refurbished_variants_left_out_by_the_shop_rules():   # MacKulty 13156779017, 2026-11-28
+    assert "refurbished" in RULES_ON.category("50002793").variant_drop
+    p = _travel_cover("색상", ["퍼시픽 블루", "썬셋 오렌지 (리퍼브제품)", "하이랜드 그린", "모로코 핑크 (리퍼브제품)"],
+                      title="맥컬티 골프백 항공커버")
+    assert p["product"]["options"] == [{"name_ko": "색상", "values_ko": ["퍼시픽 블루", "하이랜드 그린"]}]
+    assert {"code": "off_section_variants_left_out",
+            "detail": "2 variants: 썬셋 오렌지 (리퍼브제품), 모로코 핑크 (리퍼브제품)"} in p["notes"]
+
+
+def test_travel_cover_refurbished_variants_left_out():    # MacKulty 13156779017: "썬셋 오렌지 (리퍼브제품)" at $249
+    names = ["색상"]
+    rows = [{"options": [v]} for v in ("퍼시픽 블루", "썬셋 오렌지 (리퍼브제품)", "하이랜드 그린", "모로코 핑크 (리퍼브제품)")]
+    kept, left_out, mixed = transform._drop_off_section(names, rows, ("refurbished",), "50002793")
+    assert [r["options"] for r in kept] == [["퍼시픽 블루"], ["하이랜드 그린"]]
+    assert left_out == "2 variants: 썬셋 오렌지 (리퍼브제품), 모로코 핑크 (리퍼브제품)" and mixed is None
+
+
 # ---- stated weights bound to the variants (2026-11-27, description_measures.bind_weights) ------------------------
 
-def _bound_bag(groups, picks, images, typed=None, title="경량 스탠드백 캐디백"):
-    """12945108653's line as a stand bag (50002791) with option `groups` and the variants' `picks`, its description's
-    images read as `images` (a current sidecar) and its typed text `typed`, prepared with the images on."""
+def _bound_bag(groups, picks, images, typed=None, title="경량 스탠드백 캐디백", cat=("50002791", "캐디백")):
+    """12945108653's line as a stand bag (50002791; or the Naver category `cat`) with option `groups` and the variants'
+    `picks`, its description's images read as `images` (a current sidecar) and its typed text `typed`, prepared with
+    the images on."""
     line = copy.deepcopy(lines()["12945108653"])
-    line["specs"]["category"] = {"id": "50002791", "name": "캐디백", "path": [], "path_ids": []}
+    line["specs"]["category"] = {"id": cat[0], "name": cat[1], "path": [], "path_ids": []}
     line["details"]["name"] = title
     line["specs"]["specs"] = [r for r in line["specs"]["specs"] if r["label"] != "모델명"]
     line["specs"]["options"]["option_groups"] = [{"id": str(k), "name": g, "type": "COMBINATION"}
@@ -1348,6 +1439,29 @@ def test_image_measures_bind_weights_per_variant(case, groups, picks, images, ty
         assert package["value"]["max"] == product["value"]["max"] + 1000 and package["source"] == "composed"
         assert product["compared"] == {"value": 2300, "source": "category_default", "confidence": 1}
     assert {"code": "weights_bound", "detail": note} in p["notes"]
+
+
+def test_travel_cover_own_weight_in_grams():
+    """A travel cover's own weight in grams (description_measures.OWN_ITEM, the pilot of 30's review, 2026-11-28):
+    "항공커버 중량" over "910g (±0.3g)" (10613233219) is read in 50002793 and nowhere else. 910 g is above the row's
+    default package (850 g): product_over_package refuses it (`rejected: above_package`) and the default 550 g
+    stays; a weight under the package ("무게:약624g", 8311105370) is the product weight."""
+    cover = ("50002793", "골프백커버")
+    p = _bound_bag(["색상"], [["블랙"], ["네이비"]], [["항공커버 중량", "910g (±0.3g)"]], title="골프 여행용 항공커버",
+                   cat=cover)
+    for v in p["product"]["variants"]:
+        product = v["package"]["product_weight_g"]
+        assert (product["source"], product["central"]) == ("category_default", 550)
+        assert product["compared"] == {"value": 910, "source": "description_image", "confidence": 4,
+                                       "how": "stated weight", "rejected": "above_package"}
+        assert v["package"]["package_weight_g"]["central"] == 850
+    p = _bound_bag(["색상"], [["블랙"], ["네이비"]], [["무게:약624g"]], title="골프 여행용 항공커버", cat=cover)
+    product = p["product"]["variants"][0]["package"]["product_weight_g"]
+    assert (product["source"], product["value"], product["quote"]) == ("description_image", {"min": 624, "max": 624},
+                                                                      "무게:약624g")
+    p = _bound_bag(["색상"], [["블랙"], ["네이비"]], [["항공커버 중량", "910g (±0.3g)"]])     # a stand bag: not read
+    product = p["product"]["variants"][0]["package"]["product_weight_g"]
+    assert product["source"] == "category_default" and "compared" not in product
 
 
 def test_image_measures_weights_unbound_keep_the_heaviest():

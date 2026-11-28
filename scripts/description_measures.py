@@ -351,8 +351,9 @@ _PACKED_WORD = re.compile(r"박스|포장|택배\s*(?:무게|중량|사이즈|�
 # and the notice's "크기,중량 1230mm/10kg" (상품정보고시: the product's; 2026-11-11)
 _SET_WORD = re.compile(r"(?:풀\s*세트|세트|본품|제품|상품)\s*(?:총\s*)?(?:무게|중량)|(?:set|product|item|net)\s*weight|"
                        r"크기\s*[,·/]\s*중량", re.I)
-_WEIGHT_HEAD = re.compile(r"^\s*(?:총\s*)?(?:무게|중량|무|weight)\s*[:)(]?\s*(?:/|\||:|$|약|\d)", re.I)
-# "무게 / 3.5kg"; "무 / 0.6kg": OCR split the label of a spec table into its letters (9809159942, 2026-11-07)
+_WEIGHT_HEAD = re.compile(r"^\s*(?:총\s*)?(?:무게|중량|무\s+게|무|weight)\s*[:)(]?\s*(?:/|\||:|$|약|\d)", re.I)
+# "무게 / 3.5kg"; "무 / 0.6kg": OCR split the label of a spec table into its letters (9809159942, 2026-11-07);
+# "무 게 약1kg (±20g)": the letters a space apart (Golf Travel Covers, the pilot of 30, 2026-11-28, 13156779017)
 _SIZE_WORD = re.compile(r"(?:제품|본품|상품|완제품)?\s*(?:크기|사이즈|규격|치수)|size|dimension", re.I)
 _SKIP_ROW = re.compile(
     r"초과|이하|미만|넘는|넘을|경우|화물|택배비|택배사|착불|운임|배송비|교환|반품|환불|관부가세|통관|면세|미화|"
@@ -511,6 +512,57 @@ _AXIS_CELLS = re.compile(r"(?<![A-Za-z])[WHDL]\s*[:：]?\s*" + _NUM + r"\s*cm", 
 _OTHER_ITEM = re.compile(r"보스턴|파우치|더플|슈즈\s*백|신발\s*가방|하프\s*백|토트|pouch|boston|duffel", re.I)
 
 
+# 2026-11-28 (Golf Travel Covers, 50002793, the pilot of 30: 9 of 30 covers kept the default weight though the page
+# states it). The core read a 무게 / 중량 row only with a kg value; a soft cover weighs 350-1300 g and is written in
+# grams. In a category of OWN_ITEM (its band: the row's plausible product_weight_g) the core also reads the item's
+# own weight, in g or kg, inside the band, in these forms (elsewhere a labelled gram is often a part's or one of a
+# set's: a junior set's club "약 306g", a glove's "중량:28g", a chipper's "총중량 / 442g / 448g"; the shop's 85 other
+# products it would read stay as they were):
+#   "무게:약624g" (8311105370), "중량 / 640g" (11178849743), "무 / 게 / 775g" (10655682668)   the label, then grams
+#   "제조사: / (주)케이리딩스 / 중량:403g" (4729754555)                    the label at the head of a later cell
+#   "항공커버 중량" over "910g (±0.3g)" (10613233219)                       a label row, the value alone below it
+#   "Details" / "•55.9cm(W) × 132.1cm(H)" / "0.6kg" (5034331094)           a value alone under a spec header
+#   "가로50×세로129×폭25cm/870g" (10337628864)                               a weight right after a size triple
+#   "초경량(520g)으로 가볍지만" (9440018039)                                 a weight in brackets after 경량
+# Never fabric weights ("180g/㎡", "gsm"), a difference ("200g 가벼워진", "기존 대비"), a label inside a word
+# ("무게감", "무게중심", "가벼운중량"), nor a value more than 3 rows under its header.
+_G_NUM = r"(\d{1,2},\d{3}|\d{1,5}(?:\.\d{1,2})?)"                     # "1,280", "640", "0.6"
+_G_UNIT = r"\s*(kg|㎏|g|그램)(?![a-z])(?!\s*/\s*(?:㎡|m2|m²|yd|평))"
+_G_LESS = r"(?!\s*(?:더|이상|정도|가량|씩)?\s*(?:경량화|가벼|감소|줄|낮|차이))"
+_G_LABEL = r"(?:무\s*게|중\s*량|weight)(?!\s*(?:감|중심|배분|분산|제한))"
+_G_CELL = re.compile(r"(?:^|/|\||•|·)\s*[-•·*]?\s*(?:총\s*)?(?:제품|본품|상품)?\s*" + _G_LABEL
+                     + r"\s*(?:\(\s*k?g\s*\))?\s*[:：/|]?\s*(?:약\s*)?" + _G_NUM + _G_UNIT + _G_LESS, re.I)
+_G_LABEL_ROW = re.compile(r"^[^\d]{0,16}" + _G_LABEL + r"\s*(?:\(\s*k?g\s*\))?\s*[:：]?\s*$", re.I)
+_G_VALUE_ROW = re.compile(r"\s*[-•·*]?\s*(?:약\s*)?" + _G_NUM + _G_UNIT
+                          + r"\s*(?:[(（]\s*[±+\-~]?\s*[\d.]+\s*(?:k?g|%)\s*[)）])?\s*", re.I)
+_G_SPEC_HEAD = re.compile(r"\s*(?:details?|specifications?|specs?|제품\s*사양|상세\s*(?:정보|스펙|사양)|사양)\s*", re.I)
+_G_AFTER_SIZE = re.compile(r"^\s*[/,]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + _G_LESS, re.I)
+_G_LIGHT = re.compile(r"경\s*량\s*[(（]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + r"\s*[)）]", re.I)
+_G_COMPARE = re.compile(r"대비|보다|기존|타사|줄였|감소|차이")
+G_HEADER_ROWS = 3
+OWN_ITEM: dict[str, tuple[float, float]] = {"50002793": (300, 6000)}   # Naver leaf category id -> the item's band
+
+
+def _g(m: re.Match) -> float:
+    unit = m.group(2).lower()
+    return float(m.group(1).replace(",", "")) * (1000 if unit in ("kg", "㎏") else 1)
+
+
+def _labelled_grams(rows: list[str], i: int, triple: re.Match | None) -> list[float]:
+    """The item's own weights the core reads on row i by the forms above, in grams (row i is sure)."""
+    row = re.sub(r"(?<![가-힣])(무|중)\s*/\s*(게|량)(?![가-힣])", r"\1\2", rows[i])    # "무 / 게 / 775g"
+    found = [_g(m) for m in _G_CELL.finditer(row)]
+    if not found and (value := _G_VALUE_ROW.fullmatch(row)):
+        if i and _G_LABEL_ROW.match(rows[i - 1]) or \
+                any(_G_SPEC_HEAD.fullmatch(rows[k]) for k in range(max(0, i - G_HEADER_ROWS), i)):
+            found = [_g(value)]
+    if not found and triple and (after := _G_AFTER_SIZE.match(rows[i][triple.end():])):
+        found = [_g(after)]
+    if not found and not _G_COMPARE.search(row):
+        found = [_g(m) for m in _G_LIGHT.finditer(row)]
+    return found
+
+
 def _own_weight(row: str, above: str, band: tuple[float, float]) -> float | None:
     """The weight of an item that is its own container, in grams, by the forms above (the largest the row states);
     None outside the band or when the row names another item."""
@@ -634,7 +686,8 @@ def _label_windows(found: list[dict[str, Any]], rows: list[str], typed: bool,
 
 def read_rows(images: list[list[Any]], profile: Profile | None = None,
               typed: list[str] | None = None, long_units: bool = False,
-              own_g: tuple[float, float] | None = None) -> dict[str, Any]:
+              own_g: tuple[float, float] | None = None,
+              own_item_g: tuple[float, float] | None = None) -> dict[str, Any]:
     """Facts from the OCR rows of each image (the core's, plus the profile's parts when one is given). A row is its
     text, or (text, OCR confidence): a row read below NUMBER_CONF gives no single value (a box, a set / product
     weight or size, the container's), only its words and the items' weights and lengths (an item's value is held
@@ -644,7 +697,8 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
     number) or `from` TYPED. long_units: read kilograms and pounds too and join a typed label line to its value line
     (joined_lines) (LONG_UNITS: a banded category only). own_g: the item is its own container (a row's `own_box`
     block, 50002791): its weight is read in more places (_own_weights) inside this band, in pounds too, its size in
-    W / H / D cells (_AXIS_CELLS), and a typed label line is joined to its value line (joined_lines)."""
+    W / H / D cells (_AXIS_CELLS), and a typed label line is joined to its value line (joined_lines). own_item_g: the
+    band of a category of OWN_ITEM (a travel cover, 2026-11-28): its own weight read in grams too (_labelled_grams)."""
     facts: dict[str, Any] = {k: [] for k in KEYS}
     typed = joined_lines(typed) if typed and (long_units or own_g) else typed   # own_g: "무게" over "6.5파운드"
     p = profile
@@ -718,6 +772,8 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                 facts["product_weights"] += _weight_facts(where, row, kgs, long_units, own_g)   # "무게 / 4.2kg"
             elif own_g and sure and (gs := _own_weights(row, rows[i - 1] if i else "", own_g)):
                 facts["product_weights"] += _weight_facts(where, row, gs, long_units, own_g)
+            elif own_item_g and sure and (gs := [g for g in _labelled_grams(rows, i, triple) if _in(g, own_item_g)]):
+                facts["product_weights"].append({**where, "g": max(gs)})    # a travel cover's "무게:약624g"
             if own_g and sure and not triple and (cells := _AXIS_CELLS.findall(row)) and len(cells) == 3 \
                     and not _OTHER_ITEM.search(" ".join(rows[max(0, i - 3):i + 1])):
                 facts["product_sizes"].append({**where, "mm": sorted((_num(v) * 10 for v in cells), reverse=True)})

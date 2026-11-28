@@ -251,6 +251,22 @@ the same for every category; what protects a clause is the category's own: the p
 purchase reason (`CONTEXT`). After translation, at publication, `cut_english` drops an English sentence about the
 price or value, or naming another platform or a buying agent (Decisions, above).
 
+A review typed with the keyboard left on its Latin layout ("dkwn whgdkdy" = 아주 좋아요, 8311105370, the travel-cover
+pilot of 30, 2026-11-28) keeps its score and loses its text (`rating_only`, cut `latin_layout`): every word lowercase
+Latin that reads whole as 2-set (두벌식) keystrokes into Hangul syllables, a e i o u at most a fifth of the letters, two
+words of two syllables or more (or one with no a e i o u: "chlrh" = 최고), no common English word
+(`review_clean._ENGLISH`; `review_clean.typed_on_latin_layout`). English stays, also where it reads as keystrokes
+("worth" = 잭소, "check", "dirty", "thx thx", "ty ty"; tightened 2026-11-28, the pilot of 30's review). In the shop's
+prepared reviews 2026-11-28 (10369): two such, 8311105370 and 9968111930 ("skfakek tofhdns rudgjadlspdy rkatkgody" =
+날마다 새로운 경험이네요 감사해요), no English one.
+
+A review's month, "1월에" / "3월에", reaches the model as the month's name ("January에"): the number check kept the
+digit and the model wrote "in month 1" (8644736263, 7868705192, 2026-11-28; `translate.review_months`, reviews only;
+"3개월" is three months and stays). A range or list goes whole: "5~6월" = "May-June", "1,2월" = "January, February"
+(5996288917 had gone as "5~June", 2026-11-28); one with a number that is no month ("13~14월"), a year before it
+("2022.3-5월") or a price's typo ("12,900월") stays as written. A review already in `translation/texts.jsonl` is not
+asked again.
+
 Its limits:
 - A purchase remark in the middle of a Korean sentence that also names the product stays there: "제품구성이 좋고
   가격도 저렴해요". Cutting it would break the sentence. When it is about the price, the English sentence goes at

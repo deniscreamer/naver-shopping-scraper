@@ -473,7 +473,8 @@ FAIRWARDGOLF = Delivered(
                      "duty": "2026-11-26 flat 17.6 %, HTS 4202.92 (the agent's proposal, the owner's A)"}),
         # 2026-11-28, Golf Travel Covers (the owner's "1 и 2 да" to the agent's proposal: the stand bags' rule, x1.10
         # at every level, a flat 17.6 %, HTS 4202.92; a soft cover folded in a 45 x 35 x 12 cm box: W30,000 -> $189,
-        # W120,000 -> $309; a wheeled one in 56 x 46 x 24 cm: W60,000 -> $369, W250,000 -> $619; hard cases left out)
+        # W120,000 -> $309; a wheeled one in 56 x 46 x 24 cm: W60,000 -> $369, W250,000 -> $619; hard cases left out). The
+        # boxes moved since (the pilots of 5 and 30, table versions 26-27): scripts/PACKAGE.md, row 50002793
         "50002793": CategoryPrice(
             coefficients={5: Decimal("1.10"), 4: Decimal("1.10"), 3: Decimal("1.10"), 2: Decimal("1.10"),
                           1: Decimal("1.10")},

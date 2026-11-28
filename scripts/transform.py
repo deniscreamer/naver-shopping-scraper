@@ -74,8 +74,8 @@ import listing_filter
 import shoe_sizes
 from description_clean import body_notes, clean, clean_images, decode_line, picked_switches
 from description_images import current, image_rows
-from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CONF, SOURCE, bands, bind_weights,
-                                  check_pair_of, compose_by_count, composition_count, container_in,
+from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CONF, OWN_ITEM, SOURCE, bands,
+                                  bind_weights, check_pair_of, compose_by_count, composition_count, container_in,
                                   container_listed, distinct_weights, joined_lines, package_for, pair_weight,
                                   product_over_package, profile_for, read_rows)
 from naver_variants import choose_variants
@@ -414,7 +414,9 @@ def _unnumbered(values: list[str]) -> list[str] | None:
         return None
     tags = {m.group(1) if m else None for m in map(_LEAD_TAG_RE.match, values)}
     if len(tags) == 1 and None not in tags:
-        out = [_LEAD_TAG_RE.sub("", v, count=1).strip() for v in values]
+        # ... and a doubled closing bracket left after it ("(ALL))아이언맨" went out as ")Iron Man": VOLVIK 10655682668,
+        # the travel covers' pilot of 30, 2026-11-28)
+        out = [_LEAD_TAG_RE.sub("", v, count=1).strip().lstrip(")]】").strip() for v in values]
     elif all(_NUMBERING_RE.match(v) for v in values):
         out = [_NUMBERING_RE.sub("", v).strip() for v in values]
     elif all(_LETTER_MARK_RE.match(v) for v in values) \
@@ -424,6 +426,68 @@ def _unnumbered(values: list[str]) -> list[str] | None:
     else:
         return None
     return out if all(out) else None
+
+
+# a value the seller wraps whole in brackets, "(블랙)" (Callaway 7868705192, the travel covers' pilot of 30, 2026-11-28:
+# its colour went out as "(Black)", and so in 10 other sent payloads): the brackets go, the value stays
+_WRAPPED_RE = re.compile(r"^\s*[(\[【]\s*([^()\[\]【】]+?)\s*[)\]】]\s*$")
+
+
+def _unwrapped(value: str) -> str:
+    """"(블랙)" -> "블랙"; a value with anything outside its brackets ("블랙(무광)") unchanged."""
+    m = _WRAPPED_RE.match(value or "")
+    return m.group(1) if m else value
+
+
+def _unwrapped_all(values: list[str]) -> list[str] | None:
+    """The values without brackets wrapping a whole value, when one is so and they stay different; None else."""
+    out = [_unwrapped(v) for v in values]
+    return out if out != values and len(set(out)) == len(out) else None
+
+
+# a seller's brand and product name repeated in front of every colour ("글렌 항공커버 블랙" / "... 그린" / "... 그레이"
+# under the name "글렌 남성용": Glen 9440018039 / 9440018045, the travel covers' pilot of 30, 2026-11-28, went out as
+# "Glen Travel Cover Black" under "Men's"): the shared head goes when each of its words is a brand or product word of
+# the title and every value left is a colour; the name then is 컬러 unless it already names a colour axis.
+# Only those words (the review of the first fix, 2026-11-28): a size every value shares ("M 블랙" / "M 화이트") is no
+# head; a number or code ("21102 백세트 그린", 13022246464) and a word naming another component of the product (백,
+# 백세트, 골프백, 스탠드백, 캐디백: "스탠드백 바퀴형 블랙" under "골프백선택", 13527955870) say what the value sells and
+# stay; never in a full set (_SHARED_HEAD_OFF: the set's bag is its own choice there, both products 50002788)
+_HEAD_COLOUR_RE = re.compile(r"블랙|화이트|아이보리|네이비|그레이|회색|베이지|브라운|카키|그린|민트|블루|스카이|레드|와인|"
+                             r"버건디|핑크|퍼플|옐로우|오렌지|차콜|크림|카멜|실버|골드|black|white|navy|gr[ae]y|"
+                             r"beige|pink|blue|red|green", re.I)
+_COLOUR_IN_NAME_RE = re.compile(r"색상|컬러|칼라|색깔|color|colour", re.I)
+_HEAD_WORD_RE = re.compile(r"[가-힣]{2,}|[A-Za-z]{2,}")
+_HEAD_COMPONENT_RE = re.compile(r"백(?:세트)?(?![가-힣])|bag", re.I)
+_SHARED_HEAD_OFF = {"50002788"}                     # Naver leaf category ids: full sets
+
+
+def _head_word(word: str, title: str) -> bool:
+    """A word of a shared head that may go: Hangul or Latin letters only, 2 or more, written in the title (spaces
+    aside, any case), not a size label ("XL", "FREE") and not another component's noun (백세트, 스탠드백)."""
+    return bool(_HEAD_WORD_RE.fullmatch(word)) and word.casefold() in re.sub(r"\s+", "", title or "").casefold() \
+        and apparel_sizes.parse_label(word) is None and not _HEAD_COMPONENT_RE.search(word)
+
+
+def _without_shared_head(values: list[str], title: str, category_id: str | None = None) -> list[str] | None:
+    """The values without the words every one starts with, when each of those words is a brand or product word of the
+    title (_head_word), one word is left in each, every rest a colour word alone (no size, loft, age or bracket:
+    "사계절 남성 그레이 2XL", "카르쉐 치퍼 골드 35도" stay) and they stay different; None else, and always in a full
+    set's category (_SHARED_HEAD_OFF)."""
+    if str(category_id) in _SHARED_HEAD_OFF:
+        return None
+    split = [_tidy(v).split(" ") for v in values]
+    if len(split) < 2:
+        return None
+    n = 0
+    while all(len(s) > n + 1 for s in split) and len({s[n] for s in split}) == 1:
+        n += 1
+    if not n or not all(_head_word(w, title) for w in split[0][:n]):
+        return None
+    out = [" ".join(s[n:]) for s in split]
+    if len(set(out)) != len(out) or not all(_HEAD_COLOUR_RE.search(v) and re.fullmatch(r"[가-힣A-Za-z]+", v) for v in out):
+        return None
+    return out
 
 
 def _without_item_numbers(values: list[str]) -> list[str] | None:
@@ -1213,6 +1277,7 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
     axes = [i for i in keep if len(values[i]) > 1]
     shown = {i: {v: v for v in values[i]} for i in keep}
     duplicate = []
+    colour_named: set[int] = set()
     for i in axes:                                 # "선택1 9도SR" -> "9도SR"; kept when two values would then be one
         plain = _unnumbered(values[i])
         if plain and len(set(plain)) == len(plain):
@@ -1232,6 +1297,19 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         if plain:
             shown[i] = {raw: dict(zip(values[i], plain))[v] for raw, v in shown[i].items()}
             values[i] = plain
+        plain = _unwrapped_all(values[i])         # "(블랙)" -> "블랙" (7868705192, 2026-11-28)
+        if plain:
+            shown[i] = {raw: dict(zip(values[i], plain))[v] for raw, v in shown[i].items()}
+            values[i] = plain
+        plain = _without_shared_head(values[i], line["details"].get("name") or "",
+                                     (specs.get("category") or {}).get("id"))
+        if plain:                                  # "글렌 항공커버 블랙" -> "블랙" (9440018039, 2026-11-28)
+            shown[i] = {raw: dict(zip(values[i], plain))[v] for raw, v in shown[i].items()}
+            values[i] = plain
+            if not _COLOUR_IN_NAME_RE.search(names[i]) and not any(
+                    _COLOUR_IN_NAME_RE.search(n) for j, n in enumerate(names) if j != i):
+                colour_named.add(i)                # "글렌 남성용" over colours: 컬러, never "Men's"; never a second
+                # 컬러 axis beside one (the review of the second round, 2026-11-28: Shopify needs unique option names)
     if cat.wedge_sets and len(axes) == 2:          # one axis repeating the other: one axis (the wedge pilot; a full
         # set's iron axis repeating the driver's flex, 13318598728 / 11054109357, names the set's parts: both kept)
         drop = _repeated_axis([(shown[axes[0]][_tidy(r["options"][axes[0]])],
@@ -1245,7 +1323,8 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         if len(values[i]) == 1 and names[i] not in HIDDEN_ROWS:   # a one-value axis (not one left out above)
             label = _tidy(names[i])                            # "선택: 남성풀세트": the value says it all
             label = _axis_name(label)
-            facts.append({"label_ko": _fact_label(label, values[i][0]), "value_ko": values[i][0]})
+            facts.append({"label_ko": _fact_label(label, _unwrapped(values[i][0])),
+                          "value_ko": _unwrapped(values[i][0])})        # "(블랙)" (7868705192, 2026-11-28)
     today = {v.get("id"): v.get("is_today_dispatch") for v in (specs["options"] or {}).get("variants") or []}
     variants = [_variant(rules, key, product_id, r.get("raw_options") or r["options"], r["price"], r.get("id"),
                          r.get("is_available"), package.get(r.get("id")),
@@ -1257,7 +1336,8 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         held.append({"code": "axes_over_3", "detail": f"{len(axes)} option axes"})
     if by_owner and by_owner.get("all"):
         held.append({"code": "variants_by_owner", "detail": f"every variant named: {by_owner['all']}"[:200]})
-    return {"options": [{"name_ko": _axis_name(names[i]), "values_ko": values[i]} for i in axes], "facts": facts,
+    return {"options": [{"name_ko": "컬러" if i in colour_named else _axis_name(names[i]), "values_ko": values[i]}
+                        for i in axes], "facts": facts,
             "variants": variants, "held": held, "skipped_paid": skipped, "duplicate_values": duplicate,
             "capped": capped, "axes_repeated": repeated, "slot_rows": slots, "gift_axes": gifts, "no_choice": no_choice,
             "slot_axes": [k for k, i in enumerate(axes) if i in slot_axes], "left_out": left_out,
@@ -1709,7 +1789,10 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
     row = _measures_row(category_id)
     own_box = row.get("own_box")                     # a stand bag: its own container (2026-11-27)
     facts: dict[str, Any] = read_rows(images, profile, typed_lines, long_units=str(category_id) in LONG_UNITS,
-                      own_g=tuple(own_box["weight_g"]) if own_box else None)
+                                      own_g=tuple(own_box["weight_g"]) if own_box else None,
+                                      # a travel cover's own weight in grams ("910g (±0.3g)" under "항공커버 중량":
+                                      # 10613233219, the pilot of 30's review, 2026-11-28)
+                                      own_item_g=OWN_ITEM.get(str(category_id)))
     pair = row.get("pair_of")                        # a pair of shoes: its pair's weight alone (2026-11-27)
     if pair:
         texts = [" / ".join(v.get("options_ko") or []) for v in ov["variants"]]

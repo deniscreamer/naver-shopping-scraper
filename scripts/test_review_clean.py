@@ -87,6 +87,34 @@ def test_rating_only_keeps_the_review(text):
     assert v.keep and v.text == "" and v.grade == "rating_only" and v.quality == 15     # photos still count
 
 
+def test_a_review_typed_on_the_latin_layout_keeps_only_its_score():
+    """2026-11-28, the travel-cover pilot of 30 (8311105370): "dkwn whgdkdy" is 아주 좋아요 typed with the keyboard on
+    its Latin layout; published as gibberish. The score stays, the text goes; English reviews are untouched."""
+    assert R.hangul_from_keys("dkwn") == "아주" and R.hangul_from_keys("whgdkdy") == "좋아요"
+    assert R.hangul_from_keys("dkssudgktpdy") == "안녕하세요" and R.hangul_from_keys("good") is None
+    v = R.clean("dkwn whgdkdy", has_photos=False, category_id="50002793")
+    assert v.keep and (v.text, v.grade, v.cut) == ("", "rating_only", ["latin_layout"])
+    assert R.clean("chlrh!", category_id=GOLF).grade == "rating_only"                       # 최고
+    for english in ("so so", "soso", "also", "Good", "very good", "the best", "nice cover, fits my driver",
+                    "fish girl", "the", "T500 good", "love it", "ok"):
+        assert not R.typed_on_latin_layout(english), english
+    assert R.clean("so so", category_id=GOLF).text == "so so"
+
+
+def test_english_that_reads_as_keystrokes_is_no_latin_layout():
+    """2026-11-28, the pilot of 30's review: the fifth of vowels alone flagged real English, "worth" (잭소), "check"
+    (촏차), "dirty" (약쇼), "thx thx" (솥 솥), "ty ty" (쇼 쇼). Two words of two syllables or more are needed (or one with
+    no a e i o u, "chlrh" = 최고), and no common English word; 9968111930's "skfakek tofhdns rudgjadlspdy rkatkgody"
+    (날마다 새로운 경험이네요 감사해요) still reads as Hangul."""
+    for english in ("worth", "check", "dirty", "thx thx", "ty ty", "dirty check", "worth it", "sorry sorry",
+                    "check this", "right", "worth buying", "thx"):
+        assert not R.typed_on_latin_layout(english), english
+        assert "latin_layout" not in R.clean(english, category_id=GOLF).cut, english
+    assert R.hangul_from_keys("worth") == "잭소" and R.hangul_from_keys("thx") == "솥"         # they do read
+    for hangul in ("dkwn whgdkdy", "skfakek tofhdns rudgjadlspdy rkatkgody", "chlrh!", "dkwn whgdkdy!!"):
+        assert R.typed_on_latin_layout(hangul), hangul
+
+
 def test_sponsored_is_the_only_drop():
     assert R.clean("체험단으로 제공받아 작성합니다. 타구감 좋아요", category_id=GOLF).grade == "sponsored"
 
@@ -242,3 +270,10 @@ def test_a_long_sleeve_top_buyers_aspects_grade_full():
     """50002796 (2026-11-21): fit, thickness, the feel, pilling."""
     text = "사이즈 정사이즈로 잘 맞고 두께도 적당해서 따뜻해요. 촉감이 부드럽고 세탁해도 보풀이 없어서 좋아요. 기장도 딱 좋아요"
     assert R.clean(text, category_id="50002796").grade == "full"
+
+
+def test_english_chat_words_are_no_latin_layout_hangul():
+    # the review of the second round, 2026-11-28: one vowel-free word read as Hangul
+    for english in ("tyty", "thxthx", "tysm", "tyvm"):
+        assert R.typed_on_latin_layout(english) is False, english
+    assert R.typed_on_latin_layout("chlrh") is True                                     # 최고

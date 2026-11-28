@@ -656,6 +656,11 @@ def test_a_makers_own_store_needs_no_golf_word():
     ("여행준비SET 캐리어파우치6종+캐리어밴딩끈 휴가 캠핑 짐싸기 가방정리", "title:packing_pouch"),
     ("세븐힐스 에어커버 항공커버 골프채보호 골프여행 헤드보호", "title:club_protector"),    # an inflatable (pilot of 5)
     ("absolute 골프 항공커버", None),                                                # abs inside a word
+    # the pilot of 30's review (2026-11-28): a refurbished second (MacKulty 13156779017's values, as a title)
+    ("맥컬티 골프백 항공커버 썬셋 오렌지 (리퍼브제품)", "title:refurbished"),
+    ("골프 항공커버 B급 전시상품", "title:refurbished"),
+    ("맥컬티 골프백 항공커버 캐디 가방 포에버 뉴 트래블 카바", None),
+    ("중고등용 골프 항공커버 페리퍼플", None),                                  # 중고 and 리퍼 inside words
 ])
 def test_golf_travel_covers_need_a_travel_and_a_cover_word_and_leave_out_hard_cases(title, code):
     assert Screen("50002793", namespace="fairwardgolf").check(

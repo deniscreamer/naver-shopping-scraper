@@ -1837,3 +1837,61 @@ def test_the_pair_goes_into_the_package_with_its_carton():
     assert out["package_length_mm"]["source"] == "category_default"
     facts["pair"] = None                                      # none read: the defaults stay
     assert D.package_for(fields, facts, None, None, None, None, None, pair=PAIR) == (fields, [])
+
+
+# ---- a travel cover's own weight (OWN_ITEM, 2026-11-28, Golf Travel Covers 50002793, the pilot of 30) -------------
+# RapidOCR rows of the real listings as read (scripts/output/shops/fairwardgolf/description_images/<id>.json)
+COVER = D.OWN_ITEM["50002793"]
+
+
+def test_the_covers_band_is_its_rows_plausible_weight():
+    row = next(r for r in load_table()["rows"] if r["category_id"] == "50002793")
+    band = row["plausible"]["product_weight_g"]
+    assert COVER == (band["min"], band["max"])
+
+
+@pytest.mark.parametrize("rows, grams", [
+    (["•색상:카키/네이비", "사이즈:약W31xH127×D20cm", "무게:약624g"], 624),            # 8311105370: the colon form
+    (["컬러 / 콤비(레드&블루),레드,블루,블랙", "중량 / 640g"], 640),                    # 11178849743
+    (["사이즈 / 50cm(W) × 130cm(H)", "무 / 게 / 775g"], 775),                         # 10655682668: the label split
+    (["브랜드: / 루체골프 / 크기:가로50cm×세로23cm×높이130cm", "제조사: / (주)케이리딩스 / 중량:403g"], 403),
+                                                                                    # 4729754555: a later cell
+    (["접었을때 사이즈", "33cm(가로) x 26.5cm(세로)", "항공커버 중량", "910g (±0.3g)"], 910),   # 10613233219
+    (["Details", "•55.9cm(W) × 132.1cm(H)", "0.6kg", "3가지색상"], 600),               # 5034331094: a spec header
+    (["사이즈 / 가로50×세로129×폭25cm/870g"], 870),                                    # 10337628864: after the size
+    (["테크스킨 경량 트레블 항공커버 / 132.5cm x 47cm x 22cm/950g / 핑크,네온그린,네온오렌지"], 950),   # 12736316938
+    (["무게감을 최소화 하기 위해 초경량(520g)으로 가볍지만 견고하게 제작하였고"], 520),        # 9440018039
+    (["제품명 / 맥컬티 포에버 뉴 항공커버", "무 게 약1kg (±20g)"], 1000),                 # 13156779017: 무 게 spaced
+])
+def test_a_covers_own_weight(rows, grams):
+    facts = D.read_rows([rows], None, None, own_item_g=COVER)
+    assert {f["g"] for f in facts["product_weights"]} == {grams}
+    if grams != 1000:                         # "무 게 약1kg" is a kg on a 무게 row: the core's in any category
+        assert D.read_rows([rows])["product_weights"] == []           # without the band: as before
+
+
+@pytest.mark.parametrize("rows", [
+    ["√ / 가벼운무게감으로투어시에부담이덜합니다"],                 # a word, no value
+    ["국내산방수원단 / 가벼운중량"],                               # 8311105370: 중량 inside a word
+    ["비행기 탑승시 예민한 무게제한으로부터"],
+    ["• / 크기/중량 / FREE(가로26 X 세로 27cm)/ 약24g"],            # a mask on the same page: under the band
+    ["원단 / 중량 / 180g/㎡"],                                    # a fabric's weight
+    ["무게 / 기존 대비 200g 가벼워진"],                             # a difference
+    ["무게 / 200g 가벼워진"],
+    ["기존 모델 대비 초경량(300g)"],                                # a comparison
+    ["Details", "•55.9cm(W)", "3가지색상", "골프백 수납", "0.6kg"],   # a value more than 3 rows under the header
+    ["910g (±0.3g)"],                                           # a value alone with no label nor header above
+    ["약0.8kg / 약1kg / 약1.1kg"],                                # 13156779017: the models' comparison table
+])
+def test_not_a_covers_own_weight(rows):
+    assert D.read_rows([rows], None, None, own_item_g=COVER)["product_weights"] == []
+
+
+def test_a_covers_weight_replaces_the_default():
+    """10613233219: the stated 910 g in place of the soft cover's default 550 g; the package is not this reader's."""
+    facts = D.read_rows([["항공커버 중량", "910g (±0.3g)"]], None, None, own_item_g=COVER)
+    fields = {name: {"central": c, "source": "category_default"} for name, c in
+              zip(D.FIELDS, (550, 850, 380, 280, 80))}
+    out, taken = D.package_for(fields, facts, None, None, {"product_weight_g": {"min": 300, "max": 6000}})
+    assert (out["product_weight_g"]["value"]["max"], out["product_weight_g"]["source"]) == (910, D.SOURCE)
+    assert taken == ["product_weight_g"] and out["package_length_mm"]["source"] == "category_default"

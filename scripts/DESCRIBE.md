@@ -66,6 +66,21 @@ the answer needs the sources compared and the clubs added up ("Which model" belo
   categories keep their rows: there the note, mostly from the KC agency text, would have silenced 134 products); a
   국산 row beside a seller's text on an import (공식 / 정식 수입, 수입사를, 병행수입; not a material's "수입 원단", a
   template "수입자명" nor a denial "병행수입이 아닌") is sources disagree (PXG 12134447554; also 2 Honma golf sets, 1 pair of shoes).
+  The travel-cover pilot of 30, 2026-11-28: a 원산지 row "기타국가" / "기타" (another country) names none, so the
+  texts' 제조국 line decides (10194285148 "제조국 / 중국" had said "Imported."; 11 products of all categories gain their
+  text's country, the rest stay silent with `hedged`); in a profile with `addon_cards` (travel_cover) on a listing
+  with the note paid_addons_left_out, an image block whose 제품명 / 상품명, the brand taken off both, shares no
+  2+ syllable word with the Korean title, unspaced either way, is a paid add-on's card and sets no origin; a
+  descriptor (여행용, 캐리어, 블랙) proves nothing, a header of labels ("상품명 / 사이즈/무게 / 색상") is no name
+  (2026-11-28: 4729754555's own "루체골프오프형항공커버" is the cover's; a slipper gift that shares only 여행용, a
+  same-brand glove "세븐힐스손등토시" are other items) (6807596609: a carrier strap's "제조국 / 대한민국" beside the cover's
+  "제조국 / 중국 OEM"; golf sets keep theirs: their club cards' OCR-misspelt names, "테일러멘인드Qi1O", would read
+  as other items). A country word in a name of the product's own title is no origin claim in the answer, in three shapes
+  only: a character or team before it ("Captain America", "Team USA"), "National (Team)" after it ("Korea National
+  Team"), a model code with a number after it ("T Frame USA 70"); never after "in" / "of" / "from" nor beside a
+  market or product word (VOLVIK Marvel Captain America 10655682668 fell back to the title on "origin: USA"; VOLVIK
+  Korea National Team Edition 11178849743). "Japan Import", "Set Japan Model", "Chinese Brand", "Pron Japan" stay
+  claims (2026-11-28: any capitalised neighbour had taken 19 phrases of the shop's 4500 titles, 3 are names).
 - **The answer**: JSON fields, not HTML: `conflicts` (points the sources disagree on: asked first, kept out of the
   text, shown in the report), `intro`, and the lists of the product's profile.
 - **After** (`settle`): each intro sentence and each list item is checked alone (a sentence does not end after
@@ -107,7 +122,7 @@ switches with its own brief (jacket, never "jumper"; no protection no source sta
 & care" (the fiber content from the composition rows, the notice's ones sent as "# Fiber content", the care, the
 origin or "Imported." when none is decided: the profile's `imported` lets that one item past the shop-talk check)
 and "Highlights"; never a size or a measurement (the profile's `no_measures`: an item or sentence with cm / in / a
-size word with a size after it or a Korean size is cut; "Choice of colors and sizes" and "2 in 1" pass, 2026-11-19). A category without a profile gets `default`: the intro and highlights only. The common prompt
+size word with a size after it or a Korean size is cut; "Choice of colors and sizes" and "2 in 1" pass, 2026-11-19). `travel_cover` (50002793, 2026-11-28): "Materials & care" and "Highlights", the size and own weight first; after the pilot of 30 its brief settles what the model had dropped as conflicts: the material row's material stands (an image's fibre may follow), the size and weight from the notice / spec row else the image's card (never both dropped, every side), 방수 against 생활방수 is "water-resistant"; no colours or option names in the highlights; 수납 일체형 "folds into its own built-in pouch", never "built-in storage". A category without a profile gets `default`: the intro and highlights only. The common prompt
 (`prompts/describe_system.md`) holds no golf rule or term (one quoted example of filler aside).
 
 The answers are kept in `shops/<shop>/translation/descriptions.jsonl` (append-only; fields, HTML, what was cut

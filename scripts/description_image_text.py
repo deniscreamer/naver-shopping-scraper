@@ -14,10 +14,12 @@ So, per read image in description order:
   dropped   repeat (a sentence seen earlier in the product; a short or table row only within REPEAT_WINDOW
             rows: a slice overlap), cross_sell (from a 함께 구매 / 추천 상품 heading, a short row or the heading
             phrases, never a sentence or a policy line, to the end of the image), low_confidence (< MIN_CONF),
-            fragment (no word of two letters and not a table row; "R / D1/296" is a table row), price (a money amount,
+            fragment (no word of two letters, not a table row and not a measure: "R / D1/296" is a table row,
+            "910g (±0.3g)" a measure), a size / weight label with measures is kept down to 0.45, price (a money amount,
             가격), contact (a phone, an address with a street or a lot number, a URL, 우편번호), shop_policy
             (delivery, returns, orders, A/S, a notice card's lines: the shop's terms, not the product); an image whose
-            rows are mostly shop_policy / contact is the shop's notice image: dropped whole (shop_notice_image);
+            rows are mostly shop_policy / contact is the shop's notice image: dropped whole (shop_notice_image),
+            but for its head when 2+ spec rows (브랜드 / 소재 / 사이즈 / 무게 ...) come before the shop's first row;
             store_info (branches, hours, its channels and events, a branch list, a floor, its trade-in and fitting
             services, parking, its map's stations and shops); legal (copyright notices); promo (gifts, memberships,
             dealer claims); photo_label (a Latin-only label of a photo, no digit: "POWER TRAJECTORY")
@@ -81,6 +83,22 @@ _LEGAL = re.compile(r"저작권|무단\s*(?:도용|사용|복제|배포)|copyrig
 _PROMO = re.compile(r"증정|사은품|멤버십|웰컴\s*키트|프로모션|구독료|혜택|대리점|판매처|인증\s*점")
 _BRANCHES = re.compile(r"[가-힣A-Za-z]{1,10}점(?![가-힣])")          # "일산스타필드점 / 강동점": a store's branch list
 _HANGUL = re.compile(r"[가-힣]")
+# a measure: a number with a weight or length unit, an optional tolerance ("910g (±0.3g)", "약 1.2kg", "121 cm")
+_MEASURE = r"(?:약\s*|~\s*)?\d+(?:[.,]\d+)?\s*(?:kg|g|mm|cm|인치|inch)(?:\s*\(\s*[±+\-]?\s*\d+(?:\.\d+)?\s*(?:kg|g|mm|cm)?\s*\))?"
+_MEASURES = rf"{_MEASURE}(?:\s*(?:[/×xX*~-]\s*)+{_MEASURE})*"
+# a row that is only measures (10613233219 "910g (±0.3g)" under 항공커버 중량, the cover's stated weight: "g" is no
+# word, dropped as a fragment before, 2026-11-28; "130cm" kept already, "cm" reads as a word). No "m": "2016M",
+# "200m" on the shop's rangefinders and model codes are not a product's measure
+_MEASURE_ROW = re.compile(rf"{_MEASURES}", re.I)
+# a size or weight label, then only measures: kept below MIN_CONF down to MEASURE_MIN_CONF (10892203225 "사이즈 /
+# 123cm / × / 48cm / × / 19cm" at 0.53, the cover's only stated size, 2026-11-28)
+_LABELLED_MEASURE = re.compile(rf"(?:사이즈|크기|무게|중량|길이|규격)[가-힣()\s]{{0,10}}\s*[/:]\s*{_MEASURES}", re.I)
+MEASURE_MIN_CONF = 0.45
+# a spec row: a product label and its value ("브랜드 / 포보스(정품)", "무 / 게 / 775g" with the label read as two cells)
+_SPEC_LABEL = r"(?:브랜드|모델\s*명?|제품\s*명|상품\s*명|색상|컬러|소재|재질|사이즈|크기|무게|중량|원산지|제조국|제조사|제조자|" \
+              r"제품\s*구성|구성|규격)"
+_SPEC_ROW = re.compile(rf"{_SPEC_LABEL}[가-힣()\s]{{0,8}}\s*[/:]\s*(?!\s*{_SPEC_LABEL})\S")
+SPEC_ROWS = 2                    # spec rows before the shop's first row: the image's head is the product's
 _ANGLE_ROW = re.compile(r"각|°")
 _DEGREE_0 = re.compile(r"(?<![\d.])([+\-±]?\d{1,2}\.\d)0(?=\s*(?:\||$))")
 
@@ -105,12 +123,15 @@ def _repeat(text: str, at: int, seen: dict[str, int]) -> bool:
     return not (len(text.replace(" ", "")) <= 12 or _table_row(text)) or at - seen[text] <= REPEAT_WINDOW
 
 
+_SHOP = ("shop_policy", "contact", "price", "store_info", "legal", "promo")
+
+
 def _why(text: str, conf: float, seen: dict[str, int], at: int = 0) -> str | None:
     if _repeat(text, at, seen):
         return "repeat"
-    if conf < MIN_CONF:
+    if conf < MIN_CONF and not (conf >= MEASURE_MIN_CONF and _LABELLED_MEASURE.fullmatch(text)):
         return "low_confidence"
-    if not _WORD.search(text) and not _table_row(text):
+    if not _WORD.search(text) and not _table_row(text) and not _MEASURE_ROW.fullmatch(text):
         return "fragment"
     if not _HANGUL.search(text) and not re.search(r"\d", text) and len(text.split()) <= 3:
         return "photo_label"                           # "POWER TRAJECTORY", "7IRON" is kept (a digit)
@@ -127,6 +148,23 @@ def _why(text: str, conf: float, seen: dict[str, int], at: int = 0) -> str | Non
     if _PROMO.search(text):
         return "promo"
     return None
+
+
+def _spec_row(text: str) -> bool:
+    return bool(_SPEC_ROW.match(re.sub(r"^([가-힣]) / ([가-힣])(?= / )", r"\1\2", text)))
+
+
+def _spec_head(rows: list[tuple[str, str | None]]) -> int | None:
+    """In a shop notice image, the last row of the product's spec card at its head: SPEC_ROWS+ spec rows before the
+    shop's first row (5896001477 SPEC.jpg: 브랜드 / 모델명 / 색상 / 소재 / 사이즈 / 원산지 above 주문과배송; 10655682668's 14
+    images stitched into one: 소재 / 사이즈 / 무게 / 제조국 above the returns, A/S and branch-map pages, 2026-11-28)."""
+    spec = []
+    for i, (text, why) in enumerate(rows):
+        if why in _SHOP:
+            break
+        if why is None and _spec_row(text):
+            spec.append(i)
+    return spec[-1] if len(spec) >= SPEC_ROWS else None
 
 
 def _cross_sell_heading(text: str) -> bool:
@@ -152,6 +190,7 @@ def blocks(sidecar: dict[str, Any] | None, store_name: str | None = None,
         rows = [(ocr.norm(r["text"]), r["conf"]) for s in img.get("slices") or [] for r in s["rows"]]
         kept: list[str] = []
         why_all: list[str | None] = []
+        read: list[tuple[str, str | None]] = []
         for i, (text, conf) in enumerate(rows):
             if _cross_sell_heading(text):
                 dropped["cross_sell"] += len(rows) - i
@@ -159,15 +198,20 @@ def blocks(sidecar: dict[str, Any] | None, store_name: str | None = None,
             at += 1
             why = _why(text, conf, seen, at)
             why_all.append(why)
+            read.append((text, why))
             seen[text] = at
             if why:
                 dropped[why] += 1
             else:
                 kept.append(text)
-        shop = sum(w in ("shop_policy", "contact", "price", "store_info", "legal", "promo") for w in why_all)
+        shop = sum(w in _SHOP for w in why_all)
         if why_all and shop / len(why_all) >= NOTICE_SHARE and kept:   # the shop's delivery / returns / store image
-            dropped["shop_notice_image"] += len(kept)
-            continue
+            last = _spec_head(read)
+            head = [t for t, w in read[:last + 1] if w is None] if last is not None else []
+            dropped["shop_notice_image"] += len(kept) - len(head)
+            if not head:
+                continue
+            kept = head                                 # its head is the product's spec card: kept, the rest cut
         groups: list[tuple[str, list[str]]] = []
         for text in kept:
             kind = "table" if _table_row(text) else "text"

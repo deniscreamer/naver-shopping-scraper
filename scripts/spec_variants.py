@@ -774,6 +774,19 @@ _COLOUR_KO = {latin.casefold(): ko for ko, latins in _COLOURS.items() for latin 
 _JOIN = r"(?:및|과|와|또는|/|,|&)"
 
 
+def _joined_hangul(title: str, options: list[dict[str, Any]]) -> str:
+    """The title with a value that is one Hangul word of four syllables or more written joined where the title
+    spaces it (2026-11-28, the travel covers' pilot of 30: VOLVIK 10655682668 titles "캡틴 아메리카 마블 아이언맨",
+    its values "아이언맨" / "캡틴아메리카": only 아이언맨 was found, and the title went out naming Captain America
+    alone). Only a whole value: a word inside a longer one ("6아이언웨지2개퍼터") would join two title words."""
+    for o in options:
+        for v in o.get("values_ko") or []:
+            w = str(v).strip()
+            if re.fullmatch(r"[가-힣]{4,}", w) and w not in title:
+                title = re.sub(r"(?<![가-힣])" + r"\s*".join(map(re.escape, w)) + r"(?![가-힣])", w, title)
+    return title
+
+
 def title_one_variant(title: str, options: list[dict[str, Any]], brand: str | None = None) -> list[str]:
     """Words of the title that fit part of the values only, while the product sells others too ("12종" in the
     title, values 12종 / 9종; "10.5R" with 10.5 / 9 and R / S), as the title writes them, touching ones as one span
@@ -783,6 +796,7 @@ def title_one_variant(title: str, options: list[dict[str, Any]], brand: str | No
     either script (블랙 / Black); a Hangul value inside the `brand` as the title writes it is not the value ("블랙"
     in the brand 블랙티, 12826584649; both 2026-11-17, C47)."""
     title = re.sub(r"(\d)\s+(?=[A-Za-z]{2,}\b)", r"\1", title or "")         # "13 PCS" -> "13PCS"
+    title = _joined_hangul(title, options)
     both = bool(re.search(r"여성|여자", title)) and bool(re.search(r"남성|남자", title))
     in_brand = [(m.start(), m.end()) for m in re.finditer(re.escape(brand), title)] if brand and len(brand) >= 2 else []
 

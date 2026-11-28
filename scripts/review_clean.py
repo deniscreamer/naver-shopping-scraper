@@ -345,6 +345,104 @@ _INJECTION_RE = re.compile(r"[^.!?\n]*\b(?:ignore|disregard|forget)\b[^.!?\n]{0,
 SPONSORED_RE = re.compile(r"체험단|협찬|원고료|무상\s?으로\s?제공|서포터즈|(?:제품|상품|업체)[을를로]?\s?(?:무상\s?)?제공\s?받아\s?"
                           r"(?:작성|쓴|솔직)|제공\s?받아\s?(?:작성|쓴|솔직)")
 
+# ---- a review typed on the Latin layout --------------------------------------------------------------------------
+# 2026-11-28, the travel-cover pilot of 30 (8311105370): "dkwn whgdkdy" is 아주 좋아요 typed with the keyboard left on
+# its Latin layout; it passed the cleaning and the translation as itself and was published as gibberish. A text made of
+# lowercase Latin words only, each of which reads whole as 2-set (두벌식) keystrokes into Hangul syllables, is no
+# review text: the score stays, the text goes (rating_only). English seldom reads so: a, e are consonants there and
+# a word must alternate consonant and vowel keys ("good", "nice", "very", "best" fail at a vowel). Some English words
+# do read ("also" = 미새, "soso" = 내내, "fish", "girl"), so the text must also have few English vowels (a e i o u at
+# most a fifth of its letters: 0 of 11 in "dkwn whgdkdy", 2 of 4 in "so so"; of the 3455 lowercase words of
+# /usr/share/dict/words that read as two syllables or more, 361 pass both, nearly all rare: "check", "dirty") and
+# two syllables at least ("the" = 솓 alone is not enough).
+_KEYS = dict(zip("qwertasdfgzxcvyuiophjklbnm", "ㅂㅈㄷㄱㅅㅁㄴㅇㄹㅎㅋㅌㅊㅍㅛㅕㅑㅐㅔㅗㅓㅏㅣㅠㅜㅡ"))
+_KEY_VOWEL = set("yuiophjklbnm")
+_INITIALS = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
+_MEDIALS = "ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"
+_FINALS = ["", "ㄱ", "ㄲ", "ㄳ", "ㄴ", "ㄵ", "ㄶ", "ㄷ", "ㄹ", "ㄺ", "ㄻ", "ㄼ", "ㄽ", "ㄾ", "ㄿ", "ㅀ", "ㅁ", "ㅂ", "ㅄ",
+           "ㅅ", "ㅆ", "ㅇ", "ㅈ", "ㅊ", "ㅋ", "ㅌ", "ㅍ", "ㅎ"]
+_VOWEL_PAIRS = {"ㅗㅏ": "ㅘ", "ㅗㅐ": "ㅙ", "ㅗㅣ": "ㅚ", "ㅜㅓ": "ㅝ", "ㅜㅔ": "ㅞ", "ㅜㅣ": "ㅟ", "ㅡㅣ": "ㅢ"}
+_FINAL_PAIRS = {"ㄱㅅ": "ㄳ", "ㄴㅈ": "ㄵ", "ㄴㅎ": "ㄶ", "ㄹㄱ": "ㄺ", "ㄹㅁ": "ㄻ", "ㄹㅂ": "ㄼ", "ㄹㅅ": "ㄽ", "ㄹㅌ": "ㄾ",
+                "ㄹㅍ": "ㄿ", "ㄹㅎ": "ㅀ", "ㅂㅅ": "ㅄ"}
+_KEYS_TEXT_RE = re.compile(r"[a-z]+(?:[\s.,!?]+[a-z]+)*[\s.,!?]*")
+# Tightened (2026-11-28, the pilot of 30's review): the fifth of vowels alone let real English through, "worth" (잭소),
+# "check" (촏차), "dirty" (약쇼), "thx thx" (솥 솥), "ty ty" (쇼 쇼). A text now needs two words that each read as two
+# syllables or more ("dkwn whgdkdy" = 아주 좋아요; 9968111930 "skfakek tofhdns rudgjadlspdy rkatkgody" = 날마다 새로운
+# 경험이네요 감사해요), or one such word with no a e i o u at all ("chlrh" = 최고: of the lowercase words of
+# /usr/share/dict/words only "spry" and "syzygy" read so), and no word of _ENGLISH: the common words among the 361 of
+# the dictionary that read as two syllables or more with a fifth of vowels at most, and the few that read with more.
+_ENGLISH = frozenset(
+    "also soso fish girl angry check chant charm clash clerk cycle didnt dirty ditch dizzy dusty dutch entry fifth fifty "
+    "fight flash flesh forth forty fussy fuzzy giddy right rusty shady shark sharp shelf shock shown showy sight sixth "
+    "sixty slack slang slept smash snack sorry spark spend spent spray thorn throw thrown tight torch whack width witch "
+    "witty wordy works world worry worth thx ty".split())
+
+
+def _english_word(word: str) -> bool:
+    return word in _ENGLISH or (word.endswith("s") and word[:-1] in _ENGLISH)
+
+
+def hangul_from_keys(word: str) -> str | None:
+    """A lowercase Latin word read as 2-set keystrokes -> its Hangul syllables, or None when it does not read whole
+    ("dkwn" -> "아주", "good" -> None)."""
+    if not word or any(c not in _KEYS for c in word):
+        return None
+    jamo = [_KEYS[c] for c in word]
+    vowel = [c in _KEY_VOWEL for c in word]
+    n = len(word)
+
+    @lru_cache(maxsize=None)
+    def read(i: int) -> str | None:              # the syllables of word[i:], or None
+        if i == n:
+            return ""
+        if vowel[i] or i + 1 >= n or not vowel[i + 1]:
+            return None
+        j, medial = i + 2, jamo[i + 1]
+        if j < n and vowel[j] and medial + jamo[j] in _VOWEL_PAIRS:
+            medial, j = _VOWEL_PAIRS[medial + jamo[j]], j + 1
+        if j < n and vowel[j]:
+            return None
+        finals = [("", j)]
+        if j < n:
+            finals.append((jamo[j], j + 1))
+            if j + 1 < n and not vowel[j + 1] and jamo[j] + jamo[j + 1] in _FINAL_PAIRS:
+                finals.append((_FINAL_PAIRS[jamo[j] + jamo[j + 1]], j + 2))
+        for final, k in reversed(finals):        # the longest final first, as the keyboard composes
+            if final not in _FINALS:
+                continue
+            rest = read(k)
+            if rest is not None:
+                syllable = 0xAC00 + (_INITIALS.index(jamo[i]) * 21 + _MEDIALS.index(medial)) * 28 + _FINALS.index(final)
+                return chr(syllable) + rest
+        return None
+    return read(0)
+
+
+def typed_on_latin_layout(text: str) -> bool:
+    """The whole text is lowercase Latin words that read as 2-set Hangul keystrokes, two of them two syllables or more
+    ("dkwn whgdkdy" = 아주 좋아요), or one with no a e i o u ("chlrh" = 최고); English ("worth", "dirty check", "thx thx"),
+    a model code (T500) or a mixed text is not."""
+    text = (text or "").strip()
+    if not _KEYS_TEXT_RE.fullmatch(text):
+        return False
+    words = re.findall(r"[a-z]+", text)
+    letters = "".join(words)
+    vowels = sum(c in "aeiou" for c in letters)
+    if vowels * 5 > len(letters) or any(_english_word(w) for w in words):
+        return False
+    read = [hangul_from_keys(w) for w in words]
+    if any(r is None for r in read):
+        return False
+    long_words = sum(len(r or "") >= 2 for r in read)
+    if long_words >= 2:
+        return True
+    # one word: five letters or more and no doubled chat word ("tyty", "thxthx", "tysm", "tyvm" are English; the
+    # review of the second round, 2026-11-28)
+    w = words[0] if len(words) == 1 else ""
+    doubled = len(w) % 2 == 0 and w[:len(w) // 2] == w[len(w) // 2:]
+    return long_words == 1 and vowels == 0 and len(w) >= 5 and not doubled
+
+
 # ---- decoration ------------------------------------------------------------------------------------------------
 
 _EMOJI_RE = re.compile(
@@ -498,6 +596,8 @@ def clean(text: str, has_photos: bool = False, category_id: str | None = None) -
     if injected:
         cut = sorted(set(cut) | {"injection"})
     out = tidy(strip_decoration(cut_text))
+    if typed_on_latin_layout(out):              # "dkwn whgdkdy" (8311105370, 2026-11-28): the score without its text
+        return Verdict(True, "", "rating_only", 15 if has_photos else 0, sorted(set(cut) | {"latin_layout"}))
     if cut:                                     # a cut can leave a line on the particle of its noun ("으로 왔어요")
         out = tidy("\n".join(_ORPHAN_RE.sub("", line) for line in out.split("\n")))
     _, aspects_re = _compiled(category)

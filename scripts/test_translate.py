@@ -697,6 +697,48 @@ def test_each_batch_gets_short_ids_and_answers_map_back_to_text_ids(tmp_path):
     assert all(":" not in i["id"] for b in sent for i in b)                  # text ids never leave the process
 
 
+def test_a_reviews_month_is_named_before_the_model_reads_it(tmp_path):
+    """2026-11-28, the travel-cover pilot of 30: "1월에" (8644736263) and "3월에" (7868705192) went out as "in month 1" /
+    "in month 3": the number check kept the digit. The month's name goes in first; the check then asks for no digit."""
+    jan = "1월에 사용하려고 미리 구입했는데 기대되네요"
+    mar = "3월에 해외 라우딩갈려고 미리 항공백 주문했는데 튼튼해요"
+    assert T.review_months(jan) == "January에 사용하려고 미리 구입했는데 기대되네요"
+    assert T.review_months("12월 15일에 받았어요") == "December 15일에 받았어요"
+    for ko in ("3개월 썼어요", "13월", "월요일에 왔어요", "10.5월", "2주 썼어요"):     # no month: untouched
+        assert T.review_months(ko) == ko
+    p = _product_with(reviews=[jan, mar])
+    _, _, pending = T.plan(p, dicts(tmp_path), {}, TENANT)
+    sources = {i["source"] for i in pending if i["kind"] == "review"}
+    assert sources == {T.review_months(jan), "March에 해외 라우딩갈려고 미리 항공백 주문했는데 튼튼해요"}
+    item = next(i for i in pending if i["source"].startswith("January"))
+    en = "I bought it early to use in January and can't wait."
+    assert T.verify([item], json.dumps({"items": [{"id": item["id"], "en": en}]}))[0] == {item["id"]: en}
+    title = {"id": "t", "kind": "title", "source": "골프 항공커버 3월 신상"}               # a title keeps its digit
+    assert [i for i in pending if i["kind"] == "title"][0]["source"] == T.sanitize("title", p["product"]["title_ko"],
+                                                                                   TENANT)
+    assert T.verify([title], json.dumps({"items": [{"id": "t", "en": "Golf Travel Cover March New"}]}))[1]
+
+
+def test_a_reviews_month_range_is_named_whole():
+    """2026-11-28, the pilot of 30's review: only the month 월 follows was named, "5~6월도" (5996288917) went to the
+    model as "5~June도", "7~8월 한낮엔" (13258452732) as "7~August". A range or list is named whole; one with a number
+    that is no month, a year before it or a price's typo stays as written. The number check then asks for no digit."""
+    cases = {"이른시간에 라운딩하면 5~6월도 입기 좋을것같아요": "이른시간에 라운딩하면 May-June도 입기 좋을것같아요",
+             "사계절용으로 쓰기엔 7~8월 한낮엔 발이 조금": "사계절용으로 쓰기엔 July-August 한낮엔 발이 조금",
+             "9-10월": "September-October", "11~12월": "November-December", "1,2월": "January, February",
+             "09-11월": "September-November", "1~2월 같은 한겨울에": "January-February 같은 한겨울에",
+             "3~6월,9~11월까지 착용하기 적당": "March-June,September-November까지 착용하기 적당",
+             "22년3-7월,9-10월": "22년March-July,September-October", "5 ~ 6월": "May-June",
+             "11월 12월 에 입기": "November December 에 입기"}
+    for ko, want in cases.items():
+        assert T.review_months(ko) == want, ko
+    for ko in ("13~14월", "0~6월", "2022.3-5월", "12,900월", "198,000월", "2025.09월", "10.5월"):
+        assert T.review_months(ko) == ko, ko
+    item = {"id": "r", "kind": "review", "source": T.review_months("이른시간에 라운딩하면 5~6월도 입기 좋을것같아요")}
+    en = "It should be good for early rounds in May-June too."
+    assert T.verify([item], json.dumps({"items": [{"id": "r", "en": en}]})) == ({"r": en}, [])
+
+
 def test_the_request_is_compact():
     p = _product_with()
     d = D.Dictionaries("/nonexistent-live", "/nonexistent-backup")
@@ -1364,3 +1406,10 @@ def test_load_fixed_follows_the_last_row(tmp_path):
     a = {"key": "k", "id": "t", "kind": "title", "en": "A", "by": "review-2026-11-17"}
     assert T._load_fixed(_rows(tmp_path / "a.jsonl", a)) == {("k", "t")}
     assert T._load_fixed(_rows(tmp_path / "b.jsonl", a, {**a, "by": "claude-sonnet-5-5"})) == set()
+
+
+def test_a_month_after_a_price_and_glued_months():
+    # the review of the second round, 2026-11-28
+    assert T.review_months("그린피 100, 5월 라운딩") == "그린피 100, May 라운딩"
+    assert T.review_months("11월12월 라운딩") == "November December 라운딩"
+    assert T.review_months("2022.3-5월") == "2022.3-5월"

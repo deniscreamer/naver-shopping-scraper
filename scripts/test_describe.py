@@ -951,3 +951,136 @@ def test_the_stand_bag_brief_names_the_legs_the_top_and_the_frame():
     assert "스탠드, 다리, 레그, stand" in brief and "a ticked feature row" in brief
     assert '"9-inch top", never "9-type"' in brief and "47인치" in brief
     assert "steel frame, never \"iron\"" in brief
+
+
+# ---- the travel-cover pilot of 30, 2026-11-28 ----------------------------------------------------------------------
+
+def test_a_row_of_another_country_leaves_the_origin_to_the_texts():
+    """10194285148: 원산지 "기타국가", the images' "제조국 / 중국"; the description said "Imported."."""
+    assert D.origin("기타국가", ["소재 / 겉감-폴리에스터 100%\n제조국 / 중국"]) == ("China", None)
+    assert D.origin("기타", ["제조국 : 중국"]) == ("China", None)
+    assert D.origin("기타국가", []) == (None, "origin not stated (hedged)")          # as before: nobody names one
+    assert D.origin("기타국가", ["제조국 / 중국", "Made in VIETNAM"])[0] is None      # the texts still must agree
+    assert D.origin("기타 아시아", [])[1] == "origin not stated (hedged)"             # a row with more: as before
+
+
+# 6807596609 (로마지 PVC cover): the cover's own card and a paid add-on's (a carrier strap) on one page
+_COVER_CARD = "제품정보\n사이즈 / 스탠드백,캐디백,투어백 사용 가능\n소재 / 고급PVC\n색상 / 시스루 블랙(블랙/화이트)\n제조국 / 중국 OEM\n제조자 / 로마지"
+_STRAP_CARD = "폭50mm\n길이2.5m\n제품명 / 캐리어스트랩 / 제조국 / 대한민국\n소재 / 폴리에스터(70%)/폴리프로필렌(30%)"
+_COVER_TITLE = "[로마지] 시스루 블랙 PVC 투명 여행용 골프 캐디백 항공커버 트래블커버"
+
+
+def test_a_paid_add_ons_card_is_another_item():
+    assert D._another_item(_STRAP_CARD, _COVER_TITLE)
+    assert not D._another_item(_COVER_CARD, _COVER_TITLE)                        # no 제품명: the page's own
+    assert not D._another_item("제품명 / 골프 항공커버\n제조국 / 중국", _COVER_TITLE)   # a word of the title
+
+
+def test_a_card_name_is_read_unspaced_and_without_the_brand():
+    """The review of the first round (2026-11-28): the OCR's names are unspaced compounds and share descriptors."""
+    luce = "루체골프 경량 항공커버 트래블 골프백카바"                                   # 4729754555, its own card
+    assert not D._another_item("제품명 / 루체골프오프형항공커버\n제조국 / 중국", luce, "루체골프")
+    assert not D._another_item("제품명 / 루체골프오프형항공커버\n제조국 / 중국", luce)  # "항공커버" inside it
+    assert not D._another_item("시스루블랙 후드커버\n제품명 / 시스루블랙 후드커버 소재:고급PVC 무게:580g",
+                               _COVER_TITLE, "로마지")                                # 6807596609, the cover
+    assert not D._another_item("Package Size : 약 35 x 25 x 5cm\n상품명 / 사이즈/무게 / 색상",
+                               "테크스킨 경량 트레블 골프백 항공커버 네온오렌지", "테크스킨")  # 12736316938: a header row
+    assert D._another_item("제품명 / 남녀공용 원케이 기내용 호텔용 여행용 슬리퍼", _COVER_TITLE, "로마지")  # "여행용" only
+    assert D._another_item("제품명 / 캐리어스트랩 / 제조국 / 대한민국",
+                           "[로마지] 바퀴 캐리어 항공커버", "로마지")                       # "캐리어" proves nothing
+    assert D._another_item("제품명 / 세븐힐스손등토시(오른손착용)1ea",                   # 5062407972: the same brand's
+                           "세븐힐스 에어커버 항공커버 골프채보호 골프여행 헤드보호", "세븐힐스")  # glove
+
+
+def _cover(fx, notes, category="50002793"):
+    p = json.loads(json.dumps(fx["prepared"]))
+    p["source"] = {**(p.get("source") or {}), "category_id": category}
+    p["notes"] = [{"code": c} for c in notes]
+    p["product"].update(title_ko=_COVER_TITLE, description_ko="",
+                        specs=[{"label_ko": "원산지", "value_ko": "중국산"}])
+    blocks = [{"id": "b33", "kind": "text", "image": 3, "text": _STRAP_CARD},
+              {"id": "b46", "kind": "text", "image": 5, "text": _COVER_CARD}]
+    return D.packet(p, fx["translated"], blocks, None, "Fairward Golf")
+
+
+def test_a_paid_add_ons_card_sets_no_origin_of_a_travel_cover():
+    """6807596609: 원산지 중국산, "sources disagree: row: China; text: China, Korea" from the strap's 제조국."""
+    fx = load("13627933340")
+    got = _cover(fx, ["paid_addons_left_out"])
+    assert (got["origin"], got["origin_note"]) == ("China", None)
+    assert "Origin: made in China" in got["message"]
+    assert _cover(fx, [])["origin"] is None                                    # no add-ons left out: as before
+    assert _cover(fx, ["paid_addons_left_out"], "50002788")["origin"] is None  # golf sets: their club cards count
+
+
+def test_a_country_word_in_the_titles_name_is_no_origin():
+    """10655682668 (VOLVIK Marvel Captain America): both intro sentences cut as "origin: USA"; 11178849743 (VOLVIK
+    Korea National Team Edition) lost its first sentence to "origin: Korea"."""
+    names = D.title_names("VOLVIK Marvel Captain America Travel Cover")
+    assert "Captain America" in names
+    assert D.problems("It comes in Iron Man and Captain America designs.", NUMBERS, "China", None, names) == []
+    assert D.problems("It comes in Iron Man and Captain America designs.", NUMBERS, "China") == ["origin: USA"]
+    assert D.problems("An American-made cover.", NUMBERS, "China", None, names) == ["origin: USA"]
+    assert D.problems("Made in America.", NUMBERS, "China", None, names) == ["origin: America"]
+    korea = D.title_names("VOLVIK Korea National Team Edition Golf Travel Cover")
+    assert D.problems("The VOLVIK Korea National Team Edition Golf Travel Cover carries a golf bag and clubs on a "
+                      "trip.", NUMBERS, "China", None, korea) == []
+    assert D.problems("A Korean-made cover.", NUMBERS, "China", None, korea) == ["origin: Korea"]
+    assert D.title_names("Forged Irons Made in Japan") == []                    # a made-in claim is never a name
+
+
+def test_a_market_or_origin_claim_in_the_title_is_no_name():
+    """The first round took any capitalised neighbour (the review, 2026-11-28; the sweep of the shop's 4500 English
+    titles kept only the three names below)."""
+    for title in ("Majesty Prestigio 14 Men's Complete Set 2026 10 pcs Driver Woods 8 Irons Japan Import",   # 13834776972
+                  "Honma Beres Aizu 3-Star Women's 7-Piece Iron Set Japan Model",                          # 10477725861
+                  "Callaway Warbird Men's Complete Golf Club Set 10 Pcs with Caddie Bag Japan Model",      # 12958742121
+                  "Callaway Reva Women's Complete Golf Set 9 Pcs with Caddie Bag, Japan Spec",             # 6763944638
+                  "Chinese Brand Kids Junior Golf Putter for Elementary and Middle School Students",       # 8742181933
+                  "Japan Iron Men's Golf Club Set 8 Clubs Pearl White",                                    # 13830323898
+                  "Pron Japan Pro-Knees Men's Wedge Set, Conforming",                                      # 13367566438
+                  "Bridgestone Golf Japan B-Jr 2024 Type 150 Kids' Junior Golf Club Set Ages 11-14 White"):  # 11809776926
+        assert D.title_names(title) == [], title
+    names = D.title_names("Majesty Prestigio 14 Men's Complete Set 2026 10 pcs Driver Woods 8 Irons Japan Import")
+    assert D.problems("The 8 irons are a Japan model.", NUMBERS, "China", None, names) == ["origin: Japan"]
+    assert D.title_names("VOLVIK Marvel Captain America Travel Cover") == ["Captain America"]       # 10655682668
+    assert D.title_names("VOLVIK Korea National Team Edition Golf Travel Cover") == ["Korea National Team"]
+    assert D.title_names("Cleveland Golf T Frame USA 70 Putter, Right-Handed, 35 Inches") == ["Frame USA 70"]
+    assert D.title_names("Team USA Golf Travel Cover") == ["Team USA"]
+
+
+def test_a_title_name_survives_settle():
+    fx = load("13627933340")
+    pkt = {**D.packet(fx["prepared"], fx["translated"], fx["blocks"], None, "Fairward Golf"),
+           "title": "VOLVIK Marvel Captain America Travel Cover", "origin": "China"}
+    done = D.settle({"conflicts": [], "intro": "It comes in Iron Man and Captain America designs.",
+                     "materials": [], "highlights": []}, D.PROFILES["travel_cover"], pkt)
+    assert done["fields"]["intro"] == "It comes in Iron Man and Captain America designs." and done["dropped"] == []
+
+
+def test_the_travel_cover_brief_settles_its_disagreements():
+    """The pilot of 30: material dropped on a disagreement (7271544323, 11178849743, 10949776892, 11090398440), the
+    size-and-weight item lost, colours in the highlights (9440018045, 10337628864), 수납 일체형 as "built-in storage"
+    (8644736263)."""
+    brief = D.system_prompt("travel_cover")
+    assert "Sources that name different materials are no reason to leave the material out" in brief
+    assert "Sources that differ on the size or the weight never drop the item" in brief
+    assert "Never spend a highlight on the colours" in brief
+    assert '"folds into its own built-in pouch", never "built-in storage"' in brief
+    assert '"water-resistant", never nothing' in brief
+
+
+def test_a_loft_a_length_or_a_flex_after_a_country_is_no_model_name():
+    # the review of the second round, 2026-11-28: the model-number shape took a loft, a length and a flex
+    for title in ("Callaway Paradym Ai Smoke Driver Japan 10.5 Degree", "PING G430 Wood Japan 5 Flex R",
+                  "Odyssey Putter Japan 34 Inch"):
+        assert D.title_names(title) == [], title
+    assert D.title_names("Cleveland Golf T Frame USA 70 Putter, Right-Handed, 35 Inches") == ["Frame USA 70"]
+
+
+def test_a_card_name_of_descriptor_words_only_is_undecided():
+    # 2026-11-28: "상품명: 블랙" names no item, so it is no other item's card (6807596609's title)
+    title = "[로마지] 시스루 블랙 PVC 투명 여행용 골프 캐디백 항공커버"
+    assert D._another_item("상품명: 블랙", title, "로마지") is False
+    assert D._another_item("제품명 / 트래블 캐리어", title, "로마지") is False
+    assert D._another_item("제품명 / 캐리어스트랩", title, "로마지") is True

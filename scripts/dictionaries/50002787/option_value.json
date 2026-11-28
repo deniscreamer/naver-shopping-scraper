@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "option_value",
- "backed_up": "2026-11-27T16:49:15Z",
+ "backed_up": "2026-11-28T12:55:33Z",
  "entries": {
   "(3-5세) 남아 세트+지지대": "Ages 3-5 Boys' Set + Stand",
   "(3-5세) 여아 세트+지지대": "Ages 3-5 Girls' Set + Stand",
@@ -438,6 +438,8 @@
   "리오입문판[9-12세](다크옐로우/카본바디)": "Rio Beginner Ages 9-12 (Dark Yellow/Carbon Body)",
   "리오입문판[9-12세](블랙화이트/카본바디)": "Rio Beginner Ages 9-12 (Black/White/Carbon Body)",
   "리오입문판[9-12세](핑크화이트/카본바디)": "Rio Beginner Ages 9-12 (Pink/White/Carbon Body)",
+  "만11-14세용": "Ages 11-14",
+  "만7-10세용": "Ages 7-10",
   "미디엄": "Medium",
   "미디엄 세트(6PCS)": "Medium Set (6 Pcs)",
   "미디엄(6개클럽 7~10세용)": "Medium (6 Clubs, Ages 7-10)",
@@ -620,6 +622,8 @@
   "주니어 퍼터2 화이트 3-5세": "Junior Putter 2 White Ages 3-5",
   "주니어 퍼터2 화이트 6-8세": "Junior Putter 2 White Ages 6-8",
   "주니어 퍼터2 화이트 9-12세": "Junior Putter 2 White Ages 9-12",
+  "주니어 풀세트-라아지L": "Junior Complete Set - Large L",
+  "주니어 풀세트-미디엄M": "Junior Complete Set - Medium M",
   "주니어샌드웨지": "Junior Sand Wedge",
   "주니어퍼터": "Junior Putter",
   "주황 (3-5세) 스틸": "Orange (Ages 3-5) Steel",

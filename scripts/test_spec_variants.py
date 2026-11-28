@@ -350,6 +350,19 @@ def test_title_count_from_part_lists_5182294301():
         ["10개", "드라이버 유틸 7아이언 퍼터"]
 
 
+def test_title_a_spaced_hangul_value_10655682668():
+    # the travel covers' pilot of 30 (2026-11-28): "캡틴 아메리카" in the title is the value "캡틴아메리카"; with
+    # 아이언맨 the title names both designs, the choice: no one variant (it went out naming Captain America alone)
+    opts = [_opt("항공커버", "아이언맨", "캡틴아메리카")]
+    assert title_one_variant("볼빅 VOLVIK 캡틴 아메리카 마블 아이언맨 여행 항공커버", opts, "볼빅") == []
+    assert title_one_variant("볼빅 VOLVIK 캡틴 아메리카 마블 여행 항공커버", opts, "볼빅") == ["캡틴아메리카"]
+    # a word inside a longer value never joins two title words (11360186084: "아이언 웨지" vs "6아이언웨지2개퍼터")
+    assert title_one_variant("핑 G440 11개 조합남성골프채풀세트 택1 드라이버 10.5 유틸4번R 6아이언 웨지2개퍼터",
+                             [_opt("선택", "10.5 유틸4번R 6아이언 웨지2개퍼터", "10.5 유틸4번SR 6아이언웨지2개퍼터",
+                                   "9도 유틸4번SR 6아이언웨지2개퍼터", "9도 유틸4번S 6아이언웨지2개퍼터")]) == \
+        ["10.5", "R", "아이언", "웨지"]
+
+
 @pytest.mark.parametrize("title, options, expected", [
     ("신품 혼마 D1 남성용 골프채 풀세트 2021년 S세트 D1 500 S+950 S (병행)",                       # 5543745139
      [_opt("세트선택", "S 세트 (D1 500 S+950 S)", "R 세트 (D1 500 R)")], ["S", "950"]),

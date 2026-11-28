@@ -195,3 +195,60 @@ def test_a_store_banner_in_tiles_is_cut():
                          ["가볍고 관용성이 높은 헤드 설계로 비거리를 늘려줍니다"]))
     assert kinds(b) == [("text", "가볍고 관용성이 높은 헤드 설계로 비거리를 늘려줍니다")]
     assert b["dropped"].get("shop_notice_image") is None                        # each row by its own rule
+
+
+# ---- 2026-11-28: the travel covers' pilot of 30 (50002793) --------------------------------------------------
+
+def test_a_weight_value_row_is_kept_not_a_fragment():
+    """10613233219 chtc_9224_06_size.jpg: "910g (±0.3g)" under 항공커버 중량 was a fragment ("g" is no word)."""
+    b = T.blocks(sidecar(["접었을때 사이즈", "33cm(가로) x 26.5cm(세로)", "항공커버 중량", "910g (±0.3g)", "775g"]))
+    text = "\n".join(x["text"] for x in b["blocks"])
+    assert "910g (±0.3g)" in text and "775g" in text and b["dropped"] == {}
+    still = T.blocks(sidecar(["2016M", "B4", "85"]))           # a model code, a photo's lettering: not a measure
+    assert still["blocks"] == [] and still["dropped"] == {"fragment": 3}
+
+
+def test_a_low_confidence_size_row_with_units_is_kept():
+    """10892203225: the spec panel's only size line, read at 0.53, was dropped as low_confidence."""
+    b = T.blocks(sidecar(["색상 / 인디언 ONECOLOR",
+                          {"text": "사이즈 / 123cm / × / 48cm / × / 19cm", "conf": 0.526, "y": 0},
+                          "무게(파우치포함) / 704g",
+                          {"text": "사이즈 / 1Z3cm 흐릿", "conf": 0.526, "y": 0},          # not only measures
+                          {"text": "무게 / 704g", "conf": 0.3, "y": 0}]))                # below the floor
+    text = "\n".join(x["text"] for x in b["blocks"])
+    assert "123cm" in text and "704g" in text and b["dropped"] == {"low_confidence": 2}
+
+
+def test_a_notice_image_keeps_its_spec_card_head():
+    """5896001477 SPEC.jpg: the product information rows above the shop's 주문과배송 / 반품과 교환 / 고객센터 were
+    dropped whole as the shop's notice image; the notice part is still cut."""
+    spec = ["제품상세정보", "브랜드 / 포보스(정품)", "모델명 / 포보스항공커버 FBSTC-F9", "색상 / 그레이,화이트,블루,그린",
+            "소재 / 폴리에스터,PU", "사이즈 / 모든 캐디백에 사용 가능", "원산지 / 중국 OEM", "수입처/판매처 / 포보스골프"]
+    notice = ["쇼핑 가이드", "색상/사이즈/중량", "주문과배송", "-재고가있는 한평일 오후1시까지 주문완료 건에 대하여당일 발송합니다.",
+              "-공휴일, 주말(토요일, 일요일) 주문건의경우 도래하는 평일에 일괄 발송 됩니다.",
+              "-배송기간은 보통 2-3.일 소요되며, 택배사의 사정에 따라 달라질 수 있습니다.", "-운송장 입력은오후 4 - 6시에 진행됩니다.",
+              "반품과 교환", "-구매자의 단순변심에 따른반품/교환은 상품 수령후 7일이내이며, 구매자가배송비를 부담합니다.",
+              "반송지:충북 청주시 청원구 오창읍 양청송대길129,아라골프", "고객센터", "010-3686-8095로 문자 또는 전화 주시면 친절히 응대하도록 하겠습니다.",
+              "업무시간은 평일 오전 10시부터 오후 6시까지 입니다.(점심시간 1시-2시)", "1.반품 요청 기간이 지난경우",
+              "(무료배송인 경우 배송비 청구)", "-주문제작이 진행되는 상품의 경우 배송기간이 연장될 수 있습니다."]
+    b = T.blocks(sidecar(spec + notice))
+    text = "\n".join(x["text"] for x in b["blocks"])
+    assert "브랜드 / 포보스(정품)" in text and "원산지 / 중국 OEM" in text
+    assert "반송지" not in text and "운송장" not in text and "쇼핑 가이드" not in text
+    assert b["dropped"]["shop_notice_image"] == 4               # 쇼핑 가이드, 색상/사이즈/중량, 운송장, 반송지
+
+
+def test_a_stitched_page_keeps_its_spec_card_and_a_plain_notice_is_still_cut():
+    """10655682668: 14 images stitched into one read image; the spec card at its head (무 / 게 / 775g: the label read
+    as two cells) went with the returns and branch-map pages."""
+    head = ["마블 항공커버", "클럽 보호를극대화하기위해강화된패딩처리", "아이언맨 / 캡틴아메리카", "소 / 재 / 폴리에스터",
+            "사이즈 / 50cm(W) × 130cm(H)", "무 / 게 / 775g", "제조국 / 중국"]
+    policy = ["사용전 상품하자로인한 교환/반품에대한택배비는판매자가 부담합니다", "반품/환불불가사항",
+              "아래해당하는건은교환/반품/환불이불가합니다.", "당일14시전에 주문건에대해서는당일 발송처리 됩니다.",
+              "5)기본보증기간은구매후1년입니다", "주문전 필독 사항", "배송안내", "2.교환및반품",
+              "5) 제품하자 및오배송의 의한 교환시 배송비는당사에서부담 합니다"]
+    b = T.blocks(sidecar(head + policy))
+    text = "\n".join(x["text"] for x in b["blocks"])
+    assert "무 | 게 | 775g" in text and "클럽 보호를극대화하기위해강화된패딩처리" in text and "주문전" not in text
+    one = T.blocks(sidecar(["색상 / 상세이미지 참조"] + policy))            # one spec row: still the notice image
+    assert one["blocks"] == [] and one["dropped"]["shop_notice_image"] == 2

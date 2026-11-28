@@ -212,7 +212,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 26 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 27 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -320,12 +320,12 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     defaults_version 21. 2026-11-26: the row of 50002791 (lightweight stand bags) to 22. 2026-11-27: the shoes' `pair_of`
     block (no number moved) to 23, 50001740's defaults_version stays 21. 2026-11-27: the shoes' box from retail package
     sizes (37 x 23 x 14 cm) to 24, 50001740's defaults_version 24. 2026-11-28: the row of 50002793 (golf travel covers)
-    to 25; its soft cover restamped on the pilot of 5 to 26."""
+    to 25; its soft cover restamped on the pilot of 5 to 26; its wheeled kind restamped on the pilot of 30 to 27."""
     table = load_table()
-    assert table["version"] == 26 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 27 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 12, "50002798": 13,
         "50002799": 14, "50002796": 15, "50002802": 16, "50002801": 17, "50002816": 19,
-        "50001740": 24, "50002791": 22, "50002793": 26}
+        "50001740": 24, "50002791": 22, "50002793": 27}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -804,8 +804,10 @@ def test_the_lightweight_stand_bags_row():
 
 def test_the_golf_travel_covers_row_and_its_wheeled_kind():
     """50002793 (2026-11-28, the agent's, ONBOARDING.md E1): a soft cover folded in a mailer, restamped on the pilot of
-    5 from the covers' stated weights (350-950 g, median 500) and package (35 x 25 x 5 cm) to 38 x 28 x 8 cm, 850 g;
-    a padded wheeled one (kind wheeled) in 56 x 46 x 24 cm, 4 kg (Ram FX, MacGregor). Appended last."""
+    5 from the covers' stated weights (350-950 g, median 500) and package (35 x 25 x 5 cm) to 38 x 28 x 8 cm, 850 g.
+    The pilot of 30: the Korean wheeled covers state 1.28 kg (6476278408) and 1.5 kg (7820920688) on a 35 x 20-21 cm
+    wheel base, so the kind wheeled is 40 x 25 x 25 cm, 1.8 kg (was a padded cover's 56 x 46 x 24 cm, 4 kg, billed
+    12.36 kg); the padded box stays for Bag Boy's T-series (kind wheeled_padded, read first). Appended last."""
     row = load_table()["rows"][-1]
     assert row["category_id"] == "50002793"
     check_row(row)
@@ -813,14 +815,78 @@ def test_the_golf_travel_covers_row_and_its_wheeled_kind():
     assert got == {"product_weight_g": (300, 550, 1000), "package_weight_g": (500, 850, 1400),
                    "package_length_mm": (250, 380, 500), "package_width_mm": (200, 280, 400),
                    "package_height_mm": (50, 80, 150)}
-    assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("agent", "2026-11-28", 26)
-    wheeled = row["kinds"][0]
-    assert wheeled["kind"] == "wheeled" and wheeled["fields"]["package_length_mm"]["central"] == 560
+    assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("agent", "2026-11-28", 27)
+    assert [k["kind"] for k in row["kinds"]] == ["wheeled_padded", "wheeled"]
+    padded, wheeled = row["kinds"]
+    assert {f: v["central"] for f, v in padded["fields"].items()} == {
+        "product_weight_g": 3300, "package_weight_g": 4000, "package_length_mm": 560, "package_width_mm": 460,
+        "package_height_mm": 240}
+    assert {f: (v["low"], v["central"], v["high"]) for f, v in wheeled["fields"].items()} == {
+        "product_weight_g": (1000, 1400, 2500), "package_weight_g": (1300, 1800, 3000),
+        "package_length_mm": (350, 400, 560), "package_width_mm": (210, 250, 460),
+        "package_height_mm": (150, 250, 300)}
     for title in ("케이로 PGM 골프백 항공커버 바퀴형 이동 고급 폴딩식", "피스탑 골프투어 이동바퀴 골프가방 항공커버 블랙",
-                  "트래블 골프 백 항공 커버 이동식 골프 캐디 백 커버", "골프 항공커버 여행 가방 클럽 트래블백 - 롤링 골프백"):
+                  "트래블 골프 백 항공 커버 이동식 골프 캐디 백 커버", "골프 항공커버 여행 가방 클럽 트래블백 - 롤링 골프백",
+                  "커터앤벅 보호쿠션 바퀴달린항공백 / 항공커버 / 여행필수 CBU3AAC377"):
         assert (default_kind(row, title, None) or {}).get("kind") == "wheeled", title
     for title in ("테크스킨 경량 트레블 골프백 항공커버", "핑 골프백 항공커버 골프가방 커버 파우치 일체형 일반형 바퀴형 스탠드백 호환"):
         assert default_kind(row, title, None) is None, title
+
+
+@pytest.mark.parametrize("title, kind", [
+    ("신형 백보이 골프 T500 항공백 트래블커버 항공커버", "wheeled_padded"),   # 6255992132: sent on the soft box, $329
+    ("백 보이 T750 항공 트래블 커버", "wheeled_padded"),                      # 7640257416 (the probe)
+    ("Bag Boy T-10 Hard Top Travel Cover", "wheeled_padded"),
+    ("[1+1] 힐크릭 골프 항공커버 트래블커버 레터링디자인", None),             # 11146858238: '바퀴백&일반캐디백&스탠드백'
+    ("볼빅 항공커버 국가대표 코리아 에디션 골프 트래블커버 항공백", None),     # 11178849743: 형태 ticks 바퀴형커버 too
+    ("로사센 잘보이는 골프백 항공 커버 T50", None),                           # 보이는: no Bag Boy
+    ("골프 캐디백 보이 항공커버 T10", None),                                  # made up: 캐디백 + 보이, no Bag Boy
+    ("백보이 항공커버 ST100 수납백", None),                                   # made up: ST100 is no T model code
+    ("백보이 항공커버 T500B", None),                                          # made up: no T code glued to a letter
+    ("BagBoy t-750 travel cover", "wheeled_padded"),                         # made up: the brand glued, a lower t
+])
+def test_a_bag_boy_t_cover_is_padded_and_on_wheels(title, kind):
+    """2026-11-28, the travel covers' pilot of 30: Bag Boy T500 6255992132 rolls on wheels its title never names (the
+    description: '부드럽게 굴러가는 롤링휠'; its spec row 형태 says 소프트커버), so the model is the word. The
+    description and 형태 are not read: Hillcreek 11146858238's images say '바퀴백&일반캐디백&스탠드백' and
+    '*항공커버에 바퀴와 손잡이가 달려 있지 않습니다' (it fits a wheeled bag, it has no wheels), and 형태 is a search filter
+    soft covers tick 바퀴형커버 in (Volvik 11178849743 '소프트커버, 방수커버, 바퀴형커버')."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == "50002793")
+    assert (default_kind(row, title, None) or {}).get("kind") == kind
+
+
+def test_a_wheeled_cover_collected_on_version_26_takes_the_light_box():
+    """2026-11-28, the pilot of 30: PISTOP 6476278408 (collected on version 26: 56 x 46 x 24 cm, 4 kg, billed 12.36 kg,
+    $319 at W24,000) is prepared again on the kind wheeled's 40 x 25 x 25 cm, 1.8 kg (5.0 kg, $189); a soft cover's
+    default of version 26 stays as collected (the soft numbers did not move)."""
+    table = load_table()
+    row = next(r for r in table["rows"] if r["category_id"] == "50002793")
+    old = {"package_length_mm": {"low": 500, "central": 560, "high": 700, "source": "category_default",
+                                 "confidence": 1, "kind": "wheeled", "table_version": 26}}
+    specs = {"name": "피스탑 골프투어 이동바퀴 골프가방 항공커버 블랙", "category": {"id": "50002793"},
+             "options": {"variants": [{"id": "1", "name": "블랙"}, {"id": "2", "name": "레드"}]}}
+    got = current_defaults(old, specs, "1", table)["package_length_mm"]
+    assert (got["central"], got["kind"], got["table_version"]) == (400, "wheeled", 27)
+    soft = {"package_length_mm": {**row["fields"]["package_length_mm"], "source": "category_default", "confidence": 1,
+                                  "table_version": 26}}
+    specs = {**specs, "name": "테크스킨 경량 트레블 골프백 항공커버 네온오렌지"}
+    assert current_defaults(soft, specs, "1", table) == soft
+
+
+def test_a_bag_boy_cover_collected_on_the_soft_box_takes_the_padded_one():
+    """2026-11-28, the pilot of 30: Bag Boy T500 6255992132 was collected on version 26 with the soft default (38 x 28 x
+    8 cm, 850 g: W159,200 $329), its title naming no wheels; prepared again it takes the kind wheeled_padded's 56 x 46 x
+    24 cm, 4 kg, table version 27."""
+    table = load_table()
+    row = next(r for r in table["rows"] if r["category_id"] == "50002793")
+    old = {name: {**row["fields"][name], "source": "category_default", "confidence": 1, "table_version": 26}
+           for name in ("package_length_mm", "package_weight_g")}
+    specs = {"name": "신형 백보이 골프 T500 항공백 트래블커버 항공커버", "category": {"id": "50002793"},
+             "options": {"variants": [{"id": "1", "name": None}]}}
+    got = current_defaults(old, specs, "1", table)
+    assert [(got[f]["central"], got[f]["kind"], got[f]["table_version"])
+            for f in ("package_length_mm", "package_weight_g")] == [(560, "wheeled_padded", 27),
+                                                                    (4000, "wheeled_padded", 27)]
 
 
 def test_the_stand_bags_own_box_block():

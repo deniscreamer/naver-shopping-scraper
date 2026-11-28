@@ -166,6 +166,17 @@ the row's, 10608961987's skirt-only variant light (its "레인슈트+비치마" 
 variants the row's (its "1.우비 상하의세트" stay suit). A real suit, a suit + skirt and a two-piece of a poncho and a
 skirt (12182231084 "판초우의 비치마 투피스 세트", 10436091287) stay suit. Table version 20, the row's
 `defaults_version` 19 (no number moved).
+50002793 항공커버 (golf travel covers, the agent's, 2026-11-28): a soft cover folded in a 38 x 28 x 8 cm mailer, 850 g
+(the pilot of 5), and two kinds read in this order. `wheeled_padded`, Bag Boy's T-series (백보이 / 백 보이 / Bag Boy
+as a word, not "캐디백 보이" nor "잘보이는", and after it a T model code, no letter or digit on either side: T500
+6255992132 rolls on wheels its title never names), a padded cover's 56 x 46 x 24 cm, 4 kg
+(Ram FX, MacGregor). `wheeled` (바퀴 / 휠 / wheel / 롤러 / 롤링 / 이동식, not beside 호환), restamped on the pilot of 30
+from the Korean wheeled covers' own weights, PISTOP 6476278408 1,280 g and Cutter & Buck 7820920688 1.5 kg, both on a
+35 x 20-21 cm wheel base: 40 x 25 x 25 cm, 1.8 kg (5.0 kg by volume, was 12.36: W24,000 $319 -> $189, W49,900 $349 ->
+$229; Bag Boy T500 W159,200 $329 on the soft box -> $499). Neither the description nor the spec row 형태 is read for a
+kind: soft covers name the bag's wheels (11146858238 "바퀴백&일반캐디백&스탠드백", "항공커버에 바퀴와 손잡이가 달려
+있지 않습니다") and tick 바퀴형커버 among several 형태 values (11178849743), and the T500's 형태 is 소프트커버. Table
+version 27, the row's `defaults_version` 27 (the soft numbers did not move: a soft default stays as collected).
 Product sizes (not the package: kind product or unknown) are kept apart, optional.
 
 **`own_box`** (2026-11-27, the stand bags' pilot of 30; `description_measures.own_box`, checked by `check_row`, never
@@ -379,7 +390,16 @@ The guess (`description_measures.py`, offline, in the transform) has two layers:
   2026-11-17: in a category of `description_measures.LONG_UNITS` (50002783, whose row has a band) also kilograms,
   pounds and 파운드 ("- Package Weight : 1.45 Kilograms", "Item Weight: 3.2 Pounds"; not "0.454 Kilograms"); and a
   typed label line with its value alone on the next line is one row ("포장 박스 크기" / "38 x 4.5 x 4 inches"), except
-  Item Weight / 품목 무게 (often one club's weight on a set's page). Live check
+  Item Weight / 품목 무게 (often one club's weight on a set's page). Since 2026-11-28 (Golf Travel Covers, the
+  pilot of 30: 9 of 30 covers kept the default weight the page states) the split label may be spaced too ("무 게
+  약1kg", 13156779017), and in a category of `description_measures.OWN_ITEM` (50002793, its band the row's plausible
+  product weight, 300-6000 g; the transform passes it as `read_rows(own_item_g=...)`) the item's own weight is read
+  in grams too: "무게:약624g", "중량 / 640g", "무 / 게 / 775g", a later cell "... / 중량:403g", a label row over its
+  value alone ("항공커버 중량" / "910g (±0.3g)"), a value alone up to 3 rows under a spec header ("Details" ...
+  "0.6kg"), a weight right after a size triple ("가로50×세로129×폭25cm/870g"), "초경량(520g)"; never a fabric weight
+  (g/㎡), a difference or comparison, nor a label inside a word (무게감, 가벼운중량). Elsewhere a labelled gram is
+  often a part's or one of a set's (a junior set's club, a glove, a chipper's flexes): 85 other products of the
+  shop would read one, so no other category reads it. The folded size (접었을 때) is a fact, no field's. Live check
   2026-11-07 on other categories: a camping chair (625 x 530 x 380 mm), a kettle (0.6 kg, 170 x 170 x 100 mm); a
   kettle and desks whose images give sizes only as photo callouts: nothing;
 * a **parts profile**, only where the category is sold as a set of like items in a container. Profiles are data
@@ -700,6 +720,12 @@ What is cut (counts per rule in `dropped`): rows repeated in the product (slice 
 the shop's terms (delivery, returns, orders, A/S), store info (branches, hours, channels, events), legal notices,
 promotions and dealer claims, everything after a cross-sell heading in an image, an image that is mostly the
 shop's own notice, and the page text's sentence rules (description_clean.clean: greetings, store claims, ...).
+Kept since the travel covers' pilot of 30 (2026-11-28): a row that is only a weight or length ("910g (±0.3g)",
+10613233219: "g" is no word, it was a fragment; no "m", which is the rangefinders' distances and model codes); a size
+or weight label with only measures down to 0.45 confidence ("사이즈 / 123cm / × / 48cm / × / 19cm" at 0.53,
+10892203225); and in a notice image, its head up to the last spec row when 2+ spec rows (브랜드, 모델명, 소재,
+사이즈, 무게, 원산지, ... ) come before the shop's first row (5896001477 SPEC.jpg above 주문과배송; 10655682668's
+14 images stitched into one read image). On the shop's 4830 sidecars: 81 products, 265 rows more kept, none lost.
 
 **Kept on purpose, for the agent who writes the description to leave out** (the owner, 2026-11-07: this step
 gathers context; a little extra text is fine): screenshots of buyers' reviews that some sellers put in the

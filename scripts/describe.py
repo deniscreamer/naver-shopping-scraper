@@ -112,7 +112,10 @@ PROFILES: dict[str, dict[str, Any]] = {
                   "agency_origin": True},
     "travel_cover": {"categories": ("50002793",),        # golf travel covers (2026-11-28): the padding, the wheels,
                      "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),   # what it fits
-                     "imported": True},
+                     "imported": True,
+                     # a paid add-on's spec card (a carrier strap's "제조국 / 대한민국") is no origin of the cover
+                     # (the pilot of 30, 2026-11-28, 6807596609; describe._another_item)
+                     "addon_cards": True},
     "skirt": {"categories": ("50002802",),               # women's golf skirts and culottes (2026-11-22, as the tops)
               "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),
               "no_measures": True,
@@ -205,6 +208,15 @@ _AGENCY_RE = re.compile(r"구매\s*대행")
 _IMPORT_RE = re.compile(r"(?:병행\s*수입|(?:공식|정식)\s*수입|수입\s*사(?=를|가|에서|의|로|\s))"
                         r"(?![^\n.]{0,15}(?:아닌|아님|아닙|않))")
 _PRODUCED_RE = re.compile(r"에서\s*생산")                                   # "베트남, 타이완, 중국에서생산됩니다"
+# a 원산지 row "기타국가" / "기타" (another country) names none: the texts decide. 2026-11-28, the travel-cover pilot
+# of 30, 10194285148 (row 기타국가, the images' "제조국 / 중국": the description said "Imported.")
+_NO_COUNTRY_ROW_RE = re.compile(r"\s*기타\s*(?:국가|국)?\s*")
+# a description image's spec card of another item: "제품명 / 캐리어스트랩" (a carrier strap) on a cover's page, its
+# "제조국 / 대한민국" not the cover's. Read only in a profile with `addon_cards` (travel covers: a golf set's own club
+# cards are OCR-misspelt, "테일러멘인드Qi1O", and would read as another item), when the listing has paid add-ons left
+# out (the prepared note paid_addons_left_out), and only a name that shares no word with the Korean title. 2026-11-28, the travel-cover
+# pilot of 30, 6807596609 (원산지 중국산, the cover's own card "제조국 / 중국 OEM"; "sources disagree: China, Korea")
+_ITEM_NAME_RE = re.compile(r"(?:제품명|상품명)\s*[/:|]\s*([^/|\n]+)")
 ORIGIN_LABEL = "원산지"
 ORIGIN_WINDOW = 40
 
@@ -245,6 +257,9 @@ def origin(row: str | None, texts: list[str], agency: bool = False) -> tuple[str
     agency_row = bool(row and _AGENCY_RE.search(row))                    # "미국구매대행": where it was bought
     if agency_row:
         row, agency = None, True
+    other_row = bool(row and _NO_COUNTRY_ROW_RE.fullmatch(row))          # "기타국가" (10194285148)
+    if other_row:
+        row = None
     if row:
         found["row"] = _countries(row)
         unsure = bool(_UNSURE_RE.search(row)) or not found["row"]         # a country this table does not know
@@ -267,11 +282,50 @@ def origin(row: str | None, texts: list[str], agency: bool = False) -> tuple[str
         return None, "origin not stated (sources disagree: row: Korea; text: an import)"
     named = set().union(*found.values()) if found else set()
     if not named:
-        return None, ("origin not stated (hedged)" if unsure else None)
+        return None, ("origin not stated (hedged)" if unsure or other_row else None)
     if len(named) == 1 and not unsure:
         return next(iter(named)), None
     said = "; ".join(f"{k}: {', '.join(sorted(v)) or '-'}" for k, v in sorted(found.items()))
     return None, f"origin not stated ({'hedged' if len(named) == 1 else 'sources disagree'}: {said})"
+
+
+# 2026-11-28, the review of the first round: the OCR writes a card's 제품명 unspaced, "루체골프오프형항공커버" on the
+# cover's own page (4729754555, title "루체골프 경량 항공커버 트래블 골프백카바"), a header row "상품명 / 사이즈/무게 /
+# 색상" (12736316938), and a slipper gift's "남녀공용 원케이 기내용 호텔용 여행용 슬리퍼" shares only "여행용" with
+# 6807596609's title. So: the brand is taken off both (a same-brand glove, "세븐힐스손등토시", 5062407972, is still
+# another item), then a 2+ syllable word of one inside the other, unspaced, makes the card the title's; a descriptor
+# word (_CARD_GENERIC) proves nothing, a name of labels only (_CARD_LABELS) is no name
+_CARD_LABELS = {"사이즈", "무게", "색상", "소재", "제조국", "원산지", "제조사", "제조자", "구성", "용도", "중량", "규격",
+                "크기", "치수"}
+_CARD_GENERIC = {"골프", "여행", "여행용", "트래블", "캐리어", "블랙", "화이트", "그레이", "네이비", "남녀공용", "공용",
+                 "경량", "투명", "고급", "정품", "신상", "세트", "1ea"}
+_CARD_WORD_RE = re.compile(r"[가-힣A-Za-z0-9]{2,}")
+
+
+def _another_item(text: str, title_ko: str, brand_ko: str | None = None) -> bool:
+    """The block is the spec card of an item other than the title's: its 제품명 / 상품명, the brand taken off, shares
+    no word with the title ("캐리어스트랩" on "[로마지] 시스루 블랙 PVC 투명 여행용 골프 캐디백 항공커버", 6807596609)."""
+    brand = re.sub(r"\s+", "", brand_ko or "").lower()
+
+    def strip(s: str) -> str:
+        s = s.lower()
+        return s.replace(brand, " ") if len(brand) >= 2 else s
+
+    title = strip(title_ko or "")
+    title_flat = re.sub(r"\s+", "", title)
+    title_words = {w for w in _CARD_WORD_RE.findall(title) if w not in _CARD_GENERIC}
+    for m in _ITEM_NAME_RE.finditer(text or ""):
+        name = strip(m.group(1))
+        words = _CARD_WORD_RE.findall(name)
+        if not words or all(w in _CARD_LABELS for w in words):           # "상품명 / 사이즈/무게": a header row
+            continue
+        if all(w in _CARD_LABELS or w in _CARD_GENERIC for w in words):  # "상품명: 블랙", "트래블 캐리어": undecided
+            continue
+        flat = re.sub(r"\s+", "", name)
+        if not any(w in title_flat for w in words if w not in _CARD_GENERIC) \
+                and not any(w in flat for w in title_words):              # "루체골프오프형항공커버" holds "항공커버"
+            return True
+    return False
 
 
 def _lines_kept(text: str) -> str:
@@ -344,9 +398,12 @@ def packet(prepared: dict[str, Any], translated: dict[str, Any], blocks: list[di
     title, brand = sp.title_vendor(product, en, vendors, tenant)
     notes = {n["code"] for n in prepared.get("notes") or []}
     seller = product.get("description_ko") or ""
-    raw_images = "\n\n".join((b.get("text") or "") for b in blocks)
-    row = next((s["value_ko"] for s in product.get("specs") or [] if s["label_ko"] == ORIGIN_LABEL), None)
     prof = profile_of((prepared.get("source") or {}).get("category_id"))[1]
+    addons_out = "paid_addons_left_out" in notes and bool(prof.get("addon_cards"))     # 6807596609
+    raw_images = "\n\n".join((b.get("text") or "") for b in blocks
+                             if not (addons_out and _another_item(b.get("text") or "", product.get("title_ko") or "",
+                                                                   product.get("brand_ko"))))
+    row = next((s["value_ko"] for s in product.get("specs") or [] if s["label_ko"] == ORIGIN_LABEL), None)
     agency = "purchase_agency" in notes and bool(prof.get("agency_origin"))
     country, origin_note = origin(row, [seller, raw_images], agency)
 
@@ -458,6 +515,47 @@ _ADJECTIVES = {"Japan": "Japanese", "China": "Chinese", "Korea": "Korean", "Viet
                "Indonesia": "Indonesian", "Mexico": "Mexican", "Malaysia": "Malaysian"}
 _NAMED_RE = {c: re.compile(rf"\b(?:{re.escape(c)}|{_ADJECTIVES.get(c, c)})\b(?![- ](?:market|spec))")
              for c in sorted(set(COUNTRIES.values()))}
+# A country word inside a name of the product's own title is a name, not an origin: "Captain America" (2026-11-28,
+# the travel-cover pilot of 30, 10655682668: "VOLVIK Marvel Captain America Travel Cover", both intro sentences cut
+# as "origin: USA", the page fell back to the title), "VOLVIK Korea National Team Edition" (11178849743). Only the
+# name shapes below: a country word with any capitalised neighbour also took the market and origin claims of the
+# shop's titles as names ("Irons Japan Import" 13834776972 Majesty Prestigio, "Iron Set Japan Model" 10477725861
+# Honma Beres Aizu, "Caddie Bag Japan Model" 12958742121 Callaway Warbird, "Chinese Brand" 8742181933; the review of
+# the first round, 2026-11-28). A character or team before it ("Captain America", "Team USA"), "National (Team)"
+# after it ("Korea National Team"), or a model code with a number after it ("T Frame USA 70", 13526342645); never
+# after "in" / "of" / "from", never beside a market or product word (Import, Model, Spec, Set, Bag, Irons, Brand)
+_NAME_BEFORE_RE = re.compile(r"\b(?:Captain|Team)\s+$")
+_NAME_AFTER_RE = re.compile(r"^\s+National(?:\s+Team)?\b")
+_MODEL_RE = re.compile(r"\b([A-Z][A-Za-z]*)\s+$")                    # "Frame " before "USA 70"
+# a model number of 2+ digits, never a loft, a length or a flex ("Driver Japan 10.5 Degree", "Putter Japan 34 Inch",
+# "Wood Japan 5 Flex R": the review of the second round, 2026-11-28)
+_MODEL_NUMBER_RE = re.compile(r"^\s+\d{2,}\b(?![.,]\d)(?!\s*(?:inch|inches|in\b|degrees?|°|cm|mm|g\b|kg|flex))", re.I)
+_NOT_NAME = {"Made", "In", "From", "Of", "The", "Product", "Import", "Imports", "Imported", "Model", "Models", "Spec",
+             "Specs", "Version", "Edition", "Market", "Set", "Sets", "Bag", "Bags", "Iron", "Irons", "Golf", "Brand",
+             "Club", "Clubs", "Genuine", "Original", "Domestic", "Direct", "Driver", "Drivers", "Wood", "Woods",
+             "Putter", "Putters", "Wedge", "Wedges", "Hybrid", "Hybrids", "Utility", "Shaft", "Shafts", "Head", "Cover",
+             "Travel", "Shoes", "Gloves", "Ball", "Balls"}
+
+
+def title_names(title: str) -> list[str]:
+    """The phrases of the title that hold a country word as part of a name (problems' `names`)."""
+    title = title or ""
+    out: list[str] = []
+    for rx in _NAMED_RE.values():
+        for m in rx.finditer(title):
+            before, after = title[:m.start()], title[m.end():]
+            if re.search(r"\b(?:in|of|from)\s*$", before, re.I):          # "Made in Japan": a claim
+                continue
+            if b := _NAME_BEFORE_RE.search(before):                        # "Captain America", "Team USA"
+                out.append(title[b.start():m.end()])
+            elif a := _NAME_AFTER_RE.match(after):                         # "Korea National Team"
+                out.append(title[m.start():m.end() + a.end()])
+            elif (w := _MODEL_RE.search(before)) and w.group(1) not in _NOT_NAME \
+                    and (n := _MODEL_NUMBER_RE.match(after)):              # "Frame USA 70"
+                out.append(title[w.start():m.end() + n.end()])
+    return out
+
+
 _NUMBER_RE = re.compile(r"\d+(?:\.\d+)?")
 # a size or a measurement in a garment's description (profile no_measures, knit cardigans 2026-11-19: the size chart
 # is built apart, and a Korean size read as a US one misleads): "66 cm", "26 in", "size 55", "XL", "one size"
@@ -568,9 +666,10 @@ def packet_free_problems(text: str) -> list[str]:
     return out
 
 
-def problems(text: str, numbers: set[str], country: str | None, counts: set[str] | None = None) -> list[str]:
+def problems(text: str, numbers: set[str], country: str | None, counts: set[str] | None = None,
+             names: list[str] | None = None) -> list[str]:
     """Why this sentence or list item cannot be shown ([]: it can). `counts` (set_counts): a set's piece count,
-    given only inside a count phrase."""
+    given only inside a count phrase. `names` (title_names): the title's names that hold a country word."""
     out = packet_free_problems(text)
     counted = text
     for n in counts or ():
@@ -583,7 +682,10 @@ def problems(text: str, numbers: set[str], country: str | None, counts: set[str]
         if not country or said.lower() not in (country.lower(), *_ORIGIN_NAMES.get(country, ())):
             out.append(f"origin: {said}")
     if not any(x.startswith("origin: ") for x in out):
-        out += [f"origin: {c}" for c, rx in _NAMED_RE.items() if c != country and rx.search(text)]
+        named = text
+        for name in names or ():
+            named = named.replace(name, " ")                               # "Captain America" (10655682668)
+        out += [f"origin: {c}" for c, rx in _NAMED_RE.items() if c != country and rx.search(named)]
     return out
 
 
@@ -597,12 +699,13 @@ def settle(answer: Any, profile: dict[str, Any], pkt: dict[str, Any]) -> dict[st
     answer = answer if isinstance(answer, dict) else {}
     numbers, country = allowed_numbers(pkt["message"]), pkt["origin"]
     counts = set_counts(pkt["message"]) if profile.get("set_count") else set()
+    names = title_names(pkt["title"])
     dropped: list[dict[str, Any]] = []
 
     def bad(where: str, text: str) -> bool:
         if profile.get("imported") and not country and text.strip().rstrip(".").lower() == "imported":
             return False                            # the origin line of a garment whose country is not decided
-        why = problems(text, numbers, country, counts) or (["too long"] if len(text) > (
+        why = problems(text, numbers, country, counts, names) or (["too long"] if len(text) > (
             INTRO_MAX if where == "intro" else ITEM_MAX) else [])
         if not why and profile.get("no_measures") and (m := _MEASURE_RE.search(text)):
             why = [f"a size or a measurement: {m.group(0)}"]

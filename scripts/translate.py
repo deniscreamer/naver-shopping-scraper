@@ -93,6 +93,40 @@ PRODUCT_KINDS = ("title", "review")
 # Every batch is its own conversation (fix rounds included); at the end every pending id must have an answer.
 BATCH_ITEMS, BATCH_CHARS = 40, 2500
 REVIEW_ITEMS, REVIEW_CHARS = 8, 2500
+# A review's month, "1월에" / "3월에" (2026-11-28, the travel-cover pilot of 30: 8644736263 "1월에 사용하려고 미리
+# 구입했는데", 7868705192 "3월에 해외 라우딩갈려고"): the number check keeps the digit, so the model wrote "in month 1" /
+# "in month 3". The month's English name goes in before the model reads the review (1월 = January); "3개월" (three
+# months), "13월", "월요일" are no month. Reviews only: a title or a value keeps its digits as the seller wrote them.
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December")
+# A range or a list goes whole (2026-11-28, the pilot of 30's review: only the month 월 follows was named, "5~6월도"
+# (5996288917) -> "5~June도", "7~8월 한낮엔" (13258452732) -> "7~August"; the shop's other texts write "9-10월",
+# "3~6월,9~11월", "09-11월", "1~2월"): "5~6월" -> "May-June", "1,2월" -> "January, February". A range with a number that
+# is no month ("13~14월") stays whole as written, digits and all; so does "2022.3-5월" (a year before it) and a price's
+# "12,900월" (a typo of 원).
+_MONTH_RE = re.compile(r"(?<![\d.])(?<!\d,)(\d{1,2}(?:[ \t]*[~\-–,][ \t]*\d{1,2})*)[ \t]?월(?!요일|드)")
+_MONTH_SEP_RE = re.compile(r"[ \t]*([~\-–,])[ \t]*")
+
+
+def _month_names(m: re.Match[str]) -> str:
+    parts = _MONTH_SEP_RE.split(m.group(1))     # ["5", "~", "6"]
+    nums, seps = parts[0::2], parts[1::2]
+    if not all(1 <= int(n) <= 12 for n in nums) or re.search(r"(?<!\d)\d{1,2}[ \t]*[~\-–,][ \t]*$", m.string[:m.start()]):
+        return m.group(0)                       # "2022.3-5월"; not "그린피 100, 5월" (3 digits: a price, no month)
+    out = MONTHS[int(nums[0]) - 1]
+    for sep, n in zip(seps, nums[1:]):
+        out += (", " if sep == "," else "-") + MONTHS[int(n) - 1]
+    if m.string[m.end():m.end() + 1].isdigit():  # "11월12월": "November December", never glued
+        out += " "
+    return out
+
+
+def review_months(text: str) -> str:
+    """A review's "N월" (1..12) as the month's English name: "1월에" -> "January에", a range or list whole ("5~6월" ->
+    "May-June", "1,2월" -> "January, February"); a range with a number that is no month stays as written."""
+    return _MONTH_RE.sub(_month_names, text)
+
+
 TENANT_PROMPTS = os.path.join(PROMPTS, "tenants")
 CATEGORY_PROMPTS = os.path.join(PROMPTS, "categories")
 LIMITS = {"option_name": 32, "option_value": 64, "addon_name": 64, "fact_value": 64, "fact_label": 60,
@@ -626,6 +660,8 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
                                                "names it"})
             continue
         source = sanitize(kind, ko, tenant, category)
+        if kind == "review":
+            source = review_months(source)               # "1월에" -> "January에", never "month 1" (MONTHS)
         if not has_hangul(source):
             if hit is None:                                # a re-asked name keeps its English until an answer
                 # a Latin brand takes the brand dictionary's spelling, compared without case or spaces (2026-11-24,

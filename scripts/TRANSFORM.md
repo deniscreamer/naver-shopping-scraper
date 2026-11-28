@@ -234,13 +234,36 @@ published, SKUs and prices equal on 201 of 201 variants):
   -> "그레이", 12276073493, 2026-11-27; the letters run A, B, C ..., so "S: 90" sizes keep theirs) when every value of the axis has it and the values stay different (else kept,
   note `option_values_duplicate`); add-on groups and names without theirs ("1-1.남성 장갑"). Under an option name
   marking 상품 번호 ("칼라/스트랩 「상품 번호」", 13454840028, 2026-11-27) the seller's item number leaves every value
-  ("Navy/싱글 「3295」", "(3295)" -> "Navy/싱글") and the mark the name, when the values stay different. The SKU keeps
-  the raw tuple.
+  ("Navy/싱글 「3295」", "(3295)" -> "Navy/싱글") and the mark the name, when the values stay different. Since
+  2026-11-28 (the travel covers' pilot of 30, every category): a value wrapped whole in brackets loses them, an axis's
+  value or a one-value fact ("(블랙)" -> "블랙": Callaway 7868705192 went out "(Black)"; `transform._unwrapped`); a
+  doubled closing bracket left after a shared tag goes ("(ALL))아이언맨" -> "아이언맨", not ")Iron Man": VOLVIK
+  10655682668); words every value starts with go when each is a brand or product word of the title (Hangul or Latin
+  letters, 2 or more, written in the title) and each value left is one colour word ("글렌 항공커버 블랙" / "... 그린" ->
+  "블랙" / "그린": Glen 9440018039 / 9440018045, `transform._without_shared_head`; "카르쉐 치퍼 골드 35도", "사계절 남성
+  그레이 2XL" keep theirs), and the axis is then named 컬러 unless its name already says a colour ("글렌 남성용" went
+  out "Men's"). Never a size every value shares ("M 블랙"), a number or code ("21102 백세트 그린", 13022246464), a
+  word naming another component (백, 백세트, 골프백, 스탠드백, 캐디백: "골프백선택: 스탠드백 바퀴형 블랙", 13527955870),
+  nor in a full set's category (50002788, `transform._SHARED_HEAD_OFF`): both had gone out "컬러: 블랙" under the first
+  rule (the review of 2026-11-28). On the shop's 5,064 lines it changes 6 products' options (the two Glen covers, two
+  shoes' 품명 "버디 화이트" -> 컬러 "화이트", 5400467330 / 6115114601, and 기모 / 긴팔 heads, 5221843532 /
+  5857396168). The SKU keeps the raw tuple.
 - **Stand bags (50002791, the 100 review, 2026-11-27)**: an axis named by the product's noun (캐디백 / 골프백 /
   스탠드백 / 골프가방: Bushnell 13822857342 "Golf Bag: Black") is a placeholder name (`transform._PRODUCT_NOUN_AXES`;
   not in a full set, where 캐디백 is the set's bag); a colour axis of bare numbers or codes ("01" ... "06") is held
   `option_values_unnamed`; a title naming both genders or 공용 over a one-gender 성별 row is unisex and the row is
   shown 남녀공용 (`transform._UNISEX_TITLE_OVER_ROW`, [PLACEMENT.md](PLACEMENT.md) "The order of evidence").
+- **Golf Travel Covers (50002793, the pilot of 30's review, 2026-11-28)**: a refurbished second, a B-grade, defect,
+  display, scratched or returned piece sold as a variant beside new ones ("썬셋 오렌지 (리퍼브제품)": MacKulty
+  13156779017 sold two at $249) is left out, the new ones sold (the listing title rule `refurbished`, listing_title_rules.json,
+  in `CategoryRules.variant_drop`; note `off_section_variants_left_out`; every variant one: held `off_section_variant`);
+  a title naming one is left out at the listing. The shoes' wider `shoe_sizes.SECONDS_RE` is not reused: its 중고 and
+  리퍼 read "중고등용" and "페리퍼플" in other categories' values.
+  The cover's own weight in grams is read from its images (`description_measures.OWN_ITEM`, passed by
+  `transform._image_measures` as `read_rows(own_item_g=...)`; "무게:약624g", 8311105370; 9 of the 35 covers read one, 7 kept,
+  2026-11-28); a stated weight above the row's default package (850 g: "910g (±0.3g)", 10613233219; 870 g,
+  10337628864) is refused by `product_over_package` (`compared`, `rejected: above_package`) and the default 550 / 850 g
+  stay ([PACKAGE.md](PACKAGE.md)).
 - **Rows that are not versions**: a row asking for a delivery message (배송메세지) is dropped, and so is a row or an
   add-on choice that only asks the buyer to contact the seller (문의, 연락주세요, 톡톡 with no club, shaft or count:
   2026-11-15); a phone number or a "(문의...)" note leaves an option name, and a seller's note leaves the values
@@ -350,7 +373,9 @@ published, SKUs and prices equal on 201 of 201 variants):
   `specs_name_one_variant`, printing the row as written and its own span ("모델명 26캘러웨이 풀세트 XR26 FULL SET 12PC: XR26").
 - `title_names_one_variant` (`spec_variants.title_one_variant`): the words are reported as the title writes them, in
   title order, and words that touch are one span ("XR26", "9도SR"). A gender word counts only when every value without
-  it names the other gender. 백포함 / 백세트포함 / 캐디백포함 are the same thing. A part-list value counts as its club count, so
+  it names the other gender. 백포함 / 백세트포함 / 캐디백포함 are the same thing. A value that is one Hangul word of four
+  syllables or more matches the title with spaces between them ("캡틴 아메리카" is "캡틴아메리카": VOLVIK 10655682668,
+  2026-11-28; `spec_variants._joined_hangul`); a word inside a longer value never joins two title words. A part-list value counts as its club count, so
   "(클럽10개)" names "드라이버 유틸 7아이언 퍼터".
   An import title's end that is one variant's option values in Latin, the page's first option the import tool appends
   ("... 골프 클럽 58 Degree Silver RH", 13468791008), is one span of the note too (`spec_variants.title_variant_tail`;

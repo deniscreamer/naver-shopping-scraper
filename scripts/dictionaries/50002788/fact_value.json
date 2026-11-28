@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "fact_value",
- "backed_up": "2026-11-27T16:49:15Z",
+ "backed_up": "2026-11-28T12:55:33Z",
  "entries": {
   "#6~SW 7개세트 L": "#6-SW 7-Piece Set L",
   "(11개 세트 + 캐디백)": "(11-Piece Set + Caddie Bag)",
@@ -25,6 +25,7 @@
   "11.5도 L / 7아이언(6-S) L": "11.5° L / 7 Irons (6-S) L",
   "11.5도 L＋7아이언세트 L": "11.5° L + 7-Piece Iron Set L",
   "11.5도L+7아이언L": "Driver 11.5° L + 7-Piece Iron Set L",
+  "11개 세트 + 캐디백": "11 pcs Set + Caddie Bag",
   "11개 클럽+스탠드백": "11 pcs Clubs + Stand Bag",
   "11개구성": "11-Piece Set",
   "11개세트 + 캐디백": "11-Piece Set + Caddie Bag",
@@ -67,6 +68,7 @@
   "PGM리오2세대": "PGM Rio 2nd Generation",
   "R 세트/카본": "R Set / Graphite",
   "RV-9 11개 스틸 클럽만": "RV-9 11 Pieces Steel Clubs Only",
+  "RV9 스틸 풀세트": "RV9 Steel Complete Set",
   "S - 스틸(아이언)": "S - Steel (Irons)",
   "S 세트 (D1 500 S+950 S)": "S Set (D1 500 S + 950 S)",
   "XR 26 남성 풀세트": "XR 26 Men's Complete Set",
@@ -174,6 +176,7 @@
   "여성 풀세트 카본 L 3스타 10개세트": "Women's Complete Set Graphite L 3-Star 10-Piece Set",
   "여성 풀세트(10개세트)": "Women's Complete Set (10 Pieces)",
   "여성 풀세트12개": "Women's Complete Set, 12 pcs",
+  "여성-10PCS": "Women's - 10 PCS",
   "여성골프채풀세트": "Women's Complete Golf Set",
   "여성용": "Women's",
   "여성풀세트(카본FLEX-L)": "Women's Complete Set (Graphite, Flex L)",
