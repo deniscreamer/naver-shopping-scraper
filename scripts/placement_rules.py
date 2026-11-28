@@ -132,6 +132,10 @@ LIGHT_STAND_BAGS = Leaf("lightweight-stand-bags", "Lightweight Stand Bags")   # 
                                                                    # fairwardgolf-lightweight-stand-bags (tag
                                                                    # fairwardgolf:leaf:lightweight-stand-bags), parent
                                                                    # bags (fairwardgolf-bags, Golf Bags); existed, empty
+TRAVEL_COVERS = Leaf("travel-covers", "Golf Travel Covers")   # 2026-11-28, the owner: collection
+                                                                   # fairwardgolf-travel-covers (tag
+                                                                   # fairwardgolf:leaf:travel-covers), parent bags
+                                                                   # (fairwardgolf-bags, Golf Bags); existed, empty
 WOMENS_BOA_SHOES = Leaf("womens-boa-spikeless-shoes", "Women’s BOA Spikeless Golf Shoes")   # 2026-11-25, the
                                                                    # owner: fairwardgolf-womens-boa-spikeless-shoes,
                                                                    # existed, empty
@@ -173,7 +177,9 @@ PROFILES = {
                                           leaves={"mens": MENS_BOA_SHOES, "womens": WOMENS_BOA_SHOES},
                                           stated_only=("mens", "womens")),
             "50002791": CategoryPlacement(parent="bags", leaves={None: LIGHT_STAND_BAGS}),   # 캐디백 (2026-11-26, the
-                                          # owner): one section, no split; the only Bags section with its own Naver leaf
+                                          # owner): one section, no split
+            "50002793": CategoryPlacement(parent="bags", leaves={None: TRAVEL_COVERS}),   # 항공커버 (2026-11-28, the
+                                          # owner): one section, no split
         }),
 }
 

@@ -110,6 +110,9 @@ PROFILES: dict[str, dict[str, Any]] = {
                   # a purchase agency's 원산지 row is where it was bought: stated only with a made-in line (the
                   # stand-bag 100 review, 2026-11-27, 9423158191; describe.origin's `agency`)
                   "agency_origin": True},
+    "travel_cover": {"categories": ("50002793",),        # golf travel covers (2026-11-28): the padding, the wheels,
+                     "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),   # what it fits
+                     "imported": True},
     "skirt": {"categories": ("50002802",),               # women's golf skirts and culottes (2026-11-22, as the tops)
               "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),
               "no_measures": True,

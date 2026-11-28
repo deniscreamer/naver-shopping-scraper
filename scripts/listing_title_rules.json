@@ -5105,6 +5105,118 @@
      }
     ]
    }
+  ],
+  "50002793": [
+   {
+    "code": "not_travel_cover",
+    "why": "The owner 2026-11-28: a title must say 항공|여행|travel and 커버|백|cover|bag. 2026-11-28 (Golf Travel Covers, travel-covers under bags; the probe 50002793-default-20261128T090319Z of 4 queries, 190 distinct cards classified on their photos and titles, research/travel-covers/cards.json, decision.md): the owner's words kept 171 of the 175 travel covers; widened with 트래블 / 트레블 and 카바 / 가방 / 케이스 / case (Malbon '트래블 캐디백 커버', '트래블 하드 케이스', '바퀴 달린 항공사용 골프 여행 가방'): 174 of 175 kept, the hood and rain covers for a bag's top (9) left out.",
+    "requires": [
+     [
+      "항공",
+      "여행",
+      "travel",
+      "트래블",
+      "트레블"
+     ],
+     [
+      "커버",
+      "백",
+      "cover",
+      "bag",
+      "카바",
+      "가방",
+      "케이스",
+      "case"
+     ]
+    ],
+    "tokens": []
+   },
+   {
+    "code": "hard_case",
+    "why": "The owner 2026-11-28 ('1 да'): no hard-shell case: its box (about 132 x 38 x 38 cm) bills ~38 kg, a case at $880-1200. 2026-11-28 (Golf Travel Covers, travel-covers under bags; the probe 50002793-default-20261128T090319Z of 4 queries, 190 distinct cards classified on their photos and titles, research/travel-covers/cards.json, decision.md): 9 of 9 hard cases; also 3 padded soft covers whose sellers wrote 하드케이스 (9232891290, 11820272880, 12109662582).",
+    "tokens": [
+     {
+      "text": "하드케이스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "하드쉘",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "하드커버",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "하드탑",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "hardcase",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "hardshell",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "abs",
+      "boundary": "latin-word",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "club_protector",
+    "why": "2026-11-28 (Golf Travel Covers, travel-covers under bags; the probe 50002793-default-20261128T090319Z of 4 queries, 190 distinct cards classified on their photos and titles, research/travel-covers/cards.json, decision.md): a support rod, a pad or a protector put inside a cover ('골프채 골프 캐리어 보호 장비 ... 보호대', '심스펙 골프클럽 보호패드 골프 항공커버', '골프채 보호커버 ... 완충패드'): not a cover. Not '보호패드포함' (a case with its pads).",
+    "tokens": [
+     {
+      "text": "보호대",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "완충패드",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "보호장비",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "보호패드",
+      "notFollowedBy": [
+       "포함"
+      ],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "packing_pouch",
+    "why": "2026-11-28 (Golf Travel Covers, travel-covers under bags; the probe 50002793-default-20261128T090319Z of 4 queries, 190 distinct cards classified on their photos and titles, research/travel-covers/cards.json, decision.md): travel packing pouches for a suitcase ('여행준비SET 캐리어파우치6종+캐리어밴딩끈 ... 짐싸기'): not golf.",
+    "tokens": [
+     {
+      "text": "캐리어파우치",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "짐싸기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   }
   ]
  },
  "together": {

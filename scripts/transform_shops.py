@@ -272,6 +272,16 @@ RULES = {
                 variant_drop=("wheeled", "boston_bundle", "half_bag", "other_item", "hood_cover"),
                 reviewed=True),       # the owner's word 2026-11-27, after the pilots of 5 and 30 and their review: 33
                                       # activated, 2 held (a tour bag, a catalog of 15 bags)
+            # 2026-11-28, the owner: Golf Travel Covers (travel-covers under bags, one section, no split; the title must
+            # say 항공|여행|travel and 커버|백|cover|bag; hard-shell cases left out, wheeled covers kept: "1 и 2 да").
+            # As the stand bags: paid variants sold (a size or a wheeled model costs more), paid add-ons not (a name
+            # tag), the images read (the cover's weight and folded size: ONBOARDING.md E1); a hard case, a protector or
+            # packing pouches sold as a variant of a cover left out
+            "50002793": CategoryRules(
+                paid_variants=True, paid_addons=False, description_images=True, gift_axis_out=True,
+                no_choice_out=True, own_brand_wordmark=True,
+                variant_drop=("hard_case", "club_protector", "packing_pouch"),
+                reviewed=False),      # a new category: DRAFT until the pilots' review and the owner's activation
         }),
 }
 

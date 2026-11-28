@@ -638,3 +638,24 @@ def test_a_makers_own_store_needs_no_golf_word():
     screen = Screen("50002801", namespace="fairwardgolf")
     assert screen.check(row) is None
     assert screen.check({**row, "store": {"channel_no": "2", "slug": "other"}}) == "title:not_golf"
+
+
+@pytest.mark.parametrize("title, code", [
+    # 50002793, Golf Travel Covers (2026-11-28): the probe's cards (cards.json), the owner's words widened
+    ("테크스킨 경량 트레블 골프백 항공커버", None),
+    ("말본골프 트래블 캐디백 커버 GREEN M6143PAC03GRN", None),                       # 트래블, no 항공 / 여행
+    ("바퀴 달린 항공사용 골프 여행 가방 - 남녀용 1680D 카트 큰 포켓 여행용 에어 태그", None),   # 가방
+    ("케이로 PGM 골프백 항공커버 바퀴형 이동 고급 폴딩식", None),                     # wheeled: kept (the owner)
+    ("리젠시 골프백 ABS 항공커버 보호패드포함 하드케이스 캐디백 휠 바퀴 항공카바", "title:hard_case"),
+    ("내일은버디 골프항공백 하드쉘 골프백 골프채 하드케이스 항공커버", "title:hard_case"),
+    ("GOLF 트래블 하드 케이스 네이비", "title:hard_case"),
+    ("테크스킨 퓨어커버 골프백 투명 후드커버", "title:not_travel_cover"),            # a hood for the bag's top
+    ("리젠시 골프백 후드커버 똑딱이 버튼형 캐디백 방수 헤드커버 나일론 TPU", "title:not_travel_cover"),
+    ("심스펙 골프클럽 보호패드 골프 항공커버 항공백", "title:club_protector"),
+    ("골프채 골프 캐리어 보호 장비 골프 트래블 백 보호대 운반", "title:club_protector"),
+    ("여행준비SET 캐리어파우치6종+캐리어밴딩끈 휴가 캠핑 짐싸기 가방정리", "title:packing_pouch"),
+    ("absolute 골프 항공커버", None),                                                # abs inside a word
+])
+def test_golf_travel_covers_need_a_travel_and_a_cover_word_and_leave_out_hard_cases(title, code):
+    assert Screen("50002793", namespace="fairwardgolf").check(
+        {"name": title, "category_id": "50002793", "product_id": "1", "store": {"channel_no": "2"}}) == code
