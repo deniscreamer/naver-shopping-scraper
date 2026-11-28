@@ -28,7 +28,7 @@ naver-harvester published, and its 60 published products):
   * text fields (a name on a tag) -> personalization; add-ons on sale and in stock: free ones, paid ones too
     with the category's paid_addons (price in KRW and USD); a (필수) group is required.
   * held (not published, kept with codes): collect_incomplete, price_unknown, no_variants,
-    options_unaligned, axes_over_3, specs_folded, no_images, images_over_50, single_only, not_wedge_set, heads_only,
+    options_unaligned, options_lost, axes_over_3, specs_folded, no_images, images_over_50, single_only, not_wedge_set, heads_only,
     variants_by_owner (2026-11-25);
     run_transform adds agency_no_brand (all of them: scripts/TRANSFORM.md "Held codes"). More combinations than the shop's
     cap: the first ones are offered, every option value kept (note variants_capped).
@@ -2619,6 +2619,15 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         notes.append({"code": "heads_only", "detail": heads})
     elif heads:                                     # no shaft offered: the heads alone would be sold as the set
         held.append({"code": "heads_only", "detail": heads})
+    lost = [g.get("name") for g in details.get("option_groups") or [] if g.get("name")]
+    page_options = specs.get("options") or {}
+    if lost and details.get("has_options") and not any(page_options.get(k) for k in ("option_groups", "variants",
+                                                                                     "simple_options")):
+        # the details name option groups the page answer has none of (2026-11-28, the travel covers' pilot of 5: PGA
+        # TOUR 602882338's 색상 group of four colours, its page answer empty): the product would go out as one
+        # "Standard" variant; held, to collect again
+        held.append({"code": "options_lost", "detail": f"the details' option groups {', '.join(lost)[:120]}; the page "
+                                                         "answer has none"})
     if not specs.get("is_complete", True):
         held.append({"code": "specs_folded", "detail": f"상품정보 left folded: {len(specs.get('specs') or [])} rows"})
     delivery = specs.get("delivery") or details.get("delivery") or {}

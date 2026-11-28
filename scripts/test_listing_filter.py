@@ -654,6 +654,7 @@ def test_a_makers_own_store_needs_no_golf_word():
     ("심스펙 골프클럽 보호패드 골프 항공커버 항공백", "title:club_protector"),
     ("골프채 골프 캐리어 보호 장비 골프 트래블 백 보호대 운반", "title:club_protector"),
     ("여행준비SET 캐리어파우치6종+캐리어밴딩끈 휴가 캠핑 짐싸기 가방정리", "title:packing_pouch"),
+    ("세븐힐스 에어커버 항공커버 골프채보호 골프여행 헤드보호", "title:club_protector"),    # an inflatable (pilot of 5)
     ("absolute 골프 항공커버", None),                                                # abs inside a word
 ])
 def test_golf_travel_covers_need_a_travel_and_a_cover_word_and_leave_out_hard_cases(title, code):

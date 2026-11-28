@@ -212,7 +212,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 25 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 26 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -320,12 +320,12 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     defaults_version 21. 2026-11-26: the row of 50002791 (lightweight stand bags) to 22. 2026-11-27: the shoes' `pair_of`
     block (no number moved) to 23, 50001740's defaults_version stays 21. 2026-11-27: the shoes' box from retail package
     sizes (37 x 23 x 14 cm) to 24, 50001740's defaults_version 24. 2026-11-28: the row of 50002793 (golf travel covers)
-    to 25."""
+    to 25; its soft cover restamped on the pilot of 5 to 26."""
     table = load_table()
-    assert table["version"] == 25 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 26 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 12, "50002798": 13,
         "50002799": 14, "50002796": 15, "50002802": 16, "50002801": 17, "50002816": 19,
-        "50001740": 24, "50002791": 22, "50002793": 25}
+        "50001740": 24, "50002791": 22, "50002793": 26}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -803,16 +803,17 @@ def test_the_lightweight_stand_bags_row():
 
 
 def test_the_golf_travel_covers_row_and_its_wheeled_kind():
-    """50002793 (2026-11-28, the agent's, ONBOARDING.md E1): a soft cover folded in a 45 x 35 x 12 cm box, 1.2 kg; a
-    padded wheeled one (kind wheeled) in 56 x 46 x 24 cm, 4 kg (Ram FX, MacGregor). Appended last."""
+    """50002793 (2026-11-28, the agent's, ONBOARDING.md E1): a soft cover folded in a mailer, restamped on the pilot of
+    5 from the covers' stated weights (350-950 g, median 500) and package (35 x 25 x 5 cm) to 38 x 28 x 8 cm, 850 g;
+    a padded wheeled one (kind wheeled) in 56 x 46 x 24 cm, 4 kg (Ram FX, MacGregor). Appended last."""
     row = load_table()["rows"][-1]
     assert row["category_id"] == "50002793"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
-    assert got == {"product_weight_g": (500, 900, 1500), "package_weight_g": (800, 1200, 1800),
-                   "package_length_mm": (350, 450, 600), "package_width_mm": (250, 350, 450),
-                   "package_height_mm": (80, 120, 180)}
-    assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("agent", "2026-11-28", 25)
+    assert got == {"product_weight_g": (300, 550, 1000), "package_weight_g": (500, 850, 1400),
+                   "package_length_mm": (250, 380, 500), "package_width_mm": (200, 280, 400),
+                   "package_height_mm": (50, 80, 150)}
+    assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("agent", "2026-11-28", 26)
     wheeled = row["kinds"][0]
     assert wheeled["kind"] == "wheeled" and wheeled["fields"]["package_length_mm"]["central"] == 560
     for title in ("케이로 PGM 골프백 항공커버 바퀴형 이동 고급 폴딩식", "피스탑 골프투어 이동바퀴 골프가방 항공커버 블랙",

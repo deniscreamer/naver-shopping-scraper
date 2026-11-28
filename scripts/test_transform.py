@@ -300,6 +300,14 @@ def test_run40_fixes():
         line["specs"]["is_complete"] = False
     assert "specs_folded" in [h["code"] for h in prep("8514409092", folded)["held"]]
 
+    def options_lost(line):                         # 2026-11-28, PGA TOUR 602882338: the details' 색상 group, the
+        line["details"]["has_options"] = True       # page answer empty
+        line["details"]["option_groups"] = [{"id": "850421834", "name": "색상", "type": "COMBINATION"}]
+        line["specs"]["options"] = {"has_options": None, "option_groups": [], "variants": [], "simple_options": [],
+                                    "text_options": [], "supplements": []}
+    assert "options_lost" in [h["code"] for h in prep("8514409092", options_lost)["held"]]
+    assert "options_lost" not in [h["code"] for h in prep("8514409092")["held"]]
+
     def overseas(line):
         line["specs"]["delivery"] = {"fee_type": "UNIT_QUANTITY_PAID", "base_fee": 99000, "is_overseas": True,
                                      "customs_tax_type": None}

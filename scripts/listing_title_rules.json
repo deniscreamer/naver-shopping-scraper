@@ -5175,7 +5175,7 @@
    },
    {
     "code": "club_protector",
-    "why": "2026-11-28 (Golf Travel Covers, travel-covers under bags; the probe 50002793-default-20261128T090319Z of 4 queries, 190 distinct cards classified on their photos and titles, research/travel-covers/cards.json, decision.md): a support rod, a pad or a protector put inside a cover ('골프채 골프 캐리어 보호 장비 ... 보호대', '심스펙 골프클럽 보호패드 골프 항공커버', '골프채 보호커버 ... 완충패드'): not a cover. Not '보호패드포함' (a case with its pads).",
+    "why": "2026-11-28 (Golf Travel Covers, travel-covers under bags; the probe 50002793-default-20261128T090319Z of 4 queries, 190 distinct cards classified on their photos and titles, research/travel-covers/cards.json, decision.md): a support rod, a pad or a protector put inside a cover ('골프채 골프 캐리어 보호 장비 ... 보호대', '심스펙 골프클럽 보호패드 골프 항공커버', '골프채 보호커버 ... 완충패드'): not a cover. Not '보호패드포함' (a case with its pads). The pilot of 5 (2026-11-28): Seven Hills 5062407972 '세븐힐스 에어커버 항공커버 골프채보호 골프여행 헤드보호' sells an inflatable air cover that goes over the club heads inside the bag (its base variant, W9,900): 에어커버 and 헤드보호, none in the probe's other 174 covers.",
     "tokens": [
      {
       "text": "보호대",
@@ -5197,6 +5197,16 @@
       "notFollowedBy": [
        "포함"
       ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "에어커버",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "헤드보호",
+      "notFollowedBy": [],
       "notPrecededBy": []
      }
     ]
