@@ -282,7 +282,8 @@ RULES = {
                 paid_variants=True, paid_addons=False, description_images=True, gift_axis_out=True,
                 no_choice_out=True, own_brand_wordmark=True,
                 variant_drop=("hard_case", "club_protector", "packing_pouch", "refurbished"),
-                reviewed=False),      # a new category: DRAFT until the pilots' review and the owner's activation
+                reviewed=True),       # the owner 2026-11-28: 28 drafts of the pilots of 5 and 30 activated after
+                                      # the review; 5 held (copies, not for resale, [1+1], another maker)
         }),
 }
 
