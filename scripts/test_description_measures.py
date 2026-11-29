@@ -9,6 +9,8 @@ The baselines are the operator's own (category_measures.json, row 50002788).
 
     .venv/bin/python -m pytest scripts/test_description_measures.py -q
 """
+import re
+
 import pytest
 
 import description_measures as D
@@ -1368,6 +1370,7 @@ def test_product_capped_when_the_default_is_above_the_box_too():
 # ---- an item that is its own container: a stand bag (own_box, 2026-11-27, the 50002791 pilot of 30) ----------
 OWN = next(r for r in load_table()["rows"] if r["category_id"] == "50002791")["own_box"]
 OWN_G = tuple(OWN["weight_g"])
+BAG_OTHER = D.OTHER_ITEMS["50002791"]          # the stand bags' other-item words, as transform passes them
 
 
 @pytest.mark.parametrize("rows, grams", [
@@ -1400,7 +1403,7 @@ def test_a_typed_weight_row_with_its_unit_in_the_label():
     ["무게 / 2.3kg", "파우치 / 무게 / 0.9kg"],      # the pouch's is not the bag's: only 2300
 ])
 def test_not_an_own_items_weight(rows):
-    facts = D.read_rows([rows], None, None, own_g=OWN_G)
+    facts = D.read_rows([rows], None, None, own_g=OWN_G, other_item=BAG_OTHER)
     assert [f["g"] for f in facts["product_weights"]] in ([], [2300])
     assert 900 not in [f["g"] for f in facts["product_weights"]] and 1200 not in [f["g"] for f in facts["product_weights"]]
 
@@ -1424,8 +1427,39 @@ def test_the_box_is_the_bags_body_and_margins():
     ["여성용 경량 보스턴", "사이즈 / L48×W24×H30CM"],          # a Boston bag's
 ])
 def test_no_box_from_a_size_that_is_not_the_bodys(rows):
-    facts = D.read_rows([rows], None, None, own_g=OWN_G)
+    facts = D.read_rows([rows], None, None, own_g=OWN_G, other_item=BAG_OTHER)
     assert D.own_box(facts, OWN) == {}
+
+
+def test_a_category_with_no_other_items_keeps_its_own_nouns():
+    """No other_item (a future Boston-bag category leaves out its own nouns): its Boston bag's size is its own."""
+    facts = D.read_rows([["여성용 경량 보스턴", "사이즈 / L48×W24×H30CM"]], None, None, own_g=OWN_G)
+    assert [f["mm"] for f in facts["product_sizes"]] == [[480, 300, 240]]
+
+
+def test_the_stand_bags_other_items_are_as_before():
+    """50002791's words byte for byte as the single list was before it went per category (2026-11-28)."""
+    assert BAG_OTHER is not None and BAG_OTHER.flags & re.I
+    assert BAG_OTHER.pattern == r"보스턴|파우치|더플|슈즈\s*백|신발\s*가방|하프\s*백|토트|pouch|boston|duffel"
+
+
+def test_other_items_never_name_the_categorys_own_item():
+    """A category's other-item words never match its own item: the leaf of its row's category_name, and the
+    travel covers' own words (a copy of the stand bags' list into a Boston-bag row would fail here)."""
+    rows = {r["category_id"]: r for r in load_table()["rows"]}
+    own_words = {"50002793": ["항공커버", "트래블커버", "항공커버파우치", "파우치", "pouch"]}
+    for category, pattern in D.OTHER_ITEMS.items():
+        if pattern is None:
+            continue
+        leaf = re.split(r"\s*>\s*", rows[category]["category_name"])[-1]
+        for word in [leaf] + own_words.get(category, []):
+            assert not pattern.search(word), (category, word)
+
+
+def test_every_own_item_category_decides_its_other_items():
+    """Every own_box row and every OWN_ITEM category is a key of OTHER_ITEMS (None is a decision too)."""
+    own = {r["category_id"] for r in load_table()["rows"] if r.get("own_box")} | set(D.OWN_ITEM)
+    assert own <= set(D.OTHER_ITEMS), own - set(D.OTHER_ITEMS)
 
 
 def test_a_stated_bag_weight_goes_into_the_package_with_its_carton():
@@ -1882,9 +1916,21 @@ def test_a_covers_own_weight(rows, grams):
     ["Details", "•55.9cm(W)", "3가지색상", "골프백 수납", "0.6kg"],   # a value more than 3 rows under the header
     ["910g (±0.3g)"],                                           # a value alone with no label nor header above
     ["약0.8kg / 약1kg / 약1.1kg"],                                # 13156779017: the models' comparison table
+    ["보스턴백 / 무게 / 1.2kg"],                                   # an add-on Boston bag's (OTHER_ITEMS)
+    ["보스턴백 중량", "1.2kg"],                                    # its label row above the value
 ])
 def test_not_a_covers_own_weight(rows):
-    assert D.read_rows([rows], None, None, own_item_g=COVER)["product_weights"] == []
+    facts = D.read_rows([rows], None, None, own_item_g=COVER, other_item=D.OTHER_ITEMS["50002793"])
+    assert facts["product_weights"] == []
+
+
+def test_a_covers_own_pouch_is_its_own():
+    """9440018039: the pouch the cover folds into is the cover's; the stand bags' words would drop its size."""
+    rows = ["항공커버파우치사이즈:30cm(세로)x20cm(가로)x5cm(폭)"]
+    facts = D.read_rows([rows], None, None, own_item_g=COVER, other_item=D.OTHER_ITEMS["50002793"])
+    assert [f["mm"] for f in facts["product_sizes"]] == [[300, 200, 50]]
+    facts = D.read_rows([rows], None, None, own_item_g=COVER, other_item=D.OTHER_ITEMS["50002791"])
+    assert facts["product_sizes"] == []
 
 
 def test_a_covers_weight_replaces_the_default():

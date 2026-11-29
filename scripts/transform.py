@@ -74,8 +74,8 @@ import listing_filter
 import shoe_sizes
 from description_clean import body_notes, clean, clean_images, decode_line, picked_switches
 from description_images import current, image_rows
-from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CONF, OWN_ITEM, SOURCE, bands,
-                                  bind_weights, check_pair_of, compose_by_count, composition_count, container_in,
+from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CONF, OTHER_ITEMS, OWN_ITEM, SOURCE,
+                                  bands, bind_weights, check_pair_of, compose_by_count, composition_count, container_in,
                                   container_listed, distinct_weights, joined_lines, package_for, pair_weight,
                                   product_over_package, profile_for, read_rows)
 from naver_variants import choose_variants
@@ -1792,7 +1792,9 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
                                       own_g=tuple(own_box["weight_g"]) if own_box else None,
                                       # a travel cover's own weight in grams ("910g (±0.3g)" under "항공커버 중량":
                                       # 10613233219, the pilot of 30's review, 2026-11-28)
-                                      own_item_g=OWN_ITEM.get(str(category_id)))
+                                      own_item_g=OWN_ITEM.get(str(category_id)),
+                                      # another item's rows: not this product's (2026-11-28, the owner's yes)
+                                      other_item=OTHER_ITEMS.get(str(category_id)))
     pair = row.get("pair_of")                        # a pair of shoes: its pair's weight alone (2026-11-27)
     if pair:
         texts = [" / ".join(v.get("options_ko") or []) for v in ov["variants"]]

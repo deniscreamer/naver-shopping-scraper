@@ -260,8 +260,9 @@ published, SKUs and prices equal on 201 of 201 variants):
   a title naming one is left out at the listing. The shoes' wider `shoe_sizes.SECONDS_RE` is not reused: its 중고 and
   리퍼 read "중고등용" and "페리퍼플" in other categories' values.
   The cover's own weight in grams is read from its images (`description_measures.OWN_ITEM`, passed by
-  `transform._image_measures` as `read_rows(own_item_g=...)`; "무게:약624g", 8311105370; 9 of the 35 covers read one, 7 kept,
-  2026-11-28); a stated weight above the row's default package (850 g: "910g (±0.3g)", 10613233219; 870 g,
+  `transform._image_measures` as `read_rows(own_item_g=...)`, with the category's other-item words as
+  `other_item=description_measures.OTHER_ITEMS.get(...)`, an own_box row's too; "무게:약624g", 8311105370; 9 of the
+  35 covers read one, 7 kept, 2026-11-28); a stated weight above the row's default package (850 g: "910g (±0.3g)", 10613233219; 870 g,
   10337628864) is refused by `product_over_package` (`compared`, `rejected: above_package`) and the default 550 / 850 g
   stay ([PACKAGE.md](PACKAGE.md)).
 - **Rows that are not versions**: a row asking for a delivery message (배송메세지) is dropped, and so is a row or an

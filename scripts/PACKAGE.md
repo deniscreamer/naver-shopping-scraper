@@ -193,7 +193,8 @@ and 15 the default weight though the pages state them. With the block, in this o
 The reader then also takes the bag's weight written as "-무게3.7kg", "•무게:2kg", "다양한 포켓 구성 / 무게 / 1.4 kg", "중량 /
 2220g", "약 2.6kg (스트랩 무게 포함)", "Weight (kg) | 2.8kg", one weight on a size row ("크기 / 9.0인치/2.5kg/6구") or under
 a 중량 head, and the body in W / H / D cells ("H : 88cm W : 24cm D : 36cm"); never a bare headline ("2.3kg 초경량"),
-another item's row (보스턴, 파우치, 더플, 하프백 on it or 3 rows above) or two body sizes 30 mm apart (two models). The
+a row of the category's other-item words (`description_measures.OTHER_ITEMS`, for 50002791 보스턴, 파우치, 더플,
+하프백 ... on it or 3 rows above) or two body sizes 30 mm apart (two models). The
 pilot: weights read 20 -> 31 of 35, boxes 1 -> 7; prices moved on 5 (Inparo SD-280K, 42 x 28 x 90 cm: $549 -> $729).
 
 The review of 100 (2026-11-27) added: "패킹사이즈 / 40cm x 29cm x 99cm" is the carton (a stated box, not the body:
@@ -397,8 +398,11 @@ The guess (`description_measures.py`, offline, in the transform) has two layers:
   in grams too: "무게:약624g", "중량 / 640g", "무 / 게 / 775g", a later cell "... / 중량:403g", a label row over its
   value alone ("항공커버 중량" / "910g (±0.3g)"), a value alone up to 3 rows under a spec header ("Details" ...
   "0.6kg"), a weight right after a size triple ("가로50×세로129×폭25cm/870g"), "초경량(520g)"; never a fabric weight
-  (g/㎡), a difference or comparison, nor a label inside a word (무게감, 가벼운중량). Elsewhere a labelled gram is
-  often a part's or one of a set's (a junior set's club, a glove, a chipper's flexes): 85 other products of the
+  (g/㎡), a difference or comparison, a label inside a word (무게감, 가벼운중량), nor a row (or the row above it)
+  naming another item (`OTHER_ITEMS["50002793"]`, passed as `read_rows(other_item=...)`, 2026-11-28: "보스턴백 /
+  무게 / 1.2kg"; no 파우치 in it, the cover's own pouch; no size from a row with one of those words on it or 3 rows
+  above either; every own_box and OWN_ITEM category has an OTHER_ITEMS entry, None for no guard). Elsewhere a
+  labelled gram is often a part's or one of a set's (a junior set's club, a glove, a chipper's flexes): 85 other products of the
   shop would read one, so no other category reads it. The folded size (접었을 때) is a fact, no field's. Live check
   2026-11-07 on other categories: a camping chair (625 x 530 x 380 mm), a kettle (0.6 kg, 170 x 170 x 100 mm); a
   kettle and desks whose images give sizes only as photo callouts: nothing;

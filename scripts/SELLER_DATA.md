@@ -200,6 +200,10 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
   (8785829126). -> the 50002816 suit kind's `match` and `unless` (category_measures.json, table version 20);
   PACKAGE.md "Table version 20".
 - Stand bags (50002791, the stand-bag 100 review 2026-11-27): a seller's packed carton is "패킹사이즈 40cm x 29cm x 99cm" (9145583325: a stated box, not the bag's body); the bag's size in inches after each number "15 x 16 x 34 in" and its weight in pounds "6.5 lb" (OGIO 6316304324); an axis in parentheses after each number "24.5(가로) x 86(세로) x 19(폭) (cm)"; a weight label with a particle "무게는 2.0kg"; a kg right after pounds "5.5lbs, 약 2.49kg"; a bag's weight alone on its spec line with no label (Titleist 13393176274) (`description_measures` own_box readers).
+- Travel covers (50002793, 2026-11-28): the pouch a cover folds into is the cover's own, "무게(파우치포함) / 704g"
+  (10892203225) and "항공커버파우치사이즈:30cm(세로)x20cm(가로)x5cm(폭)" (9440018039, 9440018045), while a stand bag's
+  page sells a pouch beside the bag. -> other-item words per category (`description_measures.OTHER_ITEMS`): the
+  covers' list has no 파우치 / pouch; an add-on Boston bag's "보스턴백 / 무게 / 1.2kg" is not the cover's weight.
 
 ## Transform (scripts)
 

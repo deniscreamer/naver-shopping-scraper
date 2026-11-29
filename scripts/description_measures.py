@@ -508,8 +508,6 @@ _OWN_KG_CELL = re.compile(r"(?:^|[/|,·])\s*(?:약\s*)?" + _NUM + r"\s*(?:kg|㎏
 _OWN_HEAD = re.compile(r"(?:무게|중량|weight)", re.I)
 # the size of a stand bag in W / H / D cells: "H : 88cm W : 24cm D : 36cm" (13643783678)
 _AXIS_CELLS = re.compile(r"(?<![A-Za-z])[WHDL]\s*[:：]?\s*" + _NUM + r"\s*cm", re.I)
-# another item's row (or one of the 3 above it): its size and weight are not the bag's
-_OTHER_ITEM = re.compile(r"보스턴|파우치|더플|슈즈\s*백|신발\s*가방|하프\s*백|토트|pouch|boston|duffel", re.I)
 
 
 # 2026-11-28 (Golf Travel Covers, 50002793, the pilot of 30: 9 of 30 covers kept the default weight though the page
@@ -541,6 +539,19 @@ _G_LIGHT = re.compile(r"경\s*량\s*[(（]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + r
 _G_COMPARE = re.compile(r"대비|보다|기존|타사|줄였|감소|차이")
 G_HEADER_ROWS = 3
 OWN_ITEM: dict[str, tuple[float, float]] = {"50002793": (300, 6000)}   # Naver leaf category id -> the item's band
+# Another item's words per category (the owner 2026-11-28: yes): a row naming one, or one of the rows above it, gives
+# no own weight and no size of the product, on the own-box path (own_g) and the OWN_ITEM path alike. Per category,
+# because one item's words are another's own: a travel cover's pouch is the cover's ("무게(파우치포함) / 704g",
+# 10892203225; "항공커버파우치사이즈:30cm(세로)x20cm(가로)x5cm(폭)", 9440018039 and 9440018045), so 50002793 has no
+# 파우치 / pouch; a Boston-bag category would leave out 보스턴, 더플, 토트. A category not listed (or None): no guard.
+# Never the category's own item's words, and every own_box and OWN_ITEM category is listed (the tests
+# test_other_items_never_name_the_categorys_own_item, test_every_own_item_category_decides_its_other_items).
+OTHER_ITEMS: dict[str, re.Pattern[str] | None] = {
+    # the stand bags' (50002791, the pilot of 30, 2026-11-27): a Boston bag, a pouch, a shoe bag beside the bag
+    "50002791": re.compile(r"보스턴|파우치|더플|슈즈\s*백|신발\s*가방|하프\s*백|토트|pouch|boston|duffel", re.I),
+    # the travel covers' (50002793): the stand bags' without 파우치 / pouch, the cover's own pouch
+    "50002793": re.compile(r"보스턴|더플|슈즈\s*백|신발\s*가방|하프\s*백|토트|boston|duffel", re.I),
+}
 
 
 def _g(m: re.Match) -> float:
@@ -563,16 +574,11 @@ def _labelled_grams(rows: list[str], i: int, triple: re.Match | None) -> list[fl
     return found
 
 
-def _own_weight(row: str, above: str, band: tuple[float, float]) -> float | None:
-    """The weight of an item that is its own container, in grams, by the forms above (the largest the row states);
-    None outside the band or when the row names another item."""
-    found = _own_weights(row, above, band)
-    return max(found) if found else None
-
-
-def _own_weights(row: str, above: str, band: tuple[float, float]) -> list[float]:
-    """Every weight _own_weight reads in a row, inside the band."""
-    if _OTHER_ITEM.search(row):
+def _own_weights(row: str, above: str, band: tuple[float, float],
+                 other_item: re.Pattern[str] | None = None) -> list[float]:
+    """Every weight a row states of an item that is its own container, in grams, inside the band; none when the
+    row names another item (other_item: the category's OTHER_ITEMS)."""
+    if other_item and other_item.search(row):
         return []
     def grams(m: re.Match) -> float:
         unit = m.group(2).lower()
@@ -687,7 +693,8 @@ def _label_windows(found: list[dict[str, Any]], rows: list[str], typed: bool,
 def read_rows(images: list[list[Any]], profile: Profile | None = None,
               typed: list[str] | None = None, long_units: bool = False,
               own_g: tuple[float, float] | None = None,
-              own_item_g: tuple[float, float] | None = None) -> dict[str, Any]:
+              own_item_g: tuple[float, float] | None = None,
+              other_item: re.Pattern[str] | None = None) -> dict[str, Any]:
     """Facts from the OCR rows of each image (the core's, plus the profile's parts when one is given). A row is its
     text, or (text, OCR confidence): a row read below NUMBER_CONF gives no single value (a box, a set / product
     weight or size, the container's), only its words and the items' weights and lengths (an item's value is held
@@ -698,7 +705,9 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
     (joined_lines) (LONG_UNITS: a banded category only). own_g: the item is its own container (a row's `own_box`
     block, 50002791): its weight is read in more places (_own_weights) inside this band, in pounds too, its size in
     W / H / D cells (_AXIS_CELLS), and a typed label line is joined to its value line (joined_lines). own_item_g: the
-    band of a category of OWN_ITEM (a travel cover, 2026-11-28): its own weight read in grams too (_labelled_grams)."""
+    band of a category of OWN_ITEM (a travel cover, 2026-11-28): its own weight read in grams too (_labelled_grams).
+    other_item: the category's other-item words (OTHER_ITEMS): a row naming one gives no own weight (own_g,
+    own_item_g: the row and the one above), and none of the 3 rows above a size row may name one."""
     facts: dict[str, Any] = {k: [] for k in KEYS}
     typed = joined_lines(typed) if typed and (long_units or own_g) else typed   # own_g: "무게" over "6.5파운드"
     p = profile
@@ -770,15 +779,18 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                 # no `continue`: a set's composition line ("골프백:1개") sits above its item table (6630856593)
             elif not about and kgs and _WEIGHT_HEAD.search(row) and not (p and p.part_label.search(head)):
                 facts["product_weights"] += _weight_facts(where, row, kgs, long_units, own_g)   # "무게 / 4.2kg"
-            elif own_g and sure and (gs := _own_weights(row, rows[i - 1] if i else "", own_g)):
+            elif own_g and sure and (gs := _own_weights(row, rows[i - 1] if i else "", own_g, other_item)):
                 facts["product_weights"] += _weight_facts(where, row, gs, long_units, own_g)
-            elif own_item_g and sure and (gs := [g for g in _labelled_grams(rows, i, triple) if _in(g, own_item_g)]):
-                facts["product_weights"].append({**where, "g": max(gs)})    # a travel cover's "무게:약624g"
+            elif own_item_g and sure \
+                    and not (other_item and other_item.search(" ".join(rows[max(0, i - 1):i + 1]))) \
+                    and (gs := [g for g in _labelled_grams(rows, i, triple) if _in(g, own_item_g)]):
+                # a travel cover's "무게:약624g"; the row above too, a label row names its item ("항공커버 중량")
+                facts["product_weights"].append({**where, "g": max(gs)})
             if own_g and sure and not triple and (cells := _AXIS_CELLS.findall(row)) and len(cells) == 3 \
-                    and not _OTHER_ITEM.search(" ".join(rows[max(0, i - 3):i + 1])):
+                    and not (other_item and other_item.search(" ".join(rows[max(0, i - 3):i + 1]))):
                 facts["product_sizes"].append({**where, "mm": sorted((_num(v) * 10 for v in cells), reverse=True)})
             if not about and triple and (_SIZE_WORD.search(row) or triple.group(4)) \
-                    and not (own_g and _OTHER_ITEM.search(" ".join(rows[max(0, i - 3):i + 1]))):   # not an accessory's
+                    and not (other_item and other_item.search(" ".join(rows[max(0, i - 3):i + 1]))):   # not another item's
                 facts["product_sizes"].append({**where, "mm": _sides(triple)})     # "사이즈 60 x 55 x 90cm",
                                                                                     # "W53 X D38 X H62.5 cm"
             if p is None:
