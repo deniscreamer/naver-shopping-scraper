@@ -1352,7 +1352,7 @@ def test_a_windbreaker_job_collects_a_jacket_row_as_its_own_category(tmp_path):
     assert job.category_of({"category_id": "50002799"}) == "50002799"
     assert job.category_of({"category_id": "50002797"}) == "50002798" and job.category_of({}) == "50002798"
     assert J.Job(job.folder).also == []                                        # 50002788 takes nothing with it
-    assert J._no_measures("50002798") == [] and J._no_measures("50002799") == []
+    assert J._not_ready(SHOP, "50002798") == {} and J._not_ready(SHOP, "50002799") == {}
 
 
 def test_the_review_block_covers_both_categories_of_a_windbreaker_job(tmp_path, monkeypatch):
@@ -1368,3 +1368,88 @@ def test_the_review_block_covers_both_categories_of_a_windbreaker_job(tmp_path, 
     assert any("price fairwardgolf --category 50002799" in c for c in r["commands"])
     assert any("brand fairwardgolf --source none --category 50002799" in c for c in r["commands"])
     assert J._unreviewed("fairwardgolf", "50002797") == []
+
+
+# --- the preflight (the owner 2026-11-28, "да делай"): a new category stops before collection without its A1, A2,
+# A3 and A5 rows (ONBOARDING.md), at job.py new, scroll (new) and a resume through _context
+
+NEW_LEAF = "50009999"                                   # no Naver leaf the shop has rows for
+
+
+def every_category_of_the_shop():
+    import placement_rules
+    import transform_shops
+    from listing_filter import together
+    from package_measures import load_table
+    ids = set(transform_shops.rules_for(SHOP).categories) | set(placement_rules.profile_for(SHOP).categories)
+    ids |= {str(r["category_id"]) for r in load_table()["rows"]}
+    return sorted(ids | {t for c in ids for t in together(c)})
+
+
+def test_every_category_of_fairwardgolf_is_ready():
+    ids = every_category_of_the_shop()
+    assert len(ids) >= 15
+    assert {c: J._not_ready(SHOP, c) for c in ids} == {c: {} for c in ids}
+    assert J._not_ready(SHOP, "50002796", leaf="mens-fall-long-sleeve-tops") == {}   # takes 50002797 with it
+    assert J._preflight(SHOP, "50002798") is None
+
+
+def test_a_new_leaf_names_every_missing_row():
+    assert J._not_ready(SHOP, NEW_LEAF) == {"A1": [NEW_LEAF], "A2": [NEW_LEAF], "A3": [NEW_LEAF], "A5": [NEW_LEAF]}
+    line = J._preflight(SHOP, NEW_LEAF)
+    assert line is not None and line.startswith(f"stop: {SHOP} is not ready for {NEW_LEAF}: missing A1 (")
+    assert "ONBOARDING.md A1, A2, A3, A5" in line and "Delivered.shop_rule" in line
+
+
+def test_a_together_leaf_is_checked_too(monkeypatch):
+    """A row a job takes with its category (listing_title_rules `together`) must be ready as well: 50002798 takes
+    50002799 (재킷), here without its A1 row."""
+    import package_measures
+    table = package_measures.load_table()
+    rows = [r for r in table["rows"] if str(r["category_id"]) != "50002799"]
+    monkeypatch.setattr(package_measures, "load_table", lambda *a, **k: {**table, "rows": rows})
+    assert J._not_ready(SHOP, "50002798") == {"A1": ["50002799"]}
+
+
+def test_a_shop_without_rules_names_b4_and_b5():
+    missing = J._not_ready("noshop", "50002788")
+    assert missing["B4"] == ["50002788"] and missing["B5"] == ["50002788"] and "A2" not in missing
+    assert "A5" not in missing                                  # no delivered rule (B6): no category price to miss
+
+
+def test_a_default_priced_club_needs_the_owners_word(monkeypatch):
+    """The five club categories are priced by the shop's own rule on purpose (PRICE.md): without their entry in
+    Delivered.shop_rule, chippers (50002784, e.g. fairwardgolf:naver:100117142:12270287421) would stop on A5; the
+    travel covers (50002793, e.g. fairwardgolf:naver:100081859:8311105370) have their own rule and pass."""
+    import dataclasses
+
+    import shop_pricing
+    bare = dataclasses.replace(shop_pricing.FAIRWARDGOLF, shop_rule={})
+    monkeypatch.setattr(shop_pricing, "POLICIES", {SHOP: shop_pricing.Policy(delivered=bare)})
+    assert J._not_ready(SHOP, "50002784") == {"A5": ["50002784"]}
+    assert J._not_ready(SHOP, "50002793") == {}
+
+
+@pytest.mark.parametrize("cmd", ["new", "scroll"])
+def test_new_and_scroll_stop_before_any_call_or_folder(cmd, tmp_path, monkeypatch, capsys):
+    import naver_api_client
+    monkeypatch.setenv("SHOP_STORE", SHOP)
+    monkeypatch.setattr(J, "JOBS_ROOT", str(tmp_path / "jobs"))
+
+    def no_api(*a, **k):
+        raise AssertionError("the API was built")
+    monkeypatch.setattr(naver_api_client, "NaverApiClient", no_api)
+    argv = [cmd, "--query", "q", "--category", NEW_LEAF, "--shops-root", str(tmp_path / "shops")]
+    assert J.main(argv) == 2
+    out = capsys.readouterr().out
+    assert f"stop: {SHOP} is not ready for {NEW_LEAF}" in out and "A1" in out and "ONBOARDING.md" in out
+    assert not os.path.exists(tmp_path / "jobs") and not os.path.exists(tmp_path / "shops")
+
+
+def test_a_resumed_job_of_an_unready_category_stops(tmp_path, monkeypatch, capsys):
+    """run and scroll --job resume through _context: a job made before the preflight, or a row removed since."""
+    monkeypatch.setenv("SHOP_STORE", SHOP)
+    job = make_job(tmp_path)
+    job.category = NEW_LEAF
+    assert J._context(job) == (None, 2)
+    assert f"stop: {SHOP} is not ready for {NEW_LEAF}" in capsys.readouterr().out

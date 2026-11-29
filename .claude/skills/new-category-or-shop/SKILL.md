@@ -68,8 +68,12 @@ defaults are yours (2026-11-26), the rest the owner's yes on your numbers.
      scroll --query "..." --category <leaf id> <paid flags> --publish --describe --count 5` (skill `run-a-job`), its
      products DRAFT; then 30 the same way. The old mode (`job.py new ... --count 5 --publish --describe`, `run`) only
      on the owner's word or for 2+ queries.
-   - `category_mismatch` in the screen counts means a wrong id; `stop: prepare: ShopRulesMissing` means A2;
-     `placement.py <shop>` showing `no_profile` means A3.
+   - `stop: <shop> is not ready for <ids>: missing A1 (...), A2 (...), ...` (exit 2, the preflight of `job.py new`,
+     `scroll` and every resume, 2026-11-28; nothing read or written) names the rows still to fill: A1 the package row,
+     A2 the transform rules, A3 the placement, A4 the split's attribute, A5 the price (a `CategoryPrice`, or a
+     `Delivered.shop_rule` entry with the owner's dated word when the shop's own rule is meant; the owner's yes
+     either way); B4 / B5 for a new shop. `category_mismatch` in the screen counts means a wrong id;
+     `stop: prepare: ShopRulesMissing` is only a backstop for A2 now.
    - Read every product of the pilot by hand (E3); `publish.py <shop> --dry-run` for the price breakdown.
    - The job's `--paid` / `--paid-variants` holds for its own products only (ONBOARDING.md L1).
    - With the fixes: `run_transform.py`, `translate.py` (offline first), `describe.py --only` where moved,

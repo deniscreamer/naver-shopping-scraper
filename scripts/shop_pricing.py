@@ -212,6 +212,10 @@ class Delivered:
     decided: dict[str, str] = field(default_factory=dict)
     categories: dict[str, CategoryPrice] = field(default_factory=dict)    # Naver leaf id -> its own coefficients
                                                                           # and duty (2026-11-19)
+    shop_rule: dict[str, str] = field(default_factory=dict)   # Naver leaf id -> the dated word that it is priced by
+                                                              # the shop's own coefficients and duty on purpose
+                                                              # (2026-11-28): read by job.py's preflight only, never
+                                                              # by quote() or describe() (no product sent again)
 
     def margin(self, base: Decimal) -> Decimal:
         """A fixed part and a share of the base, never under the minimum."""
@@ -484,6 +488,16 @@ FAIRWARDGOLF = Delivered(
             duty_flat=Decimal("0.176"),
             decided={"coefficients": "2026-11-28 (the owner: the stand bags' rule, x1.10)",
                      "duty": "2026-11-28 flat 17.6 %, HTS 4202.92 (the stand bags', the owner's yes)"}),
+    },
+    # the leaves priced by the shop's own coefficients and duty on purpose (PRICE.md, the five club categories). The
+    # owner 2026-11-28, "да делай" the preflight: a new leaf stops at job.py new / scroll without its own rule above or
+    # an entry here. Read by job.py's preflight only (priced()), never by quote() or describe().
+    shop_rule={
+        "50002788": "2026-11-11, the rule was derived for full sets",
+        "50002787": "2026-11-11, the owner: junior clubs on the shop's rule",
+        "50002670": "2026-11-14, women's iron sets",
+        "50002783": "2026-11-15, wedge sets",
+        "50002784": "2026-11-18, the owner: chippers, the shop's general rule, no override",
     })
 
 POLICIES = {"fairwardgolf": Policy(delivered=FAIRWARDGOLF)}   # which shops carry delivery in the price: this map
@@ -492,6 +506,14 @@ POLICIES = {"fairwardgolf": Policy(delivered=FAIRWARDGOLF)}   # which shops carr
 
 def policy(shop: str) -> Policy:
     return POLICIES.get(shop) or Policy()
+
+
+def priced(shop: str, category_id: str) -> bool:
+    """The shop prices the leaf on purpose (job.py's preflight, ONBOARDING.md A5): its own rule
+    (`Delivered.categories`), the dated word for the shop's rule (`Delivered.shop_rule`), or a shop without the
+    delivered rule (B6: no per-category price to miss)."""
+    rule = policy(shop).delivered
+    return rule is None or str(category_id) in rule.categories or str(category_id) in rule.shop_rule
 
 
 def money(usd: int | Decimal) -> str:

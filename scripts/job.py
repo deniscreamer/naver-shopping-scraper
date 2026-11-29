@@ -428,12 +428,56 @@ def _leaf_ok(args: argparse.Namespace) -> bool:
     return True
 
 
-def _no_measures(category: str) -> list[str]:
-    """The job's category and those taken with it (`together`) that have no category_measures.json row."""
+READY_ROWS = {   # ONBOARDING.md's rows the preflight checks -> where each is filled
+    "A1": "category_measures.json row",
+    "A2": "transform_shops RULES[shop].categories",
+    "A3": "placement_rules PROFILES[shop].categories",
+    "A4": "attributes.ATTRIBUTES for the placement's split_by",
+    "A5": "shop_pricing CategoryPrice, or Delivered.shop_rule on the owner's dated word",
+    "B4": "transform_shops RULES for the shop",
+    "B5": "placement_rules PROFILES for the shop",
+}
+
+
+def _not_ready(shop: str, category: str, leaf: str | None = None) -> dict[str, list[str]]:
+    """The preflight (the owner 2026-11-28, "да делай"): the ONBOARDING.md rows the job's category and those taken
+    with it (`together`, with the section's `together_leaf`) miss -> {row: [leaf ids]}, {} when the shop is ready.
+    A1 had stopped here before; A2 stopped only at prepare, after collection (ShopRulesMissing, kept as a backstop),
+    and A3 and A5 were silent (no_profile skipped by publish.py; the shop's coefficients and duty). Reads files only."""
+    import shop_pricing
+    from attributes import ATTRIBUTES
     from listing_filter import together
     from package_measures import load_table
+    from placement_rules import PlacementRulesMissing, profile_for
+    from transform_shops import ShopRulesMissing, rules_for
+    ids = list(dict.fromkeys((str(category), *together(category, leaf=leaf))))
+    out: dict[str, list[str]] = {}
     have = {str(r["category_id"]) for r in load_table()["rows"]}
-    return [c for c in (str(category), *together(category)) if c not in have]
+    out["A1"] = [c for c in ids if c not in have]
+    try:
+        out["A2"] = [c for c in ids if c not in rules_for(shop).categories]
+    except ShopRulesMissing:
+        out["B4"] = ids
+    try:
+        placements = profile_for(shop).categories
+        out["A3"] = [c for c in ids if c not in placements]
+        out["A4"] = [c for c in ids if c in placements and placements[c].split_by
+                     and placements[c].split_by not in ATTRIBUTES]
+    except PlacementRulesMissing:
+        out["B5"] = ids
+    out["A5"] = [c for c in ids if not shop_pricing.priced(shop, c)]
+    return {row: out[row] for row in READY_ROWS if out.get(row)}
+
+
+def _preflight(shop: str, category: str, leaf: str | None = None) -> str | None:
+    """The stop line when the shop is not ready for the category (`_not_ready`), else None."""
+    missing = _not_ready(shop, category, leaf)
+    if not missing:
+        return None
+    ids = list(dict.fromkeys(c for cs in missing.values() for c in cs))
+    rows = ", ".join(f"{row} ({READY_ROWS[row]}) for {', '.join(cs)}" for row, cs in missing.items())
+    return (f"stop: {shop} is not ready for {', '.join(ids)}: missing {rows}: ONBOARDING.md {', '.join(missing)} "
+            "(skill new-category-or-shop)")
 
 
 def read_listings(api: Any, store: Any, queries: list[str], category: str, batches: int, skip: set[str],
@@ -508,11 +552,13 @@ def cmd_new(args: argparse.Namespace) -> int:
     if args.all and args.count:
         print("stop: --all and --count: one or the other")
         return 2
-    api, store = NaverApiClient(), get_store()
-    if not _leaf_ok(args):
+    store = get_store()
+    stop = _preflight(store.id.value, args.category, getattr(args, "leaf", None))   # before any call or file
+    if stop:
+        print(stop)
         return 2
-    if _no_measures(args.category):
-        print(f"stop: no category_measures.json row for {', '.join(_no_measures(args.category))}: write it (ONBOARDING.md E1)")
+    api = NaverApiClient()
+    if not _leaf_ok(args):
         return 2
     assert store.shopify
     shops_root = os.path.abspath(args.shops_root or SHOPS_ROOT)
@@ -1088,7 +1134,11 @@ def _context(job: Job) -> tuple[Context | None, int]:
     if store.id.value != job.shop:
         print(f"stop: SHOP_STORE is {store.id.value}, the job is for {job.shop}")
         return None, 2
-    ctx: Context = {"api": NaverApiClient(), "store": store, "table": load_table(), "catalog": ShopCatalog(store),
+    stop = _preflight(job.shop, job.category, job.meta.get("leaf"))   # run and scroll --job resume through here
+    if stop:
+        print(stop)
+        return None, 2
+    ctx: Context ={"api": NaverApiClient(), "store": store, "table": load_table(), "catalog": ShopCatalog(store),
            "guard": CollectGuard(DeferredLog(store.id.value))}
     if job.final in ("translated", "published"):
         import translate
@@ -1562,13 +1612,14 @@ def cmd_scroll(args: argparse.Namespace) -> int:
         if args.describe and not args.publish:
             print("stop: --describe needs --publish (a job without publication: describe.py <shop> after it)")
             return 2
-        if _no_measures(args.category):
-            print(f"stop: no category_measures.json row for {', '.join(_no_measures(args.category))}: ask the "
-                  "operator")
+        shop = get_store().id.value
+        stop = _preflight(shop, args.category, getattr(args, "leaf", None))   # before the lock and the job folder
+        if stop:
+            print(stop)
             return 2
         if not _leaf_ok(args):
             return 2
-        job, shop, shops_root = None, get_store().id.value, os.path.abspath(args.shops_root or SHOPS_ROOT)
+        job, shops_root = None, os.path.abspath(args.shops_root or SHOPS_ROOT)
         what = f"job.py scroll (a new job, {args.category} {args.query!r})"
     # the lock before a new job's folder: a refusal leaves no empty job for latest_job to pick
     return locked(shops_root, shop, what, lambda: _scroll(args, job, shop, shops_root))

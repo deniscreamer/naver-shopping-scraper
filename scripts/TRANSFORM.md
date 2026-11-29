@@ -35,7 +35,7 @@ What it prints, and what to do:
 | `transform <shop>: N products from R run(s): X ready, Y held {codes}, notes {...}, T distinct texts to translate` | done, exit 0; ready products go on to translation and placement | the held ones: [Held codes](#held-codes) |
 | `held <key>: <code> (<detail>)` (also in `report.txt`) | that product goes no further | its row in [Held codes](#held-codes) |
 | `cache: H records used, M prepared afresh` | the prepare cache at work; any edit of `scripts/*.py` prepares the whole shop once | nothing |
-| `stop: ...` (`ShopRulesMissing`), exit 2 | the shop or the category has no rules in `transform_shops.py` | ask the owner; skill `new-category-or-shop` |
+| `stop: ...` (`ShopRulesMissing`), exit 2 | the shop or the category has no rules in `transform_shops.py` (a job stops earlier, at `job.py new` / `scroll`: the preflight's "missing A2", 2026-11-28; this stays the backstop for products collected outside a job) | ask the owner; skill `new-category-or-shop` |
 | `stop: <shop> is busy: ...`, exit 2 | a job or another command holds the shop | wait for it (`job.py status`) |
 | `--verify`: `identical`, exit 0 | every cache record equals a fresh prepare | nothing |
 | `--verify`: `differs <key>: <field>`, exit 1 | a cache record is stale: an input missing from its signature | a code fault: report it; until fixed, `--full` |
@@ -639,8 +639,9 @@ would bring back lofts dropped on purpose); releasing "컴플리트 세트 52°"
 792713116573, and the form releases singles too). Set aside by name (the owner, 2026-11-17): 12584340779
 (Professional Series 690) stays as it is: no count kind, no weight composition, left out of the paid translate, not
 resent (its `store_diff` changes, vendor "Brand" -> "Fairward Golf" and the source, wait). The shop's
-sections are not decided here (PLACEMENT.md). A shop or a category without rules: `ShopRulesMissing`, the
-run stops and asks the operator.
+sections are not decided here (PLACEMENT.md). A shop or a category without rules: a job stops at `job.py new` /
+`scroll` (the preflight's "missing A2", 2026-11-28); outside a job `ShopRulesMissing`, the run stops and asks the
+operator.
 
 ### Not here
 

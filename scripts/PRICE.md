@@ -107,7 +107,12 @@ for 50002788: a new category in the shop needs its own check of level 1 (the coe
 `shop_pricing.FAIRWARDGOLF`). 50002787 junior clubs (the owner, 2026-11-11), 50002670 women's iron sets
 (2026-11-14), 50002783 wedge sets (2026-11-15) and 50002784 chippers (the owner, 2026-11-18: the shop's general rule,
 no override; one chipper's box, $259 for a 35,000 KRW chipper) keep them as they are, to be measured
-on its first shipments like the sets; 50002797 has its own rule (below). All five club categories on the shop's coefficients are starting estimates: no
+on its first shipments like the sets; 50002797 has its own rule (below). These five are listed in
+`Delivered.shop_rule` (2026-11-28, the owner's "да делай" for the preflight), each with its dated word: the shop's
+rule on purpose. A new category needs its own rule (`Delivered.categories`) or an entry there on the owner's dated
+word, else `job.py new` / `scroll` stop before collection ("missing A5", ONBOARDING.md A5). `shop_rule` is read by
+`shop_pricing.priced()` for that preflight only, never by `quote` or `describe`: no price or pricing digest moved
+(`test_shop_pricing.test_shop_rule_moves_no_price_or_digest`). All five club categories on the shop's coefficients are starting estimates: no
 set had shipped yet. After the first 10-20 sets
 shipped, compare each invoice with the variant's `fairwardgolf.price` (the box FedEx measured, the billable kg,
 every fee line) and replace them with measured ones; check the first invoice of a set without a bag for FedEx's

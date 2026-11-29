@@ -619,3 +619,37 @@ def test_long_sleeve_tops_take_the_apparel_price_under_hts_6109(krw, rows, fibre
     b = top.breakdown
     assert b is not None and b["dutyRate"] == "0.125"
     assert (b["dutyBasis"]["hts"], b["dutyBasis"]["fibre"], b["dutyBasis"]["byFibre"]) == ("6109", fibre, by_fibre)
+
+
+# --- Delivered.shop_rule (the owner 2026-11-28, "да делай" the preflight): the leaves priced by the shop's own rule on
+# purpose, with their dated words; job.py's preflight reads it through priced(), the price and describe() never do
+
+def test_shop_rule_is_exactly_the_clubs():
+    assert set(FAIRWARDGOLF.shop_rule) == set(CLUBS)
+    assert all(word[:4] == "2026" and word[4] == word[7] == "-" for word in FAIRWARDGOLF.shop_rule.values())
+
+
+def test_shop_rule_and_own_rule_never_overlap():
+    assert set(FAIRWARDGOLF.categories) & set(FAIRWARDGOLF.shop_rule) == set()
+
+
+def test_every_transform_category_is_priced():
+    import transform_shops
+    ids = transform_shops.rules_for("fairwardgolf").categories
+    assert [c for c in ids if not shop_pricing.priced("fairwardgolf", c)] == []
+    assert not shop_pricing.priced("fairwardgolf", "50009999")
+    assert shop_pricing.priced("noshop", "50009999")                  # no delivered rule (B6): nothing to miss
+
+
+@pytest.mark.parametrize("name", NAMES)
+def test_shop_rule_moves_no_price_or_digest(name):
+    """Emptying shop_rule leaves every club quote and describe() byte for byte (it is not read by the price)."""
+    bare = Policy(delivered=replace(FAIRWARDGOLF, shop_rule={}))
+    fixture = load(name)
+    for v in fixture["variants"]:
+        for cat in (*CLUBS, None):
+            a, b = SHOP.quote(v, fixture["product"], cat), bare.quote(v, fixture["product"], cat)
+            assert (a.cost, a.price) == (b.cost, b.price)
+            assert json.dumps(a.breakdown, default=str) == json.dumps(b.breakdown, default=str)
+    for cat in (*CLUBS, None):
+        assert json.dumps(SHOP.describe(cat)) == json.dumps(bare.describe(cat))

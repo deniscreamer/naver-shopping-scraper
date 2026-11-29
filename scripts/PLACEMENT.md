@@ -87,7 +87,9 @@ Every case adds tests (below) and updates this doc (no CHANGELOG entry: the owne
 
 ## 1. A category with one section
 
-Every Naver category a shop collects needs a placement, or its products come out `no_profile`.
+Every Naver category a shop collects needs a placement: without it `job.py new` / `scroll` stop before collection
+(the preflight, 2026-11-28: "missing A3", ONBOARDING.md A3), and products collected outside a job come out
+`no_profile`.
 
 ```python
 # placement_rules.py, in the shop's PlacementProfile.categories
