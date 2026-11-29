@@ -247,7 +247,13 @@ Code: `transform.options_and_variants`.
   bare "S" goes to an option 기장, the bare size's length 기본 (엔조이핏 10107163054, `apparel_sizes.split_length`); a
   waist or a letter glued to a Hangul colour or a ")" splits in a waist profile ("블랙34", "151(블랙)30": promore
   4954391160, 5536196761; `apparel_sizes._words`); two options each joining a colour and a size ("크림M" / "베이지M",
-  1+1, 내추럴모드 10821435743) hold size_unmapped as a set of two (`transform._sizes`).
+  내추럴모드 10821435743) hold size_unmapped as a set of two (`transform._sizes`): two garments a variant, each with
+  its own size, cannot be sized yet; the hold is for the sizes, not the pack.
+- Multi-packs (2026-11-28, the owner: sold as listed): a title's "1+1" / "[1+1]" / "(1+1)" / "2+1", N개입, N팩, N장,
+  N벌, N켤레, and option values that name each piece ("레드+레드", "베이지+블랙", "아이보리 + 블랙") are one item sold
+  n times (Heal Creek 11146858238, 김영주골프 13094035472 / 13227297211, 5627070774): the package for n pieces, the
+  title "2-Pack" (PACKAGE.md "A multi-pack", `package_measures.pack_count`). In a club row only the a+b token counts,
+  and not when the variants name the clubs ("1+1 ... MG4 웨지 세트" with "(2개세트)" values, 13699940318).
 - Apparel sizes, the size_unmapped review (2026-11-24; [SIZES.md](SIZES.md) "How to use"): halfclub's one-combination
   listings write the one variant's colour and size in one fact ("선택하기: Dark Navy/090", 12487907002, 13291281940,
   13684467368): a size with a number is the fact's size (`apparel_sizes.single_joined`), a letter alone still holds;

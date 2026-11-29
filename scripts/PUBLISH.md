@@ -165,7 +165,9 @@ The owner's rules (`shopify_payload.py`):
   Weight: the package's central weight in grams.
 - **"1+1" options**: an option with the same English name and values as an earlier one, which no price depends on,
   is dropped (one variant per choice of the others, the one whose repeat equals the option); a repeat that changes
-  the price stays an option of its own ("Flex", "Flex 2").
+  the price stays an option of its own ("Flex", "Flex 2"). A multi-pack keeps its repeats (2026-11-28): when the
+  option and its repeats are as many as the product's `pack` count, each is one piece's choice ("Flex", "Flex 2":
+  5684497984's two sets, each with its own flex).
 - **Options**: the translation's, without a leading "Select" and with " / " made "/" (Shopify refuses it in a name),
   values without a seller's numbering ("01.", "SPEC"); two values with one English get "(2)". A product with one
   variant is named by the seller's one remaining choice (a constant option axis the transform keeps as a fact:

@@ -160,9 +160,10 @@ A run is copied into `<run>.partial` and renamed when complete; only folders wit
 The record (`transform.Prepared`, `format: prepared/5`; the versions: [History](#history)): `key`, `shop`, `status` (`ready` / `held`),
 `held` and `notes` (`{code, detail}`), `source` (run, line, link, channel_no, product_id, category_id), `product`
 (`title_ko`, `brand_ko`, `brand_source`, `attributes` (`{gender: {value, variants, evidence, flags}}`), `options` `[{name_ko, values_ko}]`, `facts`,
-`variants` `[{source_id, naver_variant_id, options_ko, price_krw, price_usd, sku, available, package}]`, `pricing`,
+`variants` `[{source_id, naver_variant_id, options_ko, price_krw, price_usd, sku, available, package}]` (a
+multi-pack's variant also `pack` {count, from, boxes}, below), `pricing`,
 `specs`, `personalization`, `addons`, `rating`, `reviews`, `images`; `power` only when a text speaks of power,
-below), and `texts` `[{id, kind, ko}]`: the translation
+`pack` {count, from, boxes} only when every variant sells the same count, below), and `texts` `[{id, kind, ko}]`: the translation
 worklist, `id = <kind>:<sha256(ko)[:16]>`, so the same Korean text has one id (one translation) in every product.
 
 ### Rules
@@ -631,6 +632,19 @@ shop-agnostic) screens every product in `prepare()`:
   index "AA. 하얀색" (12584340779), Amazon's "배터리 포함 | 아니요" (2 live), the KC 전기용품 boilerplate in the notice and
   in 인증정보 (12 live), a set's gift rangefinder (13472156356, live). Tests: `test_power.py`, `test_transform.py`.
 
+### A multi-pack: sold as listed
+
+The owner (2026-11-28): "в корее очень часто предлагают 1+1 или набор из несколько штук, это норма для корее, я
+думаю это можно пропускать и продавать так же, не отбрасывать", for every shop and category. `transform._packs`
+runs in `prepare()` after the package measures: each variant's count (`package_measures.pack_count`: the variant's
+own, else the title's "1+1" / "2+1" / N개입 / N팩 ...; a club row reads only the a+b token) gives the variant `pack`
+{count, from: "title 1+1" | "variant 2개입"} and the note `multi_pack` ("2 (title 1+1)", " xN" when only N variants
+are); never a hold. A piece row's package becomes n pieces' (`pack_of`), a set row's variant gets `boxes: n` (n
+boxes priced, shop_pricing.quote); above 10 the package stays one piece's, note `multi_pack_large`. The product's
+`pack` (`product_pack`): every variant one count, which the title then states ("2-Pack", TRANSLATION.md); the
+describe packet says "Pieces per order"; the payload keeps a pack's repeated options (PUBLISH.md); dedupe never
+joins two pack counts (DEDUPE.md). Details and the measure: [PACKAGE.md](PACKAGE.md) "A multi-pack (2026-11-28)".
+
 ### Per-shop rules
 
 **Per-shop rules** (`transform_shops.py`, data): SKU prefix, KRW per USD, variant cap, and per Naver leaf category
@@ -725,3 +739,6 @@ may carry `how`, `quote`, `flags`, `from` (`description_text`: the quote is type
 `description_images_text` (the images' text flag, see PACKAGE.md, The images' text).
 
 2026-11-16: `run_transform.py --diff` and `--shops-root`, `prepared_diff.py` (the owner's five tools).
+
+2026-11-28: a multi-pack sold as listed (the owner): variant and product `pack`, notes `multi_pack` and
+`multi_pack_large`, the package for n pieces (an optional key: the format stays prepared/5).

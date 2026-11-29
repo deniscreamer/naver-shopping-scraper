@@ -450,6 +450,10 @@ def packet(prepared: dict[str, Any], translated: dict[str, Any], blocks: list[di
     add("options", *[f"The buyer picks: {x}" for x in picks])
     if not sold and not picks:
         add("sold", "One configuration, as the title says.")
+    if pack := product.get("pack"):                    # a multi-pack (2026-11-28, the owner: sold as listed)
+        n = int(pack["count"])
+        add("pack", f"Pieces per order: {n}. The buyer receives {n} of the item in one order: say so in the "
+            f"intro, and list the {n} pieces in `included` when the lists have it.")
     add("origin", f"Origin: made in {country}" if country else "Origin: do not state")
     add("hints", *[HINTS[c] for c in HINTS if c in notes])
     if free:

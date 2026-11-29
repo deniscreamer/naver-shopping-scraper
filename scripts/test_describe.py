@@ -1104,3 +1104,14 @@ def test_a_card_name_of_descriptor_words_only_is_undecided():
     assert D._another_item("상품명: 블랙", title, "로마지") is False
     assert D._another_item("제품명 / 트래블 캐리어", title, "로마지") is False
     assert D._another_item("제품명 / 캐리어스트랩", title, "로마지") is True
+
+
+def test_a_multi_pack_says_its_pieces_per_order():
+    """2026-11-28 (the owner: 1+1 sold as listed): the packet says how many pieces one order brings (the digit for the
+    numbers check, a part of its own so only a pack's description goes stale); "1+1" itself stays shop talk."""
+    fx = load("13627933340")
+    assert "Pieces per order" not in packet("13627933340")["message"]
+    prepared = {**fx["prepared"], "product": {**fx["prepared"]["product"], "pack": {"count": 2, "from": "title 1+1"}}}
+    pkt = D.packet(prepared, fx["translated"], fx["blocks"], None, "Fairward Golf")
+    assert "Pieces per order: 2. The buyer receives 2 of the item in one order" in pkt["message"]
+    assert pkt["parts"]["pack"].startswith("Pieces per order: 2") and "1+1" not in pkt["parts"]["pack"]

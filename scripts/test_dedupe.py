@@ -1438,3 +1438,28 @@ def test_a_copy_across_the_jackets_and_the_windbreakers_is_a_copy():
 def test_a_size_token_is_no_option_code():
     """The fix review 2026-11-24: "W32L30", "XXL105", "3XL110" passed style_codes' test."""
     assert not D._SIZE_TOKEN_RE.match("IQ2919") and all(D._SIZE_TOKEN_RE.match(x) for x in ("W32L30", "XXL105", "3XL110"))
+
+
+def test_a_multi_pack_is_never_the_single_item():
+    """2026-11-28 (the owner: a 1+1 is sold as listed): Heal Creek's store 101400202 lists one travel cover, 7271544323
+    (27,000 KRW, live), and "[1+1]" two of them, 11146858238 (51,500 KRW); PRICE_RATIO lets 2x through, so a code in
+    common, the same photos and colours would join them. Different pack counts are two items. A club row counts the
+    1+1 only when the variants name no clubs: 13699940318's "(2개세트)" values are one set of two wedges."""
+    colours = [["레드"], ["블랙"]]
+
+    def cover(pid, name, price, channel=101400202):
+        r = record(channel, pid, name, price=price, photos=("h1", "h2", "h3", "h4"), values=colours,
+                   category="50002793")
+        r["details"] = {"description": {"text": "힐크릭 레터링 항공커버 HC2025"}}
+        return D.entry(r, "published")
+    single = cover(7271544323, "힐크릭 골프 항공커버 트래블커버 레터링디자인 HC2025", 27_000)
+    pack = cover(11146858238, "[1+1] 힐크릭 골프 항공커버 트래블커버 레터링디자인 HC2025", 51_500)
+    assert (single["pack"], pack["pack"]) == (1, 2)
+    assert D.same_item(pack, single) is None and not D.strong(pack, single)
+    assert D.strong({**single, "pack": 2}, pack)                     # the pack count is all that keeps them apart
+    other = cover(11146858239, "[1+1] 힐크릭 골프 항공커버 트래블커버 레터링디자인 HC2025", 51_500, channel=1)
+    assert D.strong(other, pack) and D.possible(other, pack)                              # two packs: one item
+    assert not D.possible(cover(9, "힐크릭 골프 항공커버 트래블커버 레터링디자인 HC2025", 27_000, channel=1), pack)
+    wedges = [["크롬 / 52도09바운스+56도12바운스 (2개세트)"]]
+    assert D.title_pack("1+1 [테일러메이드코리아] 밀드그라인드4 웨지 MG4 세트 (52도+56도)", "50002783",
+                        [" / ".join(v) for v in wedges]) == 1

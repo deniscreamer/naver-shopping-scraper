@@ -57,12 +57,19 @@ class PreparedFact(TypedDict):
     value_ko: str
 
 
+# a multi-pack (2026-11-28, the owner: sold as listed; transform._packs, package_measures.pack_count): count, the
+# pieces one order sells (2 or more); from, where it was read ("title 1+1", "variant 2개입"); boxes, a set row's n
+# sets shipped as n boxes (shop_pricing.quote). "from" is a keyword, hence the functional form
+PreparedPack = TypedDict("PreparedPack", {"count": int, "from": str, "boxes": int}, total=False)
+
+
 class _PreparedVariantNative(TypedDict, total=False):
     naver_options_ko: list[str]        # the variant's own Naver values when a size merge changed options_ko (2026-11-25):
                                        # the owner orders these (shopify_payload sizeKo / optionsKo); the seller's one
                                        # value when transform._gender_colour_split split it (2026-11-25, 505840359)
     naver_size_ko: str                 # ... and then the seller's value that held the size ("남성용-그레이L(100)"):
                                        # shopify_payload sizeKo, never the split "남성 L(100)" (2026-11-25)
+    pack: PreparedPack                 # a multi-pack variant (2026-11-28): its package is n pieces' (a piece row)
 
 
 class PreparedVariant(_PreparedVariantNative):
@@ -185,6 +192,7 @@ class PreparedProduct(TypedDict, total=False):
     sizes: dict[str, Any]                        # CategoryRules.sizes only: apparel_sizes.resolve's answer (the US
                                                  # values, the Korean value of each, the seller's chart), 2026-11-19;
                                                  # CategoryRules.shoe_sizes: shoe_sizes.resolve's (kind "shoes", mm)
+    pack: PreparedPack                           # every variant one count (2026-11-28, transform.product_pack)
     power: PreparedPower                         # every category, when a text speaks of power (power.screen,
                                                  # 2026-11-28): the payload's battery note and fairwardgolf.power
 

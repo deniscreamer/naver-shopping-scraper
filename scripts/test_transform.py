@@ -1720,3 +1720,31 @@ def test_no_power_field_without_evidence():
     assert "power" not in p["product"]
     assert not {"battery_built_in", "laser_device", "radio_device", "mains_220v", "battery_only"} & \
         {h["code"] for h in p["held"]}
+
+
+# ---- multi-packs (2026-11-28, the owner: sold as listed, never held) ----------------------------------------------
+
+def _pack_ov(values: list[str]) -> dict:
+    default = {n: {"low": 1, "central": 2, "high": 3, "source": "category_default", "confidence": 1}
+               for n in package_measures.FIELDS}
+    return {"variants": [{"options_ko": [v], "package": copy.deepcopy(default)} for v in values]}
+
+
+def test_a_set_rows_one_plus_one_ships_two_boxes():
+    """5684497984 "[클럽] 스크린 전용 1+1 ... 풀세트 12피스": two full sets, each its own box; the package one set's."""
+    ov = _pack_ov(["드라이버SR/우드SR/유틸리티SR", "드라이버S/우드SR/유틸리티SR"])
+    before = copy.deepcopy(ov["variants"][0]["package"])
+    notes = transform._packs(ov, "[클럽] 스크린 전용 1+1 남성용 야마모토 쇼군 풀세트 12피스", "50002788")
+    assert notes == [{"code": "multi_pack", "detail": "2 (title 1+1)"}]
+    assert ov["variants"][0]["pack"] == {"count": 2, "from": "title 1+1", "boxes": 2}
+    assert ov["variants"][0]["package"] == before
+    assert transform.product_pack(ov["variants"]) == {"count": 2, "from": "title 1+1", "boxes": 2}
+
+
+def test_a_pack_over_the_cap_is_a_note_and_counts_differ_per_variant():
+    ov = _pack_ov(["블랙 2개", "블랙 1개", "화이트 12개"])
+    notes = transform._packs(ov, "골프 이너웨어", "50002796")
+    assert [n["code"] for n in notes] == ["multi_pack", "multi_pack_large"]
+    assert ov["variants"][0]["package"]["product_weight_g"]["central"] == 4 and "pack" not in ov["variants"][1]
+    assert ov["variants"][2]["package"]["product_weight_g"]["central"] == 2       # 12: not multiplied
+    assert transform.product_pack(ov["variants"]) is None                        # the title states no count

@@ -216,7 +216,9 @@ not reached by a set.
   gross weights in the same step).
 - Prices move when a product is sent again: each send prices it anew (a new collection, a better box, a new
   tariff or rule version); level 1 to level 2 without a bag is 400-600 USD less.
-- The "1+1" listing 5684497984 (two sets, two boxes) is priced as one box; three level-2 sets whose "no bag" is
+- A set row's multi-pack (`pack.boxes`, 2026-11-28: PACKAGE.md "A multi-pack") is priced as n boxes of one set,
+  each box's delivery and fees counted (the breakdown's `box.boxes`): 5684497984's "1+1" of two sets is $2,899 (was
+  $2,099 as one box) once prepared again. Three level-2 sets whose "no bag" is
   read from an image only (5479607864, 13753313321, 13741767690) lose money if they do have one.
 
 ### The tariff (`delivery_tariff.py`, `delivery_tariffs.json`)

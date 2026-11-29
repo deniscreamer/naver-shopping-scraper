@@ -8,8 +8,8 @@ import copy
 import pytest
 
 from package_measures import (BASELINE_SIDES, BASELINES, FIELDS, CategoryDefaultsInvalid, CategoryDefaultsMissing,
-                              check_row, current_bands, current_defaults, default_kind, load_table, on_scale,
-                              row_version, variant_measures)
+                              PACK_MAX, check_row, current_bands, current_defaults, default_kind, load_table, on_scale,
+                              pack_count, pack_of, row_version, variant_measures)
 
 ROW = {"category_id": "50002788", "category_name": "풀세트", "approved_by": "test", "approved_at": "2026-11-05",
        "reliability": "estimated_average",
@@ -212,7 +212,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 28 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 29 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -322,9 +322,10 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     sizes (37 x 23 x 14 cm) to 24, 50001740's defaults_version 24. 2026-11-28: the row of 50002793 (golf travel covers)
     to 25; its soft cover restamped on the pilot of 5 to 26; its wheeled kind restamped on the pilot of 30 to 27.
     2026-11-28 (the owner: ShopNShip ships in a box): the seven folded-garment rows boxed, the table 28, each of them
-    28; 50002793 kept its numbers (only its basis word), so it stays 27."""
+    28; 50002793 kept its numbers (only its basis word), so it stays 27. 2026-11-28 (the owner: multi-packs sold as
+    listed): the row key `unit` on the four club rows, no number moved: the table 29, every defaults_version kept."""
     table = load_table()
-    assert table["version"] == 28 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 29 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27}
@@ -933,3 +934,79 @@ def test_the_stand_bags_own_box_block():
             check_row({**row, "own_box": bad})
     with pytest.raises(CategoryDefaultsInvalid, match="baselines|own_box"):
         check_row({**row, "baselines": {}, "own_box": own})
+
+
+# ---- multi-packs (2026-11-28, the owner: "1+1 или набор из несколько штук ... продавать так же, не отбрасывать") ----
+
+def _row(category_id: str) -> dict:
+    return next(r for r in load_table()["rows"] if r["category_id"] == category_id)
+
+
+@pytest.mark.parametrize("category, title, variant, expected", [
+    ("50002793", "[1+1] 힐크릭 골프 항공커버 트래블커버 레터링디자인", "레드+레드", (2, "title 1+1")),     # 11146858238
+    ("50002801", "1+1 봄 여름 가을 골프 바지 남자 골프웨어 필드 스윙 팬츠 남자 밴딩(M7OPSP05)", "베이지+베이지 / 30",
+     (2, "title 1+1")),                                                                             # 13094035472
+    ("50002787", "주니어골프 9 12세 주니어골프채 아이언 퍼터 드라이버 (1+1)", "9-12세 퍼터", (2, "title 1+1")),   # 13375788729
+    ("50002788", "[클럽] 스크린 전용 1+1 남성용 야마모토 쇼군 풀세트 12피스 -연습용 라운딩 골프용품",
+     "드라이버SR/우드SR/유틸리티SR / 드라이버S/우드SR/유틸리티SR", (2, "title 1+1")),                   # 5684497984
+    ("50002796", "2+1 여성 골프 이너웨어", "블랙", (3, "title 2+1")),
+    # the variant's two wedges are the 1+1 (13699940318): no pack
+    ("50002783", "1+1 [테일러메이드코리아] 밀드그라인드4 웨지 MG4 세트 (52도+56도) 남성 여성",
+     "크롬 / 52도09바운스+56도12바운스 (2개세트) / 다골 EX 투어이슈 (S200)", None),
+    ("50002670", "미즈노 아이언 7+9+PW 3개", "R", None),                                            # 11243408048
+    ("50002783", "웨지 5 +1인치 롱", "52도", None),                                                  # 13390495395
+    ("50002788", "11.5+3+U4+7개+PT 풀세트", "R", None),                                             # 12737115491
+    ("50002788", "골프클럽세트 10개입", "R", None),                                                  # 11562353672: clubs
+    ("50002783", "웨지 3개입 팩", "52도", None),                                                     # 13468741368: clubs
+    ("50001740", "남성 골프화 2켤레", "260", (2, "title 2켤레")),                                    # made up
+    ("50002793", "[1+1] 힐크릭 골프 항공커버", "레드 1개", (1, "variant 1개")),   # made up: one cover of a 1+1
+    ("50002796", "땀패드 3PCS 패킹 에디션 골프 티셔츠", "블랙", None),       # 11716939714: pcs is a gift, never read
+    ("50002796", "골프 이너웨어 3장 세트", "블랙", (3, "title 3장")),
+    ("50002796", "골프 이너웨어", "블랙 2개", (2, "variant 2개")),
+    ("50002796", "골프 이너웨어 12개월 보증", "블랙", None),
+])
+def test_pack_count(category, title, variant, expected):
+    assert pack_count(_row(category), title, variant) == expected
+
+
+def _soft(category: str = "50002793") -> dict:
+    return {n: {**f, "source": "category_default", "confidence": 1} for n, f in _row(category)["fields"].items()}
+
+
+def test_pack_of_two_travel_covers_in_one_carton():
+    """Heal Creek 11146858238's soft cover default (550 / 850 g, 38 x 28 x 8 cm): two covers 1100 / 1400 g, 38 x 28
+    x 16 cm, the piece's numbers kept under `pack`."""
+    out = pack_of(_soft(), 2, _row("50002793"))
+    got = {n: out[n]["central"] for n in FIELDS}
+    assert got == {"product_weight_g": 1100, "package_weight_g": 1400, "package_length_mm": 380,
+                   "package_width_mm": 280, "package_height_mm": 160}
+    assert out["package_height_mm"]["pack"] == {"count": 2, "one": 80} and "pack" not in out["package_length_mm"]
+    assert out["package_weight_g"]["low"] == 500 + 300 and out["package_weight_g"]["high"] == 1400 + 1000
+
+
+def test_pack_of_keeps_the_sellers_packed_figures():
+    fields = _soft()
+    box = {"value": {"min": 400, "max": 400}, "source": "source_stated", "kind": "packed", "confidence": 5}
+    fields.update({"package_weight_g": {**box, "value": {"min": 1500, "max": 1500}},
+                   "package_length_mm": box, "package_width_mm": {**box, "value": {"min": 300, "max": 300}},
+                   "package_height_mm": {**box, "value": {"min": 200, "max": 200}}})
+    out = pack_of(fields, 2, _row("50002793"))
+    assert out["package_weight_g"] == fields["package_weight_g"]                 # above 2 x 550: the shipment
+    assert [out[n] for n in FIELDS[2:]] == [fields[n] for n in FIELDS[2:]]
+    light = {**fields, "package_weight_g": {**box, "value": {"min": 900, "max": 900}}}
+    assert pack_of(light, 2, _row("50002793"))["package_weight_g"]["value"] == {"min": 1100, "max": 1100}
+
+
+def test_pack_of_leaves_a_set_row_and_a_large_count_alone():
+    """A set row ships n boxes (shop_pricing.quote), n above PACK_MAX is the review's (multi_pack_large)."""
+    clubs = _soft("50002788")
+    assert pack_of(clubs, 2, _row("50002788")) == clubs
+    assert pack_of(_soft(), PACK_MAX + 1, _row("50002793")) == _soft() and pack_of(_soft(), 1) == _soft()
+
+
+def test_the_unit_row_key():
+    assert {r["category_id"] for r in load_table()["rows"] if r.get("unit") == "set"} == {
+        "50002788", "50002670", "50002783", "50002787"}
+    check_row({**ROW, "unit": "piece"})
+    with pytest.raises(CategoryDefaultsInvalid, match="unit"):
+        check_row({**ROW, "unit": "pair"})

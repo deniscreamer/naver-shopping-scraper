@@ -69,7 +69,7 @@ import json
 import os
 import re
 from collections import Counter
-from typing import Any, Callable, Mapping, TypedDict
+from typing import Any, Callable, Mapping, Sequence, TypedDict
 
 import apparel_sizes
 import attributes
@@ -85,12 +85,13 @@ from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CON
                                   product_over_package, profile_for, read_rows)
 from naver_variants import choose_variants
 from package_measures import (CategoryDefaultsInvalid, count_band, count_kind, current_bands, current_defaults,
-                              default_field, load_table, lofts, off_count, on_scale, package_kind, row_version)
+                              default_field, load_table, lofts, off_count, on_scale, pack_count, pack_of, package_kind,
+                              row_unit, row_version, PACK_MAX)
 from spec_variants import (check_specs, hide_title_model_rows, title_cut, title_lofts_not_sold, title_one_variant,
                            title_variant_tail, title_word_unproven)
 from review_clean import clean_reviews
-from shop_types import (CollectedLine, PreparedAddon, PreparedImage, PreparedPersonalization, PreparedProduct,
-                        PreparedRating, PreparedSource, PreparedVariant)
+from shop_types import (CollectedLine, PreparedAddon, PreparedImage, PreparedPack, PreparedPersonalization,
+                        PreparedProduct, PreparedRating, PreparedSource, PreparedVariant)
 from transform_shops import CategoryRules, ShopRules
 
 FORMAT = "prepared/5"           # 2 (2026-11-07): package fields may carry how / quote / flags / compared;
@@ -1726,6 +1727,46 @@ def _over_package(ov: dict[str, Any], row: dict[str, Any], profile: Any, title: 
             (max(limit[0], boxed[0]), min(limit[1], boxed[1])))
 
 
+def _packs(ov: dict[str, Any], title: str, category_id: str | None) -> list[dict[str, str]]:
+    """A multi-pack, sold as listed (the owner, 2026-11-28: "1+1 или набор из несколько штук ... не отбрасывать"):
+    each variant's count (package_measures.pack_count) -> its `pack` {count, from} and, in a piece row, its package
+    for n pieces in one carton (pack_of); in a set row (`unit: set`, the clubs) n sets ship as n boxes (`boxes`,
+    shop_pricing.quote: 5684497984's "1+1" of two full sets). Never a hold: note multi_pack, multi_pack_large above
+    PACK_MAX (the package not multiplied). Runs after the measures, so the piece's package is the one multiplied."""
+    row = _measures_row(category_id)
+    said: dict[str, int] = {}
+    large: list[str] = []
+    for v in ov["variants"]:
+        got = pack_count(row, title, " / ".join(v.get("options_ko") or []))
+        if not got or got[0] < 2:
+            continue
+        n, where = got
+        v["pack"] = {"count": n, "from": where, **({"boxes": n} if row_unit(row) == "set" and n <= PACK_MAX else {})}
+        if n > PACK_MAX:
+            large.append(f"{n} ({where})")
+        elif v.get("package"):
+            v["package"] = pack_of(v["package"], n, row)
+        said[f"{n} ({where})"] = said.get(f"{n} ({where})", 0) + 1
+    notes = [{"code": "multi_pack", "detail": ", ".join(
+        f"{k}" + (f" x{c}" if c != len(ov["variants"]) else "") for k, c in said.items())[:200]}] if said else []
+    if large:
+        notes.append({"code": "multi_pack_large", "detail": f"over {PACK_MAX}, the package of one: "
+                                                             + ", ".join(dict.fromkeys(large))[:150]})
+    return notes
+
+
+def product_pack(variants: Sequence[Mapping[str, Any]]) -> PreparedPack | None:
+    """The product's `pack` when every variant sells the same count (the title then states it), else None."""
+    packs = [v.get("pack") for v in variants]
+    if not packs or any(not p for p in packs) or len({p["count"] for p in packs if p}) != 1:
+        return None
+    first = packs[0] or {}
+    out: PreparedPack = {"count": first["count"], "from": first["from"]}
+    if first.get("boxes"):
+        out["boxes"] = first["boxes"]
+    return out
+
+
 def _stated_weights(ov: dict[str, Any], title: str, category_id: str | None, typed: str | None = None,
                     stated: list[str] | None = None) -> None:
     """The count check and the package check of the stated weights without the description's images (no sidecar,
@@ -2798,6 +2839,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
             notes += _images_unread(images_text)
     else:                                           # no description images read: the server's statements alone
         _stated_weights(ov, details["name"], category.get("id"), desc.get("text"), weight_rows)
+    notes += _packs(ov, details["name"], category.get("id"))     # a multi-pack, sold as listed (2026-11-28)
     nouns = _PRODUCT_NOUN_AXES.get(str(category.get("id")))
     vague = [o["name_ko"] for o in ov["options"] if _PLACEHOLDER_NAME_RE.match(o["name_ko"])
              or nouns and nouns.match(o["name_ko"])
@@ -3029,6 +3071,8 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         product["composition_ko"] = composition_rows(specs, details)
     if sizes is not None:
         product["sizes"] = sizes
+    if pack := product_pack(ov["variants"]):        # every variant one count: the title says it (2026-11-28)
+        product["pack"] = pack
     if pw is not None:                              # power.screen's answer: the payload's note and metafield
         product["power"] = pw                       # (shopify_payload), only when a text said something of power
     return {"format": FORMAT, "key": key, "shop": rules.shop.value, "status": "held" if held else "ready",

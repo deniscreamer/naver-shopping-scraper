@@ -37,7 +37,8 @@ The rule:
      code with the same brand (a store-name brand counts as none; the model name, the title and the 품번 spec row with
      its hyphens dropped, 2026-11-27; one code the other's plus a colour suffix that is a word of the other's title,
      AGGUUSB06 / AGGUUSB06MU, 2026-11-27); no combo set, no clash of kind, bag, hand, gender,
-     length, ages or piece counts; held like 4. In apparel also an article code in both products' option values
+     length, ages or piece counts, and never two pack counts ("[1+1]" against the single, title_pack, 2026-11-28);
+     held like 4. In apparel also an article code in both products' option values
      (option_codes, 2026-11-24: Adidas IQ2919 listed twice by one seller), one store or two.
 
 Index: built at a job's start from the publication ledger (published products, drafts awaiting review included
@@ -119,6 +120,30 @@ def dedupe_category(category: str) -> str:
     return min((category, *together(category))) if category else category
 
 
+@functools.lru_cache(maxsize=None)
+def _measures_rows() -> dict[str, dict[str, Any]]:
+    from package_measures import load_table
+    return {str(r["category_id"]): r for r in load_table().get("rows", [])}
+
+
+def title_pack(name: str | None, leaf: str, variants: list[str | None] | None = None) -> int:
+    """The pieces one order sells (package_measures.pack_count, the leaf's row, as the transform reads it): every
+    variant's count when they agree, else 1; "[1+1]" 2; none 1 (2026-11-28, the owner: a multi-pack is sold as
+    listed, so it is another item than the single). The variants matter in a club row: "1+1 ... MG4 웨지 세트" whose
+    values say "(2개세트)" (13699940318) is one set of two wedges, not two sets."""
+    from package_measures import pack_count
+    row = _measures_rows().get(str(leaf))
+    names: list[str | None] = list(variants) if variants else [None]
+    counts = {(got[0] if (got := pack_count(row, name, v)) else 1) for v in names}
+    return counts.pop() if len(counts) == 1 else 1
+
+
+def _packs_differ(a: dict[str, Any], b: dict[str, Any]) -> bool:
+    """Two pack counts are never one item (2026-11-28): Heal Creek 7271544323 (one travel cover, 27,000 KRW) and
+    11146858238 ("[1+1]", two covers, 51,500 KRW) of store 101400202 are two listings, PRICE_RATIO lets 2x through."""
+    return (a.get("pack") or 1) != (b.get("pack") or 1)
+
+
 def entry(line: dict[str, Any], status: str = "job", catalogs: dict[str, str | None] | None = None) -> dict[str, Any]:
     """What the rule needs of a collected record (job.py's kept line): key, store, category, title key, price, grade,
     review count, photos' source hashes (the first one apart), variant values, variant count; the Naver catalog
@@ -152,6 +177,8 @@ def entry(line: dict[str, Any], status: str = "job", catalogs: dict[str, str | N
             "free": {m.group(1) for m in _FREE_NUM.finditer(unicodedata.normalize("NFKC", name or "").lower())},
             # the free numbers that count clubs or pieces ("10개", "9종", "14pcs"): a variant spelling them is no excuse
             "counts": {m.group(1) for m in _COUNT_NUM.finditer(unicodedata.normalize("NFKC", name or "").lower())},
+            "pack": title_pack(name, leaf, [" / ".join(str(o) for o in v.get("options") or [v.get("name") or ""])
+                                            for v in variants]),      # "1+1": 2 (2026-11-28, _packs_differ)
             # same_listing (2026-11-16): the first photos in order, the variants the shop sells, the variants' numbers
             "lead": tuple(f["source_sha256"] for f in files[:LEAD_PHOTOS]),
             "sold": _sold(variants, leaf, parts[0] if len(parts) > 3 else "", _axes(specs)),
@@ -330,7 +357,7 @@ def same_item(a: dict[str, Any], b: dict[str, Any], loose: set[str] | frozenset[
     option values (the same brand when both name one; one store too), and no clash of club kind, hand, gender, length or bag between the titles."""
     if a.get("category") != b.get("category") or a.get("key") == b.get("key"):
         return None
-    if not price_ok(a, b):
+    if not price_ok(a, b) or _packs_differ(a, b):
         return None
     why = None
     same_brand = not a.get("brand") or not b.get("brand") or a["brand"] == b["brand"]
@@ -614,7 +641,7 @@ def strong(a: dict[str, Any], b: dict[str, Any]) -> bool:
     """One product whatever the titles: the same category, photos shared >= STRONG_PHOTOS, variants alike >=
     VARIANTS_JACCARD, and no clash of club kind, hand, gender, bag or free numbers between the titles; or one
     listing copied (same_listing)."""
-    if a.get("category") != b.get("category"):
+    if a.get("category") != b.get("category") or _packs_differ(a, b):
         return False
     s = signals(a, b)
     if s["photos"] < STRONG_PHOTOS:
@@ -678,7 +705,8 @@ def possible(a: dict[str, Any], b: dict[str, Any]) -> bool:
     right-hand hybrid, junior sets of several sizes)."""
     same = bool(a["tkey"]) and a["tkey"] == b["tkey"] or bool(a.get("skey")) and a.get("skey") == b.get("skey") \
         or bool(a.get("tail")) and a.get("tail") == b.get("tail") or alike(a, b) or strong(a, b)
-    return same and a["channel"] != b["channel"] and a["key"] != b["key"] and price_ok(a, b)
+    return same and a["channel"] != b["channel"] and a["key"] != b["key"] and price_ok(a, b) \
+        and not _packs_differ(a, b)
 
 
 # one UPC under titles that agree (2026-11-17, the wedge review: 14 groups of published wedge sets, 25 extra copies,

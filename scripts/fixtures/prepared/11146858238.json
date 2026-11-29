@@ -1,0 +1,669 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101400202:11146858238",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "5 of 5 kept (rating_only 1, short 4); 3 trimmed"
+  },
+  {
+   "code": "multi_pack",
+   "detail": "2 (title 1+1)"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "옵션"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3500 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/072ara/products/11146858238",
+  "channel_no": "101400202",
+  "product_id": "11146858238",
+  "category_id": "50002793"
+ },
+ "product": {
+  "title_ko": "[1+1] 힐크릭 골프 항공커버 트래블커버 레터링디자인",
+  "brand_ko": "힐크릭",
+  "brand_source": "specs:브랜드",
+  "attributes": {
+   "gender": {
+    "value": "unisex",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "row:성별",
+      "value": "unisex",
+      "text": "남녀공용"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "골프 항공커버 여행백"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [
+   {
+    "name_ko": "옵션",
+    "values_ko": [
+     "레드+레드",
+     "블랙+블랙",
+     "레드+블랙"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"레드+레드\"]",
+    "naver_variant_id": "52400530435",
+    "options_ko": [
+     "레드+레드"
+    ],
+    "price_krw": 51500,
+    "price_usd": "51.50",
+    "sku": "FW-c9ebff4550531a4a10afdc21",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 600,
+      "central": 1100,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 550
+      }
+     },
+     "package_weight_g": {
+      "low": 800,
+      "central": 1400,
+      "high": 2400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 850
+      }
+     },
+     "package_length_mm": {
+      "low": 250,
+      "central": 380,
+      "high": 500,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28"
+     },
+     "package_width_mm": {
+      "low": 200,
+      "central": 280,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 160,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"블랙+블랙\"]",
+    "naver_variant_id": "52400530436",
+    "options_ko": [
+     "블랙+블랙"
+    ],
+    "price_krw": 51500,
+    "price_usd": "51.50",
+    "sku": "FW-fd8e23b2d41b8ff35ea7717f",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 600,
+      "central": 1100,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 550
+      }
+     },
+     "package_weight_g": {
+      "low": 800,
+      "central": 1400,
+      "high": 2400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 850
+      }
+     },
+     "package_length_mm": {
+      "low": 250,
+      "central": 380,
+      "high": 500,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28"
+     },
+     "package_width_mm": {
+      "low": 200,
+      "central": 280,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 160,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"레드+블랙\"]",
+    "naver_variant_id": "52400530437",
+    "options_ko": [
+     "레드+블랙"
+    ],
+    "price_krw": 51500,
+    "price_usd": "51.50",
+    "sku": "FW-30bfd560086c9e926a92ce9b",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 600,
+      "central": 1100,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 550
+      }
+     },
+     "package_weight_g": {
+      "low": 800,
+      "central": 1400,
+      "high": 2400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 850
+      }
+     },
+     "package_length_mm": {
+      "low": 250,
+      "central": 380,
+      "high": 500,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28"
+     },
+     "package_width_mm": {
+      "low": 200,
+      "central": 280,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 160,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 27,
+      "approved_by": "agent",
+      "approved_at": "2026-11-28",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   }
+  ],
+  "pricing": {
+   "base_krw": 51500,
+   "original_krw": 51500,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "티엘씨코리아"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "힐크릭"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리에스테르, PVC, 자카드, 나일론"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "방수커버, 소프트커버"
+   },
+   {
+    "label_ko": "성별",
+    "value_ko": "남녀공용"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 5
+  },
+  "reviews": [
+   {
+    "id": "4970713782",
+    "score": 5,
+    "text_ko": "담당지님께서 카카오 채널 상품도 너무 깔끔 해요",
+    "created_at": "2026-05-07T11:08:57Z",
+    "writer": "pils********",
+    "photos": [
+     "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-image-87bb7a8aaa7784e8.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-avatar-446184d7cd7dc63f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 20,
+    "text_original_ko": "담당지님께서 카카오 채널 상담도 잘 해주시고 상품도 너무 깔끔 해요",
+    "text_cut": [
+     "seller"
+    ]
+   },
+   {
+    "id": "4970658396",
+    "score": 5,
+    "text_ko": "상품도 너무 좋았답니다.\n단체로 70개 주문 하였는데 상당도 친철 하네요",
+    "created_at": "2026-05-07T10:21:49Z",
+    "writer": "pils********",
+    "photos": [
+     "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-image-87bb7a8aaa7784e8.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-avatar-446184d7cd7dc63f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 22,
+    "text_original_ko": "빠른배송에 너무 감사해요.\n상품도 너무 좋았답니다.\n단체로 70개 주문 하였는데 상당도 친철 하네요",
+    "text_cut": [
+     "filler",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4969735246",
+    "score": 5,
+    "text_ko": "70개 주문하였는데 수량도 정확하고 너무 감사합니다",
+    "created_at": "2026-05-06T09:20:26Z",
+    "writer": "pils********",
+    "photos": [
+     "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-image-87bb7a8aaa7784e8.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-avatar-446184d7cd7dc63f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 20,
+    "text_original_ko": "70개 주문하였는데 수량도 정확하고 빠른 배송에 너무 감사합니다,",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4900456440",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2026-02-03T08:15:22Z",
+    "writer": "idpl****",
+    "photos": [
+     "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-image-645aa14eb4776316.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "rating_only",
+    "text_quality": 15,
+    "text_original_ko": "잘받았습니다  감사합니다",
+    "text_cut": [
+     "filler",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4649681208",
+    "score": 5,
+    "text_ko": "단체여행 함께 구매했어요",
+    "created_at": "2025-01-24T23:37:06Z",
+    "writer": "giel****",
+    "photos": [
+     "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-image-224b2e622f3cccde.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11146858238/fairwardgolf-review-avatar-ce5352cc7e59e0be.webp",
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "short",
+    "text_quality": 17
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11146858238/fairwardgolf-11146858238-001-5bad8786302e725b.webp",
+    "sha256": "5bad8786302e725bf49503afde1d6af3e0b8fad0398a3a5b262a7eae9289b71e",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11146858238/fairwardgolf-11146858238-002-8559366a1a472751.webp",
+    "sha256": "8559366a1a4727511c9fa60867c3bd68f71078be3c8490f1e8ce15e934fc0fa5",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11146858238/fairwardgolf-11146858238-003-83bd7f7d6cf9a269.webp",
+    "sha256": "83bd7f7d6cf9a269a1a0b68f358e308c5676d7383f3fe742897062cfe1fc4776",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11146858238/fairwardgolf-11146858238-004-0b2b5635f4ee2cb2.webp",
+    "sha256": "0b2b5635f4ee2cb2812bb3bc97a1ee653ac065000cfdd4214c922b39d5045827",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/11146858238/fairwardgolf-11146858238-005-47ba1176b8cc9975.webp",
+    "sha256": "47ba1176b8cc99750eea711542d02eed077d422760cb9a80ea49f6a64954ce55",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/11146858238/fairwardgolf-11146858238-006-e9c93582fafa04d5.webp",
+    "sha256": "e9c93582fafa04d5515aef2ded09c2ec35a6ddc6afcaa0f4f1afc861148a6937",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3500,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3500,
+   "extra_fee_area3": 3500,
+   "policy_text": "제주 추가 3,500원, 제주 외 도서지역 추가 3,500원",
+   "lead_time": {
+    "seller_average_days": 1.3076923,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": true,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": "11.30.(월)"
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260316_89/1773642235870lTv07_JPEG/p-11094328782-s-5-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20260316_63/1773642235868YgdUs_JPEG/p-11094328782-s-5-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20260316_157/1773642235972j9CW8_JPEG/p-11094328782-s-5-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20260316_65/1773642235948hA4zS_JPEG/p-11094328782-s-5-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20260316_184/17736422359606HnSc_JPEG/p-11094328782-s-5-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20260316_178/1773642235967KLk69_JPEG/p-11094328782-s-5-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20260316_259/1773642236030ALbze_JPEG/p-11094328782-s-5-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20260316_143/1773642235968dMx2c_JPEG/p-11094328782-s-5-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20260316_116/1773642236072jPDbr_JPEG/p-11094328782-s-5-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20260316_218/1773642236055vswsG_JPEG/p-11094328782-s-5-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20260316_269/1773642236102daeG2_JPEG/p-11094328782-s-5-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20260316_50/1773642236071F0zYC_JPEG/p-11094328782-s-5-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20260316_264/1773642236222efOhF_JPEG/p-11094328782-s-5-A-12.jpg",
+   "https://shop-phinf.pstatic.net/20260316_57/1773642236160Ok48h_JPEG/p-11094328782-s-5-A-13.jpg",
+   "https://shop-phinf.pstatic.net/20260316_193/1773642236167lCnzr_JPEG/p-11094328782-s-5-A-14.jpg",
+   "https://shop-phinf.pstatic.net/20260316_50/1773642236240rIR0f_JPEG/p-11094328782-s-5-A-15.jpg",
+   "https://shop-phinf.pstatic.net/20260316_139/17736422361588dA97_JPEG/p-11094328782-s-5-A-16.jpg",
+   "https://shop-phinf.pstatic.net/20260316_210/1773642236245Md75f_JPEG/p-11094328782-s-5-A-17.jpg",
+   "https://shop-phinf.pstatic.net/20260316_222/1773642236221wwUt9_JPEG/p-11094328782-s-5-A-18.jpg",
+   "https://shop-phinf.pstatic.net/20260316_258/1773642236256L1Omo_JPEG/p-11094328782-s-5-A-19.jpg",
+   "https://shop-phinf.pstatic.net/20260316_79/1773642236275fYnLC_JPEG/p-11094328782-s-5-A-20.jpg",
+   "https://shop-phinf.pstatic.net/20260316_242/1773642236275nkpfs_JPEG/p-11094328782-s-5-A-21.jpg",
+   "https://shop-phinf.pstatic.net/20260316_171/17736422363188heIz_JPEG/p-11094328782-s-5-A-22.jpg",
+   "https://shop-phinf.pstatic.net/20260316_21/1773642236307Tv1ac_JPEG/p-11094328782-s-5-A-23.jpg"
+  ],
+  "description_dropped": [],
+  "pack": {
+   "count": 2,
+   "from": "title 1+1"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:5586262da307bb22",
+   "kind": "title",
+   "ko": "[1+1] 힐크릭 골프 항공커버 트래블커버 레터링디자인"
+  },
+  {
+   "id": "brand:38794cdfb436b90a",
+   "kind": "brand",
+   "ko": "힐크릭"
+  },
+  {
+   "id": "option_name:cb076d9796f531e2",
+   "kind": "option_name",
+   "ko": "옵션"
+  },
+  {
+   "id": "option_value:909a7eb79c88ca45",
+   "kind": "option_value",
+   "ko": "레드+레드"
+  },
+  {
+   "id": "option_value:89617adbfb2d45ce",
+   "kind": "option_value",
+   "ko": "블랙+블랙"
+  },
+  {
+   "id": "option_value:1970f4a0cdea97d7",
+   "kind": "option_value",
+   "ko": "레드+블랙"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:b1059bf5ea970763",
+   "kind": "spec_value",
+   "ko": "티엘씨코리아"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:38794cdfb436b90a",
+   "kind": "spec_value",
+   "ko": "힐크릭"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:3a9f6b693294fc05",
+   "kind": "spec_value",
+   "ko": "폴리에스테르, PVC, 자카드, 나일론"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:1349807d7ab69036",
+   "kind": "spec_value",
+   "ko": "방수커버, 소프트커버"
+  },
+  {
+   "id": "spec_label:b6eec4943f7543e8",
+   "kind": "spec_label",
+   "ko": "성별"
+  },
+  {
+   "id": "spec_value:e012efbcc2aa417e",
+   "kind": "spec_value",
+   "ko": "남녀공용"
+  },
+  {
+   "id": "review:a35e91093d7bc537",
+   "kind": "review",
+   "ko": "담당지님께서 카카오 채널 상품도 너무 깔끔 해요"
+  },
+  {
+   "id": "review:d07cc5ce9e97c1cb",
+   "kind": "review",
+   "ko": "상품도 너무 좋았답니다.\n단체로 70개 주문 하였는데 상당도 친철 하네요"
+  },
+  {
+   "id": "review:dc07ac624b28caa0",
+   "kind": "review",
+   "ko": "70개 주문하였는데 수량도 정확하고 너무 감사합니다"
+  },
+  {
+   "id": "review:874ab648eccff4a0",
+   "kind": "review",
+   "ko": "단체여행 함께 구매했어요"
+  }
+ ]
+}

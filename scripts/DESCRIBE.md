@@ -30,7 +30,8 @@ their sources, 15 had a wrong club list or count, a fact of one choice told of a
 the answer needs the sources compared and the clubs added up ("Which model" below). The script works before and after the request:
 
 - **Before** (`packet`): what is sold goes first (the facts and the options of the variants we publish, the free
-  required choices), then the English the shop already shows (title, brand, spec rows, option values: the
+  required choices; a multi-pack's "Pieces per order: n", the product's `pack`, 2026-11-28: the buyer receives n,
+  said in the intro and listed in `included` where the profile has it; the system prompt unchanged), then the English the shop already shows (title, brand, spec rows, option values: the
   description names the product as its title does; the spec rows are the prepared ones, the seller's after the
   owner's corrections in `<shop>/specs_by_owner.json`, so run `translate.py <shop> --offline` before; a template row
   the owner has not corrected reaches the description: 12748958200 / 12748958492 say men's, 2026-11-18), then the seller's typed text and the OCR blocks of the
@@ -132,7 +133,7 @@ size word with a size after it or a Korean size is cut; "Choice of colors and si
 The answers are kept in `shops/<shop>/translation/descriptions.jsonl` (append-only; fields, HTML, what was cut
 and why, conflicts, the origin decision, the model, the time; `generated: model` for a later Merchant feed, where
 Google asks for AI-written text to be declared; `source_sha256`, the hash of the whole packet, and since 2026-11-19
-`parts`, `{part: sha256}` of the packet's parts that exist: title, brand, sold, options, origin, hints, gifts, specs,
+`parts`, `{part: sha256}` of the packet's parts that exist: title, brand, sold, options, pack (2026-11-28), origin, hints, gifts, specs,
 seller_text, images_text, image_tables, so `sweep.py` can say which part made a row stale). A product with a row is not asked again; a row whose source
 changed is reported `stale` and kept (`--force` asks again). `publish.py` puts the row's HTML into the payload and
 into the publish digest only when the product has a row, so a product without one keeps its digest. Products

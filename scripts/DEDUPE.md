@@ -94,7 +94,10 @@ the run starts:
   translation: agency_no_brand, single_only, 2026-11-15) leaves it again.
 - **A possible duplicate:** the same category and the same set of title words (case, signs and order ignored, what
   is in brackets kept: `27ZXI-RKT LS` is not `27ZXI-RKT`, `Qi4D MAX` is not `Qi4D`), another store, prices within x2
-  (`PRICE_RATIO`). The same **spaced key** counts too (2026-11-17, C43: `spaced_key`, Miura Forged Black QPQ
+  (`PRICE_RATIO`), the same pack count (2026-11-28, the owner: a multi-pack is sold as listed, so "[1+1]" is
+  another item than the single: `title_pack`, `_packs_differ`, also in `strong` and `same_item`; Heal Creek
+  7271544323, one cover, and 11146858238, two, of one store; a club row's "1+1" whose values name the clubs counts
+  one, 13699940318). The same **spaced key** counts too (2026-11-17, C43: `spaced_key`, Miura Forged Black QPQ
   11585620683 / 11585678496): adjacent Hangul words joined ('샤프트 선택' = '샤프트선택'), never across a digit or a
   Latin word ('(3~5세)' is not '35세'), and a brand+코리아 word dropped when the brand itself is a title word
   (미우라코리아 with 미우라; 던롭코리아정품 stays).
@@ -268,3 +271,8 @@ the run starts:
   + JPX925 combinations). Left out: constant option positions (they change decisions across stores), one listing
   inside another (a single colour), the package measures (another seller's other colour has the same size and
   weight) and the core title key (fuzzy). The next job runs `--dedupe log` first (the owner's yes, the same day).
+
+2026-11-28 (the owner: multi-packs sold as listed): different pack counts are never one item (`title_pack`, read
+as the transform reads it, `package_measures.pack_count`). Measured on the whole ledger before and after: the
+groups and the owner's reviewed versions unchanged (169 lines, BG-100 and REVA `strong` False, `confirm` True), the
+`--report` the same; 6 published or withdrawn products count 2.

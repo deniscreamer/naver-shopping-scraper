@@ -508,6 +508,34 @@ def one_variant_word(word: str, options: list[dict[str, Any]], fit: bool = False
     return False
 
 
+# a multi-pack (2026-11-28, the owner: 1+1 and N-piece sets are sold as listed): the transform's product `pack`
+# (every variant one count). The title states the count once, as US shops do: "2-Pack" ("1+1" = 2, "2+1" = 3, N개입,
+# N팩), N켤레 "N Pairs"; never "1+1", "Buy 1 Get 1" or "BOGO" (13375788729 went out as "... (Buy 1 Get 1)", Heal
+# Creek 11146858238 as "Heal Creek Lettering Golf Travel Cover", one cover). Told per item (the context) and checked
+# (verify), the system prompt unchanged
+PACK_PROMO_EN = re.compile(r"(?i)(?<![\d.])\d\s*\+\s*\d(?![\d.])|\bbuy\s*(?:1|one)\s*get\s*(?:1|one)\b|\bbogo\b")
+
+
+def pack_word(pack: dict[str, Any]) -> str:
+    """The English count of a product's pack: "2-Pack", "2 Pairs" (N켤레)."""
+    n = int(pack["count"])
+    return f"{n} Pairs" if "켤레" in str(pack.get("from") or "") else f"{n}-Pack"
+
+
+def pack_title(item: dict[str, Any], pack: dict[str, Any]) -> None:
+    """A title item of a multi-pack: the context says the count, the title's own pack words need not survive (their
+    digits: "1+1" is "2-Pack"), verify wants the count (item["pack"])."""
+    word = pack_word(pack)
+    said = [item["context"]] if item.get("context") else []
+    said.append(f"sold as a pack of {pack['count']} (one order, {pack['count']} pieces): say '{word}' once in the "
+                "title; never 1+1, Buy 1 Get 1 or BOGO")
+    item["context"] = "; ".join(said)
+    item["pack"] = word
+    source = str(pack.get("from") or "")
+    if source.startswith("title "):
+        item["drop"] = [*(item.get("drop") or []), source[len("title "):]]
+
+
 def title_year(item: dict[str, Any]) -> None:
     """The model year and NEW / 신상 of a title outside the clubs (TITLE_KEEPS_YEAR; the owner 2026-11-28): told to the
     model, the year's digits freed from the number check, a model year ("2025년형") and NEW from the check whole, the
@@ -766,6 +794,8 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
             if seasons:
                 item["drop"] = [*(item.get("drop") or []), *seasons]
             garment_title(item, str(category), product, season_codes)
+        if kind == "title" and product.get("pack"):
+            pack_title(item, product["pack"])
         if kind == "title" and again and context:
             item["context"] = "; ".join([*([item["context"]] if item.get("context") else []), context])
         if kind == "option_name" and ko in placeholders:
@@ -918,6 +948,10 @@ def verify(items: list[dict[str, Any]], text: str) -> tuple[dict[str, str], list
             # 2026-11-22, the men's tops pilot: "[울시] ... 2종 택1" (one knit, a choice of 2) went out as "... 2 pcs,
             # Choose 1" and "Choose 1 of 4 pcs" though the brief says leave the choice out: it reads as a bundle
             problems.append("a choice of styles (N종 택1) is no pack: leave it out of the title, no pcs / Choose")
+        if item.get("pack") and not re.search(rf"(?i)(?<![\w-]){re.escape(item['pack'])}(?![\w-])", out):
+            problems.append(f"the pack count: write '{item['pack']}' once")
+        if item.get("pack") and PACK_PROMO_EN.search(out):
+            problems.append(f"a pack is no Buy 1 Get 1: write '{item['pack']}', never 1+1 / Buy 1 Get 1 / BOGO")
         lost_codes = sorted(c for c in codes(checked) if c not in out.upper() and c not in (item.get("free_codes") or ()))
         if lost_codes:
             problems.append("codes lost: missing " + ", ".join(lost_codes))

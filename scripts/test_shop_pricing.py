@@ -677,3 +677,17 @@ def test_a_folded_garment_is_priced_in_its_box(category, kind, krw, billable, st
     b = q.breakdown
     assert b is not None and (b["box"]["billableKg"], b["box"]["stepKg"], b["coefficient"], q.price) == (
         billable, step, "1.10", price)
+
+
+def test_a_set_rows_pack_ships_n_boxes():
+    """5684497984 "1+1" of two full sets (2026-11-28, the owner: sold as listed): the variant's pack of 2 boxes pays
+    two boxes' delivery and fees, each box one set's; the box itself is unchanged."""
+    with open(os.path.join(FIXTURES, "5684497984.json"), encoding="utf-8") as f:
+        fixture = json.load(f)
+    one = fixture["variants"][0]
+    two = {**one, "pack": {"count": 2, "from": "title 1+1", "boxes": 2}}
+    a, b = SHOP.quote(one, fixture["product"]), SHOP.quote(two, fixture["product"])
+    assert Decimal(b.breakdown["deliveryUsd"]) == 2 * Decimal(a.breakdown["deliveryUsd"])
+    assert Decimal(b.breakdown["feeUsd"]) == 2 * Decimal(a.breakdown["feeUsd"])
+    assert b.breakdown["box"] == {**a.breakdown["box"], "boxes": 2} and "boxes" not in a.breakdown["box"]
+    assert (a.price, b.price) == (2099, 2899) and b.cost == a.cost       # $742.90 a box (the tariff of the day)

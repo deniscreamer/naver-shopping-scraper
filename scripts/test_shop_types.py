@@ -19,7 +19,7 @@ PREPARED, COLLECTED = os.path.join(FX, "prepared"), os.path.join(FX, "collected"
 NAMES = sorted(n for n in os.listdir(PREPARED) if n.endswith(".json"))
 RUN_TRANSFORM_ADDS = {"description_images_text"}
 CATEGORY_ADDS = {"composition_ko", "sizes"}               # CategoryRules.composition only (knit cardigans, 2026-11-19)
-FOUND_ONLY = {"power"}                                     # only when a text speaks of power (power.py, 2026-11-28)
+FOUND_ONLY = {"power", "pack"}         # a text speaks of power (power.py, 2026-11-28); a multi-pack (transform, 2026-11-28)
 
 
 def test_there_are_golden_products():

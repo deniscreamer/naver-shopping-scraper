@@ -679,10 +679,32 @@ weight is taken all the same; when that product weight is the seller's own (4-5)
 ["below_contents"]` (a box weighs at least what is in it: two statements of the seller, the operator decides); since
 2026-11-17 the transform then puts the product weight back ([No product weight above the package](#no-product-weight-above-the-package)).
 
+## A multi-pack (2026-11-28)
+
+The owner, 2026-11-28: "1+1" and sets of several pieces are normal in Korea and are sold as listed, never dropped
+or held for it. `package_measures.pack_count(row, title, variant)` reads the pieces one order sells: an a+b token
+standing alone ("[1+1]", "(1+1)", "2+1": 2, 3; never "7+9+PW", "5 +1인치", "52도+56도"); in a row whose `unit` is
+"piece" (the default) also N개입, N팩, N개 세트 / 묶음 / 구성, N장, N매, N벌, N켤레, N족, and a bare N개 in a
+variant's value ("pcs" never: "땀패드 3PCS" is a gift). The variant's own count comes first ("1개" / 단품 sells one);
+the title's when the variant counts nothing. The four club rows carry `"unit": "set"` (50002788, 50002670,
+50002783, 50002787): their N개 / N팩 / N개입 count clubs, so only the a+b token is read, and only when the variant
+names no clubs (13699940318's "52도... +56도... (2개세트)" is one set of two wedges).
+
+`transform._packs` (after the measures) gives the variant `pack` {count, from} and the note `multi_pack` (never a
+hold). In a piece row `pack_of` makes the package n pieces in one carton: the product weight x n, the package
+weight + (n - 1) x the product (one carton's overhead), the box's shortest side x n, the sides sorted again; a
+seller's packed weight is kept (raised to at least n x the product), his packed box is kept; each changed field
+carries `pack` {count, one}. Heal Creek 11146858238's soft cover: 1100 / 1400 g, 38 x 28 x 16 cm. In a set row the
+package stays one set's and the variant's `pack.boxes` is n: `shop_pricing.quote` prices n boxes (5684497984's two
+full sets: two boxes of $742.90). Above 10 pieces the package is not multiplied (note `multi_pack_large`, for the
+review). The product carries `pack` when every variant has the same count (the title then says "2-Pack":
+TRANSLATION.md). Measured 2026-11-28 on the shop's 5,064 products: 7 change, all by a title's "1+1" (5627070774,
+13227297211, 13094035472, 5684497984, 13375788729 live; 11146858238 withdrawn and held; 13331021498 held
+size_unmapped); none is resent until the owner's word.
+
 ## Known limits
 
-Left as they are (2026-11-10). A "1+1" listing ships two sets and is weighed as one
-(5684497984: about half its weight). A table is not bound to a variant: of several whole tables the lightest
+Left as they are (2026-11-10). A table is not bound to a variant: of several whole tables the lightest
 stands for every variant (the S세트 variants of 11659201020 and 5543663553 get the R row, about 300-350 g under;
 the two women's variants of 7674852369 get the men's twelve clubs). On a page of several models the bag's
 weight may be another model's bag (12696567111: the XR24 stand bag's 4.1 kg on the XR26 set) and the longest

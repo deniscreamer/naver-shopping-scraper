@@ -127,6 +127,23 @@ def test_a_repeated_option_at_one_price_is_one_option():
     assert [o["name"] for o in out["productOptions"]] == ["Flex", "Flex 2"] and len(out["variants"]) == 4
 
 
+def test_a_packs_repeated_option_is_kept_one_per_piece():
+    """5684497984 "1+1" of two full sets, each with its own flex (2026-11-28, the owner: multi-packs sold as listed):
+    the product's pack of 2 keeps both options, so the buyer picks the second set's flex too."""
+    prepared, translated, placement = _product(available=(True, True, True, True))
+    p = prepared["product"]
+    p["pack"] = {"count": 2, "from": "title 1+1", "boxes": 2}
+    p["options"] = [{"name_ko": "옵션 1", "values_ko": ["S", "SR"]}, {"name_ko": "옵션 2", "values_ko": ["S", "SR"]}]
+    for v, pick in zip(p["variants"], (["S", "S"], ["S", "SR"], ["SR", "S"], ["SR", "SR"])):
+        v["options_ko"], v["price_krw"] = pick, 880000
+    translated["en"].update(_en([("option_name", "옵션 1", "Flex"), ("option_name", "옵션 2", "Flex"),
+                                 ("option_value", "S", "S"), ("option_value", "SR", "SR")]))
+    out = _build(prepared, translated, placement)
+    assert [o["name"] for o in out["productOptions"]] == ["Flex", "Flex 2"] and len(out["variants"]) == 4
+    p["pack"] = {"count": 3, "from": "title 2+1"}                             # a third piece has no option: merged
+    assert [o["name"] for o in _build(prepared, translated, placement)["productOptions"]] == ["Flex"]
+
+
 def test_variant_price_cost_weight_and_metafields():
     v = _build(*_product())["variants"][0]
     assert v["price"] == "819.00" and v["inventoryItem"]["cost"] == "9.00" and "compareAtPrice" not in v

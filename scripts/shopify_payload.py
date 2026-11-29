@@ -479,13 +479,21 @@ def _sizes_after_twins(before: dict[str, Any], after: dict[str, Any]) -> dict[st
 def _twins(product: dict[str, Any], en: English) -> dict[str, Any]:
     """The product with a repeated option made one: same English name, same values, and no price depends on the
     repeat (5684497984, "1+1": two "Driver / Wood / Hybrid Flex" options, 4 variants at one price -> 2). Per choice
-    of the other options the variant kept is the one whose repeat equals the option it repeats; buyable if any is."""
+    of the other options the variant kept is the one whose repeat equals the option it repeats; buyable if any is.
+    A multi-pack's repeat is kept (2026-11-28, the owner: sold as listed): when the option and its repeats are as
+    many as the product's `pack` count, each is one piece's choice (5684497984's two sets, each with its own flex);
+    _options names the second "<name> 2"."""
     options = product.get("options") or []
+    pack = int((product.get("pack") or {}).get("count") or 1)
     for j in range(1, len(options)):
         for i in range(j):
             if options[i]["values_ko"] != options[j]["values_ko"] or \
                     en("option_name", options[i]["name_ko"]) != en("option_name", options[j]["name_ko"]):
                 continue
+            if pack > 1 and pack == sum(o["values_ko"] == options[i]["values_ko"]
+                                        and en("option_name", o["name_ko"]) == en("option_name", options[i]["name_ko"])
+                                        for o in options):
+                continue                        # one choice per piece of the pack
             groups: dict[tuple[str, ...], list[dict[str, Any]]] = {}
             for v in product["variants"]:
                 picked = list(v.get("options_ko") or [])

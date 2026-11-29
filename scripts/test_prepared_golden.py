@@ -22,6 +22,9 @@ skirt-only variant light, 8785829126's coat variants the row's) and a two-piece 
 2026-11-28, the power screen (power.py), with their sidecars: Flextail's pump 13548176584 (Amazon's "Battery Type |
 Lithium-ion", nothing on removability: product.power rechargeable_unknown, note batteries_removed; held not_wedge_set
 as before), and two that say nothing: Amazon's "배터리 포함 | 아니요" (9892559800), PGM's bag named 레이저 (6502624011).
+2026-11-28, multi-packs sold as listed, with their sidecars: Heal Creek's "[1+1]" travel covers 11146858238 (two soft
+covers in one carton, 1100 / 1400 g, 38 x 28 x 16 cm) and 김영주골프's "1+1" pants 13094035472 (two pairs, note
+multi_pack, product.pack).
 
 fixtures/description_images/<product id>.json: the description images' OCR sidecars of the same products
 (description_images.py with RapidOCR on the images downloaded 2026-11-07), read by the transform as

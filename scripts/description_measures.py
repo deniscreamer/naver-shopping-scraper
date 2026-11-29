@@ -105,9 +105,11 @@ models or more a weight no rule leaves to one is not filled (PXG 7223000254's Ca
 A pair of shoes (2026-11-27, a row's `pair_of` block, 50001740; pair_weight): the product's weight is the pair, from
 the labelled grams of one shoe (x2) or of the pair, for the whole product; the package the pair + the block's carton.
 
-Known limits (2026-11-10, left as they are): a "1+1" listing ships two sets and is weighed as one (5684497984);
-a table is not bound to a variant: of several whole tables the lightest stands for every variant (the S set of
-11659201020 and 5543663553 gets the R row; the women's variants of 7674852369 the men's twelve clubs); on a
+A multi-pack ("1+1", N개입) is one piece's package here; the transform makes it n pieces' afterwards (2026-11-28,
+package_measures.pack_of; a club row's n sets ship as n boxes: 5684497984).
+
+Known limits (2026-11-10, left as they are): a table is not bound to a variant: of several whole tables the
+lightest stands for every variant (the S set of 11659201020 and 5543663553 gets the R row; the women's variants of 7674852369 the men's twelve clubs); on a
 page of several models the bag's weight may be another model's bag (12696567111) and the longest driver stands
 for every variant.
 

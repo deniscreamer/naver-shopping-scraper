@@ -1,0 +1,1872 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500025734:13094035472",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 4 trimmed"
+  },
+  {
+   "code": "multi_pack",
+   "detail": "2 (title 1+1)"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 2500 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/ezbuy/products/13094035472",
+  "channel_no": "500025734",
+  "product_id": "13094035472",
+  "category_id": "50002801"
+ },
+ "product": {
+  "title_ko": "1+1 봄 여름 가을 골프 바지 남자 골프웨어 필드 스윙 팬츠 남자 밴딩(M7OPSP05)",
+  "brand_ko": "김영주스포츠",
+  "brand_source": "specs:브랜드",
+  "attributes": {
+   "gender": {
+    "value": "mens",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "row:성별",
+      "value": "mens",
+      "text": "남성용"
+     },
+     {
+      "source": "title",
+      "value": "mens",
+      "text": "1+1 봄 여름 가을 골프 바지 남자 골프웨어 필드 스윙 팬츠 남자 밴딩(M7OPSP05)"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "가을 스트레치 골프 바지"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "베이지+베이지",
+     "베이지+블랙",
+     "블랙+블랙"
+    ]
+   },
+   {
+    "name_ko": "사이즈",
+    "values_ko": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"베이지+베이지\",\"30\"]",
+    "naver_variant_id": "55977943794",
+    "options_ko": [
+     "베이지+베이지",
+     "30"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-3dbc08bb70580f310818dde9",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"베이지+베이지\",\"32\"]",
+    "naver_variant_id": "55977943796",
+    "options_ko": [
+     "베이지+베이지",
+     "32"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-16aefa1753272b26722d5c63",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"베이지+베이지\",\"34\"]",
+    "naver_variant_id": "55977943798",
+    "options_ko": [
+     "베이지+베이지",
+     "34"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-b6446b83097b457303af947a",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"베이지+베이지\",\"36\"]",
+    "naver_variant_id": "55977943800",
+    "options_ko": [
+     "베이지+베이지",
+     "36"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-6a8a1aa5e539bb1c26b2019a",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"베이지+베이지\",\"38\"]",
+    "naver_variant_id": "55977943802",
+    "options_ko": [
+     "베이지+베이지",
+     "38"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-6a254cf29e3326e138aee1f4",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"베이지+블랙\",\"30\"]",
+    "naver_variant_id": "55977943804",
+    "options_ko": [
+     "베이지+블랙",
+     "30"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-45b4d6caab70607eca7bf8b3",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"베이지+블랙\",\"32\"]",
+    "naver_variant_id": "55977943807",
+    "options_ko": [
+     "베이지+블랙",
+     "32"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-a48ecacc16f9304c73750190",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"베이지+블랙\",\"34\"]",
+    "naver_variant_id": "55977943812",
+    "options_ko": [
+     "베이지+블랙",
+     "34"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-8ba9c71abaf25da9ddd392c3",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"베이지+블랙\",\"36\"]",
+    "naver_variant_id": "55977943815",
+    "options_ko": [
+     "베이지+블랙",
+     "36"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-e819d443b2ca23f1f8ee59db",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"블랙+블랙\",\"30\"]",
+    "naver_variant_id": "55977943823",
+    "options_ko": [
+     "블랙+블랙",
+     "30"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-82e8e11195a1b0098ba3d5bf",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"블랙+블랙\",\"32\"]",
+    "naver_variant_id": "55977943826",
+    "options_ko": [
+     "블랙+블랙",
+     "32"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-91d10172282ffd459232275d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"블랙+블랙\",\"34\"]",
+    "naver_variant_id": "55977943829",
+    "options_ko": [
+     "블랙+블랙",
+     "34"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-cf85a41fe7dac692fc52a007",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"블랙+블랙\",\"36\"]",
+    "naver_variant_id": "55977943832",
+    "options_ko": [
+     "블랙+블랙",
+     "36"
+    ],
+    "price_krw": 45900,
+    "price_usd": "45.90",
+    "sku": "FW-5d509c147a65fa869c073109",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 500,
+      "central": 760,
+      "high": 1400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 380
+      }
+     },
+     "package_weight_g": {
+      "low": 750,
+      "central": 1010,
+      "high": 1750,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 630
+      }
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 310,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 260,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23"
+     },
+     "package_height_mm": {
+      "low": 80,
+      "central": 120,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "pack": {
+       "count": 2,
+       "one": 60
+      }
+     }
+    },
+    "today_dispatch": true,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   }
+  ],
+  "pricing": {
+   "base_krw": 45900,
+   "original_krw": 67900,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "이지바이"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "김영주스포츠"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "미얀마산"
+   },
+   {
+    "label_ko": "특징",
+    "value_ko": "신축성, 자외선차단"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리에스테르, 스판덱스"
+   },
+   {
+    "label_ko": "사용계절",
+    "value_ko": "봄, 가을"
+   },
+   {
+    "label_ko": "충전재",
+    "value_ko": "없음"
+   },
+   {
+    "label_ko": "하의기장",
+    "value_ko": "긴바지"
+   },
+   {
+    "label_ko": "하의핏",
+    "value_ko": "일자핏"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   },
+   {
+    "label_ko": "성별",
+    "value_ko": "남성용"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.71,
+   "count": 204
+  },
+  "reviews": [
+   {
+    "id": "5087286284",
+    "score": 5,
+    "text_ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 바지 완전 만족 하시네요.",
+    "created_at": "2026-10-19T20:50:56Z",
+    "writer": "yhju******",
+    "photos": [
+     "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-image-bcf24ed9818606ff.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-avatar-58caa85909ad97ab.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 94,
+    "text_original_ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 전화해서 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 바지 완전 만족 하시네요.",
+    "text_cut": [
+     "seller"
+    ]
+   },
+   {
+    "id": "5087286218",
+    "score": 5,
+    "text_ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 제품 만족 하시네요",
+    "created_at": "2026-10-19T20:49:47Z",
+    "writer": "yhju******",
+    "photos": [
+     "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-image-e6b0d8639f488faa.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-avatar-58caa85909ad97ab.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 94,
+    "text_original_ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 전화해서 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 제품 만족 하시네요",
+    "text_cut": [
+     "seller"
+    ]
+   },
+   {
+    "id": "5087286104",
+    "score": 5,
+    "text_ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 만족 하셨어요.",
+    "created_at": "2026-10-19T20:48:02Z",
+    "writer": "yhju******",
+    "photos": [
+     "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-image-711c6ac246382773.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-avatar-58caa85909ad97ab.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 93,
+    "text_original_ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 전화해서 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 만족 하셨어요.",
+    "text_cut": [
+     "seller"
+    ]
+   },
+   {
+    "id": "4991916623",
+    "score": 5,
+    "text_ko": "작년에도 다른 색상을 구매해서 입어보니\n핏도 좋구 봄가을은 물론 여름에도 입기 좋더군요.\n그래서 다른 2가지 색상으로 추가 구매했네요.\n라운딩 할때가 기다려지네요.",
+    "created_at": "2026-06-05T09:08:23Z",
+    "writer": "sp****",
+    "photos": [
+     "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-image-cd114e9b7d7185e2.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-avatar-da0dcc6e254914ec.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 71,
+    "text_original_ko": "작년에도 다른 색상을 구매해서 입어보니,\n핏도 좋구 봄가을은 물론 여름에도 입기 좋더군요.\n그래서 다른 2가지 색상으로 추가 구매했네요.\n라운딩 할때가 기다려지네요."
+   },
+   {
+    "id": "5056667090",
+    "score": 5,
+    "text_ko": "반신반의했는데 퀄, 재질, 핏 다른 고가 브랜드보다 훨씬 좋습니다. 간만에 마음에 쏙들어요. 평소에 허리 32정도 입는데 34사이즈가 허리 아주 살짝 여유있고 기장은 줄일 필요도 없이 맞춤이네요",
+    "created_at": "2026-09-03T06:53:48Z",
+    "writer": "jmk7***",
+    "photos": [
+     "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-image-c319dcff3b4bcac1.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 93,
+    "text_original_ko": "가격이 저렴해서 반신반의했는데 퀄, 재질, 핏 다른 고가 브랜드보다 훨씬 좋습니다. 간만에 마음에 쏙들어요. 평소에 허리 32정도 입는데 34사이즈가 허리 아주 살짝 여유있고 기장은 줄일 필요도 없이 맞춤이네요 ㅎㅎ",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "5021478876",
+    "score": 5,
+    "text_ko": "허리랑 허벅지가 좀 타이트하지만 착용감은 좋습니다. 다리가 짧은편이라 1센치 미만으로 기장이 길어요 일반적으로는 적당할지도.",
+    "created_at": "2026-07-14T13:17:56Z",
+    "writer": "swee*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-image-07c95e5a0cc6f7d0.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 88
+   },
+   {
+    "id": "4953638900",
+    "score": 5,
+    "text_ko": "184 / 84\n평소 32 거의 맞습니다.\n이 바지는 34를 입어야 하네요.\n32 샀다가 반품하고 다시 샀습니다.\n34 도 넉넉치 않아요.\n슬림하게 잘 맞습니다.",
+    "created_at": "2026-04-14T08:59:33Z",
+    "writer": "cath******",
+    "photos": [
+     "collected/50002788-fixtures/images/13094035472/fairwardgolf-review-image-ff33f573dd712630.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 67
+   },
+   {
+    "id": "5080966836",
+    "score": 5,
+    "text_ko": "남편 179/90이고 평소 골프웨어바지 88입어요허벅지 굵은편이고 허리길고 배나온 아저씨에요. 이 바지 36사이즈 샀는데 잘맞습니다. 밑위는 살짝 짧아서 배 많이 나온분은 조금 짧을 수 있겠어요. 단은 2센티 줄일 예정이에요",
+    "created_at": "2026-10-10T07:33:23Z",
+    "writer": "nari****",
+    "photos": [],
+    "avatar": null,
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 81
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-001-ee665a2edaaeb116.webp",
+    "sha256": "ee665a2edaaeb116d8fa408a78bdcccc7fb03b43e26875fdaa4e96c6277edbd0",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-002-8aaa5cbf0490c84f.webp",
+    "sha256": "8aaa5cbf0490c84fa41443dbb7375469441ae814816f01b80b1fde99085abd82",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-003-b207385e33b34b15.webp",
+    "sha256": "b207385e33b34b15f3607fecc05908c0676aa351d6fb9e142d68f7b8520290d1",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-004-7a97f0defc04c3d6.webp",
+    "sha256": "7a97f0defc04c3d66375c31474e60f2f5900b4dbe7bbe34a01fa648eb80b759f",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-005-5d4a483cdb00b1d3.webp",
+    "sha256": "5d4a483cdb00b1d3f8e6af6428ba80fcebd56e88356cd3101543f35a6bbcdab3",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-006-af3364974b2a3066.webp",
+    "sha256": "af3364974b2a3066a18054deeb2f67598ee626268ace8ec5f8b0b3be691d813e",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-007-e921c0776bc08cdf.webp",
+    "sha256": "e921c0776bc08cdf1af75248ea1a16a71c5412ff1dbfbccc6c83001623241855",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-008-3aaf3e6a82e54445.webp",
+    "sha256": "3aaf3e6a82e54445b123664b835808bd6f3b54a0d8eec69ea5a4490ced4083ca",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/13094035472/fairwardgolf-13094035472-009-b108a94679be88a9.webp",
+    "sha256": "b108a94679be88a9eba43f4947827b2539feb9ee8c7dd1b6bd2e8af41b501ada",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 2500,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "30,000원 이상 구매 시 무료",
+   "lead_time": {
+    "seller_average_days": 1.5486182,
+    "product_average_days": 1.5,
+    "today_cutoff": "11:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "11.27.(금)",
+    "arrival_probability": 95,
+    "ship_date_text": "11.25.(수)"
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260210_93/1770704585419ufea2_JPEG/p-13035986107-s-1-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20260210_178/1770704585422JT8hN_JPEG/p-13035986107-s-1-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20260210_120/1770704585424yI23r_JPEG/p-13035986107-s-1-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20260210_258/17707045854152qvvx_JPEG/p-13035986107-s-1-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20260210_64/1770704585413D8ORm_JPEG/p-13035986107-s-1-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20260210_55/1770704585431U1WFR_JPEG/p-13035986107-s-1-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20260210_274/1770704585625B5M0R_JPEG/p-13035986107-s-1-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20260210_148/1770704585417vg7Px_JPEG/p-13035986107-s-1-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20260210_86/1770704585522MUQG5_JPEG/p-13035986107-s-1-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20260210_150/1770704585519lkVuV_JPEG/p-13035986107-s-1-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20260210_169/1770704585548a3KYm_JPEG/p-13035986107-s-1-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20260210_86/1770704585539eSFWu_JPEG/p-13035986107-s-1-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20260210_192/1770704585554jpbGH_JPEG/p-13035986107-s-1-A-12.jpg",
+   "https://shop-phinf.pstatic.net/20260210_59/17707045855452kbwL_JPEG/p-13035986107-s-1-A-13.jpg",
+   "https://shop-phinf.pstatic.net/20260210_95/1770704585561aTp7L_JPEG/p-13035986107-s-1-A-14.jpg",
+   "https://shop-phinf.pstatic.net/20260210_87/17707045855354Lq8S_JPEG/p-13035986107-s-1-A-15.jpg",
+   "https://shop-phinf.pstatic.net/20260210_207/17707045854153oBUe_JPEG/p-13035986107-s-1-A-16.jpg",
+   "https://shop-phinf.pstatic.net/20260210_91/1770704585417QEWPg_JPEG/p-13035986107-s-1-A-17.jpg",
+   "https://shop-phinf.pstatic.net/20260210_220/17707045854852Fyxt_JPEG/p-13035986107-s-1-A-18.jpg",
+   "https://shop-phinf.pstatic.net/20260210_78/1770704585622OMB17_JPEG/p-13035986107-s-1-A-19.jpg",
+   "https://shop-phinf.pstatic.net/20260210_121/17707045856563bbhq_JPEG/p-13035986107-s-1-A-20.jpg",
+   "https://shop-phinf.pstatic.net/20260210_215/1770704585617iPB64_JPEG/p-13035986107-s-1-A-21.jpg",
+   "https://shop-phinf.pstatic.net/20260210_238/1770704585645FFrfb_JPEG/p-13035986107-s-1-A-22.jpg",
+   "https://shop-phinf.pstatic.net/20260210_300/1770704585645TGWrg_JPEG/p-13035986107-s-1-A-23.jpg",
+   "https://shop-phinf.pstatic.net/20260210_36/1770704585739ozIyE_JPEG/p-13035986107-s-1-A-24.jpg",
+   "https://shop-phinf.pstatic.net/20260210_204/1770704585861LhT80_JPEG/p-13035986107-s-1-A-25.jpg",
+   "https://shop-phinf.pstatic.net/20260210_248/1770704585682Ld4OC_JPEG/p-13035986107-s-1-A-26.jpg",
+   "https://shop-phinf.pstatic.net/20260210_247/1770704585681pSTqk_JPEG/p-13035986107-s-1-A-27.jpg",
+   "https://shop-phinf.pstatic.net/20260210_184/1770704585761djCmW_JPEG/p-13035986107-s-1-A-28.jpg",
+   "https://shop-phinf.pstatic.net/20260210_113/17707045857836OFa2_JPEG/p-13035986107-s-1-A-29.jpg",
+   "https://shop-phinf.pstatic.net/20260210_95/1770704585754Rc6W4_JPEG/p-13035986107-s-1-A-30.jpg",
+   "https://shop-phinf.pstatic.net/20260210_154/1770704585708I83tT_JPEG/p-13035986107-s-1-A-31.jpg",
+   "https://shop-phinf.pstatic.net/20260210_27/1770704585785exFGG_JPEG/p-13035986107-s-1-A-32.jpg",
+   "https://shop-phinf.pstatic.net/20260210_50/1770704585726veihu_JPEG/p-13035986107-s-1-A-33.jpg",
+   "https://shop-phinf.pstatic.net/20260210_116/1770704585787dHp9u_JPEG/p-13035986107-s-1-A-34.jpg",
+   "https://shop-phinf.pstatic.net/20260210_283/17707045858067o3CX_JPEG/p-13035986107-s-1-A-35.jpg",
+   "https://shop-phinf.pstatic.net/20260210_241/1770704585865NQ81F_JPEG/p-13035986107-s-1-A-36.jpg",
+   "https://shop-phinf.pstatic.net/20260210_255/1770704585844cMwht_JPEG/p-13035986107-s-1-A-37.jpg",
+   "https://shop-phinf.pstatic.net/20260210_26/1770704585866DCnbX_JPEG/p-13035986107-s-1-A-38.jpg",
+   "https://shop-phinf.pstatic.net/20260210_232/1770704585871slVJn_JPEG/p-13035986107-s-1-A-39.jpg",
+   "https://shop-phinf.pstatic.net/20260210_145/1770704585890TsjXa_JPEG/p-13035986107-s-1-A-40.jpg"
+  ],
+  "description_dropped": [],
+  "composition_ko": [
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리에스테르, 스판덱스",
+    "source": "spec"
+   },
+   {
+    "label_ko": "제품소재",
+    "value_ko": "폴리에스터 94% 스판 6%",
+    "source": "notice"
+   }
+  ],
+  "sizes": {
+   "version": "sizes/2",
+   "profile": "mens_bottoms",
+   "option": 1,
+   "values": [
+    {
+     "ko": "30",
+     "us": "W30",
+     "letter": "M",
+     "chest_cm": 76.2,
+     "basis": "waist",
+     "chart_label": "30(M)"
+    },
+    {
+     "ko": "32",
+     "us": "W32",
+     "letter": "L",
+     "chest_cm": 81.3,
+     "basis": "waist",
+     "chart_label": "32(L)"
+    },
+    {
+     "ko": "34",
+     "us": "W34",
+     "letter": "XL",
+     "chest_cm": 86.4,
+     "basis": "waist",
+     "chart_label": "34(XL)"
+    },
+    {
+     "ko": "36",
+     "us": "W36",
+     "letter": "XXL",
+     "chest_cm": 91.4,
+     "basis": "waist",
+     "chart_label": "36(2XL)"
+    },
+    {
+     "ko": "38",
+     "us": "W38",
+     "letter": "XXXL",
+     "chest_cm": 96.5,
+     "basis": "waist",
+     "chart_label": "38(3XL)"
+    }
+   ],
+   "merged": {},
+   "brand_row": null,
+   "chart": {
+    "kinds": {
+     "length": null,
+     "waist": "flat",
+     "hip": null,
+     "thigh": null,
+     "rise": null,
+     "hem": null
+    },
+    "rows": [
+     {
+      "us": "W30",
+      "cm": {
+       "length": 102.0,
+       "waist": 36.0,
+       "hip": 49.0,
+       "thigh": 29.5,
+       "rise": 25.5,
+       "hem": 18.5
+      }
+     },
+     {
+      "us": "W32",
+      "cm": {
+       "length": 103.0,
+       "waist": 38.0,
+       "hip": 51.0,
+       "thigh": 30.5,
+       "rise": 26.0,
+       "hem": 19.0
+      }
+     },
+     {
+      "us": "W34",
+      "cm": {
+       "length": 104.0,
+       "waist": 40.0,
+       "hip": 53.0,
+       "thigh": 31.5,
+       "rise": 26.5,
+       "hem": 19.5
+      }
+     },
+     {
+      "us": "W36",
+      "cm": {
+       "length": 104.5,
+       "waist": 42.0,
+       "hip": 55.0,
+       "thigh": 32.5,
+       "rise": 27.0,
+       "hem": 20.0
+      }
+     },
+     {
+      "us": "W38",
+      "cm": {
+       "length": 105.0,
+       "waist": 46.0,
+       "hip": 58.0,
+       "thigh": 34.0,
+       "rise": 27.5,
+       "hem": 21.5
+      }
+     }
+    ]
+   },
+   "held": null
+  },
+  "pack": {
+   "count": 2,
+   "from": "title 1+1"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:8dad6a37ef640689",
+   "kind": "title",
+   "ko": "1+1 봄 여름 가을 골프 바지 남자 골프웨어 필드 스윙 팬츠 남자 밴딩(M7OPSP05)"
+  },
+  {
+   "id": "brand:b8842f63fb681072",
+   "kind": "brand",
+   "ko": "김영주스포츠"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:5c91b3ef9bb3ebdd",
+   "kind": "option_value",
+   "ko": "베이지+베이지"
+  },
+  {
+   "id": "option_value:ad6e69311abaf487",
+   "kind": "option_value",
+   "ko": "베이지+블랙"
+  },
+  {
+   "id": "option_value:89617adbfb2d45ce",
+   "kind": "option_value",
+   "ko": "블랙+블랙"
+  },
+  {
+   "id": "option_name:e0511ad24076321c",
+   "kind": "option_name",
+   "ko": "사이즈"
+  },
+  {
+   "id": "option_value:624b60c58c9d8bfb",
+   "kind": "option_value",
+   "ko": "30"
+  },
+  {
+   "id": "option_value:e29c9c180c6279b0",
+   "kind": "option_value",
+   "ko": "32"
+  },
+  {
+   "id": "option_value:86e5014965866131",
+   "kind": "option_value",
+   "ko": "34"
+  },
+  {
+   "id": "option_value:76a50887d8f1c2e9",
+   "kind": "option_value",
+   "ko": "36"
+  },
+  {
+   "id": "option_value:aea92132c4cbeb26",
+   "kind": "option_value",
+   "ko": "38"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:1d5c7323436c70cb",
+   "kind": "spec_value",
+   "ko": "이지바이"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:b8842f63fb681072",
+   "kind": "spec_value",
+   "ko": "김영주스포츠"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:9930ce811e4187c7",
+   "kind": "spec_value",
+   "ko": "미얀마산"
+  },
+  {
+   "id": "spec_label:7c8a380619385d87",
+   "kind": "spec_label",
+   "ko": "특징"
+  },
+  {
+   "id": "spec_value:969ac80051b5e12d",
+   "kind": "spec_value",
+   "ko": "신축성, 자외선차단"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:b76c60bc57321112",
+   "kind": "spec_value",
+   "ko": "폴리에스테르, 스판덱스"
+  },
+  {
+   "id": "spec_label:889d3e9dc5c756ef",
+   "kind": "spec_label",
+   "ko": "사용계절"
+  },
+  {
+   "id": "spec_value:df5d175f4b7d3fb9",
+   "kind": "spec_value",
+   "ko": "봄, 가을"
+  },
+  {
+   "id": "spec_label:ea32a6046e98fd76",
+   "kind": "spec_label",
+   "ko": "충전재"
+  },
+  {
+   "id": "spec_value:72ea3d64ace5bc94",
+   "kind": "spec_value",
+   "ko": "없음"
+  },
+  {
+   "id": "spec_label:777511e7e585c6f2",
+   "kind": "spec_label",
+   "ko": "하의기장"
+  },
+  {
+   "id": "spec_value:e51b009720d94497",
+   "kind": "spec_value",
+   "ko": "긴바지"
+  },
+  {
+   "id": "spec_label:35e8af68e7a1b980",
+   "kind": "spec_label",
+   "ko": "하의핏"
+  },
+  {
+   "id": "spec_value:02dbde1214ae74e1",
+   "kind": "spec_value",
+   "ko": "일자핏"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "spec_label:b6eec4943f7543e8",
+   "kind": "spec_label",
+   "ko": "성별"
+  },
+  {
+   "id": "spec_value:8c96d3352f0a5446",
+   "kind": "spec_value",
+   "ko": "남성용"
+  },
+  {
+   "id": "review:a76690c0c784587d",
+   "kind": "review",
+   "ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 바지 완전 만족 하시네요."
+  },
+  {
+   "id": "review:320f9df18dce202a",
+   "kind": "review",
+   "ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 제품 만족 하시네요"
+  },
+  {
+   "id": "review:9287a8dbab5ef0b7",
+   "kind": "review",
+   "ko": "단체주문이였는데 사이즈 맞는지 확인 문자 보내주시고 교환도 반품 받자마자 바로 재고 확인 해주시고 무엇보다 골프 바지라 직원들이 다들 품질과 핏 그리고 편안함까지 만족 하셨어요."
+  },
+  {
+   "id": "review:c7d02fc571ef7e17",
+   "kind": "review",
+   "ko": "작년에도 다른 색상을 구매해서 입어보니\n핏도 좋구 봄가을은 물론 여름에도 입기 좋더군요.\n그래서 다른 2가지 색상으로 추가 구매했네요.\n라운딩 할때가 기다려지네요."
+  },
+  {
+   "id": "review:d719d1884e711a1c",
+   "kind": "review",
+   "ko": "반신반의했는데 퀄, 재질, 핏 다른 고가 브랜드보다 훨씬 좋습니다. 간만에 마음에 쏙들어요. 평소에 허리 32정도 입는데 34사이즈가 허리 아주 살짝 여유있고 기장은 줄일 필요도 없이 맞춤이네요"
+  },
+  {
+   "id": "review:098c6c005d663d6e",
+   "kind": "review",
+   "ko": "허리랑 허벅지가 좀 타이트하지만 착용감은 좋습니다. 다리가 짧은편이라 1센치 미만으로 기장이 길어요 일반적으로는 적당할지도."
+  },
+  {
+   "id": "review:5f29d9002268d6ff",
+   "kind": "review",
+   "ko": "184 / 84\n평소 32 거의 맞습니다.\n이 바지는 34를 입어야 하네요.\n32 샀다가 반품하고 다시 샀습니다.\n34 도 넉넉치 않아요.\n슬림하게 잘 맞습니다."
+  },
+  {
+   "id": "review:f5ad8a04d19b3c56",
+   "kind": "review",
+   "ko": "남편 179/90이고 평소 골프웨어바지 88입어요허벅지 굵은편이고 허리길고 배나온 아저씨에요. 이 바지 36사이즈 샀는데 잘맞습니다. 밑위는 살짝 짧아서 배 많이 나온분은 조금 짧을 수 있겠어요. 단은 2센티 줄일 예정이에요"
+  }
+ ]
+}

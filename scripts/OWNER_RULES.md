@@ -36,6 +36,11 @@ Power (the owner, 2026-11-28; every shop and category, TRANSFORM.md "Power"): ba
 warehouse takes them out and the description says "Batteries not included"; a built-in battery, a laser, a radio
 device, mains-only 220 V and the battery itself are held, unless he names the code for a category (`power_ok`).
 
+Multi-packs (the owner, 2026-11-28; every shop and category, TRANSFORM.md "A multi-pack"): "1+1" and sets of several
+pieces are sold as listed, never dropped or held for it; the title says "2-Pack", the package and the price are n
+pieces'. The 5 live multi-packs (5627070774, 13227297211, 13094035472, 5684497984, 13375788729) change only on his
+word (rule 1 above), and Heal Creek 11146858238 stays withdrawn (its `hold:`) until he lifts it.
+
 ## 2. Duplicates the rules missed (the owner, 2026-11-16)
 
 A copy of a live product that a lens review finds (`lens.py dupes`, `section`, `products`) and that dedupe did not

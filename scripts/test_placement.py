@@ -106,9 +106,11 @@ EXPECTED = {
     # the power screen (2026-11-28, power.py): Amazon's "배터리 포함 | 아니요", PGM's bag named 레이저, the pump (held
     # not_wedge_set, as before)
     "9892559800": (M,), "6502624011": ("lightweight-stand-bags",), "13548176584": (),
+    # multi-packs sold as listed (2026-11-28): Heal Creek's [1+1] travel covers, 김영주골프's 1+1 pants
+    "11146858238": ("travel-covers",), "13094035472": (PANTS,),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
-BAGS = {"lightweight-stand-bags"}                          # the first bag fixture (6502624011, 2026-11-28)
+BAGS = {"lightweight-stand-bags", "travel-covers"}         # the first bag fixture (6502624011, 2026-11-28)
 UNRESOLVED = {"12497168529": "gender conflict"}           # ready, placement holds it: the reason
 SPLIT = {"13369469193": ("unisex", {M: 3, W: 3}),        # 성별 남녀공용: each section every variant
          "7583123963": ("mixed", {M: 6, W: 3}),          # variants of both genders: each section its own

@@ -1,0 +1,1487 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 316137,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_89/1773642235870lTv07_JPEG/p-11094328782-s-5-A-0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.856,
+       "text": "H / He al / Cr e e k",
+       "y": 78
+      },
+      {
+       "conf": 0.955,
+       "text": "Heal / Creek",
+       "y": 158
+      },
+      {
+       "conf": 0.985,
+       "text": "힐크릭 / 정품인증서",
+       "y": 155
+      },
+      {
+       "conf": 0.96,
+       "text": "정품 인증서",
+       "y": 217
+      },
+      {
+       "conf": 0.979,
+       "text": "국내 A/S가 가능한 정품",
+       "y": 328
+      },
+      {
+       "conf": 0.94,
+       "text": "에이알에이의 모든 힐크릭 제품은(주)티엘씨코리아 에서 제공하는",
+       "y": 371
+      },
+      {
+       "conf": 0.986,
+       "text": "본사 A/S가 가능한 정품입니다.",
+       "y": 406
+      },
+      {
+       "conf": 0.997,
+       "text": "100%",
+       "y": 541
+      },
+      {
+       "conf": 0.988,
+       "text": "GENUINE",
+       "y": 564
+      },
+      {
+       "conf": 0.995,
+       "text": "당일주문 / 제품A/S처리",
+       "y": 617
+      },
+      {
+       "conf": 0.997,
+       "text": "품질보증 / 당일배송원칙",
+       "y": 635
+      },
+      {
+       "conf": 0.993,
+       "text": "정품 / (오후2시이전결제완료건) / 카카오톡상담",
+       "y": 660
+      },
+      {
+       "conf": 0.925,
+       "text": "에이알에이의 온라인 콘텐츠(텍스트,이미지,로고,배너 등)저작권은에이알에이에 있습니다.",
+       "y": 760
+      },
+      {
+       "conf": 0.943,
+       "text": "©2025. ARA ALL rights reserved.",
+       "y": 784
+      },
+      {
+       "conf": 0.997,
+       "text": "H",
+       "y": 931
+      },
+      {
+       "conf": 0.861,
+       "text": "He al / Cr e e k",
+       "y": 993
+      }
+     ],
+     "y0": 0,
+     "y1": 1747
+    },
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "About",
+       "y": 62
+      },
+      {
+       "conf": 0.889,
+       "text": "Heal / C re e k",
+       "y": 198
+      },
+      {
+       "conf": 0.929,
+       "text": "+ / +",
+       "y": 367
+      },
+      {
+       "conf": 0.939,
+       "text": "Heal 치유 / Creek 강가",
+       "y": 431
+      },
+      {
+       "conf": 0.994,
+       "text": "Heal Creek Makes your Healing Life.",
+       "y": 549
+      },
+      {
+       "conf": 0.932,
+       "text": "힐크릭은 브리티시 감성을담은 편안하고 트렌디한 스타일로",
+       "y": 620
+      },
+      {
+       "conf": 0.937,
+       "text": "골프에서의 힐링과 부드러운 스윙을완성하는 브랜드입니다.",
+       "y": 655
+      },
+      {
+       "conf": 0.999,
+       "text": "H",
+       "y": 824
+      },
+      {
+       "conf": 0.993,
+       "text": "Heal / Creek",
+       "y": 918
+      },
+      {
+       "conf": 0.987,
+       "text": "HEAL CREEK",
+       "y": 1009
+      },
+      {
+       "conf": 0.966,
+       "text": "AIR BAG",
+       "y": 1109
+      },
+      {
+       "conf": 0.999,
+       "text": "HCTC-2035",
+       "y": 1224
+      },
+      {
+       "conf": 0.772,
+       "text": "EKHEAL / KHEAD",
+       "y": 1302
+      },
+      {
+       "conf": 0.775,
+       "text": "CFEEK / C",
+       "y": 1407
+      },
+      {
+       "conf": 0.927,
+       "text": "HEALC / HEALC",
+       "y": 1471
+      },
+      {
+       "conf": 0.984,
+       "text": "REEKH / REEKH",
+       "y": 1550
+      },
+      {
+       "conf": 0.98,
+       "text": "EKHEA / EKHEA",
+       "y": 1633
+      },
+      {
+       "conf": 0.917,
+       "text": "CREE / ICREEK",
+       "y": 1721
+      },
+      {
+       "conf": 0.712,
+       "text": "T",
+       "y": 1802
+      }
+     ],
+     "y0": 1747,
+     "y1": 3627
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.812,
+       "text": "ICREEK / ICREEK",
+       "y": 0
+      },
+      {
+       "conf": 0.567,
+       "text": "지 / TE",
+       "y": 76
+      },
+      {
+       "conf": 0.984,
+       "text": "H / H",
+       "y": 173
+      },
+      {
+       "conf": 0.732,
+       "text": "LCDEE",
+       "y": 337
+      },
+      {
+       "conf": 0.975,
+       "text": "PRODUT REVIEW",
+       "y": 720
+      },
+      {
+       "conf": 0.988,
+       "text": "고객님들이 인정해 주신",
+       "y": 787
+      },
+      {
+       "conf": 0.964,
+       "text": "힐크릭 레터링 항공커버",
+       "y": 857
+      },
+      {
+       "conf": 1.0,
+       "text": "솔직리뷰!",
+       "y": 929
+      },
+      {
+       "conf": 0.997,
+       "text": "사용자총평점 / 전체리뷰수 / 사용자총평점",
+       "y": 1111
+      },
+      {
+       "conf": 0.999,
+       "text": "523",
+       "y": 1165
+      },
+      {
+       "conf": 0.808,
+       "text": "...",
+       "y": 1214
+      },
+      {
+       "conf": 0.891,
+       "text": "4.7/5 / 500+",
+       "y": 1215
+      },
+      {
+       "conf": 0.899,
+       "text": "5 / 4 3 2 1",
+       "y": 1236
+      },
+      {
+       "conf": 0.928,
+       "text": "\"캐디백 항공커버가 정말 빠르게 / H",
+       "y": 1523
+      },
+      {
+       "conf": 0.95,
+       "text": "배송되었어요.",
+       "y": 1555
+      },
+      {
+       "conf": 0.92,
+       "text": "제품도 아주 견고하고 디자인 역시",
+       "y": 1586
+      },
+      {
+       "conf": 0.93,
+       "text": "세련돼서 정말 만족스러웠습니다.\"",
+       "y": 1613
+      },
+      {
+       "conf": 0.872,
+       "text": "Yu*****",
+       "y": 1655
+      }
+     ],
+     "y0": 3467,
+     "y1": 5347
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.898,
+       "text": "\"일자형이라 씌우기 간편해요",
+       "y": 160
+      },
+      {
+       "conf": 0.863,
+       "text": "믿단끈 조절도 가능해서 좋아요!",
+       "y": 189
+      },
+      {
+       "conf": 0.942,
+       "text": "가격대비 이 정도의품질이라니",
+       "y": 221
+      },
+      {
+       "conf": 0.886,
+       "text": "놀라울 따름입니다.”",
+       "y": 245
+      },
+      {
+       "conf": 0.934,
+       "text": "basss***",
+       "y": 300
+      },
+      {
+       "conf": 0.89,
+       "text": "“블랙 샀다가 너무 좋아서레드도",
+       "y": 517
+      },
+      {
+       "conf": 0.848,
+       "text": "샀어요!공항에서눈에 잘 띄어서좋고",
+       "y": 548
+      },
+      {
+       "conf": 0.99,
+       "text": "방수재질이라때도안타고",
+       "y": 576
+      },
+      {
+       "conf": 0.876,
+       "text": "오염에 강해요.색상,디자인,재질",
+       "y": 608
+      },
+      {
+       "conf": 0.88,
+       "text": "여러 면에서 마음에 쏙 들어요!\"",
+       "y": 638
+      },
+      {
+       "conf": 0.932,
+       "text": "hyun**",
+       "y": 674
+      },
+      {
+       "conf": 0.918,
+       "text": "“심플하면서도 고급스러운 패턴이 너무",
+       "y": 899
+      },
+      {
+       "conf": 0.963,
+       "text": "마음에들어요.고급 소재라그런지",
+       "y": 939
+      },
+      {
+       "conf": 0.941,
+       "text": "오염에도 강하고,무엇보다 씌우기 편해서",
+       "y": 977
+      },
+      {
+       "conf": 0.944,
+       "text": "너무 좋아요.타 브랜드는 손잡이가 없는데",
+       "y": 1016
+      },
+      {
+       "conf": 0.991,
+       "text": "힐크릭은 파우치에 손잡이가",
+       "y": 1052
+      },
+      {
+       "conf": 0.959,
+       "text": "달려있어서 좋아요!”",
+       "y": 1087
+      },
+      {
+       "conf": 0.887,
+       "text": "Wunt9*****",
+       "y": 1162
+      }
+     ],
+     "y0": 5187,
+     "y1": 6791
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "COLOR PREVIEW",
+       "y": 140
+      },
+      {
+       "conf": 0.989,
+       "text": "REC",
+       "y": 309
+      },
+      {
+       "conf": 0.999,
+       "text": "00:02:37",
+       "y": 333
+      },
+      {
+       "conf": 0.854,
+       "text": "EKHEA / KHEA",
+       "y": 357
+      },
+      {
+       "conf": 0.724,
+       "text": "CFEEK / CFE",
+       "y": 451
+      },
+      {
+       "conf": 0.854,
+       "text": "HEALC / HEALC",
+       "y": 513
+      },
+      {
+       "conf": 0.977,
+       "text": "REEKH / REEKH",
+       "y": 599
+      },
+      {
+       "conf": 0.964,
+       "text": "EKHEA / EKHEA",
+       "y": 685
+      },
+      {
+       "conf": 0.951,
+       "text": "CREE / ICREEK",
+       "y": 777
+      },
+      {
+       "conf": 0.587,
+       "text": "시 / REAT",
+       "y": 841
+      },
+      {
+       "conf": 0.96,
+       "text": "H / H",
+       "y": 939
+      },
+      {
+       "conf": 0.604,
+       "text": "ICREEN / CDEE!",
+       "y": 1107
+      },
+      {
+       "conf": 0.999,
+       "text": "BLACK / RED",
+       "y": 1329
+      }
+     ],
+     "y0": 6791,
+     "y1": 8316
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "HEALCREEKHEALCRE",
+       "y": 106
+      },
+      {
+       "conf": 0.964,
+       "text": "AC / EEK",
+       "y": 182
+      },
+      {
+       "conf": 0.953,
+       "text": "KHEALCREEKHEALCR",
+       "y": 245
+      },
+      {
+       "conf": 0.979,
+       "text": "DETAIL VIEW",
+       "y": 533
+      },
+      {
+       "conf": 0.986,
+       "text": "HEAL CREEK",
+       "y": 636
+      },
+      {
+       "conf": 0.986,
+       "text": "AVIATION COVER",
+       "y": 672
+      },
+      {
+       "conf": 1.0,
+       "text": "HCTC-2035",
+       "y": 712
+      },
+      {
+       "conf": 0.819,
+       "text": "EKHEA",
+       "y": 770
+      },
+      {
+       "conf": 0.547,
+       "text": "편리한네임 포켓 / CE / EK",
+       "y": 892
+      },
+      {
+       "conf": 0.984,
+       "text": "손쉽게 찾을 수 있게 제작된 네임 포켓",
+       "y": 943
+      },
+      {
+       "conf": 0.83,
+       "text": "THEALC",
+       "y": 934
+      },
+      {
+       "conf": 0.93,
+       "text": "힐크릭만의 로고패턴 / REEKH",
+       "y": 1044
+      },
+      {
+       "conf": 0.991,
+       "text": "심플하지만 고급스러운 로고 디자인",
+       "y": 1098
+      },
+      {
+       "conf": 0.937,
+       "text": "EKHEA",
+       "y": 1109
+      },
+      {
+       "conf": 0.948,
+       "text": "안정적인 고정끈",
+       "y": 1188
+      },
+      {
+       "conf": 0.933,
+       "text": "캐디백 손잡이와 어깨끈 노출로 / ICREE",
+       "y": 1190
+      },
+      {
+       "conf": 0.997,
+       "text": "편리하게이동가능",
+       "y": 1271
+      },
+      {
+       "conf": 1.0,
+       "text": "방수소재",
+       "y": 1354
+      },
+      {
+       "conf": 0.981,
+       "text": "프리미엄 폴리에스터 원단으로 / H",
+       "y": 1406
+      },
+      {
+       "conf": 0.998,
+       "text": "오염에강함",
+       "y": 1431
+      },
+      {
+       "conf": 0.973,
+       "text": "조절 가능 하단벨크로",
+       "y": 1511
+      },
+      {
+       "conf": 0.823,
+       "text": "사이즈 조절이 가능한 / CDEE",
+       "y": 1535
+      },
+      {
+       "conf": 0.922,
+       "text": "하단 벨크로 로 강력하게 고정",
+       "y": 1590
+      },
+      {
+       "conf": 0.978,
+       "text": "바닥면 오픈 형으로",
+       "y": 1817
+      },
+      {
+       "conf": 0.997,
+       "text": "바퀴백&일반캐디백&스탠드백",
+       "y": 1902
+      },
+      {
+       "conf": 0.994,
+       "text": "모두 사용 가능!",
+       "y": 1972
+      }
+     ],
+     "y0": 8316,
+     "y1": 10432
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.985,
+       "text": "WHY?",
+       "y": 151
+      },
+      {
+       "conf": 0.98,
+       "text": "Q.왜?힐크릭 레터링 항공커버여야 하나요?",
+       "y": 285
+      },
+      {
+       "conf": 0.6,
+       "text": "]E",
+       "y": 379
+      },
+      {
+       "conf": 0.987,
+       "text": "ACREE",
+       "y": 611
+      },
+      {
+       "conf": 0.929,
+       "text": "H / H",
+       "y": 714
+      },
+      {
+       "conf": 0.679,
+       "text": "C",
+       "y": 820
+      },
+      {
+       "conf": 0.934,
+       "text": "투웨이 지퍼로 편리함 UP!",
+       "y": 984
+      },
+      {
+       "conf": 0.946,
+       "text": "모든 캐디백 호환 가능!",
+       "y": 1123
+      },
+      {
+       "conf": 0.998,
+       "text": "방수기능&내구성 뛰어남!",
+       "y": 1262
+      },
+      {
+       "conf": 0.99,
+       "text": "커버 일체형으로 분실 걱정X",
+       "y": 1399
+      },
+      {
+       "conf": 0.995,
+       "text": "고급스러운 힐크릭만의 패턴!",
+       "y": 1532
+      }
+     ],
+     "y0": 10432,
+     "y1": 12092
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Name",
+       "y": 379
+      },
+      {
+       "conf": 0.998,
+       "text": "Phone",
+       "y": 452
+      },
+      {
+       "conf": 0.997,
+       "text": "POINT 1",
+       "y": 885
+      },
+      {
+       "conf": 0.927,
+       "text": "눈에 띄는 네임 포켓",
+       "y": 941
+      },
+      {
+       "conf": 0.976,
+       "text": "공항 입출국 시 한번에 찾을 수 있도록 항공커버 상단에",
+       "y": 1000
+      },
+      {
+       "conf": 0.95,
+       "text": "눈에 띄게 제작된 네임 포켓이 부착되어 있습니다",
+       "y": 1031
+      },
+      {
+       "conf": 0.996,
+       "text": "Heal Creek",
+       "y": 1270
+      }
+     ],
+     "y0": 12092,
+     "y1": 14210
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "POINT 2",
+       "y": 86
+      },
+      {
+       "conf": 0.999,
+       "text": "심플하고 고급스러운 로고",
+       "y": 140
+      },
+      {
+       "conf": 0.999,
+       "text": "항공커버 전면부에 있는 힐크릭 로고는",
+       "y": 199
+      },
+      {
+       "conf": 0.984,
+       "text": "상품을 심플하면서도 고급스러운 느낌을 줍니다",
+       "y": 230
+      },
+      {
+       "conf": 0.999,
+       "text": "eek",
+       "y": 440
+      },
+      {
+       "conf": 0.587,
+       "text": "AIC",
+       "y": 700
+      },
+      {
+       "conf": 0.996,
+       "text": "E",
+       "y": 940
+      },
+      {
+       "conf": 0.985,
+       "text": "POINT 3",
+       "y": 1331
+      },
+      {
+       "conf": 0.99,
+       "text": "편리함을 제공하는 고정끈",
+       "y": 1379
+      },
+      {
+       "conf": 0.995,
+       "text": "캐디백과 항공커버가 쉽게 분리되지 않게",
+       "y": 1443
+      },
+      {
+       "conf": 0.974,
+       "text": "강력하게 고정시켜주는 벨크로로",
+       "y": 1475
+      },
+      {
+       "conf": 0.983,
+       "text": "벗겨질 걱정 없이 편안한 라운딩을 도와줍니다",
+       "y": 1506
+      }
+     ],
+     "y0": 14210,
+     "y1": 15817
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.798,
+       "text": "KHEAL",
+       "y": 69
+      },
+      {
+       "conf": 0.766,
+       "text": "CFEK",
+       "y": 166
+      },
+      {
+       "conf": 0.884,
+       "text": "HEALC",
+       "y": 228
+      },
+      {
+       "conf": 0.97,
+       "text": "REEKH",
+       "y": 311
+      },
+      {
+       "conf": 0.981,
+       "text": "EKHEA",
+       "y": 390
+      },
+      {
+       "conf": 0.943,
+       "text": "ACREEN",
+       "y": 473
+      },
+      {
+       "conf": 0.881,
+       "text": "H",
+       "y": 651
+      },
+      {
+       "conf": 0.968,
+       "text": "POINT 4 / CD",
+       "y": 806
+      },
+      {
+       "conf": 0.984,
+       "text": "가볍고 내구성 좋은 소재",
+       "y": 882
+      },
+      {
+       "conf": 0.959,
+       "text": "항공커버의 경량화를 위해",
+       "y": 942
+      },
+      {
+       "conf": 0.949,
+       "text": "최고급 나일론 소재로제작되어 다른",
+       "y": 973
+      },
+      {
+       "conf": 0.984,
+       "text": "항공커버에 비해 가볍고 튼튼합니다",
+       "y": 1003
+      }
+     ],
+     "y0": 15817,
+     "y1": 17591
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.951,
+       "text": "POINT 5",
+       "y": 82
+      },
+      {
+       "conf": 0.977,
+       "text": "빈틈없는 완벽한 기본 방수",
+       "y": 133
+      },
+      {
+       "conf": 0.99,
+       "text": "힐크릭 레터링 항공커버는 내구성 뿐만 아니라",
+       "y": 193
+      },
+      {
+       "conf": 0.965,
+       "text": "기본 방수 기능까지 뛰어나 비나 눈이 와도",
+       "y": 225
+      },
+      {
+       "conf": 0.996,
+       "text": "아무 걱정없이 언제든 사용이 가능합니다",
+       "y": 255
+      },
+      {
+       "conf": 0.992,
+       "text": "POINT 6",
+       "y": 1106
+      },
+      {
+       "conf": 0.992,
+       "text": "사이즈 조절 가능한 하단 벨크로",
+       "y": 1159
+      },
+      {
+       "conf": 0.981,
+       "text": "넓게 사이즈 조절이 가능한 하단 벨크로 타입으로",
+       "y": 1219
+      },
+      {
+       "conf": 0.972,
+       "text": "넓은것 뿐만 아니라 내부 소재도 부드러워",
+       "y": 1248
+      },
+      {
+       "conf": 0.939,
+       "text": "캐디백을 더 안전하게 보호할 수 있습니다",
+       "y": 1278
+      }
+     ],
+     "y0": 17591,
+     "y1": 19152
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.974,
+       "text": "POINT 7",
+       "y": 158
+      },
+      {
+       "conf": 0.987,
+       "text": "간편한 휴대성을 갖춘 파우치",
+       "y": 242
+      },
+      {
+       "conf": 0.976,
+       "text": "부피가 큰 항공커버를 간편하게 접어서 보관하고",
+       "y": 303
+      },
+      {
+       "conf": 0.967,
+       "text": "손잡이가 달려있어 휴대성이 용이합니다",
+       "y": 344
+      },
+      {
+       "conf": 0.948,
+       "text": "HL",
+       "y": 501
+      },
+      {
+       "conf": 0.852,
+       "text": "-",
+       "y": 680
+      },
+      {
+       "conf": 0.747,
+       "text": "[",
+       "y": 982
+      }
+     ],
+     "y0": 19152,
+     "y1": 20722
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "COLOR VIEW",
+       "y": 168
+      },
+      {
+       "conf": 0.987,
+       "text": "선명하고 채도 높은 컬러,",
+       "y": 237
+      },
+      {
+       "conf": 0.979,
+       "text": "유니크한 디자인",
+       "y": 289
+      },
+      {
+       "conf": 0.772,
+       "text": "KHEAL",
+       "y": 374
+      },
+      {
+       "conf": 0.747,
+       "text": "CFEK",
+       "y": 482
+      },
+      {
+       "conf": 0.793,
+       "text": "HEALC",
+       "y": 541
+      },
+      {
+       "conf": 0.987,
+       "text": "REEKH",
+       "y": 622
+      },
+      {
+       "conf": 0.898,
+       "text": "EKHEA",
+       "y": 703
+      },
+      {
+       "conf": 0.856,
+       "text": "ICREEK",
+       "y": 795
+      },
+      {
+       "conf": 0.999,
+       "text": "RED",
+       "y": 903
+      },
+      {
+       "conf": 0.978,
+       "text": "H",
+       "y": 966
+      },
+      {
+       "conf": 0.848,
+       "text": "CKHL",
+       "y": 1055
+      },
+      {
+       "conf": 0.957,
+       "text": "CD / LCRE",
+       "y": 1146
+      },
+      {
+       "conf": 0.589,
+       "text": "TE",
+       "y": 1193
+      },
+      {
+       "conf": 0.813,
+       "text": "EKHEAL",
+       "y": 1361
+      },
+      {
+       "conf": 0.809,
+       "text": "CFEEK",
+       "y": 1468
+      },
+      {
+       "conf": 0.852,
+       "text": "KHEALC",
+       "y": 1530
+      },
+      {
+       "conf": 0.985,
+       "text": "REEKH",
+       "y": 1614
+      },
+      {
+       "conf": 0.985,
+       "text": "EKHEA",
+       "y": 1694
+      },
+      {
+       "conf": 0.778,
+       "text": "AICREEK",
+       "y": 1781
+      }
+     ],
+     "y0": 20722,
+     "y1": 22602
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.978,
+       "text": "EKHEA",
+       "y": 0
+      },
+      {
+       "conf": 0.967,
+       "text": "CREEK",
+       "y": 62
+      },
+      {
+       "conf": 0.998,
+       "text": "BLACK",
+       "y": 153
+      },
+      {
+       "conf": 0.957,
+       "text": "H",
+       "y": 229
+      },
+      {
+       "conf": 0.95,
+       "text": "CKHL",
+       "y": 343
+      },
+      {
+       "conf": 0.992,
+       "text": "LCRE",
+       "y": 411
+      },
+      {
+       "conf": 0.961,
+       "text": "상품구성안내 I Size&Composition",
+       "y": 828
+      },
+      {
+       "conf": 0.998,
+       "text": "색상",
+       "y": 923
+      },
+      {
+       "conf": 0.985,
+       "text": "블랙,레드",
+       "y": 966
+      },
+      {
+       "conf": 0.987,
+       "text": "이미지 / 구성 / 사이즈 / 수량",
+       "y": 1052
+      },
+      {
+       "conf": 0.97,
+       "text": "항공커버 / 133X60",
+       "y": 1136
+      },
+      {
+       "conf": 0.941,
+       "text": "Heal",
+       "y": 1385
+      },
+      {
+       "conf": 0.99,
+       "text": "31cm",
+       "y": 1424
+      },
+      {
+       "conf": 0.901,
+       "text": "Cree / ALCREE",
+       "y": 1449
+      },
+      {
+       "conf": 0.972,
+       "text": "x",
+       "y": 1507
+      },
+      {
+       "conf": 0.973,
+       "text": "EKHEAL / 23cm",
+       "y": 1506
+      },
+      {
+       "conf": 0.882,
+       "text": "ICDFEV",
+       "y": 1559
+      },
+      {
+       "conf": 0.985,
+       "text": "133cm",
+       "y": 1583
+      },
+      {
+       "conf": 0.985,
+       "text": "60cm",
+       "y": 1748
+      },
+      {
+       "conf": 0.929,
+       "text": "*단위:cm/오차범위±1cm",
+       "y": 1885
+      },
+      {
+       "conf": 0.986,
+       "text": "38cm",
+       "y": 1928
+      }
+     ],
+     "y0": 22442,
+     "y1": 24431
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "*항공커버에 바퀴와 손잡이가 달려 있지 않습니다",
+       "y": 190
+      },
+      {
+       "conf": 0.971,
+       "text": "세탁방법 및주의사항 washingguide",
+       "y": 337
+      },
+      {
+       "conf": 0.92,
+       "text": "-본제품은 세탁불가한상품 입니다.",
+       "y": 553
+      },
+      {
+       "conf": 0.925,
+       "text": "-다림질을할수없습니다.",
+       "y": 584
+      },
+      {
+       "conf": 0.947,
+       "text": "-드라이클리닝을할수없습니다.",
+       "y": 616
+      },
+      {
+       "conf": 0.958,
+       "text": "-제품의 표면에 오염이 묻었을 경우 부드러운 소재의 천에 중성세제를 묻혀 닦아 주십시요.",
+       "y": 651
+      },
+      {
+       "conf": 0.941,
+       "text": "(세제가남지 않도록주의 바랍니다.)",
+       "y": 684
+      },
+      {
+       "conf": 0.938,
+       "text": "-화기에 가까이할경우불길이옮겨 붙을가증성이 있으므로주의하시기바랍니다.",
+       "y": 716
+      },
+      {
+       "conf": 0.9,
+       "text": "-모니터 사양에 따라 다소색상 차이가 있을수 있으니 다양한 사진을참고 바랍니다.",
+       "y": 748
+      },
+      {
+       "conf": 0.96,
+       "text": "※부주의로인한제품손상은교환,반품이불가하오니주의사항을잘준수해주세요",
+       "y": 780
+      },
+      {
+       "conf": 0.955,
+       "text": "모든 C/S 문의는 카카오톡 상담으로!",
+       "y": 947
+      },
+      {
+       "conf": 0.997,
+       "text": "에이알에이 카카오 채널",
+       "y": 987
+      },
+      {
+       "conf": 0.993,
+       "text": "상담 가능시간:평일9:00~17:00(공휴일 제외)",
+       "y": 1051
+      },
+      {
+       "conf": 0.995,
+       "text": "(주)에이알에이",
+       "y": 1121
+      },
+      {
+       "conf": 0.924,
+       "text": "Creek / M-U SPORTS",
+       "y": 1237
+      },
+      {
+       "conf": 0.999,
+       "text": "R",
+       "y": 1299
+      },
+      {
+       "conf": 0.977,
+       "text": "(주)에이알에이",
+       "y": 1376
+      },
+      {
+       "conf": 0.946,
+       "text": "에이알에이|골프용품생산·판매",
+       "y": 1399
+      },
+      {
+       "conf": 0.996,
+       "text": "채팅하기 / 채널추가",
+       "y": 1613
+      },
+      {
+       "conf": 0.976,
+       "text": "카카오톡채널추가하는방법",
+       "y": 1698
+      },
+      {
+       "conf": 0.992,
+       "text": "ch",
+       "y": 1763
+      },
+      {
+       "conf": 0.992,
+       "text": "카카오톡실행 / 검색창에(주)에이알에이검색 / 채널추가하기",
+       "y": 1828
+      }
+     ],
+     "y0": 24431,
+     "y1": 26414
+    }
+   ],
+   "status": "read",
+   "width": 945
+  },
+  {
+   "bytes": 389154,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_63/1773642235868YgdUs_JPEG/p-11094328782-s-5-A-1.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 388223,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_157/1773642235972j9CW8_JPEG/p-11094328782-s-5-A-2.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 500976,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_65/1773642235948hA4zS_JPEG/p-11094328782-s-5-A-3.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 333003,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_184/17736422359606HnSc_JPEG/p-11094328782-s-5-A-4.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 305867,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_178/1773642235967KLk69_JPEG/p-11094328782-s-5-A-5.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 518568,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_259/1773642236030ALbze_JPEG/p-11094328782-s-5-A-6.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 222976,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_143/1773642235968dMx2c_JPEG/p-11094328782-s-5-A-7.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 520785,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_116/1773642236072jPDbr_JPEG/p-11094328782-s-5-A-8.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 333430,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_218/1773642236055vswsG_JPEG/p-11094328782-s-5-A-9.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 346937,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_269/1773642236102daeG2_JPEG/p-11094328782-s-5-A-10.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 258231,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_50/1773642236071F0zYC_JPEG/p-11094328782-s-5-A-11.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 199364,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_264/1773642236222efOhF_JPEG/p-11094328782-s-5-A-12.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 282026,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_57/1773642236160Ok48h_JPEG/p-11094328782-s-5-A-13.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 454032,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_193/1773642236167lCnzr_JPEG/p-11094328782-s-5-A-14.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 568661,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_50/1773642236240rIR0f_JPEG/p-11094328782-s-5-A-15.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 189998,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_139/17736422361588dA97_JPEG/p-11094328782-s-5-A-16.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 399312,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_210/1773642236245Md75f_JPEG/p-11094328782-s-5-A-17.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 255398,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_222/1773642236221wwUt9_JPEG/p-11094328782-s-5-A-18.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 382607,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_258/1773642236256L1Omo_JPEG/p-11094328782-s-5-A-19.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 184439,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_79/1773642236275fYnLC_JPEG/p-11094328782-s-5-A-20.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 179567,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_242/1773642236275nkpfs_JPEG/p-11094328782-s-5-A-21.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 282637,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_171/17736422363188heIz_JPEG/p-11094328782-s-5-A-22.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 54735,
+   "height": 332,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260316_21/1773642236307Tv1ac_JPEG/p-11094328782-s-5-A-23.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  }
+ ],
+ "key": "fairwardgolf:naver:101400202:11146858238",
+ "links_sha256": "3fd944e6d33bd5b8142f094e363a3717ad9b58890f3880d4f3f010f2363e14f3",
+ "product_id": "11146858238",
+ "seconds": 32.8,
+ "skipped": []
+}

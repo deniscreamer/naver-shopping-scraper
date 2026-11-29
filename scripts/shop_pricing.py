@@ -303,8 +303,11 @@ class Policy:
                              "tariff's last step: no price (needs a quote)")
         grid = Decimal(answer["base_usd"])
         inside = Decimal(answer["included"]["usd"]) if answer["included"] else Decimal(0)
-        carried = ((grid - inside) * coefficient).quantize(CENT, rounding=ROUND_HALF_UP) + inside
-        fee = sum((Decimal(s["usd"]) for s in answer["surcharges"]), Decimal(0))
+        # a set row's multi-pack (2026-11-28, the owner: sold as listed): n sets ship as n boxes of one set, each
+        # priced on its own (DT.shipment_cost of n equal boxes: n times one; 5684497984's "1+1" of two full sets)
+        boxes = max(1, int((variant.get("pack") or {}).get("boxes") or 1))
+        carried = (((grid - inside) * coefficient).quantize(CENT, rounding=ROUND_HALF_UP) + inside) * boxes
+        fee = sum((Decimal(s["usd"]) for s in answer["surcharges"]), Decimal(0)) * boxes
         base = cost + duty + carried + fee
         margin = rule.margin(base).quantize(CENT, rounding=ROUND_HALF_UP)
         keep = base + margin
@@ -316,7 +319,7 @@ class Policy:
             "koreaFeeType": delivery.get("fee_type"), "purchaseUsd": purchase, "serviceUsd": _usd(rule.service_usd),
             "dutyRate": str(duty_rate), "dutyUsd": _usd(duty), "costUsd": _usd(cost),
             "box": {"cm": answer["box_cm"], "grossKg": answer["gross_kg"], "billableKg": answer["billable_kg"],
-                    "stepKg": answer["step_kg"]},
+                    "stepKg": answer["step_kg"], **({"boxes": boxes} if boxes > 1 else {})},
             "level": level, "coefficient": str(coefficient),
             "tariff": {"id": tariff.id, "checkedAt": tariff.row["checked_at"], "version": tariff.version,
                        "sha256": tariff.sha256},

@@ -40,7 +40,9 @@ value, else by the title's count when every variant names as many lofts. A row m
 weight from its clubs' labelled weights; with it a stated weight is checked against the variant's count of clubs
 (count_kind, count_band, off_count: 2026-11-17, the resend review D1). `reliability` today
 has one level, `estimated_average` (the weakest: an average of estimates, not measured); delivery will apply its
-own coefficient per level.
+own coefficient per level. A row may also carry `unit` (2026-11-28): "set" when its counts (N개, N팩, N개입) are
+clubs of one set (the four club rows), else "piece" (the default): a multi-pack's count (pack_count) and its
+package for n pieces in one carton (pack_of) read it.
 
 No table row for the product's leaf category: CategoryDefaultsMissing. The run stops that category and asks the
 operator for its values; they are never made up. Product sizes (not the package) are kept apart and optional.
@@ -114,6 +116,8 @@ def row_version(table: Mapping[str, Any], row: Mapping[str, Any]) -> Any:
 
 def check_row(row: dict[str, Any]) -> None:
     where = f"category {row.get('category_id')}"
+    if row.get("unit", "piece") not in UNITS:
+        raise CategoryDefaultsInvalid(f"{where}: unit must be one of {', '.join(UNITS)}")
     if "defaults_version" in row and not (type(row["defaults_version"]) is int and row["defaults_version"] >= 1):
         raise CategoryDefaultsInvalid(f"{where}: defaults_version must be a whole number >= 1")
     if not row.get("category_id") or not row.get("approved_by") or not row.get("approved_at"):
@@ -409,6 +413,108 @@ def count_band(row: Mapping[str, Any], counted: tuple[int, dict[str, Any] | None
     fields = (kind or row)["fields"]
     club = row["compose_by_count"]["item_g"]["min"]
     return {name: (n * club, max(fields[name]["high"], (n + 1) * club)) for name in WEIGHTS if name in fields}
+
+
+# ---- a multi-pack: one item sold n times in one order (the owner, 2026-11-28: "в корее очень часто предлагают 1+1
+# или набор из несколько штук ... продавать так же, не отбрасывать") ----
+# The count stands as its own token: "[1+1] 힐크릭 ... 항공커버" (11146858238), "1+1 봄 여름 가을 골프 바지 ... (M7OPSP05)"
+# (13094035472), "... 드라이버 (1+1)" (13375788729); never "7+9+PW" (11243408048), "5 +1인치" (13390495395),
+# "52도+56도" or "11.5+3+U4+7개" (12737115491). A count word (N개입, N팩, N개 세트 / 묶음 / 구성, N장, N매, N벌,
+# N켤레, N족; a bare N개 in a variant's value) is read only in a row whose unit is a piece: in a club row
+# (`unit: set`) "N개 / N팩 / N개입" count clubs ("웨지 3개입 팩", 13468741368; "골프클럽세트 10개입", 11562353672), so
+# only the a+b token counts there. "pcs" is never read: "땀패드 3PCS 패킹 에디션" (11716939714) is a gift.
+UNITS = ("piece", "set")
+PACK_PLUS = re.compile(r"(?:^|(?<=[\s\[\(/【<{]))([1-9])\s*\+\s*([1-9])(?=$|[\s\]\)/,】>}])")
+PACK_WORD = re.compile(r"(?<![\d.])(\d{1,3})\s*(?:개입|팩|packs?|개\s*(?:세트|묶음|구성)|장|매|벌|켤레|족)"
+                       r"(?![가-힣A-Za-z])", re.I)
+PACK_BARE = re.compile(r"(?<![\d.])(\d{1,3})\s*개(?![가-힣A-Za-z])")        # a variant's value only
+PACK_ONE = re.compile(r"(?<![\d.])1\s*(?:개입|개|장|매|벌|켤레|족|팩)(?![가-힣A-Za-z])|단품|낱개")
+PACK_MAX = 10                       # above it the package is not multiplied (a note multi_pack_large for the review)
+
+
+def row_unit(row: Mapping[str, Any] | None) -> str:
+    """The row's optional `unit` (2026-11-28): "set" for a club row, whose counts are clubs; else "piece"."""
+    return str((row or {}).get("unit") or "piece")
+
+
+def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
+    """(n, the words) one text counts as a pack, None: it counts none. "1개" / 단품 in a variant: (1, ...)."""
+    plus = PACK_PLUS.search(text)
+    if plus:
+        return int(plus.group(1)) + int(plus.group(2)), plus.group(0).strip()
+    if unit != "piece":
+        return None
+    if variant and (one := PACK_ONE.search(text)):
+        return 1, one.group(0)
+    word = PACK_WORD.search(text) or (PACK_BARE.search(text) if variant else None)
+    if word and int(word.group(1)) >= 1:
+        return int(word.group(1)), word.group(0).strip()
+    return None
+
+
+def pack_count(row: Mapping[str, Any] | None, title: str | None,
+               variant_name: str | None) -> tuple[int, str] | None:
+    """How many of the item one order of this variant sells -> (n, "title 1+1" | "variant 2개입"), None: no count
+    (one). The variant's own count first; the title's when the variant counts nothing itself, and in a set row only
+    when the variant names no clubs (_own_count 0, fewer than two lofts: 13699940318's "52도... +56도... (2개세트)" is
+    two wedges, not two of its 1+1). (1, ...): a variant naming one piece of a 1+1 listing sells one."""
+    unit = row_unit(row)
+    own = _pack_in(variant_name or "", unit, True)
+    if own:
+        return own[0], f"variant {own[1]}"
+    if unit == "set" and (_own_count(variant_name) or lofts(variant_name) >= 2):
+        return None
+    said = _pack_in(title or "", unit, False)
+    return (said[0], f"title {said[1]}") if said and said[0] >= 2 else None
+
+
+def _times(f: Mapping[str, Any], n: float, plus: float = 0) -> dict[str, Any]:
+    """A field's numbers times n (plus a constant): a default's low / central / high, a value's min / max."""
+    if "central" in f:
+        return {**f, **{k: round(f[k] * n + plus) for k in ("low", "central", "high") if k in f}}
+    value = f.get("value") or {}
+    return {**f, "value": {k: round(value[k] * n + plus) for k in ("min", "max") if k in value}}
+
+
+def _one(f: Mapping[str, Any]) -> Any:
+    return f["central"] if "central" in f else (f.get("value") or {}).get("max")
+
+
+def _packed(f: Mapping[str, Any] | None) -> bool:
+    """The seller's own packed figure (a weight with the package, a box): the shipment as he sends it, kept."""
+    return f is not None and f.get("source") == "source_stated" and f.get("kind") == "packed"
+
+
+def pack_of(fields: dict[str, Any], n: int, row: Mapping[str, Any] | None = None) -> dict[str, Any]:
+    """One variant's five fields for n pieces in one carton (2026-11-28): the product weight n x the piece's; the
+    package weight n pieces plus one piece's carton overhead (package + (n - 1) x product); the box's shortest side x
+    n, the sides sorted longest first again. A seller's own packed weight is kept, raised to at least n x the
+    product; his packed box is kept. Each changed field carries `pack` {count, one: the piece's number}. A set row
+    (`unit: set`), n <= 1 or n > PACK_MAX: unchanged (a set ships as n boxes: shop_pricing.quote)."""
+    if n <= 1 or n > PACK_MAX or row_unit(row) == "set" or not all(fields.get(k) for k in FIELDS):
+        return fields
+    out = dict(fields)
+    product, package = fields[FIELDS[0]], fields[FIELDS[1]]
+    if "contradiction" in product and "value" not in product and "central" not in product:
+        return fields
+    out[FIELDS[0]] = {**_times(product, n), "pack": {"count": n, "one": _one(product)}}
+    one_g = _one(product) or 0
+    if _packed(package):
+        if (_one(package) or 0) < n * one_g:
+            out[FIELDS[1]] = {**_times(package, 1, (n * one_g) - (_one(package) or 0)),
+                              "pack": {"count": n, "one": _one(package)}}
+    elif "central" in package and "central" in product:
+        out[FIELDS[1]] = {**package, **{k: round(package[k] + (n - 1) * product[k]) for k in ("low", "central", "high")},
+                          "pack": {"count": n, "one": _one(package)}}
+    else:
+        out[FIELDS[1]] = {**_times(package, 1, (n - 1) * one_g), "pack": {"count": n, "one": _one(package)}}
+    if not any(_packed(fields[k]) for k in SIDES):
+        sides = [dict(fields[k]) for k in SIDES]
+        low = min(range(len(sides)), key=lambda i: (_one(sides[i]) or 0, -i))     # the shortest, the last of equals
+        sides[low] = {**_times(sides[low], n), "pack": {"count": n, "one": _one(sides[low])}}
+        for name, f in zip(SIDES, sorted(sides, key=lambda s: -(_one(s) or 0))):
+            out[name] = f
+    return out
 
 
 def default_field(row: Mapping[str, Any], kind: Mapping[str, Any] | None, version: Any, name: str) -> dict[str, Any]:

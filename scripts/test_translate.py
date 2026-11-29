@@ -1413,3 +1413,26 @@ def test_a_month_after_a_price_and_glued_months():
     assert T.review_months("그린피 100, 5월 라운딩") == "그린피 100, May 라운딩"
     assert T.review_months("11월12월 라운딩") == "November December 라운딩"
     assert T.review_months("2022.3-5월") == "2022.3-5월"
+
+
+def test_a_multi_packs_title_states_the_count(tmp_path):
+    """Heal Creek 11146858238 "[1+1] 힐크릭 골프 항공커버 트래블커버 레터링디자인" (2026-11-28, the owner: sold as
+    listed): the title item says the pack, and verify wants "2-Pack", never one cover's title or a Buy 1 Get 1 (the
+    junior 13375788729 went out as "... (Buy 1 Get 1)")."""
+    p = fixture("11146858238")
+    assert p["product"]["pack"] == {"count": 2, "from": "title 1+1"}
+    _, _, pending = T.plan(p, dicts(tmp_path), {}, TENANT)
+    title = next(i for i in pending if i["kind"] == "title")
+    assert "say '2-Pack' once" in title["context"] and title["pack"] == "2-Pack"
+
+    def problems(en):
+        return (T.verify([title], json.dumps({"items": [{"id": title["id"], "en": en}]}))[1] or [{}])[0].get("problems")
+    assert problems("Heal Creek Lettering Golf Travel Cover 2-Pack") is None
+    assert problems("Heal Creek Lettering Golf Travel Cover") == ["the pack count: write '2-Pack' once"]
+    assert problems("Heal Creek Lettering Golf Travel Cover 2-Pack (Buy 1 Get 1)") == [
+        "a pack is no Buy 1 Get 1: write '2-Pack', never 1+1 / Buy 1 Get 1 / BOGO"]
+    junior = {"id": "j", "kind": "title", "source": "주니어골프 9 12세 주니어골프채 아이언 퍼터 드라이버 (1+1)"}
+    T.pack_title(junior, {"count": 2, "from": "title 1+1"})
+    assert T.verify([junior], json.dumps({"items": [{"id": "j", "en": "Junior Golf Clubs Ages 9-12 Iron Putter Driver "
+                                                                      "2-Pack"}]}))[1] == []    # 1+1's digits free
+    assert T.pack_word({"count": 2, "from": "title 2켤레"}) == "2 Pairs"
