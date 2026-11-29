@@ -177,7 +177,8 @@ his to replace.
 0. Probe the listing (B0) with the owner's query and two or three candidates; write the title screen (A14) from it.
 1. The package defaults (A1) yourself (E1); propose A2, A3, A5 with numbers and take the owner's yes (B1, B2, B6 for
    a shop are his). Write each down with the date and who decided.
-2. Add the required rows (A1-A4; B1-B6). Do the quality rows the category needs (A7-A12). Decide on C.
+2. Add the required rows (A1-A5, A5 as the owner said in step 1; B1-B6). Do the quality rows the category needs
+   (A7-A12). Decide on C.
 3. `.venv/bin/python -m pytest scripts -q`, then update the registry tests (A1 `version`, B10).
 4. A small job ([JOB_AGENT.md](JOB_AGENT.md)): `SHOP_STORE=<shop> .venv/bin/python scripts/job.py new --query "..."
    --category <leaf id> --count 5` first checks A1, A2, A3, A4 and A5 (the preflight, 2026-11-28: `stop: <shop> is
