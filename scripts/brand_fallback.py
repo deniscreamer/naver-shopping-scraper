@@ -83,7 +83,9 @@ _WORDS = (r"(?:어린이|유아|아동|주니어|키즈|골프\s*클럽|골프�
 # ... and one that starts with them as a word of its own ("주니어", "주니어 어린이용 골프채": 2026-11-13) is none;
 # a brand that only starts like one (키즈짐) stays
 _PRODUCT_WORD = re.compile(r"\s" + _WORDS + r"|^" + _WORDS + r"(?:용)?(?=\s|$)")
-_NOT_A_NAME = re.compile(r"^[\d\s~\-.,세cmCM]*$|^\d+\s*[~\-]?\s*\d*\s*세")
+# ... and a colour count opening a product's title written into the row (2026-11-29, the Boston bags' pilot of 30:
+# 8308979505's 브랜드 "2색 체크보스턴백 골프백 수영가방 운동가방 여행가방 스포츠백" went out as the vendor and the handle)
+_NOT_A_NAME = re.compile(r"^[\d\s~\-.,세cmCM]*$|^\d+\s*[~\-]?\s*\d*\s*세|^\d+\s*색(?:\s|$)")
 # words a seller writes in the 브랜드 / 제조사 row that name no firm (2026-11-13, the junior pilot: "주니어" in 3 brand
 # rows became a shop brand, then the brand of 74 junior titles and "PGM" in the dictionary; "별도표기" (stated
 # elsewhere) in 6, "중국" / "중국 브랜드" (a country) in 9, a bare "협력사" (a contract maker) in 2, "알수없음" (unknown)
@@ -99,6 +101,10 @@ _NO_FIRM = re.compile(r"(?i)^(?:별도\s*표기|알\s*수\s*없음|미상|불명
                       # a lone Latin letter: a tick in the notice ("제조자(사) | Y" in every row: VOER 5850493575 went
                       # out as the vendor "Y", 2026-11-22)
                       r"|[a-z]"
+                      # a purchase agency in the 브랜드 row (2026-11-29, the Boston bags' pilot of 30: 8860143985's
+                      # "구매대행" went out as the vendor "Purchasing Agent"; the images' 구매대행 of 23 others the vendor
+                      # step had already passed over)
+                      r"|(?:해외\s*)?구매\s*대행|병행\s*수입|해외\s*직구"
                       # Amazon's word for no brand (2026-11-15: two Bermuda wedge sets, 13370440703 and 13099713088,
                       # published under the vendor "Generic" from their 브랜드 rows)
                       r"|generic|제네릭"

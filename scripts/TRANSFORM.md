@@ -581,7 +581,10 @@ link. The report says how many were dropped. The step is pure: same products in,
   chipper, as a value or ending one: "MAZEL 치퍼" is MAZEL; 11158899277's 치퍼 row made "Chipper" the vendor of 4
   chipper titles, 2026-11-18; "CHIPPER Lab", a maker, stays, as 치퍼랩 / 치퍼 랩: the chipper words end at a word,
   치퍼용 / 칩퍼터 still go), and Naver's placeholder
-  "UnKnown_<katakana>" (13104702775 went out as the vendor "UnKnown_ピン", 2026-11-17, C23). A brand row or a maker
+  "UnKnown_<katakana>" (13104702775 went out as the vendor "UnKnown_ピン", 2026-11-17, C23), a purchase agency
+  (구매대행, 해외구매대행, 병행수입, 해외직구: 8860143985 went out as the vendor "Purchasing Agent"; then CALLAWAY from its
+  images) and a product's title written into the row, opening with a colour count ("2색 체크보스턴백 골프백 ...",
+  8308979505; both the Boston bags' pilot of 30, 2026-11-29). A brand row or a maker
   that is exactly the seller's shop name or legal name, while the title names another brand of the dictionary (not a
   shaft's or a grip's maker) and no 조합, gives way to the steps above (`brand_fallback.store_named`; the note says
   "not the seller's shop X"; 메가스피어 on a PGM set, 13245513614; 2026-11-17, C02); a shop that writes its own name in

@@ -659,3 +659,14 @@ def test_a_warranty_phrase_names_no_brand():
     assert B.in_images(["World Warranty included"], ["World"]) == {}
     assert B.decide("베젤 VESSEL 플레이어 5.0 스탠드백", None, ["월드"], rows) != ("월드", "images_text", [])
     assert B.in_images(["월드 정품", "타이틀리스트 워런티"], ["월드", "타이틀리스트"]) == {"월드": 1, "타이틀리스트": 1}
+
+
+@pytest.mark.parametrize("row", ["구매대행", "해외 구매대행", "병행수입", "2색 체크보스턴백 골프백 수영가방 운동가방 여행가방 스포츠백"])
+def test_an_agency_or_a_title_in_the_brand_row_is_no_brand(row):
+    # 2026-11-29, the Boston bags' pilot of 30: 8860143985 "구매대행" and 8308979505's title went out as vendors
+    assert B.clean(row) is None
+
+
+@pytest.mark.parametrize("row", ["2XU", "PXG", "제이버니"])
+def test_a_brand_starting_with_a_digit_stays(row):
+    assert B.clean(row) == row
