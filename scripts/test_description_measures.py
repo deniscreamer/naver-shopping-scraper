@@ -9,6 +9,8 @@ The baselines are the operator's own (category_measures.json, row 50002788).
 
     .venv/bin/python -m pytest scripts/test_description_measures.py -q
 """
+import json
+import os
 import re
 
 import pytest
@@ -1431,6 +1433,34 @@ def test_no_box_from_a_size_that_is_not_the_bodys(rows):
     assert D.own_box(facts, OWN) == {}
 
 
+# 5564175351 (a 14-slot caddie bag, description image 13): the cross-sold half bag's spec block under its headings
+HALF_BAG_BLOCK = ["SPECIFICATION", "골프 스탠딩 하프백", "색상:골프 스텐딩 하프백 HB-1OWH(실버)",
+                  "골프스텐딩하프백 HB-10BK(블랙)", "재질:나일론 / 크기:전체120cm / 무게:1.02kg"]
+
+
+@pytest.mark.parametrize("rows", [
+    ["파우치", "무게 / 0.9kg"],                  # the core's kg row under another item's name (review 2026-11-28)
+    ["보스턴백", "무게 / 1.2kg"],
+    ["보스턴백", "무게:1.2kg"],
+    ["무게 / 1.2kg (보스턴백)"],                  # the name after the value
+    ["보스턴백 중량", "1.2kg"],                    # _OWN_HEAD's label row names the Boston bag
+    HALF_BAG_BLOCK,                              # 5564175351: the name 1-3 rows above the weight row
+])
+def test_another_items_weight_on_any_path_is_not_the_bags(rows):
+    """Every own-weight path (the core's kg row, _own_weights) takes one window: the row and the 3 rows above."""
+    facts = D.read_rows([rows], None, None, own_g=OWN_G, other_item=BAG_OTHER)
+    assert facts["product_weights"] == []
+    if rows != HALF_BAG_BLOCK:                   # no other_item (a category not listed): read as before
+        assert D.read_rows([rows], None, None, own_g=OWN_G)["product_weights"] != []
+
+
+def test_the_bags_own_weight_past_the_window_stands():
+    """Another item named 4 rows up is outside the window: the bag's own weight is read."""
+    rows = ["보스턴백 별도 판매", "소재 / 나일론", "색상 / 블랙", "구성 / 본체", "무게 / 2.3kg"]
+    facts = D.read_rows([rows], None, None, own_g=OWN_G, other_item=BAG_OTHER)
+    assert [f["g"] for f in facts["product_weights"]] == [2300]
+
+
 def test_a_category_with_no_other_items_keeps_its_own_nouns():
     """No other_item (a future Boston-bag category leaves out its own nouns): its Boston bag's size is its own."""
     facts = D.read_rows([["여성용 경량 보스턴", "사이즈 / L48×W24×H30CM"]], None, None, own_g=OWN_G)
@@ -1918,6 +1948,10 @@ def test_a_covers_own_weight(rows, grams):
     ["약0.8kg / 약1kg / 약1.1kg"],                                # 13156779017: the models' comparison table
     ["보스턴백 / 무게 / 1.2kg"],                                   # an add-on Boston bag's (OTHER_ITEMS)
     ["보스턴백 중량", "1.2kg"],                                    # its label row above the value
+    ["보스턴백", "무게 / 1.2kg"],                                  # the core's kg row under its name (review 2026-11-28)
+    ["무게 / 1.2kg (보스턴백)"],                                   # the name after the value
+    ["보스턴백", "Details", "•55.9cm(W)", "0.6kg"],                 # the name 3 rows above a value under a header
+    ["보스턴백 사양", "중량", "800g"],                               # the name above the label row
 ])
 def test_not_a_covers_own_weight(rows):
     facts = D.read_rows([rows], None, None, own_item_g=COVER, other_item=D.OTHER_ITEMS["50002793"])
@@ -1941,3 +1975,39 @@ def test_a_covers_weight_replaces_the_default():
     out, taken = D.package_for(fields, facts, None, None, {"product_weight_g": {"min": 300, "max": 6000}})
     assert (out["product_weight_g"]["value"]["max"], out["product_weight_g"]["source"]) == (910, D.SOURCE)
     assert taken == ["product_weight_g"] and out["package_length_mm"]["source"] == "category_default"
+
+
+# ---- a folded garment's box (the review of 2026-11-28): another product's packed weight on a top's page -----------
+GARMENT_BOXED = ("50002797", "50002798", "50002799", "50002796", "50002802", "50002801")
+
+
+def _ball_box_lines() -> list[str]:
+    """13762280030 (50002796, a long-sleeve top): its typed description with the cross-sold golf balls' notice."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "collected", "13762280030.json")
+    with open(path, encoding="utf-8") as f:
+        text = json.load(f)["details"]["description"]["text"]
+    return [t.strip() for t in text.split("\n") if t.strip()]
+
+
+@pytest.mark.parametrize("category_id", GARMENT_BOXED)
+def test_a_golf_ball_box_is_no_folded_garments_package(category_id):
+    """"크기: 패키지: W21 x L15 x H10cm, 1.4kg" (24 Kirkland balls under '합배송이 가능한 추가 구매 상품'): 1400 g is
+    above every garment row's band (its max the insulated kind's high, 1350 g), so the default stays; it passed
+    far_above_today once the tops' central rose to 500 g (3 x 500 = 1500, table version 28)."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == category_id)
+    facts = D.read_rows([], None, _ball_box_lines())
+    assert [f["g"] for f in facts["packed_weights"]] == [1400]
+    fields = {name: {"central": row["fields"][name]["central"], "source": "category_default"} for name in D.FIELDS}
+    out, taken = D.package_for(fields, facts, None, None, row.get("plausible"), None, None)
+    assert "package_weight_g" not in taken and "value" not in out["package_weight_g"]
+    assert out["package_weight_g"]["compared"]["rejected"] == "implausible_for_category"
+
+
+@pytest.mark.parametrize("category_id", GARMENT_BOXED)
+def test_a_garment_rows_band_holds_its_heaviest_box(category_id):
+    """The band's max is the heaviest box the row itself prices, its insulated kind's high: a padded garment's
+    stated 1350 g box is taken."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == category_id)
+    highs = [row["fields"]["package_weight_g"]["high"]] + [k["fields"]["package_weight_g"]["high"]
+                                                            for k in row.get("kinds") or []]
+    assert row["plausible"]["package_weight_g"] == {"min": 300, "max": max(highs)} and max(highs) == 1350

@@ -209,6 +209,13 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
   (10892203225) and "항공커버파우치사이즈:30cm(세로)x20cm(가로)x5cm(폭)" (9440018039, 9440018045), while a stand bag's
   page sells a pouch beside the bag. -> other-item words per category (`description_measures.OTHER_ITEMS`): the
   covers' list has no 파우치 / pouch; an add-on Boston bag's "보스턴백 / 무게 / 1.2kg" is not the cover's weight.
+- Stand bags (50002791, the review of 2026-11-28): a cross-sold item's spec block names the item in its headings, not
+  on the weight row: "골프 스탠딩 하프백" / "골프스텐딩하프백 HB-10BK(블랙)" / "재질:나일론 / 크기:전체120cm / 무게:1.02kg"
+  (5564175351, image 13). -> `description_measures._names_other`: the row and the 3 rows above, on every weight path.
+- Golf tops and trousers (50002796, 50002801, the review of 2026-11-28): a cross-sold golf-ball box's notice under
+  "합배송이 가능한 추가 구매 상품", "크기: 패키지: W21 x L15 x H10cm, 1.4kg" (13762280030, 9177463189, 5561386140,
+  11017948766, 5815131892). -> the garment rows' `plausible` package weight max 1350 g (category_measures.json,
+  table version 30; PACKAGE.md "Table version 30").
 
 ## Transform (scripts)
 

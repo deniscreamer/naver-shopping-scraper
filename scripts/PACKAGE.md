@@ -123,7 +123,10 @@ So a soft item's default box is the item as folded plus about 1 cm of wall on ea
 package weight, never a mailer; a structured bag's (a Boston bag, a stand bag) is its own body plus the walls. A row
 whose `basis` says "folded" is checked by `test_package_measures.test_no_soft_row_prices_a_mailer`: each central box,
 its kinds' too, at least 5 cm high and at least 0.5 kg by volume. Table version 28 boxed every garment row; the
-numbers are estimates, to restamp from the first apparel invoices.
+numbers are estimates, to restamp from the first apparel invoices. A stated package weight on a folded-garment row
+is taken up to the heaviest box the row prices, its insulated kind's high (1350 g, `plausible` since table version
+30, `test_description_measures.test_a_garment_rows_band_holds_its_heaviest_box`): above it the weight is another
+product's, as a cross-sold golf-ball box's "1.4kg" (13762280030).
 
 50002788 풀세트 is filled (owner, 2026-11-05):
 the median (central) and about the 10th / 90th percentile (low / high) of the naver-harvester's AI estimates on the
@@ -208,7 +211,9 @@ The reader then also takes the bag's weight written as "-무게3.7kg", "•무�
 2220g", "약 2.6kg (스트랩 무게 포함)", "Weight (kg) | 2.8kg", one weight on a size row ("크기 / 9.0인치/2.5kg/6구") or under
 a 중량 head, and the body in W / H / D cells ("H : 88cm W : 24cm D : 36cm"); never a bare headline ("2.3kg 초경량"),
 a row of the category's other-item words (`description_measures.OTHER_ITEMS`, for 50002791 보스턴, 파우치, 더플,
-하프백 ... on it or 3 rows above) or two body sizes 30 mm apart (two models). The
+하프백 ... on it or 3 rows above, on every weight path, the core's "무게 / 1.2kg" too, and for the sizes:
+`_names_other`; 5564175351's cross-sold half bag "무게:1.02kg" under "골프 스탠딩 하프백", the review of 2026-11-28)
+or two body sizes 30 mm apart (two models). The
 pilot: weights read 20 -> 31 of 35, boxes 1 -> 7; prices moved on 5 (Inparo SD-280K, 42 x 28 x 90 cm: $549 -> $729).
 
 The review of 100 (2026-11-27) added: "패킹사이즈 / 40cm x 29cm x 99cm" is the carton (a stated box, not the body:
@@ -412,10 +417,12 @@ The guess (`description_measures.py`, offline, in the transform) has two layers:
   in grams too: "무게:약624g", "중량 / 640g", "무 / 게 / 775g", a later cell "... / 중량:403g", a label row over its
   value alone ("항공커버 중량" / "910g (±0.3g)"), a value alone up to 3 rows under a spec header ("Details" ...
   "0.6kg"), a weight right after a size triple ("가로50×세로129×폭25cm/870g"), "초경량(520g)"; never a fabric weight
-  (g/㎡), a difference or comparison, a label inside a word (무게감, 가벼운중량), nor a row (or the row above it)
-  naming another item (`OTHER_ITEMS["50002793"]`, passed as `read_rows(other_item=...)`, 2026-11-28: "보스턴백 /
-  무게 / 1.2kg"; no 파우치 in it, the cover's own pouch; no size from a row with one of those words on it or 3 rows
-  above either; every own_box and OWN_ITEM category has an OTHER_ITEMS entry, None for no guard). Elsewhere a
+  (g/㎡), a difference or comparison, a label inside a word (무게감, 가벼운중량), nor a row naming another item
+  or under one of the 3 rows above that names it (`OTHER_ITEMS["50002793"]`, passed as `read_rows(other_item=...)`,
+  2026-11-28: "보스턴백 / 무게 / 1.2kg", "보스턴백" over "무게 / 1.2kg", "무게 / 1.2kg (보스턴백)", "보스턴백" /
+  "Details" / "•55.9cm(W)" / "0.6kg", "보스턴백 사양" / "중량" / "800g"; one window, `_names_other`, for the core's kg
+  row, the gram forms and the sizes alike; no 파우치 in it, the cover's own pouch; every own_box and OWN_ITEM
+  category has an OTHER_ITEMS entry, None for no guard: a category not listed reads as before). Elsewhere a
   labelled gram is often a part's or one of a set's (a junior set's club, a glove, a chipper's flexes): 85 other products of the
   shop would read one, so no other category reads it. The folded size (접었을 때) is a fact, no field's. Live check
   2026-11-07 on other categories: a camping chair (625 x 530 x 380 mm), a kettle (0.6 kg, 170 x 170 x 100 mm); a
@@ -810,6 +817,18 @@ lines (`package` is computed at collection), prepared records of `format: prepar
 published from them; `prepared/5` is on the new scale. The transform puts a collected line's seller values on
 today's scale from their own evidence (`package_measures.on_scale`: the old 3 is 5, the old 2 is 4), so one prepared
 record never mixes the two.
+
+**Table version 30 (2026-11-28, the review of version 28).** Bands only: the six folded-garment rows (50002797,
+50002798, 50002799, 50002796, 50002802, 50002801) take a stated package weight up to 1350 g, their insulated kind's
+high, no longer 1500 g. With version 28 the tops' central rose to 500 g, so `far_above_today` (3 x today's) let
+1500 g through, and three tops took a cross-sold golf-ball box's notice "크기: 패키지: W21 x L15 x H10cm, 1.4kg"
+(Kirkland's or Volvik's 24 balls under "합배송이 가능한 추가 구매 상품") as their package; two trousers had taken it
+already. Every stated package weight of the six rows' 769 products is that 1.4 kg ball box (one of 2480 g was refused
+already), so no real garment box bounds the band but the row's own. `defaults_version` stays 28 on each row. Measured read only (prepare()
+per latest line, 5,064, against the same run on version 29): 5 products move, all live, the package weight 1400 g ->
+the row's default (500 g tops, 630 g trousers): 13762280030, 9177463189, 5561386140 (50002796), 11017948766,
+5815131892 (50002801); nothing elsewhere. The ball box's sides (210 x 150 x 100 mm) from the same line stay taken, as
+before. No live product changes until the owner says so.
 
 **Table version 28 (2026-11-28, the owner: ShopNShip ships in a box, "отправляет в коробке"; find out whether the box
 doubles the billed weight and do it).** Every folded-garment row restamped from its mailer to a box trimmed to the

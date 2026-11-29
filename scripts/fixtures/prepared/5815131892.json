@@ -23,7 +23,7 @@
   },
   {
    "code": "measures_from_images",
-   "detail": "package_height_mm 48/48, package_length_mm 48/48, package_weight_g 48/48, package_width_mm 48/48"
+   "detail": "package_height_mm 48/48, package_length_mm 48/48, package_width_mm 48/48"
   }
  ],
  "source": {
@@ -122,19 +122,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -213,19 +216,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -304,19 +310,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -395,19 +404,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -486,19 +498,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -577,19 +592,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -668,19 +686,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -759,19 +780,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -850,19 +874,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -941,19 +968,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1032,19 +1062,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1123,19 +1156,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1214,19 +1250,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1305,19 +1344,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1396,19 +1438,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1487,19 +1532,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1578,19 +1626,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1669,19 +1720,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1760,19 +1814,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1851,19 +1908,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -1942,19 +2002,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2033,19 +2096,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2124,19 +2190,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2215,19 +2284,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2307,19 +2379,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2399,19 +2475,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2491,19 +2571,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2583,19 +2667,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2675,19 +2763,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2767,19 +2859,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2859,19 +2955,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -2951,19 +3051,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3042,19 +3146,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3133,19 +3240,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3224,19 +3334,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3315,19 +3428,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3406,19 +3522,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3497,19 +3616,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3588,19 +3710,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3679,19 +3804,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3770,19 +3898,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3861,19 +3992,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -3952,19 +4086,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -4043,19 +4180,22 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 500,
+      "central": 630,
+      "high": 1050,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
       "compared": {
-       "value": 630,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -4135,19 +4275,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -4227,19 +4371,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -4319,19 +4467,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {
@@ -4411,19 +4563,23 @@
       "approved_at": "2026-11-23"
      },
      "package_weight_g": {
-      "value": {
-       "min": 1400,
-       "max": 1400
-      },
-      "source": "description_image",
-      "confidence": 5,
-      "how": "stated packed weight",
-      "quote": "크기: 패키지: W21 x L15 x H10cm, 1.4kg",
-      "from": "description_text",
+      "low": 650,
+      "central": 850,
+      "high": 1350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 28,
+      "approved_by": "owner",
+      "approved_at": "2026-11-23",
+      "kind": "insulated",
       "compared": {
-       "value": 850,
-       "source": "category_default",
-       "confidence": 1
+       "value": 1400,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
       }
      },
      "package_length_mm": {

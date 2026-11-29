@@ -212,7 +212,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 29 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 30 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -323,9 +323,10 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     to 25; its soft cover restamped on the pilot of 5 to 26; its wheeled kind restamped on the pilot of 30 to 27.
     2026-11-28 (the owner: ShopNShip ships in a box): the seven folded-garment rows boxed, the table 28, each of them
     28; 50002793 kept its numbers (only its basis word), so it stays 27. 2026-11-28 (the owner: multi-packs sold as
-    listed): the row key `unit` on the four club rows, no number moved: the table 29, every defaults_version kept."""
+    listed): the row key `unit` on the four club rows, no number moved: the table 29, every defaults_version kept.
+    2026-11-28 (the review of 28): the six folded-garment rows' package band max 1350 g, a band: the table 30, kept."""
     table = load_table()
-    assert table["version"] == 29 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 30 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27}
@@ -630,7 +631,7 @@ def test_the_knit_cardigan_row_is_the_owners():
     assert got == {"product_weight_g": (250, 400, 800), "package_weight_g": (450, 550, 1050),
                    "package_length_mm": (280, 310, 380), "package_width_mm": (240, 260, 290),
                    "package_height_mm": (70, 80, 120)}
-    assert row["plausible"] == {"package_weight_g": {"min": 300, "max": 1500}}
+    assert row["plausible"] == {"package_weight_g": {"min": 300, "max": 1350}}   # 1350 since 2026-11-28
     assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("owner", "2026-11-19", 28)
     assert "baselines" not in row and [k["kind"] for k in row["kinds"]] == ["insulated"]
 
@@ -645,7 +646,7 @@ def test_the_windbreaker_row_is_the_knits_values():
     assert got == {"product_weight_g": (150, 350, 800), "package_weight_g": (450, 550, 1050),
                    "package_length_mm": (280, 310, 380), "package_width_mm": (240, 260, 290),
                    "package_height_mm": (70, 80, 120)}
-    assert row["plausible"] == {"package_weight_g": {"min": 300, "max": 1500}}
+    assert row["plausible"] == {"package_weight_g": {"min": 300, "max": 1350}}
     assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("owner", "2026-11-20", 28)
     assert [r["category_id"] for r in load_table()["rows"]][-9:] == ["50002798", "50002799", "50002796", "50002802",
                                                                      "50002801", "50002816", "50001740", "50002791",
