@@ -1,13 +1,19 @@
 {
  "format": "dictionary/1",
  "kind": "fact_label",
- "backed_up": "2026-11-29T10:43:44Z",
+ "backed_up": "2026-11-29T15:23:14Z",
  "entries": {
+  "・사이즈": "Size",
+  "단일모델": "Single Model",
   "더플백": "Duffel Bag",
+  "브랜드": "Brand",
   "사이즈": "Size",
   "상품 선택": "Product Selection",
+  "색상": "Color",
   "제품 및 색상": "Product and Color",
+  "종류": "Type",
   "칼라": "Color",
-  "컬러": "Color"
+  "컬러": "Color",
+  "크기": "Size"
  }
 }

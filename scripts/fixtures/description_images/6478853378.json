@@ -1,0 +1,108 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 41429,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220330_102/1648607236946c6XAt_JPEG/ec_img_TA22CEBBK_3_0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.923,
+       "text": "Titleist",
+       "y": 140
+      },
+      {
+       "conf": 0.997,
+       "text": "Titleist",
+       "y": 252
+      }
+     ],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 45433,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220330_33/1648607246666GQEEj_JPEG/ec_img_TA22CEBBK_1_1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "Titleist",
+       "y": 259
+      }
+     ],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 41436,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220330_50/1648607246704MgQzM_JPEG/ec_img_TA22CEBBK_2_1.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 27566,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240222_278/1708564182984EpyDe_JPEG/ec_img_TA22CEBBK-22_01-600x600.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.733,
+       "text": "Tieleist",
+       "y": 187
+      },
+      {
+       "conf": 0.994,
+       "text": "Titleist",
+       "y": 313
+      }
+     ],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  }
+ ],
+ "key": "fairwardgolf:naver:100020225:6478853378",
+ "links_sha256": "0de2437b525c132b1f0ebe7a19008bab3fe89a7852c3efbd1ef216234de8b05f",
+ "product_id": "6478853378",
+ "seconds": 5.2,
+ "skipped": []
+}

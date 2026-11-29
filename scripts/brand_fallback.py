@@ -85,6 +85,9 @@ _WORDS = (r"(?:어린이|유아|아동|주니어|키즈|골프\s*클럽|골프�
 _PRODUCT_WORD = re.compile(r"\s" + _WORDS + r"|^" + _WORDS + r"(?:용)?(?=\s|$)")
 # ... and a colour count opening a product's title written into the row (2026-11-29, the Boston bags' pilot of 30:
 # 8308979505's 브랜드 "2색 체크보스턴백 골프백 수영가방 운동가방 여행가방 스포츠백" went out as the vendor and the handle)
+# a product noun in a row of 4 words or more: the seller's title in the 브랜드 row (2026-11-29, the Boston bags' 100:
+# 6575572420 "두줄라인 보스턴백 골프백 운동 여행 캠핑 등산 테니스 방수 가벼운 보조 가방" went out as the vendor)
+_TITLE_NOUN = re.compile(r"보스턴\s*백|골프\s*백|가방|캐디\s*백|백팩|더플\s*백")
 _NOT_A_NAME = re.compile(r"^[\d\s~\-.,세cmCM]*$|^\d+\s*[~\-]?\s*\d*\s*세|^\d+\s*색(?:\s|$)")
 # words a seller writes in the 브랜드 / 제조사 row that name no firm (2026-11-13, the junior pilot: "주니어" in 3 brand
 # rows became a shop brand, then the brand of 74 junior titles and "PGM" in the dictionary; "별도표기" (stated
@@ -134,6 +137,9 @@ _NO_FIRM = re.compile(r"(?i)^(?:별도\s*표기|알\s*수\s*없음|미상|불명
                       # ... and "our own brand" (2026-11-22, the men's tops pilot: 자체브랜드 in the 브랜드 row of 케간지골프's
                       # three sweatshirts went out as the vendor "Unbranded", the title "Unbranded Men's ...", 9723948321)
                       r"|자체\s*브랜드"
+                      # ... and "our company" / "an overseas brand" (2026-11-29, the Boston bags' 100: 자사 in 11668993442's
+                      # 제조사 row, the vendor "Own Brand"; 해외브랜드 in 13857187645's 브랜드 row, "Overseas Brand")
+                      r"|자사(?:\s*(?:제품|브랜드|제작))?(?![가-힣])|해외\s*브랜드"
                       # how the goods were sourced, never a firm (2026-11-24, Golf Pants: promore's 원산지 "중국산(사입)",
                       # wholesale-bought, became the brand 사입 of 4954391160; 수입 imported, 국내제작 made in Korea)
                       r"|사입|수입|국내\s*제작"
@@ -253,6 +259,8 @@ def clean(name: str | None) -> str | None:
         value = value[:cut.start()].strip()
     words = value.split(" ")
     value = " ".join(w for i, w in enumerate(words) if i == 0 or w != words[i - 1])
+    if len(value.split()) >= 4 and _TITLE_NOUN.search(value):
+        return None                    # a product's title written into the row (6575572420, 2026-11-29)
     bare = value.strip(" .,;:·-")              # "브랜드." is no brand (2026-11-18, the chipper scroll 10029117508);
     if not value or _NOT_A_NAME.search(value) or _NO_FIRM.search(bare) or trade_name(value) \
             or _SUPPLIERS.search(bare):                                                     # "Golf Co." stays
@@ -273,6 +281,12 @@ def shop_brands(prepared: list[Any]) -> list[str]:
     return sorted(found, key=lambda b: (-len(_norm(b)), b))
 
 
+# a brand that is also a garment word: never found in a title, only taken from its own brand row (2026-11-29, the
+# Boston bags' 100: 폴로 of 8457094157's 브랜드 row became a shop brand, then the brand of two polo shirts whose titles
+# say 폴로 / 폴로티, 13744106823 and 10981297126, vendor "Polo")
+_GARMENT_WORDS = frozenset({"폴로", "polo"})
+
+
 def in_title(title: str | None, brands: list[str]) -> list[str]:
     """The shop's brands the title names, in title order (a longer name wins over one inside it)."""
     t = _norm(title)
@@ -280,7 +294,7 @@ def in_title(title: str | None, brands: list[str]) -> list[str]:
     taken: list[tuple[int, int]] = []
     for b in brands:
         n = _norm(b)
-        if not n:
+        if not n or n in _GARMENT_WORDS:
             continue
         if _HANGUL_BRAND.match(n):
             # a Korean brand only where a word starts, as in the images (_count): 2026-11-15, 이디스 (Edis) was read

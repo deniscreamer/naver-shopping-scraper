@@ -681,3 +681,20 @@ def test_naver_unknown_and_a_lone_article_are_no_brand(row):
 @pytest.mark.parametrize("row", ["Artist Unknown", "Le Coq Sportif", "Lecoq"])
 def test_a_name_with_those_words_stays(row):
     assert B.clean(row) == row
+
+
+@pytest.mark.parametrize("row", ["자사", "해외브랜드", "두줄라인 보스턴백 골프백 운동 여행 캠핑 등산 테니스 방수 가벼운 보조 가방"])
+def test_own_company_overseas_brand_and_a_title_are_no_brand(row):
+    # 2026-11-29, the Boston bags' 100: vendors "Own Brand", "Overseas Brand", "Two-Stripe Boston Bag"
+    assert B.clean(row) is None
+
+
+@pytest.mark.parametrize("row", ["Golf Bag Co", "가방의 신"])
+def test_short_names_with_those_words_stay(row):
+    assert B.clean(row) == row
+
+
+def test_polo_is_never_found_in_a_title():
+    # 2026-11-29: 폴로 (a shop brand from a Boston bag's brand row) read in polo-shirt titles
+    assert B.in_title("남성 골프웨어 스판 카라 긴팔 티셔츠 폴로티 기능성 피케", ["폴로", "타이틀리스트"]) == []
+    assert B.in_title("POLO shirt golf", ["Polo"]) == []

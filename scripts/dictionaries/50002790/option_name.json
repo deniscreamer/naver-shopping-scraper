@@ -1,14 +1,19 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-11-29T10:43:44Z",
+ "backed_up": "2026-11-29T15:23:14Z",
  "entries": {
+  "단품": "Color",
+  "사이즈": "Size",
   "색상": "Color",
   "색상 선택": "Color",
   "색상(TA25PFBB)": "Color (TA25PFBB)",
+  "색상선택": "Color",
   "옵션타입": "Color",
   "제품 및 색상": "Product and Color",
+  "제품선택": "Color",
   "칼라": "Color",
+  "캘러웨어보스턴백 컬러": "Color",
   "컬러": "Color",
   "타입": "Type",
   "포장": "Packaging"

@@ -1,0 +1,283 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100839045:6575572420",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "1 of 1 kept (short 1); 0 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/greenepari/products/6575572420",
+  "channel_no": "100839045",
+  "product_id": "6575572420",
+  "category_id": "50002790"
+ },
+ "product": {
+  "title_ko": "두줄라인 보스턴백 기능성 골프백 운동 여행 캠핑 등산 테니스 방수 신발수납 보조 가방",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {
+   "gender": {
+    "value": "unisex",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "row:성별",
+      "value": "unisex",
+      "text": "남녀공용"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "골프 보스턴백 슈즈"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "6575572420",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 29900,
+    "price_usd": "29.90",
+    "sku": "FW-9309513c1ac602ef9e168d4d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 700,
+      "central": 1200,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 1100,
+      "central": 1700,
+      "high": 2600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 470,
+      "central": 520,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 290,
+      "central": 320,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 250,
+      "central": 270,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 29900,
+   "original_krw": 33900,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "모델명",
+    "value_ko": "두줄라인 보스턴백 골프백 운동 여행 캠핑 등산 테니스 방수 가벼운 보조 가방"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "골프화수납공간"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리에스테르"
+   },
+   {
+    "label_ko": "성별",
+    "value_ko": "남녀공용"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 2.0,
+   "count": 1
+  },
+  "reviews": [
+   {
+    "id": "4114921923",
+    "score": 2,
+    "text_ko": "맘에 드는데 바닥에 받쳐주는것이 없어서 조금 어쉽네요",
+    "created_at": "2022-10-30T12:53:21Z",
+    "writer": "mjms****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/6575572420/fairwardgolf-review-avatar-5ccac7317068702a.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 5,
+    "text_original_ko": "맘에 드는데 바닥에 받쳐주는것이 없어서 조금 어쉽네요~~"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/6575572420/fairwardgolf-6575572420-001-02db8d2ee69ed634.webp",
+    "sha256": "02db8d2ee69ed6340393f39bdd87d32adc677904863e97706daa4332077e6ead",
+    "width": 760,
+    "height": 760
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 6000,
+   "extra_fee_area3": 6000,
+   "policy_text": "제주 추가 6,000원, 제주 외 도서지역 추가 6,000원",
+   "lead_time": {
+    "seller_average_days": 1.882353,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "두줄 라인 골프 보스턴백\n\n가볍고 방수소재의 부드럽고 편안한\n골프, 등산, 캠핑, 스포츠등\n보조가방으로 수납하기 좋은\n두줄 라인 보스턴백입니다:)\nSIZE\nFREE\n\nD E L I V E R\n\n택배회사는 CJ택배로 배송됩니다.\n타 택배 이용시 발생되는 추가요금은\n구매자 부담입니다.\n반품,교환 신청시 자동회수합니다.\n\nC A U T I O N\n\n- 착용흔적(향수/화장품/담배냄새/음식물냄새/오염) 반품 불가\n- 상품의 택 제거 및 바코드 있는 포장봉투 분실시 반품불가\n- 구매자 단순변심 사유 반품/교환 요청은 상품 수령일로부터 7일 이내 반품/교환 표시를 한 주문건에 대하여 가능합니다.\n- 재는 방법/사람에 따라 1~3CM정도 차이날수있습니다.색상 차이가 있을수있습니다.\n- 대량 생산시 발생할수 있는 마감처리(실밥,단추구멍,초크자국,단추풀어짐,지퍼뻑벅함,냄새)\n이로인한 교환/반품택배비는 고객님부담입니다.",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20171017_299/editorteam_1508229319474zsS9U_PNG/%C0%CC%B9%CC%C1%F6_%B1%B8%BA%D0%BC%B1_2.png?type=w848",
+   "https://shop-phinf.pstatic.net/20230328_18/1679971139583bhMYV_JPEG/new_%EB%B3%B4%EC%8A%A4%ED%84%B4.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "lead_time",
+    "text": "배송기간은 1~3일안에 발송됩니다."
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20230328_170/1679971139323m5Nod_JPEG/%EA%B5%90%ED%99%98%EB%B0%98%ED%92%88%EC%95%88%EB%82%B400.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20171017_272/editorteam_1508229320271RYEW3_PNG/%C0%CC%B9%CC%C1%F6_%B1%B8%BA%D0%BC%B1_3.png?type=w848"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "title:1aaadeea7f337ac2",
+   "kind": "title",
+   "ko": "두줄라인 보스턴백 기능성 골프백 운동 여행 캠핑 등산 테니스 방수 신발수납 보조 가방"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:a1d8d9e97a6f8fde",
+   "kind": "spec_value",
+   "ko": "두줄라인 보스턴백 골프백 운동 여행 캠핑 등산 테니스 방수 가벼운 보조 가방"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:69c1a9068fb2e688",
+   "kind": "spec_value",
+   "ko": "골프화수납공간"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:6e2d175cb134fc18",
+   "kind": "spec_value",
+   "ko": "폴리에스테르"
+  },
+  {
+   "id": "spec_label:b6eec4943f7543e8",
+   "kind": "spec_label",
+   "ko": "성별"
+  },
+  {
+   "id": "spec_value:e012efbcc2aa417e",
+   "kind": "spec_value",
+   "ko": "남녀공용"
+  },
+  {
+   "id": "review:de71cd29ae0ab4e2",
+   "kind": "review",
+   "ko": "맘에 드는데 바닥에 받쳐주는것이 없어서 조금 어쉽네요"
+  }
+ ]
+}

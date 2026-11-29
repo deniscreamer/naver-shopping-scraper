@@ -586,7 +586,9 @@ link. The report says how many were dropped. The step is pure: same products in,
   images) and a product's title written into the row, opening with a colour count ("2색 체크보스턴백 골프백 ...",
   8308979505; both the Boston bags' pilot of 30, 2026-11-29); Naver's "UnKnown" alone or with a space and a
   name ("UnKnown ルコック…", 13363987960) and a lone article cut from a name ("le" for le coq sportif, 10999634919; once
-  a shop brand it was found in 21 club titles), the Boston bags' 100, 2026-11-29). A brand row or a maker
+  a shop brand it was found in 21 club titles), 자사 / 자사제품 (our company) and 해외브랜드 (an overseas brand), a row of
+  four words or more with a product noun (보스턴백, 골프백, 가방, 백팩: the seller's title, 6575572420), the Boston
+  bags' 100, 2026-11-29). A brand row or a maker
   that is exactly the seller's shop name or legal name, while the title names another brand of the dictionary (not a
   shaft's or a grip's maker) and no 조합, gives way to the steps above (`brand_fallback.store_named`; the note says
   "not the seller's shop X"; 메가스피어 on a PGM set, 13245513614; 2026-11-17, C02); a shop that writes its own name in

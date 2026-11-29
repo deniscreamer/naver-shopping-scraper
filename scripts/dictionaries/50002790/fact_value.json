@@ -1,14 +1,25 @@
 {
  "format": "dictionary/1",
  "kind": "fact_value",
- "backed_up": "2026-11-29T10:43:44Z",
+ "backed_up": "2026-11-29T15:23:14Z",
  "entries": {
   "5.네이비": "5. Navy",
   "BW(블랙화이트)": "BW (Black White)",
   "나이키 유틸리티 파워 M (4208)": "Nike Utility Power M (4208)",
+  "다크 블루와 베이지": "Dark Blue and Beige",
   "단일사이즈": "One Size",
+  "대형": "Large",
+  "보스턴백": "Boston Bag",
+  "보스턴백+골프화가방": "Boston Bag + Golf Shoe Bag",
   "블랙": "Black",
+  "블랙 블랙 00": "Black Black 00",
+  "블루": "Blue",
+  "블릭/네이비/화이트": "Black/Navy/White",
+  "와인": "Wine",
+  "원사이즈": "One Size",
   "카키": "Khaki",
-  "캘러웨이 보스턴백 [+멀티포켓백]": "Callaway Boston Bag [+ Multi-Pocket Bag]"
+  "캘러웨이 보스턴백 [+멀티포켓백]": "Callaway Boston Bag [+ Multi-Pocket Bag]",
+  "프리 사이즈": "One Size",
+  "핑크": "Pink"
  }
 }

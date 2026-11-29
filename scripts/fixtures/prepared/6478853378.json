@@ -1,0 +1,849 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100020225:6478853378",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 6 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "package_height_mm 3/3, package_length_mm 3/3, package_width_mm 3/3"
+  },
+  {
+   "code": "paid_addons_left_out",
+   "detail": "12 paid add-ons"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "UNIT_QUANTITY_PAID 20000 KRW"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/tokyotimes/products/6478853378",
+  "channel_no": "100020225",
+  "product_id": "6478853378",
+  "category_id": "50002790"
+ },
+ "product": {
+  "title_ko": "타이틀리스트 코어 에센셜 보스턴백 신발수납 가능 TA22CEBBK",
+  "brand_ko": "타이틀리스트",
+  "brand_source": "specs:브랜드",
+  "attributes": {
+   "gender": {
+    "value": "mens",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "row:성별",
+      "value": "mens",
+      "text": "남성용"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "골프 보스턴백 신발수납"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [
+   {
+    "name_ko": "컬러",
+    "values_ko": [
+     "블랙",
+     "화이트",
+     "카키"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"1.블랙\"]",
+    "naver_variant_id": "22381605589",
+    "options_ko": [
+     "블랙"
+    ],
+    "price_krw": 115000,
+    "price_usd": "115.00",
+    "sku": "FW-33f5bf9b58bb2f521b9b932d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 700,
+      "central": 1200,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 1100,
+      "central": 1700,
+      "high": 2600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "value": {
+       "min": 520,
+       "max": 520
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 490,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 30,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 520,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_width_mm": {
+      "value": {
+       "min": 325,
+       "max": 325
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 305,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 20,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 320,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_height_mm": {
+      "value": {
+       "min": 270,
+       "max": 270
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 250,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 20,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 270,
+       "source": "category_default",
+       "confidence": 1
+      }
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"2.화이트\"]",
+    "naver_variant_id": "22381605590",
+    "options_ko": [
+     "화이트"
+    ],
+    "price_krw": 115000,
+    "price_usd": "115.00",
+    "sku": "FW-c60e6cf5327596e49f559508",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 700,
+      "central": 1200,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 1100,
+      "central": 1700,
+      "high": 2600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "value": {
+       "min": 520,
+       "max": 520
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 490,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 30,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 520,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_width_mm": {
+      "value": {
+       "min": 325,
+       "max": 325
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 305,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 20,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 320,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_height_mm": {
+      "value": {
+       "min": 270,
+       "max": 270
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 250,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 20,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 270,
+       "source": "category_default",
+       "confidence": 1
+      }
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"3.카키\"]",
+    "naver_variant_id": "29977412594",
+    "options_ko": [
+     "카키"
+    ],
+    "price_krw": 115000,
+    "price_usd": "115.00",
+    "sku": "FW-d3ee52ad2442433e462e80a1",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 700,
+      "central": 1200,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 1100,
+      "central": 1700,
+      "high": 2600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "value": {
+       "min": 520,
+       "max": 520
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 490,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 30,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 520,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_width_mm": {
+      "value": {
+       "min": 325,
+       "max": 325
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 305,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 20,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 320,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_height_mm": {
+      "value": {
+       "min": 270,
+       "max": 270
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "item size + margin",
+      "parts": [
+       {
+        "part": "item",
+        "value": 250,
+        "from": "stated",
+        "quote": "크기 : W49 × D25 × H30.5cm"
+       },
+       {
+        "part": "margin",
+        "value": 20,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-29"
+      },
+      "compared": {
+       "value": 270,
+       "source": "category_default",
+       "confidence": 1
+      }
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 115000,
+   "original_krw": 115000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "타이틀리스트"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "타이틀리스트"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "골프화수납공간"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "합성피혁"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2022년형"
+   },
+   {
+    "label_ko": "성별",
+    "value_ko": "남성용"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.77,
+   "count": 702
+  },
+  "reviews": [
+   {
+    "id": "4336195447",
+    "score": 4,
+    "text_ko": "가방이 우선 가볍고 안에 공간이 넓고 신발넣는곳도따로 있어 편리할 것 같아요.\n전체적으로 만족합니다.",
+    "created_at": "2023-09-20T06:46:36Z",
+    "writer": "chre****",
+    "photos": [
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-66b3dbca5bc34e7b.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-avatar-50a79d21adbb9ea4.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 85,
+    "text_original_ko": "배송은 2주정도 걸린듯요.\n가방이 우선 가볍고 안에 공간이 넓고 신발넣는곳도따로 있어 편리할 것 같아요.\n전체적으로 만족합니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4325444759",
+    "score": 5,
+    "text_ko": "기존 보스턴백이 작아서 큰거 찾고 있었는데 지인이 들고 다니는거 보고 바로 구매. 드라이기 고데기 신발 화장품 다 넣구 다닐수 있어서 너무 좋네요. 블랙 고급져 보여서 더 좋네유 더더 좋네유",
+    "created_at": "2023-09-04T05:44:43Z",
+    "writer": "si_e****",
+    "photos": [
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-c4ab493fd5dac06f.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-avatar-5c4390e130706159.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 94,
+    "text_original_ko": "기존 보스턴백이 작아서 큰거 찾고 있었는데 지인이 들고 다니는거 보고 바로 구매. 드라이기 고데기 신발 화장품 다 넣구 다닐수 있어서 너무 좋네요 ㅋㅋ 블랙 고급져 보여서 더 좋네유 배송도 빨라서 더더 좋네유❤️👍",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4324644920",
+    "score": 5,
+    "text_ko": "크기도 크고 신발넣고 옷 넣어도 넉넉하네요 흰색 넘 예뻐요! 쉽게때타지않는 소재같아요\n디자인도 질리지않는 스타일",
+    "created_at": "2023-09-02T17:09:05Z",
+    "writer": "gnlw********",
+    "photos": [
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-d31a868c9faeb7dd.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-avatar-cb1cdf41909ddcac.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 87,
+    "text_original_ko": "크기도 크고 신발넣고 옷 넣어도 넉넉하네요 흰색 넘 예뻐요 ! 쉽게때타지않는 소재같아요\n디자인도 질리지않는 스타일ㅎㅎ"
+   },
+   {
+    "id": "5081780767",
+    "score": 4,
+    "text_ko": "그냥 화이트나 블랙 할걸 그랬나? 라는 생각이 몰려오는. 살색 같은 느낌이\n그래도 이쁘게 들어보겠습니다.\n좀더 진했으면 해서. 별은 하나 뺍니다.\n가방의 진품 가품 여부는 모르겠으나. 중국산 가품을 써본 경험으로 비춰볼때. 질적으로는 가품이 아닌듯.",
+    "created_at": "2026-10-11T23:36:06Z",
+    "writer": "ming***",
+    "photos": [
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-889b34bb8af0bc3d.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 99,
+    "text_original_ko": "그냥 화이트나 블랙 할걸 그랬나??라는 생각이 몰려오는...살색 같은 느낌이 ㅋㅋㅋ\n그래도 이쁘게 들어보겠습니다. \n좀더 진했으면 해서..별은 하나 뺍니다.\n가방의 진품 가품 여부는 모르겠으나...중국산 가품을 써본 경험으로 비춰볼때...질적으로는 가품이 아닌듯."
+   },
+   {
+    "id": "4536595228",
+    "score": 5,
+    "text_ko": "보스턴백은\n기존에 인조가죽 소재였는데 시간지나니 끈적해져서. 이 소재는 그럴일 없을것 같아 만족합니다.\n군더더기 없는 디자인에 깔끔합니다",
+    "created_at": "2024-08-14T07:23:24Z",
+    "writer": "shin****",
+    "photos": [
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-7b1341d5bc48380c.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 89,
+    "text_original_ko": "보스턴백은 배송 빨랐어요. \n기존에 인조가죽 소재였는데 시간지나니 끈적해져서…이 소재는 그럴일 없을것 같아 만족합니다. \n군더더기 없는 디자인에 깔끔합니다",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4445340556",
+    "score": 3,
+    "text_ko": "생각 보다 그리구 크기는 생각보다 크네요 보스톤벡 요즘 사이즈치고는 큰데요 넉넉하니 수납 할수 있을듯합니다. 다자인은 이쁘고 좋네요 다만 어디 쓸림 바로 흠집이날듯한 원단이네요.",
+    "created_at": "2024-03-18T00:40:45Z",
+    "writer": "susu****",
+    "photos": [
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-d730dd39f87c0ab1.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 93,
+    "text_original_ko": "생각 보다 배송은 빠른듯 그리구 크기는 생각보다 크네요 보스톤벡 요즘 사이즈치고는 큰데요 넉넉하니 수납 할수 있을듯합니다.다자인은 이쁘고 좋네요 다만 어디 쓸림 바로 흠집이날듯한 원단이네요...",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4343004348",
+    "score": 3,
+    "text_ko": "선물용으로 구매했는데 생각보다 오래걸렸어요(19일).\n어쩔수 없이 다른제품을 구매하고 본 제품은 환불을 알아보았으나, 해당 부분\n제품은 생각했던 것 보다 사이즈는 컸으나 가죽은 다소 얇게 느껴졌습니다. 그래서인지 개봉했을 때부터 가죽의 일부 부분이 찌그러져 있어 다소 아쉬움이 있었습니다.",
+    "created_at": "2023-10-04T12:13:50Z",
+    "writer": "zhan****",
+    "photos": [
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-719701a3b59fff1d.webp",
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-3e258c30ec50a725.webp",
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-087e352103ee831f.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 80,
+    "text_original_ko": "선물용으로 구매했는데 배송은 명절이 껴서 생각보다 오래걸렸어요(19일). \n어쩔수 없이 다른제품을 구매하고 본 제품은 환불을 알아보았으나, 해당 부분 배송비 등도 또 발생한다하여 그냥 제가 사용하고자 합니다ㅠ\n제품은 생각했던 것 보다 사이즈는 컸으나 가죽은 다소 얇게 느껴졌습니다. 그래서인지 개봉했을 때부터 가죽의 일부 부분이 찌그러져 있어 다소 아쉬움이 있었습니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4340905645",
+    "score": 5,
+    "text_ko": "생각보다 크긴하네요\n디자인 깔끔하고 가볍고 이뻐요\n신랑이쓸건데 맘에 들어해서 다행이네요\n제품좋습니다",
+    "created_at": "2023-09-27T14:46:47Z",
+    "writer": "lnhe***",
+    "photos": [
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-acc3d962c835208d.webp",
+     "collected/50002788-fixtures/images/6478853378/fairwardgolf-review-image-55e57636efe35e57.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 86,
+    "text_original_ko": "배송은 2주정도 걸린거같아요\n생각보다 크긴하네요\n디자인 깔끔하고 가볍고 이뻐요\n신랑이쓸건데 맘에 들어해서 다행이네요\n제품좋습니다",
+    "text_cut": [
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/6478853378/fairwardgolf-6478853378-001-3bf6bce9c918168b.webp",
+    "sha256": "3bf6bce9c918168b2c5364d4a10ac7a811825c9918b39029e1bd1a9d037d06f7",
+    "width": 600,
+    "height": 599
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/6478853378/fairwardgolf-6478853378-002-ca26538448918863.webp",
+    "sha256": "ca265384489188635b8e080f1b73844e9600f4dc4221591f06e092b253aa569f",
+    "width": 1024,
+    "height": 1024
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/6478853378/fairwardgolf-6478853378-003-ac05424213a43777.webp",
+    "sha256": "ac05424213a4377774b57eeec936fa9ecaafe10e9a0a28dc1d3b4f9c9dbb68b3",
+    "width": 600,
+    "height": 600
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/6478853378/fairwardgolf-6478853378-004-a6209283cab4410f.webp",
+    "sha256": "a6209283cab4410f7c32005497ba51890c7cca6a0537bbda6039ab270deef6da",
+    "width": 600,
+    "height": 600
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/6478853378/fairwardgolf-6478853378-005-8ab19ccc73e7470b.webp",
+    "sha256": "8ab19ccc73e7470bcd827bc1946f26536ecc94e6b01a74324c4cfa189492b356",
+    "width": 600,
+    "height": 600
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 20000,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "policy_text": "1개마다 부과 / 제주,도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 5.3137755,
+    "product_average_days": 7.6666665,
+    "today_cutoff": "12:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": "11.30.(월)"
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "타이틀리스트 골프 코어 에센셜 보스턴백 TA22CEBBK\n2022년 모델\n※모델자체에 특유의 주름이 있는 경우가 있습니다.\n제품하자가 아니며, 해당 모델의 소재 특성인점 참고 부탁드리겠습니다.\nQ&A\n※네임택이 부착되어 판매되는 상품이 있는데 여기서 판매중인 상품은 네임택이 없네요? 가품인가요?\n해당모델은 아시아 지역에서 일부 나라에서만 출시된 모델이며, 생산 코스트를 고려하여 각 나라별로 디자인 마케팅이 틀린부분이라 출시된 나라별로 조금씩 차이가 있습니다. 즉 일본정품은 \"네임택이 없는 상품입니다\"이는 타이틀리스트 재팬 공식 홈페이지 에서 확인이 가능하십니다.\n1.블랙\n\n2.화이트\n\n3.카키\n\n사이드에 신발 수납 가능한 지퍼가 있는 보스턴백입니다.\n※모델자체에 특유의 주름이 있는 경우가 있습니다.\n제품하자가 아니며, 해당 모델의 소재 특성인점 참고 부탁드리겠습니다.\n브랜드 : TITLEIST (타이틀리스트)\n크기 : W49 × D25 × H30.5cm\n소재 : PU레더\n색상 : 전 4색\n제조국 : 중국\n품번 : TA22CEBBK\n추가상품\n2개 까지는 관부가세 없이 추가 가능하십니다.\nEX) 보스턴백1개 + 볼케이스1개 + 파우치1개\n추가상품은 어느것이나 2개 까지면 관부가세는 없습니다만,\n3개 이상주문 하실 경우 관부가세가 부가되는점 참고 부탁드립니다.",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20220330_102/1648607236946c6XAt_JPEG/ec_img_TA22CEBBK_3_0.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220330_33/1648607246666GQEEj_JPEG/ec_img_TA22CEBBK_1_1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220330_50/1648607246704MgQzM_JPEG/ec_img_TA22CEBBK_2_1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240222_278/1708564182984EpyDe_JPEG/ec_img_TA22CEBBK-22_01-600x600.jpg?type=w848"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:49d7141821507e7e",
+   "kind": "title",
+   "ko": "타이틀리스트 코어 에센셜 보스턴백 신발수납 가능 TA22CEBBK"
+  },
+  {
+   "id": "brand:ff2d9a526ffdedf5",
+   "kind": "brand",
+   "ko": "타이틀리스트"
+  },
+  {
+   "id": "option_name:5a2fdefe4a62f26a",
+   "kind": "option_name",
+   "ko": "컬러"
+  },
+  {
+   "id": "option_value:91f171f68356ec23",
+   "kind": "option_value",
+   "ko": "블랙"
+  },
+  {
+   "id": "option_value:4b6304d7eb9d5185",
+   "kind": "option_value",
+   "ko": "화이트"
+  },
+  {
+   "id": "option_value:ed9237d2b02caedb",
+   "kind": "option_value",
+   "ko": "카키"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:ff2d9a526ffdedf5",
+   "kind": "spec_value",
+   "ko": "타이틀리스트"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:69c1a9068fb2e688",
+   "kind": "spec_value",
+   "ko": "골프화수납공간"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:425322d00b2465be",
+   "kind": "spec_value",
+   "ko": "합성피혁"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:1bb71fabcfb2e7d7",
+   "kind": "spec_value",
+   "ko": "2022년형"
+  },
+  {
+   "id": "spec_label:b6eec4943f7543e8",
+   "kind": "spec_label",
+   "ko": "성별"
+  },
+  {
+   "id": "spec_value:8c96d3352f0a5446",
+   "kind": "spec_value",
+   "ko": "남성용"
+  },
+  {
+   "id": "review:6fa3de518d988aa7",
+   "kind": "review",
+   "ko": "가방이 우선 가볍고 안에 공간이 넓고 신발넣는곳도따로 있어 편리할 것 같아요.\n전체적으로 만족합니다."
+  },
+  {
+   "id": "review:c34da8d5da964e98",
+   "kind": "review",
+   "ko": "기존 보스턴백이 작아서 큰거 찾고 있었는데 지인이 들고 다니는거 보고 바로 구매. 드라이기 고데기 신발 화장품 다 넣구 다닐수 있어서 너무 좋네요. 블랙 고급져 보여서 더 좋네유 더더 좋네유"
+  },
+  {
+   "id": "review:855634c03994c52f",
+   "kind": "review",
+   "ko": "크기도 크고 신발넣고 옷 넣어도 넉넉하네요 흰색 넘 예뻐요! 쉽게때타지않는 소재같아요\n디자인도 질리지않는 스타일"
+  },
+  {
+   "id": "review:a4642916fc1a9b1f",
+   "kind": "review",
+   "ko": "그냥 화이트나 블랙 할걸 그랬나? 라는 생각이 몰려오는. 살색 같은 느낌이\n그래도 이쁘게 들어보겠습니다.\n좀더 진했으면 해서. 별은 하나 뺍니다.\n가방의 진품 가품 여부는 모르겠으나. 중국산 가품을 써본 경험으로 비춰볼때. 질적으로는 가품이 아닌듯."
+  },
+  {
+   "id": "review:3faff293dab98ad2",
+   "kind": "review",
+   "ko": "보스턴백은\n기존에 인조가죽 소재였는데 시간지나니 끈적해져서. 이 소재는 그럴일 없을것 같아 만족합니다.\n군더더기 없는 디자인에 깔끔합니다"
+  },
+  {
+   "id": "review:fe7024de8fa6e879",
+   "kind": "review",
+   "ko": "생각 보다 그리구 크기는 생각보다 크네요 보스톤벡 요즘 사이즈치고는 큰데요 넉넉하니 수납 할수 있을듯합니다. 다자인은 이쁘고 좋네요 다만 어디 쓸림 바로 흠집이날듯한 원단이네요."
+  },
+  {
+   "id": "review:f377edc149db21ab",
+   "kind": "review",
+   "ko": "선물용으로 구매했는데 생각보다 오래걸렸어요(19일).\n어쩔수 없이 다른제품을 구매하고 본 제품은 환불을 알아보았으나, 해당 부분\n제품은 생각했던 것 보다 사이즈는 컸으나 가죽은 다소 얇게 느껴졌습니다. 그래서인지 개봉했을 때부터 가죽의 일부 부분이 찌그러져 있어 다소 아쉬움이 있었습니다."
+  },
+  {
+   "id": "review:36d804e4e21ffd8c",
+   "kind": "review",
+   "ko": "생각보다 크긴하네요\n디자인 깔끔하고 가볍고 이뻐요\n신랑이쓸건데 맘에 들어해서 다행이네요\n제품좋습니다"
+  }
+ ]
+}

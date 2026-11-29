@@ -1,0 +1,133 @@
+{
+ "product_id": "6478853378",
+ "covers": "own_box: a Boston bag's stated body (크기 : W49 × D25 × H30.5cm) composes the carton, 50002790",
+ "checked": [
+  "the spec text 크기 : W49 × D25 × H30.5cm (the bag's body)",
+  "the carton is the body + 3 cm in length + 2 cm a side: 520 x 325 x 270 mm",
+  "the weight not stated (default 1700 g)"
+ ],
+ "note": "Golf Duffel Bags with Shoe Compartments, the pilot of 5, 2026-11-29",
+ "input": {
+  "title": "타이틀리스트 코어 에센셜 보스턴백 신발수납 가능 TA22CEBBK",
+  "category": {"id": "50002790", "name": "보스턴백"},
+  "spec_rows": [
+   {"label": "상품번호", "value": "6478853378"},
+   {"label": "제조사", "value": "타이틀리스트"},
+   {"label": "브랜드", "value": "타이틀리스트"},
+   {"label": "원산지", "value": "상세설명에 표시"},
+   {"label": "부가기능", "value": "골프화수납공간"},
+   {"label": "소재", "value": "합성피혁"},
+   {"label": "출시", "value": "2022년형"},
+   {"label": "성별", "value": "남성용"},
+   {"label": "인증정보", "value": "이 제품은 구매대행을 통하여 유통되는 제품이며 '전기용품 및 생활용품 안전관리법'에 따른 안전관리대상 제품입니다.판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."}
+  ],
+  "facts": [],
+  "variants": [
+   {"id": "22381605589", "options_ko": ["블랙"]},
+   {"id": "22381605590", "options_ko": ["화이트"]},
+   {"id": "29977412594", "options_ko": ["카키"]}
+  ],
+  "supplements": [
+   {"id": "2942391534", "group": "볼케이스", "name": "AJBC02 카키", "price": 21000, "stock_quantity": 99, "status": "SALE"},
+   {"id": "2942391535", "group": "볼케이스", "name": "AJBC02 블랙", "price": 21000, "stock_quantity": 79, "status": "SALE"},
+   {"id": "2942391536", "group": "볼케이스", "name": "AJBC02 네이비", "price": 21000, "stock_quantity": 97, "status": "SALE"},
+   {"id": "2942391537", "group": "볼마커", "name": "TA22CCMK 화이트", "price": 20000, "stock_quantity": 92, "status": "SALE"},
+   {"id": "2942391538", "group": "볼마커", "name": "TA22CCMK 네이비", "price": 20000, "stock_quantity": 99, "status": "SALE"},
+   {"id": "2942391539", "group": "볼마커", "name": "TA22CCMK 레드", "price": 20000, "stock_quantity": 98, "status": "SALE"},
+   {"id": "2942391540", "group": "볼마커", "name": "TA22CCMK 블랙", "price": 20000, "stock_quantity": 95, "status": "SALE"},
+   {"id": "2942391545", "group": "파우치", "name": "TA22CESPJ 블랙", "price": 46500, "stock_quantity": 19, "status": "SALE"},
+   {"id": "2942391546", "group": "파우치", "name": "TA22CESPJ 화이트", "price": 46500, "stock_quantity": 80, "status": "SALE"},
+   {"id": "2942391547", "group": "파우치", "name": "TA22CESPJ 카키", "price": 46500, "stock_quantity": 93, "status": "SALE"},
+   {"id": "2942391550", "group": "아이스팩", "name": "TA23SCIPJ 블랙", "price": 35800, "stock_quantity": 100, "status": "SALE"},
+   {"id": "2942391552", "group": "아이스팩", "name": "TA23SCIPJ 네이비", "price": 35800, "stock_quantity": 100, "status": "SALE"}
+  ],
+  "typed": [
+   "타이틀리스트 골프 코어 에센셜 보스턴백 TA22CEBBK",
+   "2022년 모델",
+   "※모델자체에 특유의 주름이 있는 경우가 있습니다.",
+   "제품하자가 아니며, 해당 모델의 소재 특성인점 참고 부탁드리겠습니다.",
+   "Q&A",
+   "※네임택이 부착되어 판매되는 상품이 있는데 여기서 판매중인 상품은 네임택이 없네요? 가품인가요?",
+   "해당모델은 아시아 지역에서 일부 나라에서만 출시된 모델이며, 생산 코스트를 고려하여 각 나라별로 디자인 마케팅이 틀린부분이라 출시된 나라별로 조금씩 차이가 있습니다. 즉 일본정품은 \"네임택이 없는 상품입니다\"이는 타이틀리스트 재팬 공식 홈페이지 에서 확인이 가능하십니다.",
+   "1.블랙",
+   "2.화이트",
+   "3.카키",
+   "사이드에 신발 수납 가능한 지퍼가 있는 보스턴백입니다.",
+   "※모델자체에 특유의 주름이 있는 경우가 있습니다.",
+   "제품하자가 아니며, 해당 모델의 소재 특성인점 참고 부탁드리겠습니다.",
+   "브랜드 : TITLEIST (타이틀리스트)",
+   "크기 : W49 × D25 × H30.5cm",
+   "소재 : PU레더",
+   "색상 : 전 4색",
+   "제조국 : 중국",
+   "품번 : TA22CEBBK",
+   "추가상품",
+   "2개 까지는 관부가세 없이 추가 가능하십니다.",
+   "EX) 보스턴백1개 + 볼케이스1개 + 파우치1개",
+   "추가상품은 어느것이나 2개 까지면 관부가세는 없습니다만,",
+   "3개 이상주문 하실 경우 관부가세가 부가되는점 참고 부탁드립니다."
+  ],
+  "images": [[2], [1], [], [2]],
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [
+    {
+     "values": [490.0, 250.0, 305.0],
+     "axes": ["width", "depth", "height"],
+     "unit": "cm",
+     "matched": "W49 × D25 × H30.5cm",
+     "kind": "unknown",
+     "state": null,
+     "flags": ["not_confirmed_packed"],
+     "quote": "크기 : W49 × D25 × H30.5cm",
+     "source": "description",
+     "locator": {"block": "text", "row": 17},
+     "binding": {"scope": "context", "variant_ids": []},
+     "origin": "source_stated"
+    }
+   ],
+   "references": [],
+   "review": []
+  }
+ },
+ "expected": [
+  {
+   "variants": [["블랙"], ["화이트"], ["카키"]],
+   "fields": {
+    "product_weight_g": {"value": 1200, "source": "category_default", "confidence": 1},
+    "package_weight_g": {"value": 1700, "source": "category_default", "confidence": 1},
+    "package_length_mm": {
+     "value": 520,
+     "source": "composed",
+     "confidence": 3,
+     "how": "item size + margin",
+     "parts": [
+      {"part": "item", "value": 490, "from": "stated", "quote": "크기 : W49 × D25 × H30.5cm"},
+      {"part": "margin", "value": 30, "from": "baseline"}
+     ]
+    },
+    "package_width_mm": {
+     "value": 325,
+     "source": "composed",
+     "confidence": 3,
+     "how": "item size + margin",
+     "parts": [
+      {"part": "item", "value": 305, "from": "stated", "quote": "크기 : W49 × D25 × H30.5cm"},
+      {"part": "margin", "value": 20, "from": "baseline"}
+     ]
+    },
+    "package_height_mm": {
+     "value": 270,
+     "source": "composed",
+     "confidence": 3,
+     "how": "item size + margin",
+     "parts": [
+      {"part": "item", "value": 250, "from": "stated", "quote": "크기 : W49 × D25 × H30.5cm"},
+      {"part": "margin", "value": 20, "from": "baseline"}
+     ]
+    }
+   }
+  }
+ ]
+}
