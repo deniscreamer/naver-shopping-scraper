@@ -528,12 +528,15 @@ next line ("무게" / "9kg", "포장 박스 크기" / "38 x 4.5 x 4 inches") is 
   Kind and scope are read from the label and the number's own segment (between `/ , ; |` and the neighbouring numbers,
   plus a bracket right after it: "약 1.2kg(포장 포함)" is packed). Units: g, kg (also 키로, kgs, kilos), mg, lb (lbs., 파운드),
   oz (온스; not fl oz); a decimal comma is read ("1,5kg" = 1.5 kg). A tolerance (±50g) is not a candidate. Loads and
-  capacities (최대 하중, 사용자 최대 무게, capacity) are not weights. In a set (`is_set`: 세트 / set, or a count such as 6아이언,
+  capacities (최대 하중, 사용자 최대 무게, capacity) are not weights, nor a model's body weight (몸무게, a "모델 사이즈 - 185cm/ 80kg"
+  line, 2026-11-28). In a set (`is_set`: 세트 / set, or a count such as 6아이언,
   12pcs, 3종, 11개 구성 in the name or category) a part's weight is `component`: a part word or club code (드라이버, 캐디백, 1W,
-  5i, #7, PW, 7번), a part before the line's ':', a club heading line above it in the description ("1. 드라이버 (1W)"), or
+  5i, #7, PW, 7번; not the product's own noun, a bag or headcover word the leaf category names: in a headcover set
+  under 헤드커버 the 헤드커버 is the set, 2026-11-28), a part before the line's ':', a club heading line above it in the description ("1. 드라이버 (1W)"), or
   a reference club ("7번 기준"; for any product). A bare 총중량 is a club's total; a set total says 세트 or is in kg / lb. A
   plain weight row (중량, 무게, 제품 무게, Item Weight) in the 상품정보 rows, the notice, a description table or the JSON-LD of a
-  set is the product as sold: scope `set` from 1 kg, else `component` + `part_scale`; so is a description bullet
+  set is the product as sold: scope `set` from 1 kg, else `component` + `part_scale` (scope `set` at any weight when
+  the leaf names the product's own noun); so is a description bullet
   "- Item Weight : 1.2 Kilograms" (a dash, spaces round the colon, a plain weight label whole; 2026-11-17). A packed
   weight under a club heading ("- Package Weight : 1.45 Kilograms") stays `packed`. A weight unit in a size row is
   read too ("크기: 7번 기준 93cm / 7번 기준 328g", "Package Dimensions: ...; 2.27 kg").
@@ -547,8 +550,8 @@ next line ("무게" / "9kg", "포장 박스 크기" / "38 x 4.5 x 4 inches") is 
 - `binding`: `{scope: product | variants | context, variant_ids}`. One variant or none: `product`. Several: `variants`
   only when the line names option values of exactly one composition (variants that differ only in a colour / design
   group count as one); else `context`. When every option group is a colour / design one and no value holds a number,
-  a loft or a set word, a line naming no option is `product` (2026-11-17), except on a full set or a bag (풀세트,
-  캐디백, 가방, bag in the name or category). A value list on one line ("중량: 약11.5kg / 4.7kg") binds each value by the option
+  a loft or a set word, a line naming no option is `product` (2026-11-17), except on a set (`is_set`) with a bag
+  (풀세트, 캐디백, 가방, bag in the name or category); a one-item bag or travel cover owns its notice weight (2026-11-28). A value list on one line ("중량: 약11.5kg / 4.7kg") binds each value by the option
   names or club count in its own segment, else heaviest to the most clubs when the variants carry exactly that many
   club counts ("4스틸", "12카본": flag `bound_by_count_rank`).
 - `references[]`: a pointer instead of a value ("상세페이지 참조"): `{quote, source, locator, measure (weight | size),

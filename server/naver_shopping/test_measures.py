@@ -734,3 +734,119 @@ def test_saved_page_flex_rows_and_neighbouring_lines(product_id, grams):
     lines = contents["text"].split("\n")
     assert "품목 무게" in [lines[a].strip() for a in M.label_value_lines(lines)]
     assert {c["value"]["min"] for c in page_measures(product_id)["weights"]} == {grams}
+
+
+# ---- 2026-11-28: a one-item listing owns its notice weight; a product's own noun is no set part ---------------------
+
+COVER = {"name": "항공커버", "path": ["스포츠/레저", "골프", "골프백", "항공커버"]}
+STAND_BAG = {"name": "캐디백", "path": ["스포츠/레저", "골프", "골프백", "캐디백"]}
+HEADCOVER = {"name": "헤드커버", "path": ["스포츠/레저", "골프", "골프필드용품", "헤드커버"]}
+
+
+def colours(*values, group="색상"):
+    return {"option_groups": [{"name": group, "type": "COMBINATION"}],
+            "variants": [{"id": str(i), "options": [v]} for i, v in enumerate(values)]}
+
+
+@pytest.mark.parametrize("label, value, name, category, options, grams", [
+    ("중량", "1280g((±50g)", "피스탑 골프투어 이동바퀴 골프가방 항공커버 블랙", COVER,
+     colours("블랙", "레드", group="컬러"), 1280),                                               # 6476278408
+    ("크기", "커버 : 46 X 131 X 22cm / 1.05kg\n파우치 : 31 X 24 X 5cm", "트래블메이트 고골프 폴딩 항공 커버", COVER,
+     colours("블랙", "네이비", "딥그린"), 1050),                                                 # 11090398440
+    ("중량", "무게: 3.04kg", "뉴즐 심플 경량 스탠드 캐디백(국내생산)", STAND_BAG, colours("네이비", "블랙"), 3040),
+])                                                                                               # 5919370217
+def test_a_bag_sold_in_colours_owns_its_unnamed_weight(label, value, name, category, options, grams):
+    """2026-11-28 (the owner: yes; collected lines of 6476278408, 11090398440, 5919370217): a travel cover or stand
+    bag sold in colours stated its weight in the notice, and the line stayed context because WHOLE_KIT found 골프백
+    in the category path (골프 > 골프백 > 항공커버) or 캐디백 in the leaf. The bag exception is for a set only."""
+    out = notice(label, value, name=name, category=category, options=options)
+    assert not out["is_set"]
+    c = one(out)
+    assert (c["value"]["min"], c["binding"]) == (grams, {"scope": "product", "variant_ids": []})
+
+
+@pytest.mark.parametrize("label, value, name, options", [
+    ("중량", "870g", "아이젠하임 골프백 항공커버 기능성 트래블 씌우는 스탠드백 항공카바",            # 10337628864
+     {"option_groups": [{"name": "구분", "type": "COMBINATION"}, {"name": "색상", "type": "COMBINATION"}],
+      "variants": [{"id": "41334445334", "options": ["핑가스", "패턴블랙"]},
+                   {"id": "41334445335", "options": ["말리", "블랙"]}]}),
+    ("중량", "0.5g", "세븐힐스 에어커버 항공커버 골프채보호 골프여행 헤드보호",                    # 5062407972
+     {"option_groups": [{"name": "선택하세요", "type": "COMBINATION"}, {"name": "컬러", "type": "COMBINATION"}],
+      "variants": [{"id": "51916564498", "options": ["1.세븐힐스 트레블 에어 항공커버", "블랙+투명"]},
+                   {"id": "51916564500", "options": ["2.세븐힐스 경량 골프 트레블 항공커버", "오렌지"]}]}),
+])
+def test_a_bag_with_a_model_group_stays_context(label, value, name, options):
+    """2026-11-28 (10337628864, 5062407972): variants that are models (구분 핑가스 / 말리, 선택하세요 1. / 2.) are no
+    colour-only listing, so an unnamed notice weight stays context."""
+    out = notice(label, value, name=name, category=COVER, options=options)
+    assert one(out)["binding"]["scope"] == "context"
+
+
+def test_a_cover_and_its_pouch_weights_go_to_review():
+    """2026-11-28 (written for the rule, in the wording of 11090398440): a cover's weight beside its pouch's is a
+    value list or another part, never the product's alone."""
+    kw = dict(name="트래블메이트 고골프 폴딩 항공 커버", category=COVER, options=colours("블랙", "네이비"))
+    out = notice("크기", "커버 : 46 X 131 X 22cm / 1.05kg / 파우치 : 31 X 24 X 5cm / 150g", **kw)
+    assert not out["weights"] and "value_list" in [r["reason"] for r in out["review"]]
+    out = notice("중량", "본체 1.05kg / 파우치 150g", **kw)
+    assert grams(out) == [1050] and "other_part" in [r["reason"] for r in out["review"]]
+
+
+def test_a_full_set_with_a_bag_keeps_the_bag_exception():
+    """2026-11-28: the bag exception stays for a set (11877384012 "풀세트 10개 캐디백"): its unnamed 2.9 kg is the
+    bag's, even in a bag leaf."""
+    out = notice("무게", "2.9kg", name="혼마 D1 골프채 풀세트 10개 캐디백", category=STAND_BAG, options=COLOURS)
+    assert out["is_set"] and one(out)["binding"]["scope"] == "context"
+
+
+@pytest.mark.parametrize("label, value, kind, scope, flags", [
+    ("중량", "350g", "unknown", "set", []),                      # was component / part_scale: 헤드커버 hit 헤드
+    ("헤드커버 무게", "350g", "unknown", "unknown", []),          # the own noun is no part word
+    ("드라이버 헤드커버 무게", "120g", "component", "unknown", []),  # the driver's cover is one part
+])
+def test_a_headcover_set_owns_its_noun(label, value, kind, scope, flags):
+    """2026-11-28 (made up: no headcover leaf in the shop yet; the owner: a product's own noun is no set part): in a
+    headcover set under the leaf 헤드커버, 헤드 of 헤드커버 is not the club's head, and a plain weight row is the set
+    as sold at any weight (a headcover set weighs 300-500 g)."""
+    c = one(notice(label, value, name="골프 헤드커버 3종 세트", category=HEADCOVER))
+    assert (c["kind"], c["scope"], c["flags"]) == (kind, scope, flags)
+
+
+def test_a_headcover_heading_in_a_headcover_set():
+    """2026-11-28 (made up): a description heading "드라이버 헤드커버" still opens a part; "헤드커버" alone does not."""
+    kw = dict(name="골프 헤드커버 3종 세트", category=HEADCOVER)
+    assert one(text(["드라이버 헤드커버", "무게: 120g"], **kw))["kind"] == "component"
+    assert one(text(["헤드커버", "무게: 1.2kg"], **kw))["kind"] == "unknown"
+
+
+@pytest.mark.parametrize("label, value, name, category", [
+    ("헤드커버 무게", "350g", "골프 풀세트 10개 헤드커버 포함", {"name": "풀세트", "path": ["골프클럽", "풀세트"]}),
+    ("헤드 무게", "200g", "골프 풀세트 10개", {"name": "풀세트", "path": ["골프클럽", "풀세트"]}),
+    ("보스턴백 무게", "1.2kg", "캐디백 보스턴백 세트", STAND_BAG),
+    ("중량", "#6 아이언: 418g", "아이언 세트 6아이언", {"name": "아이언", "path": ["골프클럽", "아이언"]}),
+])
+def test_a_part_stays_a_part_outside_its_own_leaf(label, value, name, category):
+    """2026-11-28 (made up): the own noun is masked only when the leaf names it. A headcover or head in a full set,
+    a boston bag in a bag set, an iron in an iron set (a club word is never masked) stay component."""
+    c = one(notice(label, value, name=name, category=category))
+    assert c["kind"] == "component"
+
+
+@pytest.mark.parametrize("value", [
+    "키 166cm / 몸무게 52kg /",                     # 5365000791
+    "몸무게 : 50kg",                                # 10839149946
+    "*모델 사이즈 - 185cm/ 80kg",                    # 5789466238
+    "모델 스펙은 키 180 몸무게 80키로 입니다.",        # 5789466238
+    "모델 신장 178cm, 59kg으로, 얇은 허리에 비해 힙이 두꺼워 66 사이즈를 평소 입습니다.",   # 5746242591
+])
+def test_a_models_body_weight_is_no_weight(value):
+    """2026-11-28 (description lines of apparel, collected 5365000791, 10839149946, 5789466238, 5746242591): the
+    model's height and body weight were weight candidates, bound to the product when the listing had one variant or
+    none (caught only downstream by above_package). 몸무게 is a load; a model's size / spec line is skipped whole."""
+    out = text([value], name="여성 골프 카라티", category={"name": "티셔츠", "path": ["골프의류", "티셔츠"]})
+    assert out["weights"] == []
+
+
+def test_a_garment_weight_beside_the_model_stays():
+    """2026-11-28: 몸무게 is skipped on its own segment only; the garment's own weight row still counts."""
+    assert grams(text(["무게: 350g", "키 166cm / 몸무게 52kg /"])) == [350]

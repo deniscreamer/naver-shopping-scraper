@@ -156,6 +156,11 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
   25.5cm)", "470g (27.5cm 외발)", "(1pcs)", or a value only one shoe can be, 220-470 g) or a pair's ("260한켤레기준", OCR
   한컬레), at a reference size that is no variant's -> the pair for the whole product (x2 for one shoe), the package
   the pair + 500 g (`description_measures.pair_weight`; PACKAGE.md `pair_of`).
+- A stand bag or travel cover sold in colours states its weight once in the notice (6476278408 "중량: 1280g((±50g)",
+  5919370217 "중량: 무게: 3.04kg", 11090398440 "크기: 커버 : 46 X 131 X 22cm / 1.05kg"): the product's since 2026-11-28
+  (before, the 골프백 of the category path kept it `context`, so the bag took its default); a bag with model variants
+  (구분 핑가스 / 말리, 10337628864) stays `context`. A headcover set's 헤드커버 is the set, no part. Apparel pages give
+  the model's body ("키 166cm / 몸무게 52kg /", "*모델 사이즈 - 185cm/ 80kg"): no weight. -> `measures.py`.
 - Club spec tables (td-only, column headers) and "총중량" under a club heading are one club's, never the set's.
 - "7번 기준 36인치, 332g" is one reference club; "6아이언" is a set of six irons.
 - A plain 중량 row of a set is the set as sold, but with or without the box is not said: confidence 4 (2 on the

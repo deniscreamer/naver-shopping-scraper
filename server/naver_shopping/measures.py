@@ -35,17 +35,19 @@ Per candidate:
   binding  {scope: product | variants | context, variant_ids}: one variant or none -> product; several -> variants
            only when the line names option values of exactly one composition (variants that differ only in a
            colour / design group count as one); otherwise context. Variants that differ in colour alone (no number,
-           loft or set word in a value): a line naming none is the product's, not on a full set or a bag (2026-11-17)
+           loft or set word in a value): a line naming none is the product's (2026-11-17), not on a set with a
+           bag (is_set and a bag word; 2026-11-28: a one-item bag or travel cover owns its notice weight)
 The words that decide kind and scope are the label and the value's segment holding the number (between '/', ',',
 ';', '|', ' 및 ' and the neighbouring numbers, plus a bracket right after it: "약 1.2kg(포장 포함)").
 
 Sets (2026-11-06, checked on 40 golf sets and 86 saved pages): `is_set` comes from the name or category
 (세트, set, a count: 6아이언, 12pcs, 3종, 11개 구성). In a set a part's weight is kind component: a part word or club
-code (드라이버, 캐디백, 1W, 5i, #7, PW, 7번), a part named before the line's ':' ("#6 아이언: ... 418g"), a club
+code (드라이버, 캐디백, 1W, 5i, #7, PW, 7번; not the product's own noun, a bag or headcover word the leaf category
+names: a headcover set's 헤드커버 is the set, 2026-11-28), a part named before the line's ':' ("#6 아이언: ... 418g"), a club
 heading line above it in the description ("1. 드라이버 (1W)"), a reference club ("7번 기준", any "...기준" in a set).
 A bare 총중량 is a club's total, not the set's. A plain weight row (중량, 무게, 제품 무게, Item Weight) in a structured
 source (specs, notice, description_table, json_ld) is the product as sold: scope set from 1 kg, else component
-(part_scale); a description bullet "- Item Weight : 1.2 Kilograms" counts as such a row (BULLET_ROW, 2026-11-17).
+(part_scale), at any weight when the leaf names the product's own noun; a description bullet "- Item Weight : 1.2 Kilograms" counts as such a row (BULLET_ROW, 2026-11-17).
 Two or more such weights on one line are bound to variants by their own option names or club counts,
 else heaviest to the most clubs (bound_by_count_rank) when the variants carry exactly that many counts.
 
@@ -53,7 +55,8 @@ A line whose words say two kinds at once, a unit in the label that differs from 
 compositions, a value list that no variant split explains, a weight beside the 본품's own (another part), a decimal
 comma in grams ("45,50g"), 근 (600 g or 375 g), a size range or a list of sizes goes to `review` (with a reason)
 instead. A pointer such as "상세페이지 참조" goes to `references` (description_reference /
-measurement_field_reference): no number. Loads and capacities (최대 하중, 사용자 최대 무게) are not weights.
+measurement_field_reference): no number. Loads and capacities (최대 하중, 사용자 최대 무게) are not weights, nor a model's body weight (몸무게, "모델 사이즈 -
+185cm/ 80kg", 2026-11-28).
 """
 import json
 import re
@@ -69,8 +72,13 @@ SIZE_LABEL = re.compile(r"크기|치수|사이즈|길이|높이|가로|세로|�
 WEIGHT_SKIP = re.compile(r"스윙\s*웨이트|swing\s*weight|압축\s*강도|모델명|model\s*(?:name|number|no)", re.I)
 # A load or capacity is not the product's weight ("사용자 최대 무게 120kg", 2026-11-06 probe); checked on the label
 # and on the number's own segment only, so "12kg / 최대 하중 120kg" keeps 12 kg.
-LOAD = re.compile(r"하중|적재|체중|(?:허용|최대)\s*(?:사용\s*)?(?:무게|중량|용량)|사용자\s*(?:최대\s*)?(?:무게|중량)|"
+LOAD = re.compile(r"하중|적재|체중|몸무게|(?:허용|최대)\s*(?:사용\s*)?(?:무게|중량|용량)|사용자\s*(?:최대\s*)?(?:무게|중량)|"
                   r"(?<![a-z])load(?![a-z])|capacity|max(?:imum)?\s*(?:user\s*)?weight|weight\s*limit", re.I)
+# A model's body is not the product (2026-11-28, apparel descriptions read as weights: 5365000791 "키 166cm / 몸무게
+# 52kg /", 10839149946 "몸무게 : 50kg", 5789466238 "*모델 사이즈 - 185cm/ 80kg"). 몸무게 is in LOAD (the number's
+# own segment); a line about the model's size or spec is skipped whole, since its "80kg" stands in a segment of its own.
+MODEL_BODY = re.compile(r"모델\s*(?:의\s*)?(?:사이즈|스펙|신체|신장|체형|착용|키)|(?<![a-z])model(?:'s)?\s*(?:size|height|wears)",
+                        re.I)
 SIZE_SKIP = re.compile(r"신발\s*사이즈|가슴|허리|엉덩이|둘레|헤드\s*체적|volume|이미지|resolution|"
                        r"무게\s*중심|비거리|탄도|스핀", re.I)     # golf talk: centre of gravity, carry, launch, spin
 REFERENCE = re.compile(r"(?:상세\s*페이지|상품\s*상세|상세\s*설명|상품\s*페이지)\s*참[조고]|(?:크기|중량)\s*항목\s*참조")
@@ -90,10 +98,32 @@ WEIGHT_KINDS = {
 }
 NOT_PACKED = re.compile(r"(?:박스|포장)\s*(?:박스\s*)?(?:미\s*포함|제외|별도)")     # "6kg (박스 미포함)"
 # A part of a club set: its weight is not the set's. Club codes (1W, 5H, 5i, 5UT, #7, PW, FW, PT, 7번) and the bag.
-SET_PARTS = re.compile(r"드라이버|아이언|우드|유틸|하이브리드|퍼터|웨지|헤드|driver|iron|wood|hybrid|putter|wedge|head|"
+# 헤드 / head is the club's head, not the 헤드 of 헤드커버 (a headcover is its own part word; 2026-11-28).
+SET_PARTS = re.compile(r"드라이버|아이언|우드|유틸|하이브리드|퍼터|웨지|헤드(?!\s*커버)|driver|iron|wood|hybrid|putter|wedge|"
+                       r"head(?!\s*covers?)|head\s*covers?|"
                        r"캐디\s*백|골프\s*백|스탠드\s*백|보스턴\s*백|헤드\s*커버|(?<![a-z])bag(?![a-z])|"
                        r"(?<![A-Za-z0-9])(?:[1-9]\s?[WH]|\d{1,2}\s?(?:UT|i)|#\s*\d{1,2}|[PAGS]W|UT|FW|PT)(?![A-Za-z])|"
                        r"(?<!\d)\d{1,2}\s*번", re.I)
+# The product's own noun is no part of its set (the owner 2026-11-28): in a headcover set ("헤드커버 3종 세트") 헤드커버
+# is the set, in a bag set the bag. Only these words, and only when the leaf category names them (category["name"]):
+# a club word stays a part in its own leaf (an iron set in 아이언 is made of irons, "#6 아이언: 418g" is one), and
+# 항공커버's path holds 골프백 (6476278408), which must not count.
+OWN_PARTS = (r"헤드\s*커버", r"head\s*covers?", r"캐디\s*백", r"골프\s*백", r"스탠드\s*백", r"보스턴\s*백",
+             r"(?<![a-z])bags?(?![a-z])")
+
+
+def own_parts(category):
+    """A regex of the OWN_PARTS words the leaf category's name holds, or None."""
+    leaf = (category or {}).get("name") or ""
+    words = [w for w in OWN_PARTS if re.search(w, leaf, re.I)]
+    return re.compile("|".join(words), re.I) if words else None
+
+
+def _part(text, own=None):
+    """SET_PARTS in text, the product's own noun masked."""
+    return SET_PARTS.search(own.sub(" ", text) if own else text)
+
+
 NOT_A_PART = re.compile(r"세트|포함|제외|별도|(?<![a-z])set(?![a-z])", re.I)      # "캐디백 포함 9kg" is the set
 BAG_EXCLUDED = re.compile(r"(?:골프|캐디|스탠드)\s*백\s*(?:제외|미\s*포함|별도)")
 SCOPES = {
@@ -446,18 +476,18 @@ def _kinds(text, table):
     return [k for k, rx in table.items() if rx.search(text)]
 
 
-def _line_part(label, value, is_set, context_part):
+def _line_part(label, value, is_set, context_part, own=None):
     """In a set, the part a whole line is about: a club heading above it, the label, or a part before its first ':'
     ("#6 아이언: ... (중량: S 약 418g / R 약 382g)": both weights are the iron's)."""
     if not is_set:
         return False
     head = re.match(r"\s*([^:：]{1,24})[:：]", value)
-    return bool(context_part or SET_PARTS.search(label) or (head and SET_PARTS.search(head.group(1))))
+    return bool(context_part or _part(label, own) or (head and _part(head.group(1), own)))
 
 
-def _weights(label, value, is_set, context_part=None, plain=False, size_row=False):
-    """-> ([candidate fields], [review reasons])."""
-    if WEIGHT_SKIP.search(f"{label} {value}") or LOAD.search(label):
+def _weights(label, value, is_set, context_part=None, plain=False, size_row=False, own=None):
+    """-> ([candidate fields], [review reasons]). `own`: the product's own noun (own_parts), no part of its set."""
+    if WEIGHT_SKIP.search(f"{label} {value}") or LOAD.search(label) or MODEL_BODY.search(f"{label} {value}"):
         return [], []
     label_unit = LABEL_UNIT.search(label)
     label_unit = label_unit and (label_unit["u"] or label_unit["v"])
@@ -469,7 +499,7 @@ def _weights(label, value, is_set, context_part=None, plain=False, size_row=Fals
             matches = [bare]
     if not matches and AMBIGUOUS_UNIT.search(value):
         return [], ["ambiguous_unit"]
-    line_part = _line_part(label, value, is_set, context_part)
+    line_part = _line_part(label, value, is_set, context_part, own)
     for i, m in enumerate(matches):
         prev_end = matches[i - 1].end() if i else 0
         next_start = matches[i + 1].start() if i + 1 < len(matches) else len(value)
@@ -517,7 +547,7 @@ def _weights(label, value, is_set, context_part=None, plain=False, size_row=Fals
             kinds.add("component")                     # "NS PRO950 R기준 약 405g": one club or shaft
         # In a set, "드라이버 300g" is a part's weight; "드라이버, 아이언 포함 세트 총 9.5kg" is the set's.
         if is_set and "component" not in kinds and "set" not in scopes and \
-                (SET_PARTS.search(label) or SET_PARTS.search(segment) and not NOT_A_PART.search(segment)):
+                (_part(label, own) or _part(segment, own) and not NOT_A_PART.search(segment)):
             kinds.add("component")
         # A package weight under a club heading is the box's, not the club's: "- Package Weight : 1.45 Kilograms"
         # below "샌드 웨지 ..." went to kind_conflict and the set took the default (wedge sets, 2026-11-17: 23 sets,
@@ -534,7 +564,8 @@ def _weights(label, value, is_set, context_part=None, plain=False, size_row=Fals
         low_factor = _factor(m.groupdict().get("ua") or unit, GRAMS) or factor
         lo, hi = _num(m["a"]) * low_factor, _num(m["b"]) * factor if m.groupdict().get("b") else None
         if is_set and plain and not scopes and kind in ("net", "unknown"):
-            if max(lo, hi or lo) >= 1000:              # a set's plain weight row: the product as sold
+            if max(lo, hi or lo) >= 1000 or own:       # a set's plain weight row: the product as sold (a headcover
+                                                       # set under its own leaf weighs 300-500 g, 2026-11-28)
                 scopes = ["set"]
             else:                                      # no set weighs under 1 kg, no club or part over it
                 kind = "component"
@@ -688,14 +719,14 @@ def _sizes(label, value, is_set=False, part=False, name=""):
              "matched": single.group(0), "kind": kind, "state": state, "flags": []}], []
 
 
-def _heading(value, context_part):
+def _heading(value, context_part, own=None):
     """The club block a description line opens or closes: a short line naming a part ("1. 드라이버 (1W)") opens one;
     a short line naming none, or one that speaks of the set ("클럽 구성 (총 11개 세트)", "스펙 가이드"), closes it."""
     if len(value) > 40 or re.search(rf"\d\s*(?:{_W_UNIT}|{_S_UNIT})(?![a-z])", value, re.I):
         return context_part
     if HEADING_END.search(value):
         return None
-    if SET_PARTS.search(value):
+    if _part(value, own):
         return value
     return context_part if re.search(r"[:：]", value) else None
 
@@ -705,13 +736,14 @@ def measures(rows=(), notice=None, description=None, page_html="", product_id=No
     """-> {is_set, weights[], dimensions[], references[], review[]} (see the module docstring)."""
     category_name = " ".join((category or {}).get("path") or []) + " " + ((category or {}).get("name") or "")
     is_set = bool(SET_NAME.search(f"{name or ''} {category_name}"))
+    nouns = own_parts(category)                        # the product's own noun, no part of its set
     out = {"is_set": is_set, "weights": [], "dimensions": [], "references": [], "review": []}
     seen = set()
     context_part = None
     for source, locator, label, value in _lines(rows, notice, description, page_html, product_id):
         label, value = _norm(label), _norm(value)
         if source == "description":
-            context_part = _heading(value, context_part)
+            context_part = _heading(value, context_part, nouns)
         quote = f"{label}: {value}" if label else value
         has_weight = bool(WEIGHT_LABEL.search(quote))
         has_size = bool(SIZE_LABEL.search(quote)) or bool(
@@ -737,12 +769,12 @@ def measures(rows=(), notice=None, description=None, page_html="", product_id=No
             plain = source in STRUCTURED and bool(PLAIN_WEIGHT_LABEL.fullmatch(LABEL_UNIT.sub("", label).strip()))
             bullet = BULLET_ROW.match(value) if source == "description" and not label else None
             plain = plain or bool(bullet and PLAIN_WEIGHT_LABEL.fullmatch(LABEL_UNIT.sub("", bullet["label"]).strip()))
-            weights, review = _weights(label, value, is_set, part, plain, size_row)
+            weights, review = _weights(label, value, is_set, part, plain, size_row, nouns)
             out["review"] += [{**place, "measure": "weight", "reason": r} for r in review]
             weights = _bind_values(value, weights, binding, options, out["review"], place)
             found += [("weights", w) for w in weights]
         if has_size:
-            sizes, review = _sizes(label, value, is_set, _line_part(label, value, is_set, part), name)
+            sizes, review = _sizes(label, value, is_set, _line_part(label, value, is_set, part, nouns), name)
             found += [("dimensions", s) for s in sizes]
             out["review"] += [{**place, "measure": "size", "reason": r} for r in review]
         if any("_binding" not in f for _, f in found) and binding is None:
@@ -756,7 +788,7 @@ def measures(rows=(), notice=None, description=None, page_html="", product_id=No
                 continue
             seen.add(key)
             out[bucket].append({**fields, **place, "binding": own or binding, "origin": "source_stated"})
-    if _colour_only(options) and not WHOLE_KIT.search(f"{name or ''} {category_name}"):
+    if _colour_only(options) and not (is_set and WHOLE_KIT.search(f"{name or ''} {category_name}")):
         for bucket in ("weights", "dimensions"):
             for c in out[bucket]:
                 if c["binding"]["scope"] == "context":
@@ -766,9 +798,11 @@ def measures(rows=(), notice=None, description=None, page_html="", product_id=No
 
 # Variants that differ only in colour are one product: a line that names no option is all of theirs, not `context`
 # ("Item Weight: 1.29 Kilograms" on a wedge set sold in Black / Silver stayed at the default; wedge sets 2026-11-17,
-# 12 weights). Not on a full set or a bag: there an unnamed "무게: 2.9kg" is the bag's or one model's, and the
-# composition from the clubs is better (50002788: 6826673633, 11877384012). A value with a number, a loft or a set
-# word is a composition, not a colour.
+# 12 weights). Not on a set with a bag: there an unnamed "무게: 2.9kg" is the bag's or one model's, and the
+# composition from the clubs is better (50002788: 6826673633, 11877384012). A one-item listing owns its unnamed
+# lines (the owner 2026-11-28): 항공커버's path holds 골프백, so the bag words skipped every travel cover and stand bag,
+# 6476278408 "중량: 1280g((±50g)" and 11090398440 "크기: 커버 : 46 X 131 X 22cm / 1.05kg" stayed context. A value
+# with a number, a loft or a set word is a composition, not a colour.
 NOT_A_COLOUR = re.compile(r"\d|°|도(?![가-힣])|pcs?|피스|세트|(?<![a-z])sets?(?![a-z])", re.I)
 WHOLE_KIT = re.compile(r"풀\s*세트|full\s*set|캐디\s*백|골프\s*백|스탠드\s*백|보스턴\s*백|가방|(?<![a-z])bags?(?![a-z])",
                        re.I)
