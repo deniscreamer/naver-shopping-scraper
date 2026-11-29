@@ -298,7 +298,8 @@ RULES = {
                 paid_variants=True, paid_addons=False, description_images=True, gift_axis_out=True,
                 no_choice_out=True, own_brand_wordmark=True,
                 variant_drop=("wheeled", "used"),
-                reviewed=False),      # a new category: DRAFT until the pilot's review and the owner's word
+                reviewed=True),       # the owner 2026-11-29 ('Все да'): 30 drafts of the pilots of 5 and 30 activated
+                                      # after the review; 5 held or withdrawn (3 PXG totes, 2 Benz logo bags)
         }),
 }
 
