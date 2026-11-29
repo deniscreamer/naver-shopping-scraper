@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 31 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 32 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -326,12 +326,13 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     28; 50002793 kept its numbers (only its basis word), so it stays 27. 2026-11-28 (the owner: multi-packs sold as
     listed): the row key `unit` on the four club rows, no number moved: the table 29, every defaults_version kept.
     2026-11-28 (the review of 28): the six folded-garment rows' package band max 1350 g, a band: the table 30, kept.
-    2026-11-29: the row of 50002790 (golf Boston bags with a shoe compartment) to 31, its own defaults_version 31."""
+    2026-11-29: the row of 50002790 (golf Boston bags with a shoe compartment) to 31, its own defaults_version 31;
+    its pilot of 5: the default box from the stated bodies and an own_box block, to 32."""
     table = load_table()
-    assert table["version"] == 31 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 32 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
-        "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 31}
+        "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):

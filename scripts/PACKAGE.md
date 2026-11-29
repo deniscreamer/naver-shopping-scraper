@@ -195,10 +195,13 @@ kind: soft covers name the bag's wheels (11146858238 "바퀴백&일반캐디백&
 있지 않습니다") and tick 바퀴형커버 among several 형태 values (11178849743), and the T500's 형태 is 소프트커버. Table
 version 27, the row's `defaults_version` 27 (the soft numbers did not move: a soft default stays as collected).
 50002790 보스턴백 (golf Boston bags with a shoe compartment, the agent's, 2026-11-29): one semi-rigid bag (a stiff base
-and the shoe tier, not folded flat) in a carton trimmed to it, 50 x 30 x 22 cm, 1.7 kg (the bag 1.2 kg); no kinds
+and the shoe tier, not folded flat) in a carton trimmed to it, 52 x 32 x 27 cm, 1.7 kg (the bag 1.2 kg; was 50 x 30 x 22 before the pilot of 5,
+where four stated bodies boxed at 47-53 x 29-34 x 26-32 cm); its `own_box` block (the body + 3 cm in length + 2 cm a
+side, the bag + 500 g of carton; long 35-75 cm, sides 15-45 cm, a bag 0.4-3.5 kg) composes the box from a stated
+body; no kinds
 (wheeled bags are left out by the title screen). Its own weight is read as an `OWN_ITEM` (400-3500 g), its
 `OTHER_ITEMS` a caddie, stand or half bag, a travel cover, a pouch, never 보스턴, 더플, 토트 or a shoe word (the bag's own
-shoe compartment and shoe bag). Table version 31, the row's `defaults_version` 31; to review on the pilots of 5 and 30.
+shoe compartment and shoe bag). Table version 32, the row's `defaults_version` 32; to review again on the pilot of 30.
 Product sizes (not the package: kind product or unknown) are kept apart, optional.
 
 **`own_box`** (2026-11-27, the stand bags' pilot of 30; `description_measures.own_box`, checked by `check_row`, never
