@@ -180,6 +180,11 @@ The owner's rules (`shopify_payload.py`):
   size chart block (`apparel_sizes.chart_html`, inches), built here, not by the model. [SIZES.md](SIZES.md).
   Its other options lose a seller's colour code ("C5: Gray" -> Gray) and a photo note ("(Worn by Model)"), and an
   option named for its colour is "Color" ("Windproof Cardigan Color"; 2026-11-20); the clubs' options are untouched.
+- **Batteries** (every shop, the owner 2026-11-28; `power.py`, TRANSFORM.md "Power"): a product whose `power.batteries`
+  is `removable` or `rechargeable_unknown` gets `BATTERY_NOTE` after describe's text and before a size chart
+  ("Batteries not included. The batteries are taken out before international shipping; fit new ones of the type the
+  product takes."), English in every shop, built here, never by the model; a product with no describe row gets the
+  note alone. Nothing else changes for a product without `power`: no resend (`VERSION` unchanged).
 - **Title clean-up** (`clean_title`): "(Parallel Import)", a word written twice in a row, a model code written
   twice. SEO title = the title (the site's page `<title>`), cut at a whole word within 70 characters.
 - **Title length** (`fit_title`): at most 150 characters, Google Merchant Center's limit for `title` (a longer one
@@ -238,6 +243,7 @@ concern with a `schemaVersion`; a new value is a new field there, a new concern 
 | product | `source_url` | The Naver page, without its query |
 | product | `source` (json) | platform, key, url, channel / product / category ids, run, Korean title and brand, `priceKrw`, `originalPriceKrw` |
 | product | `pricing` (json) | How the prices were made. A shop without the rule: `fairwardgolf-pricing/1`, version `krw-cost/1`, `krwPerUsd`, rounding, margin null. With it: `fairwardgolf-pricing/2`, version `landed/2` and every number of the rule (`krwPerUsd`, `serviceUsd`, `dutyRate`, `koreaPaid`, `coefficients`, `margin` (`fixedUsd`, `rate`, `minUsd`), `paymentRate`, rounding), the tariff (`id`, `checkedAt`, `version`, `sha256`), the dates of the owner's decisions (`decided`) |
+| product | `power` (json) | Only when the transform found something of power (`product.power`, 2026-11-28): `fairwardgolf-power/1`, `batteries` (`removable` / `rechargeable_unknown` / `built_in`), `laser`, `radio`, `mains`, `battery_only`, `evidence` [{where, text}]; for the warehouse, which takes the batteries out (`rechargeable_unknown`: it looks); in `MANAGED`, deleted on an update when the field goes |
 | product | `addons` (json) | Every add-on, paid ones too: group (`required`), choices with `priceKrw`, `costUsd`, `priceUsd` (the rate only: no delivery, duty or margin), `free`; ready for the day the site sells paid add-ons |
 | variant | `source` (json) | Naver variant id, source id, Korean options, `priceKrw`, `costUsd` (Shopify's cost per item: with the rule the purchase + commission, no duty), `priceUsd`, `available` |
 | variant | `price` (json) | With the rule only: `fairwardgolf-variant-price/1`, how the price was made: `naverKrw`, `koreaDeliveryKrw` and `koreaFeeType`, `purchaseUsd`, `serviceUsd`, `dutyRate` / `dutyUsd`, `costUsd`, `box` (cm, gross, billable, step kg), `rule`, `krwPerUsd`, `level`, `coefficient`, `tariff` (id, checkedAt, version, sha256), `gridUsd`, `insideUsd`, `deliveryUsd`, `fees` (id, usd, because), `feeUsd`, `baseUsd`, `marginUsd`, `keepUsd`, `paymentRate`, `neededUsd`, `priceUsd`, `paymentUsd`, `surplusUsd` |

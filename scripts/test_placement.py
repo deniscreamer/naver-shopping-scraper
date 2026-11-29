@@ -103,8 +103,12 @@ EXPECTED = {
     "11859686166": ("rainwear-midlayers",), "11534592689": ("rainwear-midlayers",),
     "12166562599": ("rainwear-midlayers",), "11616404746": ("rainwear-midlayers",),
     "5706906040": ("rainwear-midlayers",), "6672050974": (), "505840359": ("rainwear-midlayers",),
+    # the power screen (2026-11-28, power.py): Amazon's "배터리 포함 | 아니요", PGM's bag named 레이저, the pump (held
+    # not_wedge_set, as before)
+    "9892559800": (M,), "6502624011": ("lightweight-stand-bags",), "13548176584": (),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
+BAGS = {"lightweight-stand-bags"}                          # the first bag fixture (6502624011, 2026-11-28)
 UNRESOLVED = {"12497168529": "gender conflict"}           # ready, placement holds it: the reason
 SPLIT = {"13369469193": ("unisex", {M: 3, W: 3}),        # 성별 남녀공용: each section every variant
          "7583123963": ("mixed", {M: 6, W: 3}),          # variants of both genders: each section its own
@@ -142,7 +146,7 @@ def test_fixture_sets_go_to_their_sections(name):
         assert got["value"] == value and {x["leaf"]: len(x["fit_skus"]) for x in got["leaves"]} == counts
     assert got["tags"] == list(dict.fromkeys(t for x in got["leaves"] for t in x["tags"]))   # one product, all tags
     for leaf in got["leaves"]:
-        parent = "apparel" if leaf["leaf"] in APPAREL else "clubs"
+        parent = "apparel" if leaf["leaf"] in APPAREL else "bags" if leaf["leaf"] in BAGS else "clubs"
         assert leaf["tags"] == [f"fairwardgolf:leaf:{leaf['leaf']}", f"fairwardgolf:parent:{parent}", "fairwardgolf:showcase"]
 
 

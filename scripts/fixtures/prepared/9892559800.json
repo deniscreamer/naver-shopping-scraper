@@ -1,0 +1,442 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102175681:9892559800",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "measures_from_images",
+   "detail": "package_height_mm 2/2, package_length_mm 2/2, package_weight_g 2/2, package_width_mm 2/2, product_weight_g 2/2"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/kokomeldu/products/9892559800",
+  "channel_no": "102175681",
+  "product_id": "9892559800",
+  "category_id": "50002788"
+ },
+ "product": {
+  "title_ko": "(관세 및  배송료 무료) 캘러웨이 워버드 WARBIRD 남성 골프채 풀세트 초보 입문용 풀셋트",
+  "brand_ko": "켈로웨이",
+  "brand_source": "specs:브랜드",
+  "attributes": {
+   "gender": {
+    "value": "mens",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "title",
+      "value": "mens",
+      "text": "(관세 및  배송료 무료) 캘러웨이 워버드 WARBIRD 남성 골프채 풀세트 초보 입문용 풀셋트"
+     },
+     {
+      "source": "listing",
+      "value": "mens",
+      "text": "남성 골프채 풀세트"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [
+   {
+    "name_ko": "풀세트(10본세트)",
+    "values_ko": [
+     "목재/철 : 샤프트 카본(R)",
+     "목재 : 카본(S) /사프트 스틸"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"목재/철 : 샤프트 카본(R)\"]",
+    "naver_variant_id": "38474570224",
+    "options_ko": [
+     "목재/철 : 샤프트 카본(R)"
+    ],
+    "price_krw": 1198000,
+    "price_usd": "1198.00",
+    "sku": "FW-29f3c228d57bb39bf5cfa506",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 3400,
+       "max": 3400
+      },
+      "source": "composed",
+      "confidence": 2,
+      "how": "clubs, no bag",
+      "parts": [
+       {
+        "part": "clubs",
+        "value": 3400,
+        "from": "10 clubs x baseline club weight",
+        "count_from": "description_image"
+       },
+       {
+        "part": "bag",
+        "value": 0,
+        "from": "not in the set",
+        "said_by": "listing"
+       }
+      ],
+      "baseline": {
+       "approved_by": "owner",
+       "approved_at": "2026-11-10"
+      },
+      "compared": {
+       "value": 5700,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "value": {
+       "min": 7400,
+       "max": 7400
+      },
+      "source": "description_image",
+      "confidence": 5,
+      "how": "stated packed weight",
+      "quote": "패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg",
+      "from": "description_text",
+      "compared": {
+       "value": 7000,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_length_mm": {
+      "value": {
+       "min": 1240,
+       "max": 1240
+      },
+      "source": "description_image",
+      "confidence": 5,
+      "how": "stated box size",
+      "quote": "패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg",
+      "from": "description_text",
+      "compared": {
+       "value": 1250,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_width_mm": {
+      "value": {
+       "min": 404,
+       "max": 404
+      },
+      "source": "description_image",
+      "confidence": 5,
+      "how": "stated box size",
+      "quote": "패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg",
+      "from": "description_text",
+      "compared": {
+       "value": 280,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_height_mm": {
+      "value": {
+       "min": 282,
+       "max": 282
+      },
+      "source": "description_image",
+      "confidence": 5,
+      "how": "stated box size",
+      "quote": "패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg",
+      "from": "description_text",
+      "compared": {
+       "value": 230,
+       "source": "category_default",
+       "confidence": 1
+      }
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"목재 : 카본(S) /사프트  스틸\"]",
+    "naver_variant_id": "38474570225",
+    "options_ko": [
+     "목재 : 카본(S) /사프트 스틸"
+    ],
+    "price_krw": 1198000,
+    "price_usd": "1198.00",
+    "sku": "FW-3dd32a346d121cbe27609522",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 3400,
+       "max": 3400
+      },
+      "source": "composed",
+      "confidence": 2,
+      "how": "clubs, no bag",
+      "parts": [
+       {
+        "part": "clubs",
+        "value": 3400,
+        "from": "10 clubs x baseline club weight",
+        "count_from": "description_image"
+       },
+       {
+        "part": "bag",
+        "value": 0,
+        "from": "not in the set",
+        "said_by": "listing"
+       }
+      ],
+      "baseline": {
+       "approved_by": "owner",
+       "approved_at": "2026-11-10"
+      },
+      "compared": {
+       "value": 5700,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "value": {
+       "min": 7400,
+       "max": 7400
+      },
+      "source": "description_image",
+      "confidence": 5,
+      "how": "stated packed weight",
+      "quote": "패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg",
+      "from": "description_text",
+      "compared": {
+       "value": 7000,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_length_mm": {
+      "value": {
+       "min": 1240,
+       "max": 1240
+      },
+      "source": "description_image",
+      "confidence": 5,
+      "how": "stated box size",
+      "quote": "패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg",
+      "from": "description_text",
+      "compared": {
+       "value": 1250,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_width_mm": {
+      "value": {
+       "min": 404,
+       "max": 404
+      },
+      "source": "description_image",
+      "confidence": 5,
+      "how": "stated box size",
+      "quote": "패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg",
+      "from": "description_text",
+      "compared": {
+       "value": 280,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_height_mm": {
+      "value": {
+       "min": 282,
+       "max": 282
+      },
+      "source": "description_image",
+      "confidence": 5,
+      "how": "stated box size",
+      "quote": "패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg",
+      "from": "description_text",
+      "compared": {
+       "value": 230,
+       "source": "category_default",
+       "confidence": 1
+      }
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 1198000,
+   "original_krw": 1600000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "켈로웨이"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "켈로웨이"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": null,
+  "reviews": [],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/9892559800/fairwardgolf-9892559800-001-892ab78fd76f833c.webp",
+    "sha256": "892ab78fd76f833c06784df2b1bdb1fc7d6db16e7f1c1b11a7948a0728b57995",
+    "width": 1447,
+    "height": 1447
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/9892559800/fairwardgolf-9892559800-002-103a8cc06f222c12.webp",
+    "sha256": "103a8cc06f222c12334df21920306559e6197cf18fd484add13f1c3fd2ef3bdc",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/9892559800/fairwardgolf-9892559800-003-a04d3270699eb278.webp",
+    "sha256": "a04d3270699eb2787face89db091f3f48dacb4d8faaa4b51628ae64cad0bb81b",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/9892559800/fairwardgolf-9892559800-004-d0b0b68c9e3cf12c.webp",
+    "sha256": "d0b0b68c9e3cf12c83e74e3df9bfd587b3dd8079644f5dfe90421408b4b05799",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/9892559800/fairwardgolf-9892559800-005-aaab2d6abb7f1bda.webp",
+    "sha256": "aaab2d6abb7f1bda514a26855d8eb88974130eb997d5f3f43ed1f3060c121a25",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/9892559800/fairwardgolf-9892559800-006-d9c90c8948bcc51e.webp",
+    "sha256": "d9c90c8948bcc51efcc9ea6f00c6a02df592a6e8cb8ad371a98ccd57cac170c3",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/9892559800/fairwardgolf-9892559800-007-4e1a3ccea6197c17.webp",
+    "sha256": "4e1a3ccea6197c17ffbe38e83c2dc7ef5cd89e62bf4b18cc541901c40be5beba",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/9892559800/fairwardgolf-9892559800-008-f103667890072233.webp",
+    "sha256": "f103667890072233f0b5abc3967335bd761e7fcdebac2814c2bcf1d3d80563dd",
+    "width": 800,
+    "height": 800
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 6000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 6,000원",
+   "lead_time": {
+    "seller_average_days": 4.763158,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "-일본 현지 매장에서 1차 검수 후 완벽한 제품들로 엄선하여 고객님들께 빠른 항공편으로\n배송하고 있습니다.-\n배송해드립니다. 또한, 일본 현지에서 유통되는 100% 정품만 엄선하여 판매합니다.^^\n[구매가격 외 관세와 배송료가 없습니다.]\n기술적 세부 사항\n모델 번호 | ‎4PKR191014220\n색상 | ‎검은색|흰색\n크기 | ‎DR:44.5인치\n손 방향 | ‎오른쪽\n재료 | ‎가방 재질: PU, 헤드 재질: PVD 가공\n배터리 포함 | ‎아니요\n대상 고객 | ‎남성용\n시리즈명 | ‎워버드\n골프 클럽 플렉스 | ‎r\n골프 클럽 로프트 | ‎10.5도\n패키지 크기 | ‎124 x 40.4 x 28.2cm; 7.4kg\n골프 샤프트 재질 유형 | ‎그라파이트\n10개들이 패키지 세트\n그립 : 캘러웨이 오리지널\n로프트: W#1/10.5, W#5/19, 5i/23, 6i/26, 7i/30, 8i/34.5, 9i/39, PW/44, SW/54, 퍼터/3\n라이각: W#1/58.5도, W#5/58도, 5i/61.25도, 6i/62도, 7i/62.5도, 8i/63도, 9i/63.5도, PW/64도, PW/70 도\n클럽 길이: W#1/44.5\", W#5/42.25\", 5i/38.5\", 6i/38\", 7i/37.5\", 8i/37\", 9i/36.5\", PW/36\", SW/35.5 \", 퍼터/34\"\n클럽 무게: W#1: 대강. 313g(10.1oz), W#5: 약. 328g(12.8온스), 5i/약. 370g(13.6온스), 6i/약. 375g(13.6온스), 7i/약. 380g(15.4온스), 8i/약. 41g(1.5온스)\n세트 구성: 우드 2개(W1, W5), 아이언 7개(I5, I6, I7, I8, I9, PW, SW), 퍼터 1개\n선택 옵션\n(옵션명/사진)\n목재/철 : 샤프트 카본(R)\n목재 : 카본(S) /사프트 스틸",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20240127_189/1706306178553RHNh1_JPEG/p-9845392460-s-1-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20240127_22/1706306178560GbTGl_JPEG/p-9845392460-s-1-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20240127_191/1706306178552WBvbz_JPEG/p-9845392460-s-1-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20240127_188/1706306178609Vkbs6_JPEG/p-9845392460-s-1-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20240127_200/1706306178581C8Khq_JPEG/p-9845392460-s-1-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20240127_9/1706306178548XNICm_JPEG/p-9845392460-s-1-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20240127_281/1706306178541ucbyL_JPEG/p-9845392460-s-1-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20240127_112/1706306178542BLEut_JPEG/p-9845392460-s-1-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20240127_199/1706306178548WnEnB_JPEG/p-9845392460-s-1-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20240127_58/17063061785433CCTE_JPEG/p-9845392460-s-1-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20240127_242/17063061785488m0f1_JPEG/p-9845392460-s-1-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20240127_77/1706306178618oKCfP_JPEG/p-9845392460-s-1-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20240127_259/1706306178536jIs0i_JPEG/p-9845392460-s-1-A-12.jpg"
+  ],
+  "description_dropped": [
+   {
+    "rule": "store_name",
+    "text": "-코코멜듀는 프리미엄 항공배송(일본→한국)으로 제품 입고시 7-10일 이내 고객님 집으로 안전하게"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "title:d3ac68713860ac12",
+   "kind": "title",
+   "ko": "(관세 및  배송료 무료) 캘러웨이 워버드 WARBIRD 남성 골프채 풀세트 초보 입문용 풀셋트"
+  },
+  {
+   "id": "brand:b5f7eb07e0440b92",
+   "kind": "brand",
+   "ko": "켈로웨이"
+  },
+  {
+   "id": "option_name:37652367fc439067",
+   "kind": "option_name",
+   "ko": "풀세트(10본세트)"
+  },
+  {
+   "id": "option_value:f5619632e9f4ac35",
+   "kind": "option_value",
+   "ko": "목재/철 : 샤프트 카본(R)"
+  },
+  {
+   "id": "option_value:713ff3d89889bbed",
+   "kind": "option_value",
+   "ko": "목재 : 카본(S) /사프트 스틸"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:b5f7eb07e0440b92",
+   "kind": "spec_value",
+   "ko": "켈로웨이"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  }
+ ]
+}

@@ -86,7 +86,11 @@ the answer needs the sources compared and the clubs added up ("Which model" belo
 - **After** (`settle`): each intro sentence and each list item is checked alone (a sentence does not end after
   "Co." / "Inc." / "Ltd." / "Jr." nor between "No." and its number: "Detroit Golf Co. Premium …", 2026-11-17 C65): English only, no link, phone,
   price or markup, no shop talk (warranty, shipping, gifts, reviews, authenticity, parallel import), no talk about
-  the listing ("per the specifications", "depending on the option", a seller's disclaimer "specs may differ"), every number is one the model was given or a club inside
+  the listing ("per the specifications", "depending on the option", a seller's disclaimer "specs may differ"), never
+  that batteries are included or come with the product (every product, 2026-11-28: the warehouse takes them out,
+  power.py; "Batteries not included", "runs on two AAA batteries" pass; a product with the note `batteries_removed`
+  also gets the hint "The batteries are taken out before shipping: never say they are included."; the payload adds
+  the battery note itself, PUBLISH.md), every number is one the model was given or a club inside
   a range it was given (a tripwire, not a proof: a wrong number that stands elsewhere in the packet passes); in
   `wedge_set` (2026-11-17, C65) also the set's count, but only inside a count phrase ("set of 3", "3-piece",
   "3 wedges"): "a set of 3 wedges" was cut on about 25 wedge sets; a count added to the given numbers let a made-up

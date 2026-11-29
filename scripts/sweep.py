@@ -269,8 +269,9 @@ def _imported(prepared: Mapping[str, Any], origin: str | None = None) -> bool:
 
 def text_of(description_html: str) -> list[str]:
     """The description's texts, one a paragraph, heading or list item, unescaped; the size chart block the payload
-    appends (apparel_sizes.chart_html: built by rule, no model text) left out (2026-11-19 review)."""
-    body = (description_html or "").split(apparel_sizes.CHART_MARK)[0]
+    appends (apparel_sizes.chart_html: built by rule, no model text) left out (2026-11-19 review), and the battery
+    note (shopify_payload.BATTERY_NOTE, 2026-11-28: code's words, its "shipping" no shop talk of the model's)."""
+    body = (description_html or "").split(apparel_sizes.CHART_MARK)[0].replace(sp.BATTERY_NOTE, "")
     return [t for t in (html.unescape(x).strip() for x in _TAG_RE.split(body)) if t]
 
 

@@ -1675,3 +1675,48 @@ def test_a_brand_style_word_is_a_knock_off_but_not_a_longer_brand():
                   "STIX 골프 웨지 세트 – 3피스 블레이드 스타일 웨지",                               # 13261490700
                   "말본 스타일리시 모자", "말본 스타일 No.3 모자", "핑크 스타일 장갑", "Titleist ST 230"):
         assert said(title, brands) is None, title
+
+
+# ---- power: batteries, lasers, radio, mains (every category, the owner 2026-11-28; power.py) ----
+
+def _spec(label, value):
+    def change(line):
+        line["specs"]["specs"] = list(line["specs"].get("specs") or []) + [{"label": label, "value": value}]
+    return change
+
+
+def test_a_built_in_battery_holds_the_product():
+    p = prep("12945108653", _spec("배터리", "내장 리튬이온 배터리 3.7V"))
+    assert p["status"] == "held" and [h["code"] for h in p["held"]] == ["battery_built_in"]
+    assert p["product"]["power"]["batteries"] == "built_in"
+    assert "batteries_removed" not in [n["code"] for n in p["notes"]]
+
+
+def test_power_ok_lets_a_category_sell_lasers():
+    rules = dataclasses.replace(RULES, categories={k: dataclasses.replace(v, power_ok=("laser_device",))
+                                                   for k, v in RULES.categories.items()})
+    laser = lambda l: _named(l, "레이저 골프 거리측정기 고급형")             # test_listing_filter.py's title
+    assert "laser_device" in [h["code"] for h in prep("12945108653", laser)["held"]]
+    p = prep("12945108653", laser, rules=rules)
+    assert p["status"] == "ready" and p["product"]["power"]["laser"] is True
+
+
+def test_removable_batteries_note_and_field():
+    p = prep("12945108653", _spec("전원", "AAA 건전지 2개"))
+    assert p["status"] == "ready"
+    assert [n["detail"] for n in p["notes"] if n["code"] == "batteries_removed"] == ["removable (spec: 전원:AAA 건전지 2개)"]
+    assert p["product"]["power"] == {"batteries": "removable", "evidence": [{"where": "spec", "text": "전원:AAA 건전지 2개"}]}
+
+
+def test_a_rechargeable_product_is_published_with_the_note():
+    # no word on whether the battery comes out (the pump 1100152201:13548176584's rows): not held, the note
+    p = prep("12945108653", _spec("배터리 종류", "Lithium-ion"))
+    assert p["status"] == "ready" and p["product"]["power"]["batteries"] == "rechargeable_unknown"
+    assert "batteries_removed" in [n["code"] for n in p["notes"]]
+
+
+def test_no_power_field_without_evidence():
+    p = prep("12945108653")                            # XXIO 13: nothing of power
+    assert "power" not in p["product"]
+    assert not {"battery_built_in", "laser_device", "radio_device", "mains_220v", "battery_only"} & \
+        {h["code"] for h in p["held"]}

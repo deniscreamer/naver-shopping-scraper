@@ -520,6 +520,15 @@ Code: `transform.prepare`, `brand_fallback.py` (2026-11-08).
   add-ons, the price is the heads' (heads_only: held where paid add-ons are off, else a note). ★ and 【】 frame gifts.
 - An origin row "일본 외 제 3국" (with spaces, MARK&LONA 10150247633) is a hedge; a purchase-agency seller's 원산지 row (미국 구매대행, the country it buys from: Nike 9423158191) names no country of manufacture; 국산 beside the seller's own 수입 / 병행수입 is a conflict, but a denial ("병행수입이 아닌 아디다스 코리아 상품") is not (describe origin, 2026-11-27).
 
+- Power words (2026-11-28, `power.py`): Amazon's imports carry a field "배터리 포함 | 아니요" ("batteries included: no";
+  Callaway 9892559800, Wilson 10036548809) on every product, clubs too: it says nothing and is read out first. Naver's
+  KC notice row "전기용품 및 생활용품 안전관리법에 따른 …대상 제품에 한함" (9169546352) and the agency 인증정보 text ("…
+  안전관리대상 제품입니다 … 일체 책임은 판매자에게") are boilerplate on 12 live products, no device. A bag's
+  "거리측정기 포켓" (PING 8865393860) is a pocket, a set's 사은품 row "보이스캐디 거리측정기(추첨)" (젝시오14 13472156356) a
+  prize, 레이저 on a club its welding ("정밀 주조 + 레이저 용접", 12769666975): none is a laser device. Amazon's
+  "Battery Type | Lithium-ion" (the pump 13548176584) says nothing on whether the battery comes out:
+  `rechargeable_unknown`, sold with the note.
+
 ### Description cleanup
 
 Code: `description_clean.py`, `shared_images.py`.

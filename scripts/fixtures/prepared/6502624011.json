@@ -1,0 +1,585 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100249211:6502624011",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 4, rating_only 2, short 2); 3 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "package_weight_g 1/1"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "UNIT_QUANTITY_PAID 30000 KRW"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/viviga_world/products/6502624011",
+  "channel_no": "100249211",
+  "product_id": "6502624011",
+  "category_id": "50002791"
+ },
+ "product": {
+  "title_ko": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백",
+  "brand_ko": "PGM",
+  "brand_source": "specs:브랜드",
+  "attributes": {
+   "gender": {
+    "value": "womens",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "row:성별",
+      "value": "womens",
+      "text": "여성용"
+     },
+     {
+      "source": "title",
+      "value": "womens",
+      "text": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "경량 스탠드 캐디백"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "6502624011",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 89000,
+    "price_usd": "89.00",
+    "sku": "FW-842752b29d9cc06821c20595",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 2800.0,
+       "max": 2800.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "중량: 2.8kg",
+      "from": "notice",
+      "locator": {
+       "block": "items",
+       "row": 3
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 2,
+      "compared": {
+       "value": 2800,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight",
+       "from": "description_text"
+      }
+     },
+     "package_weight_g": {
+      "value": {
+       "min": 3800,
+       "max": 3800
+      },
+      "source": "composed",
+      "confidence": 3,
+      "how": "product weight + carton",
+      "parts": [
+       {
+        "part": "product",
+        "value": 2800,
+        "from": "product_weight_g"
+       },
+       {
+        "part": "carton",
+        "value": 1000,
+        "from": "baseline"
+       }
+      ],
+      "baseline": {
+       "approved_by": "agent",
+       "approved_at": "2026-11-27"
+      },
+      "compared": {
+       "value": 3300,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_length_mm": {
+      "low": 900,
+      "central": 950,
+      "high": 1250,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 22,
+      "approved_by": "agent",
+      "approved_at": "2026-11-26"
+     },
+     "package_width_mm": {
+      "low": 300,
+      "central": 350,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 22,
+      "approved_by": "agent",
+      "approved_at": "2026-11-26"
+     },
+     "package_height_mm": {
+      "low": 250,
+      "central": 300,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 22,
+      "approved_by": "agent",
+      "approved_at": "2026-11-26"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 89000,
+   "original_krw": 90000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "PGM"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "PGM"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "스탠드, 골프화수납공간, 골프공수납공간, 어깨패드포함, 쿠션어깨끈, 어깨끈탈착, 경량, 후드커버, 방수"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2022년형"
+   },
+   {
+    "label_ko": "성별",
+    "value_ko": "여성용"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 8
+  },
+  "reviews": [
+   {
+    "id": "4651534687",
+    "score": 5,
+    "text_ko": "경량이라 가볍고 잘쓰고 있어요",
+    "created_at": "2025-01-29T20:37:55Z",
+    "writer": "hide****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 43
+   },
+   {
+    "id": "4595853843",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2024-11-09T23:47:11Z",
+    "writer": "hide****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 0,
+    "text_original_ko": "잘받았습니다.\n해외배송이라 좀 늦었지만요",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4543356494",
+    "score": 5,
+    "text_ko": "좋아요",
+    "created_at": "2024-08-24T11:17:02Z",
+    "writer": "pcha***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 0,
+    "text_original_ko": "좋아요^^^^^^^^^^"
+   },
+   {
+    "id": "4523521613",
+    "score": 5,
+    "text_ko": "만족도가 좋습니다.\n커버 단추 안맞는다는 리뷰를 본적이 있는데\n아마도 뚜껑을 손잡이 안쪽으로 넣지 않으셔서 그럴꺼에요. 저도 첨에 잠시 헤메다가\n주변에서 다들 신기해 합니다",
+    "created_at": "2024-07-23T07:41:51Z",
+    "writer": "ta****",
+    "photos": [
+     "collected/50002788-fixtures/images/6502624011/fairwardgolf-review-image-0f4839bf00bbedbe.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/6502624011/fairwardgolf-review-avatar-431f1949493af1c6.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 33,
+    "text_original_ko": "가격대비 만족도가 좋습니다.\n커버 단추 안맞는다는 리뷰를 본적이 있는데,\n아마도 뚜껑을 손잡이 안쪽으로 넣지 않으셔서 그럴꺼에요. 저도 첨에 잠시 헤메다가 ;; \n주변에서 다들 신기해 합니다 ^^*",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4517235314",
+    "score": 5,
+    "text_ko": "마음에들어요.\n가볍고 좋아요!",
+    "created_at": "2024-07-12T12:39:13Z",
+    "writer": "issu****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/6502624011/fairwardgolf-review-avatar-13b63207f15eb98f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 23
+   },
+   {
+    "id": "4514696566",
+    "score": 5,
+    "text_ko": "주위에서 잘샀다고 어디서 샀나 물어보더라구요! 햇빛받으면 반짝거려서 더 예쁘고 제주도에서도 문제없이 잘쓰고 왔습니다!",
+    "created_at": "2024-07-09T02:39:48Z",
+    "writer": "crea********",
+    "photos": [
+     "collected/50002788-fixtures/images/6502624011/fairwardgolf-review-image-c09fb9cfcf27afb0.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 47,
+    "text_original_ko": "주위에서 싸게 잘샀다고 어디서 샀나 물어보더라구요! 햇빛받으면 반짝거려서 더 예쁘고 제주도에서도 문제없이 잘쓰고 왔습니다!",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4494412863",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2024-06-07T00:08:18Z",
+    "writer": "pcha***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 0,
+    "text_original_ko": "감사합니다 ^^^^^^^^",
+    "text_cut": [
+     "filler"
+    ]
+   },
+   {
+    "id": "4488239027",
+    "score": 5,
+    "text_ko": "반짝여서 예쁘고 방수도 된다하니",
+    "created_at": "2024-05-27T14:28:18Z",
+    "writer": "crea********",
+    "photos": [
+     "collected/50002788-fixtures/images/6502624011/fairwardgolf-review-image-7bbf2767136f0379.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 58,
+    "text_original_ko": "반짝여서 예쁘고 방수도 된다하니 가성비 넘 좋네요",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-001-366337df20d76f47.webp",
+    "sha256": "366337df20d76f47df01fd1a251c6ff19fbccfb3b4ff4e4820789f6d0b84823f",
+    "width": 510,
+    "height": 510
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-002-b41408dca8eb6e09.webp",
+    "sha256": "b41408dca8eb6e09839b5dbf44c2995f9fe21ba2860a86044d83aee438fe880f",
+    "width": 510,
+    "height": 510
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-003-8fbcf4e92dee3565.webp",
+    "sha256": "8fbcf4e92dee3565347bf6b39d34afb0f547aa498e538d804c148e3b0b2d6bfb",
+    "width": 510,
+    "height": 510
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-004-7a2c718e068fb93d.webp",
+    "sha256": "7a2c718e068fb93d4a2a5d5fa62d963cc8d517748ee352359ce9d3cea4643bae",
+    "width": 510,
+    "height": 510
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-005-f302416deb6f802d.webp",
+    "sha256": "f302416deb6f802d571c4c70860ae1f24e844196473fa34320a7dd2e8ac1d411",
+    "width": 510,
+    "height": 510
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-006-daafe12329deb874.webp",
+    "sha256": "daafe12329deb874f062de5dbfe685c03a9207d60a1d80af1e0d4eea43cedb02",
+    "width": 510,
+    "height": 510
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-007-a0def46408c3f82c.webp",
+    "sha256": "a0def46408c3f82c1c6262f28f6b66fe33ed7f891997f30b6eb9628ba2295fd1",
+    "width": 510,
+    "height": 510
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-008-c3c89fccd2b727bb.webp",
+    "sha256": "c3c89fccd2b727bb4437a983b5cbb2b19c93ccdd36d9e642ac697d48cf52a5d3",
+    "width": 510,
+    "height": 510
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/6502624011/fairwardgolf-6502624011-009-d92e74c88e63152f.webp",
+    "sha256": "d92e74c88e63152f7283cce1b6b7616fa6b78043960a05223f524e41e7844f7e",
+    "width": 510,
+    "height": 510
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 30000,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 5000,
+   "policy_text": "1개마다 부과 / 제주 추가 3,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 9.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "PGM 스탠드 경량 레이저 13구\n골프가방 여성용 캐디백 골프백\n\nPGM은 중국 Tmall 골프부문\n판매량 1위 브랜드입니다.\n\n2021 중국 티몰 골프 부문\n매출 1위 - PGM\n고퀄리티 가성비 브랜드!\n\n14 분할 디바이더로 골프 클럽을\n풀세트로 수납할 수 있습니다\n뿐만 아니라 두툼한 스펀지 내장으로\n골프채들이 뒤엉켜 서로 스크래치 내는것을\n방지해줍니다\n\n비가 온다고요?\n방수 소재로 제작한 캐디백으로\n갑자기 쏟아지는 비도, 단 한 방울의 물방울도\n내부로 침투되지 못하도록 합니다\n\n단단한 밑받침 + 튼튼한 스틱으로 이루어낸\n안정적인 삼각구조\n▽\n\n실물 샷\n▽\n\n14분할 디바이더\n▽\n\n후드 커버\n▽\n\n다양한 수납 포켓\n▽\n\n- 제품 설명 -\n소재 : TPU\n무게 : 2.8kg\n\n옵션 설명\n\n- 사이즈 설명 -\n\n무게 : 약 2.8kg",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20220418_37/1650245101191bWbBC_JPEG/PGM%EC%9D%B8%EC%A6%9D%EC%84%9C%EC%B5%9C%EC%A2%85(%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_46/1649051723658jhH0n_JPEG/7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_286/16490517248205QvFu_JPEG/11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_104/1649051723577Lh607_JPEG/8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_287/1649051723489Amqwd_JPEG/3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_21/1649051723527d7QxQ_JPEG/4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_293/1649051723543ShGx9_JPEG/5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_176/1649051725834adMKy_JPEG/%E4%B8%BB%E5%9B%BE-(4).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_164/1649051725891mgtJw_JPEG/%E4%B8%BB%E5%9B%BE-(5).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_199/1649051724738eQiGX_JPEG/9.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_196/1649051724878a8Lpn_JPEG/10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_95/1649051724793aH7XI_JPEG/12_03.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_107/1649051724921DmsUx_JPEG/12_07.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_225/1649051725111jbOav_JPEG/13.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_230/1649051725863yoxeY_JPEG/14.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_188/1649051723521BQLng_JPEG/2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220404_224/1649051732598f2UVy_JPEG/6.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "promo",
+    "text": "현지 공장 직구로 온라인 최저가와\n초고속 배송으로 득템해 보세요:D"
+   },
+   {
+    "rule": "store_claim",
+    "text": "저희 비비가월드는 국내 온라인"
+   },
+   {
+    "rule": "store_claim",
+    "text": "최초 PGM 정식 판매권을 받은 업체입니다."
+   },
+   {
+    "rule": "promo",
+    "text": "정품 인증을 받은 PGM 제품을\n온라인 최저가로 만나보세요:)"
+   },
+   {
+    "rule": "promo",
+    "text": "저렴한 가격에 얼른 득템하세요:)"
+   },
+   {
+    "rule": "signature",
+    "text": "- 디테일 -"
+   },
+   {
+    "rule": "monitor",
+    "text": "*측정방법과 모니터 사양에 따라 사이즈와\n컬러는 다소 차이가 있을수 있습니다"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220719_296/1658194314604QXP7o_JPEG/PGM-%EB%B0%B0%EB%84%88.jpg?type=w848"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "title:e7f2124766e14e37",
+   "kind": "title",
+   "ko": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+  },
+  {
+   "id": "brand:58db3c0debb8c723",
+   "kind": "brand",
+   "ko": "PGM"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:58db3c0debb8c723",
+   "kind": "spec_value",
+   "ko": "PGM"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:e2629ebdf4a44522",
+   "kind": "spec_value",
+   "ko": "스탠드, 골프화수납공간, 골프공수납공간, 어깨패드포함, 쿠션어깨끈, 어깨끈탈착, 경량, 후드커버, 방수"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:1bb71fabcfb2e7d7",
+   "kind": "spec_value",
+   "ko": "2022년형"
+  },
+  {
+   "id": "spec_label:b6eec4943f7543e8",
+   "kind": "spec_label",
+   "ko": "성별"
+  },
+  {
+   "id": "spec_value:ff90d7cd3c519c1f",
+   "kind": "spec_value",
+   "ko": "여성용"
+  },
+  {
+   "id": "review:480c80f367f3a66d",
+   "kind": "review",
+   "ko": "경량이라 가볍고 잘쓰고 있어요"
+  },
+  {
+   "id": "review:4e89f12afd275d8a",
+   "kind": "review",
+   "ko": "좋아요"
+  },
+  {
+   "id": "review:9af698dd308c79c4",
+   "kind": "review",
+   "ko": "만족도가 좋습니다.\n커버 단추 안맞는다는 리뷰를 본적이 있는데\n아마도 뚜껑을 손잡이 안쪽으로 넣지 않으셔서 그럴꺼에요. 저도 첨에 잠시 헤메다가\n주변에서 다들 신기해 합니다"
+  },
+  {
+   "id": "review:b7467be165cac9cb",
+   "kind": "review",
+   "ko": "마음에들어요.\n가볍고 좋아요!"
+  },
+  {
+   "id": "review:309944217c7a6411",
+   "kind": "review",
+   "ko": "주위에서 잘샀다고 어디서 샀나 물어보더라구요! 햇빛받으면 반짝거려서 더 예쁘고 제주도에서도 문제없이 잘쓰고 왔습니다!"
+  },
+  {
+   "id": "review:11b367cdded190c6",
+   "kind": "review",
+   "ko": "반짝여서 예쁘고 방수도 된다하니"
+  }
+ ]
+}

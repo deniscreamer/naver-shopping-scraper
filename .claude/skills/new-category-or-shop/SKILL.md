@@ -41,7 +41,8 @@ defaults are yours (2026-11-26), the rest the owner's yes on your numbers.
    (ONBOARDING.md E1: the probe's cards and pages, priced on a cheap and a dear product; a baseline for a set in a
    container stays the owner's). Then one round to the owner with your proposed numbers, each written down with its
    date:
-   - A2: paid variants, paid add-ons, OCR of the images;
+   - A2: paid variants, paid add-ons, OCR of the images; a device category (rangefinders, speakers, heated wear): which
+     power holds it sells anyway (`power_ok`, TRANSFORM.md "Power");
      `reviewed` is never asked: a new category stays False (its products go DRAFT first) until the owner's word
      after the pilot's review and activation;
    - A3: the shop's sections, the split attribute, and what to do with an unresolved value;

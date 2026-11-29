@@ -1,0 +1,1117 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 134071,
+   "height": 518,
+   "host": "seller",
+   "link": "https://cdn.imgdsell.com/file/dsell/j302312/notice/ss/top_74.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "초기 불량시 100% 환불",
+       "y": 26
+      },
+      {
+       "conf": 0.982,
+       "text": "최고의 품질과 최적의 가격으로 보답 하겠습니다",
+       "y": 239
+      },
+      {
+       "conf": 0.979,
+       "text": "premium / 언제나 신속하고 안전한 배송을 위해",
+       "y": 314
+      },
+      {
+       "conf": 0.993,
+       "text": "최선을 다하겠습니다.",
+       "y": 347
+      }
+     ],
+     "y0": 0,
+     "y1": 518
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 39517,
+   "height": 1000,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/I/61OUiKo9KEL._US1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "FLEXTAIL\"",
+       "y": 319
+      },
+      {
+       "conf": 0.829,
+       "text": "LFC",
+       "y": 432
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 82781,
+   "height": 1000,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/I/61CcpAHTeUL._US1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "TINY PUMP 3X",
+       "y": 60
+      },
+      {
+       "conf": 0.98,
+       "text": "Fully Upgraded, Smaller, Lighter, More Powerful",
+       "y": 117
+      },
+      {
+       "conf": 0.942,
+       "text": "FLEXTAIL\"",
+       "y": 359
+      },
+      {
+       "conf": 0.926,
+       "text": "①",
+       "y": 481
+      },
+      {
+       "conf": 0.973,
+       "text": "Ultra-Light / Faster Inflate / Air Pressure",
+       "y": 709
+      },
+      {
+       "conf": 0.941,
+       "text": "2.4 / oz/67g / 2X / 5",
+       "y": 731
+      },
+      {
+       "conf": 0.993,
+       "text": "KPa",
+       "y": 767
+      },
+      {
+       "conf": 0.953,
+       "text": "Air Flow / Lighting Modes / Smaller",
+       "y": 844
+      },
+      {
+       "conf": 0.756,
+       "text": "300 / 5 / 41%",
+       "y": 873
+      },
+      {
+       "conf": 0.995,
+       "text": "L/min",
+       "y": 902
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 105153,
+   "height": 1000,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/I/61iXpZjFwaL._US1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.983,
+       "text": "2X FASTER INFLATION",
+       "y": 60
+      },
+      {
+       "conf": 0.987,
+       "text": "From Rest to Ready in Seconds",
+       "y": 109
+      },
+      {
+       "conf": 0.912,
+       "text": "FLEXTAIL / LCE",
+       "y": 316
+      },
+      {
+       "conf": 0.993,
+       "text": "7s / 10s / 30s / 110s / 240s / 260s",
+       "y": 845
+      },
+      {
+       "conf": 0.962,
+       "text": "Air Pillow / Vacuum Bags / Swimming Rings Sleeping Pads / Kayak / Air Mattress",
+       "y": 940
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 124663,
+   "height": 1000,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/I/61VAbBVfsJL._US1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "HIGH-DENSITY POWER",
+       "y": 68
+      },
+      {
+       "conf": 0.961,
+       "text": "Delivers loO+ Inflations per Charge",
+       "y": 115
+      },
+      {
+       "conf": 0.949,
+       "text": "Flextail / 171 / Flextail / 120",
+       "y": 702
+      },
+      {
+       "conf": 0.624,
+       "text": "Vacuum Bag(M) / ’",
+       "y": 723
+      },
+      {
+       "conf": 0.994,
+       "text": "B-Shaped Pillow",
+       "y": 725
+      },
+      {
+       "conf": 0.798,
+       "text": "Swimming Ring / 40 / Single-sized / ×11",
+       "y": 801
+      },
+      {
+       "conf": 0.999,
+       "text": "Air Mattress",
+       "y": 824
+      },
+      {
+       "conf": 0.901,
+       "text": "5 / Double-sized / ×4",
+       "y": 901
+      },
+      {
+       "conf": 0.931,
+       "text": "Kayak / × / Air Mattress",
+       "y": 909
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 97890,
+   "height": 1000,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/I/619ykx8vSLL._US1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "QUIET BY DESIGN",
+       "y": 55
+      },
+      {
+       "conf": 0.994,
+       "text": "Calm Airflow, Power that",
+       "y": 109
+      },
+      {
+       "conf": 0.996,
+       "text": "doesn't Interrupt the",
+       "y": 145
+      },
+      {
+       "conf": 1.0,
+       "text": "Momen",
+       "y": 183
+      },
+      {
+       "conf": 0.998,
+       "text": "FLEXTAIL",
+       "y": 246
+      },
+      {
+       "conf": 0.958,
+       "text": "TINY PUMP 3X / 65 dB",
+       "y": 800
+      },
+      {
+       "conf": 0.945,
+       "text": "Others / 89 dB",
+       "y": 896
+      },
+      {
+       "conf": 0.998,
+       "text": "60 / 62 / 64 / 66 / 68 / 70 / 72 / 74 / 76 / 78 / 80 / 82 / 84 / 86 / 88 / 90",
+       "y": 962
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 92726,
+   "height": 1000,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/I/61CsJMQaQRL._US1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "UPGRADED",
+       "y": 78
+      },
+      {
+       "conf": 0.986,
+       "text": "5-MODE LIGHTING / SYSTEM",
+       "y": 111
+      },
+      {
+       "conf": 0.956,
+       "text": "From Warm / Relaxing / Glow to / Bright / Confident Illumination",
+       "y": 162
+      },
+      {
+       "conf": 0.875,
+       "text": "Ambient / Low / Medium / High / Hybrid",
+       "y": 711
+      },
+      {
+       "conf": 0.993,
+       "text": "50 / 16 / 7 / 4 / 3",
+       "y": 796
+      },
+      {
+       "conf": 0.998,
+       "text": "hours / hours / hours / hours / hours",
+       "y": 836
+      },
+      {
+       "conf": 0.843,
+       "text": "15 Im / 50 Im / 120 Im / 300Im / 400 Im",
+       "y": 910
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 137801,
+   "height": 1000,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/I/71PmfnhkduL._US1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.956,
+       "text": "MORE / SPACE, LESS TO CARRYDEFLATES",
+       "y": 62
+      },
+      {
+       "conf": 0.984,
+       "text": "AND / COMPRESSES WITH EASE",
+       "y": 110
+      },
+      {
+       "conf": 0.981,
+       "text": "Saving Up to 7o% of Storage Space",
+       "y": 161
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 99722,
+   "height": 1000,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/I/61+YIMDJcML._US1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.971,
+       "text": "MULTIPLE USES ONE PUMP",
+       "y": 52
+      },
+      {
+       "conf": 0.974,
+       "text": "FLEXTAIL",
+       "y": 257
+      },
+      {
+       "conf": 0.986,
+       "text": "Swim Ring / Air Pillow / Sleeping Pad",
+       "y": 344
+      },
+      {
+       "conf": 0.998,
+       "text": "Inflatable Toys / Air Mattress / Dust Cleaning",
+       "y": 617
+      },
+      {
+       "conf": 0.961,
+       "text": "1.03 in",
+       "y": 685
+      },
+      {
+       "conf": 0.667,
+       "text": "1--1",
+       "y": 710
+      },
+      {
+       "conf": 0.933,
+       "text": "0.79 in",
+       "y": 724
+      },
+      {
+       "conf": 0.968,
+       "text": "1.17 in",
+       "y": 751
+      },
+      {
+       "conf": 0.929,
+       "text": "0.65 in",
+       "y": 769
+      },
+      {
+       "conf": 0.978,
+       "text": "1.08 in / 1.31 in",
+       "y": 796
+      },
+      {
+       "conf": 0.931,
+       "text": "0.24 in",
+       "y": 828
+      },
+      {
+       "conf": 0.972,
+       "text": "1.23 in / 0.45in",
+       "y": 824
+      },
+      {
+       "conf": 0.879,
+       "text": "1.84 in",
+       "y": 870
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 74318,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6fb22663-d55e-4fff-a034-872049ae195a.__CR0,0,2928,1200_PT0_SX1464_V1___.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "SMALL BODY, BIG ENERGY",
+       "y": 43
+      },
+      {
+       "conf": 0.904,
+       "text": "At just 2.4 0z,1 / ,lighter than before—yet packs",
+       "y": 96
+      },
+      {
+       "conf": 0.998,
+       "text": "double / the / power.",
+       "y": 123
+      },
+      {
+       "conf": 0.965,
+       "text": "1.73 in",
+       "y": 162
+      },
+      {
+       "conf": 0.98,
+       "text": "2.32 in",
+       "y": 305
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 746282,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/19b7e091-0953-4e16-a754-280bd2067797.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "HIGH-DENSITY POWER",
+       "y": 64
+      },
+      {
+       "conf": 0.999,
+       "text": "20 / mins / hours / Type-C / Overheat",
+       "y": 162
+      },
+      {
+       "conf": 0.991,
+       "text": "Continuous Runtime / Charging Time / Charging Port / Protection",
+       "y": 200
+      },
+      {
+       "conf": 0.98,
+       "text": "FLEXTAIL\"",
+       "y": 232
+      },
+      {
+       "conf": 0.78,
+       "text": "Flextail / 171 / Flextail / ×120",
+       "y": 289
+      },
+      {
+       "conf": 0.949,
+       "text": "B-Shaped Pillow / Vacuum Bag(M)",
+       "y": 304
+      },
+      {
+       "conf": 0.726,
+       "text": "Swim Ring / 40 / Single-sized / 11",
+       "y": 351
+      },
+      {
+       "conf": 0.59,
+       "text": "×",
+       "y": 365
+      },
+      {
+       "conf": 0.997,
+       "text": "Air Mattress",
+       "y": 369
+      },
+      {
+       "conf": 0.966,
+       "text": "Decathlon / ×5 / Double-sized / 4",
+       "y": 416
+      },
+      {
+       "conf": 0.991,
+       "text": "Kayak / Air Mattress",
+       "y": 432
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 734388,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/a4daa32d-1fd4-43a1-88d1-ce555eac68d5.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "2X FASTER INFLATION",
+       "y": 65
+      },
+      {
+       "conf": 0.988,
+       "text": "From camping pads to pool floats, everything",
+       "y": 113
+      },
+      {
+       "conf": 0.972,
+       "text": "fills fuller in less time.",
+       "y": 142
+      },
+      {
+       "conf": 0.978,
+       "text": "Air Flow / Air Pressure",
+       "y": 347
+      },
+      {
+       "conf": 0.999,
+       "text": "300 / 5",
+       "y": 373
+      },
+      {
+       "conf": 0.972,
+       "text": "L/min / KPa",
+       "y": 426
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1201706,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/1136fdde-4b72-4a35-b674-3324fcc3df70.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "UPGRADED",
+       "y": 69
+      },
+      {
+       "conf": 0.996,
+       "text": "5-MODE / LIGHTING / SYSTEM",
+       "y": 98
+      },
+      {
+       "conf": 0.983,
+       "text": "From / relaxing / 270oK ambience to / bright task light,",
+       "y": 150
+      },
+      {
+       "conf": 0.992,
+       "text": "one / lamp / covers / every / need",
+       "y": 179
+      },
+      {
+       "conf": 0.998,
+       "text": "FLEXTAIL",
+       "y": 231
+      },
+      {
+       "conf": 0.952,
+       "text": "Ambient / Low / Medium / High / Hybrid",
+       "y": 252
+      },
+      {
+       "conf": 0.591,
+       "text": "2CE",
+       "y": 279
+      },
+      {
+       "conf": 0.992,
+       "text": "50 / 16 / 7 / 4 / 3",
+       "y": 313
+      },
+      {
+       "conf": 0.999,
+       "text": "hours / hours / hours / hours / hours",
+       "y": 350
+      },
+      {
+       "conf": 0.997,
+       "text": "15 / 50 / 120 / 300 / 400",
+       "y": 409
+      },
+      {
+       "conf": 0.721,
+       "text": "lm / lm / lm / lm / lm",
+       "y": 437
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 215469,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ae9b416c-285e-413b-ae7e-9843413f3d46.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "BETTER / CONTROL. / , SMOOTHER GRIP",
+       "y": 48
+      },
+      {
+       "conf": 0.989,
+       "text": "The new unibody / sillicone-damped button gives you a clean, precise",
+       "y": 98
+      },
+      {
+       "conf": 0.992,
+       "text": "click while staying / fully protected from dust and moisture",
+       "y": 125
+      },
+      {
+       "conf": 1.0,
+       "text": "Double-tap:",
+       "y": 202
+      },
+      {
+       "conf": 1.0,
+       "text": "Light",
+       "y": 233
+      },
+      {
+       "conf": 0.999,
+       "text": "Long-press:",
+       "y": 343
+      },
+      {
+       "conf": 0.952,
+       "text": "Double-tap: / Off & Light Memory",
+       "y": 371
+      },
+      {
+       "conf": 0.995,
+       "text": "Pump",
+       "y": 417
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 429607,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d8869610-e294-49e7-bbde-19cca0452564.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "FLEXTAIL",
+       "y": 83
+      },
+      {
+       "conf": 0.998,
+       "text": "POWERFUL",
+       "y": 191
+      },
+      {
+       "conf": 0.997,
+       "text": "YET WHISPER",
+       "y": 230
+      },
+      {
+       "conf": 0.644,
+       "text": "VV / Redesigned / airflow makes",
+       "y": 282
+      },
+      {
+       "conf": 0.991,
+       "text": "every / breeze smoother",
+       "y": 311
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1482686,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/cae47e99-05ad-411a-b43d-9d959c563530.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.936,
+       "text": "0.65 in",
+       "y": 77
+      },
+      {
+       "conf": 0.932,
+       "text": "1.23 in",
+       "y": 238
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1619177,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/da3d8b98-5dba-49be-a8eb-8a231731790a.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.941,
+       "text": "0,24 in",
+       "y": 182
+      },
+      {
+       "conf": 0.988,
+       "text": "1.84 in",
+       "y": 337
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1779228,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/a6839ff7-2f5d-4a02-acfa-5658cad59813.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "0.79 in",
+       "y": 79
+      },
+      {
+       "conf": 0.996,
+       "text": "1.08 in",
+       "y": 238
+      },
+      {
+       "conf": 0.949,
+       "text": "TM",
+       "y": 308
+      },
+      {
+       "conf": 0.913,
+       "text": "XTAIL\"",
+       "y": 322
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1051238,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/524a803c-d8dc-4999-9c89-4105693cb06c.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "i",
+       "y": 46
+      },
+      {
+       "conf": 0.9,
+       "text": "HELLO",
+       "y": 86
+      },
+      {
+       "conf": 0.684,
+       "text": "T11",
+       "y": 166
+      },
+      {
+       "conf": 0.836,
+       "text": "FLEXTAL",
+       "y": 352
+      },
+      {
+       "conf": 0.858,
+       "text": "1.17 in",
+       "y": 359
+      },
+      {
+       "conf": 0.968,
+       "text": "0.45 in",
+       "y": 428
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1909173,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/41d2e40a-d12a-4ba1-8dbb-83f9b7eb50f0.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.939,
+       "text": "1.03 in",
+       "y": 79
+      },
+      {
+       "conf": 0.886,
+       "text": "1.31 in / FLEXTAIL'",
+       "y": 239
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1479275,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/cf29ce41-f2d0-4b01-ba98-1bce22f5723f.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "SWAP IT. PRINT IT",
+       "y": 174
+      },
+      {
+       "conf": 0.989,
+       "text": "MAKE IT YOURS",
+       "y": 215
+      },
+      {
+       "conf": 0.98,
+       "text": "The removable lampshade l / lets you",
+       "y": 265
+      },
+      {
+       "conf": 0.996,
+       "text": "personalize your light with / custom",
+       "y": 297
+      },
+      {
+       "conf": 0.993,
+       "text": "3D-printed or hand-crafted / design",
+       "y": 323
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1676375,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d3ea433f-e976-432f-ac5e-d74693d7b325.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.88,
+       "text": "N1 / N2 / N3 / N4 / N5",
+       "y": 106
+      },
+      {
+       "conf": 0.96,
+       "text": "0.24 in",
+       "y": 141
+      },
+      {
+       "conf": 0.975,
+       "text": "1.03 in",
+       "y": 167
+      },
+      {
+       "conf": 0.943,
+       "text": "0.65 in / 0.79 in",
+       "y": 188
+      },
+      {
+       "conf": 0.96,
+       "text": "1.84 in / 1.17 in",
+       "y": 228
+      },
+      {
+       "conf": 0.92,
+       "text": "1.23 in / 1.08 in / 1.31 in / 0.45 in",
+       "y": 239
+      },
+      {
+       "conf": 0.985,
+       "text": "Swim Ring / Sleeping Pads / Kayak / Air Mattresses / Vacuum Bags",
+       "y": 426
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 391264,
+   "height": 525,
+   "host": "seller",
+   "link": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0fd7ac54-cb58-4e84-bc12-b070796167e9.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "FLEXTAIL",
+       "y": 50
+      },
+      {
+       "conf": 0.995,
+       "text": "FLEXTAIL",
+       "y": 136
+      },
+      {
+       "conf": 0.991,
+       "text": "FLEXTAIL",
+       "y": 186
+      },
+      {
+       "conf": 0.993,
+       "text": "BASIC SPECS / INFLATION SPECS / LIGHT MODES",
+       "y": 370
+      },
+      {
+       "conf": 0.967,
+       "text": "Size:1.73 × 1.73 × 2.32 in / Inflation Pressure: 5 kPa / Light Mode / Ambient Low Medium High Hybrid",
+       "y": 402
+      },
+      {
+       "conf": 0.92,
+       "text": "Weight: 2.4oz / Air Flow: 300 L/min",
+       "y": 426
+      },
+      {
+       "conf": 0.981,
+       "text": "Brightness (Im) / 15 / 50 / 120 / 300 / 400",
+       "y": 439
+      },
+      {
+       "conf": 0.948,
+       "text": "High-Density Power:1050 mAh / Running Time: Max 2Omin",
+       "y": 449
+      },
+      {
+       "conf": 0.968,
+       "text": "Charging Time: 2 Hours / Runtime (h) / 50 / 16 / 7 / 4 / 3",
+       "y": 472
+      }
+     ],
+     "y0": 0,
+     "y1": 525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "fairwardgolf:naver:1100152201:13548176584",
+ "links_sha256": "f842108839136f98956a37558caa96978a75b4455d1296f59bcce91d7527b102",
+ "product_id": "13548176584",
+ "seconds": 32.6,
+ "skipped": [
+  {
+   "link": "https://cdn.imgdsell.com/visit/set/dsell/j302312/R0s0Vzg5TzwDbgQYdXY%253d/SS",
+   "rule": "tiny"
+  },
+  {
+   "link": "https://cdn.imgdsell.com/file/dsell/j302312/notice/ss/bottom_74.jpg",
+   "rule": "tiny"
+  }
+ ]
+}

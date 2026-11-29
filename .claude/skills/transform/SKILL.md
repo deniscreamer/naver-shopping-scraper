@@ -22,6 +22,7 @@ open with "How to use".
 | The description's boilerplate cut, store banners | `scripts/TRANSFORM.md` "Description" |
 | A brand / vendor wrong or empty | `scripts/TRANSFORM.md` "A brand for every product" |
 | `paid_variants`, `paid_addons`, `description_images`, `sets_only`, `ShopRulesMissing` | `scripts/TRANSFORM.md` "Per-shop rules" |
+| Batteries, a laser, a radio, 220 V: `product.power`, `batteries_removed`, the power holds, `power_ok` | `scripts/TRANSFORM.md` "Power: batteries, lasers, radio, mains" |
 | A package field or its `confidence` looks wrong: what `source`, flags and notes mean | `scripts/PACKAGE.md` "How to use" |
 | A category default, `kinds`, baselines, `CategoryDefaultsMissing` | `scripts/PACKAGE.md` "The five fields", "Category defaults" |
 | Which source wins (stated, composed, default) | `scripts/PACKAGE.md` "The order of sources", "Confidence" |

@@ -165,6 +165,37 @@ def test_a_split_value_orders_the_sellers_whole_value():
     assert (second["optionsKo"], second["sizeKo"]) == (["빨강", "여성 M(66)"], "여성 M(66)")
 
 
+@pytest.mark.parametrize("batteries", ["removable", "rechargeable_unknown"])
+def test_batteries_taken_out_add_the_note_and_the_power_field(batteries):
+    """The owner 2026-11-28 (power.py): the warehouse takes the batteries out; the description says so in code's
+    words, after describe's text and before a size chart; fairwardgolf.power tells the warehouse what to take out."""
+    prepared, translated, placement = _product()
+    evidence = [{"where": "spec", "text": "전원:AAA 건전지 2개"}]
+    prepared["product"]["power"] = {"batteries": batteries, "evidence": evidence}
+    out = _build(prepared, translated, placement, description_html="<p>A swing trainer.</p>")
+    assert out["descriptionHtml"] == "<p>A swing trainer.</p>" + sp.BATTERY_NOTE
+    assert sp.BATTERY_NOTE.startswith("<p><strong>Batteries not included.</strong> The batteries are taken out")
+    assert json.loads(_mf(out["metafields"], "fairwardgolf", "power")["value"]) == {
+        "schemaVersion": "fairwardgolf-power/1", "batteries": batteries, "evidence": evidence}
+    assert ("fairwardgolf", "power") not in sp.stale(out)
+    assert _build(prepared, translated, placement)["descriptionHtml"] == sp.BATTERY_NOTE     # no describe row
+
+
+def test_a_held_power_sold_by_the_category_has_its_field_and_no_note():
+    prepared, translated, placement = _product()
+    prepared["product"]["power"] = {"laser": True, "evidence": [{"where": "title", "text": "레이저 거리측정기"}]}
+    out = _build(prepared, translated, placement, description_html="<p>x</p>")
+    assert out["descriptionHtml"] == "<p>x</p>"
+    assert json.loads(_mf(out["metafields"], "fairwardgolf", "power")["value"])["laser"] is True
+
+
+def test_a_product_without_power_keeps_its_body_and_metafields():
+    prepared, translated, placement = _product()
+    out = _build(prepared, translated, placement, description_html="<p>x</p>")
+    assert out["descriptionHtml"] == "<p>x</p>" and _mf(out["metafields"], "fairwardgolf", "power") is None
+    assert ("fairwardgolf", "power") in sp.stale(out)                  # deleted on an update if it was there
+
+
 def test_no_options_get_the_universal_fallback():
     out = _build(*_product(options=False, available=(True,)))
     assert out["productOptions"] == [{"name": "Option", "values": [{"name": "Standard"}]}]
@@ -364,7 +395,8 @@ def test_publish_creates_then_skips_then_updates_keeping_photos(tmp_path):
     assert [f.get("id") for f in payload["files"]] == ["gid://shopify/MediaImage/1", "gid://shopify/MediaImage/2"]
     assert products.staged == ["a.webp", "b.webp"]                       # no second upload
     assert files.created.count("av.webp") == 1                           # review files once (files.jsonl)
-    assert products.deleted == ("gid://shopify/Product/1", [("custom", "required_selections"), ("fairwardgolf", "sizes")])  # what is gone
+    assert products.deleted == ("gid://shopify/Product/1", [("custom", "required_selections"), ("fairwardgolf", "sizes"),
+                                                                ("fairwardgolf", "power")])  # what is gone
 
 
 def test_publish_updates_a_product_already_in_the_shop(tmp_path):

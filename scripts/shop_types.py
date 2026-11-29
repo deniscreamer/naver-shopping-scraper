@@ -139,6 +139,23 @@ class PreparedImageText(TypedDict, total=False):
     dropped: dict[str, int]            # rule -> blocks dropped
 
 
+class PreparedPowerEvidence(TypedDict):
+    """PreparedPower.evidence[]: where the word was read and the text around it (80 characters at most)."""
+    where: str                         # title | option | spec | notice | description_row
+    text: str
+
+
+class PreparedPower(TypedDict, total=False):
+    """product.power: power.screen's answer (2026-11-28), a key only when found; the product has no `power` when no
+    text says anything of power."""
+    batteries: str                     # removable | rechargeable_unknown | built_in
+    laser: bool
+    radio: bool
+    mains: str                         # "220V"
+    battery_only: bool                 # the product is the battery itself
+    evidence: list[PreparedPowerEvidence]
+
+
 class PreparedProduct(TypedDict, total=False):
     """Prepared.product: every key for a product built (ready or held), {} for collect_incomplete.
     reviews: review_clean.clean_reviews' rows; attributes: attributes.extract; delivery: the delivery answer's
@@ -168,6 +185,8 @@ class PreparedProduct(TypedDict, total=False):
     sizes: dict[str, Any]                        # CategoryRules.sizes only: apparel_sizes.resolve's answer (the US
                                                  # values, the Korean value of each, the seller's chart), 2026-11-19;
                                                  # CategoryRules.shoe_sizes: shoe_sizes.resolve's (kind "shoes", mm)
+    power: PreparedPower                         # every category, when a text speaks of power (power.screen,
+                                                 # 2026-11-28): the payload's battery note and fairwardgolf.power
 
 
 class PreparedSource(TypedDict):

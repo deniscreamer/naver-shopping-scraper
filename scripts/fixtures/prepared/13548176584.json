@@ -1,0 +1,161 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:1100152201:13548176584",
+ "shop": "fairwardgolf",
+ "status": "held",
+ "held": [
+  {
+   "code": "not_wedge_set",
+   "detail": "no wedge named"
+  }
+ ],
+ "notes": [
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "rechargeable_unknown (description_row: Power Source | Battery Powered)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/brigeseller/products/13548176584",
+  "channel_no": "1100152201",
+  "product_id": "13548176584",
+  "category_id": "50002783"
+ },
+ "product": {
+  "title_ko": "플렉스테일기어 소형 펌프 3배 휴대용 공기 펌프 고급 저소음 설계 5모드 조명이 있는",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [],
+  "pricing": {
+   "base_krw": 91900,
+   "original_krw": 167100,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "원산지",
+    "value_ko": "기타/해외"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": null,
+  "reviews": [],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13548176584/fairwardgolf-13548176584-001-9d9963f03a4fe884.webp",
+    "sha256": "9d9963f03a4fe884a5893a03eb6499900d316644f4cee71fe15e3c1d09bb0f16",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13548176584/fairwardgolf-13548176584-002-03912475f6b1cf6e.webp",
+    "sha256": "03912475f6b1cf6e99abafac852b3792acb05a37609cc9ed38615f8470109f89",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13548176584/fairwardgolf-13548176584-003-bdcd08abf026faec.webp",
+    "sha256": "bdcd08abf026faec568f58575787d76a6eb98e0f97e1ca4f279e1cfb4de397ac",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": 7000,
+   "policy_text": "제주 추가 4,000원, 제주 외 도서지역 추가 7,000원",
+   "lead_time": {
+    "seller_average_days": 4.5,
+    "product_average_days": null,
+    "today_cutoff": "13:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": "11.17.(화)"
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "플렉스테일기어 소형 펌프 3배 휴대용 공기 펌프 고급 저소음 설계 5모드 조명이 있는\n\n상품 이미지\n\n세부 사항\n\n항목 | 설명\nPower Source | Battery Powered\nAir Flow Capacity | 300 liters per minute\nMaximum Pressure | 5 kilopascal\nBattery Type | Lithium-ion\nConnector Type | USB\nColor | White\nMaterial Type | Plastic\nBrand Name | FLEXTAILGEAR\nManufacturer | FLEXTAILGEAR\nUnit Count | 1 Count\nIncluded Components | Air PUMP\nWarranty Description | 1 Year",
+  "description_images": [
+   "https://cdn.imgdsell.com/visit/set/dsell/j302312/R0s0Vzg5TzwDbgQYdXY%253d/SS",
+   "https://cdn.imgdsell.com/file/dsell/j302312/notice/ss/top_74.jpg",
+   "https://m.media-amazon.com/images/I/61OUiKo9KEL._US1000_.jpg",
+   "https://m.media-amazon.com/images/I/61CcpAHTeUL._US1000_.jpg",
+   "https://m.media-amazon.com/images/I/61iXpZjFwaL._US1000_.jpg",
+   "https://m.media-amazon.com/images/I/61VAbBVfsJL._US1000_.jpg",
+   "https://m.media-amazon.com/images/I/619ykx8vSLL._US1000_.jpg",
+   "https://m.media-amazon.com/images/I/61CsJMQaQRL._US1000_.jpg",
+   "https://m.media-amazon.com/images/I/71PmfnhkduL._US1000_.jpg",
+   "https://m.media-amazon.com/images/I/61+YIMDJcML._US1000_.jpg",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6fb22663-d55e-4fff-a034-872049ae195a.__CR0,0,2928,1200_PT0_SX1464_V1___.png",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/19b7e091-0953-4e16-a754-280bd2067797.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/a4daa32d-1fd4-43a1-88d1-ce555eac68d5.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/1136fdde-4b72-4a35-b674-3324fcc3df70.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ae9b416c-285e-413b-ae7e-9843413f3d46.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d8869610-e294-49e7-bbde-19cca0452564.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/cae47e99-05ad-411a-b43d-9d959c563530.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/da3d8b98-5dba-49be-a8eb-8a231731790a.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/a6839ff7-2f5d-4a02-acfa-5658cad59813.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/524a803c-d8dc-4999-9c89-4105693cb06c.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/41d2e40a-d12a-4ba1-8dbb-83f9b7eb50f0.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/cf29ce41-f2d0-4b01-ba98-1bce22f5723f.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/d3ea433f-e976-432f-ac5e-d74693d7b325.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+   "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0fd7ac54-cb58-4e84-bc12-b070796167e9.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+   "https://cdn.imgdsell.com/file/dsell/j302312/notice/ss/bottom_74.jpg"
+  ],
+  "description_dropped": [
+   {
+    "rule": "label",
+    "text": "상세 이미지"
+   }
+  ],
+  "power": {
+   "batteries": "rechargeable_unknown",
+   "evidence": [
+    {
+     "where": "description_row",
+     "text": "Power Source | Battery Powered"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:cee9610b112b7529",
+   "kind": "title",
+   "ko": "플렉스테일기어 소형 펌프 3배 휴대용 공기 펌프 고급 저소음 설계 5모드 조명이 있는"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:40bc309fd6cb0a8a",
+   "kind": "spec_value",
+   "ko": "기타/해외"
+  }
+ ]
+}

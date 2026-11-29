@@ -30,7 +30,10 @@ naver-harvester published, and its 60 published products):
   * held (not published, kept with codes): collect_incomplete, price_unknown, no_variants,
     options_unaligned, options_lost, axes_over_3, specs_folded, no_images, images_over_50, single_only, not_wedge_set, heads_only,
     variants_by_owner (2026-11-25); in every category (the owner 2026-11-28) random_design, knock_off,
-    made_to_order (a variant left out instead: notes random_variants_left_out, made_to_order_left_out);
+    made_to_order (a variant left out instead: notes random_variants_left_out, made_to_order_left_out); in every
+    category (the owner 2026-11-28, power.py) battery_built_in, laser_device, radio_device, mains_220v, battery_only,
+    each sold anyway in a category whose CategoryRules.power_ok names it (batteries that come out: note
+    batteries_removed, the payload's BATTERY_NOTE);
     run_transform adds agency_no_brand and knock_off (a brand + 스타일 / 느낌 / st) (all of them: scripts/TRANSFORM.md "Held codes"). More combinations than the shop's
     cap: the first ones are offered, every option value kept (note variants_capped).
   * notes (never block): shipping_paid, overseas_shipping (a shop with the price rule puts a PAID / UNIT_QUANTITY_PAID
@@ -72,6 +75,7 @@ import apparel_sizes
 import attributes
 import brand_fallback
 import listing_filter
+import power
 import shoe_sizes
 from description_clean import body_notes, clean, clean_images, decode_line, picked_switches
 from description_images import current, image_rows
@@ -2874,6 +2878,17 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                                                          + ("; a count written" if cut["count"] else "")})
     if not (line.get("photos") or {}).get("is_complete", True):
         notes.append({"code": "photos_incomplete", "detail": f"{len(imgs)} of {line['photos'].get('total')}"})
+    # every category (the owner 2026-11-28): batteries that come out are taken out at the warehouse and the product
+    # sold with a note; a built-in battery, a laser, a radio, mains-only 220 V and the battery itself held, unless
+    # the category's power_ok sells it (power.py; the title, options, spec and notice rows, the description's rows)
+    pw = power.screen(details["name"], [v for o in ov["options"] for v in o["values_ko"]], specs.get("specs") or [],
+                      (details.get("notice") or {}).get("items") or [], cleaned["text"])
+    why = "; ".join(f"{e['where']}: {e['text']}" for e in (pw or {}).get("evidence") or [])[:200]
+    for code, what in power.holds(pw):
+        if code not in cat.power_ok:
+            held.append({"code": code, "detail": f"{what} ({why})"[:200]})
+    if power.batteries_removed(pw):
+        notes.append({"code": "batteries_removed", "detail": f"{(pw or {}).get('batteries')} ({why})"[:200]})
     sizes = None
     owner = dict(owner_sizes or {})
     said: list[str] = []
@@ -3014,5 +3029,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         product["composition_ko"] = composition_rows(specs, details)
     if sizes is not None:
         product["sizes"] = sizes
+    if pw is not None:                              # power.screen's answer: the payload's note and metafield
+        product["power"] = pw                       # (shopify_payload), only when a text said something of power
     return {"format": FORMAT, "key": key, "shop": rules.shop.value, "status": "held" if held else "ready",
             "held": held, "notes": notes, "source": source, "product": product, "texts": _texts(product)}

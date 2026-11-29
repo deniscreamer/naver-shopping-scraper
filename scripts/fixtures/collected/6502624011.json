@@ -1,0 +1,1278 @@
+{
+ "key": "fairwardgolf:naver:100249211:6502624011",
+ "listing": {
+  "product_id": "6502624011",
+  "nv_mid": "84047124344",
+  "link": "https://smartstore.naver.com/viviga_world/products/6502624011",
+  "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백",
+  "store": {
+   "name": "비비가월드",
+   "slug": "viviga_world",
+   "link": "https://smartstore.naver.com/viviga_world",
+   "channel_no": "100249211",
+   "grade": "SPROUT",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 90000,
+   "discounted_price": 89000,
+   "discount_ratio": 1,
+   "currency": "KRW"
+  },
+  "category_id": "50002791",
+  "reviews": {
+   "count": 8,
+   "average_score": 5
+  },
+  "stock_quantity": 989,
+  "image": "https://shopping-phinf.pstatic.net/main_8404712/84047124344.jpg",
+  "is_ad": false,
+  "query": "경량 스탠드 캐디백",
+  "batch": 3,
+  "seen_at": "2026-11-27T08:05:45+00:00",
+  "key": "fairwardgolf:naver:100249211:6502624011"
+ },
+ "details": {
+  "id": "6502624011",
+  "origin_product_id": "6471609275",
+  "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백",
+  "link": "https://smartstore.naver.com/viviga_world/products/6502624011",
+  "catalog_id": "84047124344",
+  "catalog_link": "https://search.shopping.naver.com/catalog/84047124344",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 90000,
+   "discounted_price": 89000,
+   "discount_ratio": 1,
+   "seller_discount": 1000,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 890,
+    "text_review": 300,
+    "photo_video_review": 500,
+    "after_use_text_review": 300,
+    "after_use_photo_video_review": 500,
+    "store_member_review": 500
+   }
+  },
+  "stock_quantity": 989,
+  "has_options": false,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20220404_28/1649051757661rUdX3_JPEG/50187536989483106_1741310393.jpg",
+   "https://shop-phinf.pstatic.net/20220404_136/1649051595376Nf6e8_JPEG/50187375098416673_450970988.jpg",
+   "https://shop-phinf.pstatic.net/20220404_245/1649051595544rKdWh_JPEG/50187375262464749_2080186006.jpg",
+   "https://shop-phinf.pstatic.net/20220404_14/1649051595685vbNmk_JPEG/50187375408560346_1120422039.jpg",
+   "https://shop-phinf.pstatic.net/20220404_152/1649051595838dEijM_JPEG/50187375560892452_79340633.jpg",
+   "https://shop-phinf.pstatic.net/20220404_253/1649051595979TXMqQ_JPEG/50187375701478846_383970350.jpg",
+   "https://shop-phinf.pstatic.net/20220404_2/1649051596224WjrXg_JPEG/50187375944301275_1330456870.jpg",
+   "https://shop-phinf.pstatic.net/20220404_183/16490515963930nW1k_JPEG/50187376112008804_1516398239.jpg",
+   "https://shop-phinf.pstatic.net/20220404_163/16490515965471ODG9_JPEG/50187376270069181_1111369521.jpg"
+  ],
+  "category": {
+   "id": "50002791",
+   "name": "캐디백",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프백",
+    "캐디백"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001103",
+    "50002791"
+   ]
+  },
+  "brand": "PGM",
+  "brand_id": null,
+  "manufacturer": "PGM",
+  "model_name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백",
+  "tags": [
+   "여자골프백",
+   "골프캐디백",
+   "스탠드백",
+   "초경량골프백",
+   "경량골프백",
+   "스탠드골프백",
+   "여성골프가방"
+  ],
+  "page_title": "PGM 투어 스탠드 경량 골프가방 14분할 캐디백 골프백",
+  "reviews": {
+   "count": 8,
+   "average_score": 5.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 8
+   },
+   "text_count": 5,
+   "photo_count": 3,
+   "video_count": 0,
+   "after_use_count": 3,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4523521613",
+     "score": 5,
+     "text": "가격대비 만족도가 좋습니다.\n커버 단추 안맞는다는 리뷰를 본적이 있는데,\n아마도 뚜껑을 손잡이 안쪽으로 넣지 않으셔서 그럴꺼에요. 저도 첨에 잠시 헤메다가 ;; \n주변에서 다들 신기해 합니다 ^^*",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240723_51/1721720504295HkvFK_JPEG/IMG_7467.jpeg"
+    },
+    {
+     "id": "4514696566",
+     "score": 5,
+     "text": "주위에서 싸게 잘샀다고 어디서 샀나 물어보더라구요! 햇빛받으면 반짝거려서 더 예쁘고 제주도에서도 문제없이 잘쓰고 왔습니다!",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240709_223/1720492644891VOr8k_JPEG/20240709_113639.jpg"
+    },
+    {
+     "id": "4488239027",
+     "score": 5,
+     "text": "반짝여서 예쁘고 방수도 된다하니 가성비 넘 좋네요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240527_187/1716820090694ryIet_JPEG/20240527_232753.jpg"
+    },
+    {
+     "id": "4651534687",
+     "score": 5,
+     "text": "경량이라 가볍고 잘쓰고 있어요",
+     "image": null
+    },
+    {
+     "id": "4595853843",
+     "score": 5,
+     "text": "잘받았습니다.\n해외배송이라 좀 늦었지만요",
+     "image": null
+    },
+    {
+     "id": "4543356494",
+     "score": 5,
+     "text": "좋아요^^^^^^^^^^",
+     "image": null
+    },
+    {
+     "id": "4517235314",
+     "score": 5,
+     "text": "마음에들어요.\n가볍고 좋아요!",
+     "image": null
+    },
+    {
+     "id": "4494412863",
+     "score": 5,
+     "text": "감사합니다 ^^^^^^^^",
+     "image": null
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 30000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "한진택배",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 5000,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-0bb60077-e639-4fd6-ba24-ec5917946a02\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a href=\"#\" class=\"se-module-image-link-use se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot; : &quot;SE-0bb60077-e639-4fd6-ba24-ec5917946a02&quot;, &quot;src&quot; : &quot;https://shop-phinf.pstatic.net/20220719_296/1658194314604QXP7o_JPEG/PGM-%EB%B0%B0%EB%84%88.jpg?type=w860&quot;, &quot;originalWidth&quot; : &quot;860&quot;, &quot;originalHeight&quot; : &quot;688&quot;, &quot;linkUse&quot; : &quot;true&quot;, &quot;link&quot; : &quot;https://smartstore.naver.com/viviga_world/search?q=PGM&amp;st=REVIEW&amp;free=false&amp;dt=LIST&amp;page=1&amp;size=40&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220719_296/1658194314604QXP7o_JPEG/PGM-%EB%B0%B0%EB%84%88.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-80aa4a9a-954f-4dfa-842f-79c96ae2139b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-71db25e0-5b87-4919-af9c-18550cb28016\"><span style=\"color:#555555;\" class=\"se-fs-fs28 se-ff-   \" id=\"SE-f193d671-fe93-4a45-813a-33167f257e2b\"><b>PGM 스탠드 경량 레이저 13구</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-bb6315af-8c00-4f6d-a897-162e1a203442\"><span style=\"color:#555555;\" class=\"se-fs-fs28 se-ff-   \" id=\"SE-30aaa459-df35-408c-8645-79a67b5a2372\"><b>골프가방 여성용 캐디백 골프백</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-f70ded0f-02f5-43cd-80e7-8b47a75630b5\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-214468f8-971f-45f4-bd98-804fe4916179\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-699a1c8c-e72b-4118-af0a-ee2dfd7994ef\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-09bf3a5b-b341-42fa-87b0-b142070bf96a\"><b>현지 공장 직구로 온라인 최저가와 </b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e5cae862-70b7-4a24-9710-efae1ffbc86d\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-ba1d52e4-8a6a-465e-ab44-f074adddcbc2\"><b>초고속 배송으로 득템해 보세요:D</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-quotation se-l-quotation_bubble\" id=\"SE-cfb66624-9505-47f5-a0d6-80b0ae92bd12\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-quotation se-l-quotation_bubble\">\n                            <blockquote class=\"se-quotation-container\">\n                                <div class=\"se-module se-module-text se-quote\"><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-43921d83-0698-46f3-96a8-26b035ddccbb\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-94ad5f75-efdd-4f2b-81a0-3df564ce9277\"><b>PGM은 중국 Tmall 골프부문</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ca201b78-01e4-499b-b842-263d84f26886\"><span style=\"color:#004e82;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-b929e525-004e-4f22-beea-fdfc337cbc5d\"><b>판매량</b></span><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-81519c1f-9d3a-4166-bacd-9e4301e2bf45\"><b> </b></span><span style=\"color:#ff0010;\" class=\"se-fs- se-ff-   se-decoration-unset\" id=\"SE-cffc326a-ecaa-4ada-a92d-93db4018784d\">1위</span><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-1f632eec-1230-4d25-a6db-3afc04d08bd9\"> </span><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-b76a5c14-6197-4466-b069-a93767c9d1f3\"><b>브랜드입니다.</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ad386e1a-1f2a-4001-a58b-e054796cb244\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-62c3f310-686f-439f-9cc8-5fe2a059b932\"><b>저희 비비가월드는 국내 온라인</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5db74309-316d-4cd5-b545-3992d76ce0ae\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-603cfbae-b613-435a-949a-540f957c2efd\"><b>최초 PGM 정식 판매권을 받은 업체입니다.</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ce4f5d26-cd1d-4738-a523-012b67dd63a0\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-cd92c884-f496-4d7e-8f2c-c77fbe4c6279\"><b>정품 인증을 받은 PGM 제품을</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-95170bd3-9348-4b19-965c-b4d1c5651c20\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-20a5f872-b1d5-497f-aeca-196222013b81\"><b>온라인 최저가로 만나보세요:)</b></span></p><!-- } SE-TEXT --></div>\n                            </blockquote>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-7c0e8893-ea92-4687-b6ca-99827e8d388e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-7c0e8893-ea92-4687-b6ca-99827e8d388e&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220418_37/1650245101191bWbBC_JPEG/PGM%EC%9D%B8%EC%A6%9D%EC%84%9C%EC%B5%9C%EC%A2%85(%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0).jpg?type\\u003dw860&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;607&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220418_37/1650245101191bWbBC_JPEG/PGM%EC%9D%B8%EC%A6%9D%EC%84%9C%EC%B5%9C%EC%A2%85(%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0).jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-1c54b7d4-c33f-4ada-a69b-f277278c08b5\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b235a8f8-1aff-410f-9d08-d4b15c049854\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-9b46d64a-01bb-4c27-8181-65a28dc39dc4\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-306068c6-e1dd-4e35-9751-fef9466690dd\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-306068c6-e1dd-4e35-9751-fef9466690dd&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_46/1649051723658jhH0n_JPEG/7.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;878&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_46/1649051723658jhH0n_JPEG/7.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-quotation se-l-quotation_corner\" id=\"SE-ab040a61-1f07-43b8-9f9e-5374e85d5bc1\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-quotation se-l-quotation_corner\">\n                            <blockquote class=\"se-quotation-container\">\n                                <div class=\"se-module se-module-text se-quote\"><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-30f996d8-6ca0-494a-a6ca-5dc6799662a3\"><span style=\"color:#00554c;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-835b87a4-3ba7-4cf8-8ec4-25d2e52b054f\"><b>2021 중국 티몰 골프 부문</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-522ce36c-2520-4d48-9e52-ca345d028956\"><span style=\"color:#00554c;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-7c5499e4-0d61-44e3-b955-40c1ea06d814\"><b>매출 1위 - PGM</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-4dd873fc-d829-4ad6-aefe-d8e10bed6302\"><span style=\"color:#00554c;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-c972449f-4af8-41a9-8e9d-cd9c0da7a1d1\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ee243728-4b87-49a4-af66-4ef34d84bbb7\"><span style=\"color:#00554c;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-abf385bc-1095-4ace-99b2-0b719c9fd0f0\">고퀄리티 가성비 브랜드!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-12f32a10-bd9b-43a1-a0eb-af52670dc99e\"><span style=\"color:#00554c;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-2b7ac6b2-70c0-400c-a41f-d5d31d641f65\">저렴한 가격에 얼른 득템하세요:)</span></p><!-- } SE-TEXT --></div>\n                            </blockquote>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-b3e7af59-ddc3-4ebe-8324-e87084c1c13a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-b3e7af59-ddc3-4ebe-8324-e87084c1c13a&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_286/16490517248205QvFu_JPEG/11.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;602&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_286/16490517248205QvFu_JPEG/11.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-2ff63066-2382-413e-819f-e2e372663650\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-9a1c2db5-3704-467a-8840-719b81a9d30c\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-0efb9b2d-6236-460a-900c-c3f669ee078b\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-4c73aa9f-c5e5-4e44-9ebd-0495862e1810\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-4c73aa9f-c5e5-4e44-9ebd-0495862e1810&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_104/1649051723577Lh607_JPEG/8.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1032&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_104/1649051723577Lh607_JPEG/8.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-bfd01252-cd54-406c-a3f0-b539946d6e01\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-da7bad98-0512-4222-bacf-7a56065129b5\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-481428af-6b05-4ea7-8aeb-2a80f75462c4\"><span style=\"color:#00756a;\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-d6ad051f-c9c0-47ca-aa69-b90ae83304c7\"><b>14 분할 디바이더</b></span><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-d03a7cf1-88c2-4669-a9bc-bf37ee899cc2\"><b>로 골프 클럽을</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d3955494-685d-4804-8b0a-bc3ba3f05f7e\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-56012120-523a-45a7-99a8-501d72ea99cd\"><b>풀세트로 수납할 수 있습니다</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-54abb9f8-5b78-42ba-81f0-2cc3d85d97df\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-c1a921df-b5f0-4b24-89d5-270e4ea05ae0\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5b00bdd6-bfce-4c67-828d-5185411d3e6f\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-4bdaba5f-a65d-4519-a6a0-10f3191099c1\"><b>뿐만 아니라 두툼한 스펀지 내장으로</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-97331e56-be18-423d-92f5-c5da9de065cc\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-f07b9dbc-79b2-4b8c-834b-a411fedee2cd\"><b>골프채들이 뒤엉켜 서로 스크래치 내는것을</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ed15f383-198b-43d7-9e4c-35a0e111f094\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-e304543d-3964-4bbd-958c-c96b432ef8ca\"><b>방지해줍니다</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b74cb4e8-7c91-4057-a786-84b519352dc8\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-828f26f4-ba9b-47a4-a248-428d8d5411bf\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-b9fc9686-7c3b-4a75-99f1-99f45d2f176f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-b9fc9686-7c3b-4a75-99f1-99f45d2f176f&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_287/1649051723489Amqwd_JPEG/3.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;860&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_287/1649051723489Amqwd_JPEG/3.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-04f2660e-33c5-42e2-a147-c8f21fe4acaf\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-c2ec475b-38f4-4604-8b88-90db46aa87a9\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4f2c3202-524e-49e5-9c73-38e250572772\"><span style=\"color:#00b3f2;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-1811b07a-706f-413c-a9df-b35f186e2542\"><b>비가 온다고요?</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-06b663dd-a10b-480c-893d-55e48cf3bac4\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-de42ab20-1767-4f55-9a78-f6556d55591f\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5c368174-f6b3-422d-b34a-93777c5a0b69\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-4f61a596-162f-456f-9578-075ce097e09c\"><b>방수 소재로 제작한 캐디백으로</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5e19dc66-2b45-42f4-8772-a70cf25d4edc\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-fed525c7-7f8c-400e-8209-f4733f92bbcf\"><b>갑자기 쏟아지는 비도, 단 한 방울의 물방울도</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-57095368-881d-4f74-a437-7049dd1b5d28\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-34cf8c5f-880b-4a40-8237-b9967142dd5c\"><b>내부로 침투되지 못하도록 합니다</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5a3f9037-2a30-4eb5-b3a0-4aa6ab0ed04d\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-ca0bf7e5-6e6c-4211-b599-3a705f0f7234\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-edd49620-15cd-43b9-af65-c0297010fbea\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-edd49620-15cd-43b9-af65-c0297010fbea&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_21/1649051723527d7QxQ_JPEG/4.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;935&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_21/1649051723527d7QxQ_JPEG/4.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-48e6a17c-a786-4e9c-8c43-d4fb5332e592\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-10ab0a36-f8e7-4633-a279-c33282ce21bd\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-cb8841dd-a7cf-4475-a733-1d7f7c6d98a4\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-3b502633-395a-4609-8071-f47fd50dd9a9\"><b>단단한 밑받침 + 튼튼한 스틱으로 이루어낸</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-3864364a-18dc-44cb-b1a4-0f3d346362e6\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-1009d40f-39b0-4192-bc32-546d59e58895\"><b>안정적인 삼각구조</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-afa24581-ef47-45df-aafb-fa39d05cbdaf\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-0ad21718-5510-41af-98f3-c1eb125db1b8\"><b>▽</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-957e13ec-4b1f-44be-bd68-06c8e448524a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-957e13ec-4b1f-44be-bd68-06c8e448524a&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_293/1649051723543ShGx9_JPEG/5.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1002&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_293/1649051723543ShGx9_JPEG/5.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-fea68807-3c3d-4cc4-bed9-0bab4929c7a2\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7844edd0-0f6d-4e6b-b8ec-10a577cc4640\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-c09e5332-b44e-40fb-bd0a-b1309d0c7d3d\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-11b00be0-c94c-4fc6-8756-c3620dcf2b11\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-11b00be0-c94c-4fc6-8756-c3620dcf2b11&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_176/1649051725834adMKy_JPEG/%E4%B8%BB%E5%9B%BE-(4).jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1147&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_176/1649051725834adMKy_JPEG/%E4%B8%BB%E5%9B%BE-(4).jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-9af31f59-7cff-4ff1-acc5-f676d5e3f829\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7b678130-bb18-4f86-a896-f1f721526b7e\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-91b807ad-5e6d-46bd-a404-af7b2adc2cce\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-0b260bf4-829a-4d90-9be9-599eda374d82\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-0b260bf4-829a-4d90-9be9-599eda374d82&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_164/1649051725891mgtJw_JPEG/%E4%B8%BB%E5%9B%BE-(5).jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1147&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_164/1649051725891mgtJw_JPEG/%E4%B8%BB%E5%9B%BE-(5).jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-830656dc-edac-46a1-b2c8-d3eebfba5834\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-68e427e9-11b4-4832-b407-d3e16d4f30ae\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-39e7fe31-e2df-4e3a-8270-a42e02a20773\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-5557a35a-a887-4ef5-9013-5668b3ed269b\"><b>실물 샷</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7ad465ee-e20f-4d5e-a99b-45470ee4bb68\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-333c18ee-42c7-417a-a8d1-761203d82e4b\"><b>▽</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-632e8218-0825-4c40-a9fa-9fa4ab6b5919\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-632e8218-0825-4c40-a9fa-9fa4ab6b5919&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_199/1649051724738eQiGX_JPEG/9.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;815&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_199/1649051724738eQiGX_JPEG/9.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-e6d8e509-d2c4-4aa9-a59b-1ec9e038c3aa\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-01c47bb6-e4bd-4450-bec2-d2e76f8ac509\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-91c1fc67-e876-4263-8283-a873af2a3ed5\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-35b3bb35-cc9f-414e-a794-615c2a2f4251\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-35b3bb35-cc9f-414e-a794-615c2a2f4251&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_196/1649051724878a8Lpn_JPEG/10.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;816&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_196/1649051724878a8Lpn_JPEG/10.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-2095c210-afbb-41c6-88df-cb37d43374d7\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-6a67e5f7-c0ef-4553-a4a8-fdefed18e385\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-25f92400-8e2b-4d7e-9952-b7fbac473f55\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-009bc1d3-0092-4640-8cbf-703d87014ecb\"><b>- 디테일 -</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c64ad641-63eb-46c4-afe3-34479bdbf8fe\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-ba4cafb4-2b0b-4c2c-8355-99e3e0604235\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-83960da3-9583-47b2-8928-6949a77618ed\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-48f3533e-5d82-4bb7-91eb-89bd199e805a\"><b>14분할 디바이더</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-be1e9016-a493-468b-87fc-ef567b5d7146\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-05957543-7da4-4a35-a521-363fa7ec152e\"><b>▽</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-bfcdeee3-6643-4ca3-9396-b5adf0d2305a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-bfcdeee3-6643-4ca3-9396-b5adf0d2305a&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_95/1649051724793aH7XI_JPEG/12_03.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;506&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_95/1649051724793aH7XI_JPEG/12_03.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-36431f12-0ea1-413c-97c6-8d20b25746ef\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-16dc12ae-7a75-44c9-81d3-25fff209bc32\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a71652e4-87ab-42fb-8b8e-4d9d06ed8d7a\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-b94156fb-0e39-45f0-b804-203b0159e75d\"><b>후드 커버</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-bbd0efc9-f1b7-404b-b7a3-21a6df8c2675\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-4f18515f-9929-4b15-ba85-6b1b43d6078d\"><b>▽</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-c4ab5660-c7f3-4f05-84b9-7230e3f6274a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c4ab5660-c7f3-4f05-84b9-7230e3f6274a&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_107/1649051724921DmsUx_JPEG/12_07.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;527&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_107/1649051724921DmsUx_JPEG/12_07.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-51471ad5-e29b-4ae0-b0a3-bccaee5b4b62\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-60790c4d-e936-4777-829b-28892126153a\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-957dc7f3-7b9a-4e67-b88e-758ea7f0a43f\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-31a20c1d-1ad7-48ce-888c-a548213adf28\"><b>다양한 수납 포켓</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b302da2d-a47c-4f01-8f03-23e164a34044\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-ed70459b-6b2f-48a2-b2e4-086a729121c3\"><b>▽</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-b5939ea6-5e7f-497e-bd33-51dfe9ab24d7\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-b5939ea6-5e7f-497e-bd33-51dfe9ab24d7&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_225/1649051725111jbOav_JPEG/13.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;506&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_225/1649051725111jbOav_JPEG/13.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a9020a18-f439-4e25-b00a-f7ca248ae026\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d5ef0429-83ad-43db-acf3-468eb21ec66d\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-03683982-2a35-4f42-a409-937908d79018\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-0a3fe086-3f87-4399-af47-35a23f09caef\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-0a3fe086-3f87-4399-af47-35a23f09caef&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_230/1649051725863yoxeY_JPEG/14.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;928&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_230/1649051725863yoxeY_JPEG/14.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-cb19dea7-f226-4a0f-b909-f5b77ad69032\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-a2026898-da04-4a01-8998-438944dcf8cb\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-fefce490-cc20-409c-8f77-7357ffe18b2c\"><span style=\"color:#555555;\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-6e2476b2-a0f3-4984-bced-24305a9722de\"><b>- 제품 설명 -</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b3c8b01f-2ccc-4485-87fb-ab390b7e2a9b\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-4cb6bef9-d674-42a7-a65d-d0ea5b4287cb\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ef0208a9-373a-4c44-91f0-0df0ab7ed660\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-f4d36a5a-0c9a-47ad-b348-d8aa5c61eacb\"><b>소재 : TPU</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-bee1525c-0756-4e51-b947-d0b35d821f5d\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-2030caa9-1f2a-45b6-9e64-6e31ffd3da4f\"><b>무게 : 2.8kg</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-cbd220ee-fed2-4fcd-b1dc-0d0598ed95b8\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-af6f59a0-ca7b-4d8a-8af4-ac612ecbd3c3\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-69a20756-cae2-4cfa-ab42-ca82f4717849\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-69a20756-cae2-4cfa-ab42-ca82f4717849&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_188/1649051723521BQLng_JPEG/2.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;860&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_188/1649051723521BQLng_JPEG/2.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-f1a22850-af05-4bbd-8c1d-145e47bdd47b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a4db502f-a90c-4a97-b0b1-23b6fcbaeb4c\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-80087bfc-2c59-4954-9477-9dbc0d584fcf\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-8cdb529e-f527-46a2-8a11-5515b1c153b4\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-5eab32d2-494c-4791-bff4-9513a6baace7\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-97f302d3-e954-4b2c-8691-83cf87487a93\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-1d8536e3-87cd-412b-9933-ca29b80515c6\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ff92c9e4-bfe3-4ac4-a4bb-de8d97488c1c\"><span style=\"color:#555555;\" class=\"se-fs-fs24 se-ff-   \" id=\"SE-c7a0e9c1-953e-4005-885f-da0c10552178\"><b>옵션 설명</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-default\" id=\"SE-b98e62d3-58f8-4011-9c33-8c46fed4e124\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-default se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-7e6cde0a-27f2-4fb3-8dd8-ede4d0118d02\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-47af0a51-75e4-4e9d-a7ad-76438ec9d56f\"><span style=\"color:#555555;\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-1f1b9782-3313-4fd9-b087-66682f6324cf\"><b>- 사이즈 설명 -</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f7794d3e-f5f2-4cf2-9e4c-ee76a4112120\"><span style=\"color:#555555;\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-dc6d87f2-3552-4247-9aa1-4be2418431cd\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-436dbd25-6a66-414e-a9c7-f40ecbda4159\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-436dbd25-6a66-414e-a9c7-f40ecbda4159&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20220404_224/1649051732598f2UVy_JPEG/6.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;900&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20220404_224/1649051732598f2UVy_JPEG/6.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-c4bd725e-8a02-4d4f-9194-5614ea8d3dff\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d769c705-8f59-41c9-9744-09eaa2c80649\"><span style=\"color:#555555;\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-718880e3-5562-4645-bf80-c0ade36ecb84\"><b>무게 : 약 2.8kg</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-474d9d5a-c7fa-4162-a086-f4a2f846585d\"><span style=\"color:#555555;\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-aa2443da-fa85-4f5b-b8a5-1736beaa35ad\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7d3f8e4b-1676-4d36-995a-936aedca8668\"><span style=\"color:#777777;\" class=\"se-fs-fs11 se-ff-   \" id=\"SE-9bf2557f-9dc1-4f1c-a77c-2f0501096773\"><b>*측정방법과 모니터 사양에 따라 사이즈와</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f42cd74b-f17f-4a6c-80b6-c6b0f6b564d9\"><span style=\"color:#777777;\" class=\"se-fs-fs11 se-ff-   \" id=\"SE-d7a1e237-a19e-4c54-926a-671168266743\"><b>컬러는 다소 차이가 있을수 있습니다</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line1\" id=\"SE-2a5a7692-ca58-4dd9-8c4d-9648cde7e569\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line1 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-oglink se-l-large_image\" id=\"SE-dd54781d-f658-43bb-b1cc-c03440e63c12\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-oglink se-l-large_image se-section-align-center\">\n                            <div class=\"se-module se-module-oglink\">\n                                <a href=\"https://smartstore.naver.com/viviga_world/products/6035360940\" class=\"se-oglink-thumbnail\" target=\"_blank\">\n                                    <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fshop-phinf.pstatic.net%2F20211122_28%2F1637550459283PlLuK_JPEG%2F38686354931954348_503606999.jpg%3Ftype%3Do1000%22&amp;type=ff500_300\"  class=\"se-oglink-thumbnail-resource\" alt=\"\">\n                                </a>\n                                <a href=\"https://smartstore.naver.com/viviga_world/products/6035360940\" class=\"se-oglink-info\" target=\"_blank\">\n                                    <div class=\"se-oglink-info-container\">\n                                        <strong class=\"se-oglink-title\">PGM 골프가방 캐디백 항공백 남성용 여성용 바퀴형 방수커버 : 비비가월드</strong>\n                                        <p class=\"se-oglink-summary\">PGM 골프가방 캐디백 항공백 남성용 여성용 바퀴형 방수커버</p>\n                                        <p class=\"se-oglink-url\">smartstore.naver.com</p>\n                                    </div>\n                                </a>\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;:&quot;v2_oglink&quot;, &quot;id&quot; :&quot;SE-dd54781d-f658-43bb-b1cc-c03440e63c12&quot;, &quot;data&quot; : {&quot;link&quot; : &quot;https://smartstore.naver.com/viviga_world/products/6035360940&quot;, &quot;isVideo&quot; : &quot;false&quot;, &quot;thumbnail&quot; : &quot;https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fshop-phinf.pstatic.net%2F20211122_28%2F1637550459283PlLuK_JPEG%2F38686354931954348_503606999.jpg%3Ftype%3Do1000%22&amp;type=ff500_300&quot;}}\"></script>\n                </div>                <div class=\"se-component se-oglink se-l-large_image\" id=\"SE-10108241-02f1-40d8-a450-f5bc95d4ca55\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-oglink se-l-large_image se-section-align-center\">\n                            <div class=\"se-module se-module-oglink\">\n                                <a href=\"https://smartstore.naver.com/viviga_world/products/6354728449\" class=\"se-oglink-thumbnail\" target=\"_blank\">\n                                    <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fshop-phinf.pstatic.net%2F20220225_95%2F1645773681108xmCCe_JPEG%2F46909523817570233_344673129.jpg%3Ftype%3Do1000%22&amp;type=ff500_300\"  class=\"se-oglink-thumbnail-resource\" alt=\"\">\n                                </a>\n                                <a href=\"https://smartstore.naver.com/viviga_world/products/6354728449\" class=\"se-oglink-info\" target=\"_blank\">\n                                    <div class=\"se-oglink-info-container\">\n                                        <strong class=\"se-oglink-title\">PGM 여자 골프 캐디백 여성 골프 가방 스탠드백 : 비비가월드</strong>\n                                        <p class=\"se-oglink-summary\">PGM 여자 골프 캐디백 여성 골프 가방 스탠드백</p>\n                                        <p class=\"se-oglink-url\">smartstore.naver.com</p>\n                                    </div>\n                                </a>\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;:&quot;v2_oglink&quot;, &quot;id&quot; :&quot;SE-10108241-02f1-40d8-a450-f5bc95d4ca55&quot;, &quot;data&quot; : {&quot;link&quot; : &quot;https://smartstore.naver.com/viviga_world/products/6354728449&quot;, &quot;isVideo&quot; : &quot;false&quot;, &quot;thumbnail&quot; : &quot;https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fshop-phinf.pstatic.net%2F20220225_95%2F1645773681108xmCCe_JPEG%2F46909523817570233_344673129.jpg%3Ftype%3Do1000%22&amp;type=ff500_300&quot;}}\"></script>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-3df2b856-73ae-40f0-a202-d3760b60d8aa\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d8231902-803f-4e6d-a80c-c4d7946d36c6\"><span style=\"color:#777777;\" class=\"se-fs-fs11 se-ff-   \" id=\"SE-50fbf0f9-b148-45e0-b40e-b32f8f7c2bbc\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+   "text": "PGM 스탠드 경량 레이저 13구\n골프가방 여성용 캐디백 골프백\n\n현지 공장 직구로 온라인 최저가와\n초고속 배송으로 득템해 보세요:D\n\nPGM은 중국 Tmall 골프부문\n판매량 1위 브랜드입니다.\n저희 비비가월드는 국내 온라인\n최초 PGM 정식 판매권을 받은 업체입니다.\n정품 인증을 받은 PGM 제품을\n온라인 최저가로 만나보세요:)\n\n2021 중국 티몰 골프 부문\n매출 1위 - PGM\n고퀄리티 가성비 브랜드!\n저렴한 가격에 얼른 득템하세요:)\n\n14 분할 디바이더로 골프 클럽을\n풀세트로 수납할 수 있습니다\n뿐만 아니라 두툼한 스펀지 내장으로\n골프채들이 뒤엉켜 서로 스크래치 내는것을\n방지해줍니다\n\n비가 온다고요?\n방수 소재로 제작한 캐디백으로\n갑자기 쏟아지는 비도, 단 한 방울의 물방울도\n내부로 침투되지 못하도록 합니다\n\n단단한 밑받침 + 튼튼한 스틱으로 이루어낸\n안정적인 삼각구조\n▽\n\n실물 샷\n▽\n\n- 디테일 -\n14분할 디바이더\n▽\n\n후드 커버\n▽\n\n다양한 수납 포켓\n▽\n\n- 제품 설명 -\n소재 : TPU\n무게 : 2.8kg\n\n옵션 설명\n\n- 사이즈 설명 -\n\n무게 : 약 2.8kg\n*측정방법과 모니터 사양에 따라 사이즈와\n컬러는 다소 차이가 있을수 있습니다",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20220719_296/1658194314604QXP7o_JPEG/PGM-%EB%B0%B0%EB%84%88.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220418_37/1650245101191bWbBC_JPEG/PGM%EC%9D%B8%EC%A6%9D%EC%84%9C%EC%B5%9C%EC%A2%85(%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0).jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_46/1649051723658jhH0n_JPEG/7.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_286/16490517248205QvFu_JPEG/11.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_104/1649051723577Lh607_JPEG/8.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_287/1649051723489Amqwd_JPEG/3.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_21/1649051723527d7QxQ_JPEG/4.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_293/1649051723543ShGx9_JPEG/5.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_176/1649051725834adMKy_JPEG/%E4%B8%BB%E5%9B%BE-(4).jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_164/1649051725891mgtJw_JPEG/%E4%B8%BB%E5%9B%BE-(5).jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_199/1649051724738eQiGX_JPEG/9.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_196/1649051724878a8Lpn_JPEG/10.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_95/1649051724793aH7XI_JPEG/12_03.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_107/1649051724921DmsUx_JPEG/12_07.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_225/1649051725111jbOav_JPEG/13.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_230/1649051725863yoxeY_JPEG/14.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_188/1649051723521BQLng_JPEG/2.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20220404_224/1649051732598f2UVy_JPEG/6.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "SPORTS_EQUIPMENT",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "PGM 투어 스탠드 경량 골프가방 14분할 캐디백 골프백 / PGM 투어 스탠드 경량 골프가방 14분할 캐디백 골프백",
+     "is_see_description": false
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "크기",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "중량",
+     "value": "2.8kg",
+     "is_see_description": false
+    },
+    {
+     "label": "색상",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재질",
+     "value": "TPU",
+     "is_see_description": false
+    },
+    {
+     "label": "제품구성",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제조자(사)",
+     "value": "PGM",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(비비가월드)",
+     "is_see_description": false
+    },
+    {
+     "label": "상품별 세부사양",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "품질보증기준",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 30000원 (최초 배송비 무료인 경우 60000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "PGM",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "PGM",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "중국산(비비가월드)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100249211",
+   "uid": "2sWDxIY5wh6S8xuDgzjZt",
+   "name": "비비가월드",
+   "slug": "viviga_world",
+   "link": "https://smartstore.naver.com/viviga_world",
+   "type": "smart_store",
+   "grade": "FOURTH",
+   "sale_count": 39,
+   "merchant_id": "510233828",
+   "business": {
+    "legal_name": "남당설계연구소",
+    "representative": "김태형",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "6502624011",
+  "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백",
+  "link": "https://smartstore.naver.com/viviga_world/products/6502624011",
+  "query": "경량 스탠드 캐디백",
+  "category": {
+   "id": "50002791",
+   "name": "캐디백",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프백",
+    "캐디백"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001103",
+    "50002791"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "6502624011"
+   },
+   {
+    "label": "제조사",
+    "value": "PGM"
+   },
+   {
+    "label": "브랜드",
+    "value": "PGM"
+   },
+   {
+    "label": "모델명",
+    "value": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(비비가월드)"
+   },
+   {
+    "label": "부가기능",
+    "value": "스탠드, 골프화수납공간, 골프공수납공간, 어깨패드포함, 쿠션어깨끈, 어깨끈탈착, 경량, 후드커버, 방수"
+   },
+   {
+    "label": "출시",
+    "value": "2022년형"
+   },
+   {
+    "label": "성별",
+    "value": "여성용"
+   },
+   {
+    "label": "인증정보",
+    "value": "이 제품은 구매대행을 통하여 유통되는 제품이며 '전기용품 및 생활용품 안전관리법'에 따른 안전관리대상 제품입니다.판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "PGM",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "PGM",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "중국산(비비가월드)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": false,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 989,
+   "option_groups": [],
+   "variants": [],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 30000,
+   "is_free": false,
+   "policy_text": "1개마다 부과 / 제주 추가 3,000원, 제주 외 도서지역 추가 5,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "한진택배",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 5000,
+   "extra_fee_text": null,
+   "is_overseas": true,
+   "scope": "international",
+   "customs_tax_type": "NOT_APPLICABLE",
+   "lead_time": {
+    "seller_average_days": 9.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [
+    {
+     "value": {
+      "min": 2800.0,
+      "max": 2800.0
+     },
+     "unit": "kg",
+     "matched": "2.8kg",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "중량: 2.8kg",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    },
+    {
+     "value": {
+      "min": 2800.0,
+      "max": 2800.0
+     },
+     "unit": "kg",
+     "matched": "2.8kg",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "무게 : 2.8kg",
+     "source": "description",
+     "locator": {
+      "block": "text",
+      "row": 48
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    },
+    {
+     "value": {
+      "min": 2800.0,
+      "max": 2800.0
+     },
+     "unit": "kg",
+     "matched": "2.8kg",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": true,
+     "count": null,
+     "flags": [],
+     "quote": "무게 : 약 2.8kg",
+     "source": "description",
+     "locator": {
+      "block": "text",
+      "row": 54
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [],
+   "references": [
+    {
+     "quote": "크기: 상품상세참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "measure": "size",
+     "reason": "description_reference"
+    }
+   ],
+   "review": []
+  },
+  "read_at": "2026-11-27T08:13:03Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 89000,
+  "variants": [],
+  "available": 0,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": null,
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 2800.0,
+      "max": 2800.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "중량: 2.8kg",
+     "from": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "flags": [],
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "also": 2
+    },
+    "package_weight_g": {
+     "low": 2400,
+     "central": 3300,
+     "high": 4200,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 22,
+     "approved_by": "agent",
+     "approved_at": "2026-11-26"
+    },
+    "package_length_mm": {
+     "low": 900,
+     "central": 950,
+     "high": 1250,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 22,
+     "approved_by": "agent",
+     "approved_at": "2026-11-26"
+    },
+    "package_width_mm": {
+     "low": 300,
+     "central": 350,
+     "high": 380,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 22,
+     "approved_by": "agent",
+     "approved_at": "2026-11-26"
+    },
+    "package_height_mm": {
+     "low": 250,
+     "central": 300,
+     "high": 330,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 22,
+     "approved_by": "agent",
+     "approved_at": "2026-11-26"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "6502624011",
+   "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백",
+   "link": "https://smartstore.naver.com/viviga_world/products/6502624011"
+  },
+  "summary": {
+   "count": 8,
+   "average_score": 5.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 8
+   },
+   "text_count": 5,
+   "photo_count": 3,
+   "video_count": 0,
+   "after_use_count": 3,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4523521613",
+     "score": 5,
+     "text": "가격대비 만족도가 좋습니다.\n커버 단추 안맞는다는 리뷰를 본적이 있는데,\n아마도 뚜껑을 손잡이 안쪽으로 넣지 않으셔서 그럴꺼에요. 저도 첨에 잠시 헤메다가 ;; \n주변에서 다들 신기해 합니다 ^^*",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240723_51/1721720504295HkvFK_JPEG/IMG_7467.jpeg"
+    },
+    {
+     "id": "4514696566",
+     "score": 5,
+     "text": "주위에서 싸게 잘샀다고 어디서 샀나 물어보더라구요! 햇빛받으면 반짝거려서 더 예쁘고 제주도에서도 문제없이 잘쓰고 왔습니다!",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240709_223/1720492644891VOr8k_JPEG/20240709_113639.jpg"
+    },
+    {
+     "id": "4488239027",
+     "score": 5,
+     "text": "반짝여서 예쁘고 방수도 된다하니 가성비 넘 좋네요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240527_187/1716820090694ryIet_JPEG/20240527_232753.jpg"
+    },
+    {
+     "id": "4651534687",
+     "score": 5,
+     "text": "경량이라 가볍고 잘쓰고 있어요",
+     "image": null
+    },
+    {
+     "id": "4595853843",
+     "score": 5,
+     "text": "잘받았습니다.\n해외배송이라 좀 늦었지만요",
+     "image": null
+    },
+    {
+     "id": "4543356494",
+     "score": 5,
+     "text": "좋아요^^^^^^^^^^",
+     "image": null
+    },
+    {
+     "id": "4517235314",
+     "score": 5,
+     "text": "마음에들어요.\n가볍고 좋아요!",
+     "image": null
+    },
+    {
+     "id": "4494412863",
+     "score": 5,
+     "text": "감사합니다 ^^^^^^^^",
+     "image": null
+    }
+   ]
+  },
+  "mode": "small_source",
+  "count": 8,
+  "scanned": 8,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 8,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "4651534687",
+    "score": 5,
+    "text": "경량이라 가볍고 잘쓰고 있어요",
+    "created_at": "2025-01-29T20:37:55Z",
+    "type": "AFTER_USE",
+    "content_type": "TEXT",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "hide****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "6502624011",
+     "origin_product_id": "6471609275",
+     "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4595853843",
+    "score": 5,
+    "text": "잘받았습니다.\n해외배송이라 좀 늦었지만요",
+    "created_at": "2024-11-09T23:47:11Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "hide****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "6502624011",
+     "origin_product_id": "6471609275",
+     "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4543356494",
+    "score": 5,
+    "text": "좋아요^^^^^^^^^^",
+    "created_at": "2024-08-24T11:17:02Z",
+    "type": "AFTER_USE",
+    "content_type": "TEXT",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "pcha***",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "6502624011",
+     "origin_product_id": "6471609275",
+     "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4523521613",
+    "score": 5,
+    "text": "가격대비 만족도가 좋습니다.\n커버 단추 안맞는다는 리뷰를 본적이 있는데,\n아마도 뚜껑을 손잡이 안쪽으로 넣지 않으셔서 그럴꺼에요. 저도 첨에 잠시 헤메다가 ;; \n주변에서 다들 신기해 합니다 ^^*",
+    "created_at": "2024-07-23T07:41:51Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "ta****",
+     "profile_image": "https://phinf.pstatic.net/contact/20210508_38/1620401209300Y1WbV_JPEG/%B3%BB%BE%F3%B1%BC.JPG"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240723_51/1721720504295HkvFK_JPEG/IMG_7467.jpeg",
+      "width": 3024,
+      "height": 4032
+     }
+    ],
+    "product": {
+     "id": "6502624011",
+     "origin_product_id": "6471609275",
+     "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4517235314",
+    "score": 5,
+    "text": "마음에들어요.\n가볍고 좋아요!",
+    "created_at": "2024-07-12T12:39:13Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "issu****",
+     "profile_image": "https://phinf.pstatic.net/contact/20210224_142/1614161769430NS5WK_PNG/avatar_profile.png"
+    },
+    "attachments": [],
+    "product": {
+     "id": "6502624011",
+     "origin_product_id": "6471609275",
+     "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4514696566",
+    "score": 5,
+    "text": "주위에서 싸게 잘샀다고 어디서 샀나 물어보더라구요! 햇빛받으면 반짝거려서 더 예쁘고 제주도에서도 문제없이 잘쓰고 왔습니다!",
+    "created_at": "2024-07-09T02:39:48Z",
+    "type": "AFTER_USE",
+    "content_type": "PHOTO",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "crea********",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240709_223/1720492644891VOr8k_JPEG/20240709_113639.jpg",
+      "width": 2380,
+      "height": 5912
+     }
+    ],
+    "product": {
+     "id": "6502624011",
+     "origin_product_id": "6471609275",
+     "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4494412863",
+    "score": 5,
+    "text": "감사합니다 ^^^^^^^^",
+    "created_at": "2024-06-07T00:08:18Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "pcha***",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "6502624011",
+     "origin_product_id": "6471609275",
+     "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4488239027",
+    "score": 5,
+    "text": "반짝여서 예쁘고 방수도 된다하니 가성비 넘 좋네요",
+    "created_at": "2024-05-27T14:28:18Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "crea********",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240527_187/1716820090694ryIet_JPEG/20240527_232753.jpg",
+      "width": 1141,
+      "height": 3066
+     }
+    ],
+    "product": {
+     "id": "6502624011",
+     "origin_product_id": "6471609275",
+     "name": "PGM 스탠드 경량 레이저 13구 골프가방 여성용 캐디백 골프백"
+    },
+    "likes": null,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 9,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_28/1649051757661rUdX3_JPEG/50187536989483106_1741310393.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_28/1649051757661rUdX3_JPEG/50187536989483106_1741310393.jpg",
+    "source_sha256": "59fb011e1b5cc15158497ffbfc70bc0187b63fd6afb29f004377cb20efdb56a4",
+    "source_bytes": 318236,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-001-366337df20d76f47.webp",
+    "sha256": "366337df20d76f47df01fd1a251c6ff19fbccfb3b4ff4e4820789f6d0b84823f",
+    "bytes": 77616,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_136/1649051595376Nf6e8_JPEG/50187375098416673_450970988.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_136/1649051595376Nf6e8_JPEG/50187375098416673_450970988.jpg",
+    "source_sha256": "2a32b8cf06a3f4d1d378ea2df3810e609807a1054dd71252a8a8f6840e301cb1",
+    "source_bytes": 202816,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-002-b41408dca8eb6e09.webp",
+    "sha256": "b41408dca8eb6e09839b5dbf44c2995f9fe21ba2860a86044d83aee438fe880f",
+    "bytes": 38478,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_245/1649051595544rKdWh_JPEG/50187375262464749_2080186006.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_245/1649051595544rKdWh_JPEG/50187375262464749_2080186006.jpg",
+    "source_sha256": "e9f03b35dc2ae50c23165e4b002543247ada2e414db975f9a825ef412e8f43cb",
+    "source_bytes": 229815,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-003-8fbcf4e92dee3565.webp",
+    "sha256": "8fbcf4e92dee3565347bf6b39d34afb0f547aa498e538d804c148e3b0b2d6bfb",
+    "bytes": 44406,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_14/1649051595685vbNmk_JPEG/50187375408560346_1120422039.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_14/1649051595685vbNmk_JPEG/50187375408560346_1120422039.jpg",
+    "source_sha256": "5057081ce1f7da6b92784bcb86f6a85fddd55f3c5dfc87ff281e27fac92730df",
+    "source_bytes": 217887,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-004-7a2c718e068fb93d.webp",
+    "sha256": "7a2c718e068fb93d4a2a5d5fa62d963cc8d517748ee352359ce9d3cea4643bae",
+    "bytes": 34278,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_152/1649051595838dEijM_JPEG/50187375560892452_79340633.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_152/1649051595838dEijM_JPEG/50187375560892452_79340633.jpg",
+    "source_sha256": "d0b0d292b00127bc019059ad0b942c4e792cb6dd9563f83ce2d81e57e6279679",
+    "source_bytes": 201683,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-005-f302416deb6f802d.webp",
+    "sha256": "f302416deb6f802d571c4c70860ae1f24e844196473fa34320a7dd2e8ac1d411",
+    "bytes": 35316,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_253/1649051595979TXMqQ_JPEG/50187375701478846_383970350.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_253/1649051595979TXMqQ_JPEG/50187375701478846_383970350.jpg",
+    "source_sha256": "353e609684a82bb381c3a3553d4d24e592597c90fc61ad485f9aa1e1c48f5fd4",
+    "source_bytes": 316608,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-006-daafe12329deb874.webp",
+    "sha256": "daafe12329deb874f062de5dbfe685c03a9207d60a1d80af1e0d4eea43cedb02",
+    "bytes": 73552,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_2/1649051596224WjrXg_JPEG/50187375944301275_1330456870.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_2/1649051596224WjrXg_JPEG/50187375944301275_1330456870.jpg",
+    "source_sha256": "2dd1bfa6638a7adf593e0d58541d5db5571030f5b66f80c556ca40c84dd68951",
+    "source_bytes": 378681,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-007-a0def46408c3f82c.webp",
+    "sha256": "a0def46408c3f82c1c6262f28f6b66fe33ed7f891997f30b6eb9628ba2295fd1",
+    "bytes": 91870,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_183/16490515963930nW1k_JPEG/50187376112008804_1516398239.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_183/16490515963930nW1k_JPEG/50187376112008804_1516398239.jpg",
+    "source_sha256": "fdf4280ed41758aac59ca6955a4f4674de3db3b4a1f47ee699834fd9324fc0ea",
+    "source_bytes": 272430,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-008-c3c89fccd2b727bb.webp",
+    "sha256": "c3c89fccd2b727bb4437a983b5cbb2b19c93ccdd36d9e642ac697d48cf52a5d3",
+    "bytes": 55368,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   },
+   {
+    "position": 8,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20220404_163/16490515965471ODG9_JPEG/50187376270069181_1111369521.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20220404_163/16490515965471ODG9_JPEG/50187376270069181_1111369521.jpg",
+    "source_sha256": "ca2e8ecd70239388de5fd287eb288fb1c5eaf5649c194656b5e8d2809e3c886a",
+    "source_bytes": 254451,
+    "source_format": "JPEG",
+    "source_width": 510,
+    "source_height": 510,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-6502624011-009-d92e74c88e63152f.webp",
+    "sha256": "d92e74c88e63152f7283cce1b6b7616fa6b78043960a05223f524e41e7844f7e",
+    "bytes": 57254,
+    "width": 510,
+    "height": 510,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 9
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "4523521613",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240723_51/1721720504295HkvFK_JPEG/IMG_7467.jpeg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240723_51/1721720504295HkvFK_JPEG/IMG_7467.jpeg",
+    "source_sha256": "bd494ee07683c4051820a5bfe91f8a3a6dce9b6c38d2ccc52a2f09739ce25d35",
+    "source_bytes": 2407096,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-review-image-0f4839bf00bbedbe.webp",
+    "sha256": "0f4839bf00bbedbef3d7ab723d9d4cd315787eca287daf0e69bf84582e4733ec",
+    "bytes": 145220,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4523521613",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20210508_38/1620401209300Y1WbV_JPEG/%B3%BB%BE%F3%B1%BC.JPG",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20210508_38/1620401209300Y1WbV_JPEG/%B3%BB%BE%F3%B1%BC.JPG",
+    "source_sha256": "a964f60d2791cfff97887fb0730baa7246177c9b85801c142ed4e5482f463800",
+    "source_bytes": 24798,
+    "source_format": "JPEG",
+    "source_width": 315,
+    "source_height": 360,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-review-avatar-431f1949493af1c6.webp",
+    "sha256": "431f1949493af1c6982806d7e84bdc2a92f94e1c16fbb1107efd1c3dab5b8b93",
+    "bytes": 17146,
+    "width": 315,
+    "height": 360,
+    "quality": 85
+   },
+   {
+    "review_id": "4517235314",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20210224_142/1614161769430NS5WK_PNG/avatar_profile.png",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20210224_142/1614161769430NS5WK_PNG/avatar_profile.png",
+    "source_sha256": "609652d90329e2275bd27200b368f11ad4dd373c616a4680771744d42acab14e",
+    "source_bytes": 100161,
+    "source_format": "PNG",
+    "source_width": 300,
+    "source_height": 300,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-review-avatar-13b63207f15eb98f.webp",
+    "sha256": "13b63207f15eb98f57b7c325e6188183510f950d2e30b5de7643d983e73237cc",
+    "bytes": 20764,
+    "width": 300,
+    "height": 300,
+    "quality": 85
+   },
+   {
+    "review_id": "4514696566",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240709_223/1720492644891VOr8k_JPEG/20240709_113639.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240709_223/1720492644891VOr8k_JPEG/20240709_113639.jpg",
+    "source_sha256": "f462b084703e94eb9fe2466218a28bd5f9e2e61783ac62a6500ebfaeea365f16",
+    "source_bytes": 2820797,
+    "source_format": "JPEG",
+    "source_width": 2380,
+    "source_height": 5912,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-review-image-c09fb9cfcf27afb0.webp",
+    "sha256": "c09fb9cfcf27afb07c36a4ab018cff30454c0df29ae0e59b6b9dfcafee8d0138",
+    "bytes": 85256,
+    "width": 412,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4488239027",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240527_187/1716820090694ryIet_JPEG/20240527_232753.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240527_187/1716820090694ryIet_JPEG/20240527_232753.jpg",
+    "source_sha256": "1b8d514d74db8b3d3e4abff7b29b937171ca7f49cc9e6eb38995865774ec7dcb",
+    "source_bytes": 1250659,
+    "source_format": "JPEG",
+    "source_width": 1141,
+    "source_height": 3066,
+    "first_frame_of": null,
+    "file": "images/6502624011/fairwardgolf-review-image-7bbf2767136f0379.webp",
+    "sha256": "7bbf2767136f03794412ff92f4b3a05e5e82af5c86e4dea86d7ced2f22b67f12",
+    "bytes": 95990,
+    "width": 381,
+    "height": 1024,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

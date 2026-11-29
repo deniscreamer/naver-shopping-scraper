@@ -16,6 +16,7 @@ The stage: `publish.py` sends prepared, translated and placed products to the Sh
 | Withdraw, hold, restore, activate (the operator's procedure: skill `store-actions`) | "Withdraw, hold, restore, activate" |
 | The owner's payload rules (title, vendor, price) | "The payload" |
 | Metafields | "Metafields" |
+| The battery note in the description, `fairwardgolf.power` for the warehouse | "The payload" (Batteries), "Metafields" |
 | Credentials (never read them), tokens, uploads | "Access and uploads" |
 | The Shopify roadmap, what the naver-harvester published, the upload measurement | "History": "Shopify roadmap", "What the naver-harvester published" |
 | The store and our files disagree | `store_diff.py` below; skill `product-trace` |

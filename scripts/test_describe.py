@@ -258,6 +258,26 @@ def test_what_cannot_be_shown(text, why):
     assert why in D.problems(text, NUMBERS, "Japan")
 
 
+@pytest.mark.parametrize("text, cut", [
+    ("Two AAA batteries are included.", True), ("Comes with a rechargeable battery and a USB cable.", True),
+    ("Includes two CR2032 batteries.", True), ("Battery included for instant use.", True),
+    ("Batteries not included.", False), ("Runs on two AAA batteries.", False),
+    ("Sold without batteries; it takes two AAA cells.", False), ("A built-in light for night rounds.", False),
+])
+def test_a_sentence_saying_batteries_are_included_is_cut(text, cut):
+    """We never ship batteries: the warehouse takes them out (power.py, the owner 2026-11-28), every product."""
+    assert any(w.startswith("batteries included") for w in D.packet_free_problems(text)) is cut, text
+
+
+def test_the_battery_hint_reaches_only_a_product_with_the_note():
+    fx = load("8974646004")
+    assert "never say they are included" not in packet("8974646004")["message"]
+    prepared = {**fx["prepared"], "notes": list(fx["prepared"].get("notes") or []) + [
+        {"code": "batteries_removed", "detail": "removable (spec: 전원:AAA 건전지 2개)"}]}
+    m = D.packet(prepared, fx["translated"], fx["blocks"], None, "Fairward Golf")["message"]
+    assert "The batteries are taken out before shipping: never say they are included." in m
+
+
 def test_a_number_glued_by_ocr_is_still_the_models_to_use():
     numbers = D.allowed_numbers("페어웨이우드(#418°,#724°)\n유틸리티 (#629)")           # 13627933340, block b08
     assert D.problems("2 fairway woods (#4 at 18°, #7 at 24°)", numbers | {"2", "4", "7"}, None) == []

@@ -20,7 +20,8 @@ The owner's rules:
   2026-11-09: the site opens buying later); `available` in the variant's fairwardgolf.source says which it is.
 - A seller's "1+1" listing repeats one option (two sets, one flex each): an option with the same English name and
   the same values as an earlier one, which no price depends on, is one option (the owner, 2026-11-09).
-- The description from describe.py when there is one; no HS / origin codes, no delivery data as such (the delivery
+- The description from describe.py when there is one, then BATTERY_NOTE when the batteries are taken out (power.py,
+  the owner 2026-11-28: removable or of a kind no text tells), then an apparel size chart; no HS / origin codes, no delivery data as such (the delivery
   is inside the price; the variant's fairwardgolf.price says how), no facts, no gender metafield
   (the gender places the product: tags and type come from placement.py).
 - Photos: the product's gallery, alt "<brand> <title> - photo N" (the brand once when the title starts with it); a
@@ -38,6 +39,7 @@ import unicodedata
 from typing import Any
 
 import apparel_sizes
+from power import batteries_removed as power_removed
 from review_clean import cut_english
 from shop_pricing import Policy, PriceError, money
 from transform import text_id
@@ -56,6 +58,10 @@ GALLERY_PER_REVIEW = 2                        # photos of one review at most
 GALLERY_MIN_SIDE = 400                        # px: a smaller photo is not shown
 GALLERY_MAX_RATIO = 2.2                       # long side / short side: a strip or a panorama is not shown
 GALLERY_MAX_GREEN = 0.15                      # share of grass-green pixels: over it, a course or a range (_shown)
+# the batteries are taken out at the warehouse (the owner 2026-11-28; power.py): the description says so, in English
+# in every shop, built by code (never the model's); after describe's text, before a size chart
+BATTERY_NOTE = ("<p><strong>Batteries not included.</strong> The batteries are taken out before international "
+                "shipping; fit new ones of the type the product takes.</p>")
 PURCHASE_TOPICS = {"seller", "packing", "shipping", "gift"}   # review_clean's cut topics that tell of the delivery
 # the text of a review that is photos only (or whose every sentence was cut): one of these, picked by the review's id
 # (the owner, 2026-11-09: the photo is worth showing, a row needs words); none says more than that there are photos
@@ -753,7 +759,8 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
                   description_html: str = "") -> dict[str, Any]:
     """The productSet input. `photos`: one {"originalSource"} (a new upload) or {"id"} (a photo already on the
     product) per gallery photo, in order; alt is set here. `rows`: the review rows (reviews()).
-    `description_html`: the product's description (describe.py); a product without one keeps an empty body."""
+    `description_html`: the product's description (describe.py); a product without one keeps an empty body (or
+    BATTERY_NOTE alone)."""
     en = English(translated)
     prepared = {**prepared, "product": _sizes_after_twins(prepared["product"], _twins(prepared["product"], en))}
     product, source = prepared["product"], prepared["source"]
@@ -807,6 +814,14 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
         metafields.append({"namespace": "custom", "key": "required_selections", "type": "json", "value": _json(must)})
     if extra_all:
         metafields.append({"namespace": "fairwardgolf", "key": "addons", "type": "json", "value": _json(extra_all)})
+    power = product.get("power")
+    if power:                                       # for the warehouse: what to take out (power.py, 2026-11-28)
+        metafields.append({"namespace": "fairwardgolf", "key": "power", "type": "json", "value": _json({
+            "schemaVersion": "fairwardgolf-power/1", **{k: power[k] for k in ("batteries", "laser", "radio", "mains",
+                                                                             "battery_only") if k in power},
+            "evidence": power.get("evidence") or []})})
+    if power_removed(power):
+        description_html += BATTERY_NOTE
     sizes = product.get("sizes")
     if sizes and (sizes.get("values") or sizes.get("chart") or sizes.get("fact")):   # apparel: US -> the Korean value
                                                                                        # on Naver, and the chart
@@ -834,7 +849,7 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
 # deleted (productSet adds and updates metafields, it never removes one).
 MANAGED = (("custom", "review"), ("custom", "rating_count"), ("custom", "reviews_seo"), ("custom", "reviews_feed_url"),
            ("custom", "personalization_fields"), ("custom", "optional_addons"), ("custom", "required_selections"),
-           ("fairwardgolf", "addons"), ("fairwardgolf", "sizes"))
+           ("fairwardgolf", "addons"), ("fairwardgolf", "sizes"), ("fairwardgolf", "power"))
 
 
 def stale(payload: dict[str, Any]) -> list[tuple[str, str]]:

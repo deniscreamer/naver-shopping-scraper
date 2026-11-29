@@ -32,6 +32,10 @@ command (`--dry-run`, `store_diff.py` without `--adopt`, the lenses, `reprice.py
 and `sweep.py --confirm`: they cost nothing and change nothing in the store; not `--decline`, which is his no).
 `sweep.py --seed-sent` is the agent's own tool: it writes only the local baselines `publish/sent/`, sends nothing.
 
+Power (the owner, 2026-11-28; every shop and category, TRANSFORM.md "Power"): batteries that come out are sold, the
+warehouse takes them out and the description says "Batteries not included"; a built-in battery, a laser, a radio
+device, mains-only 220 V and the battery itself are held, unless he names the code for a category (`power_ok`).
+
 ## 2. Duplicates the rules missed (the owner, 2026-11-16)
 
 A copy of a live product that a lens review finds (`lens.py dupes`, `section`, `products`) and that dedupe did not

@@ -238,7 +238,9 @@ HINTS = {"paid_addons_left_out": "The seller's texts also offer paid extras: the
          "description_covers_several_products": "The seller's texts describe several products: describe only the "
                                                 "one in the title.",
          "title_names_one_variant": "The title names one configuration; the buyer's choices are under \"What is "
-                                    "sold\"."}
+                                    "sold\".",
+         # the warehouse takes the batteries out (power.py, the owner 2026-11-28); the payload adds the note itself
+         "batteries_removed": "The batteries are taken out before shipping: never say they are included."}
 
 
 def _countries(text: str) -> set[str]:
@@ -505,6 +507,11 @@ _META_RE = re.compile(r"\b(?:listings?|sellers?|the title|specifications? (?:say
                       r"(?:is|are|not) (?:mentioned|stated|listed|specified)|unclear|unknown|option chosen|"
                       r"depending on the option|as shown|the sources?|who wants?|looking for|"
                       r"may (?:differ|vary|change)|subject to change|actual product)\b", re.I)
+# a sentence saying the product comes with its batteries: never true, the warehouse takes them out (power.py, the
+# owner 2026-11-28), every product; one that says they are not included is the payload's own note's sense
+_BATTERIES_INCLUDED_RE = re.compile(r"\bbatter(?:y|ies)\s+(?:(?:is|are)\s+)?included|\binclud\w*\s.{0,20}\bbatter"
+                                    r"|\bcomes?\s+with\s.{0,20}\bbatter|\bbatter(?:y|ies)\s+(?:is|are)\s+supplied", re.I)
+_NOT_RE = re.compile(r"\b(?:not|no\s+batter\w*|without|excluding|excluded|sold separately)\b", re.I)
 _MADE_RE = re.compile(r"\b(?i:made|manufactured|produced|built|assembled|crafted)\s+(?i:in)\s+(?i:the\s+)?"
                       r"([A-Z][A-Za-z.]*(?:\s[A-Z][a-z]+)?)")
 _ORIGIN_NAMES = {"USA": ("usa", "u.s", "u.s.a", "us", "united states", "america")}
@@ -663,6 +670,8 @@ def packet_free_problems(text: str) -> list[str]:
     meta = _META_RE.search(text)
     if meta:
         out.append(f"about the listing: {meta.group(0)}")
+    if (said := _BATTERIES_INCLUDED_RE.search(text)) and not _NOT_RE.search(text):
+        out.append(f"batteries included: {said.group(0)}")      # we never ship batteries (2026-11-28)
     return out
 
 

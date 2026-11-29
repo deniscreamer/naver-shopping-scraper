@@ -1361,6 +1361,12 @@ def test_imported_is_no_finding_for_a_garment():
     assert S.description_patterns(S.text_of(noisy), imported=True)      # only the bare origin line is let through
 
 
+def test_the_battery_note_is_no_model_text():
+    """shopify_payload.BATTERY_NOTE (2026-11-28) is code's words: its "shipping" is no shop talk of the model's."""
+    body = "<p>A swing trainer.</p>" + sp.BATTERY_NOTE
+    assert S.text_of(body) == ["A swing trainer."] and S.description_patterns(S.text_of(body)) == []
+
+
 def test_a_decided_country_makes_imported_a_finding_again():
     """describe.settle lets "Imported." through only when no country is decided: sweep judges it the same way."""
     knit = {"source": {"category_id": "50002797"}}
