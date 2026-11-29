@@ -1,5 +1,6 @@
-"""power.screen on the shop's real strings (offline; the owner 2026-11-28: batteries that come out are sold with a
-note, a built-in battery, a laser, a radio, mains-only 220 V and the battery itself held).
+"""power.screen on the shop's real strings (offline; the owner 2026-11-28: dry cells and loose batteries are taken
+out and the product sold with a note, an accumulator ships inside the device, a laser, a radio, mains-only 220 V and
+the battery itself held).
 
     .venv/bin/python -m pytest scripts/test_power.py -q
 """
@@ -19,14 +20,14 @@ def _screen(title: str = "", options: tuple[str, ...] = (), specs: tuple[dict[st
 
 # ---- the shop's products ----
 
-def test_the_pumps_lithium_battery_is_rechargeable_unknown_not_held():
-    # Flextail 1100152201:13548176584: Amazon's rows say a lithium battery, nothing says whether it comes out ->
-    # published with the note, the warehouse looks (the owner 2026-11-28: not too categorical)
+def test_the_pumps_lithium_battery_ships_in_the_device():
+    # Flextail 1100152201:13548176584: Amazon's rows say a lithium battery: an accumulator, it ships inside the pump
+    # with no note (the owner 2026-11-28: "речь именно про батареи (которые типа пальчиковые), а не аккумуляторы")
     got = _screen("플렉스테일기어 소형 펌프 3배 휴대용 공기 펌프 고급 저소음 설계 5모드 조명이 있는", specs=(AGENCY_KC,),
                   description="Power Source | Battery Powered\nBattery Type | Lithium-ion\nConnector Type | USB")
-    assert got is not None and got["batteries"] == "rechargeable_unknown"
+    assert got is not None and got["batteries"] == "rechargeable"
     assert got["evidence"] == [{"where": "description_row", "text": "Power Source | Battery Powered"}]
-    assert power.holds(got) == [] and power.batteries_removed(got)
+    assert power.holds(got) == [] and not power.batteries_removed(got) and power.battery_ships(got)
 
 
 @pytest.mark.parametrize("title, description", [
@@ -83,19 +84,32 @@ def test_dry_cells_are_removable():
     got = _screen("골프 스윙 연습기", specs=({"label": "전원", "value": "AAA 건전지 2개"},))
     assert got is not None and got["batteries"] == "removable" and power.holds(got) == []
     assert _screen("스코어 카운터", description="Batteries | 1 CR2032 batteries required")["batteries"] == "removable"
+    assert power.batteries_removed(got) and not power.battery_ships(got)
+    # a dry cell beside an accumulator: the dry cells come out
+    assert _screen("충전식 거리측정기 리모컨 AAA 건전지 포함")["batteries"] == "removable"
 
 
 @pytest.mark.parametrize("text", ["충전식 내장 배터리", "내장 배터리", "일체형 배터리", "배터리 분리 불가",
                                   "built-in battery", "non-removable battery"])
-def test_only_explicit_words_hold_a_built_in_battery(text):
+def test_a_built_in_battery_ships_in_the_device(text):
     got = _screen(f"골프 핸드 워머 {text} 히터")
     assert got is not None and got["batteries"] == "built_in"
-    assert [c for c, _ in power.holds(got)] == ["battery_built_in"] and not power.batteries_removed(got)
+    assert power.holds(got) == [] and not power.batteries_removed(got) and power.battery_ships(got)
 
 
-def test_a_rechargeable_word_alone_is_unknown():
-    got = _screen("충전식 USB 핫팩 골프 손난로 5000mAh")
-    assert got is not None and got["batteries"] == "rechargeable_unknown" and power.holds(got) == []
+@pytest.mark.parametrize("title", ["충전식 USB 핫팩 골프 손난로 5000mAh", "교체형 배터리 골프 발열조끼",
+                                   "18650 배터리 충전 손난로"])
+def test_an_accumulator_ships_in_the_device(title):
+    got = _screen(title)
+    assert got is not None and got["batteries"] == "rechargeable" and power.holds(got) == [], title
+    assert not power.batteries_removed(got)
+
+
+@pytest.mark.parametrize("title", ["골프 발열조끼 + 보조배터리 세트", "충전식 손난로 여분 배터리 포함",
+                                   "골프 카트 리모컨 알카라인 배터리 포함"])
+def test_a_loose_battery_or_a_dry_cell_is_taken_out(title):
+    got = _screen(title)
+    assert got is not None and got["batteries"] == "removable" and power.batteries_removed(got), title
 
 
 def test_radio_and_mains():
@@ -124,10 +138,10 @@ def test_the_battery_itself():
     ((), "배터리 | 내장형"),
     ((), "Battery | Built-in"),
 ])
-def test_a_built_in_battery_split_across_label_and_value_holds(specs, description):
+def test_a_built_in_battery_split_across_label_and_value_is_read(specs, description):
     got = _screen("골프 손난로", specs=specs, description=description)
     assert got is not None and got["batteries"] == "built_in", (specs, description)
-    assert [c for c, _ in power.holds(got)] == ["battery_built_in"]
+    assert power.holds(got) == []
 
 
 @pytest.mark.parametrize("title, code", [
@@ -135,7 +149,6 @@ def test_a_built_in_battery_split_across_label_and_value_holds(specs, descriptio
     ("부쉬넬 투어 V6 레이저 거리측정기 사은품증정", "laser_device"),
     ("보이스캐디 거리측정기 L6 정품 이벤트", "laser_device"),
     ("블루투스 골프 스피커 사은품 증정", "radio_device"),
-    ("내장 배터리 손난로 사은품 증정", "battery_built_in"),
     ("Bluetooth hands-free speaker", "radio_device"),
     # a feature word is no accessory
     ("니콘 쿨샷 레이저 거리측정기 마그네틱", "laser_device"),
@@ -199,4 +212,4 @@ def test_the_agencys_one_line_rows_are_read():
     wilson = "- 색상 : 여러 가지 빛깔의; - 손 위치 : 오른쪽; - 배터리 포함 : 아니요; - 상표 : 윌슨"
     assert power.rows(wilson) == ["- 배터리 포함 : 아니요"]
     got = _screen("휴대용 공기 펌프", description="- 유형 : 펌프; - 배터리 종류 : 리튬 이온; - 전원 : 배터리 구동; - 상표 : 윌슨")
-    assert got is not None and got["batteries"] == "rechargeable_unknown"
+    assert got is not None and got["batteries"] == "rechargeable"

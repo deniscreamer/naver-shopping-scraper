@@ -41,6 +41,7 @@ import sys
 import time
 from typing import Any, Collection
 
+import power
 import shop_stores
 import shopify_payload as sp
 from shop_files import append_line, locked
@@ -241,6 +242,8 @@ HINTS = {"paid_addons_left_out": "The seller's texts also offer paid extras: the
                                     "sold\".",
          # the warehouse takes the batteries out (power.py, the owner 2026-11-28); the payload adds the note itself
          "batteries_removed": "The batteries are taken out before shipping: never say they are included."}
+# an accumulator ships inside the device (power.battery_ships, the owner 2026-11-28): a sentence saying the product
+# comes with its battery is true then (packet's "battery_ships")
 
 
 def _countries(text: str) -> set[str]:
@@ -479,6 +482,7 @@ def packet(prepared: dict[str, Any], translated: dict[str, Any], blocks: list[di
         add("image_tables", tables)
     return {"message": "\n".join(lines), "title": title, "brand": brand, "origin": country,
             "origin_note": origin_note, "dropped": dropped,
+            "battery_ships": power.battery_ships(prepared["product"].get("power")),
             "parts": {k: "\n".join(v) for k, v in parts.items() if v}}
 
 
@@ -511,8 +515,9 @@ _META_RE = re.compile(r"\b(?:listings?|sellers?|the title|specifications? (?:say
                       r"(?:is|are|not) (?:mentioned|stated|listed|specified)|unclear|unknown|option chosen|"
                       r"depending on the option|as shown|the sources?|who wants?|looking for|"
                       r"may (?:differ|vary|change)|subject to change|actual product)\b", re.I)
-# a sentence saying the product comes with its batteries: never true, the warehouse takes them out (power.py, the
-# owner 2026-11-28), every product; one that says they are not included is the payload's own note's sense. Read per
+# a sentence saying the product comes with its batteries: not true, the warehouse takes dry cells out (power.py, the
+# owner 2026-11-28), every product but one whose accumulator ships inside it (`battery_ships`); one that says they are
+# not included is the payload's own note's sense. Read per
 # clause (". ; ! ?"), the negation only when it is about the batteries: "Not waterproof; includes two AAA batteries",
 # "Comes with two AAA batteries, so you do not need to buy any" are claims (the review of 2026-11-28)
 _BATTERY = (r"\bbatter(?:y|ies)\b(?!-?\s*(?:free|less|compartment|cover|door|indicator|life|level|powered|operated)\b)")
@@ -675,8 +680,8 @@ def _given(number: str, numbers: set[str]) -> bool:
 
 
 def batteries_included(text: str, in_box: bool = False) -> str | None:
-    """What says the batteries come with the product (never true: power.py), None when nothing does. `in_box`: an
-    item of the "What's included" list, where a battery named at all is in the box."""
+    """What says the batteries come with the product (not true but of an accumulator that ships: power.py), None when
+    nothing does. `in_box`: an item of the "What's included" list, where a battery named at all is in the box."""
     for clause in _CLAUSE_RE.split(text):
         said = _BATTERIES_INCLUDED_RE.search(clause) or (_BATTERY_IN_BOX_RE.search(clause) if in_box else None)
         if said and not _NO_BATTERIES_RE.search(clause):
@@ -684,10 +689,11 @@ def batteries_included(text: str, in_box: bool = False) -> str | None:
     return None
 
 
-def packet_free_problems(text: str, in_box: bool = False) -> list[str]:
+def packet_free_problems(text: str, in_box: bool = False, battery_ships: bool = False) -> list[str]:
     """The part of problems() that needs nothing the model was given: not English, a link / phone / price / markup
     shape, shop talk, talk about the listing (sweep.py runs it on stored descriptions, 2026-11-19). `in_box`: an item
-    of the "What's included" list (batteries_included)."""
+    of the "What's included" list (batteries_included). `battery_ships`: the product's accumulator ships inside it
+    (power.battery_ships), so a sentence saying the battery is included is true."""
     out = []
     if HANGUL_RE.search(text) or _CJK_RE.search(text):
         out.append("not English")
@@ -698,17 +704,17 @@ def packet_free_problems(text: str, in_box: bool = False) -> list[str]:
     meta = _META_RE.search(text)
     if meta:
         out.append(f"about the listing: {meta.group(0)}")
-    if said := batteries_included(text, in_box):
-        out.append(f"batteries included: {said}")      # we never ship batteries (2026-11-28)
+    if not battery_ships and (said := batteries_included(text, in_box)):
+        out.append(f"batteries included: {said}")      # dry cells never ship (2026-11-28)
     return out
 
 
 def problems(text: str, numbers: set[str], country: str | None, counts: set[str] | None = None,
-             names: list[str] | None = None, in_box: bool = False) -> list[str]:
+             names: list[str] | None = None, in_box: bool = False, battery_ships: bool = False) -> list[str]:
     """Why this sentence or list item cannot be shown ([]: it can). `counts` (set_counts): a set's piece count,
     given only inside a count phrase. `names` (title_names): the title's names that hold a country word. `in_box`:
-    an item of the "What's included" list."""
-    out = packet_free_problems(text, in_box)
+    an item of the "What's included" list. `battery_ships`: packet_free_problems."""
+    out = packet_free_problems(text, in_box, battery_ships)
     counted = text
     for n in counts or ():
         counted = _count_phrase(n).sub(" ", counted)
@@ -743,7 +749,8 @@ def settle(answer: Any, profile: dict[str, Any], pkt: dict[str, Any]) -> dict[st
     def bad(where: str, text: str) -> bool:
         if profile.get("imported") and not country and text.strip().rstrip(".").lower() == "imported":
             return False                            # the origin line of a garment whose country is not decided
-        why = problems(text, numbers, country, counts, names, in_box=where == "included") or (
+        why = problems(text, numbers, country, counts, names, in_box=where == "included",
+                       battery_ships=bool(pkt.get("battery_ships"))) or (
             ["too long"] if len(text) > (INTRO_MAX if where == "intro" else ITEM_MAX) else [])
         if not why and profile.get("no_measures") and (m := _MEASURE_RE.search(text)):
             why = [f"a size or a measurement: {m.group(0)}"]

@@ -4,9 +4,14 @@ scripts/TRANSFORM.md "Power: batteries, lasers, radio, mains").
 Pure, offline and shop-agnostic: no category data here (a category that sells a hold anyway names it in
 transform_shops.CategoryRules.power_ok). The owner's rule (2026-11-28): a product whose batteries come out is sold,
 the warehouse takes the batteries out before shipping and the description says they are not included ("сильно
-категорично урезать такие товары не стоит"); a built-in battery, a laser device, a radio device and a mains-only
-220 V device are held. So only words that say a battery cannot come out hold it: a rechargeable product with no word
-on removability is `rechargeable_unknown`, published with the note, for the warehouse to look at.
+категорично урезать такие товары не стоит"); a laser device, a radio device and a mains-only 220 V device are held.
+Two kinds of battery (the owner 2026-11-28, "речь именно про батареи (которые типа пальчиковые), а не аккумуляторы";
+ShopNShip's FAQ, read 2026-11-28: loose Li-ion cells are prohibited, new devices that contain them go by FedEx):
+  - `removable`: a dry cell (건전지, AA, AAA, CR2032, LR44) or a loose battery packed with the product (a power bank
+    in a set, a spare battery): the warehouse takes it out, the description says "Batteries not included";
+  - `built_in` / `rechargeable`: an accumulator inside the device (a built-in word, or a rechargeable, lithium, mAh,
+    USB-charging word): it ships inside the device, no note, no hold; the metafield tells the warehouse.
+A product that has both a dry cell and an accumulator is `removable` (the dry cells come out).
 
 Where a word counts (measured on fairwardgolf's 5,064 products, 2026-11-28): the title, the option values, the spec
 rows, the notice rows (strong), and the description's "label | value" rows whose label is about power (weak). Prose
@@ -14,7 +19,7 @@ and the images' OCR never count: there a rangefinder is a pocket ("거리측정�
 laser is the club's welding ("레이저 용접", 101435422:12769666975) and 충전 is a jacket's fill (충전재).
 
     screen(title, option_values, spec_rows, notice_rows, description) -> {
-        "batteries": "removable" | "rechargeable_unknown" | "built_in", "laser": True, "radio": True,
+        "batteries": "removable" | "built_in" | "rechargeable", "laser": True, "radio": True,
         "mains": "220V", "battery_only": True, "evidence": [{"where", "text"}]} | None
 (keys only when found; None when nothing is.)
 """
@@ -32,7 +37,7 @@ _NOT_INCLUDED_RE = re.compile(r"(?:배터리|건전지|batter(?:y|ies))\s*(?:포
 # a row's label and its value, joined "label:value" (spec, notice) or "label | value" (a description row): the review
 # of 2026-11-28 found {배터리: 내장형}, {배터리 분리: 불가}, "Battery | Built-in" read as no built-in word
 _SEP = r"\s*[:|]?\s*‎?\s*"
-# a battery said not to come out: only these words hold battery_built_in (the owner 2026-11-28: not too categorical)
+# a battery said not to come out: an accumulator inside the device, shipped with it (the owner 2026-11-28)
 _BUILT_IN_RE = re.compile(
     r"(?:내장|일체)\s*(?:형|식)?\s*(?:충전\s*식?\s*)?(?:리튬\s*(?:이온|폴리머)?\s*)?(?:배터리|밧데리)"
     r"|(?:배터리|밧데리)(?:\s*(?:형태|타입|종류|방식|유형|사양))?" + _SEP + r"(?:내장|일체\s*(?:형|식))|충전식\s*내장"
@@ -42,17 +47,18 @@ _BUILT_IN_RE = re.compile(
     r"|batter(?:y|ies)(?:\s+type)?\s*[:|]\s*‎?\s*(?:built[- ]?in|non[- ]?(?:removable|replaceable)|integrated)"
     r"|non[- ]?(?:removable|replaceable)\s+(?:[\w-]+\s+){0,2}batter"
     r"|batter(?:y|ies)\s+(?:is|are)\s+not\s+(?:removable|replaceable)", re.I)
-# a dry cell or a battery said to come out: published with the note
+# a dry cell, or a loose battery packed with the product: taken out at the warehouse, published with the note. A
+# replaceable rechargeable pack or an 18650 cell is an accumulator in the device (_CELL_RE), not this (2026-11-28)
 _REMOVABLE_RE = re.compile(
-    r"건전지"
-    r"|(?<![A-Za-z0-9])(?-i:AAA?|CR\d{1,4}A?|LR\d{2}|18650)\s*"
+    r"건전지|알카라인|코인\s*(?:전지|배터리)|수은\s*전지|dry\s*cells?|alkaline"
+    r"|(?<![A-Za-z0-9])(?-i:AAA?|CR\d{1,4}A?|LR\d{2})\s*"
     r"(?:건전지|배터리|전지|batter(?:y|ies)|[x×]\s*\d|\d\s*(?:개|ea|pcs))"
     r"|(?:배터리|batter(?:y|ies))\s*[:(]?\s*\d?\s*[x×]?\s*(?-i:AAA?|CR\d{1,4}A?|LR\d{2})(?![A-Za-z0-9])"
-    r"|(?:교체|분리|탈착)\s*(?:형|식|가능)?\s*(?:배터리|밧데리)|(?:배터리|밧데리)\s*(?:교체|분리|탈착)\s*(?:가능|형|식)"
-    r"|보조\s*배터리|(?:replaceable|removable)\s+batter", re.I)
-# a battery of unknown kind (a rechargeable cell, a bare "battery"): published with the note, the warehouse looks;
-# never 충전재 (fill)
+    r"|보조\s*배터리|(?:여분|예비|스페어)\s*(?:배터리|밧데리)|power\s*bank|spare\s+batter", re.I)
+# an accumulator not said to be built in (a rechargeable cell, a bare "battery", a replaceable pack): it ships in
+# the device (2026-11-28); never 충전재 (fill)
 _CELL_RE = re.compile(r"배터리|밧데리|리튬\s*(?:이온|폴리머)|충전\s*(?:식|기|케이블|시간|단자|포트)|USB\s*충전|\d\s*mAh"
+                      r"|(?:교체|분리|탈착)\s*(?:형|식|가능)?\s*(?:배터리|밧데리)|18650"
                       r"|lithium|li-?ion|batter(?:y|ies)|rechargeable", re.I)
 # the same in a description row, whose label already speaks of power: the row must name the cell
 _CELL_ROW_RE = re.compile(r"lithium|li-?ion|\d\s*mAh|batter(?:y|ies)\s*(?:type|powered)|배터리\s*(?:용량|타입|종류)"
@@ -110,7 +116,7 @@ _OPEN, _CLOSE = "([【", ")]】"
 # 101478380:13472156356, 2026-11-28), never the product (transform.HIDDEN_ROWS hides them too)
 PROMO_ROWS = frozenset({"사은품", "이벤트"})
 EVIDENCE_MAX = 80
-REMOVED = ("removable", "rechargeable_unknown")      # the batteries the warehouse takes out (batteries_removed)
+REMOVED = ("removable",)                # the batteries the warehouse takes out (batteries_removed)
 
 
 # ---- the screen ----
@@ -186,9 +192,9 @@ def screen(title: str | None, option_values: Iterable[str], spec_rows: Iterable[
     every = strong + weak
     out: PreparedPower = {}
     evidence: list[PreparedPowerEvidence] = []
-    for value, found in (("built_in", lambda: _first(_BUILT_IN_RE, every)),
-                         ("removable", lambda: _first(_REMOVABLE_RE, every)),
-                         ("rechargeable_unknown", lambda: _first(_CELL_RE, strong) or _first(_CELL_ROW_RE, weak))):
+    for value, found in (("removable", lambda: _first(_REMOVABLE_RE, every)),
+                         ("built_in", lambda: _first(_BUILT_IN_RE, every)),
+                         ("rechargeable", lambda: _first(_CELL_RE, strong) or _first(_CELL_ROW_RE, weak))):
         if hit := found():
             out["batteries"] = value
             evidence.append(hit)
@@ -224,8 +230,6 @@ def holds(power: PreparedPower | None) -> list[tuple[str, str]]:
     out = []
     if power.get("battery_only"):
         out.append(("battery_only", "the product is the battery itself: taken out, nothing is left to sell"))
-    if power.get("batteries") == "built_in":
-        out.append(("battery_built_in", "a battery that does not come out"))
     if power.get("laser"):
         out.append(("laser_device", "a laser device (FDA)"))
     if power.get("radio"):
@@ -236,6 +240,11 @@ def holds(power: PreparedPower | None) -> list[tuple[str, str]]:
 
 
 def batteries_removed(power: Mapping[str, Any] | None) -> bool:
-    """The warehouse takes the batteries out and the description says so (shopify_payload.BATTERY_NOTE): batteries
-    that come out, or of a kind no text tells (the warehouse looks)."""
+    """The warehouse takes the batteries out and the description says so (shopify_payload.BATTERY_NOTE): dry cells
+    or a loose battery; an accumulator in the device ships with it (2026-11-28)."""
     return (power or {}).get("batteries") in REMOVED
+
+
+def battery_ships(power: Mapping[str, Any] | None) -> bool:
+    """An accumulator ships inside the device (built_in, rechargeable): the description may say it is included."""
+    return (power or {}).get("batteries") in ("built_in", "rechargeable")

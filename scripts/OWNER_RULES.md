@@ -32,9 +32,10 @@ command (`--dry-run`, `store_diff.py` without `--adopt`, the lenses, `reprice.py
 and `sweep.py --confirm`: they cost nothing and change nothing in the store; not `--decline`, which is his no).
 `sweep.py --seed-sent` is the agent's own tool: it writes only the local baselines `publish/sent/`, sends nothing.
 
-Power (the owner, 2026-11-28; every shop and category, TRANSFORM.md "Power"): batteries that come out are sold, the
-warehouse takes them out and the description says "Batteries not included"; a built-in battery, a laser, a radio
-device, mains-only 220 V and the battery itself are held, unless he names the code for a category (`power_ok`).
+Power (the owner, 2026-11-28; every shop and category, TRANSFORM.md "Power"): dry cells (AA-type) and loose
+batteries are taken out at the warehouse and the description says "Batteries not included"; an accumulator inside
+the device ships with it (ShopNShip: FedEx carries new devices with Li-ion); a laser, a radio device, mains-only
+220 V and the battery itself are held, unless he names the code for a category (`power_ok`).
 
 Multi-packs (the owner, 2026-11-28; every shop and category, TRANSFORM.md "A multi-pack"): "1+1" and sets of several
 pieces are sold as listed, never dropped or held for it; the title says "2-Pack", the package and the price are n

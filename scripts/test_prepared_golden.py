@@ -20,7 +20,7 @@ skirt-only variant light, 8785829126's coat variants the row's) and a two-piece 
 11859686166, 11534592689, women's 12166562599) and SS (Callaway 11616404746), the Hangul ㅡ as a dash (5706906040;
 6672050974 then held: one chest for every size), a gender, a colour and a size in one value (Kasco 505840359).
 2026-11-28, the power screen (power.py), with their sidecars: Flextail's pump 13548176584 (Amazon's "Battery Type |
-Lithium-ion", nothing on removability: product.power rechargeable_unknown, note batteries_removed; held not_wedge_set
+Lithium-ion", an accumulator: product.power rechargeable, no note (2026-11-28); held not_wedge_set
 as before), and two that say nothing: Amazon's "배터리 포함 | 아니요" (9892559800), PGM's bag named 레이저 (6502624011).
 2026-11-28, multi-packs sold as listed, with their sidecars: Heal Creek's "[1+1]" travel covers 11146858238 (two soft
 covers in one carton, 1100 / 1400 g, 38 x 28 x 16 cm) and 김영주골프's "1+1" pants 13094035472 (two pairs, note

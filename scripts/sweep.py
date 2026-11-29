@@ -64,6 +64,7 @@ from typing import Any, Iterable, Mapping
 
 import apparel_sizes
 import describe
+import power
 import publish as P
 import shop_stores
 import shopify_payload as sp
@@ -280,17 +281,19 @@ def hangul(english: dict[str, str]) -> list[str]:
     return [f"{where}: {text}" for where, text in english.items() if HANGUL_RE.search(text or "")]
 
 
-def description_patterns(texts: list[str], imported: bool = False) -> list[str]:
+def description_patterns(texts: list[str], imported: bool = False, battery_ships: bool = False) -> list[str]:
     """describe.packet_free_problems (problems() but the numbers and the origin, which need what the model was given)
     on each text of the stored description (`texts`: text_of(the html)). Hangul alone is text.hangul's, not here.
     `imported`: the product's describe profile writes "Imported." for a garment whose country is not decided (US
     textile labelling; describe.settle lets it through): that line is no finding (2026-11-19, the knit pilot: 9 false
-    "shop talk: Imported" findings)."""
+    "shop talk: Imported" findings). `battery_ships`: the product's accumulator ships inside it (power.battery_ships,
+    2026-11-28): a sentence saying its battery is included is no finding."""
     out = []
     for text in texts:
         if imported and text.strip().rstrip(".").lower() == "imported":
             continue
-        why = [w for w in describe.packet_free_problems(text) if w != "not English" or describe._CJK_RE.search(text)]
+        why = [w for w in describe.packet_free_problems(text, battery_ships=battery_ships)
+               if w != "not English" or describe._CJK_RE.search(text)]
         if why:
             out.append(f"{', '.join(why)}: {text}")
     return out
@@ -510,7 +513,8 @@ def run(shop: str, shops_root: str = P.SHOPS_ROOT, keys: Iterable[str] | None = 
             if other:
                 hit("description.old_brand", key, f"{', '.join(other)} (vendor {vendor or 'none'}): {lead}")
             # 5. describe.py's packet-free checks
-            bad = description_patterns(parts, _imported(p, row.get("origin")))
+            bad = description_patterns(parts, _imported(p, row.get("origin")),
+                                       power.battery_ships((p.get("product") or {}).get("power")))
             if bad:
                 hit("description.patterns", key, "; ".join(bad))
             # 6. the packet changed since (what describe.py --offline --published counts as stale)
@@ -746,7 +750,8 @@ def text_findings(product_input: Mapping[str, Any], vendor: str, prepared: dict[
         out.add("text.hangul")
     if parts and other_brand(first_sentence(parts), vendor, prepared, brands):
         out.add("description.old_brand")
-    if parts and description_patterns(parts, _imported(prepared, origin)):
+    if parts and description_patterns(parts, _imported(prepared, origin),
+                                      power.battery_ships((prepared.get("product") or {}).get("power"))):
         out.add("description.patterns")
     return out
 

@@ -182,7 +182,7 @@ def test_a_split_value_orders_the_sellers_whole_value():
     assert (second["optionsKo"], second["sizeKo"]) == (["빨강", "여성 M(66)"], "여성 M(66)")
 
 
-@pytest.mark.parametrize("batteries", ["removable", "rechargeable_unknown"])
+@pytest.mark.parametrize("batteries", ["removable"])
 def test_batteries_taken_out_add_the_note_and_the_power_field(batteries):
     """The owner 2026-11-28 (power.py): the warehouse takes the batteries out; the description says so in code's
     words, after describe's text and before a size chart; fairwardgolf.power tells the warehouse what to take out."""
@@ -196,6 +196,18 @@ def test_batteries_taken_out_add_the_note_and_the_power_field(batteries):
         "schemaVersion": "fairwardgolf-power/1", "batteries": batteries, "evidence": evidence}
     assert ("fairwardgolf", "power") not in sp.stale(out)
     assert _build(prepared, translated, placement)["descriptionHtml"] == sp.BATTERY_NOTE     # no describe row
+
+
+@pytest.mark.parametrize("batteries", ["built_in", "rechargeable"])
+def test_an_accumulator_gets_the_power_field_but_no_note(batteries):
+    """An accumulator ships inside the device (the owner 2026-11-28): no note; fairwardgolf.power tells the warehouse
+    the parcel carries lithium (FedEx)."""
+    prepared, translated, placement = _product()
+    evidence = [{"where": "spec", "text": "배터리 종류:Lithium-ion"}]
+    prepared["product"]["power"] = {"batteries": batteries, "evidence": evidence}
+    out = _build(prepared, translated, placement, description_html="<p>A pump.</p>")
+    assert out["descriptionHtml"] == "<p>A pump.</p>"
+    assert json.loads(_mf(out["metafields"], "fairwardgolf", "power")["value"])["batteries"] == batteries
 
 
 def test_a_held_power_sold_by_the_category_has_its_field_and_no_note():

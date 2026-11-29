@@ -92,8 +92,8 @@ class CategoryRules:
                                          # among its designs, 13762280030; a pants listing selling a polo, 5534297375);
                                          # a note off_section_variants_left_out names them; when every variant has
                                          # the word nothing is left out and the product holds off_section_variant
-    power_ok: tuple[str, ...] = ()        # the power holds this category sells anyway (power.py: battery_built_in,
-                                         # laser_device, radio_device, mains_220v, battery_only), each on the owner's
+    power_ok: tuple[str, ...] = ()        # the power holds this category sells anyway (power.py: laser_device,
+                                         # radio_device, mains_220v, battery_only), each on the owner's
                                          # word, dated; () in every category today (the owner 2026-11-28: batteries
                                          # that come out are sold with a note, the rest held), e.g. a rangefinder
                                          # category ("laser_device", "radio_device")

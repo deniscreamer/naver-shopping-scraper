@@ -80,7 +80,6 @@ writes `status: held`, no codes of its own), not placed, not published. Where to
 | `random_design` | transform | every category (the owner 2026-11-28): a random design or colour sent, the buyer cannot choose: the title or an option name says it (랜덤, 랜덤발송, 색상랜덤, random: `transform._RANDOM_RE`), or every variant's value does; a random variant beside named ones is left out instead (note `random_variants_left_out`: Honma 5543663553 "캐디백 색상 랜덤", Tinkerbellu 9330242845 "...(건백 색상랜덤)"); a gift's random colour (증정, 사은품, 서비스, 덤 as a word, in the same bracket, in the clause between , / + | outside its brackets, or just before the random bracket: "골프공 증정(색상랜덤)") and the description are never read; a bracket is a clause of its own ("[사은품증정] 골프 장갑 색상랜덤" holds), 덤 inside a word (스타덤, 덤플링, 프리덤, 킹덤) is no gift (review 2026-11-28) | nothing: the shop sells what the buyer chooses |
 | `knock_off` | transform (also run-level, `run_transform.py`) | every category (the owner 2026-11-28): a knock-off's word in the title or a variant value (패러디, 레플리카, 미러급, 정품아님, 이미테이션, 짝퉁, replica: `transform._KNOCKOFF_RE`; never 가품 alone, a refund promise), or, run-level, a dictionary or shop brand followed by 스타일 / 느낌 or a glued st ("말본 스타일", "타이틀리스트st": `transform.knock_off_after_brand`; a longer brand at the same place wins, 윈윈스타일; never "로그ST", "ST-MAX", "블레이드 스타일", "탁월한 느낌") | nothing; a real brand's product read so: the words in `transform.py`, with a case in `scripts/test_transform.py` |
 | `made_to_order` | transform | every category (the owner 2026-11-28): engraving or printing to order in the title or in every variant, a word of personalisation needed (이름 / 성함 / 문구 / 네임 / 사진 각인 or 새김, 원하는 / 주문 / 개인 / 커스텀 / 맞춤 각인, 이니셜 각인 / 새김 / 입력 / 자수, 각인 서비스 / 가능 / 추가 / 문의 / 있음 / O / (+N원), 사진 인쇄, 레이저 마킹: `transform._MADE_TO_ORDER_RE`; a value read with its option's name, "각인": "추가"); a bare 이니셜 / 각인 / 새김 is a stock letter or logo ("이니셜 A", "로고 각인"), and the no-engraving values are plain (무각인 / 미각인, 각인(없음), 각인 선택 안함, 각인 필요없음 / 불필요, 각인 X, 각인없이: `transform._NO_ENGRAVING_RE`, review 2026-11-28); an engraved variant beside plain ones is left out instead (note `made_to_order_left_out`), also when the title offers it ("각인가능"); never the bare 커스텀 / 주문제작 / 커스텀오더 (a club built to order: PING Prodi G 11235349742, Zestaim 11325739744), a 자수 / 레터링 design, or the text fields (a free name sticker: `personalization`) | nothing: the shop sells no personalised goods |
-| `battery_built_in` | transform | every category (the owner 2026-11-28, `power.py`): a battery the texts say does not come out (내장 / 일체형 배터리, 배터리 내장, 충전식 내장, 배터리 분리 불가, built-in battery, non-removable) in the title, an option value, a spec or notice row or a description power row, also split across a row's label and value ({배터리: 내장형}, {배터리 형태: 일체형}, {배터리 분리: 불가}, "Battery \| Built-in": the review of 2026-11-28). A rechargeable word alone (리튬, 충전식, mAh, Lithium-ion: the pump 13548176584) is no hold: `rechargeable_unknown`, sold with the battery note | look at the page: the battery comes out, the owner's word; built-in batteries sold in a category: its `power_ok` |
 | `laser_device` | transform | every category (2026-11-28, `power.py`): a laser device, FDA (레이저 거리측정기 / 포인터 / 레벨 / 모듈 / 등급, 거리측정기, class 2 laser, laser rangefinder); never a bare 레이저 (welding 12769666975, PGM's bag 6502624011), a case or pocket for a rangefinder (거리측정기 포켓 / 파우치 / 케이스, a feature word between them skipped: 마그네틱 케이스, 정품 케이스), a gift in its own bracket or clause (사은품 rows, "거리측정기(추첨)": 13472156356, "+ 거리측정기 증정"); a feature word alone is the device's (거리측정기 마그네틱 / 자석 부착형 / 클립형 / 케이스 포함), a promo word of the device's own title too ("... 거리측정기 사은품증정", "... 정품 이벤트") | nothing; a rangefinder category: `power_ok` on the owner's word |
 | `radio_device` | transform | every category (2026-11-28, `power.py`): a radio device, FCC (블루투스, Bluetooth, 와이파이, Wi-Fi, 2.4GHz, 전파인증, KC radio numbers R-R- / R-C- / MSIP- / KCC-, 무선 이어폰 / 스피커 / 충전 / 리모컨 / 마이크 / 연결) | nothing; such a category: `power_ok` on the owner's word |
 | `mains_220v` | transform | every category (2026-11-28, `power.py`): 220 V stated (AC 220V, 220V 전용, 정격전압 220V, 220볼트) and no 100-240 V / 110 V / 프리볼트 / USB / 5 V anywhere; a plug or cord word alone (콘센트, 전원 코드 / 케이블) never holds (the review of 2026-11-28: "USB 전원 케이블 (5V)", a net's "전원 코드 정리 밴드") | nothing: a US buyer has 110 V |
@@ -604,8 +603,11 @@ link. The report says how many were dropped. The step is pure: same products in,
 
 The owner (2026-11-28): "если это товар в котором можно вытащить литий-ионные батареи ... на складе доставать эти
 батарейки, а вот на карточке товара нужно в описании добавить, что батарейки не включены"; not too categorical, and
-for every shop and category. He agreed to hold lasers, radio devices and mains-only 220 V. `power.py` (pure,
-shop-agnostic) screens every product in `prepare()`:
+for every shop and category. He agreed to hold lasers, radio devices and mains-only 220 V. Then (2026-11-28): "речь
+именно про батареи (которые типа пальчиковые), а не аккумуляторы. попробуй это как то различать"; ShopNShip's FAQ
+(read 2026-11-28): loose Li-ion cells are prohibited, new devices that contain them go by FedEx. So dry cells and
+loose batteries come out, an accumulator ships inside the device. `power.py` (pure, shop-agnostic) screens every
+product in `prepare()`:
 
 - **Where a word counts**: the title, the option values kept, the spec rows (not Naver's 사은품 / 이벤트 rows: a set's
   gift rangefinder, 젝시오14 13472156356) and the notice rows (strong); the description's "label | value" or "label :
@@ -620,17 +622,21 @@ shop-agnostic) screens every product in `prepare()`:
   first: a form field, it says nothing.
 - **`product.power`** `{batteries, laser, radio, mains, battery_only, evidence: [{where, text}]}` (`shop_types.
   PreparedPower`), each key only when found; no `power` key at all when nothing is (every record without it is as it
-  was: no resend). `batteries`: `built_in` (only the explicit words of the `battery_built_in` row), else `removable` (건전지,
-  AA / AAA / CR2032 / LR44 / 18650 cells, 교체형 / 분리형 / 탈착형 배터리, 보조배터리, replaceable / removable battery),
-  else `rechargeable_unknown` (a bare 배터리 / battery, 리튬 이온, 충전식, USB 충전, mAh, Lithium-ion: the warehouse
-  looks; the pump 13548176584, "Battery Type | Lithium-ion").
-- **Removable or unknown**: sold; note `batteries_removed` ("<batteries> (<evidence>)"); the payload appends
+  was: no resend). `batteries`: `removable` (a dry cell: 건전지, 알카라인, 코인전지, AA / AAA / CR2032 / LR44 cells,
+  alkaline, dry cell; or a loose battery packed with the product: 보조배터리, 여분 / 예비 / 스페어 배터리, power bank,
+  spare battery; first, so a remote's AAA beside a rechargeable device is `removable`), else `built_in` (내장 / 일체형
+  배터리, 배터리 내장, 충전식 내장, 배터리 분리 불가, built-in battery, non-removable, also split across a row's label
+  and value: {배터리: 내장형}, "Battery \| Built-in"), else `rechargeable` (a bare 배터리 / battery, 리튬 이온, 충전식,
+  USB 충전, mAh, Lithium-ion, 교체형 / 분리형 배터리, 18650: the pump 13548176584, "Battery Type | Lithium-ion").
+- **Removable**: sold; note `batteries_removed` ("<batteries> (<evidence>)"); the payload appends
   `shopify_payload.BATTERY_NOTE` to the description and writes `fairwardgolf.power` for the warehouse
   ([PUBLISH.md](PUBLISH.md)); describe.py's hint says never to call them included ([DESCRIBE.md](DESCRIBE.md)).
-- **Held**: `battery_built_in`, `laser_device`, `radio_device`, `mains_220v`, `battery_only` (Held codes), each sold
+- **Built-in or rechargeable**: sold, no note; `fairwardgolf.power` tells the warehouse the parcel carries lithium
+  inside a device (FedEx); describe may say the battery is included (`power.battery_ships`).
+- **Held**: `laser_device`, `radio_device`, `mains_220v`, `battery_only` (Held codes), each sold
   anyway in a category whose `CategoryRules.power_ok` names it (on the owner's word, dated; `()` everywhere today).
 - **Measured** (2026-11-28, the 5,064 prepared products of fairwardgolf with their collected rows): one product has
-  `power`, the held pump 13548176584 (`rechargeable_unknown`, no new hold: it stays held `not_wedge_set`); 0 live
+  `power`, the held pump 13548176584 (`rechargeable` since the split of 2026-11-28, no new hold: it stays held `not_wedge_set`); 0 live
   products change. The false positives the rules keep out: 레이저 welding / milling / etching (15 live), rangefinder
   pockets in prose (13 live), PGM's bag "레이저" (6502624011), 충전재 (fill, ~230), "AA컵" (13734339034) and the option
   index "AA. 하얀색" (12584340779), Amazon's "배터리 포함 | 아니요" (2 live), the KC 전기용품 boilerplate in the notice and

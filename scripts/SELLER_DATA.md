@@ -547,8 +547,8 @@ Code: `transform.prepare`, `brand_fallback.py` (2026-11-08).
   안전관리대상 제품입니다 … 일체 책임은 판매자에게") are boilerplate on 12 live products, no device. A bag's
   "거리측정기 포켓" (PING 8865393860) is a pocket, a set's 사은품 row "보이스캐디 거리측정기(추첨)" (젝시오14 13472156356) a
   prize, 레이저 on a club its welding ("정밀 주조 + 레이저 용접", 12769666975): none is a laser device. Amazon's
-  "Battery Type | Lithium-ion" (the pump 13548176584) says nothing on whether the battery comes out:
-  `rechargeable_unknown`, sold with the note.
+  "Battery Type | Lithium-ion" (the pump 13548176584) is an accumulator: `rechargeable`, it ships in the
+  device, no note (2026-11-28).
 
 ### Description cleanup
 

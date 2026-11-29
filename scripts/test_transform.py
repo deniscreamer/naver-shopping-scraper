@@ -1776,10 +1776,10 @@ def _spec(label, value):
     return change
 
 
-def test_a_built_in_battery_holds_the_product():
+def test_a_built_in_battery_ships_in_the_device():
+    # an accumulator ships inside the device (the owner 2026-11-28; ShopNShip: new devices with Li-ion go by FedEx)
     p = prep("12945108653", _spec("배터리", "내장 리튬이온 배터리 3.7V"))
-    assert p["status"] == "held" and [h["code"] for h in p["held"]] == ["battery_built_in"]
-    assert p["product"]["power"]["batteries"] == "built_in"
+    assert p["status"] == "ready" and p["product"]["power"]["batteries"] == "built_in"
     assert "batteries_removed" not in [n["code"] for n in p["notes"]]
 
 
@@ -1799,17 +1799,17 @@ def test_removable_batteries_note_and_field():
     assert p["product"]["power"] == {"batteries": "removable", "evidence": [{"where": "spec", "text": "전원:AAA 건전지 2개"}]}
 
 
-def test_a_rechargeable_product_is_published_with_the_note():
-    # no word on whether the battery comes out (the pump 1100152201:13548176584's rows): not held, the note
+def test_a_rechargeable_product_ships_without_the_note():
+    # an accumulator (the pump 1100152201:13548176584's rows): not held, no note, it ships in the device
     p = prep("12945108653", _spec("배터리 종류", "Lithium-ion"))
-    assert p["status"] == "ready" and p["product"]["power"]["batteries"] == "rechargeable_unknown"
-    assert "batteries_removed" in [n["code"] for n in p["notes"]]
+    assert p["status"] == "ready" and p["product"]["power"]["batteries"] == "rechargeable"
+    assert "batteries_removed" not in [n["code"] for n in p["notes"]]
 
 
 def test_no_power_field_without_evidence():
     p = prep("12945108653")                            # XXIO 13: nothing of power
     assert "power" not in p["product"]
-    assert not {"battery_built_in", "laser_device", "radio_device", "mains_220v", "battery_only"} & \
+    assert not {"laser_device", "radio_device", "mains_220v", "battery_only"} & \
         {h["code"] for h in p["held"]}
 
 

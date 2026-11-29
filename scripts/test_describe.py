@@ -272,7 +272,8 @@ def test_what_cannot_be_shown(text, why):
     ("Includes a case; batteries sold separately.", False), ("Comes with no batteries.", False),
 ])
 def test_a_sentence_saying_batteries_are_included_is_cut(text, cut):
-    """We never ship batteries: the warehouse takes them out (power.py, the owner 2026-11-28), every product."""
+    """Dry cells never ship: the warehouse takes them out (power.py, the owner 2026-11-28), every product but one
+    whose accumulator ships inside it (battery_ships, below)."""
     assert any(w.startswith("batteries included") for w in D.packet_free_problems(text)) is cut, text
 
 
@@ -287,6 +288,20 @@ def test_a_battery_in_whats_included_is_cut(item, cut):
     done = D.settle(answer, GOLF, pkt)
     assert (done["fields"]["included"] == []) is cut, done["dropped"]
     assert any(w.startswith("batteries included") for w in D.packet_free_problems(item, in_box=True)) is cut
+
+
+def test_an_accumulator_that_ships_may_be_called_included():
+    """An accumulator ships inside the device (power.battery_ships, the owner 2026-11-28): the sentence is true."""
+    text = "Comes with a built-in rechargeable battery and a USB cable."
+    assert any(w.startswith("batteries included") for w in D.packet_free_problems(text))
+    assert D.packet_free_problems(text, battery_ships=True) == []
+    pkt = {"message": "Title: Air Pump", "title": "Air Pump", "origin": None, "battery_ships": True}
+    answer = {"intro": "Air Pump is a pump.", "included": ["Pump", "Rechargeable lithium-ion battery"], "highlights": []}
+    assert D.settle(answer, GOLF, pkt)["fields"]["included"] == ["Pump", "Rechargeable lithium-ion battery"]
+    fx = load("8974646004")
+    prepared = {**fx["prepared"], "product": {**fx["prepared"]["product"], "power": {"batteries": "built_in"}}}
+    assert D.packet(prepared, fx["translated"], fx["blocks"], None, "Fairward Golf")["battery_ships"] is True
+    assert packet("8974646004")["battery_ships"] is False
 
 
 def test_the_battery_hint_reaches_only_a_product_with_the_note():

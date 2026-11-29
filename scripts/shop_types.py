@@ -155,7 +155,7 @@ class PreparedPowerEvidence(TypedDict):
 class PreparedPower(TypedDict, total=False):
     """product.power: power.screen's answer (2026-11-28), a key only when found; the product has no `power` when no
     text says anything of power."""
-    batteries: str                     # removable | rechargeable_unknown | built_in
+    batteries: str                     # removable (taken out) | built_in | rechargeable (ship in the device)
     laser: bool
     radio: bool
     mains: str                         # "220V"

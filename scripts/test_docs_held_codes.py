@@ -116,7 +116,7 @@ def test_the_scan_finds_codes() -> None:
     code = code_side()
     assert {("transform", "single_only"), ("transform", "agency_no_brand"), ("transform", "collect_incomplete"),
             ("placement", "unresolved"), ("placement", "no_profile"), ("dedupe", "duplicate_of"),
-            ("transform", "battery_built_in"), ("transform", "battery_only")} <= code
+            ("transform", "laser_device"), ("transform", "battery_only")} <= code
 
 
 def test_doc_table_matches_the_code() -> None:

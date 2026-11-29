@@ -13,10 +13,6 @@
   {
    "code": "purchase_agency",
    "detail": "구매대행 in the specs / notice / delivery policy"
-  },
-  {
-   "code": "batteries_removed",
-   "detail": "rechargeable_unknown (description_row: Power Source | Battery Powered)"
   }
  ],
  "source": {
@@ -132,7 +128,7 @@
    }
   ],
   "power": {
-   "batteries": "rechargeable_unknown",
+   "batteries": "rechargeable",
    "evidence": [
     {
      "where": "description_row",
