@@ -674,6 +674,11 @@ Research 2026-11-07 on the 50 fixture products, then the runs dated below. Code:
   none of them is engraving to order. "가품일 경우 100% 환불" is a guarantee, not a knock-off (25 descriptions); 윈윈스타일
   is a brand (4925277442), "블레이드 스타일" (13261490700), "로그ST" (Callaway Rogue ST, 6415415160), "ST-MAX"
   (11528356176), "(ST)" for steel (11273550521) and "탁월한 느낌" (13605472374) are no look-alike.
+  Review 2026-11-28: a gift word with no separator stands in 24 prepared titles (13651312197 "[사은품증정] 아디다스 ...",
+  12965275150 "[퍼터증정] 젝시오14 ..."), 덤 inside the brand 스타덤 (5731972465) and 덤플링 (13762640879): a bracket is its own
+  clause, 덤 a gift only as a word. 이니셜 is also a stock design (the knit 7362267520 "이니셜로고", the jacket 11748923863
+  "이니셜 패턴", stand-bag leg holders and handle covers 9521133380 "이니셜 레그홀더" in the 50002791 jobs, all screened out):
+  engraving to order needs a word of personalisation.
 
 ## Open questions (defaults taken, not yet confirmed by the owner)
 - Settled 2026-11-11: delivery, duty and margin are inside the price of a shop with the rule (scripts/PRICE.md,

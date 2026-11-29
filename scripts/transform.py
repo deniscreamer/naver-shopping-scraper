@@ -2020,32 +2020,85 @@ def _split_joined(ov: dict[str, Any], asian: bool = False) -> None:
 # or an option name saying it holds the product (random_design); a variant value saying it is left out (note
 # random_variants_left_out), the product held only when every variant says it: Honma D1 5543663553 "캐디백 색상
 # 랜덤" beside four named colours, Tinkerbellu 9330242845 "...4구x스탠딩건백(건백 색상랜덤)" six of 13 values. A gift's
-# random colour is never read: 증정 / 사은품 / 서비스 / 덤 in the same clause ("골프공 증정(색상랜덤)", 14 descriptions
-# "클러치백 증정 (색상랜덤발송)"; the description is not read at all). 덤 never inside 랜덤 itself.
+# random colour is never read: 증정 / 사은품 / 서비스 / 덤 in the same bracket, in the same clause (between , / + |)
+# outside the brackets, or just before the random bracket ("골프공 증정(색상랜덤)", 14 descriptions "클러치백 증정
+# (색상랜덤발송)"; the description is not read at all). A bracket is a clause of its own (review 2026-11-28: the whole
+# title was read as one clause, and 24 prepared titles carry a gift word with no separator, 13651312197 "[사은품증정]
+# 아디다스 ...": "[사은품증정] 골프 장갑 색상랜덤" holds). 덤 only as a word ("덤으로", "덤 증정", "(덤)"): never in 랜덤,
+# 덤벨, the brand 스타덤 (5731972465 "카타나 스타덤골프"), 덤플링 (13762640879 "... 덤플링 웨지"), 프리덤, 킹덤.
 _RANDOM_RE = re.compile(r"랜덤|random", re.I)
-_RANDOM_GIFT_RE = re.compile(r"증정|사은품|서비스|(?<!랜)덤(?!벨)")
+_RANDOM_GIFT_RE = re.compile(r"증정|사은품|서비스|(?<![가-힣])덤(?:으로|이|을|도)?(?![가-힣])")
 _CLAUSE_SEP_RE = re.compile(r"[,/+|]")
+_OPENING, _CLOSING = "([{【<", ")]}】>"
 # A knock-off's plain words (the brand + 스타일 / 느낌 / st rule is run-level: knock_off_after_brand). 가품 alone is
 # no such word (25 descriptions promise "가품일 경우 100% 환불"), nor 풍 (방풍, windproof, in 30 live titles).
 _KNOCKOFF_RE = re.compile(r"패러디|레플리카|미러급|정품\s*아님|이미테이션|짝퉁|replica", re.I)
 # Engraving or printing to order: never the bare 커스텀 / 주문제작 / 커스텀오더 (a club built or fitted to order: PING
 # Prodi G junior 11235349742, Zestaim "커스텀 주문제작 모듀스3" 11325739744, the shaft "SR-커스텀 오더" of 13226428596,
-# the owner 2026-11-28), never 무각인 (no engraving: 13736756215), never a 자수 / 레터링 design ("b타입-자수 레터링(블랙)"
-# 5859729036) and never the name-sticker text fields (personalization, 111 live products): not read here.
+# the owner 2026-11-28), never a 자수 / 레터링 design ("b타입-자수 레터링(블랙)" 5859729036) and never the name-sticker
+# text fields (personalization, 111 live products): not read here. A word of personalisation is needed (review
+# 2026-11-28): a bare 이니셜 / 각인 / 새김 is a stock letter or a factory logo (an alphabet ball marker "이니셜 A", "로고
+# 각인 퍼터 커버", the knit 7362267520 "이니셜로고" and the jacket 11748923863 "이니셜 패턴" in the shop's jobs).
 _MADE_TO_ORDER_RE = re.compile(
-    r"(?<!무)각인(?!\s*(?:없|안\s*함|불가|미|x(?![a-z])))|이니셜|(?:이름|성함|문구|네임|사진|포토)\s*(?:각인|새김|인쇄|프린팅|자수)"
-    r"|새김|(?:사진|포토)\s*인쇄|레이저\s*마킹", re.I)
+    r"(?:이름|성함|문구|네임|사진|포토)\s*(?:각인|새김|인쇄|프린팅|자수)|이니셜\s*(?:각인|새김|입력|자수|인쇄|프린팅)"
+    r"|(?:원하는|주문|개인|커스텀|맞춤)\s*(?:[가-힣a-z]{1,4}\s*)?(?:각인|새김)"
+    r"|(?:각인|새김)\s*[(\[]?\s*(?:서비스|가능|추가|문의|신청|주문|제작|있음|o(?![a-z])|\+)"
+    r"|(?:사진|포토)\s*인쇄|레이저\s*마킹", re.I)
+# The usual no-engraving values, read out before _MADE_TO_ORDER_RE (review 2026-11-28: "각인(없음)" beside "각인 추가"
+# held the whole product): 무각인 (13736756215) / 미각인 / 비각인 / 노각인, 각인 (선택 / 신청 / 여부) 없음 / 안 함 /
+# 불가 / 불필요 / 필요없음 / X / NO, 각인없이, 이니셜 없음.
+_NO_ENGRAVING_RE = re.compile(
+    r"(?:무|미|비|노)\s*(?:각인|이니셜|새김)"
+    r"|(?:각인|이니셜|새김)\s*(?:여부|선택|신청|서비스)?\s*[(\[:\-]?\s*"
+    r"(?:없|안\s*(?:함|해|하)|불가|불필요|필요\s*없|미|x(?![a-z])|no(?![a-z]))[^)\]\s,/]*[)\]]?", re.I)
+
+
+def _made_to_order(text: str | None) -> "re.Match[str] | None":
+    """The words of `text` that engrave or print to order, its no-engraving values read out first -> the match."""
+    return _MADE_TO_ORDER_RE.search(_NO_ENGRAVING_RE.sub(" ", text or ""))
+
+
+def _segments(clause: str) -> list[tuple[int, int, bool]]:
+    """`clause` cut into its outer brackets and the text between them -> [(start, end, bracketed)]; a bracket left
+    open runs to the end."""
+    out: list[tuple[int, int, bool]] = []
+    depth, start = 0, 0
+    for i, ch in enumerate(clause):
+        if ch in _OPENING:
+            if depth == 0:
+                if i > start:
+                    out.append((start, i, False))
+                start = i
+            depth += 1
+        elif ch in _CLOSING and depth:
+            depth -= 1
+            if depth == 0:
+                out.append((start, i + 1, True))
+                start = i + 1
+    if start < len(clause):
+        out.append((start, len(clause), depth > 0))
+    return out
 
 
 def _random_said(text: str | None) -> str | None:
-    """The clause of `text` (between , / + |) that sends a random design or colour, not a gift's -> that clause."""
-    for m in _RANDOM_RE.finditer(text or ""):
-        cuts = [c.start() for c in _CLAUSE_SEP_RE.finditer(text or "")]
+    """The clause of `text` (between , / + |) that sends a random design or colour, not a gift's -> that clause. The
+    gift's words count in the same bracket, in the clause outside its brackets, or just before the random bracket."""
+    text = text or ""
+    cuts = [c.start() for c in _CLAUSE_SEP_RE.finditer(text)]
+    for m in _RANDOM_RE.finditer(text):
         start = max([c + 1 for c in cuts if c < m.start()], default=0)
-        end = min([c for c in cuts if c >= m.end()], default=len(text or ""))
-        clause = (text or "")[start:end].strip()
-        if not _RANDOM_GIFT_RE.search(clause):
-            return clause
+        end = min([c for c in cuts if c >= m.end()], default=len(text))
+        clause = text[start:end]
+        segments = _segments(clause)
+        k = next(k for k, (a, b, _) in enumerate(segments) if a <= m.start() - start < b)
+        a, b, bracketed = segments[k]
+        if bracketed:
+            before = next((clause[x:y] for x, y, _ in reversed(segments[:k]) if clause[x:y].strip()), "")
+            context = clause[a:b] + " " + before
+        else:
+            context = " ".join(clause[x:y] for x, y, inside in segments if not inside)
+        if not _RANDOM_GIFT_RE.search(context):
+            return clause.strip()
     return None
 
 
@@ -2109,12 +2162,25 @@ def shared_title_rules(ov: dict[str, Any], title: str | None) -> tuple[list[dict
         held.append({"code": "random_design", "detail": f"every variant random: {next(x for x in values if _random_said(x))!r}"[:200]})
     elif gone := _drop_variants(ov, _random_said):
         notes.append({"code": "random_variants_left_out", "detail": gone})
-    if m := _MADE_TO_ORDER_RE.search(title or ""):
-        held.append({"code": "made_to_order", "detail": f"the title: {m.group(0)!r}"})
-    elif _every_variant(ov, _MADE_TO_ORDER_RE.search):
-        held.append({"code": "made_to_order", "detail": f"every variant made to order: {next(x for x in values if _MADE_TO_ORDER_RE.search(x))!r}"[:200]})
-    elif gone := _drop_variants(ov, _MADE_TO_ORDER_RE):
+    # a value is read with its option's name too ("각인": 없음 / 추가); the title's engraving offered as a variant beside
+    # the plain one ("각인가능 볼마커": 각인(없음) / 각인 추가) is that variant left out, not the product held (#8)
+    names: dict[str, list[str]] = {}
+    for o in ov["options"]:
+        for x in o.get("values_ko") or []:
+            names.setdefault(str(x), []).append(str(o.get("name_ko") or ""))
+
+    def engraved(x: str) -> "re.Match[str] | None":
+        return _made_to_order(x) or next(filter(None, (_made_to_order(f"{n} {x}") for n in names.get(x, []))), None)
+
+    m = _made_to_order(title)
+    if _every_variant(ov, engraved):
+        said = f"the title: {m.group(0)!r}" if m else \
+            f"every variant made to order: {next(x for x in values if engraved(x))!r}"
+        held.append({"code": "made_to_order", "detail": said[:200]})
+    elif gone := _drop_variants(ov, engraved):
         notes.append({"code": "made_to_order_left_out", "detail": gone})
+    elif m:
+        held.append({"code": "made_to_order", "detail": f"the title: {m.group(0)!r}"})
     return held, notes
 
 

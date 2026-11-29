@@ -1663,6 +1663,97 @@ def test_shared_rules_leave_real_titles_alone(title):
     assert not {"random_design", "knock_off", "made_to_order"} & {h["code"] for h in p["held"]}, title
 
 
+def _values(index, new):
+    """Axis `index`'s values renamed by `new` (old -> new) in every variant row (8514409092)."""
+    def change(line):
+        for r in line["specs"]["options"]["variants"]:
+            if r["options"][index] in new:
+                r["options"] = [*r["options"][:index], new[r["options"][index]], *r["options"][index + 1:]]
+    return change
+
+
+@pytest.mark.parametrize("plain", ["각인(없음)", "각인 선택 안함", "미각인", "각인 필요없음", "각인 X", "각인없이",
+                                   "각인 안 함", "각인 : 없음", "각인 불필요"])
+def test_a_no_engraving_value_is_sold_and_the_engraved_one_left_out(plain):
+    """Review 2026-11-28 #8: the usual no-engraving values beside "각인 추가" are the plain variant, sold; only the
+    engraved one is left out (before: the plain value also read as engraving, the whole product held)."""
+    base = prep("8514409092")
+    gone = sum(v["options_ko"][2] == "A 블랙백" for v in base["product"]["variants"])
+    p = prep("8514409092", _values(2, {"0. 그레이트 블랙백": plain, "A 블랙백": "각인 추가"}))
+    assert p["status"] == "ready", p["held"]
+    assert [n["detail"] for n in p["notes"] if n["code"] == "made_to_order_left_out"] == [f"{gone} variants: 각인 추가"]
+    assert plain in p["product"]["options"][2]["values_ko"]
+    assert len(p["product"]["variants"]) == len(base["product"]["variants"]) - gone
+
+
+@pytest.mark.parametrize("engraved", ["각인 추가", "각인 O", "각인 있음", "각인(+3000원)", "이니셜 각인", "이름 새김",
+                                      "커스텀 각인", "각인 서비스"])
+def test_an_engraving_variant_beside_none_is_left_out(engraved):
+    ov = {"options": [{"name_ko": "각인", "values_ko": ["각인 선택 안함", engraved]}],
+          "variants": [{"options_ko": ["각인 선택 안함"]}, {"options_ko": [engraved]}]}
+    held, notes = transform.shared_title_rules(ov, "자석 볼마커")
+    assert held == [] and notes == [{"code": "made_to_order_left_out", "detail": f"1 variants: {engraved}"}]
+    assert ov["variants"] == [{"options_ko": ["각인 선택 안함"]}]
+
+
+def test_an_engraving_option_reads_its_name_with_the_value():
+    """An option named 각인 with the values 없음 / 추가: "추가" is the engraved one."""
+    ov = {"options": [{"name_ko": "각인", "values_ko": ["없음", "추가"]}],
+          "variants": [{"options_ko": ["없음"]}, {"options_ko": ["추가"]}]}
+    held, notes = transform.shared_title_rules(ov, "자석 볼마커")
+    assert held == [] and [n["code"] for n in notes] == ["made_to_order_left_out"]
+    assert ov["variants"] == [{"options_ko": ["없음"]}]
+
+
+@pytest.mark.parametrize("title", [
+    "[사은품증정] 골프 장갑 색상랜덤", "(슈즈백증정) 골프화 색상랜덤 발송", "스타덤 골프 장갑 색상랜덤",
+    "덤플링 웨지 색상랜덤", "프리덤 골프공 랜덤발송", "킹덤 볼마커 디자인 랜덤", "[사은품증정] 장갑 (색상랜덤)",
+])
+def test_a_gift_word_elsewhere_in_the_title_leaves_a_random_title_held(title):
+    """Review 2026-11-28 #9: a gift word neutralises a random word only in the same bracket or the same separated
+    clause (a bracket after the gift's words belongs to them), 덤 only as a word (not 스타덤 / 덤플링 / 프리덤 / 킹덤)."""
+    p = prep("8514409092", lambda l: _named(l, title))
+    assert "random_design" in [h["code"] for h in p["held"]], title
+
+
+@pytest.mark.parametrize("text", ["골프공 증정(색상랜덤)", "구입시 클러치백 증정 (색상랜덤발송) 골프 풀세트",
+                                  "볼마커 덤 증정 (색상랜덤)", "덤으로 골프공 (색상랜덤)", "골프공 3구 (덤) (색상랜덤)",
+                                  "비거리아이언 사은품랜덤증정", "사은품 장갑 색상랜덤"])
+def test_a_gifts_random_colour_is_not_read(text):
+    assert transform._random_said(text) is None, text
+
+
+@pytest.mark.parametrize("title", [
+    "알파벳 이니셜 볼마커 A", "로고 각인 퍼터 커버",
+    "투솜 여성골프니트 이니셜로고 라운드니트 남녀공용 커플",                                        # 7362267520
+    "여성 이니셜 패턴 후드 풀집업 점퍼 바람막이 간절기자켓",                                        # 11748923863
+])
+def test_a_stock_initial_or_logo_is_not_engraving_to_order(title):
+    """Review 2026-11-28 #10: bare 이니셜 / 각인 / 새김 is a stock letter or a factory logo; to order needs a word of
+    personalisation (이름, 문구, 원하는, 커스텀 각인, 각인 서비스, 이니셜 각인, ...)."""
+    p = prep("8514409092", lambda l: _named(l, title))
+    assert "made_to_order" not in [h["code"] for h in p["held"]], title
+    ov = {"options": [{"name_ko": "이니셜", "values_ko": ["A", "B", "C"]}],
+          "variants": [{"options_ko": ["이니셜 A"]}, {"options_ko": ["이니셜 B"]}, {"options_ko": ["이니셜 C"]}]}
+    assert transform.shared_title_rules(ov, "자석 볼마커") == ([], [])
+
+
+@pytest.mark.parametrize("title", ["원하는 문구 각인 볼마커", "이름각인 퍼터커버", "각인서비스 가능 골프공",
+                                   "개인 각인 볼마커", "이니셜 새김 가죽 볼마커", "주문 각인 네임택"])
+def test_engraving_to_order_still_holds(title):
+    p = prep("8514409092", lambda l: _named(l, title))
+    assert "made_to_order" in [h["code"] for h in p["held"]], title
+
+
+def test_a_titles_engraving_offered_as_a_variant_is_left_out():
+    """The title says engraving can be had ("각인가능") and the option sells the plain one beside it: the engraved
+    variant left out, the plain one sold (#8)."""
+    ov = {"options": [{"name_ko": "각인", "values_ko": ["각인(없음)", "각인 추가"]}],
+          "variants": [{"options_ko": ["각인(없음)"]}, {"options_ko": ["각인 추가"]}]}
+    held, notes = transform.shared_title_rules(ov, "각인가능 자석 볼마커")
+    assert held == [] and [n["code"] for n in notes] == ["made_to_order_left_out"]
+
+
 def test_a_brand_style_word_is_a_knock_off_but_not_a_longer_brand():
     brands = ["말본", "타이틀리스트", "윈윈스타일", "윈윈", "미즈노", "캘러웨이", "핑", "Titleist", "STIX"]
     said = transform.knock_off_after_brand
