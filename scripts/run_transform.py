@@ -569,13 +569,14 @@ def run(shop: str, runs: list[str] | None = None, shops_root: str = SHOPS_ROOT,
     prepared.sort(key=lambda p: p["key"])
     prepared = drop_shared_images(prepared)                             # run-level: needs the store's other listings
     image_texts(shop, prepared, reads, shops_root)                      # run-level: blocks a store repeats
+    brands = _known_brands(shops_root) if brands is None else brands
     brand_fallback.fill(                                                # run-level: the shop's own brands
         prepared,
         lambda key: [r for img in image_rows(load_sidecar(shop, key.split(":")[3], shops_root)) for r in img],
         {k: (((line[2].get("specs") or {}).get("facts") or {}).get("origin") or {}).get("value")
          for k, line in latest.items()},
         _texts,
-        _known_brands(shops_root) if brands is None else brands,
+        brands,
         brand_by_owner(shop, shops_root),
         {k: _release_row(line[2]) for k, line in latest.items()},
         {k: _store_names(line[2]) for k, line in latest.items()},
@@ -585,8 +586,14 @@ def run(shop: str, runs: list[str] | None = None, shops_root: str = SHOPS_ROOT,
          and c.own_brand_wordmark and _own_row(latest[p["key"]][2])})   # the shop's own label dropped: no slogan
     owner_specs = apply_specs_by_owner(                                 # run-level: the owner's word, never cached
         prepared, specs_by_owner(shop, shops_root), {k: line[2] for k, line in latest.items()})
+    known = brands + brand_fallback.shop_brands(prepared)
     for p in prepared:                                                 # after the brand: needs the fallback's answer
         cat = rules.categories.get(str(p["source"].get("category_id")))
+        # every category (the owner 2026-11-28): a brand + 스타일 / 느낌 / st is a look-alike (transform.knock_off_after_brand)
+        if (alike := transform.knock_off_after_brand(p["product"].get("title_ko"), known)) \
+                and not any(h["code"] == "knock_off" for h in p["held"]):
+            p["held"].append({"code": "knock_off", "detail": f"a brand's look-alike: {alike!r}"})
+            p["status"] = "held"
         if cat and cat.agency_needs_brand and p["status"] == "ready" \
                 and p["product"].get("brand_source") == "none" \
                 and any(n["code"] == "purchase_agency" for n in p["notes"]):

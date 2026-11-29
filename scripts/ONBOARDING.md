@@ -74,7 +74,7 @@ date and who decided.
 
 | # | Where | What | Without it |
 |---|---|---|---|
-| A7 | `scripts/prompts/categories/<id>.md` | The translation brief: what the products are, their terms, how buyers write. Model: `50002788.md` | **weaker**: the base prompt only, and it is golf-worded (C3) |
+| A7 | `scripts/prompts/categories/<id>.md` | The translation brief: what the products are, their terms, how buyers write. Model: `50002788.md`. Every category gets the shared rules with no entry (the owner 2026-11-28): the model year and NEW out of the title (`translate.title_year`; a club category, where they name the model, joins `translate.TITLE_KEEPS_YEAR`), a random design, a knock-off and engraving to order held or left out (`transform.shared_title_rules`, TRANSFORM.md "Held codes") | **weaker**: the base prompt only, and it is golf-worded (C3) |
 | A8 | `scripts/review_clean.py` `ASPECTS`, `PRODUCT_WORDS` | The category's review aspects and product words; plus a review fixture corpus `fixtures/reviews/<name>_<id>.jsonl` with its test | **weaker**: reviews rarely rate "full", and shipping-clause cuts keep only the generic product words |
 | A9 | `scripts/translation_rules.py` `CATEGORY_RULES` | The category's glued codes, plus exceptions to the general rules (C4) | **weaker**, or **silent** where a general rule misreads the category |
 | A10 | `scripts/describe.py` `PROFILES` and `scripts/prompts/describe/<profile>.md` | A profile with its lists (e.g. "What's included") and its brief. Ship the two together | **weaker**: `default` (highlights only). A profile without its `.md` **stops** with `FileNotFoundError` |

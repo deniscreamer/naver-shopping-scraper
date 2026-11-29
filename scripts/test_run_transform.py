@@ -572,3 +572,21 @@ def test_the_owners_sizes_block_through_the_cache(tmp_path):
     got, count = _cached_vs_full(shops)
     assert count == {"hit": 0, "miss": 1} and got["prepared"][0]["status"] == "held"
     assert run_transform.verify("fairwardgolf", None, shops, {})[0] == 0
+
+
+def test_a_brand_and_style_word_holds_a_knock_off(tmp_path):
+    """Every category (the owner 2026-11-28): a brand + 스타일 / 느낌 / a glued st is a look-alike, held knock_off
+    run-level (the brand dictionary and the shop's brands). The shop had none: the positives are synthetic, the
+    negatives real titles (윈윈스타일 4925277442 is a brand; Callaway "로그ST" 6415415160; Mizuno "ST-MAX" 11528356176)."""
+    ls = [x for x in collected() if x["key"].split(":")[2] != STORE][:5]
+    titles = ["말본 스타일 골프모자", "타이틀리스트st 볼캡", "윈윈스타일 NEW 캐디백 여성 남성 경량 골프 스탠드백 (7컬러)",
+              "캘러웨이/로그ST 맥스 FAST 아이언(여성/7i)", "[미즈노코리아] ST-MAX 230 드우유 남성 풀세트 [3PCS]"]
+    for line, title in zip(ls, titles):
+        line["details"]["name"] = title
+    result = run_transform.run("fairwardgolf", None, kept(tmp_path, ls),
+                               brands=["말본", "타이틀리스트", "윈윈스타일", "미즈노", "캘러웨이"])
+    held = {p["product"]["title_ko"]: [h for h in p["held"] if h["code"] == "knock_off"] for p in result["prepared"]}
+    assert [h["detail"] for h in held["말본 스타일 골프모자"]] == ["a brand's look-alike: '말본 스타일'"]
+    assert [h["detail"] for h in held["타이틀리스트st 볼캡"]] == ["a brand's look-alike: '타이틀리스트st'"]
+    assert all(held[t] == [] for t in titles[2:])
+    assert next(p for p in result["prepared"] if p["product"]["title_ko"] == titles[0])["status"] == "held"

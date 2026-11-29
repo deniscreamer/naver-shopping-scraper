@@ -1589,3 +1589,89 @@ def test_a_shoes_pair_or_the_default(images, typed, pair):
     else:
         assert [(p["product_weight_g"]["value"]["max"], p["package_weight_g"]["value"]["max"]) for p in got] == \
             [(pair, pair + 500)] * 2
+
+
+# ---- shared title and variant rules, every category (the owner 2026-11-28) ---------------------------------------
+
+def _value(index, value):
+    """The fixture's first variant row's value of axis `index` replaced (8514409092: 3 axes, 69 rows)."""
+    def change(line):
+        rows = line["specs"]["options"]["variants"]
+        old = rows[0]["options"][index]
+        for r in rows:
+            if r["options"][index] == old:
+                r["options"] = [*r["options"][:index], value, *r["options"][index + 1:]]
+    return change
+
+
+def _named(line, title):
+    line["details"]["name"] = title
+
+
+@pytest.mark.parametrize("change, code", [
+    (lambda l: _named(l, l["details"]["name"] + " 색상랜덤"), "random_design"),
+    (lambda l: l["specs"]["options"]["option_groups"][2].update(name="골프백(랜덤발송)"), "random_design"),
+    (lambda l: _named(l, "말본 레플리카 골프모자"), "knock_off"),
+    (lambda l: _named(l, "미러급 이미테이션 드라이버"), "knock_off"),
+    (lambda l: _named(l, "이니셜 각인 볼마커 골프공 세트"), "made_to_order"),
+    (lambda l: _named(l, "골프공 사진인쇄 주문"), "made_to_order"),
+])
+def test_shared_rules_hold(change, code):
+    p = prep("8514409092", change)
+    assert p["status"] == "held" and code in [h["code"] for h in p["held"]]
+
+
+def test_a_random_or_engraved_variant_is_left_out():
+    """Honma D1 5543663553 "캐디백 색상 랜덤" beside four named colours: the random one left out, the product kept;
+    "각인 추가" beside "각인 안함" the same; a gift's random colour stays."""
+    base = prep("8514409092")
+    old = base["product"]["options"][2]["values_ko"][0]
+    gone = sum(v["options_ko"][2] == old for v in base["product"]["variants"])
+    p = prep("8514409092", _value(2, "캐디백 색상 랜덤"))
+    assert p["status"] == "ready"
+    assert [n["detail"] for n in p["notes"] if n["code"] == "random_variants_left_out"] == [
+        f"{gone} variants: 캐디백 색상 랜덤"]
+    assert len(p["product"]["variants"]) == len(base["product"]["variants"]) - gone
+    assert "캐디백 색상 랜덤" not in p["product"]["options"][2]["values_ko"]
+    p = prep("8514409092", _value(2, "각인 추가"))
+    assert p["status"] == "ready" and "made_to_order_left_out" in [n["code"] for n in p["notes"]]
+    assert len(p["product"]["variants"]) == len(base["product"]["variants"]) - gone
+    for kept in ("골프공 증정(색상랜덤)", "각인 안함", "SR-커스텀 오더", "b타입-자수 레터링(블랙)", "무각인"):
+        p = prep("8514409092", _value(2, kept))
+        assert p["status"] == "ready" and len(p["product"]["variants"]) == len(base["product"]["variants"]), kept
+        assert not {"random_variants_left_out", "made_to_order_left_out"} & {n["code"] for n in p["notes"]}, kept
+
+
+def test_every_variant_random_holds_the_product():
+    def every(line):
+        for r in line["specs"]["options"]["variants"]:
+            r["options"] = [*r["options"][:2], r["options"][2] + "(색상랜덤)"]
+    p = prep("8514409092", every)
+    assert p["status"] == "held" and "random_design" in [h["code"] for h in p["held"]]
+
+
+@pytest.mark.parametrize("title", [
+    "삼양 핑 프로디 G 주니어 커스텀 드라이버 커스텀 주문제작",                                       # 11235349742
+    "제스타임 라제스타임 웨지 공인 50/56도 세트 커스텀 주문제작 모듀스3 웨지 전용샤프트",              # 11325739744
+    "일본 무각인 치퍼 MUC-01 아이언형 웨지 미드그립 로프트 어프로치 돌핀 DW-119",                    # 13736756215
+    "STIX 골프 웨지 세트 – 3피스 블레이드 스타일 웨지(52 , 56 , 60 ) 밀드 페이스 스테인리스 스틸 샤프트",  # 13261490700
+    "디트로이트 골프 프리미엄 단조 웨지 세트 - 52 56 60도 밀링 페이스 탁월한 느낌 정확성 일관성을 위해",  # 13605472374
+    "구입시 클러치백 증정 (색상랜덤발송) 골프 풀세트",
+])
+def test_shared_rules_leave_real_titles_alone(title):
+    p = prep("8514409092", lambda l: _named(l, title))
+    assert not {"random_design", "knock_off", "made_to_order"} & {h["code"] for h in p["held"]}, title
+
+
+def test_a_brand_style_word_is_a_knock_off_but_not_a_longer_brand():
+    brands = ["말본", "타이틀리스트", "윈윈스타일", "윈윈", "미즈노", "캘러웨이", "핑", "Titleist", "STIX"]
+    said = transform.knock_off_after_brand
+    assert said("말본 스타일 골프모자", brands) == "말본 스타일"
+    assert said("말본느낌 볼캡", brands) == "말본느낌"
+    assert said("titleistst 볼캡", brands) == "titleistst"
+    for title in ("윈윈스타일 NEW 캐디백 여성 남성 경량 골프 스탠드백 (7컬러)",                    # 4925277442
+                  "캘러웨이/로그ST 맥스 FAST 아이언(여성/7i)",                                     # 6415415160
+                  "[미즈노코리아] ST-MAX 230 드우유 남성 풀세트 [3PCS]",                           # 11528356176
+                  "STIX 골프 웨지 세트 – 3피스 블레이드 스타일 웨지",                               # 13261490700
+                  "말본 스타일리시 모자", "말본 스타일 No.3 모자", "핑크 스타일 장갑", "Titleist ST 230"):
+        assert said(title, brands) is None, title

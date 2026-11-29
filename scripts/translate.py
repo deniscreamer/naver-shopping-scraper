@@ -182,7 +182,19 @@ TITLE_MODEL_YEAR = re.compile(r"(?<![A-Za-z\d])20\d{2}\s?(?:년\s?(?:형|모델|
 # "MASTER BEAR BEST Golf Pants"): left out, and its English taken out of the answer
 TITLE_PROMO = re.compile(r"(?<![A-Za-z가-힣])(?:인기|BEST|베스트)(?![A-Za-z가-힣])", re.I)
 TITLE_PROMO_EN = r"Best[- ]?Sellers?|Best|Popular"
-TITLE_NEW = re.compile(r"(?<![A-Za-z])NEW(?![A-Za-z])", re.I)      # shoes (garment_title, 2026-11-26)
+# NEW, never the Latin "New Balance" / "New Era" of a source title (2026-11-28: title_year, every category)
+TITLE_NEW = re.compile(r"(?<![A-Za-z])NEW(?![A-Za-z])(?!\s*(?:balance|era)\b)", re.I)
+# The model year and NEW leave every title (the owner 2026-11-28; first shoes 2026-11-26, stand bags 2026-11-27): told
+# to the model, freed from the number and code checks (title_year). Not in the clubs (TITLE_KEEPS_YEAR): there the year
+# and NEW are part of the model, kept in the English of 303 live club titles (50002788: 243), and translate_system.md,
+# the briefs of 50002788 / 50002670 and TRANSLATION.md (2026-11-08) keep them; NEW names the model: Maruman "NEW SG"
+# (12769666975, 13469025716), "ALL NEW 올 뉴 글로리" (10870658069), PRGR "NEW egg" (13063514605), GV Tour "NEW SHOOT"
+# (2475675193). Measured outside the clubs: 77 products, ~52 live, with a year, NEW or 신상; only 12529525182 "볼빅 25년
+# 가을 ..." (50002798) newly freed ("25년" was neither a model year nor a size). Titles already translated are never
+# asked again: 0 live English titles change.
+TITLE_KEEPS_YEAR = frozenset({"50002788", "50002787", "50002670", "50002783", "50002784"})
+TITLE_YEAR = re.compile(r"(?<![\d.A-Za-z])20[12]\d(?![\d.%])|(?<![\d.A-Za-z])2\d(?=년)")
+TITLE_NEW_KO = re.compile(r"(?:\d{2}년\s?|(?<![가-힣]))(?:최?신상품?|신제품|최?신형)")
 BAG_ECHO = re.compile(r"(?<![A-Za-z])STAND\s?BAG(?![A-Za-z])")       # stand bags (garment_title, 2026-11-27)
 BAG_WAYS = re.compile(r"(\d{1,2})\s?(?:분할|구)(?![가-힣])")
 # stand bags, the stand-bag 100 review (2026-11-27; garment_title): a count of the designs or colours the listing
@@ -496,6 +508,29 @@ def one_variant_word(word: str, options: list[dict[str, Any]], fit: bool = False
     return False
 
 
+def title_year(item: dict[str, Any]) -> None:
+    """The model year and NEW / 신상 of a title outside the clubs (TITLE_KEEPS_YEAR; the owner 2026-11-28): told to the
+    model, the year's digits freed from the number check, a model year ("2025년형") and NEW from the check whole, the
+    capitals NEW taken out of the answer (never "New" itself: New Balance, New Era). Shoes first: "풋조이 26년 NEW 퀀텀
+    보아 ..." 11499300628 failed "codes lost: missing NEW" (2026-11-26); stand bags: "윈윈스타일 NEW 캐디백 ..."
+    4925277442, "(NEW) PXG ..." 4814816290 went out "PXG NEW ..." (2026-11-27)."""
+    source = item["source"]
+    years = [m.group(0) for m in TITLE_YEAR.finditer(source)]
+    model = [m.group(0) for m in TITLE_MODEL_YEAR.finditer(source)]
+    new = TITLE_NEW.findall(source)
+    fresh = [m.group(0) for m in TITLE_NEW_KO.finditer(source)]
+    if years:
+        item["free_numbers"] = [*(item.get("free_numbers") or []), *years]
+    if model or new or fresh:
+        item["drop"] = [*(item.get("drop") or []), *model, *new, *fresh]
+    if new:
+        item["strip"] = [*(item.get("strip") or []), r"(?-i:NEW)"]
+        _say(item, "NEW is the seller's season word: leave it out of the title")
+    if years or model or fresh:
+        _say(item, " / ".join(dict.fromkeys(model + years + fresh)) + " is the model year or a 'new' word: leave it "
+             "out of the title")
+
+
 def garment_title(item: dict[str, Any], category: str, product: dict[str, Any], seasons: list[str]) -> None:
     """A garment title's words the English must not keep (the golf pants pilot review, 2026-11-24): each is told to
     the model (context), freed from the number / code check (drop) and taken out of the answer (strip, verify), as
@@ -516,15 +551,7 @@ def garment_title(item: dict[str, Any], category: str, product: dict[str, Any], 
         drop += promo
         strip.append(TITLE_PROMO_EN)
         _say(item, " / ".join(promo) + " is the seller's promotion: leave it out of the title")
-    # shoes: "NEW" the brief leaves out with the model year ("풋조이 26년 NEW 퀀텀 보아 ...", 11499300628, 2026-11-26:
-    # failed "codes lost: missing NEW"; 6337280783 went out as "FootJoy Women's NEW Superlites XP ..."): freed, told,
-    # and the capitals taken out of the answer (never "New" itself: New Balance, New Era)
-    # ... and stand bags ("윈윈스타일 NEW 캐디백 ...", 4925277442, the stand-bag 100 review 2026-11-27: "codes lost:
-    # missing NEW"; "2019 NEW 온오프 ..." 4614103695, "(NEW) PXG ..." 4814816290 went out "PXG NEW ...")
-    if category in ("50001740", "50002791") and (new := TITLE_NEW.findall(source)):
-        drop += new
-        strip.append(r"(?-i:NEW)")
-        _say(item, "NEW is the seller's season word: leave it out of the title")
+    # NEW and the model year: title_year, every category but the clubs (2026-11-28)
     if category == "50002791":
         # the Korean name again in Latin, "...베이지 핑크AGERN EDGE STANDBAG" (10968711888, the pilot of 30, 2026-11-27:
         # "... Beige Pink STANDBAG" and a re-ask refused "codes lost: missing STANDBAG"); two divider counts of the
@@ -703,6 +730,8 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
                         "this product's page says forged: leave it out of the title")
             item["context"] = "; ".join(said)
             item["drop"] = (item.get("drop") or []) + [sanitize("title", w, tenant, category) for w in unproven]
+        if kind == "title" and str(category) not in TITLE_KEEPS_YEAR:
+            title_year(item)                        # every category but the clubs (the owner 2026-11-28)
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])
             if sizes:

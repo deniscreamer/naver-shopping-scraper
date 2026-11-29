@@ -657,3 +657,39 @@ def test_a_stand_bag_titles_season_after_its_year_and_club_length_are_freed(tmp_
     assert _answer(_bag(tmp_path, "경량 스탠드백 8.5인치 블랙"), "Lightweight Stand Bag Black")[1] == [
         "numbers changed: missing 8.5"]
     assert T.BAG_SEASON.findall("FW 25JM SS24 S/S 26 SS 14분할") == ["FW 25JM", "SS24", "S/S 26"]
+
+
+def _title_of(tmp_path, category, title_ko):
+    import translation_dicts as D
+    prepared = {"key": "fairwardgolf:naver:1:1", "source": {"category_id": category}, "notes": [],
+                "product": {"title_ko": title_ko, "options": []},
+                "texts": [{"id": "title:t", "kind": "title", "ko": title_ko}]}
+    dicts = D.Dictionaries(str(tmp_path / "live"), str(tmp_path / "none"))
+    return next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+
+
+def test_a_model_year_and_new_leave_every_title_but_the_clubs(tmp_path):
+    """The owner 2026-11-28: the model year and NEW leave every title (TITLE_KEEPS_YEAR keeps them in the clubs, where
+    they name the model). 12529525182 kept "25" because "25년" was neither a model year nor a size."""
+    item = _title_of(tmp_path, "50002798", "볼빅 25년 가을 탑밸류 여성 후드 하우스 점퍼 VLWBP991 OW")
+    assert _answer(item, "VOLVIK Top Value Women's Hooded Golf Jacket VLWBP991 OW") == (
+        "VOLVIK Top Value Women's Hooded Golf Jacket VLWBP991 OW", [])
+    assert "model year" in item["context"]
+    item = _title_of(tmp_path, "50002793", "신형 백보이 골프 T500 항공백 트래블커버 항공커버")     # 6255992132
+    assert "신형" in item["context"]
+    item = _title_of(tmp_path, "50002793", "2026년형 골프 항공커버")      # the unit rule's "2026 model": still freed
+    assert _answer(item, "Golf Travel Cover") == ("Golf Travel Cover", [])
+    item = _title_of(tmp_path, "50002816", "스타니 new  고급 골프 비옷 우비 우의 free 레인코트 여성 남성 바람막이")  # 11398980161
+    assert "season word" in item["context"]
+    assert _answer(item, "Stani Premium Golf Rain Coat")[1] == []
+    # the clubs keep both: Maruman "NEW SG" 12769666975, Callaway REVA "2026 신형" 13657325637
+    item = _title_of(tmp_path, "50002670", "마루망 여성 아이언 세트 카본 골프채 8개 NEW SG")
+    assert "NEW" not in (item.get("drop") or []) and "codes lost: missing NEW" in _answer(item, "Maruman Women's Carbon Iron Set SG")[1]
+    assert _answer(item, "Maruman Women's NEW SG Carbon Iron Set 8 pcs")[0] == "Maruman Women's NEW SG Carbon Iron Set 8 pcs"
+    item = _title_of(tmp_path, "50002788", "캘러웨이 레바 26 여성용 골프 풀세트 REVA 11피스 2026 신형")
+    assert any("2026" in p for p in _answer(item, "Callaway REVA Women's Full Set 11 pcs")[1])
+    # a Latin New Balance is no NEW
+    item = _title_of(tmp_path, "50002793", "New Balance 2025 골프 항공커버")
+    assert "season word" not in item["context"]
+    assert _answer(item, "New Balance Golf Travel Cover") == ("New Balance Golf Travel Cover", [])
+    assert T.TITLE_NEW.findall("NEW BALANCE new era NEW 574") == ["NEW"]

@@ -29,8 +29,9 @@ naver-harvester published, and its 60 published products):
     with the category's paid_addons (price in KRW and USD); a (필수) group is required.
   * held (not published, kept with codes): collect_incomplete, price_unknown, no_variants,
     options_unaligned, options_lost, axes_over_3, specs_folded, no_images, images_over_50, single_only, not_wedge_set, heads_only,
-    variants_by_owner (2026-11-25);
-    run_transform adds agency_no_brand (all of them: scripts/TRANSFORM.md "Held codes"). More combinations than the shop's
+    variants_by_owner (2026-11-25); in every category (the owner 2026-11-28) random_design, knock_off,
+    made_to_order (a variant left out instead: notes random_variants_left_out, made_to_order_left_out);
+    run_transform adds agency_no_brand and knock_off (a brand + 스타일 / 느낌 / st) (all of them: scripts/TRANSFORM.md "Held codes"). More combinations than the shop's
     cap: the first ones are offered, every option value kept (note variants_capped).
   * notes (never block): shipping_paid, overseas_shipping (a shop with the price rule puts a PAID / UNIT_QUANTITY_PAID
     fee into the purchase: shop_pricing),
@@ -65,7 +66,7 @@ import json
 import os
 import re
 from collections import Counter
-from typing import Any, Mapping, TypedDict
+from typing import Any, Callable, Mapping, TypedDict
 
 import apparel_sizes
 import attributes
@@ -1968,14 +1969,121 @@ def _split_joined(ov: dict[str, Any], asian: bool = False) -> None:
         _fold_length(ov, i)
 
 
-def _drop_shoe_seconds(ov: dict[str, Any], rx: "re.Pattern[str]" = shoe_sizes.SECONDS_RE) -> str | None:
+# Shared title and variant rules for every category (the owner 2026-11-28; research measured on the shop's 5,064
+# prepared products: none of them held today, two live products lose a random variant).
+# A random design or colour sent ("랜덤발송", "색상랜덤", "디자인 랜덤"): the buyer cannot choose what he gets. A title
+# or an option name saying it holds the product (random_design); a variant value saying it is left out (note
+# random_variants_left_out), the product held only when every variant says it: Honma D1 5543663553 "캐디백 색상
+# 랜덤" beside four named colours, Tinkerbellu 9330242845 "...4구x스탠딩건백(건백 색상랜덤)" six of 13 values. A gift's
+# random colour is never read: 증정 / 사은품 / 서비스 / 덤 in the same clause ("골프공 증정(색상랜덤)", 14 descriptions
+# "클러치백 증정 (색상랜덤발송)"; the description is not read at all). 덤 never inside 랜덤 itself.
+_RANDOM_RE = re.compile(r"랜덤|random", re.I)
+_RANDOM_GIFT_RE = re.compile(r"증정|사은품|서비스|(?<!랜)덤(?!벨)")
+_CLAUSE_SEP_RE = re.compile(r"[,/+|]")
+# A knock-off's plain words (the brand + 스타일 / 느낌 / st rule is run-level: knock_off_after_brand). 가품 alone is
+# no such word (25 descriptions promise "가품일 경우 100% 환불"), nor 풍 (방풍, windproof, in 30 live titles).
+_KNOCKOFF_RE = re.compile(r"패러디|레플리카|미러급|정품\s*아님|이미테이션|짝퉁|replica", re.I)
+# Engraving or printing to order: never the bare 커스텀 / 주문제작 / 커스텀오더 (a club built or fitted to order: PING
+# Prodi G junior 11235349742, Zestaim "커스텀 주문제작 모듀스3" 11325739744, the shaft "SR-커스텀 오더" of 13226428596,
+# the owner 2026-11-28), never 무각인 (no engraving: 13736756215), never a 자수 / 레터링 design ("b타입-자수 레터링(블랙)"
+# 5859729036) and never the name-sticker text fields (personalization, 111 live products): not read here.
+_MADE_TO_ORDER_RE = re.compile(
+    r"(?<!무)각인(?!\s*(?:없|안\s*함|불가|미|x(?![a-z])))|이니셜|(?:이름|성함|문구|네임|사진|포토)\s*(?:각인|새김|인쇄|프린팅|자수)"
+    r"|새김|(?:사진|포토)\s*인쇄|레이저\s*마킹", re.I)
+
+
+def _random_said(text: str | None) -> str | None:
+    """The clause of `text` (between , / + |) that sends a random design or colour, not a gift's -> that clause."""
+    for m in _RANDOM_RE.finditer(text or ""):
+        cuts = [c.start() for c in _CLAUSE_SEP_RE.finditer(text or "")]
+        start = max([c + 1 for c in cuts if c < m.start()], default=0)
+        end = min([c for c in cuts if c >= m.end()], default=len(text or ""))
+        clause = (text or "")[start:end].strip()
+        if not _RANDOM_GIFT_RE.search(clause):
+            return clause
+    return None
+
+
+# A brand followed by 스타일 / 느낌 or a glued st ("말본 스타일 골프모자", "타이틀리스트st 볼캡"): a look-alike sold on the
+# brand's name (run-level: needs the brand dictionary and the shop's brands, run_transform). Not a brand of its own
+# that goes on so (윈윈스타일 4925277442: a longer brand at the same place wins), not 스타일리시 nor a style number
+# ("스타일 no.", "스타일 #3"), not a spaced or a capital ST (Callaway "로그ST 맥스" 6415415160, "[미즈노코리아] ST-MAX
+# 230" 11528356176, "(ST)" for steel 11273550521), not a word before 스타일 or 느낌 that is no brand ("블레이드 스타일"
+# STIX 13261490700, "탁월한 느낌" 13605472374). The shop had none on 2026-11-28 (914 dictionary + 527 shop brands).
+_KNOCKOFF_AFTER_RE = re.compile(r"\s?스타일(?!리|\s*(?:no|넘버|번호|#|\d))|\s?느낌|(?-i:st)(?![A-Za-z0-9-])", re.I)
+
+
+@functools.lru_cache(maxsize=4096)
+def _brand_at(brand: str) -> "re.Pattern[str] | None":
+    """Where `brand` stands in a title: a Korean one by brand_fallback's word-start rule, a Latin one by its words (the
+    case aside), a glued st allowed after it. Compiled once a run."""
+    if re.search(r"[가-힣]", brand):
+        return brand_fallback._count_pattern(brand)
+    words = re.findall(r"[a-z0-9]+", brand.casefold())
+    if not words:
+        return None
+    return re.compile(r"(?<![a-z0-9])" + r"[\s.\-&']*".join(map(re.escape, words))
+                      + r"(?:(?![a-z0-9])|(?=st(?![a-z0-9-])))", re.I)
+
+
+def knock_off_after_brand(title: str | None, brands: list[str]) -> str | None:
+    """The brand + 스타일 / 느낌 / st of `title` ("말본 스타일"), a brand where a word starts (brand_fallback's rule: 핑
+    is never read in 핑크), no longer brand starting at the same place -> the words, else None."""
+    text = title or ""
+    found: list[tuple[int, int, str]] = []
+    for b in brands:
+        if (pattern := _brand_at(b)) is not None:
+            found += [(m.start(), m.end(), b) for m in pattern.finditer(text)]
+    for start, end, b in found:
+        if any(s == start and e > end for s, e, _ in found):
+            continue                                    # 윈윈스타일, not 윈윈 + 스타일
+        if m := _KNOCKOFF_AFTER_RE.match(text, end):
+            return text[start:m.end()].strip()
+    return None
+
+
+def _every_variant(ov: dict[str, Any], hit: "Callable[[str], Any]") -> bool:
+    """Every variant has an option value `hit` says (the product sells nothing else)."""
+    return bool(ov["variants"]) and all(any(hit(str(x)) for x in v.get("options_ko") or []) for v in ov["variants"])
+
+
+def shared_title_rules(ov: dict[str, Any], title: str | None) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """The rules every category keeps (the owner 2026-11-28): a random design, a knock-off's words, engraving or
+    printing to order, on the title, the option names (random only) and the variant values; the variants leave `ov`
+    in place. -> (held, notes)."""
+    held: list[dict[str, str]] = []
+    notes: list[dict[str, str]] = []
+    values = [str(x) for v in ov["variants"] for x in v.get("options_ko") or []]
+    if m := _KNOCKOFF_RE.search(title or "") or next((m for x in values if (m := _KNOCKOFF_RE.search(x))), None):
+        held.append({"code": "knock_off", "detail": f"a knock-off's word: {m.group(0)!r}"})
+    if said := _random_said(title):
+        held.append({"code": "random_design", "detail": f"the title: {said!r}"[:200]})
+    elif name := next((str(o.get("name_ko")) for o in ov["options"] if _random_said(str(o.get("name_ko") or ""))), None):
+        held.append({"code": "random_design", "detail": f"the option {name!r}"[:200]})
+    elif _every_variant(ov, _random_said):
+        held.append({"code": "random_design", "detail": f"every variant random: {next(x for x in values if _random_said(x))!r}"[:200]})
+    elif gone := _drop_variants(ov, _random_said):
+        notes.append({"code": "random_variants_left_out", "detail": gone})
+    if m := _MADE_TO_ORDER_RE.search(title or ""):
+        held.append({"code": "made_to_order", "detail": f"the title: {m.group(0)!r}"})
+    elif _every_variant(ov, _MADE_TO_ORDER_RE.search):
+        held.append({"code": "made_to_order", "detail": f"every variant made to order: {next(x for x in values if _MADE_TO_ORDER_RE.search(x))!r}"[:200]})
+    elif gone := _drop_variants(ov, _MADE_TO_ORDER_RE):
+        notes.append({"code": "made_to_order_left_out", "detail": gone})
+    return held, notes
+
+
+def _drop_variants(ov: dict[str, Any], rx: "re.Pattern[str] | Callable[[str], Any]" = shoe_sizes.SECONDS_RE) \
+        -> str | None:
     """The variants whose option value sells a scratched, display or returned pair beside the sound ones, "스크래치 280"
     (MNX15 5402813627, 2026-11-25: its 280 went out twice), or (`rx` SPIKED_VALUE_RE) a spiked pair beside the
-    spikeless one, left out; never every variant. -> "N variants: values"."""
-    off = [v for v in ov["variants"] if any(rx.search(str(x)) for x in v.get("options_ko") or [])]
+    spikeless one, or (every category, 2026-11-28) a random design or one engraved to order, left out; never every
+    variant (_every_variant tells that one). `rx`: a pattern, or a function of the value. -> "N variants: values"."""
+    hit = rx.search if isinstance(rx, re.Pattern) else rx
+    off = [v for v in ov["variants"] if any(hit(str(x)) for x in v.get("options_ko") or [])]
     if not off or len(off) == len(ov["variants"]):
         return None
-    gone = list(dict.fromkeys(str(x) for v in off for x in v.get("options_ko") or [] if rx.search(str(x))))
+    gone = list(dict.fromkeys(str(x) for v in off for x in v.get("options_ko") or [] if hit(str(x))))
     ov["variants"] = [v for v in ov["variants"] if v not in off]
     for k, o in enumerate(ov["options"]):
         left = [x for x in o["values_ko"] if any(len(v["options_ko"]) > k and v["options_ko"][k] == x
@@ -2549,6 +2657,9 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                     if listing_filter.title_rule(v, [{k: r[k] for k in r if k != "requires"} for r in screen])), None)
         if off:
             held.append({"code": "off_section_variant", "detail": f"a variant the section does not sell: {off!r}"})
+    shared_held, shared_notes = shared_title_rules(ov, details.get("name"))   # every category (2026-11-28)
+    held += shared_held
+    notes += shared_notes
     simple_facts, simple_left = simple_choices(specs)
     ov["facts"] = ov["facts"] + simple_facts
     if simple_left:                                 # chosen at the order, not a variant: the operator decides
@@ -2827,11 +2938,11 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     if cat.shoe_sizes:                              # shoes (50001740, the owner 2026-11-25): mm -> US, the section
         if whole := shoe_sizes.seconds_listing(ov["options"], details.get("name")):
             held.append({"code": "seconds", "detail": f"every pair a second: {whole}"})   # 4767184925 (2026-11-25)
-        if seconds := _drop_shoe_seconds(ov):
+        if seconds := _drop_variants(ov):
             notes.append({"code": "seconds_left_out", "detail": seconds})
-        if spiked := _drop_shoe_seconds(ov, shoe_sizes.SPIKED_VALUE_RE):
+        if spiked := _drop_variants(ov, shoe_sizes.SPIKED_VALUE_RE):
             notes.append({"code": "spiked_left_out", "detail": spiked})       # Eagle Eyed 11574034936 (2026-11-25)
-        if laced := _drop_shoe_seconds(ov, shoe_sizes.LACED_VALUE_RE):
+        if laced := _drop_variants(ov, shoe_sizes.LACED_VALUE_RE):
             notes.append({"code": "laced_left_out", "detail": laced})         # Prito 6510500952 (2026-11-26)
         # spiked by its description only (Nike 13177571447, adidas 8103049334), BOA beside not-BOA values (ECCO
         # 4608236603): held for a look (2026-11-26, the survey of 50001740's 399 products)

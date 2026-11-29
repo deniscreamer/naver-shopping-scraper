@@ -636,6 +636,16 @@ Research 2026-11-07 on the 50 fixture products, then the runs dated below. Code:
 - Reviews: the summary's photo_count can be lower than the files a selection downloads, and selected_reviews took 6
   of 35 and 2 of 36 reviews on two ktksports sets (7202588289, 7632306067) under a cap of 20: not looked into
   (2026-11-07).
+- Shared title and variant words, every category (2026-11-28, measured on the shop's 5,064 prepared products; the
+  owner's rules: [TRANSFORM.md](TRANSFORM.md) "Held codes" `random_design`, `knock_off`, `made_to_order`): a random
+  colour is the colour of a bag sold with clubs, beside named ones (Honma D1 5543663553 "캐디백 색상 랜덤", Tinkerbellu
+  9330242845 "...4구x스탠딩건백(건백 색상랜덤)"): left out; a free gift's random colour ("클러치백 증정 (색상랜덤발송)",
+  14 descriptions) is never read. 커스텀 / 주문제작 / 커스텀오더 is a club built or fitted to order (PING Prodi G junior
+  11235349742, Zestaim 11325739744, the shaft "SR-커스텀 오더" of 13226428596: 43 live), 무각인 is no engraving
+  (13736756215), "b타입-자수 레터링(블랙)" a fixed design (5859729036), a name text field a free name sticker (111 live):
+  none of them is engraving to order. "가품일 경우 100% 환불" is a guarantee, not a knock-off (25 descriptions); 윈윈스타일
+  is a brand (4925277442), "블레이드 스타일" (13261490700), "로그ST" (Callaway Rogue ST, 6415415160), "ST-MAX"
+  (11528356176), "(ST)" for steel (11273550521) and "탁월한 느낌" (13605472374) are no look-alike.
 
 ## Open questions (defaults taken, not yet confirmed by the owner)
 - Settled 2026-11-11: delivery, duty and margin are inside the price of a shop with the rule (scripts/PRICE.md,
