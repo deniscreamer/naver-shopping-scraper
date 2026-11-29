@@ -36,6 +36,7 @@ captcha not answered on a product page closes only that page's tab, 503 `wall: c
 import os
 import secrets
 import threading
+import json
 import time
 from datetime import datetime, timezone
 
@@ -176,7 +177,7 @@ def open_tab(query):
                 if "refused" in why:
                     raise ext_product.PageBlocked(f"wall: {why}")
                 raise ext_product.AdapterError(f"adapter error: {why}")
-            _session.update(total=batches[0].get("total"), pending=batches)
+            _session.update(total=batches[0].get("total"), pending=batches, first=batches[0].pop("_first", None))
             ext_listing.log(f"listing tab {sid} open for {query!r}: tab {tab}, sorted by {ext_listing.SORT}, "
                             f"total {batches[0].get('total')}")
             return _take()
@@ -222,9 +223,16 @@ def next_batch(sid):
                     shot = ext_listing.screenshot(bridge, tab, _session["out_dir"], "batch-refused")
                     notify("blocked", f"Listing tab for {_session['query']!r} refused (HTTP {capture.get('status')})",
                            screenshot=shot)
+                    detail = dict(ext_listing.refused_detail(capture, captures), batch=n,
+                                  first=_session.get("first"))
+                    ext_listing.log(f"listing tab {sid}: batch {n} refused: {json.dumps(detail, ensure_ascii=False)}")
+                    with open(os.path.join(_session["out_dir"], "refused.json"), "w", encoding="utf-8") as f:
+                        json.dump(detail, f, ensure_ascii=False, indent=1)
+                    first = (_session.get("first") or {}).get("cards")
                     _end(f"batch {n} refused: HTTP {capture.get('status')}")
                     raise ext_product.PageBlocked(f"wall: listing tab {sid}: batch {n} refused: "
-                                                  f"HTTP {capture.get('status')}")
+                                                  f"HTTP {capture.get('status')}"
+                                                  + (f" (first batch {first} cards)" if first is not None else ""))
                 _session["pending"].append(parsed)
         except ExtError as e:                    # every op here is on the listing tab
             raise _gone(sid, f"the adapter failed on the listing tab ({e})")

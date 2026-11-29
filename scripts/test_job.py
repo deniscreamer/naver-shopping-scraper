@@ -1453,3 +1453,63 @@ def test_a_resumed_job_of_an_unready_category_stops(tmp_path, monkeypatch, capsy
     job.category = NEW_LEAF
     assert J._context(job) == (None, 2)
     assert f"stop: {SHOP} is not ready for {NEW_LEAF}" in capsys.readouterr().out
+
+
+# ---- a page-2 refusal (the owner 2026-11-29) -------------------------------------------------------------------------
+
+PAGE2 = "wall: listing tab x: batch 2 refused: HTTP 418 (first batch 50 cards)"
+
+
+def test_a_page_2_refusal_ends_the_query_instead_of_a_stop(tmp_path, monkeypatch, no_sleep):
+    from naver_api_client import ApiError
+    job = scroll_job(tmp_path)
+    p = Pipeline(monkeypatch)
+    api = TabApi([tab_answer(1, [1, 2])], fail={2: ApiError(503, PAGE2)})
+    assert run_scroll(job, api) == 0                                            # done, not a STOP
+    assert [key for key, _ in p.taken] == [k(1), k(2)]
+    events = [e["event"] for e in J.Job(job.folder).events()]
+    assert "page2_refused" in events and "stop" not in events and events[-1] == "done"
+    state = J.refusals(job)
+    assert state["pending"]["query"] == "q" and "q" in state["queries"]
+
+
+def test_the_refused_query_is_not_read_again_for_24_hours(tmp_path, monkeypatch, no_sleep):
+    from naver_api_client import ApiError
+    job = scroll_job(tmp_path)
+    Pipeline(monkeypatch)
+    run_scroll(job, TabApi([tab_answer(1, [1])], fail={2: ApiError(503, PAGE2)}))
+    again = scroll_job(tmp_path, category="50002787")          # another id in the same second
+    api = TabApi([tab_answer(1, [3])])
+    assert run_scroll(again, api) == 3 and api.names() == []                   # no listing opened
+    assert J.refused_lately(again, "q", now=J.time.time() + J.PAGE2_RETRY_S + 1) is None
+
+
+def test_a_second_page_2_refusal_with_no_batch_2_read_between_stops(tmp_path, monkeypatch, no_sleep):
+    from naver_api_client import ApiError
+    first = scroll_job(tmp_path)
+    Pipeline(monkeypatch)
+    run_scroll(first, TabApi([tab_answer(1, [1])], fail={2: ApiError(503, PAGE2)}))
+    other = scroll_job(tmp_path, query="r", category="50002787")
+    assert run_scroll(other, TabApi([tab_answer(1, [2])], fail={2: ApiError(503, PAGE2)})) == 3
+    assert J.Job(other.folder).events()[-1]["event"] == "stop"
+
+
+def test_a_batch_2_read_clears_the_waiting_refusal(tmp_path, monkeypatch, no_sleep):
+    from naver_api_client import ApiError
+    first = scroll_job(tmp_path)
+    Pipeline(monkeypatch)
+    run_scroll(first, TabApi([tab_answer(1, [1])], fail={2: ApiError(503, PAGE2)}))
+    control = scroll_job(tmp_path, query="r", category="50002787")
+    assert run_scroll(control, TabApi([tab_answer(1, [2]), tab_answer(2, [3], has_more=False)])) == 0
+    assert J.refusals(control)["pending"] is None
+    third = scroll_job(tmp_path, query="s", category="50002670")
+    assert run_scroll(third, TabApi([tab_answer(1, [4])], fail={2: ApiError(503, PAGE2)})) == 0
+
+
+def test_a_refusal_at_batch_3_stays_a_stop(tmp_path, monkeypatch, no_sleep):
+    from naver_api_client import ApiError
+    job = scroll_job(tmp_path)
+    Pipeline(monkeypatch)
+    api = TabApi([tab_answer(1, [1]), tab_answer(2, [2])],
+                 fail={3: ApiError(503, "wall: listing tab x: batch 3 refused: HTTP 418")})
+    assert run_scroll(job, api) == 3 and J.refusals(job)["pending"] is None

@@ -249,7 +249,8 @@ Scope: the files listed in R-TEST-4 (including `hostenv.py`, which picks the Chr
   `naver_shopping/composite.py`).
 - **R-EXT-3 (MUST)** A captcha: notify (`notify.py`) and wait for the human, never solve it. A login gate: never
   waited for and never typed into; the tabs are closed and the naver.com path is taken again (decision 2026-11-07).
-  A ban page or a refused batch: stop, no retry. One listing at a time, sequential, at page speed.
+  A ban page or a refused batch: stop, no retry (the server ends the session; a job may end that query, never retry
+  it: decision 2026-11-29). One listing at a time, sequential, at page speed.
 - **R-EXT-4 (MUST)** Parsers are pure and tested on trimmed real captures with tracking / session fields removed
   (`fixtures/composite_*`). Captured raw answers and HARs never enter git.
 - **R-EXT-6 (MUST)** Consumers reach the extension transport only through the HTTP routes (`/listings`,
@@ -267,6 +268,18 @@ One entry per MUST exception or rule change, newest first. Format:
 ### YYYY-MM-DD: <rule ID>: <short title>
 What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ```
+
+### 2026-11-29: R-EXT-3: a page-2 refusal ends the query in a scroll job; the refused answer is logged
+Since 2026-11-28 every sorted listing whose first batch had 50 cards was refused its batch 2 (HTTP 418, 6 of 6),
+while 47-card first batches read on (4 of 4, the same minutes; before 2026-11-28 both read on, 20 and 30 runs): a
+per-query refusal of page 2, not a ban (a neighbouring query read batch 2 a minute later). The server still ends the
+session (503 `wall:`), never retries the batch, and now logs and keeps the refused answer's URL (no token: a header,
+never read, R-EXT-1), status and body head, and the first batch's URL and card count (`refused_detail`,
+`first_batch_note`; `refused.json` in the tab's folder, `refused` / `first_batch` in a `/listings` summary). `job.py
+scroll` treats `batch 2 refused: HTTP 418` right after batch 1 as the query's end (the job finishes with the rows it
+took), does not read that query again for 24 h, and stops as before on a second such refusal with no batch 2 read by
+any job since, on a refusal at batch 3 or later, of the sort click, or a ban page. The owner's word 2026-11-29 ("Все"),
+on Fable 5.2's test plan. Author: Claude.
 
 ### 2026-11-14: R-NAVER-1, R-EXT-3, R-EXT-6, R-CACHE-1: product pages by a click from a held listing tab (beta)
 A second way to run a job (`job.py scroll`): the server holds one search.shopping listing tab open between HTTP calls

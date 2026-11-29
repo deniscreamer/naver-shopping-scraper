@@ -590,7 +590,9 @@ query); no sort button or no sorted first batch ends the read (`stop` / `503 ada
 | `GET /listings/<job_id>/products` | `page` (1-1000) | rows, 50 a page, the usual pagination shape (works while the job runs: rows so far) |
 
 `status`: `running`; `captcha` (the owner is asked to solve one in Chrome; waits `NAVER_CAPTCHA_WAIT_S`, 600 s); `done` (`hasMore=false` or
-`max_batches` reached); `stopped` (`stop` says why: a wall, a refused batch, a stall, an adapter error).
+`max_batches` reached); `stopped` (`stop` says why: a wall, a refused batch, a stall, an adapter error). Since
+2026-11-29 the summary also has `first_batch` `{url, cards, cursor, total}` (the sorted first batch's request path, no
+host) and, after a refused batch, `refused` `{url, status, body_len, body_head, at, captures: [{url, status}], batch}`.
 `/health` adds `extension: connected | disconnected | off`.
 
 A row: `{product_id, nv_mid, link, name, store {name, slug, link, channel_no, grade, is_brand_store}, pricing
@@ -620,7 +622,7 @@ meanwhile, naming it. Stateful, never cached.
 | Route | Params | Answer |
 |---|---|---|
 | `POST /listing-tabs` | `query` (1-100 chars, required) as a query param | `200` ListingTab, batch 1 (a previous session is closed first); `409` the adapter is busy (a listing job or a read); `503` not connected / `wall:` / `adapter error:`; `400` bad params |
-| `POST /listing-tabs/<id>/next` | - | `200` ListingTab, the next batch (one already loaded, else a scroll for it); after the last batch `has_more` false and `results` `[]`, no scroll; `409` another call of the tab runs; `410`; `503` `wall:` (a stall, a refused batch, a ban: the session is closed) |
+| `POST /listing-tabs/<id>/next` | - | `200` ListingTab, the next batch (one already loaded, else a scroll for it); after the last batch `has_more` false and `results` `[]`, no scroll; `409` another call of the tab runs; `410`; `503` `wall:` (a stall, a refused batch, a ban: the session is closed; a refused batch reads `batch <n> refused: HTTP <status> (first batch <cards> cards)` since 2026-11-29, its answer kept in `refused.json` of the tab's folder) |
 | `GET /listing-tabs/<id>/specs` | `product` (product ref, required: a row of a batch) | `200` the `/products/specs` answer, `query` the tab's; `404` no card in the tab (`... has no card in the listing tab ...`) or its card opened another product (`card_opened_other`) or nothing (`card_opened_nothing`) or Naver's error page: the session lives (a card that opened another product in the listing tab itself ends it: the next call is `410`); `409`; `410`; `502` the product's store page login-gated and its page carried no store record (2026-11-24: on such a gate the card is clicked first and the product's details read after the page, from the store record it carries; the tab kept); `503` `wall: captcha ...` (the tab kept), `wall: ...` (a ban: the tab closed), `naver error page:`, `adapter error:` |
 | `DELETE /listing-tabs/<id>` | - | `200 {id, closed: true}`; idempotent (an unknown id too); waits for a running call of the tab |
 

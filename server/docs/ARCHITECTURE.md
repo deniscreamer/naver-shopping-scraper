@@ -522,6 +522,8 @@ surfaces.
   LOW_PRICE, HIGH_PRICE); a click on sort_REVIEW routes the tab to `&sort=REVIEW` without a reload and the page's
   batch requests carry `sort=RECOMMEND_REVIEW` from cursor 1; the HTML's embedded first batch stays unsorted (probed
   2026-11-21). -> `ext_listing.SORT` comment.
+- Since 2026-11-28 a sorted listing whose first batch has 50 cards is refused its batch 2 (HTTP 418, 6 of 6); one of
+  47 cards reads on (4 of 4, 2026-11-28/29); before, both read on. -> `ext_listing.BODY_HEAD` comment.
 - A category page (`search.shopping.naver.com/ns/category/<display id>`: 10000123 스포츠/레저, 10000404 골프, 10002591 골프클럽;
   display ids, not the 500xxxxx leaves) sends the owner's Chrome without a Naver login to nid.naver.com, by the menu
   path with hovers too (probed 2026-11-14). -> scripts/JOB_AGENT.md "The query".

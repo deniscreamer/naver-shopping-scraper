@@ -1420,6 +1420,67 @@ def new_scroll_job(args: argparse.Namespace, shop: str, shops_root: str, root: s
     return Job(folder)
 
 
+# ---- a sorted listing refused its page 2 (the owner 2026-11-29: "Все") -------------------------------------------
+# Since 2026-11-28 every sorted listing whose first batch had 50 cards was refused its batch 2 (HTTP 418, 6 of 6,
+# while 47-card first batches read on, 4 of 4, the same minutes): a per-query refusal of page 2, not a ban (the
+# Boston bags' scroll, 2026-11-29). Such a refusal right after batch 1 ends the query (its job finishes with the rows
+# taken) instead of a STOP; the query is not read again for PAGE2_RETRY_S; a second one with no batch 2 read by any
+# job since is a STOP as before (the classification is no longer trusted). A refusal at batch 3 or later, of the sort
+# click or a ban page stays a STOP. State: <jobs root>/_listing_refusals.json.
+PAGE2_REFUSED = "batch 2 refused: HTTP 418"
+PAGE2_RETRY_S = 24 * 3600
+FIRST_BATCH_RISKY = 50          # a first batch of 50 cards: page 2 likely refused (since 2026-11-28)
+
+
+def _refusals_path(job: Job) -> str:
+    return os.path.join(os.path.dirname(job.folder), "_listing_refusals.json")
+
+
+def refusals(job: Job) -> dict:
+    try:
+        with open(_refusals_path(job), encoding="utf-8") as f:
+            state = json.load(f)
+    except (OSError, ValueError):
+        state = {}
+    return {"pending": state.get("pending"), "queries": dict(state.get("queries") or {})}
+
+
+def _save_refusals(job: Job, state: dict) -> None:
+    write_atomic(_refusals_path(job), json.dumps(state, ensure_ascii=False, indent=1) + "\n")
+
+
+def refused_lately(job: Job, query: str, now: float | None = None) -> str | None:
+    """When `query`'s page 2 was refused less than PAGE2_RETRY_S ago: that time (ISO), else None."""
+    at = refusals(job)["queries"].get(query)
+    if not at:
+        return None
+    age = (now if now is not None else time.time()) - datetime.fromisoformat(at).timestamp()
+    return at if age < PAGE2_RETRY_S else None
+
+
+def page2_refused(job: Job, error: str, batch: int) -> bool:
+    """The listing's page 2 refused right after batch 1, and no earlier such refusal waits for a batch 2 read since:
+    recorded, True (the query ends). Else False (a STOP)."""
+    if batch != 1 or PAGE2_REFUSED not in error:
+        return False
+    state = refusals(job)
+    if state["pending"]:
+        return False
+    query = (job.meta.get("queries") or [""])[0]
+    state["pending"] = {"query": query, "job": job.id, "at": _now()}
+    state["queries"][query] = _now()
+    _save_refusals(job, state)
+    return True
+
+
+def page2_read(job: Job) -> None:
+    """A batch 2 or later was read: an earlier page-2 refusal no longer waits."""
+    state = refusals(job)
+    if state["pending"]:
+        state["pending"] = None
+        _save_refusals(job, state)
+
+
 def _reached(job: Job) -> bool:
     count = job.meta.get("count") or 0
     if not count:
@@ -1509,6 +1570,13 @@ def scroll(job: Job, ctx: Context, tab: Tab, screen: Any, known: set[str]) -> in
     out: dict[str, str] = {}                                   # product id -> why the screen left it out
     taken: set[str] = set()                                    # keys taken from this tab (reset with a new tab)
     batch = 0
+    query = (job.meta.get("queries") or [""])[0]
+    if (at := refused_lately(job, query)) and not _reached(job):
+        job.log(None, "stop", reason=f"page 2 of {query!r} refused at {at}: not read again for 24 h")
+        print(f"STOP: page 2 of {query!r} was refused at {at} (HTTP 418): the query is not read again for 24 h "
+              f"(the owner 2026-11-29); another query in its own job", flush=True)
+        return 3
+    page2 = False
     while not _reached(job):
         try:
             job.beat(key=None, n=0, stage="listing", since=_now())
@@ -1518,6 +1586,11 @@ def scroll(job: Job, ctx: Context, tab: Tab, screen: Any, known: set[str]) -> in
                 screen.set_published(ctx["catalog"].keys())    # one() checks it again before a product
             except Exception:
                 pass
+            if batch >= 2:
+                page2_read(job)
+            elif len(answer["results"]) >= FIRST_BATCH_RISKY:
+                print(f"   first batch {len(answer['results'])} cards: page 2 likely refused (HTTP 418 since "
+                      "2026-11-28)", flush=True)
             rows = _batch_rows(job, answer, screen, known, out, taken)
             job.meta["screen"] = dict(screen.counts)
             job.save_meta()
@@ -1544,6 +1617,13 @@ def scroll(job: Job, ctx: Context, tab: Tab, screen: Any, known: set[str]) -> in
             if code:
                 return code
         except Stop as e:
+            if page2_refused(job, str(e), batch):
+                job.log(None, "page2_refused", batch=batch, reason=str(e)[:300])
+                print(f"page 2 refused (HTTP 418) after batch 1: the query {query!r} ends here (the owner 2026-11-29);"
+                      " not read again for 24 h; another query in its own job", flush=True)
+                tab.lost()
+                page2 = True
+                break
             job.log(None, "stop", reason=str(e)[:300])
             print(f"STOP: {e}\n   {run['again']} to resume", flush=True)
             return 3
@@ -1565,7 +1645,8 @@ def scroll(job: Job, ctx: Context, tab: Tab, screen: Any, known: set[str]) -> in
     cards = sum(1 for why in gone.values() if why == "not_taken: card_not_found")
     job.log(None, "done", total=job.meta.get("total"), products=len(job.rows()), left=len(left),
             card_not_found=cards)
-    end = f"--count {job.meta['count']} reached" if _reached(job) else "the listing's end"
+    end = (f"--count {job.meta['count']} reached" if _reached(job)
+           else "page 2 refused (HTTP 418): the query ends at its first batch" if page2 else "the listing's end")
     print(f"done ({end}): every product of the job is {job.final} or closed; {len(job.rows())} taken of the "
           f"listing's {job.meta.get('total')}" + (f"; {len(left)} not read (their card did not come again)"
                                                     if left else "")

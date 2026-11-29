@@ -268,6 +268,28 @@ def test_a_stall_or_a_refused_batch_ends_the_session(chrome):
     assert call("POST", f"/listing-tabs/{tab['id']}/next")[0] == 410
 
 
+def test_a_refused_batch_keeps_its_url_and_body_head_and_names_the_first_batch(chrome):
+    # 2026-11-29: since 2026-11-28 a sorted first batch of 50 cards was refused its batch 2 (418); the refused
+    # answer's URL (no token), status and body head are kept to tell a page-2 refusal from a ban page
+    tab = opened(chrome)
+    refused = answer(status=418)
+    refused["body"] = "<html><title>x</title><body>쇼핑 서비스 접속이 일시적으로   제한되었습니다</body></html>"
+    chrome.scrolls = [[refused]]
+    status, body = call("POST", f"/listing-tabs/{tab['id']}/next")
+    assert status == 503 and "batch 2 refused: HTTP 418 (first batch " in body["error"]
+    detail = json.load(open(os.path.join(ext_listing_tab.OUTPUT_ROOT, tab["id"], "refused.json"), encoding="utf-8"))
+    assert detail["url"] == "/ns/v1/search/paged-composite-cards?cursor=x" and detail["status"] == 418
+    assert detail["body_head"] == "x 쇼핑 서비스 접속이 일시적으로 제한되었습니다" and detail["batch"] == 2
+    assert detail["first"]["url"].endswith("sort=RECOMMEND_REVIEW") and detail["first"]["cards"] > 0
+    assert detail["captures"] == [{"url": detail["url"], "status": 418}]
+
+
+def test_refused_detail_keeps_no_scheme_or_host_and_cuts_the_body():
+    long = {"url": "https://search.shopping.naver.com/ns/v1/x?a=1", "status": 418, "body": "<p>" + "가" * 500 + "</p>"}
+    d = ext_listing.refused_detail(long, [long])
+    assert d["url"] == "/ns/v1/x?a=1" and d["body_len"] == 507 and len(d["body_head"]) == ext_listing.BODY_HEAD
+
+
 def test_a_ban_while_scrolling_ends_the_session(chrome, monkeypatch):
     tab = opened(chrome)
     monkeypatch.setattr(chrome, "product_html", "접속이 일시적으로 제한")

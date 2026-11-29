@@ -37,6 +37,7 @@ import re
 import sys
 import threading
 import time
+import urllib.parse
 from datetime import datetime, timezone
 
 import config
@@ -82,6 +83,33 @@ SORT = "REVIEW"
 SORT_BUTTON = 'button[aria-labelledby="sort_{}"]'
 SORT_PARAM = {"REVIEW": "sort=RECOMMEND_REVIEW"}   # the page's own batch requests under that sort
 SORT_WAIT_S = 20
+# 2026-11-29 (the Boston bags' scroll): since 2026-11-28 every sorted listing whose first batch had 50 cards was refused
+# its batch 2 (HTTP 418), 6 of 6; every one with 47 cards read on (4 of 4); before, both read on (20 and 30 runs). The
+# refused answer's URL (no token: the token is a request header, never read, R-EXT-1), status and the start of its body
+# are logged and kept (refused_detail) to tell a page-2 refusal from a ban page or a stray request.
+BODY_HEAD = 300
+
+
+def short_url(url):
+    """A captured answer's URL without scheme and host: the path and its query (the cursor, the sort, the query)."""
+    parts = urllib.parse.urlsplit(url or "")
+    return (parts.path + ("?" + parts.query if parts.query else ""))[:800]
+
+
+def refused_detail(capture, captures):
+    """What a refused batch answer says: its URL, status, body length and head (tags dropped, spaces folded), and the
+    URL and status of every capture of that poll (a stray or unsorted request shows there)."""
+    body = capture.get("body") or ""
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]*>", " ", body)).strip()
+    return {"url": short_url(capture.get("url")), "status": capture.get("status"), "body_len": len(body),
+            "body_head": text[:BODY_HEAD], "at": capture.get("at"),
+            "captures": [{"url": short_url(c.get("url")), "status": c.get("status")} for c in captures]}
+
+
+def first_batch_note(capture, parsed):
+    """The sorted first batch's URL and card count (2026-11-29: 50 cards was refused its batch 2 since 2026-11-28)."""
+    return {"url": short_url(capture.get("url")), "cards": len(parsed.get("data") or []),
+            "cursor": parsed.get("cursor"), "total": parsed.get("total")}
 
 
 def sort_listing(bridge, tab, out_dir, sort=SORT):
@@ -109,9 +137,13 @@ def sort_listing(bridge, tab, out_dir, sort=SORT):
     for capture in got:
         parsed = composite.batch_from_answer(capture.get("body"))
         if capture.get("status") != 200 or parsed is None:
+            log(f"sorted batch refused: {json.dumps(refused_detail(capture, got), ensure_ascii=False)}")
             return None, f"sorted batch refused: HTTP {capture.get('status')}"
         batches.append(parsed)
-    log(f"sorted by {sort}: total {batches[0].get('total')}")
+    first = first_batch_note(got[0], batches[0])
+    batches[0]["_first"] = first
+    log(f"sorted by {sort}: total {batches[0].get('total')}; first batch {first['cards']} cards, cursor "
+        f"{first['cursor']}, {first['url']}")
     return batches, None
 
 
@@ -430,6 +462,7 @@ def walk(bridge, query, out_dir, max_batches, keep_tab, summary):
         _close(bridge, tab, keep_tab)
         summary["stop"] = why
         return finish(summary, out_dir, 3 if "refused" in why else 1)
+    summary["first_batch"] = pending[0].pop("_first", None)
     code = 0                                      # answers the page fetched after the sort click are kept
     try:
         while pending:
@@ -469,7 +502,8 @@ def walk(bridge, query, out_dir, max_batches, keep_tab, summary):
                 if capture.get("status") != 200 or parsed is None:
                     shot = screenshot(bridge, tab, out_dir, "batch-refused")
                     summary["stop"], code = f"batch refused: HTTP {capture.get('status')}", 3
-                    log(f"STOP: {summary['stop']}; {shot}")
+                    summary["refused"] = dict(refused_detail(capture, captures), batch=summary["batches"] + 1)
+                    log(f"STOP: {summary['stop']}; {shot}; {json.dumps(summary['refused'], ensure_ascii=False)}")
                     notify("blocked", f"Listing for {query!r} refused (HTTP {capture.get('status')})", screenshot=shot)
                     pending = []
                     break

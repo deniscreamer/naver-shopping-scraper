@@ -180,7 +180,9 @@ batch; this one 0 in 30). A click that opened nothing is not repeated (the listi
   or from a phone through a remote-desktop app. A new captcha after a wrong answer is reported again; when the page
   shows no captcha the run goes on, else it stops. Nothing is ever typed into a captcha by the code (R-EXT-3).
   The state the run waits on is served as `GET /captcha` ([ENDPOINTS.md](ENDPOINTS.md#get-captcha-the-captcha-the-adapter-waits-on)).
-  **Ban page / refused batch**: stop, never retried.
+  **Ban page / refused batch**: stop, never retried. A refused batch's URL (no token), status and body head and the
+  first batch's URL and card count are logged (`refused_detail`; since 2026-11-29: a 50-card first batch is refused
+  its batch 2 since 2026-11-28, DEVELOPMENT_RULES.md decision 2026-11-29).
 - Chrome must be open with the adapter loaded; the run drives its own tabs only.
 - Coverage: `total` is the site's count for the query (4385 for 남성 골프채 풀세트, vs ~30k in the ns-portal widget:
   different search). No category filter yet.
