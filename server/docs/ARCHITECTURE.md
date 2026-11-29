@@ -598,7 +598,8 @@ surfaces.
 - Bags and travel covers (seen 2026-11-28): 항공커버's category path holds 골프백 (골프 > 골프백 > 항공커버), and the notice
   gives the weight in 중량 or in the 크기 row (6476278408 "중량: 1280g((±50g)", 11090398440 "크기: 커버 : 46 X 131 X 22cm /
   1.05kg"); apparel descriptions give the model's height and body weight ("키 166cm / 몸무게 52kg /" 5365000791, "*모델
-  사이즈 - 185cm/ 80kg" 5789466238). -> `measures.py` `WHOLE_KIT`, `OWN_PARTS`, `MODEL_BODY` comments.
+  사이즈 - 185cm/ 80kg" 5789466238), often with no 모델 word ("168cm 50kg, 55사이즈" 6465420393, "※모델정보: 170cm 65kg"
+  11051321014); a stand bag's title says 풀세트 for the clubs it holds (4568993518). -> `measures.py` `WHOLE_KIT`, `OWN_PARTS`, `MODEL_BODY` comments.
 - Spec rows vs options (seen 2026-11-06, 40 golf sets of 50002788): 상품정보 rows are product-wide, but on a set sold in
   several versions they often describe one version (아이언샤프트소재 그라파이트/카본 with "남성용 SR스틸", 총클럽개수 12개 with 9종 / 12종, 아이언 구성
   of the 4-club set, 출시 2026년형 with XR26 / XR 24), and sometimes none (총클럽개수 12개 where every part list counts 11); the

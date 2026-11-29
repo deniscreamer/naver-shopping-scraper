@@ -160,7 +160,9 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
   5919370217 "중량: 무게: 3.04kg", 11090398440 "크기: 커버 : 46 X 131 X 22cm / 1.05kg"): the product's since 2026-11-28
   (before, the 골프백 of the category path kept it `context`, so the bag took its default); a bag with model variants
   (구분 핑가스 / 말리, 10337628864) stays `context`. A headcover set's 헤드커버 is the set, no part. Apparel pages give
-  the model's body ("키 166cm / 몸무게 52kg /", "*모델 사이즈 - 185cm/ 80kg"): no weight. -> `measures.py`.
+  the model's body ("키 166cm / 몸무게 52kg /", "*모델 사이즈 - 185cm/ 80kg", "※모델정보: 170cm 65kg", "168cm 50kg,
+  55사이즈", "166cm/56kg/마른66size"): no weight. A stand bag's title may say 풀세트 for the clubs it holds (4568993518
+  "... 골프가방 풀세트 투어 여행용", 제품구성 가방본품): still one bag. -> `measures.py`.
 - Club spec tables (td-only, column headers) and "총중량" under a club heading are one club's, never the set's.
 - "7번 기준 36인치, 332g" is one reference club; "6아이언" is a set of six irons.
 - A plain 중량 row of a set is the set as sold, but with or without the box is not said: confidence 4 (2 on the

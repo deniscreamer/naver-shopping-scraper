@@ -36,7 +36,8 @@ Per candidate:
            only when the line names option values of exactly one composition (variants that differ only in a
            colour / design group count as one); otherwise context. Variants that differ in colour alone (no number,
            loft or set word in a value): a line naming none is the product's (2026-11-17), not on a set with a
-           bag (is_set and a bag word; 2026-11-28: a one-item bag or travel cover owns its notice weight)
+           bag (is_set and a bag word; 2026-11-28: a one-item bag or travel cover owns its notice weight; a set word
+           under a leaf naming the product's own noun is no kit unless the name sells clubs, 2026-11-28 review)
 The words that decide kind and scope are the label and the value's segment holding the number (between '/', ',',
 ';', '|', ' 및 ' and the neighbouring numbers, plus a bracket right after it: "약 1.2kg(포장 포함)").
 
@@ -56,7 +57,7 @@ compositions, a value list that no variant split explains, a weight beside the �
 comma in grams ("45,50g"), 근 (600 g or 375 g), a size range or a list of sizes goes to `review` (with a reason)
 instead. A pointer such as "상세페이지 참조" goes to `references` (description_reference /
 measurement_field_reference): no number. Loads and capacities (최대 하중, 사용자 최대 무게) are not weights, nor a model's body weight (몸무게, "모델 사이즈 -
-185cm/ 80kg", 2026-11-28).
+185cm/ 80kg", 2026-11-28; 모델정보, "모델 : 180cm", a height 140-200 cm right before 35-120 kg, 2026-11-28 review).
 """
 import json
 import re
@@ -77,8 +78,13 @@ LOAD = re.compile(r"하중|적재|체중|몸무게|(?:허용|최대)\s*(?:사용
 # A model's body is not the product (2026-11-28, apparel descriptions read as weights: 5365000791 "키 166cm / 몸무게
 # 52kg /", 10839149946 "몸무게 : 50kg", 5789466238 "*모델 사이즈 - 185cm/ 80kg"). 몸무게 is in LOAD (the number's
 # own segment); a line about the model's size or spec is skipped whole, since its "80kg" stands in a segment of its own.
-MODEL_BODY = re.compile(r"모델\s*(?:의\s*)?(?:사이즈|스펙|신체|신장|체형|착용|키)|(?<![a-z])model(?:'s)?\s*(?:size|height|wears)",
-                        re.I)
+# 2026-11-28 review (56 weights of 30 kg or more over the 5064 collected keys, nearly all apparel): most lines name no
+# 모델 word, or say 모델정보 / "모델 :": 6465420393 "168cm 50kg, 55사이즈", 11051321014 "※모델정보: 170cm 65kg ...",
+# 11098905395 "↓ 모델 : 180cm 69kg L사이즈 착용", "166cm/56kg/마른66size". A person's height (140-200 cm) right
+# before a body weight (35-120 kg) is a body; "길이 150cm / 무게 2.5kg" is not (2.5 kg is no body weight).
+BODY_PAIR = r"(?<![\d.])(?:1[4-9]\d|200)(?:\.\d)?\s*cm\s*[,/·]?\s*(?:[3-9]\d|1[01]\d|120)(?:\.\d)?\s*kg(?![a-z])"
+MODEL_BODY = re.compile(r"모델\s*(?:의\s*)?(?:사이즈|스펙|신체|신장|체형|착용|키|정보)|모델\s*[:：]\s*(?:1[4-9]\d|200)\s*cm|"
+                        r"(?<![a-z])model(?:'s)?\s*(?:size|height|wears|info)|" + BODY_PAIR, re.I)
 SIZE_SKIP = re.compile(r"신발\s*사이즈|가슴|허리|엉덩이|둘레|헤드\s*체적|volume|이미지|resolution|"
                        r"무게\s*중심|비거리|탄도|스핀", re.I)     # golf talk: centre of gravity, carry, launch, spin
 REFERENCE = re.compile(r"(?:상세\s*페이지|상품\s*상세|상세\s*설명|상품\s*페이지)\s*참[조고]|(?:크기|중량)\s*항목\s*참조")
@@ -788,7 +794,8 @@ def measures(rows=(), notice=None, description=None, page_html="", product_id=No
                 continue
             seen.add(key)
             out[bucket].append({**fields, **place, "binding": own or binding, "origin": "source_stated"})
-    if _colour_only(options) and not (is_set and WHOLE_KIT.search(f"{name or ''} {category_name}")):
+    kit = is_set and WHOLE_KIT.search(f"{name or ''} {category_name}") and (not nouns or CLUBS.search(name or ""))
+    if _colour_only(options) and not kit:
         for bucket in ("weights", "dimensions"):
             for c in out[bucket]:
                 if c["binding"]["scope"] == "context":
@@ -802,7 +809,11 @@ def measures(rows=(), notice=None, description=None, page_html="", product_id=No
 # composition from the clubs is better (50002788: 6826673633, 11877384012). A one-item listing owns its unnamed
 # lines (the owner 2026-11-28): 항공커버's path holds 골프백, so the bag words skipped every travel cover and stand bag,
 # 6476278408 "중량: 1280g((±50g)" and 11090398440 "크기: 커버 : 46 X 131 X 22cm / 1.05kg" stayed context. A value
-# with a number, a loft or a set word is a composition, not a colour.
+# with a number, a loft or a set word is a composition, not a colour. Under a leaf that names the product's own noun
+# (own_parts: 캐디백, 골프백, ...) a set word does not make a kit (2026-11-28 review, 4568993518 "마쓰이 경량 스탠드백
+# ... 풀세트 투어 여행용", 제품구성 가방본품: 풀세트 is the clubs the bag holds, its "중량: 2.2Kg" stayed context),
+# unless the name sells the clubs too (CLUBS: "혼마 D1 골프채 풀세트 10개 캐디백" stays a kit in any leaf).
+CLUBS = re.compile(r"골프채|클럽|(?<![a-z])clubs?(?![a-z])", re.I)
 NOT_A_COLOUR = re.compile(r"\d|°|도(?![가-힣])|pcs?|피스|세트|(?<![a-z])sets?(?![a-z])", re.I)
 WHOLE_KIT = re.compile(r"풀\s*세트|full\s*set|캐디\s*백|골프\s*백|스탠드\s*백|보스턴\s*백|가방|(?<![a-z])bags?(?![a-z])",
                        re.I)

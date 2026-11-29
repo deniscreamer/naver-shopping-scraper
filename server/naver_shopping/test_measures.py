@@ -850,3 +850,57 @@ def test_a_models_body_weight_is_no_weight(value):
 def test_a_garment_weight_beside_the_model_stays():
     """2026-11-28: 몸무게 is skipped on its own segment only; the garment's own weight row still counts."""
     assert grams(text(["무게: 350g", "키 166cm / 몸무게 52kg /"])) == [350]
+
+
+# ---- 2026-11-28 review: a bag "for a full set" is one bag; a model's height-weight pair is no weight ---------------
+
+FULL_SET = {"name": "풀세트", "path": ["스포츠/레저", "골프", "골프클럽", "풀세트"]}
+
+
+def test_a_bag_for_a_full_set_owns_its_notice_weight():
+    """2026-11-28 review (collected 4568993518, leaf 캐디백): "마쓰이 경량 스탠드백 ... 풀세트 투어 여행용" is one bag
+    (제품구성 가방본품, colours 그린 / 오렌지 / 그레이); 풀세트 made it is_set, and the bag exception kept "중량: 2.2Kg"
+    context. When the leaf names the product's own noun, a set word does not make it a kit."""
+    out = notice("중량", "2.2Kg", name="마쓰이 경량 스탠드백 캐디 골프백 9인치 골프가방 풀세트 투어 여행용",
+                 category=STAND_BAG, options=colours("그린", "오렌지", "그레이"))
+    c = one(out)
+    assert (c["value"]["min"], c["binding"]) == (2200, {"scope": "product", "variant_ids": []})
+
+
+@pytest.mark.parametrize("name", [
+    "혼마 D1 골프채 풀세트 10개 캐디백",          # 11877384012 (leaf 풀세트): the bag's 2.9 kg, not the set's
+    "브리지스톤 여성 골프클럽 8개",               # 6826673633
+])
+def test_a_club_set_with_a_bag_keeps_its_unnamed_weight_context(name):
+    """2026-11-28 review: the own-noun case is the bag's leaf only; a full set in the 풀세트 leaf stays a kit."""
+    out = weights("무게", "2.9kg", name=name, options=COLOURS, category=FULL_SET)
+    assert one(out)["binding"]["scope"] == "context"
+
+
+@pytest.mark.parametrize("value", [
+    "168cm 50kg, 55사이즈",                                                         # 6465420393, 9624442750
+    "※모델정보: 170cm 65kg 허리 32인치로 32사이즈를 착용하였습니다.",                 # 11051321014
+    "모델 정보: 170cm, 65kg, 허리 32인치 → 32사이즈 착용",                            # 7455950253
+    "↓ 모델 : 180cm 69kg L사이즈 착용",                                              # 11098905395
+    "166cm/56kg/마른66size",                                                        # 11573884405
+    "167cm / 52kg / 55 size",                                                       # 5912990702
+    "164cm / 46kg / S사이즈 착용",                                                   # 6589731788
+    "✔ 162cm / 60kg 기준 L사이즈 착용 시",                                           # 10997837767
+])
+def test_a_models_height_and_weight_pair_is_no_weight(value):
+    """2026-11-28 review (description lines of apparel in 50002796 / 97 / 98 / 801 / 802 / 816: 56 weights of 30 kg
+    or more over the 5064 collected keys, 3 bound to the product or to variants): a person's height (140-200 cm)
+    next to a body weight (35-120 kg), and the 모델정보 / "모델 :" forms, are the model, not the garment."""
+    out = text([value], name="여성 골프 카라티", category={"name": "티셔츠", "path": ["골프의류", "티셔츠"]})
+    assert out["weights"] == []
+
+
+@pytest.mark.parametrize("value, expected", [
+    ("무게: 350g", [350]),
+    ("길이 150cm / 무게 2.5kg", [2500]),                  # a length and the product's own weight: no body pair
+    ("모델: GX-200 / 중량 2.3kg", [2300]),                # a model code, not a model's body
+])
+def test_a_product_weight_beside_a_length_stays(value, expected):
+    """2026-11-28 review (made up): the pair needs a body weight (35-120 kg) right after a height; a product's
+    weight stays."""
+    assert grams(text([value])) == expected
