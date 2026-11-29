@@ -690,24 +690,39 @@ weight is taken all the same; when that product weight is the seller's own (4-5)
 
 The owner, 2026-11-28: "1+1" and sets of several pieces are normal in Korea and are sold as listed, never dropped
 or held for it. `package_measures.pack_count(row, title, variant)` reads the pieces one order sells: an a+b token
-standing alone ("[1+1]", "(1+1)", "2+1": 2, 3; never "7+9+PW", "5 +1인치", "52도+56도"); in a row whose `unit` is
-"piece" (the default) also N개입, N팩, N개 세트 / 묶음 / 구성, N장, N매, N벌, N켤레, N족, and a bare N개 in a
-variant's value ("pcs" never: "땀패드 3PCS" is a gift). The variant's own count comes first ("1개" / 단품 sells one);
-the title's when the variant counts nothing. The four club rows carry `"unit": "set"` (50002788, 50002670,
-50002783, 50002787): their N개 / N팩 / N개입 count clubs, so only the a+b token is read, and only when the variant
-names no clubs (13699940318's "52도... +56도... (2개세트)" is one set of two wedges).
+of single digits ("[1+1]", "(1+1)", "2+1": 2, 3), also glued to the Hangul or the star after it or to a bracket
+("1+1기획/", "[특가]1+1", "1+1이벤트", "골프바지 1+1특가", "★1+1★"; 2026-11-28, the review), never after a digit, a
+letter, "." or "+" nor before a digit, a Latin letter, "+", 인치, 도 or 번 ("7+9+PW", "5 +1인치", "52도+56도",
+"12+볼백", "11.5+3+U4", "선택1+3번우드", "비키3 + 0001"). In a piece row it counts as a promotion, b <= a <= 4
+(1+1, 2+1, 3+1, 2+2: every a+b in the shop's piece-row titles was a 1+1, read 2026-11-28); "7+1" or "1+2" there is
+no pack. In a row whose `unit` is "piece" (the default) also N개입, N팩, N개 세트 / 묶음 / 구성, N장, N매, N벌,
+N켤레, N족, and a bare N개 in a variant's value ("pcs" never: "땀패드 3PCS" is a gift). The variant's own count
+comes first ("1개" / 단품 sells one); the title's when the variant counts nothing. A colour+colour option value
+("레드+레드", "블랙+화이트") is never a count: a two-tone colour is one garment. The four club rows carry
+`"unit": "set"` (50002788, 50002670, 50002783, 50002787): their N개 / N팩 / N개입 count clubs, so only "1+1" is
+read there ("로마로 ... 아이언 7+1 세트", 13673389621, is seven irons and a wedge, one set; 2026-11-28, the review),
+and only when the variant names no clubs (13699940318's "52도... +56도... (2개세트)" is one set of two wedges).
 
 `transform._packs` (after the measures) gives the variant `pack` {count, from} and the note `multi_pack` (never a
 hold). In a piece row `pack_of` makes the package n pieces in one carton: the product weight x n, the package
 weight + (n - 1) x the product (one carton's overhead), the box's shortest side x n, the sides sorted again; a
-seller's packed weight is kept (raised to at least n x the product), his packed box is kept; each changed field
-carries `pack` {count, one}. Heal Creek 11146858238's soft cover: 1100 / 1400 g, 38 x 28 x 16 cm. In a set row the
+category default's box of table version 28 or later (`WALLED_SINCE`: the item as folded plus about 1 cm of wall a
+side, `BOX_WALL_MM` 10) stacks the n pieces inside one set of walls, n x (side - 20 mm) + 20 mm (2026-11-28, the
+review: 13331021498's two tops in 50002796's 31 x 26 x 5 cm box are 31 x 26 x 8 cm, not 10; the insulated kind's
+10 cm becomes 18, not 20); an older default (50002793's 27, the shoes', the stand bag's) and a composed side are
+multiplied whole; a seller's packed weight is kept (raised to at least n x the product), his packed box is kept;
+each changed field carries `pack` {count, one}. Heal Creek 11146858238's soft cover: 1100 / 1400 g, 38 x 28 x 16
+cm. In a set row the
 package stays one set's and the variant's `pack.boxes` is n: `shop_pricing.quote` prices n boxes (5684497984's two
 full sets: two boxes of $742.90). Above 10 pieces the package is not multiplied (note `multi_pack_large`, for the
 review). The product carries `pack` when every variant has the same count (the title then says "2-Pack":
 TRANSLATION.md). Measured 2026-11-28 on the shop's 5,064 products: 7 change, all by a title's "1+1" (5627070774,
 13227297211, 13094035472, 5684497984, 13375788729 live; 11146858238 withdrawn and held; 13331021498 held
-size_unmapped); none is resent until the owner's word.
+size_unmapped); none is resent until the owner's word. Measured again 2026-11-28 after the walls and the boundaries
+(the shop's 5,064 products prepared in memory): 4 change, only their box height, 44 of their 63 variants' prices
+$10 lower: 13227297211 (live, 43 variants $169 -> $159, 10 -> 8 cm), 13331021498 (held, $169 -> $159),
+5627070774 (live, 20 -> 18 cm, $179 kept) and 13094035472 (live, 12 -> 10 cm, $169 kept); no other product, pack
+count or dedupe group moves (7825655039's "1+1기획" now counts 2: withdrawn and held, no variants).
 
 ## Known limits
 

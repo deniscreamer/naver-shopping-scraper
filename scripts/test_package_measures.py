@@ -7,9 +7,10 @@ import copy
 
 import pytest
 
-from package_measures import (BASELINE_SIDES, BASELINES, FIELDS, CategoryDefaultsInvalid, CategoryDefaultsMissing,
-                              PACK_MAX, check_row, current_bands, current_defaults, default_kind, load_table, on_scale,
-                              pack_count, pack_of, row_version, variant_measures)
+from package_measures import (BASELINE_SIDES, BASELINES, BOX_WALL_MM, FIELDS, CategoryDefaultsInvalid,
+                              CategoryDefaultsMissing, PACK_MAX, check_row, current_bands, current_defaults,
+                              default_field, default_kind, load_table, on_scale, pack_count, pack_of, row_version,
+                              variant_measures)
 
 ROW = {"category_id": "50002788", "category_name": "풀세트", "approved_by": "test", "approved_at": "2026-11-05",
        "reliability": "estimated_average",
@@ -968,6 +969,71 @@ def _row(category_id: str) -> dict:
 ])
 def test_pack_count(category, title, variant, expected):
     assert pack_count(_row(category), title, variant) == expected
+
+
+@pytest.mark.parametrize("category, title, variant, expected", [
+    # the review 2026-11-28: seven irons and a wedge are one set, never an 8-pack (13673389621, 13673399741)
+    ("50002670", "로마로 여성RD 투어 C102 아이언 7+1 세트 아르코바사웨지 LA GOLF Pink", "핑크 / L", None),
+    ("50002670", "로마로 여성 아이언 RD 투어 C102 (7+1)세트 ASA웨지 LA GOLF 핑크", "R", None),
+    ("50002788", "마제스티 21년 로얄 여성 11+1 풀세트 마제스티코리아100%", "R", None),                 # 9056979090
+    ("50002783", "2+1 웨지 세트", "52도", None),                     # made up: a club row counts only 1+1
+    ("50002787", "주니어골프 9 12세 주니어골프채 아이언 퍼터 드라이버 (1+1)", "9-12세 퍼터", (2, "title 1+1")),
+    # a piece row's a+b is a promotion, b <= a <= 4
+    ("50002796", "3+1 여성 골프 이너웨어", "블랙", (4, "title 3+1")),
+    ("50002796", "7+1 여성 골프 이너웨어", "블랙", None),
+    ("50002796", "1+2 여성 골프 이너웨어", "블랙", None),
+])
+def test_an_a_plus_b_counts_a_pack_only_as_a_promotion(category, title, variant, expected):
+    assert pack_count(_row(category), title, variant) == expected
+
+
+@pytest.mark.parametrize("category, title, variant, expected", [
+    # the review 2026-11-28: a 1+1 glued to Hangul or a bracket (7825655039, the finding's forms)
+    ("50002783", "1+1기획/ PRGR 프로기아 NEW RS 포지드 다이나믹골드 120 웨지 비거리 단조 웻지", "52도",
+     (2, "title 1+1")),
+    ("50002801", "[특가]1+1 골프 바지", "블랙 / 30", (2, "title 1+1")),
+    ("50002801", "★1+1★ 골프 바지", "블랙 / 30", (2, "title 1+1")),
+    ("50002801", "1+1이벤트 골프 바지", "블랙 / 30", (2, "title 1+1")),
+    ("50002801", "골프바지 1+1특가", "블랙 / 30", (2, "title 1+1")),
+    ("50002798", "[한번더 1+1 Event ] 프릴 숏 후드 점퍼, 골프 점퍼", "블랙 / M", (2, "title 1+1")),  # 8643564529
+    # still never a pack
+    ("50002783", "Extreme X5 +1인치 Over Big & Tall 시니어 남성 웨지 세트 52°", "52도", None),     # 13390495395
+    ("50002796", "웨지 5 +1인치 롱", "블랙", None),
+    ("50002796", "52도+56도 세트", "블랙", None),
+    ("50002796", "골프공 12+볼백", "블랙", None),
+    ("50002796", "11.5+3+U4 풀세트", "블랙", None),
+    ("50002796", "선택1+3번우드 추가", "블랙", None),                                               # 6655509590
+    ("50002796", "비키3 + 1캐디백", "블랙", None),                    # made up from 13022254513: a model's number
+    ("50002787", "핑 프로디 G 주니어 골프 아이언 웨지 4개세트 prodi g 7+9+PW+58H 122cm", "R", None),  # 11243408048
+])
+def test_a_plus_b_glued_to_hangul_or_a_bracket(category, title, variant, expected):
+    assert pack_count(_row(category), title, variant) == expected
+
+
+def _stamped(category: str, kind: str | None = None) -> dict:
+    """The fields as variant_measures writes the row's (or its kind's) defaults at the row's defaults_version."""
+    row = _row(category)
+    found = next((k for k in row.get("kinds") or [] if k["kind"] == kind), None)
+    return {n: default_field(row, found, row["defaults_version"], n) for n in FIELDS}
+
+
+def test_pack_of_stacks_a_walled_box_inside_one_set_of_walls():
+    """The review 2026-11-28: 13331021498 '[1+1][울시] 여성 간절기 링클프리 소로나 카라셔츠' on 50002796's version-28
+    box, 31 x 26 x 5 cm (the top as folded plus BOX_WALL_MM a side): two tops 31 x 26 x 8 cm, not 10; three 11."""
+    out = pack_of(_stamped("50002796"), 2, _row("50002796"))
+    assert [out[n]["central"] for n in FIELDS[2:]] == [310, 260, 80]
+    assert out["package_height_mm"]["pack"] == {"count": 2, "one": 50}
+    assert [pack_of(_stamped("50002796"), 3, _row("50002796"))[n]["central"] for n in FIELDS[2:]] == [310, 260, 110]
+    insulated = pack_of(_stamped("50002796", "insulated"), 2, _row("50002796"))        # 5627070774's 33 x 27 x 10
+    assert [insulated[n]["central"] for n in FIELDS[2:]] == [330, 270, 180]
+    assert (insulated["package_height_mm"]["low"], insulated["package_height_mm"]["high"]) == tuple(
+        2 * _row("50002796")["kinds"][0]["fields"]["package_height_mm"][k] - 2 * BOX_WALL_MM for k in ("low", "high"))
+
+
+def test_pack_of_multiplies_an_older_default_box():
+    """A travel cover's version-27 box carries no BOX_WALL_MM (11146858238: 38 x 28 x 16 cm, as before)."""
+    out = pack_of(_stamped("50002793"), 2, _row("50002793"))
+    assert [out[n]["central"] for n in FIELDS[2:]] == [380, 280, 160]
 
 
 def _soft(category: str = "50002793") -> dict:

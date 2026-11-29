@@ -423,8 +423,17 @@ def count_band(row: Mapping[str, Any], counted: tuple[int, dict[str, Any] | None
 # N켤레, N족; a bare N개 in a variant's value) is read only in a row whose unit is a piece: in a club row
 # (`unit: set`) "N개 / N팩 / N개입" count clubs ("웨지 3개입 팩", 13468741368; "골프클럽세트 10개입", 11562353672), so
 # only the a+b token counts there. "pcs" is never read: "땀패드 3PCS 패킹 에디션" (11716939714) is a gift.
+# 2026-11-28 (the review): the token may be followed by Hangul and stand after or before a bracket or a star
+# ("1+1기획/ PRGR ... 웨지" 7825655039, "[특가]1+1", "1+1이벤트", "골프바지 1+1특가", "★1+1★"); never after a digit,
+# a letter (a model name: "비키3 + 0001캐디백" 13022254513), "." or "+", nor before a digit, a Latin letter, "+",
+# 인치, 도 or 번 ("7+9+PW", "5 +1인치", "52도+56도", "12+볼백", "11.5+3+U4", "선택1+3번우드" 6655509590).
+# What it counts (_plus): in a club row only "1+1" ("로마로 ... 아이언 7+1 세트" 13673389621 / "(7+1)세트"
+# 13673399741 is seven irons and a wedge, one set); in a piece row a promotion, b <= a <= 4 ("1+1", "2+1", "3+1",
+# "2+2"): every a+b in the shop's piece rows' titles is a 1+1 (read 2026-11-28), and a count past 4 or a b above
+# a reads as parts or sizes, not a deal.
 UNITS = ("piece", "set")
-PACK_PLUS = re.compile(r"(?:^|(?<=[\s\[\(/【<{]))([1-9])\s*\+\s*([1-9])(?=$|[\s\]\)/,】>}])")
+PACK_PLUS = re.compile(r"(?<![\dA-Za-z가-힣.+])([1-9])\s*\+\s*([1-9])(?![\dA-Za-z.%]|\s*(?:\+|인치|도|번|°))")
+PROMO_MAX = 4                       # a piece row's a+b reads as a promotion up to 4+4 (b <= a)
 PACK_WORD = re.compile(r"(?<![\d.])(\d{1,3})\s*(?:개입|팩|packs?|개\s*(?:세트|묶음|구성)|장|매|벌|켤레|족)"
                        r"(?![가-힣A-Za-z])", re.I)
 PACK_BARE = re.compile(r"(?<![\d.])(\d{1,3})\s*개(?![가-힣A-Za-z])")        # a variant's value only
@@ -437,9 +446,14 @@ def row_unit(row: Mapping[str, Any] | None) -> str:
     return str((row or {}).get("unit") or "piece")
 
 
+def _plus(a: int, b: int, unit: str) -> bool:
+    """An a+b token counts a pack (the comment above PACK_PLUS): a club row's "1+1" only; a piece row's promotion."""
+    return (a, b) == (1, 1) if unit == "set" else b <= a <= PROMO_MAX
+
+
 def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
     """(n, the words) one text counts as a pack, None: it counts none. "1개" / 단품 in a variant: (1, ...)."""
-    plus = PACK_PLUS.search(text)
+    plus = next((m for m in PACK_PLUS.finditer(text) if _plus(int(m.group(1)), int(m.group(2)), unit)), None)
     if plus:
         return int(plus.group(1)) + int(plus.group(2)), plus.group(0).strip()
     if unit != "piece":
@@ -485,12 +499,30 @@ def _packed(f: Mapping[str, Any] | None) -> bool:
     return f is not None and f.get("source") == "source_stated" and f.get("kind") == "packed"
 
 
+# A category default's box since table version 28 (the owner 2026-11-28, ShopNShip ships a soft item in a box) is the
+# item as folded plus about 1 cm of wall on each side (category_measures.json "Version 28"): n pieces stack inside one
+# set of walls, the shortest side n x (side - 2 walls) + 2 walls (the review 2026-11-28: 13331021498's 1+1 of a
+# 31 x 26 x 5 cm top is 31 x 26 x 8 cm, not 10). A default of an older version (the travel covers' 27, the shoes' maker
+# box 24, the stand bag's carton 22) and a composed or stated side carry no such wall: the side x n.
+BOX_WALL_MM = 10
+WALLED_SINCE = 28
+
+
+def _walled(f: Mapping[str, Any]) -> bool:
+    """A category default's side whose box carries BOX_WALL_MM a side (its table_version WALLED_SINCE or later)."""
+    try:
+        return f.get("source") == "category_default" and int(f.get("table_version") or 0) >= WALLED_SINCE
+    except (TypeError, ValueError):
+        return False
+
+
 def pack_of(fields: dict[str, Any], n: int, row: Mapping[str, Any] | None = None) -> dict[str, Any]:
     """One variant's five fields for n pieces in one carton (2026-11-28): the product weight n x the piece's; the
     package weight n pieces plus one piece's carton overhead (package + (n - 1) x product); the box's shortest side x
-    n, the sides sorted longest first again. A seller's own packed weight is kept, raised to at least n x the
-    product; his packed box is kept. Each changed field carries `pack` {count, one: the piece's number}. A set row
-    (`unit: set`), n <= 1 or n > PACK_MAX: unchanged (a set ships as n boxes: shop_pricing.quote)."""
+    n (a walled default: the contents x n inside one set of walls, BOX_WALL_MM), the sides sorted longest first
+    again. A seller's own packed weight is kept, raised to at least n x the product; his packed box is kept. Each
+    changed field carries `pack` {count, one: the piece's number}. A set row (`unit: set`), n <= 1 or n > PACK_MAX:
+    unchanged (a set ships as n boxes: shop_pricing.quote)."""
     if n <= 1 or n > PACK_MAX or row_unit(row) == "set" or not all(fields.get(k) for k in FIELDS):
         return fields
     out = dict(fields)
@@ -511,7 +543,8 @@ def pack_of(fields: dict[str, Any], n: int, row: Mapping[str, Any] | None = None
     if not any(_packed(fields[k]) for k in SIDES):
         sides = [dict(fields[k]) for k in SIDES]
         low = min(range(len(sides)), key=lambda i: (_one(sides[i]) or 0, -i))     # the shortest, the last of equals
-        sides[low] = {**_times(sides[low], n), "pack": {"count": n, "one": _one(sides[low])}}
+        walls = -(n - 1) * 2 * BOX_WALL_MM if _walled(sides[low]) else 0
+        sides[low] = {**_times(sides[low], n, walls), "pack": {"count": n, "one": _one(sides[low])}}
         for name, f in zip(SIDES, sorted(sides, key=lambda s: -(_one(s) or 0))):
             out[name] = f
     return out
