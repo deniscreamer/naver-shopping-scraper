@@ -512,10 +512,23 @@ _META_RE = re.compile(r"\b(?:listings?|sellers?|the title|specifications? (?:say
                       r"depending on the option|as shown|the sources?|who wants?|looking for|"
                       r"may (?:differ|vary|change)|subject to change|actual product)\b", re.I)
 # a sentence saying the product comes with its batteries: never true, the warehouse takes them out (power.py, the
-# owner 2026-11-28), every product; one that says they are not included is the payload's own note's sense
-_BATTERIES_INCLUDED_RE = re.compile(r"\bbatter(?:y|ies)\s+(?:(?:is|are)\s+)?included|\binclud\w*\s.{0,20}\bbatter"
-                                    r"|\bcomes?\s+with\s.{0,20}\bbatter|\bbatter(?:y|ies)\s+(?:is|are)\s+supplied", re.I)
-_NOT_RE = re.compile(r"\b(?:not|no\s+batter\w*|without|excluding|excluded|sold separately)\b", re.I)
+# owner 2026-11-28), every product; one that says they are not included is the payload's own note's sense. Read per
+# clause (". ; ! ?"), the negation only when it is about the batteries: "Not waterproof; includes two AAA batteries",
+# "Comes with two AAA batteries, so you do not need to buy any" are claims (the review of 2026-11-28)
+_BATTERY = (r"\bbatter(?:y|ies)\b(?!-?\s*(?:free|less|compartment|cover|door|indicator|life|level|powered|operated)\b)")
+_BATTERIES_INCLUDED_RE = re.compile(
+    _BATTERY + r"[^.;!?]{0,30}?\b(?:(?:is|are)\s+)?(?:included|supplied|provided)\b"
+    r"|\b(?:includ\w*|comes?\s+with|supplied\s+with|shipped\s+with|packed\s+with|provided\s+with|bundled\s+with)\b"
+    r"[^.;!?]{0,60}?" + _BATTERY, re.I)
+# an item of "What's included" names what is in the box: a battery or a cell there says it ships
+_BATTERY_IN_BOX_RE = re.compile(_BATTERY + r"|(?<![\w-])(?-i:AAA?|CR\d{4}|LR\d{2})(?![\w-])", re.I)
+_NO_BATTERIES_RE = re.compile(
+    r"\bbatter\w*\s+(?:(?:is|are)\s+)?(?:not|never)\b"
+    r"|\b(?:without|no|excluding|excludes?|excluded)\s+(?:[\w-]+\s+){0,2}batter"
+    r"|\bbatter\w*[^.;!?]{0,30}\b(?:sold\s+separately|purchased\s+separately|not\s+included|excluded|required)\b"
+    r"|\b(?:not|never)\s+(?:includ\w*|come\s+with|supplied\s+with|ship\s+with)\b|n't\s+(?:includ\w*|come\s+with)\b",
+    re.I)
+_CLAUSE_RE = re.compile(r"[.;!?]+\s*")
 _MADE_RE = re.compile(r"\b(?i:made|manufactured|produced|built|assembled|crafted)\s+(?i:in)\s+(?i:the\s+)?"
                       r"([A-Z][A-Za-z.]*(?:\s[A-Z][a-z]+)?)")
 _ORIGIN_NAMES = {"USA": ("usa", "u.s", "u.s.a", "us", "united states", "america")}
@@ -661,9 +674,20 @@ def _given(number: str, numbers: set[str]) -> bool:
     return number in numbers or (len(number) >= 2 and any(n.endswith(number) for n in numbers if "." not in n))
 
 
-def packet_free_problems(text: str) -> list[str]:
+def batteries_included(text: str, in_box: bool = False) -> str | None:
+    """What says the batteries come with the product (never true: power.py), None when nothing does. `in_box`: an
+    item of the "What's included" list, where a battery named at all is in the box."""
+    for clause in _CLAUSE_RE.split(text):
+        said = _BATTERIES_INCLUDED_RE.search(clause) or (_BATTERY_IN_BOX_RE.search(clause) if in_box else None)
+        if said and not _NO_BATTERIES_RE.search(clause):
+            return said.group(0)
+    return None
+
+
+def packet_free_problems(text: str, in_box: bool = False) -> list[str]:
     """The part of problems() that needs nothing the model was given: not English, a link / phone / price / markup
-    shape, shop talk, talk about the listing (sweep.py runs it on stored descriptions, 2026-11-19)."""
+    shape, shop talk, talk about the listing (sweep.py runs it on stored descriptions, 2026-11-19). `in_box`: an item
+    of the "What's included" list (batteries_included)."""
     out = []
     if HANGUL_RE.search(text) or _CJK_RE.search(text):
         out.append("not English")
@@ -674,16 +698,17 @@ def packet_free_problems(text: str) -> list[str]:
     meta = _META_RE.search(text)
     if meta:
         out.append(f"about the listing: {meta.group(0)}")
-    if (said := _BATTERIES_INCLUDED_RE.search(text)) and not _NOT_RE.search(text):
-        out.append(f"batteries included: {said.group(0)}")      # we never ship batteries (2026-11-28)
+    if said := batteries_included(text, in_box):
+        out.append(f"batteries included: {said}")      # we never ship batteries (2026-11-28)
     return out
 
 
 def problems(text: str, numbers: set[str], country: str | None, counts: set[str] | None = None,
-             names: list[str] | None = None) -> list[str]:
+             names: list[str] | None = None, in_box: bool = False) -> list[str]:
     """Why this sentence or list item cannot be shown ([]: it can). `counts` (set_counts): a set's piece count,
-    given only inside a count phrase. `names` (title_names): the title's names that hold a country word."""
-    out = packet_free_problems(text)
+    given only inside a count phrase. `names` (title_names): the title's names that hold a country word. `in_box`:
+    an item of the "What's included" list."""
+    out = packet_free_problems(text, in_box)
     counted = text
     for n in counts or ():
         counted = _count_phrase(n).sub(" ", counted)
@@ -718,8 +743,8 @@ def settle(answer: Any, profile: dict[str, Any], pkt: dict[str, Any]) -> dict[st
     def bad(where: str, text: str) -> bool:
         if profile.get("imported") and not country and text.strip().rstrip(".").lower() == "imported":
             return False                            # the origin line of a garment whose country is not decided
-        why = problems(text, numbers, country, counts, names) or (["too long"] if len(text) > (
-            INTRO_MAX if where == "intro" else ITEM_MAX) else [])
+        why = problems(text, numbers, country, counts, names, in_box=where == "included") or (
+            ["too long"] if len(text) > (INTRO_MAX if where == "intro" else ITEM_MAX) else [])
         if not why and profile.get("no_measures") and (m := _MEASURE_RE.search(text)):
             why = [f"a size or a measurement: {m.group(0)}"]
         if why:

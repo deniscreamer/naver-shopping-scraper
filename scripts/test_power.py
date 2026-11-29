@@ -111,3 +111,92 @@ def test_the_battery_itself():
     got = _screen("AAA 건전지 2개")
     assert got is not None and [c for c, _ in power.holds(got)] == ["battery_only"]
     assert not (_screen("미니 선풍기 충전식 배터리") or {}).get("battery_only")    # a feature of the fan
+
+
+# ---- the review of 2026-11-28 (synthetic: none in the shop's 5,064 products) ----
+
+@pytest.mark.parametrize("specs, description", [
+    # the battery word in the label, the built-in word in the value (#11)
+    (({"label": "배터리", "value": "내장형"},), ""),
+    (({"label": "배터리 형태", "value": "일체형"},), ""),
+    (({"label": "배터리 분리", "value": "불가"},), ""),
+    (({"label": "배터리", "value": "내장 충전 배터리"},), ""),
+    ((), "배터리 | 내장형"),
+    ((), "Battery | Built-in"),
+])
+def test_a_built_in_battery_split_across_label_and_value_holds(specs, description):
+    got = _screen("골프 손난로", specs=specs, description=description)
+    assert got is not None and got["batteries"] == "built_in", (specs, description)
+    assert [c for c, _ in power.holds(got)] == ["battery_built_in"]
+
+
+@pytest.mark.parametrize("title, code", [
+    # a promo word of the title is no gift of the device (#12)
+    ("부쉬넬 투어 V6 레이저 거리측정기 사은품증정", "laser_device"),
+    ("보이스캐디 거리측정기 L6 정품 이벤트", "laser_device"),
+    ("블루투스 골프 스피커 사은품 증정", "radio_device"),
+    ("내장 배터리 손난로 사은품 증정", "battery_built_in"),
+    ("Bluetooth hands-free speaker", "radio_device"),
+    # a feature word is no accessory
+    ("니콘 쿨샷 레이저 거리측정기 마그네틱", "laser_device"),
+    ("골프버디 거리측정기 자석 부착형", "laser_device"),
+    ("보이스캐디 거리측정기 케이스 포함", "laser_device"),
+    ("거리측정기 클립형", "laser_device"),
+    ("블루투스 마그네틱 스피커", "radio_device"),
+])
+def test_a_device_with_a_promo_or_a_feature_word_is_held(title, code):
+    assert code in [c for c, _ in power.holds(_screen(title))], title
+
+
+@pytest.mark.parametrize("title", [
+    "드라이버 + 거리측정기 증정", "젝시오 풀세트 + 보이스캐디 거리측정기(추첨)", "골프백 (사은품: 블루투스 스피커)",
+    "드라이버 [거리측정기 증정]", "Driver + free gift Bluetooth speaker", "거리측정기 파우치", "레이저 거리측정기 케이스",
+    "거리측정기 마그네틱 케이스", "부쉬넬 거리측정기 정품 케이스",
+    # 젝시오14 101478380:13472156356's 사은품 row as a text of its own: still a prize
+    "클리브랜드 퍼터+젝시오크루 웰컴키트+보이스캐디 거리측정기(추첨)",
+])
+def test_a_gift_in_its_own_clause_or_an_accessory_is_no_device(title):
+    assert power.holds(_screen(title)) == [], title
+
+
+@pytest.mark.parametrize("title", [
+    # the product is the battery (#13)
+    "듀라셀 알카라인 건전지 AA 20개", "에너자이저 건전지 8개입", "AAA 건전지 1+1", "보조배터리 10000mAh 2개입",
+    "맥세이프 보조배터리 5000mAh 화이트", "보이스캐디 거리측정기 전용 배터리 CR2",
+])
+def test_the_battery_itself_with_a_size_a_count_or_a_colour(title):
+    assert [c for c, _ in power.holds(_screen(title))] == ["battery_only"], title
+
+
+def test_a_set_with_a_power_bank_is_not_the_battery():
+    got = _screen("골프 발열조끼 + 보조배터리 세트")
+    assert got is not None and not got.get("battery_only") and power.holds(got) == []
+    assert power.batteries_removed(got)
+
+
+@pytest.mark.parametrize("title, specs", [
+    # USB / 5V and a cord band are no mains-only 220 V device (#14)
+    ("LED 골프 퍼팅 연습기", ({"label": "전원", "value": "USB 전원 케이블 (5V)"},)),
+    ("골프 스윙 연습기 USB 전원 케이블 포함", ()),
+    ("골프 연습 네트", ({"label": "구성", "value": "네트, 고정 핀, 전원 코드 정리 밴드"},)),
+    ("골프공 세척기", ({"label": "정격전압", "value": "AC 220V / USB 5V"},)),
+])
+def test_only_an_explicit_220v_holds_mains(title, specs):
+    assert "mains_220v" not in [c for c, _ in power.holds(_screen(title, specs=specs))], (title, specs)
+
+
+@pytest.mark.parametrize("title, specs", [
+    ("골프공 세척기", ({"label": "정격전압", "value": "AC 220V"},)),
+    ("골프 연습 매트 220V 전용", ()),
+    ("퍼팅 연습기", ({"label": "사용 전원", "value": "220V"},)),
+])
+def test_an_explicit_220v_holds_mains(title, specs):
+    assert [c for c, _ in power.holds(_screen(title, specs=specs))] == ["mains_220v"], (title, specs)
+
+
+def test_the_agencys_one_line_rows_are_read():
+    # Wilson 102086093:10036548809: GOODS SPECIFICS rows on one line joined by "; - " (#16)
+    wilson = "- 색상 : 여러 가지 빛깔의; - 손 위치 : 오른쪽; - 배터리 포함 : 아니요; - 상표 : 윌슨"
+    assert power.rows(wilson) == ["- 배터리 포함 : 아니요"]
+    got = _screen("휴대용 공기 펌프", description="- 유형 : 펌프; - 배터리 종류 : 리튬 이온; - 전원 : 배터리 구동; - 상표 : 윌슨")
+    assert got is not None and got["batteries"] == "rechargeable_unknown"

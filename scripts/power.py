@@ -29,12 +29,17 @@ from shop_types import PreparedPower, PreparedPowerEvidence
 # a form field of every import, it says nothing; read out before the rest
 _NOT_INCLUDED_RE = re.compile(r"(?:배터리|건전지|batter(?:y|ies))\s*(?:포함|included)\s*[:|]?\s*\u200e?\s*"
                               r"(?:아니요|아니오|no|없음|미포함)", re.I)
+# a row's label and its value, joined "label:value" (spec, notice) or "label | value" (a description row): the review
+# of 2026-11-28 found {배터리: 내장형}, {배터리 분리: 불가}, "Battery | Built-in" read as no built-in word
+_SEP = r"\s*[:|]?\s*‎?\s*"
 # a battery said not to come out: only these words hold battery_built_in (the owner 2026-11-28: not too categorical)
 _BUILT_IN_RE = re.compile(
-    r"(?:내장|일체)\s*(?:형|식)?\s*(?:충전식\s*)?(?:리튬\s*(?:이온|폴리머)?\s*)?(?:배터리|밧데리)"
-    r"|(?:배터리|밧데리)\s*(?:내장|일체형)|충전식\s*내장"
-    r"|(?:배터리|밧데리)\s*(?:분리|교체|탈착)\s*(?:불가|안\s*됨|안\s*됩니다|되지\s*않)"
+    r"(?:내장|일체)\s*(?:형|식)?\s*(?:충전\s*식?\s*)?(?:리튬\s*(?:이온|폴리머)?\s*)?(?:배터리|밧데리)"
+    r"|(?:배터리|밧데리)(?:\s*(?:형태|타입|종류|방식|유형|사양))?" + _SEP + r"(?:내장|일체\s*(?:형|식))|충전식\s*내장"
+    r"|(?:배터리|밧데리)\s*(?:분리|교체|탈착)(?:\s*(?:가능\s*)?여부)?" + _SEP
+    + r"(?:불가|안\s*됨|안\s*됩니다|되지\s*않)"
     r"|built[- ]?in\s+(?:rechargeable\s+)?(?:lithium[- ]ion\s+|li-?ion\s+|lithium\s+)?batter"
+    r"|batter(?:y|ies)(?:\s+type)?\s*[:|]\s*‎?\s*(?:built[- ]?in|non[- ]?(?:removable|replaceable)|integrated)"
     r"|non[- ]?(?:removable|replaceable)\s+(?:[\w-]+\s+){0,2}batter"
     r"|batter(?:y|ies)\s+(?:is|are)\s+not\s+(?:removable|replaceable)", re.I)
 # a dry cell or a battery said to come out: published with the note
@@ -52,9 +57,13 @@ _CELL_RE = re.compile(r"배터리|밧데리|리튬\s*(?:이온|폴리머)|충전
 # the same in a description row, whose label already speaks of power: the row must name the cell
 _CELL_ROW_RE = re.compile(r"lithium|li-?ion|\d\s*mAh|batter(?:y|ies)\s*(?:type|powered)|배터리\s*(?:용량|타입|종류)"
                           r"|리튬|충전식", re.I)
-# a case or a pocket for a rangefinder is no rangefinder (PING bags, "거리측정기 포켓", 2026-11-28)
-_FOR_IT = (r"(?!\s*(?:용|전용|포켓|파우치|케이스|커버|홀더|수납|거치|주머니|가방|백|클립|마그넷|마그네틱|자석|스트랩|벨트"
-           r"|보관|넣|pouch|case|holder|cover|pocket|strap|mount))")
+# a case or a pocket for a rangefinder is no rangefinder (PING bags, "거리측정기 포켓", 2026-11-28); a feature word
+# between them is skipped, and alone it is the device's ("거리측정기 마그네틱", "자석 부착형", "클립형", "케이스 포함":
+# the review of 2026-11-28)
+_FEATURES = r"(?:(?:정품|마그넷|마그네틱|자석|슬로프)\s*){0,2}"
+_FOR_IT = (r"(?!\s*" + _FEATURES + r"(?:용|전용|포켓|파우치|케이스(?!\s*(?:포함|증정|구성|제공))|커버|홀더|수납|거치"
+           r"|주머니|가방|백|클립(?!\s*형)|스트랩|벨트|보관|넣|pouch|case(?!\s+included)|holder|cover|pocket|strap"
+           r"|mount))")
 # a laser device; a bare 레이저 never counts (welding, milling, PGM's bag named "레이저": 100249211:6502624011)
 _LASER_RE = re.compile(r"(?:레이저\s*(?:거리\s*)?(?:측정기|포인터|레벨|빔|모듈|출력|등급|클래스)|거리\s*측정기"
                        r"|class\s*(?:[123][Ra]?|II|III)\s*laser"
@@ -62,13 +71,21 @@ _LASER_RE = re.compile(r"(?:레이저\s*(?:거리\s*)?(?:측정기|포인터|레
                        + _FOR_IT, re.I)
 _RADIO_RE = re.compile(r"(?:블루투스|bluetooth|와이파이|wi-?fi|2\.4\s*GHz|전파\s*인증|(?<![A-Z])(?:R-[RC]-|MSIP-|KCC-)"
                        r"|무선\s*(?:이어폰|스피커|충전|리모컨|마이크|연결))" + _FOR_IT, re.I)
-# 220 V stated (not a 100-240 V range): mains_220v; a plug or a mains cord counts only on a product with no battery
+# 220 V stated (AC 220V, 220V 전용, 정격전압 220V): mains_220v, unless any text names another supply (100-240 V,
+# 110 V, free volt, USB, 5 V). A plug or a cord word alone never holds (the review of 2026-11-28: "USB 전원 케이블
+# (5V)", a net's "전원 코드 정리 밴드" were held)
 _VOLT_220_RE = re.compile(r"(?<![\d.])(?:AC\s*)?220\s*(?:V|볼트)(?!\s*[~\-/]\s*240)", re.I)
-_PLUG_RE = re.compile(r"콘센트|전원\s*(?:코드|플러그|케이블)", re.I)
-_FREE_VOLT_RE = re.compile(r"100\s*[~\-]\s*240\s*V|110\s*V|프리\s*볼트|free\s*volt", re.I)
-# the product is the battery itself: its title ends with the battery's noun (보조배터리, 배터리 팩, 건전지 4개)
+_NOT_220_ONLY_RE = re.compile(r"100\s*[~\-]\s*240\s*V|110\s*V|프리\s*볼트|free\s*volt|USB|(?<![\d.])5\s*V(?![A-Za-z])",
+                              re.I)
+# the product is the battery itself: its title ends with the battery's noun, then only its cell size, capacity,
+# count, a pack (1+1) or a colour (보조배터리 10000mAh 2개입, 건전지 AA 20개, 배터리 CR2: the review of 2026-11-28)
+_BATTERY_TAIL = (r"(?:\s*(?:(?-i:AAA?|CR\d{1,4}A?|LR\d{2}|18650)|\d+\s*mAh|\d+\s*(?:개입|개|입|알|ea|pcs|p|팩|세트|구)"
+                 r"|\d+\s*\+\s*\d+|세트|팩|묶음|화이트|블랙|그레이|실버|핑크|블루|네이비|레드|그린|베이지"
+                 r"|white|black|gr[ae]y|silver|pink|blue|navy|red|green)){0,4}\s*$")
 _BATTERY_TITLE_RE = re.compile(r"(?:보조\s*배터리|배터리\s*팩|건전지|배터리|밧데리|batter(?:y|ies)|power\s*bank)"
-                               r"\s*(?:\d+\s*mAh)?\s*(?:\d+\s*(?:개|입|알|ea|pcs|p|팩|세트|구)|세트|팩|묶음)?\s*$", re.I)
+                               + _BATTERY_TAIL, re.I)
+# another item joined before the battery: a set, the battery comes out and the rest is sold ("발열조끼 + 보조배터리 세트")
+_JOINED_BEFORE_RE = re.compile(r"(?<!\d)\s*[+&]\s*(?!\d)")
 # a feature of another product at the title's end, not the product: "선풍기 충전식 내장 배터리"
 _FEATURE_BEFORE_RE = re.compile(r"(?:내장|일체|충전식|포함|용량|대용량)\s*(?:형|식)?\s*$")
 _TAIL_BRACKETS_RE = re.compile(r"\s*[(\[][^()\[\]]*[)\]]\s*$")
@@ -76,9 +93,19 @@ _TAIL_BRACKETS_RE = re.compile(r"\s*[(\[][^()\[\]]*[)\]]\s*$")
 _ROW_RE = re.compile(r"^\s*[-•·*]?\s*\u200e?(?:배터리[^|:\n]{0,10}|건전지[^|:\n]{0,6}|전원[^|:\n]{0,6}|사용\s*전원"
                      r"|충전\s*방식|정격\s*전압|power\s*source|batter(?:y|ies)[^|:\n]{0,20}|voltage)\s*[|:]\s*\u200e?.*$",
                      re.I | re.M)
-# a gift or a prize beside the word: "+ 거리측정기 증정", "거리측정기(추첨)", "사은품: 블루투스 스피커"
-_GIFT_AFTER_RE = re.compile(r"[^,/+|]{0,10}?(?:증정|사은품|추첨|경품|이벤트|무료\s*제공|gift|free)", re.I)
-_GIFT_BEFORE_RE = re.compile(r"(?:증정|사은품|경품|gift)\s*[:)\]]?[^,/+|]{0,8}$", re.I)
+# Agency 102086093's GOODS SPECIFICS rows on one line, joined by "; - " (Wilson 10036548809, 2026-11-28): one row each
+_ONE_LINE_ROWS_RE = re.compile(r";\s*(?=[-•·*]\s)")
+# a gift or a prize: the word names one only inside the gift's own bracket or clause ("+ 거리측정기 증정",
+# "거리측정기(추첨)", "(사은품: 블루투스 스피커)", "[거리측정기 증정]"); a promo word of the product's own title is
+# the shop's gift, not the device ("... 레이저 거리측정기 사은품증정", "... L6 정품 이벤트", "hands-free": the review
+# of 2026-11-28)
+_GIFT_WORD_RE = re.compile(r"증정|사은품|추첨|경품|이벤트|무료\s*제공|free\s+gift|for\s+free|\bgifts?\b", re.I)
+# right after the device, one word between at most (not 사은품: "사은품 증정" is the shop's gift beside it)
+_GIFT_NEXT_RE = re.compile(r"(?:\s+(?!사은품)[^\s+,/|()\[\]【】]{1,6})?\s*[(\[【]?\s*"
+                           r"(?:증정|추첨|경품|무료\s*제공|free\s+gift|for\s+free|gift)", re.I)
+_GIFT_LEAD_RE = re.compile(r"(?:사은품|증정품|경품|gift)\s*:", re.I)        # "사은품: 블루투스 스피커"
+_CLAUSE_SEP_RE = re.compile(r"[+,/|]")
+_OPEN, _CLOSE = "([【", ")]】"
 # the spec rows of Naver's promotions: the gifts of a set ("사은품: ... 보이스캐디 거리측정기(추첨)", 젝시오14
 # 101478380:13472156356, 2026-11-28), never the product (transform.HIDDEN_ROWS hides them too)
 PROMO_ROWS = frozenset({"사은품", "이벤트"})
@@ -90,17 +117,52 @@ REMOVED = ("removable", "rechargeable_unknown")      # the batteries the warehou
 
 def rows(description: str | None) -> list[str]:
     """The description's power rows ("label | value" or "label : value", the label about power)."""
-    return [m.group(0).strip() for m in _ROW_RE.finditer(description or "")]
+    return [m.group(0).strip() for m in _ROW_RE.finditer(_ONE_LINE_ROWS_RE.sub("\n", description or ""))]
 
 
 def _snippet(text: str, m: "re.Match[str]") -> str:
     return text[max(0, m.start() - 20):m.end() + 40].strip()[:EVIDENCE_MAX]
 
 
+def _bracket(text: str, start: int, end: int) -> str | None:
+    """The content of the bracket the span sits in, None outside any."""
+    depth, i = 0, start - 1
+    while i >= 0:
+        if text[i] in _CLOSE:
+            depth += 1
+        elif text[i] in _OPEN:
+            if depth == 0:
+                break
+            depth -= 1
+        i -= 1
+    if i < 0:
+        return None
+    j = end
+    depth = 0
+    while j < len(text):
+        if text[j] in _OPEN:
+            depth += 1
+        elif text[j] in _CLOSE:
+            if depth == 0:
+                return text[i + 1:j]
+            depth -= 1
+        j += 1
+    return text[i + 1:]
+
+
 def _gift(text: str, m: "re.Match[str]") -> bool:
-    """The word names a gift or a prize, not the product ("보이스캐디 거리측정기(추첨)" in a set's title)."""
-    return bool(_GIFT_AFTER_RE.match(text[m.end():m.end() + 16])
-                or _GIFT_BEFORE_RE.search(text[max(0, m.start() - 12):m.start()]))
+    """The word names a gift or a prize, not the product: inside a bracket that is a gift ("[거리측정기 증정]"), a gift
+    word right after it ("거리측정기(추첨)", "거리측정기 증정"), a clause led by "사은품:", or a clause after the first
+    (a set's "+ ...") that names a gift."""
+    if (inside := _bracket(text, m.start(), m.end())) is not None and _GIFT_WORD_RE.search(inside):
+        return True
+    if _GIFT_NEXT_RE.match(text, m.end()):
+        return True
+    seps = [s.end() for s in _CLAUSE_SEP_RE.finditer(text, 0, m.start())]
+    head = seps[-1] if seps else 0
+    nxt = _CLAUSE_SEP_RE.search(text, m.end())
+    clause = text[head:nxt.start() if nxt else len(text)]
+    return bool(_GIFT_LEAD_RE.search(text[head:m.start()]) or seps and _GIFT_WORD_RE.search(clause))
 
 
 def _first(rx: "re.Pattern[str]", texts: list[tuple[str, str]]) -> PreparedPowerEvidence | None:
@@ -137,15 +199,15 @@ def screen(title: str | None, option_values: Iterable[str], spec_rows: Iterable[
     if hit := _first(_RADIO_RE, every):
         out["radio"] = True
         evidence.append(hit)
-    if not any(_FREE_VOLT_RE.search(t) for _, t in every):
-        if (hit := _first(_VOLT_220_RE, every)) or "batteries" not in out and (hit := _first(_PLUG_RE, every)):
-            out["mains"] = "220V"
-            evidence.append(hit)
+    if not any(_NOT_220_ONLY_RE.search(t) for _, t in every) and (hit := _first(_VOLT_220_RE, every)):
+        out["mains"] = "220V"
+        evidence.append(hit)
     if "batteries" in out:
         bare = title or ""
         while _TAIL_BRACKETS_RE.search(bare):
             bare = _TAIL_BRACKETS_RE.sub("", bare)
-        if (m := _BATTERY_TITLE_RE.search(bare)) and not _FEATURE_BEFORE_RE.search(bare[:m.start()]):
+        if (m := _BATTERY_TITLE_RE.search(bare)) and not _FEATURE_BEFORE_RE.search(bare[:m.start()]) \
+                and not _JOINED_BEFORE_RE.search(bare[:m.start()]):
             out["battery_only"] = True
             evidence.append({"where": "title", "text": _snippet(bare, m)})
     if not out:

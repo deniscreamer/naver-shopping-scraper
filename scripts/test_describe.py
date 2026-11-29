@@ -263,10 +263,30 @@ def test_what_cannot_be_shown(text, why):
     ("Includes two CR2032 batteries.", True), ("Battery included for instant use.", True),
     ("Batteries not included.", False), ("Runs on two AAA batteries.", False),
     ("Sold without batteries; it takes two AAA cells.", False), ("A built-in light for night rounds.", False),
+    # the review of 2026-11-28: a longer list, a "not" about something else, supplied with, the battery row's form
+    ("Includes a USB cable and a rechargeable battery.", True),
+    ("Comes with two AAA batteries, so you do not need to buy any.", True),
+    ("Not waterproof; includes two AAA batteries.", True), ("Battery: CR2032, included", True),
+    ("Supplied with 2 AA batteries.", True), ("2 x AAA batteries (included)", True),
+    ("Includes a battery-free mechanical counter.", False), ("Does not include batteries.", False),
+    ("Includes a case; batteries sold separately.", False), ("Comes with no batteries.", False),
 ])
 def test_a_sentence_saying_batteries_are_included_is_cut(text, cut):
     """We never ship batteries: the warehouse takes them out (power.py, the owner 2026-11-28), every product."""
     assert any(w.startswith("batteries included") for w in D.packet_free_problems(text)) is cut, text
+
+
+@pytest.mark.parametrize("item, cut", [
+    ("2 x AAA batteries", True), ("Rechargeable lithium-ion battery", True), ("CR2032 battery", True),
+    ("Batteries not included", False), ("USB charging cable", False), ("Carry pouch", False),
+])
+def test_a_battery_in_whats_included_is_cut(item, cut):
+    """The included list names what is in the box (the review of 2026-11-28): a battery there says it ships."""
+    pkt = {"message": "Title: Golf Rangefinder", "title": "Golf Rangefinder", "origin": None}
+    answer = {"intro": "Golf Rangefinder is a rangefinder.", "included": ["Rangefinder", item], "highlights": []}
+    done = D.settle(answer, GOLF, pkt)
+    assert (done["fields"]["included"] == []) is cut, done["dropped"]
+    assert any(w.startswith("batteries included") for w in D.packet_free_problems(item, in_box=True)) is cut
 
 
 def test_the_battery_hint_reaches_only_a_product_with_the_note():

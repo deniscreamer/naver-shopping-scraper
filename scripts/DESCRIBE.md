@@ -89,7 +89,11 @@ the answer needs the sources compared and the clubs added up ("Which model" belo
   price or markup, no shop talk (warranty, shipping, gifts, reviews, authenticity, parallel import), no talk about
   the listing ("per the specifications", "depending on the option", a seller's disclaimer "specs may differ"), never
   that batteries are included or come with the product (every product, 2026-11-28: the warehouse takes them out,
-  power.py; "Batteries not included", "runs on two AAA batteries" pass; a product with the note `batteries_removed`
+  power.py; `describe.batteries_included`, clause by clause: includes / comes with / supplied with … battery,
+  battery … included, and in the "What's included" list any battery or cell ("2 x AAA batteries"), a "not" counting
+  only when it is about the batteries, the review of 2026-11-28: "Not waterproof; includes two AAA batteries" is cut;
+  "Batteries not included", "without batteries", "batteries sold separately", "runs on two AAA batteries",
+  "battery-free" pass; one battery item hides the whole included list; a product with the note `batteries_removed`
   also gets the hint "The batteries are taken out before shipping: never say they are included."; the payload adds
   the battery note itself, PUBLISH.md), every number is one the model was given or a club inside
   a range it was given (a tripwire, not a proof: a wrong number that stands elsewhere in the packet passes); in
