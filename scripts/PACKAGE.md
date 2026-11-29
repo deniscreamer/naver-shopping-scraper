@@ -111,6 +111,20 @@ approved it and when, the table's version), as `source: category_default`; a sel
 No row for the category: `CategoryDefaultsMissing`, the run stops: the agent writes the row from the probe and the
 pages (ONBOARDING.md E1; never a number without a source) and reviews it on the pilots. Every row carries `reliability`; today one level, `estimated_average` (the weakest: an average of estimates,
 not measured); the price rule's coefficient goes by the lowest `confidence` of the box's three sides, not by this (see PRICE.md, The price).
+
+**A parcel ships in a box** (the owner, 2026-11-28: ShopNShip "отправляет в коробке"). ShopNShip repacks by
+minimising the height and trimming the arriving box, uses a box or a polybag only when it consolidates several
+orders, and takes no packing instructions from the customer (read 2026-11-28:
+https://shopnship.co.kr/en/service/method.php, https://shopnship.co.kr/en/help/faq.php?cate=3; it publishes no box
+sizes and no box weight; repacking $3, vacuum packing $5 a package, removal $1 an item:
+https://shopnship.co.kr/en/service/pricing.php). FedEx bills the volume at the divisor 5000 per kg
+(https://www.fedex.com/en-vn/customer-support/faq/invoices-and-payments/fees-and-charges/calculate-dimensional-weight.html).
+So a soft item's default box is the item as folded plus about 1 cm of wall on each side, and 150 g of carton on the
+package weight, never a mailer; a structured bag's (a Boston bag, a stand bag) is its own body plus the walls. A row
+whose `basis` says "folded" is checked by `test_package_measures.test_no_soft_row_prices_a_mailer`: each central box,
+its kinds' too, at least 5 cm high and at least 0.5 kg by volume. Table version 28 boxed every garment row; the
+numbers are estimates, to restamp from the first apparel invoices.
+
 50002788 풀세트 is filled (owner, 2026-11-05):
 the median (central) and about the 10th / 90th percentile (low / high) of the naver-harvester's AI estimates on the
 55 fairwardgolf sets in Shopify, sets with and without a bag together (none of their values was seller-stated).
@@ -150,10 +164,10 @@ Known limit: a listing whose title states a count ("웨지세트(4종)") and who
 wedge; seen on 394381329 (held, no live effect).
 The row's `compose_by_count` block (C17, 2026-11-17): a set's `product_weight_g` the seller does not state, from its
 clubs' labelled weights, see [The clubs' weights of a wedge set](#the-clubs-weights-of-a-wedge-set).
-50002816 레인코트 (golf rainwear, 2026-11-24, reviewed 2026-11-25): one rain coat in a 28 x 22 x 5 cm mailer, a kind
-`suit` (a jacket with its trousers: 상하 / 세트 / 레인슈트 / 레인수트 / 투피스 / 우의바지 / 비옷바지, 32 x 26 x 8 cm,
-850 g) and a kind `light` (a poncho, cape or rain skirt: 판초 / 케이프 / 스커트 / 치마 / 앞치마 / 망토, 24 x 20 x 4 cm,
-280 g), the suit read first. Sellers type 레인슈트 and 세트 as search keywords on things that are no suit (the owner,
+50002816 레인코트 (golf rainwear, 2026-11-24, reviewed 2026-11-25, boxed 2026-11-28): one rain coat in a 31 x 26 x
+6 cm box, 600 g, a kind `suit` (a jacket with its trousers: 상하 / 세트 / 레인슈트 / 레인수트 / 투피스 / 우의바지 /
+비옷바지, 33 x 27 x 10 cm, 1000 g) and a kind `light` (a poncho, cape or rain skirt: 판초 / 케이프 / 스커트 / 치마 /
+앞치마 / 망토, 26 x 21 x 5 cm, 430 g), the suit read first. Sellers type 레인슈트 and 세트 as search keywords on things that are no suit (the owner,
 2026-11-25, "Все рекомендации"), so: a 세트 after 선물 (a gift set), a bag (웨이스트백) or 파우치 is no suit word; the
 suit's `unless`, read on the title and on the variant apart, refuses the suit where the text names one coat, poncho,
 cape or cloak (코트 / 판초 / 케이프 / 망토) and no second garment (상하 / 상의 / 하의 / 세트 / 셋트 / 투피스 / 바지 /
@@ -166,7 +180,7 @@ the row's, 10608961987's skirt-only variant light (its "레인슈트+비치마" 
 variants the row's (its "1.우비 상하의세트" stay suit). A real suit, a suit + skirt and a two-piece of a poncho and a
 skirt (12182231084 "판초우의 비치마 투피스 세트", 10436091287) stay suit. Table version 20, the row's
 `defaults_version` 19 (no number moved).
-50002793 항공커버 (golf travel covers, the agent's, 2026-11-28): a soft cover folded in a 38 x 28 x 8 cm mailer, 850 g
+50002793 항공커버 (golf travel covers, the agent's, 2026-11-28): a soft cover folded in a 38 x 28 x 8 cm box, 850 g
 (the pilot of 5), and two kinds read in this order. `wheeled_padded`, Bag Boy's T-series (백보이 / 백 보이 / Bag Boy
 as a word, not "캐디백 보이" nor "잘보이는", and after it a T model code, no letter or digit on either side: T500
 6255992132 rolls on wheels its title never names), a padded cover's 56 x 46 x 24 cm, 4 kg
@@ -774,6 +788,30 @@ lines (`package` is computed at collection), prepared records of `format: prepar
 published from them; `prepared/5` is on the new scale. The transform puts a collected line's seller values on
 today's scale from their own evidence (`package_measures.on_scale`: the old 3 is 5, the old 2 is 4), so one prepared
 record never mixes the two.
+
+**Table version 28 (2026-11-28, the owner: ShopNShip ships in a box, "отправляет в коробке"; find out whether the box
+doubles the billed weight and do it).** Every folded-garment row restamped from its mailer to a box trimmed to the
+folded item (see "A parcel ships in a box" under the category defaults), the centrals the owner's, low and high moved
+by the same amounts, the package weight + 150 g of carton (low, central and high), the product weight unchanged:
+
+| Row | Was (central, package) | Now | Billed kg, step |
+|---|---|---|---|
+| 50002797 니트, 50002798 점퍼, 50002799 재킷 | 28 x 22 x 4 cm, 400 g | 31 x 26 x 8 cm, 550 g | 0.49 -> 1.29, 0.5 -> 1.5 kg |
+| 50002796 티셔츠, 50002802 스커트 | 28 x 22 x 4, 350 g | 31 x 26 x 5, 500 g | 0.49 -> 0.81, 0.5 -> 1 kg |
+| 50002801 바지 | 30 x 24 x 5, 480 g | 31 x 26 x 6, 630 g | 0.72 -> 0.97, 1 kg |
+| kind `insulated` of the six | 30 x 24 x 6, 700 g | 33 x 27 x 10, 850 g | 0.86 -> 1.78, 1 -> 2 kg |
+| 50002816 레인코트 | 28 x 22 x 5, 450 g | 31 x 26 x 6, 600 g | 0.62 -> 0.97, 1 kg |
+| its kind `suit` | 32 x 26 x 8, 850 g | 33 x 27 x 10, 1000 g | 1.33 -> 1.78, 1.5 -> 2 kg |
+| its kind `light` | 24 x 20 x 4, 280 g | 26 x 21 x 5, 430 g | 0.38 -> 0.55, 0.5 -> 1 kg |
+
+So a box does not double the price, but it raises the billed weight up to 2.6 times for a plain knit: the grid's
+first steps are close together (0.5 kg 42.49, 1 kg 48.51, 1.5 kg 58.10, 2 kg 62.70 USD), so at x1.10 a price moves
+0-20 USD (a knit at 69,000 KRW $179 -> $199; a top at 99,000 KRW stays $219). Their `defaults_version` 28. 50001740
+(the maker's shoe box) and 50002791 (a carton) are boxes already; 50002793 keeps its numbers and `defaults_version` 27,
+only "mailer" in its basis is now "box". Measured read only on the shop's state (the last `published.jsonl` row
+`published`, each prepared variant quoted again with only its `category_default` fields at the new centrals): of 770
+live apparel and rainwear products, 560 would be repriced (423 ACTIVE), the sum of their lowest prices +8,120 USD;
+none is repriced until the owner says so (OWNER_RULES rule 1).
 
 **Table version 20 (2026-11-25, the owner: "Все рекомендации").** 50002816's kind `suit` read narrower (a seller's
 search keyword 레인슈트 / 세트 is no suit; see the 50002816 paragraph under the category defaults): the words of a

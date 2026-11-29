@@ -1,6 +1,6 @@
 {
- "about": "Package weight and size averages per leaf category, given by the operator (never made up). A row: category_id, category_name, fields (low / central / high of product_weight_g, package_weight_g, package_length_mm, package_width_mm, package_height_mm), approved_by, approved_at (YYYY-MM-DD), reliability (estimated_average: the weakest level), basis. Optional per row: plausible ({field: {min, max}}: a value outside is not taken); baselines, the operator's amounts for the parts of a set of like items in a container, all of them or no block: item_g (one item), container_g (the container), carton_g (the box and its packing), longest_item_mm (the longest item), length_margin_mm (the box's length over the longest item), sides_mm and sides_with_container_mm (the box's [width, height] without the container and with it), approved_by, approved_at, basis (where each amount comes from). With the block a field the seller does not state is composed from the set's parts, each part from the product's own data when it is there and from the baseline when it is not (product weight = items + container; package weight = product weight + carton_g; package length = longest item + length_margin_mm; width and height = the sides), and the fields' flat averages are the last resort, used when the number of items or the container's state cannot be told; without the block a field is the seller's statement or the flat average. A new or changed row raises version. Optional too: kinds ([{kind, match, alone, always, unless, strong, lofts, fields, basis}]: a kind of product with its own low / central / high, package_measures.default_kind; lofts [min, max]: the variant's own value names that many distinct lofts); compose_by_count (50002783, 2026-11-17: a set's product weight = the clubs' labelled weights summed, or one labelled club weight x the set's count; item_g, writes, confidence, count_from, skip, approved_by, approved_at, basis; description_measures.compose_by_count). Version 7 (2026-11-17): plausible bands of 50002783 and 50002787, kinds two_wedges and four_plus and compose_by_count of 50002783. Version 8 (2026-11-18): the row of 50002784 (chippers, one club in a box), and defaults_version on every row: the version a default of the row carries (table_version, package_measures.row_version), raised only with the row's own fields or kinds; the four rows before carry 7, the version their restamped defaults had, so a new row moves no other product. Version 9 (2026-11-18, the chipper review): row 50002784 measured (product weight 380 / 470 / 560, length low 920, plausible product weight 300-650) and its defaults_version 9; the other rows keep 7. Version 10 (2026-11-18, the review of the 100-chipper scroll): bands only for 50002784 (product weight 350-600, package weight 350-5000, length 850-1500); its defaults_version stays 9, so no default is restamped. Version 11 (2026-11-19): the row of 50002797 (women's golf knit cardigans, a folded garment in a mailer; the owner's values), its defaults_version 11; the other rows keep theirs. Version 12 (2026-11-20): kind insulated of 50002797 (a windproof-lined, down or padded knit: 0.7 kg, 30 x 24 x 6 cm), its defaults_version 12; the other rows keep theirs. Version 13 (2026-11-20): the row of 50002798 (women's golf windbreakers, a folded jumper in a mailer; the knit's values on the owner's delegation) with its kind insulated, its defaults_version 13; the other rows keep theirs. Version 14 (2026-11-21): the row of 50002799 (재킷, the same section as 50002798: its values and kind insulated), its defaults_version 14; the other rows keep theirs. Version 15 (2026-11-21): the row of 50002796 (women's long-sleeve golf tops, a folded top in the knit's mailer: product 120 / 250 / 600 g, package 300 / 350 / 800 g, the windbreakers' box and kind insulated), its defaults_version 15; the other rows keep theirs. Version 16 (2026-11-22): the row of 50002802 (women's golf skirts and culottes, a folded skirt in the tops' mailer: product 120 / 200 / 500 g, the tops' package and kind insulated), its defaults_version 16; the other rows keep theirs. Version 17 (2026-11-23): the row of 50002801 (golf trousers, men's and women's, a folded pair in the tops' mailer: product 250 / 380 / 700 g, package 350 / 480 / 900 g, the skirts' kind insulated), its defaults_version 17; the other rows keep theirs. Version 18 (2026-11-24): the row of 50002816 (golf rainwear: a rain coat in a mailer, kinds suit and light), its defaults_version 18. Version 19 (2026-11-25, the pilot review): its values reviewed, defaults_version 19. Version 20 (2026-11-25, the owner: 'Все рекомендации'): 50002816's kind suit no longer taken from a seller's search keyword (레인슈트 beside one coat or cape, 선물세트, 웨이스트백 세트, a variant '레인슈트 미선택'): a kind's words only, no number moved, so its defaults_version stays 19 as version 10's bands kept 9 (a raise would restamp 37 rainwear products' defaults 19 -> 20 with no number changed, and the stamp travels in the package metafield); a variant whose kind changes carries the version-19 numbers of its new kind. The other rows keep theirs. Version 23 (2026-11-27, the review of 223 live golf shoes): the optional `pair_of` block of 50001740 (item, carton_g, one_g, pair_g, approved_by, approved_at, basis; description_measures.pair_weight, checked by check_pair_of): the item is sold as a pair, its stated weight one item's (x2) or the pair's by its words, else by its band (one_g one item, pair_g a pair, between them nothing), read for the whole product; the package weight the pair + carton_g. No number moved: the row's defaults_version stays 21. Version 24 (2026-11-27): 50001740's box from retail package sizes, 37 x 23 x 14 cm (was 34 x 23 x 13), its defaults_version 24; the other rows keep theirs. Version 25 (2026-11-28): the row of 50002793 (golf travel covers: a soft cover folded in a mailer, kind wheeled), its defaults_version 25; the other rows keep theirs. Version 26 (2026-11-28, the travel covers' pilot of 5): 50002793's soft cover restamped from the covers' stated weights and package, a 38 x 28 x 8 cm mailer, 850 g; its defaults_version 26. Version 27 (2026-11-28, the travel covers' pilot of 30): 50002793's kind wheeled restamped from the Korean wheeled covers' stated weights (PISTOP 6476278408 1,280 g, Cutter & Buck 7820920688 1.5 kg, on a 35 x 20-21 cm wheel base: 40 x 25 x 25 cm, 1.8 kg; was a padded cover's 56 x 46 x 24 cm, 4 kg) and the new kind wheeled_padded, read first, keeping the padded box for Bag Boy's T-series (백보이 / 백 보이 / Bag Boy as a word and a T model code: T500 6255992132, whose title never names its wheels, T750 7640257416 of the probe); its defaults_version 27, the soft numbers unmoved.",
- "version": 27,
+ "about": "Package weight and size averages per leaf category, given by the operator (never made up). A row: category_id, category_name, fields (low / central / high of product_weight_g, package_weight_g, package_length_mm, package_width_mm, package_height_mm), approved_by, approved_at (YYYY-MM-DD), reliability (estimated_average: the weakest level), basis. Optional per row: plausible ({field: {min, max}}: a value outside is not taken); baselines, the operator's amounts for the parts of a set of like items in a container, all of them or no block: item_g (one item), container_g (the container), carton_g (the box and its packing), longest_item_mm (the longest item), length_margin_mm (the box's length over the longest item), sides_mm and sides_with_container_mm (the box's [width, height] without the container and with it), approved_by, approved_at, basis (where each amount comes from). With the block a field the seller does not state is composed from the set's parts, each part from the product's own data when it is there and from the baseline when it is not (product weight = items + container; package weight = product weight + carton_g; package length = longest item + length_margin_mm; width and height = the sides), and the fields' flat averages are the last resort, used when the number of items or the container's state cannot be told; without the block a field is the seller's statement or the flat average. A new or changed row raises version. Optional too: kinds ([{kind, match, alone, always, unless, strong, lofts, fields, basis}]: a kind of product with its own low / central / high, package_measures.default_kind; lofts [min, max]: the variant's own value names that many distinct lofts); compose_by_count (50002783, 2026-11-17: a set's product weight = the clubs' labelled weights summed, or one labelled club weight x the set's count; item_g, writes, confidence, count_from, skip, approved_by, approved_at, basis; description_measures.compose_by_count). Version 7 (2026-11-17): plausible bands of 50002783 and 50002787, kinds two_wedges and four_plus and compose_by_count of 50002783. Version 8 (2026-11-18): the row of 50002784 (chippers, one club in a box), and defaults_version on every row: the version a default of the row carries (table_version, package_measures.row_version), raised only with the row's own fields or kinds; the four rows before carry 7, the version their restamped defaults had, so a new row moves no other product. Version 9 (2026-11-18, the chipper review): row 50002784 measured (product weight 380 / 470 / 560, length low 920, plausible product weight 300-650) and its defaults_version 9; the other rows keep 7. Version 10 (2026-11-18, the review of the 100-chipper scroll): bands only for 50002784 (product weight 350-600, package weight 350-5000, length 850-1500); its defaults_version stays 9, so no default is restamped. Version 11 (2026-11-19): the row of 50002797 (women's golf knit cardigans, a folded garment in a mailer; the owner's values), its defaults_version 11; the other rows keep theirs. Version 12 (2026-11-20): kind insulated of 50002797 (a windproof-lined, down or padded knit: 0.7 kg, 30 x 24 x 6 cm), its defaults_version 12; the other rows keep theirs. Version 13 (2026-11-20): the row of 50002798 (women's golf windbreakers, a folded jumper in a mailer; the knit's values on the owner's delegation) with its kind insulated, its defaults_version 13; the other rows keep theirs. Version 14 (2026-11-21): the row of 50002799 (재킷, the same section as 50002798: its values and kind insulated), its defaults_version 14; the other rows keep theirs. Version 15 (2026-11-21): the row of 50002796 (women's long-sleeve golf tops, a folded top in the knit's mailer: product 120 / 250 / 600 g, package 300 / 350 / 800 g, the windbreakers' box and kind insulated), its defaults_version 15; the other rows keep theirs. Version 16 (2026-11-22): the row of 50002802 (women's golf skirts and culottes, a folded skirt in the tops' mailer: product 120 / 200 / 500 g, the tops' package and kind insulated), its defaults_version 16; the other rows keep theirs. Version 17 (2026-11-23): the row of 50002801 (golf trousers, men's and women's, a folded pair in the tops' mailer: product 250 / 380 / 700 g, package 350 / 480 / 900 g, the skirts' kind insulated), its defaults_version 17; the other rows keep theirs. Version 18 (2026-11-24): the row of 50002816 (golf rainwear: a rain coat in a mailer, kinds suit and light), its defaults_version 18. Version 19 (2026-11-25, the pilot review): its values reviewed, defaults_version 19. Version 20 (2026-11-25, the owner: 'Все рекомендации'): 50002816's kind suit no longer taken from a seller's search keyword (레인슈트 beside one coat or cape, 선물세트, 웨이스트백 세트, a variant '레인슈트 미선택'): a kind's words only, no number moved, so its defaults_version stays 19 as version 10's bands kept 9 (a raise would restamp 37 rainwear products' defaults 19 -> 20 with no number changed, and the stamp travels in the package metafield); a variant whose kind changes carries the version-19 numbers of its new kind. The other rows keep theirs. Version 23 (2026-11-27, the review of 223 live golf shoes): the optional `pair_of` block of 50001740 (item, carton_g, one_g, pair_g, approved_by, approved_at, basis; description_measures.pair_weight, checked by check_pair_of): the item is sold as a pair, its stated weight one item's (x2) or the pair's by its words, else by its band (one_g one item, pair_g a pair, between them nothing), read for the whole product; the package weight the pair + carton_g. No number moved: the row's defaults_version stays 21. Version 24 (2026-11-27): 50001740's box from retail package sizes, 37 x 23 x 14 cm (was 34 x 23 x 13), its defaults_version 24; the other rows keep theirs. Version 25 (2026-11-28): the row of 50002793 (golf travel covers: a soft cover folded in a mailer, kind wheeled), its defaults_version 25; the other rows keep theirs. Version 26 (2026-11-28, the travel covers' pilot of 5): 50002793's soft cover restamped from the covers' stated weights and package, a 38 x 28 x 8 cm mailer, 850 g; its defaults_version 26. Version 27 (2026-11-28, the travel covers' pilot of 30): 50002793's kind wheeled restamped from the Korean wheeled covers' stated weights (PISTOP 6476278408 1,280 g, Cutter & Buck 7820920688 1.5 kg, on a 35 x 20-21 cm wheel base: 40 x 25 x 25 cm, 1.8 kg; was a padded cover's 56 x 46 x 24 cm, 4 kg) and the new kind wheeled_padded, read first, keeping the padded box for Bag Boy's T-series (백보이 / 백 보이 / Bag Boy as a word and a T model code: T500 6255992132, whose title never names its wheels, T750 7640257416 of the probe); its defaults_version 27, the soft numbers unmoved. Version 28 (2026-11-28, the owner: ShopNShip ships in a box, 'отправляет в коробке'): a soft item's default is a box trimmed to the item as folded, about 1 cm of wall, never a mailer. ShopNShip repacks 'by minimising the height of the package' and 'trimming the existing box', a box or a polybag only on consolidation (https://shopnship.co.kr/en/service/method.php), and accepts no customer packing instructions (https://shopnship.co.kr/en/help/faq.php?cate=3); FedEx bills the volume at the divisor 5000 per kg (https://www.fedex.com/en-vn/customer-support/faq/invoices-and-payments/fees-and-charges/calculate-dimensional-weight.html); all read 2026-11-28. The central boxes: 50002797, 50002798, 50002799 31 x 26 x 8 cm; 50002796, 50002802 31 x 26 x 5 cm; 50002801 31 x 26 x 6 cm; kind insulated on every apparel row 33 x 27 x 10 cm; 50002816 31 x 26 x 6 cm, suit 33 x 27 x 10 cm, light 26 x 21 x 5 cm; low and high moved by the same amounts; the package weight + 150 g of carton (low, central and high), the product weight unchanged; these rows' defaults_version 28. 50001740 and 50002791 are boxes already; 50002793 keeps its numbers and its defaults_version 27, only the word 'mailer' in its basis is now 'box'. Estimates, not measured: to restamp from the first apparel invoices.",
+ "version": 28,
  "rows": [
   {
    "category_id": "50002788",
@@ -502,29 +502,29 @@
      "high": 800
     },
     "package_weight_g": {
-     "low": 300,
-     "central": 400,
-     "high": 900
+     "low": 450,
+     "central": 550,
+     "high": 1050
     },
     "package_length_mm": {
-     "low": 250,
-     "central": 280,
-     "high": 350
+     "low": 280,
+     "central": 310,
+     "high": 380
     },
     "package_width_mm": {
-     "low": 200,
-     "central": 220,
-     "high": 250
+     "low": 240,
+     "central": 260,
+     "high": 290
     },
     "package_height_mm": {
-     "low": 30,
-     "central": 40,
-     "high": 80
+     "low": 70,
+     "central": 80,
+     "high": 120
     }
    },
    "reliability": "estimated_average",
-   "defaults_version": 12,
-   "basis": "One folded knit cardigan in a poly mailer or a flat box. The owner's values (2026-11-19, the apparel pilot's questions): the garment 250 / 400 / 800 g (a light summer knit to a heavy cashmere, hybrid down or 2-piece set); the parcel 300 / 400 / 900 g, the owner: a parcel is never under about 0.3-0.4 kg, so the plausible minimum is 300 g (a stated value under it is not taken), the maximum 1500 g; the box low 25 x 20 x 3 cm, central 28 x 22 x 4 cm (0.49 kg volumetric at the divisor 5000: the tariff's 0.5 kg step, 42.49 USD), high 35 x 25 x 8 cm. No baselines: sizes and 2-piece sets are not told apart yet. Kind insulated (2026-11-20): a lined, down or padded knit, 0.7 kg in a 30 x 24 x 6 cm box.",
+   "defaults_version": 28,
+   "basis": "One folded knit cardigan in a poly mailer or a flat box. The owner's values (2026-11-19, the apparel pilot's questions): the garment 250 / 400 / 800 g (a light summer knit to a heavy cashmere, hybrid down or 2-piece set); the parcel 300 / 400 / 900 g, the owner: a parcel is never under about 0.3-0.4 kg, so the plausible minimum is 300 g (a stated value under it is not taken), the maximum 1500 g; the box low 25 x 20 x 3 cm, central 28 x 22 x 4 cm (0.49 kg volumetric at the divisor 5000: the tariff's 0.5 kg step, 42.49 USD), high 35 x 25 x 8 cm. No baselines: sizes and 2-piece sets are not told apart yet. Kind insulated (2026-11-20): a lined, down or padded knit, 0.7 kg in a 30 x 24 x 6 cm box. 2026-11-28 (the owner: ShopNShip ships in a box, \"отправляет в коробке\"; it trims the arriving box to the contents and takes no packing instructions): restamped from the mailer to a box trimmed to the knit as folded, about 1 cm of wall, and 150 g of carton on the package weight: central 31 x 26 x 8 cm (was 28 x 22 x 4 cm), the package 400 -> 550 g; low and high moved by the same amounts, the product weight unchanged. Kind insulated 33 x 27 x 10 cm, 850 g. An estimate, to restamp from the first apparel invoices. defaults_version 28.",
    "approved_by": "owner",
    "approved_at": "2026-11-19",
    "plausible": {
@@ -544,27 +544,27 @@
        "high": 1000
       },
       "package_weight_g": {
-       "low": 500,
-       "central": 700,
-       "high": 1200
+       "low": 650,
+       "central": 850,
+       "high": 1350
       },
       "package_length_mm": {
-       "low": 280,
-       "central": 300,
-       "high": 380
+       "low": 310,
+       "central": 330,
+       "high": 410
       },
       "package_width_mm": {
-       "low": 220,
-       "central": 240,
-       "high": 300
+       "low": 250,
+       "central": 270,
+       "high": 330
       },
       "package_height_mm": {
-       "low": 40,
-       "central": 60,
-       "high": 100
+       "low": 80,
+       "central": 100,
+       "high": 140
       }
      },
-     "basis": "A windproof-lined, down or padded knit cardigan (방풍 / 다운 / 구스 / 패딩 / 충전재 / 솜털 / 웰론 / 하이브리드 in the title or the variant): bulkier and heavier than a plain knit. Central 30 x 24 x 6 cm, 0.7 kg (0.864 kg volumetric: the tariff's 1 kg step, about +10 USD): the agent's proposal in the pilot report (10 of 30 pilot products, 9717223659 states 673 g), the owner's word 2026-11-20 (\"зафикси мелкие моменты\")."
+     "basis": "A windproof-lined, down or padded knit cardigan (방풍 / 다운 / 구스 / 패딩 / 충전재 / 솜털 / 웰론 / 하이브리드 in the title or the variant): bulkier and heavier than a plain knit. Central 30 x 24 x 6 cm, 0.7 kg (0.864 kg volumetric: the tariff's 1 kg step, about +10 USD): the agent's proposal in the pilot report (10 of 30 pilot products, 9717223659 states 673 g), the owner's word 2026-11-20 (\"зафикси мелкие моменты\"). 2026-11-28 (ShopNShip ships in a box): 33 x 27 x 10 cm, package 850 g (was 30 x 24 x 6 cm, 700 g), the product weight unchanged; defaults_version 28."
     }
    ]
   },
@@ -578,29 +578,29 @@
      "high": 800
     },
     "package_weight_g": {
-     "low": 300,
-     "central": 400,
-     "high": 900
+     "low": 450,
+     "central": 550,
+     "high": 1050
     },
     "package_length_mm": {
-     "low": 250,
-     "central": 280,
-     "high": 350
+     "low": 280,
+     "central": 310,
+     "high": 380
     },
     "package_width_mm": {
-     "low": 200,
-     "central": 220,
-     "high": 250
+     "low": 240,
+     "central": 260,
+     "high": 290
     },
     "package_height_mm": {
-     "low": 30,
-     "central": 40,
-     "high": 80
+     "low": 70,
+     "central": 80,
+     "high": 120
     }
    },
    "reliability": "estimated_average",
-   "defaults_version": 13,
-   "basis": "One folded windbreaker or light jumper in a poly mailer. The owner gave the section (2026-11-20, womens-windbreakers) and delegated the rest (\"фикси на лету\"); the agent took the knit cardigans' apparel values of 2026-11-19 (the owner's): a shell packs as small as a knit, so the same box, low 25 x 20 x 3 cm, central 28 x 22 x 4 cm (0.49 kg volumetric at the divisor 5000: the tariff's 0.5 kg step), high 35 x 25 x 8 cm; the garment 150 / 350 / 800 g (a mesh or nylon shell to a lined winter jumper), the parcel 300 / 400 / 900 g, never under 300 g. Kind insulated: a fleece-lined, quilted or hybrid jumper (padded and down jumpers are left out by the title screen), as the knit's insulated kind.",
+   "defaults_version": 28,
+   "basis": "One folded windbreaker or light jumper in a poly mailer. The owner gave the section (2026-11-20, womens-windbreakers) and delegated the rest (\"фикси на лету\"); the agent took the knit cardigans' apparel values of 2026-11-19 (the owner's): a shell packs as small as a knit, so the same box, low 25 x 20 x 3 cm, central 28 x 22 x 4 cm (0.49 kg volumetric at the divisor 5000: the tariff's 0.5 kg step), high 35 x 25 x 8 cm; the garment 150 / 350 / 800 g (a mesh or nylon shell to a lined winter jumper), the parcel 300 / 400 / 900 g, never under 300 g. Kind insulated: a fleece-lined, quilted or hybrid jumper (padded and down jumpers are left out by the title screen), as the knit's insulated kind. 2026-11-28 (the owner: ShopNShip ships in a box, \"отправляет в коробке\"; it trims the arriving box to the contents and takes no packing instructions): restamped from the mailer to a box trimmed to the jumper as folded, about 1 cm of wall, and 150 g of carton on the package weight: central 31 x 26 x 8 cm (was 28 x 22 x 4 cm), the package 400 -> 550 g; low and high moved by the same amounts, the product weight unchanged. Kind insulated 33 x 27 x 10 cm, 850 g. An estimate, to restamp from the first apparel invoices. defaults_version 28.",
    "approved_by": "owner",
    "approved_at": "2026-11-20",
    "plausible": {
@@ -620,27 +620,27 @@
        "high": 1000
       },
       "package_weight_g": {
-       "low": 500,
-       "central": 700,
-       "high": 1200
+       "low": 650,
+       "central": 850,
+       "high": 1350
       },
       "package_length_mm": {
-       "low": 280,
-       "central": 300,
-       "high": 380
+       "low": 310,
+       "central": 330,
+       "high": 410
       },
       "package_width_mm": {
-       "low": 220,
-       "central": 240,
-       "high": 300
+       "low": 250,
+       "central": 270,
+       "high": 330
       },
       "package_height_mm": {
-       "low": 40,
-       "central": 60,
-       "high": 100
+       "low": 80,
+       "central": 100,
+       "high": 140
       }
      },
-     "basis": "A lined, quilted, fleece or hybrid jumper (기모 / 방한 / 퀼팅 / 하이브리드 / 보온 / 후리스 ... in the title or the variant): bulkier than a shell. Central 30 x 24 x 6 cm, 0.7 kg: the knit cardigans' insulated kind (the owner, 2026-11-20), taken for the windbreakers on the owner's delegation 2026-11-20."
+     "basis": "A lined, quilted, fleece or hybrid jumper (기모 / 방한 / 퀼팅 / 하이브리드 / 보온 / 후리스 ... in the title or the variant): bulkier than a shell. Central 30 x 24 x 6 cm, 0.7 kg: the knit cardigans' insulated kind (the owner, 2026-11-20), taken for the windbreakers on the owner's delegation 2026-11-20. 2026-11-28 (ShopNShip ships in a box): 33 x 27 x 10 cm, package 850 g (was 30 x 24 x 6 cm, 700 g), the product weight unchanged; defaults_version 28."
     }
    ]
   },
@@ -654,29 +654,29 @@
      "high": 800
     },
     "package_weight_g": {
-     "low": 300,
-     "central": 400,
-     "high": 900
+     "low": 450,
+     "central": 550,
+     "high": 1050
     },
     "package_length_mm": {
-     "low": 250,
-     "central": 280,
-     "high": 350
+     "low": 280,
+     "central": 310,
+     "high": 380
     },
     "package_width_mm": {
-     "low": 200,
-     "central": 220,
-     "high": 250
+     "low": 240,
+     "central": 260,
+     "high": 290
     },
     "package_height_mm": {
-     "low": 30,
-     "central": 40,
-     "high": 80
+     "low": 70,
+     "central": 80,
+     "high": 120
     }
    },
    "reliability": "estimated_average",
-   "defaults_version": 14,
-   "basis": "2026-11-21, the owner's decision: 재킷 feeds the same section as 점퍼 50002798 (Women's Windbreakers): its row, the same folded jacket in a mailer. One folded windbreaker or light jumper in a poly mailer. The owner gave the section (2026-11-20, womens-windbreakers) and delegated the rest (\"фикси на лету\"); the agent took the knit cardigans' apparel values of 2026-11-19 (the owner's): a shell packs as small as a knit, so the same box, low 25 x 20 x 3 cm, central 28 x 22 x 4 cm (0.49 kg volumetric at the divisor 5000: the tariff's 0.5 kg step), high 35 x 25 x 8 cm; the garment 150 / 350 / 800 g (a mesh or nylon shell to a lined winter jumper), the parcel 300 / 400 / 900 g, never under 300 g. Kind insulated: a fleece-lined, quilted or hybrid jumper (padded and down jumpers are left out by the title screen), as the knit's insulated kind.",
+   "defaults_version": 28,
+   "basis": "2026-11-21, the owner's decision: 재킷 feeds the same section as 점퍼 50002798 (Women's Windbreakers): its row, the same folded jacket in a mailer. One folded windbreaker or light jumper in a poly mailer. The owner gave the section (2026-11-20, womens-windbreakers) and delegated the rest (\"фикси на лету\"); the agent took the knit cardigans' apparel values of 2026-11-19 (the owner's): a shell packs as small as a knit, so the same box, low 25 x 20 x 3 cm, central 28 x 22 x 4 cm (0.49 kg volumetric at the divisor 5000: the tariff's 0.5 kg step), high 35 x 25 x 8 cm; the garment 150 / 350 / 800 g (a mesh or nylon shell to a lined winter jumper), the parcel 300 / 400 / 900 g, never under 300 g. Kind insulated: a fleece-lined, quilted or hybrid jumper (padded and down jumpers are left out by the title screen), as the knit's insulated kind. 2026-11-28 (the owner: ShopNShip ships in a box, \"отправляет в коробке\"; it trims the arriving box to the contents and takes no packing instructions): restamped from the mailer to a box trimmed to the jacket as folded, about 1 cm of wall, and 150 g of carton on the package weight: central 31 x 26 x 8 cm (was 28 x 22 x 4 cm), the package 400 -> 550 g; low and high moved by the same amounts, the product weight unchanged. Kind insulated 33 x 27 x 10 cm, 850 g. An estimate, to restamp from the first apparel invoices. defaults_version 28.",
    "approved_by": "owner",
    "approved_at": "2026-11-21",
    "plausible": {
@@ -696,27 +696,27 @@
        "high": 1000
       },
       "package_weight_g": {
-       "low": 500,
-       "central": 700,
-       "high": 1200
+       "low": 650,
+       "central": 850,
+       "high": 1350
       },
       "package_length_mm": {
-       "low": 280,
-       "central": 300,
-       "high": 380
+       "low": 310,
+       "central": 330,
+       "high": 410
       },
       "package_width_mm": {
-       "low": 220,
-       "central": 240,
-       "high": 300
+       "low": 250,
+       "central": 270,
+       "high": 330
       },
       "package_height_mm": {
-       "low": 40,
-       "central": 60,
-       "high": 100
+       "low": 80,
+       "central": 100,
+       "high": 140
       }
      },
-     "basis": "A lined, quilted, fleece or hybrid jumper (기모 / 방한 / 퀼팅 / 하이브리드 / 보온 / 후리스 ... in the title or the variant): bulkier than a shell. Central 30 x 24 x 6 cm, 0.7 kg: the knit cardigans' insulated kind (the owner, 2026-11-20), taken for the windbreakers on the owner's delegation 2026-11-20."
+     "basis": "A lined, quilted, fleece or hybrid jumper (기모 / 방한 / 퀼팅 / 하이브리드 / 보온 / 후리스 ... in the title or the variant): bulkier than a shell. Central 30 x 24 x 6 cm, 0.7 kg: the knit cardigans' insulated kind (the owner, 2026-11-20), taken for the windbreakers on the owner's delegation 2026-11-20. 2026-11-28 (ShopNShip ships in a box): 33 x 27 x 10 cm, package 850 g (was 30 x 24 x 6 cm, 700 g), the product weight unchanged; defaults_version 28."
     }
    ]
   },
@@ -730,29 +730,29 @@
      "high": 600
     },
     "package_weight_g": {
-     "low": 300,
-     "central": 350,
-     "high": 800
+     "low": 450,
+     "central": 500,
+     "high": 950
     },
     "package_length_mm": {
-     "low": 250,
-     "central": 280,
-     "high": 350
+     "low": 280,
+     "central": 310,
+     "high": 380
     },
     "package_width_mm": {
-     "low": 200,
-     "central": 220,
-     "high": 250
+     "low": 240,
+     "central": 260,
+     "high": 290
     },
     "package_height_mm": {
-     "low": 30,
-     "central": 40,
-     "high": 80
+     "low": 40,
+     "central": 50,
+     "high": 90
     }
    },
    "reliability": "estimated_average",
-   "defaults_version": 15,
-   "basis": "2026-11-21 (the owner gave the section, the values on his delegation as the windbreakers'): a folded golf top in the knit's mailer, 28 x 22 x 4 cm (the 0.5 kg step), the parcel never under 300 g; a top weighs less than a windbreaker (250 g central: a long-sleeve T-shirt 150-300 g, a sweater up to 600 g). Kind insulated (기모 brushed, 보온 ...): the knit's 0.7 kg box.",
+   "defaults_version": 28,
+   "basis": "2026-11-21 (the owner gave the section, the values on his delegation as the windbreakers'): a folded golf top in the knit's mailer, 28 x 22 x 4 cm (the 0.5 kg step), the parcel never under 300 g; a top weighs less than a windbreaker (250 g central: a long-sleeve T-shirt 150-300 g, a sweater up to 600 g). Kind insulated (기모 brushed, 보온 ...): the knit's 0.7 kg box. 2026-11-28 (the owner: ShopNShip ships in a box, \"отправляет в коробке\"; it trims the arriving box to the contents and takes no packing instructions): restamped from the mailer to a box trimmed to the top as folded, about 1 cm of wall, and 150 g of carton on the package weight: central 31 x 26 x 5 cm (was 28 x 22 x 4 cm), the package 350 -> 500 g; low and high moved by the same amounts, the product weight unchanged. Kind insulated 33 x 27 x 10 cm, 850 g. An estimate, to restamp from the first apparel invoices. defaults_version 28.",
    "approved_by": "owner",
    "approved_at": "2026-11-21",
    "plausible": {
@@ -772,27 +772,27 @@
        "high": 1000
       },
       "package_weight_g": {
-       "low": 500,
-       "central": 700,
-       "high": 1200
+       "low": 650,
+       "central": 850,
+       "high": 1350
       },
       "package_length_mm": {
-       "low": 280,
-       "central": 300,
-       "high": 380
+       "low": 310,
+       "central": 330,
+       "high": 410
       },
       "package_width_mm": {
-       "low": 220,
-       "central": 240,
-       "high": 300
+       "low": 250,
+       "central": 270,
+       "high": 330
       },
       "package_height_mm": {
-       "low": 40,
-       "central": 60,
-       "high": 100
+       "low": 80,
+       "central": 100,
+       "high": 140
       }
      },
-     "basis": "A lined, quilted, fleece or hybrid jumper (기모 / 방한 / 퀼팅 / 하이브리드 / 보온 / 후리스 ... in the title or the variant): bulkier than a shell. Central 30 x 24 x 6 cm, 0.7 kg: the knit cardigans' insulated kind (the owner, 2026-11-20), taken for the windbreakers on the owner's delegation 2026-11-20."
+     "basis": "A lined, quilted, fleece or hybrid jumper (기모 / 방한 / 퀼팅 / 하이브리드 / 보온 / 후리스 ... in the title or the variant): bulkier than a shell. Central 30 x 24 x 6 cm, 0.7 kg: the knit cardigans' insulated kind (the owner, 2026-11-20), taken for the windbreakers on the owner's delegation 2026-11-20. 2026-11-28 (ShopNShip ships in a box): 33 x 27 x 10 cm, package 850 g (was 30 x 24 x 6 cm, 700 g), the product weight unchanged; defaults_version 28."
     }
    ]
   },
@@ -806,29 +806,29 @@
      "high": 500
     },
     "package_weight_g": {
-     "low": 300,
-     "central": 350,
-     "high": 800
+     "low": 450,
+     "central": 500,
+     "high": 950
     },
     "package_length_mm": {
-     "low": 250,
-     "central": 280,
-     "high": 350
+     "low": 280,
+     "central": 310,
+     "high": 380
     },
     "package_width_mm": {
-     "low": 200,
-     "central": 220,
-     "high": 250
+     "low": 240,
+     "central": 260,
+     "high": 290
     },
     "package_height_mm": {
-     "low": 30,
-     "central": 40,
-     "high": 80
+     "low": 40,
+     "central": 50,
+     "high": 90
     }
    },
    "reliability": "estimated_average",
-   "defaults_version": 16,
-   "basis": "2026-11-22 (Golf Skirts & Culottes, the owner: the category agent's values as a recommendation, the rest the agent's): a folded golf skirt in the tops' mailer, 28 x 22 x 4 cm, the parcel never under 300 g; a skirt weighs about a top (200 g central: a pleated skort 150-300 g, a padded winter skirt up to 600 g). Kind insulated (기모, 패딩, 방한 ...): the tops' 0.7 kg box.",
+   "defaults_version": 28,
+   "basis": "2026-11-22 (Golf Skirts & Culottes, the owner: the category agent's values as a recommendation, the rest the agent's): a folded golf skirt in the tops' mailer, 28 x 22 x 4 cm, the parcel never under 300 g; a skirt weighs about a top (200 g central: a pleated skort 150-300 g, a padded winter skirt up to 600 g). Kind insulated (기모, 패딩, 방한 ...): the tops' 0.7 kg box. 2026-11-28 (the owner: ShopNShip ships in a box, \"отправляет в коробке\"; it trims the arriving box to the contents and takes no packing instructions): restamped from the mailer to a box trimmed to the skirt as folded, about 1 cm of wall, and 150 g of carton on the package weight: central 31 x 26 x 5 cm (was 28 x 22 x 4 cm), the package 350 -> 500 g; low and high moved by the same amounts, the product weight unchanged. Kind insulated 33 x 27 x 10 cm, 850 g. An estimate, to restamp from the first apparel invoices. defaults_version 28.",
    "approved_by": "owner",
    "approved_at": "2026-11-22",
    "plausible": {
@@ -848,27 +848,27 @@
        "high": 1000
       },
       "package_weight_g": {
-       "low": 500,
-       "central": 700,
-       "high": 1200
+       "low": 650,
+       "central": 850,
+       "high": 1350
       },
       "package_length_mm": {
-       "low": 280,
-       "central": 300,
-       "high": 380
+       "low": 310,
+       "central": 330,
+       "high": 410
       },
       "package_width_mm": {
-       "low": 220,
-       "central": 240,
-       "high": 300
+       "low": 250,
+       "central": 270,
+       "high": 330
       },
       "package_height_mm": {
-       "low": 40,
-       "central": 60,
-       "high": 100
+       "low": 80,
+       "central": 100,
+       "high": 140
       }
      },
-     "basis": "A fleece-lined, padded or quilted winter skirt (기모 / 패딩 / 방한 / 퀼팅 ...): the tops' insulated kind (2026-11-21), taken for the skirts 2026-11-22."
+     "basis": "A fleece-lined, padded or quilted winter skirt (기모 / 패딩 / 방한 / 퀼팅 ...): the tops' insulated kind (2026-11-21), taken for the skirts 2026-11-22. 2026-11-28 (ShopNShip ships in a box): 33 x 27 x 10 cm, package 850 g (was 30 x 24 x 6 cm, 700 g), the product weight unchanged; defaults_version 28."
     }
    ]
   },
@@ -882,29 +882,29 @@
      "high": 700
     },
     "package_weight_g": {
-     "low": 350,
-     "central": 480,
-     "high": 900
+     "low": 500,
+     "central": 630,
+     "high": 1050
     },
     "package_length_mm": {
-     "low": 250,
-     "central": 300,
-     "high": 350
+     "low": 260,
+     "central": 310,
+     "high": 360
     },
     "package_width_mm": {
-     "low": 200,
-     "central": 240,
-     "high": 280
+     "low": 220,
+     "central": 260,
+     "high": 300
     },
     "package_height_mm": {
-     "low": 30,
-     "central": 50,
-     "high": 80
+     "low": 40,
+     "central": 60,
+     "high": 90
     }
    },
    "reliability": "estimated_average",
-   "defaults_version": 17,
-   "basis": "2026-11-23 (Golf Pants, the owner gave the section; the package the agent's, as the skirts): a pair of folded golf trousers in the tops' mailer, 30 x 24 x 5 cm; stretch golf trousers weigh 300-450 g (380 g central), a light summer pair 250 g, a fleece-lined winter pair up to 700 g; the parcel never under 350 g. Kind insulated (기모, 패딩, 방한 ...): the skirts' 0.7 kg box.",
+   "defaults_version": 28,
+   "basis": "2026-11-23 (Golf Pants, the owner gave the section; the package the agent's, as the skirts): a pair of folded golf trousers in the tops' mailer, 30 x 24 x 5 cm; stretch golf trousers weigh 300-450 g (380 g central), a light summer pair 250 g, a fleece-lined winter pair up to 700 g; the parcel never under 350 g. Kind insulated (기모, 패딩, 방한 ...): the skirts' 0.7 kg box. 2026-11-28 (the owner: ShopNShip ships in a box, \"отправляет в коробке\"; it trims the arriving box to the contents and takes no packing instructions): restamped from the mailer to a box trimmed to the pair of trousers as folded, about 1 cm of wall, and 150 g of carton on the package weight: central 31 x 26 x 6 cm (was 30 x 24 x 5 cm), the package 480 -> 630 g; low and high moved by the same amounts, the product weight unchanged. Kind insulated 33 x 27 x 10 cm, 850 g. An estimate, to restamp from the first apparel invoices. defaults_version 28.",
    "approved_by": "owner",
    "approved_at": "2026-11-23",
    "plausible": {
@@ -924,27 +924,27 @@
        "high": 1000
       },
       "package_weight_g": {
-       "low": 500,
-       "central": 700,
-       "high": 1200
+       "low": 650,
+       "central": 850,
+       "high": 1350
       },
       "package_length_mm": {
-       "low": 280,
-       "central": 300,
-       "high": 380
+       "low": 310,
+       "central": 330,
+       "high": 410
       },
       "package_width_mm": {
-       "low": 220,
-       "central": 240,
-       "high": 300
+       "low": 250,
+       "central": 270,
+       "high": 330
       },
       "package_height_mm": {
-       "low": 40,
-       "central": 60,
-       "high": 100
+       "low": 80,
+       "central": 100,
+       "high": 140
       }
      },
-     "basis": "A fleece-lined, padded or quilted winter pair (기모 / 패딩 / 방한 / 퀼팅 ...): the skirts' insulated kind (2026-11-22), taken for the trousers 2026-11-23."
+     "basis": "A fleece-lined, padded or quilted winter pair (기모 / 패딩 / 방한 / 퀼팅 ...): the skirts' insulated kind (2026-11-22), taken for the trousers 2026-11-23. 2026-11-28 (ShopNShip ships in a box): 33 x 27 x 10 cm, package 850 g (was 30 x 24 x 6 cm, 700 g), the product weight unchanged; defaults_version 28."
     }
    ]
   },
@@ -958,29 +958,29 @@
      "high": 700
     },
     "package_weight_g": {
-     "low": 300,
-     "central": 450,
-     "high": 900
+     "low": 450,
+     "central": 600,
+     "high": 1050
     },
     "package_length_mm": {
-     "low": 240,
-     "central": 280,
-     "high": 350
+     "low": 270,
+     "central": 310,
+     "high": 380
     },
     "package_width_mm": {
-     "low": 180,
-     "central": 220,
-     "high": 280
+     "low": 220,
+     "central": 260,
+     "high": 320
     },
     "package_height_mm": {
-     "low": 30,
-     "central": 50,
-     "high": 80
+     "low": 40,
+     "central": 60,
+     "high": 90
     }
    },
    "reliability": "estimated_average",
-   "defaults_version": 19,
-   "basis": "2026-11-24 (Rainwear & Midlayers, the owner: 'the defaults fitted to the real data, reviewed again after the 30 pilot'): the agent's, from the listing probe of 골프 레인코트 (147 cards of 50002816 read on their sheets: rain coats 68 titles, rain suits 48, ponchos and capes 19, rain skirts 17): one golf rain coat or rain jacket of polyester or nylon, folded in a mailer 30 x 24 x 6 cm, 300-600 g (450 g central), a long lined coat up to 900 g; the parcel never under 350 g. Kinds: a jacket and trousers suit (상하 / 세트 / 레인슈트 / 투피스) the heavier box, a poncho, cape or rain skirt the lighter one. To review on the pilot's product details. Reviewed 2026-11-25 on the 30 pilot drafts (the owner: yes): only 2 sellers state a weight, both lighter than the first defaults (PAVION rain skirt 4666492331 약145g, Pinkpang lightweight coat 8936602725 약 230g); the volumetric weight of the 30 x 24 x 6 mailer (0.86 kg) outweighed the coat itself: one coat 350 g in a 28 x 22 x 5 cm mailer (0.62 kg), a poncho or rain skirt 200 g in 24 x 20 x 4 cm (0.38 kg), a suit kept.",
+   "defaults_version": 28,
+   "basis": "2026-11-24 (Rainwear & Midlayers, the owner: 'the defaults fitted to the real data, reviewed again after the 30 pilot'): the agent's, from the listing probe of 골프 레인코트 (147 cards of 50002816 read on their sheets: rain coats 68 titles, rain suits 48, ponchos and capes 19, rain skirts 17): one golf rain coat or rain jacket of polyester or nylon, folded in a mailer 30 x 24 x 6 cm, 300-600 g (450 g central), a long lined coat up to 900 g; the parcel never under 350 g. Kinds: a jacket and trousers suit (상하 / 세트 / 레인슈트 / 투피스) the heavier box, a poncho, cape or rain skirt the lighter one. To review on the pilot's product details. Reviewed 2026-11-25 on the 30 pilot drafts (the owner: yes): only 2 sellers state a weight, both lighter than the first defaults (PAVION rain skirt 4666492331 약145g, Pinkpang lightweight coat 8936602725 약 230g); the volumetric weight of the 30 x 24 x 6 mailer (0.86 kg) outweighed the coat itself: one coat 350 g in a 28 x 22 x 5 cm mailer (0.62 kg), a poncho or rain skirt 200 g in 24 x 20 x 4 cm (0.38 kg), a suit kept. 2026-11-28 (the owner: ShopNShip ships in a box, \"отправляет в коробке\"; it trims the arriving box to the contents and takes no packing instructions): restamped from the mailer to a box trimmed to the rain coat as folded, about 1 cm of wall, and 150 g of carton on the package weight: central 31 x 26 x 6 cm (was 28 x 22 x 5 cm), the package 450 -> 600 g; low and high moved by the same amounts, the product weight unchanged. Kind suit 33 x 27 x 10 cm, 1000 g; kind light 26 x 21 x 5 cm, 430 g. An estimate, to restamp from the first apparel invoices. defaults_version 28.",
    "approved_by": "owner",
    "approved_at": "2026-11-25",
    "plausible": {
@@ -1002,27 +1002,27 @@
        "high": 1100
       },
       "package_weight_g": {
-       "low": 550,
-       "central": 850,
-       "high": 1400
+       "low": 700,
+       "central": 1000,
+       "high": 1550
       },
       "package_length_mm": {
-       "low": 280,
-       "central": 320,
-       "high": 400
+       "low": 290,
+       "central": 330,
+       "high": 410
       },
       "package_width_mm": {
-       "low": 220,
-       "central": 260,
-       "high": 320
+       "low": 230,
+       "central": 270,
+       "high": 330
       },
       "package_height_mm": {
-       "low": 50,
-       "central": 80,
-       "high": 120
+       "low": 70,
+       "central": 100,
+       "high": 140
       }
      },
-     "basis": "A rain jacket with its trousers (상하 / 세트 / 레인슈트 / 투피스, 48 of 147 probe titles): two garments, 600-900 g, a deeper mailer (2026-11-24, to review on the pilot). Reviewed 2026-11-25: 700 g, the box kept. 2026-11-25 (the owner: 'Все рекомендации'): sellers type 레인슈트 and 세트 as search keywords on things that are no suit, so a 세트 after 선물 (a gift set), a bag (웨이스트백) or a pouch (파우치) is no suit word, and the kind is not taken (`unless`, read on the title and on the variant apart) where the text names one coat, poncho, cape or cloak and no second garment (상하 / 상의 / 하의 / 세트 / 셋트 / 투피스 / 바지 / 팬츠 / 스커트 / 치마 / '+'), or where the suit is deselected ('레인슈트 미선택', '상의 선택안함'); a variant whose own words name the two garments ('상하세트', '레인슈트(상하)', '판초+바지 세트': `always`) is the suit whatever its title names (the fixer, 2026-11-25: a coat's or poncho's title never takes a suit variant's box): 9595746260 '골프선물세트' and 10603405721 '골프레인슈트 ... 판초우의 케이프' the light kind, 13415919469 '레인슈트 레인코트' (a long coat, 총기장 106) and 11428436186 '웨이스트백 세트' the row's coat, 10608961987's '레인슈트 미선택+비치마' the light kind (its '레인슈트+비치마' stay suit), 8785829126's '2.우비 레인코트' variants the row's coat (its '1.우비 상하의세트' stay suit)."
+     "basis": "A rain jacket with its trousers (상하 / 세트 / 레인슈트 / 투피스, 48 of 147 probe titles): two garments, 600-900 g, a deeper mailer (2026-11-24, to review on the pilot). Reviewed 2026-11-25: 700 g, the box kept. 2026-11-25 (the owner: 'Все рекомендации'): sellers type 레인슈트 and 세트 as search keywords on things that are no suit, so a 세트 after 선물 (a gift set), a bag (웨이스트백) or a pouch (파우치) is no suit word, and the kind is not taken (`unless`, read on the title and on the variant apart) where the text names one coat, poncho, cape or cloak and no second garment (상하 / 상의 / 하의 / 세트 / 셋트 / 투피스 / 바지 / 팬츠 / 스커트 / 치마 / '+'), or where the suit is deselected ('레인슈트 미선택', '상의 선택안함'); a variant whose own words name the two garments ('상하세트', '레인슈트(상하)', '판초+바지 세트': `always`) is the suit whatever its title names (the fixer, 2026-11-25: a coat's or poncho's title never takes a suit variant's box): 9595746260 '골프선물세트' and 10603405721 '골프레인슈트 ... 판초우의 케이프' the light kind, 13415919469 '레인슈트 레인코트' (a long coat, 총기장 106) and 11428436186 '웨이스트백 세트' the row's coat, 10608961987's '레인슈트 미선택+비치마' the light kind (its '레인슈트+비치마' stay suit), 8785829126's '2.우비 레인코트' variants the row's coat (its '1.우비 상하의세트' stay suit). 2026-11-28 (ShopNShip ships in a box): 33 x 27 x 10 cm, package 1000 g (was 32 x 26 x 8 cm, 850 g), the product weight unchanged; defaults_version 28."
     },
     {
      "kind": "light",
@@ -1034,27 +1034,27 @@
        "high": 400
       },
       "package_weight_g": {
-       "low": 150,
-       "central": 280,
-       "high": 500
+       "low": 300,
+       "central": 430,
+       "high": 650
       },
       "package_length_mm": {
-       "low": 200,
-       "central": 240,
-       "high": 300
+       "low": 220,
+       "central": 260,
+       "high": 320
       },
       "package_width_mm": {
-       "low": 160,
-       "central": 200,
-       "high": 240
+       "low": 170,
+       "central": 210,
+       "high": 250
       },
       "package_height_mm": {
-       "low": 20,
-       "central": 40,
-       "high": 60
+       "low": 30,
+       "central": 50,
+       "high": 70
       }
      },
-     "basis": "A poncho, cape or rain skirt (판초 / 케이프 / 스커트 / 치마 / 앞치마, 36 of 147 probe titles): one light shell, 200-400 g (2026-11-24, to review on the pilot). Reviewed 2026-11-25: 200 g in 24 x 20 x 4 cm (PAVION rain skirt 약145g)."
+     "basis": "A poncho, cape or rain skirt (판초 / 케이프 / 스커트 / 치마 / 앞치마, 36 of 147 probe titles): one light shell, 200-400 g (2026-11-24, to review on the pilot). Reviewed 2026-11-25: 200 g in 24 x 20 x 4 cm (PAVION rain skirt 약145g). 2026-11-28 (ShopNShip ships in a box): 26 x 21 x 5 cm, package 430 g (was 24 x 20 x 4 cm, 280 g), the product weight unchanged; defaults_version 28."
     }
    ]
   },
@@ -1292,7 +1292,7 @@
      "unless": "호환"
     }
    ],
-   "basis": "2026-11-28 (Golf Travel Covers, travel-covers under bags; ONBOARDING.md E1, the agent's): a soft travel cover (125 of the probe's 175 covers) ships folded in a mailer box: Xnells basic 860 g (47 x 132.5 x 20 cm unfolded), Volvik soft 1 kg; the box 45 x 35 x 12 cm, 1.2 kg. The sellers' pages were login-gated (the direct store page read): public specs (Danawa, the makers' sites, Amazon). Hard-shell cases are left out by the title screen (the owner 2026-11-28: a 132 x 38 x 38 cm box bills ~38 kg). Priced (FedEx IP x1.10, 17.6 %): soft W30,000 -> $189, W120,000 -> $309; wheeled W60,000 -> $369, W250,000 -> $619. To review on the pilots of 5 and 30. 2026-11-28, the pilot of 5 (ONBOARDING.md E4): the soft covers state their own weight, 350 g (PGA TOUR 602882338, '140 x 70cm/350g'), about 460 g (Regency 7285651124's SIZE panel; it folds into a 24 x 20 cm pouch), 500 g (Techskin 7514109027), 577 g (Seven Hills 5062407972's lightweight cover), 950 g (Techskin 12736316938), median 500 g; one states its package, 35 x 25 x 5 cm (12736316938). The default box 45 x 35 x 12 cm billed 3.78 kg by volume, 42-61 % of the price: restamped to a mailer of 38 x 28 x 8 cm (1.70 kg by volume, the 2 kg step), the cover 550 g, the package 850 g (the cover + 300 g of mailer); W22,000 -> $139, W59,000 -> $189. defaults_version 26. To review on the pilot of 30. 2026-11-28, the pilot of 30: the soft row kept; the kind wheeled restamped from the Korean wheeled covers' stated weights (40 x 25 x 25 cm, 1.8 kg), the padded box kept as the kind wheeled_padded (Bag Boy's T-series). defaults_version 27."
+   "basis": "2026-11-28 (Golf Travel Covers, travel-covers under bags; ONBOARDING.md E1, the agent's): a soft travel cover (125 of the probe's 175 covers) ships folded in a box: Xnells basic 860 g (47 x 132.5 x 20 cm unfolded), Volvik soft 1 kg; the box 45 x 35 x 12 cm, 1.2 kg. The sellers' pages were login-gated (the direct store page read): public specs (Danawa, the makers' sites, Amazon). Hard-shell cases are left out by the title screen (the owner 2026-11-28: a 132 x 38 x 38 cm box bills ~38 kg). Priced (FedEx IP x1.10, 17.6 %): soft W30,000 -> $189, W120,000 -> $309; wheeled W60,000 -> $369, W250,000 -> $619. To review on the pilots of 5 and 30. 2026-11-28, the pilot of 5 (ONBOARDING.md E4): the soft covers state their own weight, 350 g (PGA TOUR 602882338, '140 x 70cm/350g'), about 460 g (Regency 7285651124's SIZE panel; it folds into a 24 x 20 cm pouch), 500 g (Techskin 7514109027), 577 g (Seven Hills 5062407972's lightweight cover), 950 g (Techskin 12736316938), median 500 g; one states its package, 35 x 25 x 5 cm (12736316938). The default box 45 x 35 x 12 cm billed 3.78 kg by volume, 42-61 % of the price: restamped to a box of 38 x 28 x 8 cm (1.70 kg by volume, the 2 kg step), the cover 550 g, the package 850 g (the cover + 300 g of box); W22,000 -> $139, W59,000 -> $189. defaults_version 26. To review on the pilot of 30. 2026-11-28, the pilot of 30: the soft row kept; the kind wheeled restamped from the Korean wheeled covers' stated weights (40 x 25 x 25 cm, 1.8 kg), the padded box kept as the kind wheeled_padded (Bag Boy's T-series). defaults_version 27."
   }
  ]
 }

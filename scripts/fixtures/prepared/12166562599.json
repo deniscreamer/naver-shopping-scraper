@@ -100,52 +100,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -175,52 +175,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -250,52 +250,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -325,52 +325,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -400,52 +400,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -475,52 +475,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -550,52 +550,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -625,52 +625,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -700,52 +700,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -775,52 +775,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -850,52 +850,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true
@@ -925,52 +925,52 @@
       "approved_at": "2026-11-25"
      },
      "package_weight_g": {
-      "low": 550,
-      "central": 850,
-      "high": 1400,
+      "low": 700,
+      "central": 1000,
+      "high": 1550,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_length_mm": {
-      "low": 280,
-      "central": 320,
-      "high": 400,
+      "low": 290,
+      "central": 330,
+      "high": 410,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_width_mm": {
-      "low": 220,
-      "central": 260,
-      "high": 320,
+      "low": 230,
+      "central": 270,
+      "high": 330,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      },
      "package_height_mm": {
-      "low": 50,
-      "central": 80,
-      "high": 120,
+      "low": 70,
+      "central": 100,
+      "high": 140,
       "source": "category_default",
       "confidence": 1,
-      "kind": "suit",
       "reliability": "estimated_average",
-      "table_version": 19,
+      "table_version": 28,
       "approved_by": "owner",
-      "approved_at": "2026-11-25"
+      "approved_at": "2026-11-25",
+      "kind": "suit"
      }
     },
     "today_dispatch": true

@@ -25,7 +25,8 @@ A shop that sells with free delivery (fairwardgolf) carries everything in the pr
     surplus   = price - 3 % of it - keep           kept as a reserve (the owner)
 
 A Naver category may carry its own coefficients and duty (`Delivered.categories`, keyed by the leaf id; the owner,
-2026-11-19, women's knit cardigans 50002797): every level at 1.10 (a garment's mailer is predictable; the clubs' 2.50
+2026-11-19, women's knit cardigans 50002797): every level at 1.10 (a garment's box is predictable: a box trimmed to
+the folded garment, ShopNShip 2026-11-28; the clubs' 2.50
 for a default box does not apply), and the duty (the owner, 2026-11-19, second word: a flat 12.5 % for now, `CategoryPrice.duty_flat`, a TODO to switch
 on the rate) by the chief fibre of the composition (US HTS 6110): wool 16 %,
 cotton 16.5 %, cashmere 4 %, man-made fibres 32 %, another fibre or an unread composition 32 % (`chief_fibre`: the
@@ -369,7 +370,8 @@ FAIRWARDGOLF = Delivered(
              "coefficients": "2026-11-11", "margin": "2026-11-11", "payment": "2026-11-11", "rounding": "2026-11-11"},
     categories={
         # the owner, 2026-11-19: women's golf knit cardigans. Delivery x1.10 at every confidence level (a garment's
-        # mailer is predictable: the category's default box, 28 x 22 x 4 cm, is the 0.5 kg step); the duty by the
+        # box is predictable: a box trimmed to the folded garment, ShopNShip 2026-11-28; the category's default box,
+        # 31 x 26 x 8 cm, is the 1.5 kg step, was a 28 x 22 x 4 cm mailer at the 0.5 kg step); the duty by the
         # chief fibre, US HTS 6110 (knitted cardigans): wool 16 %, cotton 16.5 %, cashmere 4 % (when it is the chief
         # fibre), man-made (acrylic, polyester, nylon, rayon / viscose, spandex, modal ...) 32 %, another fibre or an
         # unread composition 32 % (the dearest: never under the duty paid)
@@ -385,7 +387,7 @@ FAIRWARDGOLF = Delivered(
             duty_flat=Decimal("0.125"),
             decided={"coefficients": "2026-11-19", "duty": "2026-11-19 flat 12.5 %"}),
         # 2026-11-20: women's golf windbreakers, the knits' rule on the owner's delegation (the section was his, the
-        # rest "фикси на лету"): delivery x1.10 at every level (the same mailer), the flat 12.5 % duty; the rate by
+        # rest "фикси на лету"): delivery x1.10 at every level (the knit's box), the flat 12.5 % duty; the rate by
         # fibre kept for the day it is switched on, US HTS 6202 (women's anoraks and windbreakers, woven): wool
         # 6202.91 about 16 %, cotton 6202.92 8.9 %, man-made 6202.93 27.7 %, another or an unread one 27.7 %
         "50002798": CategoryPrice(

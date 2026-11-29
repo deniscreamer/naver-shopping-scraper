@@ -132,9 +132,14 @@ fibre under US HTS 6109 (cotton 16.5 %, man-made or unknown 32 %). 50002802 wome
 apparel rule; its rate by fibre under US HTS 6204.5 (wool 14 %, cotton 8.3 %, man-made or unknown 16 %). 50002801
 golf pants (2026-11-23): the same apparel rule; its rate by fibre under US HTS 6203.4 / 6204.6 (men's / women's
 trousers, the higher of the two: wool 13.6 %, cotton 16.6 %, man-made or unknown 28.6 %).
-- Delivery x1.10 at every level: a garment's mailer is predictable, and the clubs' 2.50 for a default box (a bag or
-  none) does not apply. The category's default box, 28 x 22 x 4 cm and 400 g (`category_measures.json`), is 0.49 kg
-  volumetric: the 0.5 kg step, 42.49 x 1.10 = 46.74 USD.
+- Delivery x1.10 at every level: a garment's box is predictable, and the clubs' 2.50 for a default box (a bag or
+  none) does not apply. The category's default box (`category_measures.json`, table version 28, 2026-11-28, the
+  owner: ShopNShip ships in a box, trimmed to the contents, never a mailer; PACKAGE.md "Category defaults") is 31 x
+  26 x 8 cm and 550 g, 1.29 kg volumetric: the 1.5 kg step, 58.10 x 1.10 = 63.91 USD (it was a 28 x 22 x 4 cm mailer,
+  0.49 kg, the 0.5 kg step, 46.74 USD: +20 USD on the price). The other garments' boxes: a top or a skirt 31 x 26 x 5
+  cm (0.81 kg, the 1 kg step), a pair of trousers or a rain coat 31 x 26 x 6 (0.97 kg, 1 kg), an insulated garment
+  or a rain suit 33 x 27 x 10 (1.78 kg, 2 kg), a poncho or rain skirt 26 x 21 x 5 (0.55 kg, 1 kg). Estimates: to
+  restamp from the first apparel invoices.
 - **For now a flat 12.5 %** (the owner, 2026-11-19, second word: his wish, not the customs rate;
   `CategoryPrice.duty_flat`, a TODO in `shop_pricing.py` to switch on the rule below once the composition is read from
   the description and the OCR). The fibre is still read: the breakdown's `dutyBasis` carries it, with `flat: true`
@@ -155,11 +160,12 @@ trousers, the higher of the two: wool 13.6 %, cotton 16.6 %, man-made or unknown
   32 %; each is the dearer reading until he decides. The breakdown carries
   `category`, `dutyRate` and `dutyBasis` {hts, fibre, percent, row, source, text}; `describe(category)` adds the
   category's coefficients and rates under `category` in the `fairwardgolf.pricing` metafield and the publish digest.
-- Examples (the default box, free delivery in Korea; USD), **today, at the flat 12.5 %**, every fibre: 46,900 KRW 149,
-  139,000 KRW 269, 498,000 KRW 729; the shop's rule (x2.50, 12.5 %) would give 219, 339 and 799.
-  With the rule by fibre switched on (the TODO): 46,900 KRW: wool 149, acrylic-led or unknown 159; 139,000 KRW: wool
-  269, cotton 269, acrylic-led or unknown 299; 498,000 KRW: cashmere 679, wool 749, acrylic-led or unknown 839 (dearer
-  than the shop's rule for a man-made knit: its 32 % duty outweighs the cheaper delivery).
+- Examples (the default box, 31 x 26 x 8 cm, free delivery in Korea; USD), **today, at the flat 12.5 %**, every
+  fibre: 46,900 KRW 169, 139,000 KRW 289, 498,000 KRW 749 (149, 269, 729 in the old mailer); the shop's rule (x2.50,
+  12.5 %) would give 259, 379 and 839.
+  With the rule by fibre switched on (the TODO): 46,900 KRW: wool 169, acrylic-led or unknown 179; 139,000 KRW: wool
+  289, cotton 289, acrylic-led or unknown 319; 498,000 KRW: cashmere 699, wool 769, acrylic-led or unknown 859 (dearer
+  than the shop's rule for a man-made knit at 498,000 KRW: its 32 % duty outweighs the cheaper delivery).
 
 **The fee, once per box.** FedEx's Additional Handling Surcharge - Dimension (its 2026 rates for Korea; the owner,
 2026-11-10): KRW 35,600 on a box whose longest side is over 121 cm, or the second over 76 cm, or length + girth

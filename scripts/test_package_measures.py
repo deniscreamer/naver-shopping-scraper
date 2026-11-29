@@ -212,7 +212,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 27 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 28 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -320,11 +320,13 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     defaults_version 21. 2026-11-26: the row of 50002791 (lightweight stand bags) to 22. 2026-11-27: the shoes' `pair_of`
     block (no number moved) to 23, 50001740's defaults_version stays 21. 2026-11-27: the shoes' box from retail package
     sizes (37 x 23 x 14 cm) to 24, 50001740's defaults_version 24. 2026-11-28: the row of 50002793 (golf travel covers)
-    to 25; its soft cover restamped on the pilot of 5 to 26; its wheeled kind restamped on the pilot of 30 to 27."""
+    to 25; its soft cover restamped on the pilot of 5 to 26; its wheeled kind restamped on the pilot of 30 to 27.
+    2026-11-28 (the owner: ShopNShip ships in a box): the seven folded-garment rows boxed, the table 28, each of them
+    28; 50002793 kept its numbers (only its basis word), so it stays 27."""
     table = load_table()
-    assert table["version"] == 27 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
-        "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 12, "50002798": 13,
-        "50002799": 14, "50002796": 15, "50002802": 16, "50002801": 17, "50002816": 19,
+    assert table["version"] == 28 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+        "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
+        "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
@@ -618,31 +620,32 @@ def test_a_band_added_later_refuses_a_whole_box():
 
 
 def test_the_knit_cardigan_row_is_the_owners():
-    """50002797 (the owner, 2026-11-19): a folded knit in a mailer; the parcel never under 300 g (plausible min), the
-    central box 28 x 22 x 4 cm (0.49 kg volumetric: the tariff's 0.5 kg step)."""
+    """50002797 (the owner, 2026-11-19): a folded knit; the parcel never under 300 g (plausible min). 2026-11-28 (the
+    owner: ShopNShip ships in a box): the central box 31 x 26 x 8 cm (was a 28 x 22 x 4 cm mailer), the package + 150 g
+    of carton, the knit's own weight unchanged."""
     row = next(r for r in load_table()["rows"] if r["category_id"] == "50002797")
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
-    assert got == {"product_weight_g": (250, 400, 800), "package_weight_g": (300, 400, 900),
-                   "package_length_mm": (250, 280, 350), "package_width_mm": (200, 220, 250),
-                   "package_height_mm": (30, 40, 80)}
+    assert got == {"product_weight_g": (250, 400, 800), "package_weight_g": (450, 550, 1050),
+                   "package_length_mm": (280, 310, 380), "package_width_mm": (240, 260, 290),
+                   "package_height_mm": (70, 80, 120)}
     assert row["plausible"] == {"package_weight_g": {"min": 300, "max": 1500}}
-    assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("owner", "2026-11-19", 12)
+    assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("owner", "2026-11-19", 28)
     assert "baselines" not in row and [k["kind"] for k in row["kinds"]] == ["insulated"]
 
 
 def test_the_windbreaker_row_is_the_knits_values():
     """50002798 (2026-11-20, the owner gave the section and delegated the rest): a folded windbreaker in the knit's
-    mailer, 28 x 22 x 4 cm (the 0.5 kg step), the parcel never under 300 g; a lined, quilted or fleece jumper the
-    knit's insulated box. Appended last (ONBOARDING A1)."""
+    box, the parcel never under 300 g; a lined, quilted or fleece jumper the knit's insulated box. Appended last
+    (ONBOARDING A1). 2026-11-28: the knit's box, 31 x 26 x 8 cm (was the 28 x 22 x 4 cm mailer)."""
     row = next(r for r in load_table()["rows"] if r["category_id"] == "50002798")
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
-    assert got == {"product_weight_g": (150, 350, 800), "package_weight_g": (300, 400, 900),
-                   "package_length_mm": (250, 280, 350), "package_width_mm": (200, 220, 250),
-                   "package_height_mm": (30, 40, 80)}
+    assert got == {"product_weight_g": (150, 350, 800), "package_weight_g": (450, 550, 1050),
+                   "package_length_mm": (280, 310, 380), "package_width_mm": (240, 260, 290),
+                   "package_height_mm": (70, 80, 120)}
     assert row["plausible"] == {"package_weight_g": {"min": 300, "max": 1500}}
-    assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("owner", "2026-11-20", 13)
+    assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("owner", "2026-11-20", 28)
     assert [r["category_id"] for r in load_table()["rows"]][-9:] == ["50002798", "50002799", "50002796", "50002802",
                                                                      "50002801", "50002816", "50001740", "50002791",
                                                                      "50002793"]
@@ -658,61 +661,67 @@ def test_the_windbreaker_row_is_the_knits_values():
     ("[울시] 여성 라이트웨이트 데일리 가디건 4종 택1", "네이비 / 90", None),
 ])
 def test_an_insulated_knit_gets_the_bigger_box(title, variant, kind):
-    """2026-11-20, the owner's word on the pilot report: a lined, down or padded knit cardigan ships in a 30 x 24 x 6
-    cm box at 0.7 kg (the 1 kg step), a plain knit in the 28 x 22 x 4 cm mailer at 0.4 kg (the 0.5 kg step)."""
+    """2026-11-20, the owner's word on the pilot report: a lined, down or padded knit cardigan ships in a bigger box
+    than a plain knit. 2026-11-28 (ShopNShip ships in a box): 33 x 27 x 10 cm at 0.85 kg (was 30 x 24 x 6, 0.7 kg), a
+    plain knit 31 x 26 x 8 cm at 0.55 kg."""
     row = next(r for r in load_table()["rows"] if r["category_id"] == "50002797")
     got = default_kind(row, title, variant)
     assert (got or {}).get("kind") == kind
     if got:
-        assert got["fields"]["package_weight_g"]["central"] == 700 and got["fields"]["package_height_mm"]["central"] == 60
+        assert got["fields"]["package_weight_g"]["central"] == 850 and got["fields"]["package_height_mm"]["central"] == 100
 
 
 def test_the_jacket_row_is_the_windbreakers():
     """50002799 재킷 (2026-11-21, the owner's decision: the same section as 50002798): the windbreaker row, its own
-    defaults_version 14, appended last."""
+    defaults_version 14, appended last; boxed with it 2026-11-28, defaults_version 28."""
     rows = {r["category_id"]: r for r in load_table()["rows"]}
     row, wind = rows["50002799"], rows["50002798"]
     check_row(row)
     assert row["fields"] == wind["fields"] and row["plausible"] == wind["plausible"] and row["kinds"] == wind["kinds"]
-    assert (row["approved_at"], row["defaults_version"]) == ("2026-11-21", 14)
+    assert (row["approved_at"], row["defaults_version"]) == ("2026-11-21", 28)
     assert load_table()["rows"][-8]["category_id"] == "50002799"
 
 
 def test_the_long_sleeve_top_row_is_a_lighter_windbreakers():
-    """50002796 (2026-11-21, the owner gave the section, the values on his delegation): the windbreakers' mailer and
-    kind, a lighter top (250 g central), the parcel never under 300 g; its own defaults_version 15, appended last."""
+    """50002796 (2026-11-21, the owner gave the section, the values on his delegation): the windbreakers' kind, a
+    lighter top (250 g central), the parcel never under 300 g, appended last. 2026-11-28 (ShopNShip ships in a box): a
+    folded top's own box, 31 x 26 x 5 cm (a top folds thinner than a jumper's 8 cm), the package + 150 g of carton;
+    its defaults_version 28."""
     rows = {r["category_id"]: r for r in load_table()["rows"]}
     row, wind = rows["50002796"], rows["50002798"]
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
-    assert got["product_weight_g"] == (120, 250, 600) and got["package_weight_g"] == (300, 350, 800)
+    assert got["product_weight_g"] == (120, 250, 600) and got["package_weight_g"] == (450, 500, 950)
     assert {f: v for f, v in got.items() if "weight" not in f} == {
-        f: (v["low"], v["central"], v["high"]) for f, v in wind["fields"].items() if "weight" not in f}
-    assert row["kinds"] == wind["kinds"] and (row["approved_at"], row["defaults_version"]) == ("2026-11-21", 15)
+        "package_length_mm": (280, 310, 380), "package_width_mm": (240, 260, 290), "package_height_mm": (40, 50, 90)}
+    assert row["kinds"] == wind["kinds"] and (row["approved_at"], row["defaults_version"]) == ("2026-11-21", 28)
     assert load_table()["rows"][-7]["category_id"] == "50002796"
 
 
 def test_the_skirt_row_is_the_tops_box_with_a_lighter_garment():
-    """50002802 (2026-11-22, Golf Skirts & Culottes): the tops' mailer and kind insulated, a skirt 120 / 200 / 500 g;
-    its own defaults_version 16, appended last."""
+    """50002802 (2026-11-22, Golf Skirts & Culottes): the tops' box and kind insulated, a skirt 120 / 200 / 500 g,
+    appended last; boxed with the tops 2026-11-28 (31 x 26 x 5 cm), its defaults_version 28."""
     rows = {r["category_id"]: r for r in load_table()["rows"]}
     row, top = rows["50002802"], rows["50002796"]
     assert row["fields"]["product_weight_g"] == {"low": 120, "central": 200, "high": 500}
     assert {k: v for k, v in row["fields"].items() if k != "product_weight_g"} == \
         {k: v for k, v in top["fields"].items() if k != "product_weight_g"}
-    assert row["kinds"][0]["fields"] == top["kinds"][0]["fields"] and row["defaults_version"] == 16
+    assert row["kinds"][0]["fields"] == top["kinds"][0]["fields"] and row["defaults_version"] == 28
     assert load_table()["rows"][-6]["category_id"] == "50002802"
 
 
 def test_the_pants_row_is_the_skirts_box_with_a_heavier_pair():
-    """50002801 (2026-11-23, Golf Pants): a pair 250 / 380 / 700 g in a 30 x 24 x 5 cm mailer, the skirts' kind
-    insulated; its own defaults_version 17, appended last."""
+    """50002801 (2026-11-23, Golf Pants): a pair 250 / 380 / 700 g, the skirts' kind insulated, appended last.
+    2026-11-28 (ShopNShip ships in a box): a folded pair's box, 31 x 26 x 6 cm (was a 30 x 24 x 5 cm mailer), the
+    package + 150 g of carton; its defaults_version 28."""
     rows = {r["category_id"]: r for r in load_table()["rows"]}
     row, skirt = rows["50002801"], rows["50002802"]
     check_row(row)
     assert row["fields"]["product_weight_g"] == {"low": 250, "central": 380, "high": 700}
-    assert row["fields"]["package_weight_g"] == {"low": 350, "central": 480, "high": 900}
-    assert row["kinds"][0]["fields"] == skirt["kinds"][0]["fields"] and row["defaults_version"] == 17
+    assert row["fields"]["package_weight_g"] == {"low": 500, "central": 630, "high": 1050}
+    assert [row["fields"][f]["central"] for f in ("package_length_mm", "package_width_mm", "package_height_mm")] == [
+        310, 260, 60]
+    assert row["kinds"][0]["fields"] == skirt["kinds"][0]["fields"] and row["defaults_version"] == 28
     assert (default_kind(row, "남성 골프 기모 바지 겨울", "블랙 / 32") or {}).get("kind") == "insulated"
     assert load_table()["rows"][-5]["category_id"] == "50002801"
 
@@ -721,14 +730,17 @@ def test_the_rainwear_row_and_its_suit_and_light_kinds():
     """50002816 (2026-11-24, Rainwear & Midlayers; reviewed on the 30 pilot drafts 2026-11-25): one rain coat 200 / 350 /
     700 g in a 28 x 22 x 5 cm mailer, a rain suit the heavier box, a poncho, cape or rain skirt the lighter one; its own
     defaults_version 19 (the 2026-11-25 review restamps its drafts; the suit kind's words narrowed the same day, table
-    version 20, moved no number), appended last."""
+    version 20, moved no number), appended last. 2026-11-28 (ShopNShip ships in a box): the coat 31 x 26 x 6 cm, 600
+    g; the suit 33 x 27 x 10 cm, 1000 g; the light kind 26 x 21 x 5 cm, 430 g; defaults_version 28."""
     row = {r["category_id"]: r for r in load_table()["rows"]}["50002816"]
     check_row(row)
     assert row["fields"]["product_weight_g"] == {"low": 200, "central": 350, "high": 700}
-    assert row["fields"]["package_weight_g"] == {"low": 300, "central": 450, "high": 900}
+    assert row["fields"]["package_weight_g"] == {"low": 450, "central": 600, "high": 1050}
     assert [row["fields"][f]["central"] for f in ("package_length_mm", "package_width_mm", "package_height_mm")] == [
-        280, 220, 50]
-    assert (row["approved_at"], row["defaults_version"]) == ("2026-11-25", 19)
+        310, 260, 60]
+    centrals = {k["kind"]: [k["fields"][f]["central"] for f in FIELDS[1:]] for k in row["kinds"]}
+    assert centrals == {"suit": [1000, 330, 270, 100], "light": [430, 260, 210, 50]}
+    assert (row["approved_at"], row["defaults_version"]) == ("2026-11-25", 28)
     assert (default_kind(row, "남성 골프 비옷 우의 상하세트 레인슈트", "블랙 / L") or {}).get("kind") == "suit"
     assert (default_kind(row, "골프비옷 여성골프우비 판초 캐디우비", "카키 / FREE") or {}).get("kind") == "light"
     assert (default_kind(row, "레인스커트 비치마 방수", None) or {}).get("kind") == "light"
@@ -831,6 +843,24 @@ def test_the_golf_travel_covers_row_and_its_wheeled_kind():
         assert (default_kind(row, title, None) or {}).get("kind") == "wheeled", title
     for title in ("테크스킨 경량 트레블 골프백 항공커버", "핑 골프백 항공커버 골프가방 커버 파우치 일체형 일반형 바퀴형 스탠드백 호환"):
         assert default_kind(row, title, None) is None, title
+
+
+def test_no_soft_row_prices_a_mailer():
+    """2026-11-28 (the owner: ShopNShip ships in a box, "отправляет в коробке"; ShopNShip trims the arriving box to
+    the contents and takes no packing instructions): a soft item's default box is the item as folded + walls, never a
+    flat mailer. Every row whose basis says "folded", and each of its kinds, has a central box at least 5 cm high
+    billing at least 0.5 kg by volume (FedEx's divisor 5000). The garments' mailers failed it (28 x 22 x 4 cm, 0.49 kg);
+    the lightest box today is the rain poncho's 26 x 21 x 5 cm, 0.546 kg. A new soft category's row is caught here."""
+    table = load_table()
+    folded = [r for r in table["rows"] if "folded" in r["basis"]]
+    assert {"50002797", "50002798", "50002799", "50002796", "50002802", "50002801", "50002816",
+            "50002793"} <= {r["category_id"] for r in folded}
+    for row in folded:
+        for name, fields in [(None, row["fields"])] + [(k["kind"], k["fields"]) for k in row.get("kinds") or []]:
+            length, width, height = (fields[f]["central"] for f in FIELDS[2:])
+            where = (row["category_id"], name, (length, width, height))
+            assert height >= 50, where
+            assert length * width * height / 1000 / 5000 >= 0.5, where
 
 
 @pytest.mark.parametrize("title, kind", [

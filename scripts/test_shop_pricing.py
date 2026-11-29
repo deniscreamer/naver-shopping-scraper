@@ -27,6 +27,7 @@ from typing import Any
 import pytest
 
 import shop_pricing
+from package_measures import load_table
 from shop_pricing import FAIRWARDGOLF, SIDES, Policy, PriceError, Quote, package_number, policy, pretty
 
 FIXTURES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "pricing")
@@ -434,10 +435,11 @@ CLUBS = ("50002788", "50002787", "50002670", "50002783", "50002784")
 
 
 def knit_box() -> dict[str, Any]:
-    """The category's default mailer (category_measures.json, 2026-11-19): 28 x 22 x 4 cm, 400 g, confidence 1."""
+    """The category's default box (category_measures.json, 2026-11-28: ShopNShip ships in a box): 31 x 26 x 8 cm, 550 g,
+    confidence 1 (was the 28 x 22 x 4 cm mailer, 400 g)."""
     return {"sku": "FW-knit", "price_krw": 0, "package": {
         name: {"central": n, "confidence": 1, "source": "category_default"}
-        for name, n in zip(SIDES + ("package_weight_g",), (280, 220, 40, 400))}}
+        for name, n in zip(SIDES + ("package_weight_g",), (310, 260, 80, 550))}}
 
 
 def by_fibre_shop() -> shop_pricing.Policy:
@@ -455,10 +457,10 @@ def knit(krw: int, *rows: tuple[str, str, str], shop: shop_pricing.Policy | None
 
 
 @pytest.mark.parametrize("krw, rows, price, fibre, by_fibre", [
-    (46_900, [("소재", "울 100%", "spec")], 149, "wool", "0.16"),
-    (46_900, [("섬유의 조성 또는 혼용률", "상세페이지 참조", "notice")], 149, "unknown", "0.32"),
-    (139_000, [("소재", "면 100%", "spec")], 269, "cotton", "0.165"),
-    (498_000, [("소재", "모 50% 아크릴 50%", "spec")], 729, "man-made", "0.32"),
+    (46_900, [("소재", "울 100%", "spec")], 169, "wool", "0.16"),          # 149 in the mailer (before 2026-11-28)
+    (46_900, [("섬유의 조성 또는 혼용률", "상세페이지 참조", "notice")], 169, "unknown", "0.32"),
+    (139_000, [("소재", "면 100%", "spec")], 289, "cotton", "0.165"),
+    (498_000, [("소재", "모 50% 아크릴 50%", "spec")], 749, "man-made", "0.32"),
 ])
 def test_knit_cardigans_pay_the_owners_flat_duty_and_keep_the_fibre_read(krw, rows, price, fibre, by_fibre):
     """The owner, 2026-11-19 (second word): 12.5 % flat for now; the fibre read stays in the basis (the TODO)."""
@@ -544,22 +546,22 @@ def test_a_partial_spec_row_gives_way_to_the_full_notice_row():
 
 
 @pytest.mark.parametrize("krw, rows, price, rate, fibre", [
-    (46_900, [("소재", "울 100%", "spec")], 149, "0.16", "wool"),
-    (46_900, [("섬유의 조성 또는 혼용률", "아크릴 50%, 울 30%, 나일론 20%", "notice")], 159, "0.32", "man-made"),
-    (46_900, [("섬유의 조성 또는 혼용률", "상세페이지 참조", "notice")], 159, "0.32", "unknown"),
-    (139_000, [("소재", "면 100%", "spec")], 269, "0.165", "cotton"),
-    (139_000, [("소재", "울 100%", "spec")], 269, "0.16", "wool"),
-    (139_000, [], 299, "0.32", "unknown"),
-    (498_000, [("소재(혼용률)", "캐시미어 100%", "spec")], 679, "0.04", "cashmere"),
-    (498_000, [("소재", "울 100%", "spec")], 749, "0.16", "wool"),
-    (498_000, [("소재", "모 50% 아크릴 50%", "spec")], 839, "0.32", "man-made"),
+    (46_900, [("소재", "울 100%", "spec")], 169, "0.16", "wool"),
+    (46_900, [("섬유의 조성 또는 혼용률", "아크릴 50%, 울 30%, 나일론 20%", "notice")], 179, "0.32", "man-made"),
+    (46_900, [("섬유의 조성 또는 혼용률", "상세페이지 참조", "notice")], 179, "0.32", "unknown"),
+    (139_000, [("소재", "면 100%", "spec")], 289, "0.165", "cotton"),
+    (139_000, [("소재", "울 100%", "spec")], 289, "0.16", "wool"),
+    (139_000, [], 319, "0.32", "unknown"),
+    (498_000, [("소재(혼용률)", "캐시미어 100%", "spec")], 699, "0.04", "cashmere"),
+    (498_000, [("소재", "울 100%", "spec")], 769, "0.16", "wool"),
+    (498_000, [("소재", "모 50% 아크릴 50%", "spec")], 859, "0.32", "man-made"),
 ])
 def test_knit_cardigans_pay_delivery_at_110_and_the_duty_of_their_chief_fibre(krw, rows, price, rate, fibre):
     q = knit(krw, *rows)
     b = q.breakdown
     assert b is not None and q.price == price and b["dutyRate"] == rate and b["dutyBasis"]["fibre"] == fibre
     assert (b["level"], b["coefficient"], b["gridUsd"], b["deliveryUsd"], b["box"]["billableKg"]) == (
-        1, "1.10", "42.49", "46.74", "0.49")                  # the 0.5 kg step, x1.10 although the box is a default
+        1, "1.10", "58.10", "63.91", "1.29")    # the box (2026-11-28): the 1.5 kg step, x1.10 although it is a default
     assert b["category"] == KNIT and b["dutyBasis"]["hts"] == "6110"
     assert b["dutyUsd"] == shop_pricing._usd((Decimal(b["purchaseUsd"]) * Decimal(rate)).quantize(
         Decimal("0.01"), rounding="ROUND_CEILING"))
@@ -653,3 +655,25 @@ def test_shop_rule_moves_no_price_or_digest(name):
             assert json.dumps(a.breakdown, default=str) == json.dumps(b.breakdown, default=str)
     for cat in (*CLUBS, None):
         assert json.dumps(SHOP.describe(cat)) == json.dumps(bare.describe(cat))
+
+
+@pytest.mark.parametrize("category, kind, krw, billable, step, price", [
+    ("50002797", None, 69_000, "1.29", "1.5", 199),            # a knit, 31 x 26 x 8 cm (the 28 x 22 x 4 mailer: $179)
+    ("50002797", "insulated", 159_000, "1.78", "2", 319),      # 33 x 27 x 10 cm (30 x 24 x 6: $299)
+    ("50002796", None, 39_000, "0.81", "1", 149),              # a top, 31 x 26 x 5 cm (the mailer: $139)
+    ("50002801", None, 49_000, "0.97", "1", 159),              # a pair, 31 x 26 x 6 cm (30 x 24 x 5: the same $159)
+    ("50002816", "light", 29_000, "0.55", "1", 129),           # a poncho, 26 x 21 x 5 cm
+    ("50002816", "suit", 99_000, "1.78", "2", 239),            # a rain suit, 33 x 27 x 10 cm
+])
+def test_a_folded_garment_is_priced_in_its_box(category, kind, krw, billable, step, price):
+    """2026-11-28 (the owner: ShopNShip ships in a box): the table's central box for a folded garment, never a mailer,
+    at level 1 and x1.10 (free delivery in Korea)."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == category)
+    fields = row["fields"] if kind is None else next(k["fields"] for k in row["kinds"] if k["kind"] == kind)
+    variant = {"sku": "FW-box", "price_krw": krw, "package": {
+        name: {"central": fields[name]["central"], "confidence": 1, "source": "category_default"}
+        for name in SIDES + ("package_weight_g",)}}
+    q = SHOP.quote(variant, {**FREE, "specs": [], "composition_ko": []}, category)
+    b = q.breakdown
+    assert b is not None and (b["box"]["billableKg"], b["box"]["stepKg"], b["coefficient"], q.price) == (
+        billable, step, "1.10", price)
