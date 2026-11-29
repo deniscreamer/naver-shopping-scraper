@@ -122,7 +122,12 @@ _NO_FIRM = re.compile(r"(?i)^(?:별도\s*표기|알\s*수\s*없음|미상|불명
                       # Naver's placeholder for a brand it could not name, "UnKnown_" and a katakana name (2026-11-17,
                       # the wedge-set review C23: 13104702775 went out with the vendor "UnKnown_ピン" and the title
                       # "UnKnown_ピン Yonex …"; "Artist Unknown" is a name and stays)
-                      r"|unknown_.*"
+                      # ... and "UnKnown" alone or with a space (2026-11-29, the Boston bags' 100: 10081376146 "UnKnown",
+                      # 13363987960 "UnKnown ルコックスポルティフゴルフ" went out as vendors)
+                      r"|unknown(?:[_\s].*)?"
+                      # a lone article cut from a name (2026-11-29: 10999634919's 브랜드 / 제조사 rows "le" for le coq
+                      # sportif, the vendor "le")
+                      r"|le|la|les|the"
                       # Naver's "made in-house" (2026-11-21, the second windbreaker pilot: "자체제작 상품" in the 브랜드
                       # row went out as the vendor "In-House Product", 7309508576, 10674911182)
                       r"|자체\s*제작(?:\s*(?:상품|제품))?"

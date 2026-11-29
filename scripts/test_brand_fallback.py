@@ -670,3 +670,14 @@ def test_an_agency_or_a_title_in_the_brand_row_is_no_brand(row):
 @pytest.mark.parametrize("row", ["2XU", "PXG", "제이버니"])
 def test_a_brand_starting_with_a_digit_stays(row):
     assert B.clean(row) == row
+
+
+@pytest.mark.parametrize("row", ["UnKnown", "UnKnown ルコックスポルティフゴルフ", "UnKnown_ピン", "le", "The"])
+def test_naver_unknown_and_a_lone_article_are_no_brand(row):
+    # 2026-11-29, the Boston bags' 100: vendors "UnKnown", "UnKnown ルコック..." and "le"
+    assert B.clean(row) is None
+
+
+@pytest.mark.parametrize("row", ["Artist Unknown", "Le Coq Sportif", "Lecoq"])
+def test_a_name_with_those_words_stays(row):
+    assert B.clean(row) == row
