@@ -117,6 +117,10 @@ PROFILES: dict[str, dict[str, Any]] = {
                      # a paid add-on's spec card (a carrier strap's "제조국 / 대한민국") is no origin of the cover
                      # (the pilot of 30, 2026-11-28, 6807596609; describe._another_item)
                      "addon_cards": True},
+    "boston_bag": {"categories": ("50002790",),          # golf Boston bags with a shoe compartment (2026-11-29, as
+                   "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),   # the stand
+                   "imported": True,                                               # bags): the shoe space, the size
+                   "agency_origin": True},
     "skirt": {"categories": ("50002802",),               # women's golf skirts and culottes (2026-11-22, as the tops)
               "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),
               "no_measures": True,

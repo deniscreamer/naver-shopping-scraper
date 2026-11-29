@@ -665,3 +665,19 @@ def test_a_makers_own_store_needs_no_golf_word():
 def test_golf_travel_covers_need_a_travel_and_a_cover_word_and_leave_out_hard_cases(title, code):
     assert Screen("50002793", namespace="fairwardgolf").check(
         {"name": title, "category_id": "50002793", "product_id": "1", "store": {"channel_no": "2"}}) == code
+
+
+@pytest.mark.parametrize("title, code", [
+    # 50002790, Golf Duffel Bags with Shoe Compartments (2026-11-29): the probe's titles, the owner's words widened
+    ("타이틀리스트 코어 에센셜 보스턴백 신발수납 가능 TA22CEBBK", None),
+    ("브리지스톤 골프 코듀라 원단 슈즈포켓 골프 보스턴백 BBG370", None),                 # 슈즈, no 신발
+    ("다미겨미 대용량보스톤백 신발분리 운동가방 여행용 출장가방", None),                   # 보스톤
+    ("나이키 골프 더플백 보스턴백 옷가방 골프화 아카데미 S 골프용품", None),               # 골프화
+    ("무클 골프보스턴백 남성 여성 신발보관 캐리어결합 대용량 골프가방", None),              # 캐리어결합: no wheels
+    ("PGA 투어 솔리드 클래식 보스턴백 골프 가방", "title:not_boston_shoe_bag"),          # no shoe word
+    ("볼빅 VBAB 오로라 여성 골프가방 바퀴형 보스턴 캐리어+홀로그램 신발주머니 포함", "title:wheeled"),
+    ("말본 골프백 케리어 바퀴형 경량 보스턴백 캐디 휠 골프화수납 방수 스탠드 라운딩 골프가방", "title:wheeled"),
+])
+def test_golf_boston_bags_need_a_boston_and_a_shoe_word_and_leave_out_wheels(title, code):
+    assert Screen("50002790", namespace="fairwardgolf").check(
+        {"name": title, "category_id": "50002790", "product_id": "1", "store": {"channel_no": "2"}}) == code

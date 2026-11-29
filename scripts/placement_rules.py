@@ -132,6 +132,9 @@ LIGHT_STAND_BAGS = Leaf("lightweight-stand-bags", "Lightweight Stand Bags")   # 
                                                                    # fairwardgolf-lightweight-stand-bags (tag
                                                                    # fairwardgolf:leaf:lightweight-stand-bags), parent
                                                                    # bags (fairwardgolf-bags, Golf Bags); existed, empty
+BOSTON_SHOE_BAGS = Leaf("boston-shoe-compartment-bags", "Golf Duffel Bags with Shoe Compartments")   # 2026-11-29,
+# the owner: collection fairwardgolf-boston-shoe-compartment-bags (tag fairwardgolf:leaf:boston-shoe-compartment-bags),
+# parent bags (fairwardgolf-bags, Golf Bags); existed, empty
 TRAVEL_COVERS = Leaf("travel-covers", "Golf Travel Covers")   # 2026-11-28, the owner: collection
                                                                    # fairwardgolf-travel-covers (tag
                                                                    # fairwardgolf:leaf:travel-covers), parent bags
@@ -180,6 +183,8 @@ PROFILES = {
                                           # owner): one section, no split
             "50002793": CategoryPlacement(parent="bags", leaves={None: TRAVEL_COVERS}),   # 항공커버 (2026-11-28, the
                                           # owner): one section, no split
+            "50002790": CategoryPlacement(parent="bags", leaves={None: BOSTON_SHOE_BAGS}),   # 보스턴백 (2026-11-29,
+                                          # the owner): one section, no split
         }),
 }
 

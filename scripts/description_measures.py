@@ -540,7 +540,7 @@ _G_AFTER_SIZE = re.compile(r"^\s*[/,]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + _G_LES
 _G_LIGHT = re.compile(r"경\s*량\s*[(（]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + r"\s*[)）]", re.I)
 _G_COMPARE = re.compile(r"대비|보다|기존|타사|줄였|감소|차이")
 G_HEADER_ROWS = 3
-OWN_ITEM: dict[str, tuple[float, float]] = {"50002793": (300, 6000)}   # Naver leaf category id -> the item's band
+OWN_ITEM: dict[str, tuple[float, float]] = {"50002793": (300, 6000), "50002790": (400, 3500)}   # Naver leaf category id -> the item's band
 # Another item's words per category (the owner 2026-11-28: yes): a row naming one, or one of the OTHER_ROWS rows above
 # it, gives no own weight and no size of the product, on every path: the core's kg row ("보스턴백" over "무게 / 1.2kg",
 # "무게 / 1.2kg (보스턴백)"), the own-box path (own_g: _own_weights) and the OWN_ITEM path ("보스턴백" / "Details" /
@@ -557,6 +557,9 @@ OTHER_ITEMS: dict[str, re.Pattern[str] | None] = {
     "50002791": re.compile(r"보스턴|파우치|더플|슈즈\s*백|신발\s*가방|하프\s*백|토트|pouch|boston|duffel", re.I),
     # the travel covers' (50002793): the stand bags' without 파우치 / pouch, the cover's own pouch
     "50002793": re.compile(r"보스턴|더플|슈즈\s*백|신발\s*가방|하프\s*백|토트|boston|duffel", re.I),
+    # the Boston bags' (50002790, 2026-11-29): a caddie, stand or half bag, a travel cover or a pouch beside the bag;
+    # never 보스턴, 더플, 토트 or the shoe words: the bag's own (its shoe compartment, its shoe bag in the set)
+    "50002790": re.compile(r"캐디\s*백|스탠드\s*백|하프\s*백|항공\s*커버|파우치|pouch|caddie|stand\s*bag", re.I),
 }
 OTHER_ROWS = 3        # the rows above a row that may name its item: a heading, a label row, a spec header (G_HEADER_ROWS)
 

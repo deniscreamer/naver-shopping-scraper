@@ -47,6 +47,7 @@ TRANSLATE_PROVIDERS=openai,anthropic .venv/bin/python -u scripts/job.py scroll -
 | 50002784 chippers | `--paid-variants` (the owner, 2026-11-18: paid add-ons off for the category) | `골프 치퍼` |
 | 50001740 BOA spikeless golf shoes (2026-11-25, reviewed 2026-11-26) | `--paid-variants` | both sections in one job (the owner 2026-11-25): `보아 스파이크리스 골프화`, no `--leaf` (placement splits by gender and sizes); one gender's depth: `남성 보아 스파이크리스 골프화` `--leaf mens-boa-spikeless-shoes`, `여성 보아 스파이크리스 골프화` `--leaf womens-boa-spikeless-shoes` (the probes' decision.md) |
 | 50002791 Lightweight Stand Bags (2026-11-26, not reviewed: DRAFT) | `--paid-variants` | `경량 스탠드 캐디백` (the owner's; Naver gives `경량 스탠드백` the same listing), then `초경량 스탠드백` (the cheap no-name bags): two jobs (the probe's decision.md) |
+| 50002790 Golf Duffel Bags with Shoe Compartments (2026-11-29, not reviewed: DRAFT) | `--paid-variants` | `골프 보스턴백 신발수납` (the owner's, 766 sorted), then `골프 보스턴백 슈즈` (1107, a long tail): two jobs; the broad `골프 보스턴백` keeps 1 in 7 (the probe's decision.md); the quota 1000 likely out of reach (400-600 estimated) |
 | 50002793 Golf Travel Covers (2026-11-28, reviewed: the owner activated the pilots 2026-11-28) | `--paid-variants` | `골프 항공커버 여행백` (the owner's; its top is a long tail, reviews median 1); `골프 항공커버` gives the popular covers (the probe's decision.md), a second job only on the owner's word |
 
 - N -> `--count N`; no N or "до конца" -> no `--count` (to the listing's end); "без публикации" -> no `--publish`

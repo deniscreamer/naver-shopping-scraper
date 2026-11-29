@@ -5274,6 +5274,133 @@
      }
     ]
    }
+  ],
+  "50002790": [
+   {
+    "code": "not_boston_shoe_bag",
+    "why": "The owner 2026-11-29: a title must say 보스턴|boston|duffel and 신발|shoe. 2026-11-29 (Golf Duffel Bags with Shoe Compartments, boston-shoe-compartment-bags under bags; the probe 50002790-default-20261129T080549Z of 4 queries, 292 distinct titles, 8 sheets, decision.md): the owner's words kept 102 of 292; widened on the owner's yes ('Да все', 2026-11-29) with 보스톤 / 더플 / 더블백 / duffle and 슈즈 / 골프화: 121 (+19, every one a Boston bag with a shoe pocket: 슈즈포켓, 슈즈스페이스, 골프화전용포켓, 보스톤백 신발분리).",
+    "requires": [
+     [
+      "보스턴",
+      "boston",
+      "duffel",
+      "보스톤",
+      "더플",
+      "더블백",
+      "duffle"
+     ],
+     [
+      "신발",
+      "shoe",
+      "슈즈",
+      "골프화"
+     ]
+    ],
+    "tokens": []
+   },
+   {
+    "code": "wheeled",
+    "why": "The owner 2026-11-29 ('Да все'): no wheeled Boston bag (its box about 60 x 40 x 35 cm). 2026-11-29 (Golf Duffel Bags with Shoe Compartments, boston-shoe-compartment-bags under bags; the probe 50002790-default-20261129T080549Z of 4 queries, 292 distinct titles, 8 sheets, decision.md): 27 of 27 wheeled / trolley bags (볼빅 바퀴형, 핑 롤링, 테크스킨 트롤리 휠), no other title. Not 캐리어 (캐리어결합: a bag that slips onto a suitcase) and not 카트 (카트백).",
+    "tokens": [
+     {
+      "text": "바퀴",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "휠",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "트롤리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "롤링",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "wheel",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "trolley",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "rolling",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "kids",
+    "why": "2026-11-29 (Golf Duffel Bags with Shoe Compartments, boston-shoe-compartment-bags under bags; the probe 50002790-default-20261129T080549Z of 4 queries, 292 distinct titles, 8 sheets, decision.md): children's bags (주니어, 키즈, 어린이, 아동): not this section; none in the probe, as the stand bags'.",
+    "tokens": [
+     {
+      "text": "주니어",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "키즈",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "어린이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "아동",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "used",
+    "why": "2026-11-29 (Golf Duffel Bags with Shoe Compartments, boston-shoe-compartment-bags under bags; the probe 50002790-default-20261129T080549Z of 4 queries, 292 distinct titles, 8 sheets, decision.md): a used, display or returned bag, as the stand bags'; none in the probe.",
+    "tokens": [
+     {
+      "text": "중고",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전시상품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "반품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "b급",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스크래치",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   }
   ]
  },
  "together": {

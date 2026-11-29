@@ -194,6 +194,11 @@ $229; Bag Boy T500 W159,200 $329 on the soft box -> $499). Neither the descripti
 kind: soft covers name the bag's wheels (11146858238 "바퀴백&일반캐디백&스탠드백", "항공커버에 바퀴와 손잡이가 달려
 있지 않습니다") and tick 바퀴형커버 among several 형태 values (11178849743), and the T500's 형태 is 소프트커버. Table
 version 27, the row's `defaults_version` 27 (the soft numbers did not move: a soft default stays as collected).
+50002790 보스턴백 (golf Boston bags with a shoe compartment, the agent's, 2026-11-29): one semi-rigid bag (a stiff base
+and the shoe tier, not folded flat) in a carton trimmed to it, 50 x 30 x 22 cm, 1.7 kg (the bag 1.2 kg); no kinds
+(wheeled bags are left out by the title screen). Its own weight is read as an `OWN_ITEM` (400-3500 g), its
+`OTHER_ITEMS` a caddie, stand or half bag, a travel cover, a pouch, never 보스턴, 더플, 토트 or a shoe word (the bag's own
+shoe compartment and shoe bag). Table version 31, the row's `defaults_version` 31; to review on the pilots of 5 and 30.
 Product sizes (not the package: kind product or unknown) are kept apart, optional.
 
 **`own_box`** (2026-11-27, the stand bags' pilot of 30; `description_measures.own_box`, checked by `check_row`, never
@@ -413,7 +418,7 @@ The guess (`description_measures.py`, offline, in the transform) has two layers:
   Item Weight / 품목 무게 (often one club's weight on a set's page). Since 2026-11-28 (Golf Travel Covers, the
   pilot of 30: 9 of 30 covers kept the default weight the page states) the split label may be spaced too ("무 게
   약1kg", 13156779017), and in a category of `description_measures.OWN_ITEM` (50002793, its band the row's plausible
-  product weight, 300-6000 g; the transform passes it as `read_rows(own_item_g=...)`) the item's own weight is read
+  product weight, 300-6000 g; 50002790, 400-3500 g, 2026-11-29; the transform passes it as `read_rows(own_item_g=...)`) the item's own weight is read
   in grams too: "무게:약624g", "중량 / 640g", "무 / 게 / 775g", a later cell "... / 중량:403g", a label row over its
   value alone ("항공커버 중량" / "910g (±0.3g)"), a value alone up to 3 rows under a spec header ("Details" ...
   "0.6kg"), a weight right after a size triple ("가로50×세로129×폭25cm/870g"), "초경량(520g)"; never a fabric weight

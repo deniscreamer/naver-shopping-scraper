@@ -493,6 +493,18 @@ FAIRWARDGOLF = Delivered(
             duty_flat=Decimal("0.176"),
             decided={"coefficients": "2026-11-28 (the owner: the stand bags' rule, x1.10)",
                      "duty": "2026-11-28 flat 17.6 %, HTS 4202.92 (the stand bags', the owner's yes)"}),
+        # 2026-11-29, Golf Duffel Bags with Shoe Compartments (the owner's "Да все" to the agent's proposal: the stand
+        # bags' rule, x1.10 at every level, a flat 17.6 %, HTS 4202.92; a semi-rigid bag in a 50 x 30 x 22 cm box:
+        # W29,000 -> $229, W69,000 -> $289, W159,000 -> $409, W259,000 -> $539)
+        "50002790": CategoryPrice(
+            coefficients={5: Decimal("1.10"), 4: Decimal("1.10"), 3: Decimal("1.10"), 2: Decimal("1.10"),
+                          1: Decimal("1.10")},
+            duty_by_fibre={"wool": Decimal("0.176"), "cotton": Decimal("0.176"), "cashmere": Decimal("0.176"),
+                           "man-made": Decimal("0.176"), "other": Decimal("0.176"), "unknown": Decimal("0.176")},
+            hts="4202.92",
+            duty_flat=Decimal("0.176"),
+            decided={"coefficients": "2026-11-29 (the owner: the stand bags' rule, x1.10, 'Да все')",
+                     "duty": "2026-11-29 flat 17.6 %, HTS 4202.92 (the stand bags', the owner's 'Да все')"}),
     },
     # the leaves priced by the shop's own coefficients and duty on purpose (PRICE.md, the five club categories). The
     # owner 2026-11-28, "да делай" the preflight: a new leaf stops at job.py new / scroll without its own rule above or

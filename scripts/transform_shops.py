@@ -289,6 +289,16 @@ RULES = {
                 variant_drop=("hard_case", "club_protector", "packing_pouch", "refurbished"),
                 reviewed=True),       # the owner 2026-11-28: 28 drafts of the pilots of 5 and 30 activated after
                                       # the review; 5 held (copies, not for resale, [1+1], another maker)
+            # 2026-11-29, the owner ("Да все" to the probe's proposals): Golf Duffel Bags with Shoe Compartments
+            # (boston-shoe-compartment-bags under bags, one section, no split; the title must say a Boston / duffel
+            # word and a shoe word; wheeled bags left out). As the stand bags: paid variants sold (a colour or a size
+            # costs more), paid add-ons not (a name tag), the images read (the bag's weight and size: ONBOARDING.md
+            # E1); a wheeled bag sold as a variant of a Boston bag left out
+            "50002790": CategoryRules(
+                paid_variants=True, paid_addons=False, description_images=True, gift_axis_out=True,
+                no_choice_out=True, own_brand_wordmark=True,
+                variant_drop=("wheeled", "used"),
+                reviewed=False),      # a new category: DRAFT until the pilot's review and the owner's word
         }),
 }
 
