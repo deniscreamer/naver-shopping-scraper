@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "spec_label",
- "backed_up": "2026-11-30T05:16:05Z",
+ "backed_up": "2026-11-30T09:53:30Z",
  "entries": {
   "모델명": "Model",
   "무게": "Weight",
@@ -13,6 +13,8 @@
   "제조사": "Manufacturer",
   "종류": "Type",
   "출시": "Release Date",
-  "측정거리": "Range"
+  "출시일자": "Release Date",
+  "측정거리": "Range",
+  "품번": "Model Number"
  }
 }

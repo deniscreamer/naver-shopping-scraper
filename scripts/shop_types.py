@@ -148,7 +148,8 @@ class PreparedImageText(TypedDict, total=False):
 
 class PreparedPowerEvidence(TypedDict):
     """PreparedPower.evidence[]: where the word was read and the text around it (80 characters at most)."""
-    where: str                         # title | option | spec | notice | description_row
+    where: str                         # title | option | spec | notice | description_row; description_image,
+                                       # spec_overruled (power.image_battery, the picklist rule: 2026-11-30)
     text: str
 
 

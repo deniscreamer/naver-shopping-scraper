@@ -122,8 +122,11 @@ PROFILES: dict[str, dict[str, Any]] = {
                    "imported": True,                                               # bags): the shoe space, the size
                    "agency_origin": True},
     "rangefinder": {"categories": ("50002814",),         # golf laser rangefinders (2026-11-29): what is in the box
-                    "lists": (("included", "What's included", 6), ("highlights", "Highlights", 4)),   # (never the
+                    "lists": (("included", "What's included", 8), ("highlights", "Highlights", 4)),   # (never the
                     "agency_origin": True},                                     # battery), range, slope, the power
+    # included 8, not 6 (the pilot of 30 of 50002814, 2026-11-30: 6 of the 30 lost the whole list over the cap of 6,
+    # a box of 7-8 real items: 10860179554 "본품, 전용 파우치, 실리콘 케이스, USB-C 충전 케이블, 카라비너 고리, 렌즈
+    # 클리너, 사용 설명서"; the device comes first, so no partial list hides it; the brief leaves out the box and stickers)
     "skirt": {"categories": ("50002802",),               # women's golf skirts and culottes (2026-11-22, as the tops)
               "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),
               "no_measures": True,
@@ -227,6 +230,28 @@ _NO_COUNTRY_ROW_RE = re.compile(r"\s*기타\s*(?:국가|국)?\s*")
 _ITEM_NAME_RE = re.compile(r"(?:제품명|상품명)\s*[/:|]\s*([^/|\n]+)")
 ORIGIN_LABEL = "원산지"
 ORIGIN_WINDOW = 40
+# a made-in about a part, not the product: a bare "made in" with a component named before it on its line, or one in a
+# later cell of a table row of 3+ cells that is no origin cell (the pilot of 30 of 50002814, 2026-11-30: 8210800246
+# R2G MATE PRO, 원산지 기타국가, the OCR row "디스플레이 화면 | 2 Color OLED (Red & Green) | MADE IN JAPAN" is the
+# display's: the store said "It is made in Japan.", the maker is in Pyeongtaek, the laser report's lab in China). A
+# 제조국 label stays the product's ("소재:폴리에스터90% | 제조국:중국 | 허리단면", 4410392617), and a made-in in a row's
+# first cell stays (a club row "MADE IN JAPAN | #5 | 22°", 5182294301). On the shop's 5252 prepared products only
+# 8210800246's origin changed (Japan -> none, hedged)
+_PART_RE = re.compile(r"디스플레이|렌즈|패널|화면|센서|원단|소재|display|lens|panel", re.I)
+_ORIGIN_CELL_RE = re.compile(r"제조국|원산지|원산국|생산국|origin", re.I)
+
+
+def _about_a_part(text: str, m: re.Match[str]) -> bool:
+    """The origin word `m` of `text` is a part's: see _PART_RE."""
+    head = text[text.rfind("\n", 0, m.start()) + 1:m.start()]
+    if _ORIGIN_CELL_RE.match(m.group(0)):                              # a 제조국 / 원산지 label: the product's
+        return False
+    end = text.find("\n", m.start())
+    cells = (head + text[m.start():len(text) if end < 0 else end]).split("|")
+    at = head.count("|")
+    if len(cells) > 2 and at > 0 and not _ORIGIN_CELL_RE.search(cells[at]):
+        return True
+    return bool(_PART_RE.search(head[-ORIGIN_WINDOW:]))
 
 # a block of image text (or a line of the seller's text) that is not about the product sold
 _EXTRA_RE = re.compile(r"추가\s*구매|추가\s*주문|추가\s*선택|별도\s*구매|별도\s*선택|별도\s*판매|별매|사은품|증정|1\s*\+\s*1")
@@ -277,6 +302,8 @@ def origin(row: str | None, texts: list[str], agency: bool = False) -> tuple[str
         unsure = bool(_UNSURE_RE.search(row)) or not found["row"]         # a country this table does not know
     for text in texts:
         for m in _ORIGIN_RE.finditer(text or ""):
+            if _about_a_part(text, m):                          # a display's "MADE IN JAPAN" (8210800246)
+                continue
             window = text[m.end():m.end() + ORIGIN_WINDOW].split("\n\n")[0]
             got = _countries(window.split("(")[0]) or _countries(window)    # "중국 (일본 정식 유통제품)": China
             if got:

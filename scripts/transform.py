@@ -237,6 +237,26 @@ def _axis_misnamed(name: str, values: list[str]) -> bool:
     return any(all(rx.search(v) for v in values) for k, rx in _AXIS_VALUE_KINDS.items() if k != named[0])
 
 
+# an axis named by the product's model code (the pilot of 30 of 50002814, 2026-11-30: Dormie 11863876681's colour
+# axis is "T200", its 품번 row "T200", 모델명 "T200 거리측정기"; the store showed "T200: White / Gray"): the name says
+# nothing of the choice, so the translation names it from its values. A code equal (spacing and case aside) to the
+# 품번 / 모델명 value or to that value's first word, or a bare Latin+digits code with no Hangul the title also writes
+_MODEL_CODE_RE = re.compile(r"^(?=[^가-힣]*[A-Za-z])(?=[^가-힣]*\d)[A-Za-z0-9][A-Za-z0-9\-_.]{1,19}$")
+_MODEL_CODE_ROWS = ("품번", "모델명")
+
+
+def _model_code_axis(name: str, spec_rows: list[dict[str, Any]], title: str) -> bool:
+    if re.search(r"[가-힣]", name or "") or not (name or "").strip():
+        return False
+    flat = re.sub(r"\s+", "", name).casefold()
+    for r in spec_rows:
+        value = (r.get("value") or "").strip()
+        if r.get("label") in _MODEL_CODE_ROWS and value and flat in (re.sub(r"\s+", "", value).casefold(),
+                                                                       value.split()[0].casefold()):
+            return True
+    return bool(_MODEL_CODE_RE.match(name.strip())) and flat in re.sub(r"\s+", "", title or "").casefold()
+
+
 _GIFT_RE = re.compile(r"사은품|증정")
 # a value that only points to the description (server/naver_shopping/parsers.py _SEE_DESCRIPTION_RE, 2026-11-01)
 _POINTER_RE = re.compile(
@@ -448,6 +468,25 @@ def _unwrapped(value: str) -> str:
 def _unwrapped_all(values: list[str]) -> list[str] | None:
     """The values without brackets wrapping a whole value, when one is so and they stay different; None else."""
     out = [_unwrapped(v) for v in values]
+    return out if out != values and len(set(out)) == len(out) else None
+
+
+# Naver's price hint at the end of an option value, "(+0)", "(+5,000원)", "(-3000원)", "(+0원)" (the pilot of 30 of
+# 50002814, 2026-11-30: Dormie 11863876681 / 13030227647 "골프거리측정기 단품(+0)" went out as "Golf Rangefinder Only
+# (+0)"; the variant's own price says the difference): out of the shown value, so of the translation and its
+# dictionary key; the SKU / source_id keep the raw tuple and naver_variants.price_in_name reads the raw name
+_PRICE_HINT_RE = re.compile(r"\s*\(\s*[+\-]\s*[\d,]+\s*원?\s*\)\s*$")
+
+
+def _without_price_hint(value: str) -> str:
+    return _PRICE_HINT_RE.sub("", value or "").strip() or value
+
+
+def _without_price_hints(values: list[str]) -> list[str] | None:
+    """The values without a trailing price hint, when one carries it; a value that would then equal another keeps its
+    hint ("단품(+0)" beside "단품"), so no two variants become one. None when nothing changes."""
+    out = [_without_price_hint(v) for v in values]
+    out = [v if o != v and out.count(o) > 1 else o for v, o in zip(values, out)]
     return out if out != values and len(set(out)) == len(out) else None
 
 
@@ -1295,6 +1334,10 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         if bare:
             shown[i] = {raw: dict(zip(values[i], bare))[v] for raw, v in shown[i].items()}
             values[i] = bare
+        plain = _without_price_hints(values[i])   # "골프거리측정기 단품(+0)" -> "골프거리측정기 단품" (11863876681)
+        if plain:
+            shown[i] = {raw: dict(zip(values[i], plain))[v] for raw, v in shown[i].items()}
+            values[i] = plain
         plain = _without_item_numbers(values[i]) if _ITEM_NO_NAME_RE.search(names[i]) else None
         if plain:                                  # "Navy/싱글 「3295」" -> "Navy/싱글" (13454840028, 2026-11-27)
             shown[i] = {raw: dict(zip(values[i], plain))[v] for raw, v in shown[i].items()}
@@ -1329,8 +1372,8 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         if len(values[i]) == 1 and names[i] not in HIDDEN_ROWS:   # a one-value axis (not one left out above)
             label = _tidy(names[i])                            # "선택: 남성풀세트": the value says it all
             label = _axis_name(label)
-            facts.append({"label_ko": _fact_label(label, _unwrapped(values[i][0])),
-                          "value_ko": _unwrapped(values[i][0])})        # "(블랙)" (7868705192, 2026-11-28)
+            one = _unwrapped(_without_price_hint(values[i][0]))   # "(블랙)" (7868705192, 2026-11-28), "단품(+0)"
+            facts.append({"label_ko": _fact_label(label, one), "value_ko": one})   # (11863876681, 2026-11-30)
     today = {v.get("id"): v.get("is_today_dispatch") for v in (specs["options"] or {}).get("variants") or []}
     variants = [_variant(rules, key, product_id, r.get("raw_options") or r["options"], r["price"], r.get("id"),
                          r.get("is_available"), package.get(r.get("id")),
@@ -2910,6 +2953,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     vague = [o["name_ko"] for o in ov["options"] if _PLACEHOLDER_NAME_RE.match(o["name_ko"])
              or nouns and nouns.match(o["name_ko"])
              or _AMAZON_AXIS_RE.match(o["name_ko"]) or _axis_misnamed(o["name_ko"], o["values_ko"])
+             or _model_code_axis(o["name_ko"], specs.get("specs") or [], details["name"])   # "T200" (11863876681)
              or _COLOUR_AXIS_RE.match(o["name_ko"]) and not any(_COLOUR_WORD_RE.search(v) for v in o["values_ko"])]
     if vague:                                       # the translation names such an axis from its values
         notes.append({"code": "option_name_placeholder", "detail": ", ".join(vague)})
@@ -2991,6 +3035,19 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     # the category's power_ok sells it (power.py; the title, options, spec and notice rows, the description's rows)
     pw = power.screen(details["name"], [v for o in ov["options"] for v in o["values_ko"]], specs.get("specs") or [],
                       (details.get("notice") or {}).get("items") or [], cleaned["text"])
+    if was := power.overruled(pw):                  # Naver's picklist dry cell vs a charging row (2026-11-30, 9984706070)
+        notes.append({"code": "battery_picklist_overruled",
+                      "detail": f"{(pw or {}).get('batteries')}: spec {was} vs {(pw or {})['evidence'][0]['text']}"[:200]})
+    # a battery_required category (50002814): the description images' labelled cells when no text stated the battery
+    # (the pilot of 30, 2026-11-30: Tour V7 SHIFT 8468274357 "건전지유형: / 3볼트 리튬 건전지 (CR-2)", SL MINI
+    # 13278770181 "배터리 / 리튬 이온 USB-C 충전식배터리"); every other category never reads the images for power
+    if cat.battery_required and not (pw or {}).get("batteries") and (
+            img := power.image_battery(image_rows(images_text if current(images_text, line) else None))):
+        pw = power.with_battery(pw, img[0], img[1])
+        notes.append({"code": "battery_from_images", "detail": "; ".join(e["text"] for e in img[1])[:200]})
+        if img[2]:                                  # a dry cell and an accumulator: several models, the owner decides
+            held.append({"code": "battery_mixed", "detail": ("the images name a dry cell and an accumulator: "
+                                                             + "; ".join(e["text"] for e in img[1]))[:200]})
     why = "; ".join(f"{e['where']}: {e['text']}" for e in (pw or {}).get("evidence") or [])[:200]
     for code, what in power.holds(pw):
         if code not in cat.power_ok:

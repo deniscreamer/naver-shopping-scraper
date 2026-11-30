@@ -1,9 +1,16 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-11-30T05:16:05Z",
+ "backed_up": "2026-11-30T09:53:30Z",
  "entries": {
+  "본체 컬러": "Body Color",
   "색상": "Color",
-  "색상 선택": "Color"
+  "색상 선택": "Color",
+  "색상선택": "Color",
+  "선택 옵션": "Package",
+  "추가구성": "Add-Ons",
+  "컬러": "Color",
+  "케이스 선택": "Case",
+  "핸드폰 기종 선택": "Phone Model"
  }
 }

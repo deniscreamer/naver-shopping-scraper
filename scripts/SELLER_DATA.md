@@ -241,6 +241,14 @@ Code: `transform.options_and_variants`.
 - An Amazon axis label of one kind over values of another ("Shaft Material" over "TALL LENGTH (PLUS 1 INCH)", AGXGOLF
   13390487313, 2026-11-18): option_name_placeholder, named from its values (`transform._axis_misnamed`); look-alikes
   kept: 12079165169 ("Steel - 1 Inch Shorter"), 9703030793 ("합금(Alloy Steel)"), 13164548371 ("Hand Orientation").
+- An axis named by the product's model code ("T200" over 화이트 / 그레이, its 품번 "T200"; Dormie 11863876681, the
+  pilot of 30 of 50002814, 2026-11-30): option_name_placeholder, named from its values. The code equals the 품번 /
+  모델명 value or its first word (spacing, case aside), or is a bare Latin+digits code the title writes ("RV9",
+  13747912659) (`transform._model_code_axis`).
+- Naver's price hint at the end of an option value ("골프거리측정기 단품(+0)", "(+5,000원)", "(-3000원)"; Dormie
+  11863876681 / 13030227647, 2026-11-30: "Golf Rangefinder Only (+0)" in the store) leaves the shown value and so the
+  translation and its dictionary key; the SKU keeps the raw tuple; a value that would then equal another keeps its
+  hint (`transform._without_price_hints`).
 - A SIMPLE option of one value can be the set's only option ("드라이버+우드+하이브리드/SR", 9168175809): a fact.
 - Configurators of 128-497 combinations at one price (an XXIO 14 set: 6 x 9 x 9): offered up to the shop's cap,
   covering every pair of values first, shared over the first axis (variants_capped).

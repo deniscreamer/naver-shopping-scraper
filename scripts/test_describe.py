@@ -1150,3 +1150,50 @@ def test_a_multi_pack_says_its_pieces_per_order():
     pkt = D.packet(prepared, fx["translated"], fx["blocks"], None, "Fairward Golf")
     assert "Pieces per order: 2. The buyer receives 2 of the item in one order" in pkt["message"]
     assert pkt["parts"]["pack"].startswith("Pieces per order: 2") and "1+1" not in pkt["parts"]["pack"]
+
+
+# ---- the rangefinders' pilot of 30 (50002814), 2026-11-30 -----------------------------------------------------------
+
+def test_a_rangefinder_box_of_eight_keeps_its_list():
+    """6 of the 30 lost "What's included" over the cap of 6: 10860179554's "본품, 전용 파우치, 실리콘 케이스, USB-C TYPE
+    충전 케이블, 카라비너 고리, 렌즈 클리너, 사용 설명서", 13199738963's 8. Over the cap the list still goes whole."""
+    rf = D.PROFILES[D.profile_of("50002814")[0]]
+    pkt = {"message": "Title: Golf Rangefinder", "title": "Golf Rangefinder", "origin": None}
+    box = ["Laser rangefinder", "Carrying pouch", "Silicone case", "USB-C charging cable", "Carabiner",
+           "Lens cleaning cloth", "User manual", "Hook"]
+    done = D.settle({"intro": "Golf Rangefinder is a rangefinder.", "included": box, "highlights": []}, rf, pkt)
+    assert done["fields"]["included"] == box and not done["dropped"]
+    done = D.settle({"intro": "Golf Rangefinder is a rangefinder.", "included": box + ["Sticker"], "highlights": []},
+                    rf, pkt)
+    assert done["fields"]["included"] == [] and done["dropped"][0]["why"] == ["too many"]
+    assert dict((k, n) for k, _, n in GOLF["lists"])["included"] == 12          # the other profiles as they were
+    assert dict((k, n) for k, _, n in D.PROFILES["wedge_set"]["lists"])["included"] == 6
+
+
+def test_the_rangefinder_brief_leaves_out_the_box_tournaments_and_names_the_cell():
+    """The pilot of 30: a box and a sticker counted as items (13425239887 "제품박스 ... 스티커"); "can be turned off for
+    tournaments" from a plain "슬로프 On/Off" (11563440666, 12088749121); a CR2 product told to fit new cells of a type
+    it never named (7086020231)."""
+    brief = D.system_prompt("rangefinder")
+    assert "(박스 패키지, 제품박스) nor a sticker (스티커)" in brief and "never a promotion" in brief
+    assert "turned off for tournaments" not in brief and "(대회, 토너먼트, 시합, 경기용)" in brief
+    assert '"Takes one CR2 3V lithium battery (not included)"' in brief
+    assert D.packet_free_problems("Takes one CR2 3V lithium battery (not included)") == []
+
+
+_R2G_DISPLAY_ROW = "디스플레이 화면 | 2 Color OLED (Red & Green) | MADE IN JAPAN\n레이저레벨 | Class1, 905nm"
+
+
+def test_a_parts_made_in_is_no_origin_of_the_product():
+    """8210800246 (R2G MATE PRO): 원산지 기타국가, the OCR spec row of the display "MADE IN JAPAN"; the store said "It
+    is made in Japan."."""
+    assert D.origin("기타국가", ["R2G는 일본의 광학 기술력을 선택했습니다.", _R2G_DISPLAY_ROW]) == \
+        (None, "origin not stated (hedged)")
+    assert D.origin("중국", ["렌즈 MADE IN JAPAN"]) == ("China", None)                    # a lens's, the row stands
+    assert D.origin("기타국가", ["제품명 | MATE PRO | 원산지 : 중국"]) == ("China", None)      # an origin cell
+    assert D.origin("기타국가", ["제조국 | 중국"]) == ("China", None)
+    # a 제조국 label after a material stays the product's (4410392617, 6818506441: as before)
+    assert D.origin("중국산", ["소재:폴리에스터90%, 스판10% | 제조국:중국(판매원_마스터베어) | 허리단면"]) == ("China", None)
+    assert D.origin("중국", ["소재:폴리에스터95%, 스판5%제조국:중국"]) == ("China", None)
+    # a made-in in a row's first cell stays (a club row, 5182294301: as before)
+    assert D.origin("미국산", ['MADE IN JAPAN | #5 | 22° | 40.5" | R | C9'])[0] is None

@@ -219,6 +219,17 @@ def _spans(guard: str) -> list[tuple[str, str, str]]:
     """(topic, name, regex) in the order they are applied: specific first, the general clause after."""
     b30, b20, b15 = _body(guard, 30), _body(guard, 20), _body(guard, 15)
     return [
+        # first, before the amounts and the fast arrival are cut out of them (the pilot of 30 of 50002814, 2026-11-30:
+        # 13030260544's review 5086528813 went out asking about "the damage compensation coupon listed as a free gift",
+        # and saying it was bought yesterday and arrived this morning): a sentence naming the seller's gift with a
+        # coupon, the sales page or its worth (상당의) goes whole (a won amount alone is no cue: a set's "골프채세트만
+        # 159만원에 ... 사은품으로 주다기에" names the clubs); "bought yesterday, here this morning" with its "너무 빠른
+        # 도착에 놀랐고요"
+        ("gift", "promo_sentence", r"(?:^|(?<=\n)|(?<=[.!?]))[ \t]*(?=[^.!?\n]*(?:사은품|증정품))(?=[^.!?\n]*(?:쿠폰|판매\s*화면|"
+         r"상당의))[^.!?\n]+[.!?]*"),
+        ("shipping", "yesterday_today", r"(?:어제|그저께|그제)\s*(?:주문|구매|구입|결제)(?:했|하)[가-힣]*\s*(?:오늘|다음\s*날|담날)\s*"
+         r"(?:아침|오전|오후|저녁)?에?\s*(?:바로\s*)?(?:도착|받|왔)[가-힣]*" + END
+         + r"(?:(?:너무|정말|진짜)?\s*(?:빠른\s*(?:도착|배송)에\s*)?(?:깜짝\s*)?놀랐[가-힣]*[ \t.,!?~]*)?"),
         # shipping and delivery
         ("shipping", "order_to_receive", r"(?:\d+월\s*)?(?:\d+일날?\s*)?(?:주문|결제)(?:\s*후|\s*하고|하자마자|해서)?\s*"
          r"[^.!?\n]{0,25}?(?:수령|받기|받았|받을|도착|발송)" + b15 + END),
@@ -342,7 +353,21 @@ def _spans(guard: str) -> list[tuple[str, str, str]]:
         ("packing", "came_careful", r"(?:엄청|정말|너무)\s*꼼꼼하게\s*왔고\s*"),
         ("packing", "tied", r"(?:골프채\s*)?움직이지\s*않게\s*타이로\s*묶었어요[.!\s]*"),
         ("packing", "box_torn", r"(?:그런지\s*)?(?:무게\s*때문에\s*)?박스가[^.!?\n]{0,25}?찢어져서\s*왔지만\s*"),
-        ("gift", "freebie", r"(?:귀여운\s*)?(?:추가\s*)?(?:사은품|증정품|서비스템|서비스\s*상품)(?:도|은|을|이|으로|까지)?\s*" + b30 + END),
+        # the pilot of 30 of 50002814 (2026-11-30), gift sentences the rules missed while the product carried
+        # gift_hidden: 13636083289's review 5067894747 "게다가 서비스로 R2G 2피스 골프공(화이트, 오렌지 컬러)을 두 박스나
+        # 챙겨주시다니 정말 감동입니다" (the sentence whole; "A/S 서비스로 수리 받았어요" names no giving and stays);
+        # 11876718525's review 4775277203 "상품과 같이 받은 선물도 모두 감사합니다" ("아내한테 받은 선물이라" stays)
+        ("gift", "service_bundled", r"(?:(?<=^)|(?<=\n)|(?<=[.!?]))[ \t]*[^.!?\n]{0,20}?서비스로\s*[^.!?\n]{0,40}?(?:챙겨|넣어|보내|"
+         r"주(?:시|셨|셔|신|어|었|네|는))[가-힣]*" + _body(guard, 20) + r"(?:[.!?]+|(?=\n)|$)"),
+        ("gift", "received_thanks", r"(?:[가-힣]+(?:과|와|이랑|랑)\s*)?(?:(?:같이|함께)\s*받은\s*선물(?:들)?(?:도|은)?|받은\s*선물(?:들)?도\s*)"
+         r"\s*(?:모두|다|전부)?\s*[^.!?\n]{0,10}?(?:감사|고맙)[가-힣]*" + r"(?:" + END + r")?"),
+        # the gift's noun phrase goes with it (12088749121's review 4830070743, the same pilot: "2피스 골프공
+        # 사은품까지 너무 잘 받았습니다 기존에 사용하던거 잃어버려서" had left "2피스 골프공 기존에 ...", read as the lost
+        # thing): up to three bare words (no particle or verb ending, no product word) right before 사은품 / 증정품 +
+        # 까지 / 도 / 은 / 을
+        ("gift", "freebie", r"(?:(?:(?<![가-힣A-Za-z0-9])(?!" + guard + r")[가-힣A-Za-z0-9]+(?<![고요다서며게네음죠는은을를이가도과와데면니지만해히])[ \t]*,?[ \t]+)"
+         r"{1,3}(?=(?:사은품|증정품)(?:까지|도|은|을)))?"
+         r"(?:귀여운\s*)?(?:추가\s*)?(?:사은품|증정품|서비스템|서비스\s*상품)(?:도|은|을|이|으로|까지)?\s*" + b30 + END),
         ("gift", "given", r"(?:선물|서비스)(?:도|을|까지)\s*(?:많이|엄청|이것저것|푸짐하게|빵빵하게|잘)?\s*(?:주|챙겨)[가-힣]*" + END),
         ("platform", "review_promise", r"(?:(?:일단\s*)?(?:사용해|사용|써|쳐)\s*보고\s*)?(?:또|다시)?\s*(?:한\s*달\s*|일주일\s*)?"
          r"(?:리뷰|후기|품평)\s*(?:또|다시)?\s*(?:남길|올릴|작성할|남기|올리(?!니)|쓸|올리게)[가-힣]*"
@@ -634,18 +659,45 @@ def clean(text: str, has_photos: bool = False, category_id: str | None = None) -
 # a review line that says the batteries come in the box (the laser rangefinders' pilot of 5, 2026-11-29, 5540324002:
 # "배터리는 기본한개들어있고", "기본 건전지도있고 ... 추가 밧데리 선물"): false for a product whose batteries the
 # warehouse takes out (power.batteries_removed, the owner 2026-11-28), cut there only (transform.prepare)
-BATTERY_IN_BOX_RE = re.compile(r"(?m)^[^\n]*(?:배터리|밧데리|건전지|전지|CR\s*-?2)[^\n]*"
-                               r"(?:들어\s*있|들어\s*와|들었|기본|포함|동봉|증정|선물|주셨|챙겨|총\s*\d|있고|있어요|있습니다|딸려)"
-                               r"[^\n]*(?:\n|$)(?:[ \t]*총\s*\d[^\n]*(?:\n|$))?", re.I)   # and its "총2개 들어있습니다"
+# Sentence by sentence, and wider (the pilot of 30 of 50002814, 2026-11-30: 8702320235's review 5014548015 "기본
+# 배터리가 있어서 사은품은 서브용으로 가지고 다니면 될것같아요" went out as "It comes with a battery"; the battery word after
+# 기본 / 본체 and 있어서 / 있으니 were not read, and a whole-line cut would have taken the review's other sentences, "작동쉽고
+# 핀 찍기 쉽네요", with it). The cut runs on the cleaned text_ko; the gift cut before it leaves the battery words
+# ("기본 배터리가 있어서 다니면 될것같아요"), so the whole remnant sentence goes.
+# A bare 있고 / 있어요 / 있습니다 after -고 or 수 is no box ("배터리도 ... 여유 있게 유지되고 있습니다", 4910824791; "충전해서 쓰고
+# 있어요", 4644407856; "마칠수 있습니다", 4651900173: the same pilot's shop, cut before).
+_BATTERY_WORD = r"(?:배터리|밧데리|건전지|전지|CR\s*-?2)"
+BATTERY_IN_BOX_RE = re.compile(
+    _BATTERY_WORD + r"[^.!?\n]*(?:들어\s*있|들어\s*와|들었|기본|포함|동봉|증정|선물|주셨|챙겨|총\s*\d|(?<!고 )(?<!고)(?<!수 )(?<!수)(?:있고|있어요|있습니다)|딸려)"
+    r"|(?:기본|본체)\s*(?:으로\s*)?(?:배터리|건전지|밧데리)[가-힣]*\s*(?:있|들어|포함|장착)"
+    r"|" + _BATTERY_WORD + r"[가-힣]{0,2}\s*(?:있어서|있으니)", re.I)
+_SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
+_BATTERY_COUNT_RE = re.compile(r"^\s*총\s*\d")       # the cut sentence's "총2개 들어있습니다" goes with it
+
+
+def _cut_battery_sentences(text: str) -> str:
+    lines, dropped = [], False
+    for line in text.split("\n"):
+        kept = []
+        for sentence in _SENTENCE_SPLIT_RE.split(line):
+            if BATTERY_IN_BOX_RE.search(sentence) or (dropped and _BATTERY_COUNT_RE.match(sentence)):
+                dropped = True
+                continue
+            if sentence.strip():
+                dropped = False
+            kept.append(sentence)
+        if " ".join(kept).strip():
+            lines.append(" ".join(kept))
+    return tidy("\n".join(lines))
 
 
 def cut_battery_in_box(reviews: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """The reviews without their lines that say batteries come in the box (BATTERY_IN_BOX_RE); a review left with no
-    words and no photos goes; text_cut gains "battery_in_box"."""
+    """The reviews without their sentences that say batteries come in the box (BATTERY_IN_BOX_RE); a review left with
+    no words and no photos goes; text_cut gains "battery_in_box"."""
     out = []
     for r in reviews:
         text = r.get("text_ko") or ""
-        cut = tidy(BATTERY_IN_BOX_RE.sub("", text)) if BATTERY_IN_BOX_RE.search(text) else text
+        cut = _cut_battery_sentences(text) if BATTERY_IN_BOX_RE.search(text) else text
         if cut == text:
             out.append(r)
             continue

@@ -1,0 +1,508 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500186740:9984706070",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 3 trimmed"
+  },
+  {
+   "code": "description_images_missing",
+   "detail": "no sidecar: run description_images.py"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  },
+  {
+   "code": "battery_picklist_overruled",
+   "detail": "rechargeable: spec 배터리:AAA배터리 vs 방수가능 : IPX6 / 전원 : USB-C타입 충전 / 디스플레이 : LCD / 보증 : 2년"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/golfzonmarket/products/9984706070",
+  "channel_no": "500186740",
+  "product_id": "9984706070",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[케이스 증정] 카네 부쉬넬 A1 SLOPE 슬로프 레이저 골프 거리측정기",
+  "brand_ko": "부쉬넬",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "색상선택",
+    "value_ko": "크림에디션"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"크림에디션\"]",
+    "naver_variant_id": "55580825996",
+    "options_ko": [],
+    "price_krw": 330000,
+    "price_usd": "330.00",
+    "sku": "FW-1b3a3de9790c649a00d283a1",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 145.0,
+       "max": 145.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 145g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 9
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": [
+        "55580825996"
+       ]
+      },
+      "also": 2
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 330000,
+   "original_krw": 500000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "부쉬넬"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "부쉬넬"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "BUSHNELL A1 SLOPE_"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, 거리보정기능, LCD화면, 손떨림보정, 골프장맵저장"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "AAA배터리"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "145g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.89,
+   "count": 1761
+  },
+  "reviews": [
+   {
+    "id": "5110512851",
+    "score": 5,
+    "text_ko": "크림 에디션 색감이 은은하고 고급스러워서 필드에서 꺼낼 때 기분이 좋습니다. 케이스가 컴팩트해서 카트나 파우치에 넣어 다니기 편했고, 한 달 사용하는 동안 거리 측정도 빠르고 정확하게 잘 됐어요. 슬로프 기능 덕분에 경사가 있는 홀에서 고민이 줄었고 USB-C로 충전되는 점도 만족스럽습니다. 손에 쥐었을 때 그립감도 안정적이라 라운드 내내 불편함 없이 사용했습니다.",
+    "created_at": "2026-11-20T01:48:48Z",
+    "writer": "sady****",
+    "photos": [
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-891a88e5625e6297.webp",
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-93356f5986e889dd.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-avatar-348e8f7379c8406f.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100
+   },
+   {
+    "id": "5088355690",
+    "score": 5,
+    "text_ko": "골린이 필드에서 3번 사용했어요\n마음이 급할때는 잘 못 찍기도 했지만 차차 좋아지겠죠\n거리 정확하고 가볍고 휴대성도 좋아요\n색상도 마음에 듭니다",
+    "created_at": "2026-10-21T05:01:51Z",
+    "writer": "doks******",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-avatar-471120ecf8dafc90.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 75
+   },
+   {
+    "id": "5074774775",
+    "score": 5,
+    "text_ko": "사이즈가 작아서 정밀 좋네요.\n잘 구매했습니다.\n근데 동봉된 D형 고리가 불량이네요.\n혹시 여분이 있다면 송부 부탁드립니다.",
+    "created_at": "2026-09-30T23:04:39Z",
+    "writer": "john******",
+    "photos": [
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-8de6d28ef8be8f1a.webp",
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-ee3e2dbc6a4e1e90.webp",
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-41d507c8ebd09dd8.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-avatar-01c22ff563b3156f.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 87,
+    "text_original_ko": "사이즈가 작아서 정밀 좋네요. \n좋은 가격에 잘 구매했습니다. \n근데 동봉된 D형 고리가 불량이네요. \n혹시 여분이 있다면 송부 부탁드립니다.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4976979045",
+    "score": 5,
+    "text_ko": "사용하기 간단하고 사이즈도 작아서 휴대하기 좋네요.\n기존에 사용하던 측정기가 고장나서 간편하게 사용하기 좋은 캐논골프와 비교하던중 부쉬넬을 결정했는데 오랫동안 잘 쓸 수있으면 좋겠네요.",
+    "created_at": "2026-05-15T06:55:25Z",
+    "writer": "maru***",
+    "photos": [
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-4575245ffe415b4e.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-avatar-e944df8f900949ea.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 95
+   },
+   {
+    "id": "4973942541",
+    "score": 5,
+    "text_ko": "부쉬넬 Pro XE 사용하고 있는데 거리 측정 차이 못느끼겠고 충전 방식은 더욱 마음에 듭니다\n가벼우며 좋은 모델이네요",
+    "created_at": "2026-05-11T13:28:01Z",
+    "writer": "rada***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-avatar-ae89359580538897.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 72,
+    "text_original_ko": "부쉬넬 Pro XE 사용하고 있는데 거리 측정 차이 못느끼겠고 충전 방식은 더욱 마음에 듭니다\n가벼우며 가성비 좋은 모델이네요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4972919028",
+    "score": 5,
+    "text_ko": "부쉬넬 프로들은 다른 브랜드 사용하지 않죠\n거리측정기 = 부쉬넬\n와이프가 같은날 필드 나가기로해서\n고민하지 않고 주문해준 측정기\n이쁘고 가볍고 무엇보다 정확했다고 합니다",
+    "created_at": "2026-05-10T06:33:25Z",
+    "writer": "remi*****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-avatar-d1b0aaf6f39b4dca.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 78
+   },
+   {
+    "id": "4944546239",
+    "score": 5,
+    "text_ko": "한달 사용 후기\n한 달 정도 사용해봤는데 만족도 높은 제품이에요!\n측정 속도 빠르고 거리도 정확한 편이라 라운딩할 때 편하게 사용하고 있습니다. 슬로프 기능도 있어서 코스 공략에 도움 많이 돼요.\n크기도 작고 가벼워서 휴대하기 좋고, 버튼도 직관적이라 사용하기 쉬운 점이 좋네요. 케이스도 튼튼해서 보관하기 편합니다.\n좋은 거리측정기로 추천드립니다",
+    "created_at": "2026-04-02T09:42:48Z",
+    "writer": "ejrd***",
+    "photos": [
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-411bba32fc323f73.webp",
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-4a413a2f003f0757.webp",
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-f88aba85ef249085.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-avatar-64aa3defcb5251ac.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "📦 한달 사용 후기\n한 달 정도 사용해봤는데 만족도 높은 제품이에요!\n측정 속도 빠르고 거리도 정확한 편이라 라운딩할 때 편하게 사용하고 있습니다. 슬로프 기능도 있어서 코스 공략에 도움 많이 돼요 👍\n크기도 작고 가벼워서 휴대하기 좋고, 버튼도 직관적이라 사용하기 쉬운 점이 좋네요. 케이스도 튼튼해서 보관하기 편합니다.\n가성비 좋은 거리측정기로 추천드립니다 😊",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4893631579",
+    "score": 5,
+    "text_ko": "부쉬넬 A1 SLOPE 골프 거리측정기 사용 후기\n골프 거리측정기는 역시 부쉬넬이라는 말이 괜히 있는 게 아니네요.\nA1 SLOPE 모델은 크기부터가 부담 없고, 한 손에 딱 잡히는 컴팩트한 사이즈라 라운딩 내내 사용하기 편했습니다.\n측정 속도도 빠르고 거리 표시가 또렷해서 바로바로 확인 가능했고, 경사 보정 기능(SLOPE) 덕분에 실제 플레이에 도움이 많이 됐습니다. 핀 인식도 정확해서 스트레스 없이 사용할 수 있었어요.\n디자인도 화이트·오렌지 조합으로 깔끔하고 고급스럽고, 전용 케이스까지 튼튼해서 휴대성도 만족스럽습니다.\n초보자부터 중상급자까지 무난하게 쓰기 좋은 거리측정기라고 생각합니다.\n정확도, 속도, 휴대성까지 모두 만족스러운 제품\n거리측정기 고민 중이신 분들께 추천합니다",
+    "created_at": "2026-01-25T06:10:15Z",
+    "writer": "ejrd***",
+    "photos": [
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-411bba32fc323f73.webp",
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-f88aba85ef249085.webp",
+     "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-image-b283ea6a7f65ca07.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9984706070/fairwardgolf-review-avatar-64aa3defcb5251ac.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "부쉬넬 A1 SLOPE 골프 거리측정기 사용 후기\n골프 거리측정기는 역시 부쉬넬이라는 말이 괜히 있는 게 아니네요.\nA1 SLOPE 모델은 크기부터가 부담 없고, 한 손에 딱 잡히는 컴팩트한 사이즈라 라운딩 내내 사용하기 편했습니다.\n측정 속도도 빠르고 거리 표시가 또렷해서 바로바로 확인 가능했고, 경사 보정 기능(SLOPE) 덕분에 실제 플레이에 도움이 많이 됐습니다. 핀 인식도 정확해서 스트레스 없이 사용할 수 있었어요.\n디자인도 화이트·오렌지 조합으로 깔끔하고 고급스럽고, 전용 케이스까지 튼튼해서 휴대성도 만족스럽습니다.\n초보자부터 중상급자까지 무난하게 쓰기 좋은 거리측정기라고 생각합니다.\n👉 정확도, 속도, 휴대성까지 모두 만족스러운 제품\n거리측정기 고민 중이신 분들께 추천합니다 👍"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/9984706070/fairwardgolf-9984706070-001-a6b20ff8c0ed222b.webp",
+    "sha256": "a6b20ff8c0ed222bb0acff484ad582768aa95ba27e6544c8ab73609c2238fd4b",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "50,000원 이상 구매 시 무료",
+   "lead_time": {
+    "seller_average_days": 1.3987988,
+    "product_average_days": 0.90909094,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.1.(화)",
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://golfzonretail.speedgabia.com/shop/golfzon_top.jpg",
+   "https://golfzonretail.speedgabia.com/shop/golfzon_top2.jpg",
+   "https://golfzonretail.speedgabia.com/shop/golfzon_top3.jpg",
+   "https://golfzonretail.speedgabia.com/shop/bushnell/2024/119644_detail_02.jpg",
+   "https://golfzonretail.speedgabia.com/shop/bottom1.jpg",
+   "https://golfzonretail.speedgabia.com/shop/bottom2.jpg"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "rechargeable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "notice",
+     "text": "방수가능 : IPX6 / 전원 : USB-C타입 충전 / 디스플레이 : LCD / 보증 : 2년"
+    },
+    {
+     "where": "spec_overruled",
+     "text": "배터리:AAA배터리"
+    },
+    {
+     "where": "title",
+     "text": "A1 SLOPE 슬로프 레이저 골프 거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:0fc65f9878f6ce30",
+   "kind": "title",
+   "ko": "[케이스 증정] 카네 부쉬넬 A1 SLOPE 슬로프 레이저 골프 거리측정기"
+  },
+  {
+   "id": "brand:071b1397140454f7",
+   "kind": "brand",
+   "ko": "부쉬넬"
+  },
+  {
+   "id": "fact_label:2ec5b1b70a53b848",
+   "kind": "fact_label",
+   "ko": "색상선택"
+  },
+  {
+   "id": "fact_value:6d412a49dbd8c651",
+   "kind": "fact_value",
+   "ko": "크림에디션"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:071b1397140454f7",
+   "kind": "spec_value",
+   "ko": "부쉬넬"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:e6e63f5888c76f02",
+   "kind": "spec_value",
+   "ko": "BUSHNELL A1 SLOPE_"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:3fa775fcc362e894",
+   "kind": "spec_value",
+   "ko": "비거리측정, 거리보정기능, LCD화면, 손떨림보정, 골프장맵저장"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:0f96620eadcc27e1",
+   "kind": "spec_value",
+   "ko": "AAA배터리"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:570eaa00fd591947",
+   "kind": "spec_value",
+   "ko": "145g"
+  },
+  {
+   "id": "review:f2a88f3af355da99",
+   "kind": "review",
+   "ko": "크림 에디션 색감이 은은하고 고급스러워서 필드에서 꺼낼 때 기분이 좋습니다. 케이스가 컴팩트해서 카트나 파우치에 넣어 다니기 편했고, 한 달 사용하는 동안 거리 측정도 빠르고 정확하게 잘 됐어요. 슬로프 기능 덕분에 경사가 있는 홀에서 고민이 줄었고 USB-C로 충전되는 점도 만족스럽습니다. 손에 쥐었을 때 그립감도 안정적이라 라운드 내내 불편함 없이 사용했습니다."
+  },
+  {
+   "id": "review:edc26fea25ba3642",
+   "kind": "review",
+   "ko": "골린이 필드에서 3번 사용했어요\n마음이 급할때는 잘 못 찍기도 했지만 차차 좋아지겠죠\n거리 정확하고 가볍고 휴대성도 좋아요\n색상도 마음에 듭니다"
+  },
+  {
+   "id": "review:dbbb529eade47468",
+   "kind": "review",
+   "ko": "사이즈가 작아서 정밀 좋네요.\n잘 구매했습니다.\n근데 동봉된 D형 고리가 불량이네요.\n혹시 여분이 있다면 송부 부탁드립니다."
+  },
+  {
+   "id": "review:9e9e7b869f87085a",
+   "kind": "review",
+   "ko": "사용하기 간단하고 사이즈도 작아서 휴대하기 좋네요.\n기존에 사용하던 측정기가 고장나서 간편하게 사용하기 좋은 캐논골프와 비교하던중 부쉬넬을 결정했는데 오랫동안 잘 쓸 수있으면 좋겠네요."
+  },
+  {
+   "id": "review:be8ece8ada2f0d6d",
+   "kind": "review",
+   "ko": "부쉬넬 Pro XE 사용하고 있는데 거리 측정 차이 못느끼겠고 충전 방식은 더욱 마음에 듭니다\n가벼우며 좋은 모델이네요"
+  },
+  {
+   "id": "review:8d1dbb8709d9cc93",
+   "kind": "review",
+   "ko": "부쉬넬 프로들은 다른 브랜드 사용하지 않죠\n거리측정기 = 부쉬넬\n와이프가 같은날 필드 나가기로해서\n고민하지 않고 주문해준 측정기\n이쁘고 가볍고 무엇보다 정확했다고 합니다"
+  },
+  {
+   "id": "review:0bc46c1e37fb7e40",
+   "kind": "review",
+   "ko": "한달 사용 후기\n한 달 정도 사용해봤는데 만족도 높은 제품이에요!\n측정 속도 빠르고 거리도 정확한 편이라 라운딩할 때 편하게 사용하고 있습니다. 슬로프 기능도 있어서 코스 공략에 도움 많이 돼요.\n크기도 작고 가벼워서 휴대하기 좋고, 버튼도 직관적이라 사용하기 쉬운 점이 좋네요. 케이스도 튼튼해서 보관하기 편합니다.\n좋은 거리측정기로 추천드립니다"
+  },
+  {
+   "id": "review:038106fdde29cc9b",
+   "kind": "review",
+   "ko": "부쉬넬 A1 SLOPE 골프 거리측정기 사용 후기\n골프 거리측정기는 역시 부쉬넬이라는 말이 괜히 있는 게 아니네요.\nA1 SLOPE 모델은 크기부터가 부담 없고, 한 손에 딱 잡히는 컴팩트한 사이즈라 라운딩 내내 사용하기 편했습니다.\n측정 속도도 빠르고 거리 표시가 또렷해서 바로바로 확인 가능했고, 경사 보정 기능(SLOPE) 덕분에 실제 플레이에 도움이 많이 됐습니다. 핀 인식도 정확해서 스트레스 없이 사용할 수 있었어요.\n디자인도 화이트·오렌지 조합으로 깔끔하고 고급스럽고, 전용 케이스까지 튼튼해서 휴대성도 만족스럽습니다.\n초보자부터 중상급자까지 무난하게 쓰기 좋은 거리측정기라고 생각합니다.\n정확도, 속도, 휴대성까지 모두 만족스러운 제품\n거리측정기 고민 중이신 분들께 추천합니다"
+  }
+ ]
+}

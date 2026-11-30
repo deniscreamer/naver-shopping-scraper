@@ -1,0 +1,517 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500186740:13199738963",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 4 trimmed"
+  },
+  {
+   "code": "description_images_missing",
+   "detail": "no sidecar: run description_images.py"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  },
+  {
+   "code": "battery_picklist_overruled",
+   "detail": "rechargeable: spec 배터리:AAA배터리 vs , 거리보정기능, 졸트(진동)기능, USB충전식, 레이저사용, 측정단위변환기능(m/yb)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/golfzonmarket/products/13199738963",
+  "channel_no": "500186740",
+  "product_id": "13199738963",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[포토리뷰 포인트 지급] 오파 AOFAR GX6 레이저 골프 거리측정기",
+  "brand_ko": "오파",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "",
+    "value_ko": "GX6 레이저 거리측정기"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"GX6 레이저 거리측정기\"]",
+    "naver_variant_id": "60613340804",
+    "options_ko": [],
+    "price_krw": 79000,
+    "price_usd": "79.00",
+    "sku": "FW-6c5a06c294c94609c46070a9",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 166.0,
+       "max": 166.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 166g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 9
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": [
+        "60613340804"
+       ]
+      },
+      "also": 0
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 79000,
+   "original_krw": 199000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "AOFAR"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "오파"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "AOFAR"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, 거리보정기능, 졸트(진동)기능, USB충전식, 레이저사용, 측정단위변환기능(m/yb)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "AAA배터리"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "166g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.76,
+   "count": 184
+  },
+  "reviews": [
+   {
+    "id": "4960125328",
+    "score": 5,
+    "text_ko": "거리 측정이 빠르고 화면이 선명해서 초보자도 사용하기 쉽습니다. 슬로프 기능도 정확해 클럽 선택에 도움이 많이 됩니다. 성능이 매우 좋습니다.",
+    "created_at": "2026-04-22T15:15:14Z",
+    "writer": "twor*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-122855ba97f20ecc.webp",
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-a474c0379b479de4.webp",
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-548186815f22e746.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-avatar-5956aef7c5ef7ebf.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 89,
+    "text_original_ko": "거리 측정이 빠르고 화면이 선명해서 초보자도 사용하기 쉽습니다. 슬로프 기능도 정확해 클럽 선택에 도움이 많이 됩니다. 가격 대비 성능이 매우 좋습니다.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "5113771972",
+    "score": 5,
+    "text_ko": "처음부터 충전이 되어 와서 바로 쓸수 있어서 좋았고 오래간다고 하네요.\n거리측정기 하나를 같이 써오다 남편 사준건데\n일단 크기는 그전거보다 좀 커요. 그래도 성인 남자 바지주머니에 들어가고 겉이 실리콘 재질처럼 미끄럽지 않네요. 크기나 두께가 조금만 작아도 좋겠어요. 크기비교되시라고 종이컵 사진 올립니다.\n이 측정기의 장점은 단순하게 명확히 잘 측정되는점, 6배율 아니고 7배율이라네요. 슬로프 표시가 위,아래 다른모양으로 시각화 하기에 좋은점, 자성이 강해 자석패치를 따로 구매하여 쓴다면 쉽게 떨어뜨리지 않을것 같다는 점, 금속가전인 오븐에 부착사진 참조\n그리고 골프존마켓 판매정품인데 좋은 인게 가장 좋습니다.",
+    "created_at": "2026-11-24T14:02:07Z",
+    "writer": "psn1***",
+    "photos": [
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-23c6bf7fc2611f6a.webp",
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-6be60e16f085107a.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "처음부터 충전이 되어 와서 바로 쓸수 있어서 좋았고 오래간다고 하네요~\n거리측정기 하나를 같이 써오다 남편 사준건데,\n일단 크기는 그전거보다 좀 커요. 그래도 성인 남자 바지주머니에 들어가고 겉이 실리콘 재질처럼 미끄럽지 않네요~ 크기나 두께가 조금만 작아도 좋겠어요. 크기비교되시라고 종이컵 사진 올립니다.\n\n이 측정기의 장점은 단순하게 명확히 잘 측정되는점, 6배율 아니고 7배율이라네요. 슬로프 표시가 위,아래 다른모양으로 시각화 하기에 좋은점, 자성이 강해 자석패치를 따로 구매하여 쓴다면 쉽게 떨어뜨리지 않을것 같다는 점, 금속가전인 오븐에 부착사진 참조,\n그리고 골프존마켓 판매정품인데 가성비 좋은 착한 가격인게 가장 좋습니다.~",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "5088392033",
+    "score": 5,
+    "text_ko": "거리 측정기 처음 사용해 보는데 설명서 없이 바로 사용해 봤는데 잘 찍히고 순식간에 찍히고 화면 선명하고 좋네요. 전봇대 찍어봤는데 생각보다 흔들림이 심하지 않아서 바로 찍히네요. 거리 정확도는 사용해봐야 알겠지만 일단 만족합니다. 슬로프 모드로 찍을때 슬로프 각도가 잠깐 떳다 사라지는데 그거 안 사라지고 같이 보였으면 어떨까 하는 아쉬움도 있지만 뭐 괜찮습니다. 그립감도 좋고 옆면에 자력이 짱짱해서 냉장고에 붙여봤는데 잘 안 떨어집니다. 단 휴대용 케이스는 아직 좀 뻑뻑한 감이 있어서 라운드 중에 쉽게 꺼내고 넣을 수 있을지 잘 모르겠습니다.",
+    "created_at": "2026-10-21T05:50:47Z",
+    "writer": "ksch******",
+    "photos": [
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-171baedda0cd8eaf.webp",
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-faa2975c1e02bfd4.webp",
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-ff311ea80f85ab33.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100
+   },
+   {
+    "id": "5076998544",
+    "score": 5,
+    "text_ko": "적당한 케이스 따로 구매해서 쓰는데 크기가 크지도 작지도 않아 잘 고 있습니다. 핀 주위부터 누른채로 쓱 긁으면 자동으로 핀시킹되서 좋아요. 보정거리 분 아니라 각도도 같이 띄워져서 롱숏마다 감안해서 치니 정확한 내클럽 선택에 도움됩니다.",
+    "created_at": "2026-10-04T04:23:28Z",
+    "writer": "song****",
+    "photos": [
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-6f0c054da537020b.webp",
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-5e67b4968fa55308.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 99
+   },
+   {
+    "id": "5064442480",
+    "score": 4,
+    "text_ko": "작동 빠르고 촛점도 잘 맞아요.\n손떨림보정이 안되는게 아쉽지만 잘 잡고 쓰면되니까 이정도면 근데 필드에서 허리에 차고 있다가 주머니에서 꺼낼때 진짜 잘 안 빠져서 애먹었어요. 이부분은 좀 개선되면 좋을듯요.",
+    "created_at": "2026-09-14T07:07:36Z",
+    "writer": "blue********",
+    "photos": [
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-28af91042ba50e46.webp",
+     "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-image-3e97079cbb81cfb3.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 96,
+    "text_original_ko": "작동 빠르고 촛점도 잘 맞아요.\n손떨림보정이 안되는게 아쉽지만 잘 잡고 쓰면되니까 이정도면 가성비 정말 좋아요.\n근데 필드에서 허리에 차고 있다가 주머니에서 꺼낼때 진짜 잘 안 빠져서 애먹었어요. 이부분은 좀 개선되면 좋을듯요.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "5050916563",
+    "score": 5,
+    "text_ko": "졸트기능이 있어 거리측정시 편했습니다 가볍고 작아 손에 딱 잡히구요 케이스는 조금 더 편한 걸로 바꾸니까 빼넣기가 편해졌어요",
+    "created_at": "2026-08-26T04:24:19Z",
+    "writer": "to****",
+    "photos": [],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 73
+   },
+   {
+    "id": "5028946105",
+    "score": 5,
+    "text_ko": "생각보다 작고 이쁘네요 측정시 뚜렷하게 보이는것도 마음에 듭니다 무엇보다 저렴한 가격이 거리측정기 필요하신분께 추천합니다",
+    "created_at": "2026-07-25T05:06:04Z",
+    "writer": "to****",
+    "photos": [],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 73
+   },
+   {
+    "id": "4996887367",
+    "score": 5,
+    "text_ko": "AOFAR GX-6 거리측정기 사용 후기\n화이트·블루 조합이라 디자인이 깔끔하고, 전용 파우치가 같이 있어서 보관이나 휴대가 편합니다. 크기도 부담스럽지 않아 라운딩 때 가방에 넣고 다니기 좋고, 파우치에 카라비너가 있어 골프백에 걸어두기도 좋습니다. 버튼과 그립감도 무난해서 처음 사용하는 사람도 어렵지 않게 쓸 수 있을 것 같습니다. 좋은 거리측정기를 찾는 분들에게 괜찮은 제품이네요.",
+    "created_at": "2026-06-12T03:30:48Z",
+    "writer": "chlt****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13199738963/fairwardgolf-review-avatar-1cab1f0a6682b8de.webp",
+    "tier": "text",
+    "likes": 2,
+    "text_grade": "full",
+    "text_quality": 85,
+    "text_original_ko": "AOFAR GX-6 거리측정기 사용 후기\n\n화이트·블루 조합이라 디자인이 깔끔하고, 전용 파우치가 같이 있어서 보관이나 휴대가 편합니다. 크기도 부담스럽지 않아 라운딩 때 가방에 넣고 다니기 좋고, 파우치에 카라비너가 있어 골프백에 걸어두기도 좋습니다. 버튼과 그립감도 무난해서 처음 사용하는 사람도 어렵지 않게 쓸 수 있을 것 같습니다. 가성비 좋은 거리측정기를 찾는 분들에게 괜찮은 제품이네요.",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13199738963/fairwardgolf-13199738963-001-f63fa22170868937.webp",
+    "sha256": "f63fa22170868937328cd40ff9a35c1e55f33eed290cb315edc77346e43201f2",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13199738963/fairwardgolf-13199738963-002-ce0a63d183e45d55.webp",
+    "sha256": "ce0a63d183e45d55456ed123bcb1c7e8ddee1bf545ecd25bcb155aa4ee723660",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 3000,
+   "policy_text": "50,000원 이상 구매 시 무료 / 제주 추가 3,000원, 제주 외 도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 1.3987988,
+    "product_average_days": 1.75,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://golfzonretail.speedgabia.com/shop/golfzon_top.jpg",
+   "https://golfzonretail.speedgabia.com/shop/golfzon_top2.jpg",
+   "https://shop-phinf.pstatic.net/20260714_250/1783997647010Ltsmv_PNG/ChatGPT_Image_2026%EB%85%84_7%EC%9B%94_14%EC%9D%BC_%EC%98%A4%EC%A0%84_11_53_42.png?type=w848",
+   "https://golfzonretail.speedgabia.com/shop/golfzon_top3.jpg",
+   "https://golfzon.speedgabia.com/shop/etc/aofar/122376_detail_01.jpg",
+   "https://golfzon.speedgabia.com/shop/etc/aofar/122376_detail_02.jpg",
+   "https://golfzon.speedgabia.com/shop/etc/aofar/122376_detail_03.jpg",
+   "https://golfzon.speedgabia.com/shop/etc/aofar/122376_detail_04.jpg",
+   "https://golfzonretail.speedgabia.com/shop/bottom1.jpg",
+   "https://golfzonretail.speedgabia.com/shop/bottom2.jpg"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "rechargeable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": ", 거리보정기능, 졸트(진동)기능, USB충전식, 레이저사용, 측정단위변환기능(m/yb)"
+    },
+    {
+     "where": "spec_overruled",
+     "text": "배터리:AAA배터리"
+    },
+    {
+     "where": "title",
+     "text": "오파 AOFAR GX6 레이저 골프 거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:412f65da67703ca6",
+   "kind": "title",
+   "ko": "[포토리뷰 포인트 지급] 오파 AOFAR GX6 레이저 골프 거리측정기"
+  },
+  {
+   "id": "brand:d854c51a673f564a",
+   "kind": "brand",
+   "ko": "오파"
+  },
+  {
+   "id": "fact_value:2f2f997a2985d047",
+   "kind": "fact_value",
+   "ko": "GX6 레이저 거리측정기"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:e523822ca1cb0ab4",
+   "kind": "spec_value",
+   "ko": "AOFAR"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:d854c51a673f564a",
+   "kind": "spec_value",
+   "ko": "오파"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:783115709575e69c",
+   "kind": "spec_value",
+   "ko": "비거리측정, 거리보정기능, 졸트(진동)기능, USB충전식, 레이저사용, 측정단위변환기능(m/yb)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:0f96620eadcc27e1",
+   "kind": "spec_value",
+   "ko": "AAA배터리"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:4783306f691135c3",
+   "kind": "spec_value",
+   "ko": "166g"
+  },
+  {
+   "id": "review:b4e981ab9ace441a",
+   "kind": "review",
+   "ko": "거리 측정이 빠르고 화면이 선명해서 초보자도 사용하기 쉽습니다. 슬로프 기능도 정확해 클럽 선택에 도움이 많이 됩니다. 성능이 매우 좋습니다."
+  },
+  {
+   "id": "review:24b06a40fa931d89",
+   "kind": "review",
+   "ko": "처음부터 충전이 되어 와서 바로 쓸수 있어서 좋았고 오래간다고 하네요.\n거리측정기 하나를 같이 써오다 남편 사준건데\n일단 크기는 그전거보다 좀 커요. 그래도 성인 남자 바지주머니에 들어가고 겉이 실리콘 재질처럼 미끄럽지 않네요. 크기나 두께가 조금만 작아도 좋겠어요. 크기비교되시라고 종이컵 사진 올립니다.\n이 측정기의 장점은 단순하게 명확히 잘 측정되는점, 6배율 아니고 7배율이라네요. 슬로프 표시가 위,아래 다른모양으로 시각화 하기에 좋은점, 자성이 강해 자석패치를 따로 구매하여 쓴다면 쉽게 떨어뜨리지 않을것 같다는 점, 금속가전인 오븐에 부착사진 참조\n그리고 골프존마켓 판매정품인데 좋은 인게 가장 좋습니다."
+  },
+  {
+   "id": "review:a56a02ca47f766d0",
+   "kind": "review",
+   "ko": "거리 측정기 처음 사용해 보는데 설명서 없이 바로 사용해 봤는데 잘 찍히고 순식간에 찍히고 화면 선명하고 좋네요. 전봇대 찍어봤는데 생각보다 흔들림이 심하지 않아서 바로 찍히네요. 거리 정확도는 사용해봐야 알겠지만 일단 만족합니다. 슬로프 모드로 찍을때 슬로프 각도가 잠깐 떳다 사라지는데 그거 안 사라지고 같이 보였으면 어떨까 하는 아쉬움도 있지만 뭐 괜찮습니다. 그립감도 좋고 옆면에 자력이 짱짱해서 냉장고에 붙여봤는데 잘 안 떨어집니다. 단 휴대용 케이스는 아직 좀 뻑뻑한 감이 있어서 라운드 중에 쉽게 꺼내고 넣을 수 있을지 잘 모르겠습니다."
+  },
+  {
+   "id": "review:a5614f7cdf72b710",
+   "kind": "review",
+   "ko": "적당한 케이스 따로 구매해서 쓰는데 크기가 크지도 작지도 않아 잘 고 있습니다. 핀 주위부터 누른채로 쓱 긁으면 자동으로 핀시킹되서 좋아요. 보정거리 분 아니라 각도도 같이 띄워져서 롱숏마다 감안해서 치니 정확한 내클럽 선택에 도움됩니다."
+  },
+  {
+   "id": "review:14435c2576daf5ea",
+   "kind": "review",
+   "ko": "작동 빠르고 촛점도 잘 맞아요.\n손떨림보정이 안되는게 아쉽지만 잘 잡고 쓰면되니까 이정도면 근데 필드에서 허리에 차고 있다가 주머니에서 꺼낼때 진짜 잘 안 빠져서 애먹었어요. 이부분은 좀 개선되면 좋을듯요."
+  },
+  {
+   "id": "review:f860373235944394",
+   "kind": "review",
+   "ko": "졸트기능이 있어 거리측정시 편했습니다 가볍고 작아 손에 딱 잡히구요 케이스는 조금 더 편한 걸로 바꾸니까 빼넣기가 편해졌어요"
+  },
+  {
+   "id": "review:4da3c9193bed8ab8",
+   "kind": "review",
+   "ko": "생각보다 작고 이쁘네요 측정시 뚜렷하게 보이는것도 마음에 듭니다 무엇보다 저렴한 가격이 거리측정기 필요하신분께 추천합니다"
+  },
+  {
+   "id": "review:a1b54b3f5fcb796d",
+   "kind": "review",
+   "ko": "AOFAR GX-6 거리측정기 사용 후기\n화이트·블루 조합이라 디자인이 깔끔하고, 전용 파우치가 같이 있어서 보관이나 휴대가 편합니다. 크기도 부담스럽지 않아 라운딩 때 가방에 넣고 다니기 좋고, 파우치에 카라비너가 있어 골프백에 걸어두기도 좋습니다. 버튼과 그립감도 무난해서 처음 사용하는 사람도 어렵지 않게 쓸 수 있을 것 같습니다. 좋은 거리측정기를 찾는 분들에게 괜찮은 제품이네요."
+  }
+ ]
+}

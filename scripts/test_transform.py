@@ -1853,3 +1853,82 @@ def test_a_rangefinder_whose_battery_no_text_states_is_held():
     both = lambda l: (laser(l), _spec("배터리", "CR배터리")(l))
     p = prep("12945108653", both, rules=rules)
     assert p["status"] == "ready" and p["product"]["power"]["batteries"] == "removable"
+
+
+def test_the_images_battery_cell_is_read_only_in_a_battery_required_category():
+    """Bushnell Tour V7 SHIFT 8468274357 (the pilot of 30 of 50002814, 2026-11-30): no row states the battery, the
+    images' box list "CR2 배터리 1개" and spec table do; read there for battery_required only, never elsewhere."""
+    line = copy.deepcopy(lines()["12945108653"])
+    _named(line, "부쉬넬 투어 V7 시프트 레이저 골프 거리측정기")
+    side = sidecar([["CR2 배터리 1개"], ["너비: / 1.6*/4.06cm / 건전지유형: / 3볼트 리튬 건전지 (CR-2)"]], "12945108653")
+    required = dataclasses.replace(RULES, categories={k: dataclasses.replace(v, battery_required=True, power_ok=(
+        "laser_device",)) for k, v in RULES.categories.items()})
+    p = prepare(copy.deepcopy(line), required, "r", 1, side)
+    assert p["status"] == "ready" and p["product"]["power"]["batteries"] == "removable"
+    assert {"where": "description_image", "text": "CR2 배터리 1개"} in p["product"]["power"]["evidence"]
+    codes = [n["code"] for n in p["notes"]]
+    assert "battery_from_images" in codes and "batteries_removed" in codes
+    other = dataclasses.replace(required, categories={k: dataclasses.replace(v, battery_required=False)
+                                                      for k, v in required.categories.items()})
+    p = prepare(copy.deepcopy(line), other, "r", 1, side)
+    assert "batteries" not in p["product"]["power"] and "battery_from_images" not in [n["code"] for n in p["notes"]]
+
+
+def test_a_picklist_dry_cell_overruled_is_a_note_and_no_battery_note():
+    """AOFAR GX6 13199738963 (2026-11-30): 배터리 "AAA배터리" vs 부가기능 "USB충전식": rechargeable, said in a note."""
+    p = prep("12945108653", lambda l: (_spec("부가기능", "졸트(진동)기능, USB충전식, 레이저사용")(l),
+                                       _spec("배터리", "AAA배터리")(l)))
+    assert p["product"]["power"]["batteries"] == "rechargeable"
+    codes = [n["code"] for n in p["notes"]]
+    assert "battery_picklist_overruled" in codes and "batteries_removed" not in codes
+
+
+def _dormie(groups, rows, title="도미 (Dormie) 골프거리측정기, 미니골프거리측정기, T200 삼각측정, 졸트"):
+    """12945108653's line as Dormie T200 11863876681 (50002814, the pilot of 30, 2026-11-30): its 모델명 / 품번 rows,
+    its option groups `groups` and variant rows `rows` [(options, extra_price)]."""
+    def change(line):
+        line["specs"]["category"] = {"id": "50002814", "name": "거리측정기", "path": [], "path_ids": []}
+        line["details"]["name"] = title
+        line["specs"]["specs"] = [r for r in line["specs"]["specs"] if r["label"] not in ("모델명", "품번")] + [
+            {"label": "모델명", "value": "T200 거리측정기"}, {"label": "품번", "value": "T200"}]
+        line["specs"]["options"]["option_groups"] = [{"id": str(k), "name": n, "type": "COMBINATION"}
+                                                     for k, n in enumerate(groups)]
+        base = line["specs"]["options"]["variants"][0]
+        line["specs"]["options"]["variants"] = [{**base, "id": f"v{k}", "name": " / ".join(o), "options": list(o),
+                                                 "extra_price": x} for k, (o, x) in enumerate(rows)]
+        line["details"].pop("option_groups", None)
+        line["details"].pop("variants", None)
+    return prep("12945108653", change)
+
+
+_DORMIE_ROWS = [(["화이트", "골프거리측정기 단품(+0)"], 0), (["화이트", "고급 쇼핑백+리본"], 1000),
+                (["그레이", "골프거리측정기 단품(+0)"], 0), (["그레이", "고급 쇼핑백+리본"], 1000)]
+
+
+def test_a_price_hint_leaves_the_option_value():
+    """Dormie 11863876681 / 13030227647: "골프거리측정기 단품(+0)" went out as "Golf Rangefinder Only (+0)"."""
+    p = _dormie(["T200", "선택 옵션"], _DORMIE_ROWS)
+    assert p["product"]["options"][1]["values_ko"] == ["골프거리측정기 단품", "고급 쇼핑백+리본"]
+    assert p["product"]["variants"][0]["options_ko"] == ["화이트", "골프거리측정기 단품"]
+    assert p["product"]["variants"][0]["source_id"] == 'observed:["화이트","골프거리측정기 단품(+0)"]'   # the raw
+    assert transform._without_price_hints(["화이트 (+5,000원)", "블랙(-3000원)", "레드(+0원)"]) == ["화이트", "블랙", "레드"]
+    assert transform._without_price_hints(["단품(+0)", "단품"]) is None                 # two would be one: kept
+    assert transform._without_price_hints(["단품(+0)", "단품(+5,000원)", "세트(+0)"]) == ["단품(+0)", "단품(+5,000원)",
+                                                                                    "세트"]
+    assert transform._without_price_hints(["(+0)", "세트"]) is None                     # nothing left: kept
+    assert transform._without_price_hints(["9도(SR)", "10.5도(S)"]) is None             # no price hint
+    p = _dormie(["선택 옵션"], [(["골프거리측정기 단품(+0)"], 0)])                       # one value: a fact
+    assert [f["value_ko"] for f in p["product"]["facts"]] == ["골프거리측정기 단품"]
+
+
+def test_an_axis_named_by_the_model_code_is_a_placeholder():
+    """Dormie 11863876681: the colour axis named "T200" (its 품번) showed "T200: White / Gray" in the store."""
+    p = _dormie(["T200", "선택 옵션"], _DORMIE_ROWS)
+    assert {"code": "option_name_placeholder", "detail": "T200"} in p["notes"]
+    rows = [{"label": "모델명", "value": "T200 거리측정기"}, {"label": "품번", "value": "T200"}]
+    assert transform._model_code_axis("t 200", rows, "")                                # spacing and case aside
+    assert transform._model_code_axis("RV9", [{"label": "모델명", "value": "RV9_FULL"}],
+                                      "미즈노 RV9 11개 풀세트 남성용 2025년 스틸 병행")       # in the title (13747912659)
+    assert not transform._model_code_axis("컬러", rows, "T200")                          # a Hangul name
+    assert not transform._model_code_axis("SIZE", rows, "SIZE T200")                    # no digit
+    assert not transform._model_code_axis("X200", rows, "도미 T200")                     # another code

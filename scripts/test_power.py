@@ -246,3 +246,81 @@ def test_navers_laser_attribute_values_are_a_laser():
     for spec in ({"label": "종류", "value": "레이저형"}, {"label": "부가기능", "value": "충전식, 레이저사용, 졸트(진동)기능"}):
         assert _screen("버디버디 TB-01", specs=(spec,))["laser"] is True
     assert _screen("골프 퍼터", specs=({"label": "가공", "value": "레이저 사용 각인"},)) is None
+
+
+# ---- Naver's picklist dry cell against a charging row (the pilot of 30 of 50002814, 2026-11-30) ----
+
+A1_NOTICE = {"label": "상품별 세부사양", "value": "확대 : 6배율 / 측정 범위 : 최대 5~1,300야드(+- 1yd) / 방수가능 : IPX6 / "
+                                            "전원 : USB-C타입 충전 / 디스플레이 : LCD / 보증 : 2년"}
+GX6_FEATURES = {"label": "부가기능", "value": "비거리측정, 거리보정기능, 졸트(진동)기능, USB충전식, 레이저사용, 측정단위변환기능(m/yb)"}
+AAA_PICKLIST = {"label": "배터리", "value": "AAA배터리"}
+
+
+def test_a_picklist_aaa_loses_to_the_notices_usb_c_charging():
+    # Bushnell A1 Slope 9984706070: "배터리:AAA배터리" was removable and the store body said "Batteries not included";
+    # its notice says "전원 : USB-C타입 충전", the images "Rechargable Internal Battery"
+    got = _screen("[케이스 증정] 카네 부쉬넬 A1 SLOPE 슬로프 레이저 골프 거리측정기", specs=(AAA_PICKLIST,), notice=(A1_NOTICE,))
+    assert got is not None and got["batteries"] == "rechargeable" and power.battery_ships(got)
+    assert got["evidence"][0]["where"] == "notice" and "USB-C타입 충전" in got["evidence"][0]["text"]
+    assert {"where": "spec_overruled", "text": "배터리:AAA배터리"} in got["evidence"]
+    assert power.overruled(got) == "배터리:AAA배터리"
+
+
+def test_a_picklist_aaa_loses_to_navers_usb_charging_feature():
+    # AOFAR GX6 13199738963: "배터리:AAA배터리" beside 부가기능 "USB충전식" (650 mAh, Type-C in the images)
+    got = _screen("[포토리뷰 포인트 지급] 오파 AOFAR GX6 레이저 골프 거리측정기", specs=(GX6_FEATURES, AAA_PICKLIST))
+    assert got is not None and got["batteries"] == "rechargeable" and not power.batteries_removed(got)
+    assert power.overruled(got) == "배터리:AAA배터리"
+
+
+def test_a_dry_cell_named_outside_the_picklist_still_comes_out():
+    # both ship, the dry cells come out (the module's rule): a dry cell in the title, an option, another row
+    assert _screen("거리측정기 AAA 건전지 2개 포함", specs=(GX6_FEATURES, AAA_PICKLIST))["batteries"] == "removable"
+    assert _screen("거리측정기", options=("CR2 배터리 1개",), specs=(GX6_FEATURES, AAA_PICKLIST))["batteries"] == "removable"
+    assert _screen("거리측정기", specs=(GX6_FEATURES, AAA_PICKLIST),
+                   description="전원 | AAA 건전지 2개")["batteries"] == "removable"
+    alone = _screen("거리측정기", specs=(AAA_PICKLIST,))                 # no charging row: the picklist stands
+    assert alone["batteries"] == "removable" and power.overruled(alone) is None
+
+
+# ---- the description images' labelled cells (a battery_required category's fallback, 2026-11-30) ----
+
+@pytest.mark.parametrize("rows, batteries, text", [
+    # Bushnell Tour V7 SHIFT 8468274357: the box list and the spec table
+    ([["CR2 배터리 1개"]], "removable", "CR2 배터리 1개"),
+    ([["너비: / 1.6*/4.06cm / 건전지유형: / 3볼트 리튬 건전지 (CR-2)"]], "removable", "3볼트 리튬 건전지 (CR-2)"),
+    # Voice Caddie SL MINI 13278770181
+    ([["구성 / 본품, 전용 파우치, 충전 케이블, 클리너, 사용설명서", "배터리 / 리튬 이온 USB-C 충전식배터리"]], "rechargeable",
+     "리튬 이온 USB-C 충전식배터리"),
+    # Bushnell A1 Slope 9984706070: the label 건전지유형 is no dry cell, only its value counts
+    ([["건전지유형 / Rechargable Internal Battery"]], "rechargeable", "Rechargable Internal Battery"),
+])
+def test_the_images_labelled_battery_cell(rows, batteries, text):
+    got = power.image_battery(rows)
+    assert got == (batteries, [{"where": "description_image", "text": text}], False)
+
+
+@pytest.mark.parametrize("rows", [
+    [["배터리 하나로"]],                                     # MyCaddie 5959799571's prose
+    [["거리측정기 포켓 / 배터리 수납"]],                      # a bag's pocket
+    [["전원 버튼을 길게 눌러 스캔 모드 진입합니다."]],          # the power button
+    [["배터리 교체는 이제 그만.가장 편리한C타입 충전"]],         # AOFAR GX6 13199738963's prose
+])
+def test_the_images_prose_states_no_battery(rows):
+    assert power.image_battery(rows) is None
+
+
+def test_the_images_of_several_models_name_a_dry_cell_and_an_accumulator():
+    # MyCaddie 5959799571 sells MS2 (CR2) beside MG2 mini plus / MS3 (Li-ion): removable and mixed
+    got = power.image_battery([["전원 / 3.7V / 700mAH / Li-ion Battery"], ["배터리 / CR23V 건전지"],
+                               ["배터리 / 리튬폴리머 / 정격 전압 / DC5V"]])
+    assert got == ("removable", [{"where": "description_image", "text": "CR23V 건전지"},
+                                 {"where": "description_image", "text": "리튬폴리머"}], True)
+
+
+def test_with_battery_keeps_the_rest_of_the_answer():
+    laser = _screen("디 SL MINI 오토핀 레이저 골프거리측정기")
+    got = power.with_battery(laser, "rechargeable", [{"where": "description_image", "text": "리튬 이온 USB-C 충전식배터리"}])
+    assert got["laser"] is True and got["batteries"] == "rechargeable"
+    assert got["evidence"][-1] == {"where": "description_image", "text": "리튬 이온 USB-C 충전식배터리"}
+    assert "batteries" not in laser                                  # not changed in place

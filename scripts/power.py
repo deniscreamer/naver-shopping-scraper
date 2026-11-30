@@ -16,7 +16,9 @@ A product that has both a dry cell and an accumulator is `removable` (the dry ce
 Where a word counts (measured on fairwardgolf's 5,064 products, 2026-11-28): the title, the option values, the spec
 rows, the notice rows (strong), and the description's "label | value" rows whose label is about power (weak). Prose
 and the images' OCR never count: there a rangefinder is a pocket ("거리측정기 포켓", PING 100475938:4808380519), a
-laser is the club's welding ("레이저 용접", 101435422:12769666975) and 충전 is a jacket's fill (충전재).
+laser is the club's welding ("레이저 용접", 101435422:12769666975) and 충전 is a jacket's fill (충전재). One
+exception (2026-11-30): a battery_required category whose texts state no battery reads the images' labelled cells
+(image_battery, called by transform.prepare). Naver's battery picklist value loses to a charging row (screen).
 
     screen(title, option_values, spec_rows, notice_rows, description) -> {
         "batteries": "removable" | "built_in" | "rechargeable", "laser": True, "radio": True,
@@ -68,6 +70,25 @@ _CELL_RE = re.compile(r"배터리|밧데리|리튬\s*(?:이온|폴리머)|충전
 # the same in a description row, whose label already speaks of power: the row must name the cell
 _CELL_ROW_RE = re.compile(r"lithium|li-?ion|\d\s*mAh|batter(?:y|ies)\s*(?:type|powered)|배터리\s*(?:용량|타입|종류)"
                           r"|리튬|충전식", re.I)
+# Naver's own battery attribute (the spec row "배터리", a picklist value the seller picks): its dry cell is wrong when
+# another spec or notice row of the product states charging or a built-in battery (the pilot of 30 of 50002814,
+# 2026-11-30: Bushnell A1 Slope 9984706070 "배터리:AAA배터리" vs the notice "전원 : USB-C타입 충전", AOFAR GX6
+# 13199738963 "배터리:AAA배터리" vs 부가기능 "USB충전식"; both built in, 650 mAh / Rechargable Internal Battery)
+PICKLIST_LABELS = frozenset({"배터리"})
+# a charging statement strong enough to overrule that picklist value (never a bare 배터리, never 충전재)
+_CHARGING_RE = re.compile(r"충전\s*식|(?:USB|타입|type)[-\s]*(?-i:C)?\s*(?:타입|type)?\s*충전|rechargea?ble"
+                          r"|\d\s*mAh|리튬\s*(?:이온|폴리머)|li-?ion|lithium[- ]ion", re.I)
+# the description images' OCR, a battery_required category's fallback (the pilot of 30 of 50002814, 2026-11-30:
+# Bushnell Tour V7 SHIFT 8468274357 "건전지유형: / 3볼트 리튬 건전지 (CR-2)", "CR2 배터리 1개"; Voice Caddie SL MINI
+# 13278770181 "배터리 / 리튬 이온 USB-C 충전식배터리"): only a labelled cell's value counts, never the label (건전지유형
+# + "Rechargable Internal Battery" is no dry cell, 9984706070) and never the prose (배터리 교체, 거리측정기 포켓)
+_OCR_CELL_SPLIT_RE = re.compile(r"\s+[/|]\s+|\s*\|\s*")
+_OCR_LABEL_RE = re.compile(r"^(?:배터리(?:\s*(?:유형|타입|종류|사양|방식))?|건전지\s*(?:유형|타입|종류|사양)?"
+                           r"|사용\s*전원|전원(?:\s*방식)?|충전\s*방식)\s*(?::\s*(?P<value>\S.*)|:?)$")
+_OCR_BOX_LINE_RE = re.compile(r"^\s*[-•·*]?\s*(?:(?-i:CR)-?\d{1,4}A?|(?-i:AAA?|LR\d{2}))\s*(?:배터리|건전지|전지)"
+                              r"\s*\d+\s*(?:개|ea|pcs)", re.I)
+_OCR_CELL_NAME_RE = re.compile(r"(?<![A-Za-z0-9])(?:(?-i:CR)-?\d{1,4}A?|(?-i:AAA?|LR\d{2}))(?![A-Za-z0-9])")
+_OCR_ACCUMULATOR_RE = re.compile(_CELL_ROW_RE.pattern + r"|rechargea?ble|internal\s+batter|충전|\d\s*mAh", re.I)
 # a case or a pocket for a rangefinder is no rangefinder (PING bags, "거리측정기 포켓", 2026-11-28); a feature word
 # between them is skipped, and alone it is the device's ("거리측정기 마그네틱", "자석 부착형", "클립형", "케이스 포함":
 # the review of 2026-11-28)
@@ -187,6 +208,69 @@ def _first(rx: "re.Pattern[str]", texts: list[tuple[str, str]]) -> PreparedPower
     return None
 
 
+def _picklist_overruled(every: list[tuple[str, str]]) -> tuple[str, PreparedPowerEvidence] | None:
+    """(built_in | rechargeable, the row's evidence) when the only dry cell is Naver's battery attribute value (spec
+    "배터리:AAA배터리") and another spec or notice row states a built-in battery or charging; None otherwise (a dry
+    cell named in the title, an option, another row or a description row keeps "removable": both ship, the dry cells
+    come out)."""
+    def picklist(where: str, text: str) -> bool:
+        return where == "spec" and text.split(":", 1)[0].strip() in PICKLIST_LABELS
+    rest = [(w, t) for w, t in every if not picklist(w, t)]
+    if _first(_REMOVABLE_RE, rest):
+        return None
+    rows = [(w, t) for w, t in rest if w in ("spec", "notice")]
+    if hit := _first(_BUILT_IN_RE, rows):
+        return "built_in", hit
+    if hit := _first(_CHARGING_RE, rows):
+        return "rechargeable", hit
+    return None
+
+
+def overruled(power: Mapping[str, Any] | None) -> str | None:
+    """The picklist dry cell screen() overruled (its evidence text), None when none was."""
+    return next((e["text"] for e in (power or {}).get("evidence") or [] if e.get("where") == "spec_overruled"), None)
+
+
+def image_battery(ocr_rows: Iterable[Iterable[str]]) -> tuple[str, list[PreparedPowerEvidence], bool] | None:
+    """The battery the description images' labelled cells state (the OCR fallback of a battery_required category,
+    transform.prepare): (removable | built_in | rechargeable, evidence where="description_image", mixed) or None. A
+    row splits into cells on " / ", " | "; a label cell (배터리, 배터리 유형, 건전지유형, 사용 전원, 전원, 충전 방식)
+    makes the next cell its value ("건전지유형: 3볼트 ..." in one cell too), and a box-list line "CR2 배터리 1개" is a
+    value. The regexes read the values only. mixed: the values name a dry cell and an accumulator (several models in
+    one listing, 5959799571): removable, as screen() reads both."""
+    values: list[str] = []
+    for row in (r for rows in ocr_rows for r in rows):
+        cells = [c.strip() for c in _OCR_CELL_SPLIT_RE.split(str(row)) if c.strip()]
+        for i, cell in enumerate(cells):
+            if _OCR_BOX_LINE_RE.match(cell):
+                values.append(cell)
+            elif m := _OCR_LABEL_RE.match(cell):
+                if m.group("value"):
+                    values.append(m.group("value").strip())
+                elif i + 1 < len(cells) and not _OCR_LABEL_RE.match(cells[i + 1]):
+                    values.append(cells[i + 1])
+    found: dict[str, PreparedPowerEvidence] = {}
+    for v in values:                               # each value its first kind ("3볼트 리튬 건전지": a dry cell)
+        for value, rx in (("removable", _REMOVABLE_RE), ("removable", _OCR_CELL_NAME_RE), ("built_in", _BUILT_IN_RE),
+                          ("rechargeable", _OCR_ACCUMULATOR_RE)):
+            if m := rx.search(v):
+                found.setdefault(value, {"where": "description_image", "text": _snippet(v, m)})
+                break
+    if not found:
+        return None
+    value = next(v for v in ("removable", "built_in", "rechargeable") if v in found)
+    return value, list(found.values()), "removable" in found and len(found) > 1
+
+
+def with_battery(power: PreparedPower | None, batteries: str,
+                 evidence: list[PreparedPowerEvidence]) -> PreparedPower:
+    """The answer with a battery found elsewhere (image_battery) and its evidence after the rest."""
+    out: PreparedPower = {**(power or {})}
+    out["batteries"] = batteries
+    out["evidence"] = [*(out.get("evidence") or []), *evidence]
+    return out
+
+
 def screen(title: str | None, option_values: Iterable[str], spec_rows: Iterable[Mapping[str, Any]],
            notice_rows: Iterable[Mapping[str, Any]], description: str | None) -> PreparedPower | None:
     """The product's power answer (the module docstring), None when no text says anything of power. `spec_rows` and
@@ -208,6 +292,9 @@ def screen(title: str | None, option_values: Iterable[str], spec_rows: Iterable[
             out["batteries"] = value
             evidence.append(hit)
             break
+    if out.get("batteries") == "removable" and (overruled := _picklist_overruled(every)):
+        out["batteries"], hit = overruled          # PICKLIST_LABELS: Naver's dry cell against a charging row
+        evidence = [hit, {"where": "spec_overruled", "text": evidence[0]["text"]}]
     if hit := _first(_LASER_RE, every):
         out["laser"] = True
         evidence.append(hit)

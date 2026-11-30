@@ -288,3 +288,64 @@ def test_a_review_saying_the_batteries_come_in_the_box_loses_those_lines():
     assert [g["id"] for g in got] == ["1", "2"]
     assert got[0]["text_ko"] == "디자인도 맘에 들고 그립감도 좋아요\n훌륭한 제품입니다." and got[0]["text_cut"] == ["battery_in_box"]
     assert got[1]["text_ko"] == "배터리 오래가요. 측정 빨라요"
+
+
+RANGEFINDERS = "50002814"
+
+
+def test_the_battery_in_box_cut_takes_the_sentence_not_the_line():
+    # the pilot of 30 of 50002814 (2026-11-30, 8702320235's review 5014548015): 기본 before the battery word and 있어서
+    # after it; the gift cut had left "기본 배터리가 있어서 다니면 될것같아요" -> "It comes with a battery"
+    from review_clean import cut_battery_in_box
+    original = ("거리측정기 처음인데 작동쉽고 핀 찍기 쉽네요. 기본 배터리가 있어서 사은품은 서브용으로 가지고 다니면 될것같아요. "
+                "박스는 조금 찢어져있지만 만족합니다")
+    v = R.clean(original, True, RANGEFINDERS)
+    assert v.text == "거리측정기 처음인데 작동쉽고 핀 찍기 쉽네요. 기본 배터리가 있어서 다니면 될것같아요. 박스는 조금 찢어져있지만 만족합니다"
+    got = cut_battery_in_box([{"id": "5014548015", "text_ko": v.text, "text_original_ko": original, "text_cut": v.cut},
+                              {"id": "2", "text_ko": "배터리가 있으니 바로 쓸 수 있어요. 측정 빨라요"}])
+    assert got[0]["text_ko"] == "거리측정기 처음인데 작동쉽고 핀 찍기 쉽네요. 박스는 조금 찢어져있지만 만족합니다"
+    assert got[0]["text_cut"] == ["gift", "battery_in_box"] and got[0]["text_original_ko"] == original
+    assert got[1]["text_ko"] == "측정 빨라요"
+    # a battery that lasts, charges or shows its level is the product (the same shop, cut whole lines before)
+    for text in ("무게 부담도 거의 없고, 배터리도 한 달 사용 기준으로 여유 있게 유지되고 있습니다.",       # 4910824791
+                 "배터리는 금방 닳아서 나인돌고 바로 충전해서 쓰고 있어요",                              # 4644407856
+                 "전반 끝나고 5분 정도 충전하면 맘편히 라운딩을 마칠수 있습니다. 배터리용량은 16홀쯤 부터 불안",  # 4651900173
+                 "배터리 잔량 표시가 있어서 좋아요", "배터리 완충 돼있어서 바로 사용가능했는데 18홀 돌아도 3칸 그대로네요."):
+        assert cut_battery_in_box([{"text_ko": text}]) == [{"text_ko": text}], text
+
+
+def test_gift_sentences_the_rangefinders_pilot_of_30_found():
+    # 13636083289's review 5067894747: the bonus balls, the sentence whole
+    text = ("아직 필드에서 직접 사용해보기 전이지만 기대가 되네요. \n게다가 서비스로 R2G 2피스 골프공(화이트, 오렌지 컬러)을 두 박스나 "
+            "챙겨주시다니 정말 감동입니다. \n예쁘게 잘 쓰겠습니다!")
+    v = R.clean(text, False, RANGEFINDERS)
+    assert "서비스" not in v.text and "골프공" not in v.text and "gift" in v.cut
+    assert v.text.startswith("아직 필드에서 직접 사용해보기 전이지만 기대가 되네요.")
+    # a repair under the after-sales service is no gift
+    assert "gift" not in R.clean("서비스로 수리 받았어요. 측정 정확해요", False, RANGEFINDERS).cut
+    # 11876718525's review 4775277203: thanks for the gifts that came with it
+    v = R.clean("측정 빠르고 좋아요. 상품과 같이 받은 선물도 모두 감사합니다", False, RANGEFINDERS)
+    assert v.text == "측정 빠르고 좋아요." and v.cut == ["gift"]
+    assert R.clean("아내한테 받은 선물이라 더 좋아요", False, RANGEFINDERS).text == "아내한테 받은 선물이라 더 좋아요"
+    # 12088749121's review 4830070743: the gift's noun phrase goes with it (it had read as the thing the buyer lost)
+    v = R.clean("빠른 배송 착한 가격 2피스 골프공 사은품까지 너무 잘 받았습니다 기존에 사용하던거 잃어버려서 란딩 가기전에 급하게 "
+                "구매했는데 최곱니다", False, RANGEFINDERS)
+    assert v.text == "기존에 사용하던거 잃어버려서 란딩 가기전에 급하게 구매했는데 최곱니다"
+    # a product word before the gift stays, and so does an opinion
+    assert R.clean("측정 정확하고 좋아요 골프공 사은품도 감사해요", False, RANGEFINDERS).text == "측정 정확하고 좋아요"
+
+
+def test_a_review_asking_about_the_sellers_promotion_and_next_day_delivery():
+    # 13030260544's review 5086528813 (the same pilot): bought yesterday, here this morning; the gift's worth and the
+    # damage coupon on the sales page, as questions; the product sentences stay
+    text = ("어제 구매했는데 오늘 아침에 도착했어요. 너무 빠른 도착에 놀랐고요. 어그리고 너무 작은 사이즈에 너무나도 어 너무나도 "
+            "감격했어요. 조금 아쉽다면 어 제품에 고리가 있다면 좋을 것 같아요.\n궁금한 건 52000원 상당의 사은품이라 했는데 그게 뭔지  "
+            "알 수가 없어요. 판매 화면상의 52000원 사은품에 3만원 파손 시 보상 쿠폰 이렇게 되어 있는데 그렇다면 22000원은 어떻게 되는 "
+            "건지 이해가 안되요.")
+    v = R.clean(text, False, RANGEFINDERS)
+    assert v.text == ("어그리고 너무 작은 사이즈에 너무나도 어 너무나도 감격했어요. 조금 아쉽다면 어 제품에 고리가 있다면 좋을 것 "
+                      "같아요.")
+    assert v.cut == ["gift", "shipping"]
+    # a won amount beside a gift is no promotion question by itself (a golf set's review in the corpus names the clubs)
+    assert "골프채세트" in R.clean("골프채세트만 159만원에 파는것 살까 하다가 사은품으로 주다기에 샀는데 구성이 좀 그렇네요",
+                                    False, GOLF).text

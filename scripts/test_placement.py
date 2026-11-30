@@ -113,6 +113,7 @@ EXPECTED = {
     "6478853378": ("boston-shoe-compartment-bags",), "6575572420": ("boston-shoe-compartment-bags",),
     # Laser Rangefinders (50002814, 2026-11-29): a CR2 laser taken out (Twohim TB-01), a built-in battery (R2G)
     "5015011468": ("laser-rangefinders",), "9834121913": ("laser-rangefinders",),
+    "9984706070": ("laser-rangefinders",), "13199738963": ("laser-rangefinders",),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
 BAGS = {"lightweight-stand-bags", "travel-covers", "boston-shoe-compartment-bags"}   # the first bag fixture (6502624011,

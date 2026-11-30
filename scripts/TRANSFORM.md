@@ -82,7 +82,8 @@ writes `status: held`, no codes of its own), not placed, not published. Where to
 | `made_to_order` | transform | every category (the owner 2026-11-28): engraving or printing to order in the title or in every variant, a word of personalisation needed (이름 / 성함 / 문구 / 네임 / 사진 각인 or 새김, 원하는 / 주문 / 개인 / 커스텀 / 맞춤 각인, 이니셜 각인 / 새김 / 입력 / 자수, 각인 서비스 / 가능 / 추가 / 문의 / 있음 / O / (+N원), 사진 인쇄, 레이저 마킹: `transform._MADE_TO_ORDER_RE`; a value read with its option's name, "각인": "추가"); a bare 이니셜 / 각인 / 새김 is a stock letter or logo ("이니셜 A", "로고 각인"), and the no-engraving values are plain (무각인 / 미각인, 각인(없음), 각인 선택 안함, 각인 필요없음 / 불필요, 각인 X, 각인없이: `transform._NO_ENGRAVING_RE`, review 2026-11-28); an engraved variant beside plain ones is left out instead (note `made_to_order_left_out`), also when the title offers it ("각인가능"); never the bare 커스텀 / 주문제작 / 커스텀오더 (a club built to order: PING Prodi G 11235349742, Zestaim 11325739744), a 자수 / 레터링 design, or the text fields (a free name sticker: `personalization`) | nothing: the shop sells no personalised goods |
 | `laser_device` | transform | every category (2026-11-28, `power.py`): a laser device, FDA (레이저 거리측정기 / 포인터 / 레벨 / 모듈 / 등급, 거리측정기, class 2 laser, laser rangefinder); never a bare 레이저 (welding 12769666975, PGM's bag 6502624011), a case or pocket for a rangefinder (거리측정기 포켓 / 파우치 / 케이스, a feature word between them skipped: 마그네틱 케이스, 정품 케이스), a gift in its own bracket or clause (사은품 rows, "거리측정기(추첨)": 13472156356, "+ 거리측정기 증정"); a feature word alone is the device's (거리측정기 마그네틱 / 자석 부착형 / 클립형 / 케이스 포함), a promo word of the device's own title too ("... 거리측정기 사은품증정", "... 정품 이벤트") | nothing; a rangefinder category: `power_ok` on the owner's word |
 | `radio_device` | transform | every category (2026-11-28, `power.py`): a radio device, FCC (블루투스, Bluetooth, 와이파이, Wi-Fi, 2.4GHz, 전파인증, KC radio numbers R-R- / R-C- / MSIP- / KCC-, 무선 이어폰 / 스피커 / 충전 / 리모컨 / 마이크 / 연결) | nothing; such a category: `power_ok` on the owner's word |
-| `battery_unknown` | transform | a category of `CategoryRules.battery_required` (the laser rangefinders 50002814, 2026-11-29): no strong text (title, options, spec and notice rows, the description's power rows) states the battery, so neither the warehouse (a CR2 out, with the note) nor the description can be told | the agent reads the images (OCR "전원 / 3V CR2리튬전지", "내장 배터리 / USB C") and gives the battery: a spec row in `specs_by_owner.json` on the owner's word, or a rule |
+| `battery_unknown` | transform | a category of `CategoryRules.battery_required` (the laser rangefinders 50002814, 2026-11-29): no strong text (title, options, spec and notice rows, the description's power rows) states the battery, and since 2026-11-30 no labelled cell of the description images' OCR either ("Power" below: `power.image_battery`), so neither the warehouse (a CR2 out, with the note) nor the description can be told | the agent reads the images' prose and gives the battery: a rule, or the owner's word (`specs_by_owner.json` only replaces an existing row, never adds one) |
+| `battery_mixed` | transform | a `CategoryRules.battery_required` category (2026-11-30): no strong text states the battery and the images' labelled cells name a dry cell and an accumulator (several models in one listing: MyCaddie 5959799571's "배터리 / CR23V 건전지" and "배터리 / 리튬폴리머"); `batteries` is `removable` | the owner decides: leave out the dry-cell models' variants (`variants_by_owner.json`), or sell with the note |
 | `mains_220v` | transform | every category (2026-11-28, `power.py`): 220 V stated (AC 220V, 220V 전용, 정격전압 220V, 220볼트) and no 100-240 V / 110 V / 프리볼트 / USB / 5 V anywhere; a plug or cord word alone (콘센트, 전원 코드 / 케이블) never holds (the review of 2026-11-28: "USB 전원 케이블 (5V)", a net's "전원 코드 정리 밴드") | nothing: a US buyer has 110 V |
 | `battery_only` | transform | every category (2026-11-28, `power.py`): the product is the battery itself, its title ends with the battery's noun, then only a cell size, capacity, count, pack or colour (건전지 4개, 건전지 AA 20개, 에너자이저 건전지 8개입, AAA 건전지 1+1, 보조배터리 10000mAh 2개입, 보조배터리 5000mAh 화이트, 전용 배터리 CR2, 배터리 팩); not a feature before it (내장 / 충전식 / 포함 / 대용량 배터리) nor another item joined before it ("발열조끼 + 보조배터리 세트": sold, the battery taken out) | nothing: taken out, nothing is left to sell |
 | `agency_no_brand` | transform (run-level, `run_transform.py`) | a purchase agency's import (note `purchase_agency`) with no brand after the brand fallback (`brand_source: none`) where the category's `agency_needs_brand` is on; off in fairwardgolf since 2026-11-15 | the owner's brand in `<shop>/brand_by_owner.json` (skill `fix-a-product`), then `run_transform.py` |
@@ -285,16 +286,17 @@ published, SKUs and prices equal on 201 of 201 variants):
 - **Rows that are not versions**: a row asking for a delivery message (배송메세지) is dropped, and so is a row or an
   add-on choice that only asks the buyer to contact the seller (문의, 연락주세요, 톡톡 with no club, shaft or count:
   2026-11-15); a phone number or a "(문의...)" note leaves an option name, and a seller's note leaves the values
-  when they stay different ("L/세금미포함", "A(주문전문의)", "(오늘출발)" -> "L", "A"); a one-value axis named like a
-  hidden row (상품번호) is not a fact.
+  when they stay different ("L/세금미포함", "A(주문전문의)", "(오늘출발)" -> "L", "A"), and so does Naver's trailing
+  price hint ("골프거리측정기 단품(+0)", "(+5,000원)" -> "골프거리측정기 단품"; Dormie 11863876681, 2026-11-30; a value
+  that would equal another keeps it); a one-value axis named like a hidden row (상품번호) is not a fact.
 - **Delivery**: `delivery` from the page (fee as charged, scope international / domestic, customs, lead time);
   notes `shipping_paid` and `overseas_shipping`. In a shop with the price rule the base fee of a PAID or
   UNIT_QUANTITY_PAID listing goes into the purchase; any other fee type counts as free (see PRICE.md, The price). An
   `extra_fee_text` that is only the return fee the notice states ("18000" = 반품비용 편도 18000원) is dropped;
   another bare number ("7000" beside a 4,000 area fee) is kept.
 - **Notes for later stages**: `option_name_placeholder` (an axis named 선택 / 선택2 / 옵션 / "옵션+..." (a fact with such a
-  label gets an empty label), or an Amazon label of another kind than its values: name it from its values in
-  translation), `paid_addons_left_out` (how many paid add-ons were not offered), `title_names_one_variant` (a
+  label gets an empty label), an Amazon label of another kind than its values, or the product's model code ("T200",
+  its 품번; Dormie 11863876681, 2026-11-30): name it from its values in translation), `paid_addons_left_out` (how many paid add-ons were not offered), `title_names_one_variant` (a
   word of one option value is in the title, "12종", while others are sold too: the translation keeps the title to
   what every variant is; words that together point at part of the values count, "12종" with 12종 / 9종 x 스틸 /
   카본, "10.5R"; 여성 / 남성 do not when the title names both),
@@ -620,7 +622,8 @@ product in `prepare()`:
 - **Where a word counts**: the title, the option values kept, the spec rows (not Naver's 사은품 / 이벤트 rows: a set's
   gift rangefinder, 젝시오14 13472156356) and the notice rows (strong); the description's "label | value" or "label :
   value" rows whose label is about power (배터리…, 건전지, 전원…, 사용 전원, 충전 방식, 정격 전압, Power Source,
-  Battery…, Voltage). Never the description's prose nor the images' OCR: there a rangefinder is a pocket ("거리측정기
+  Battery…, Voltage). Never the description's prose nor the images' OCR (one exception: a `battery_required`
+  category's battery, below): there a rangefinder is a pocket ("거리측정기
   포켓", PING 4808380519, 8865393860; "거리측정기, 핸드폰 ... 다 넣", 9169546352), a laser is the club's welding.
   A word inside a gift's own bracket or clause does not count ("[거리측정기 증정]", "거리측정기(추첨)", "(사은품:
   블루투스 스피커)", a clause after "+" naming 증정 / 사은품 / 추첨 / 경품 / 이벤트 / free gift); a promo word of the
@@ -637,11 +640,36 @@ product in `prepare()`:
   배터리, 배터리 내장, 충전식 내장, 배터리 분리 불가, built-in battery, non-removable, also split across a row's label
   and value: {배터리: 내장형}, "Battery \| Built-in"), else `rechargeable` (a bare 배터리 / battery, 리튬 이온, 충전식,
   USB 충전, mAh, Lithium-ion, 교체형 / 분리형 배터리, 18650: the pump 13548176584, "Battery Type | Lithium-ion").
+- **Naver's picklist dry cell overruled** (the pilot of 30 of 50002814, 2026-11-30: Bushnell A1 Slope 9984706070
+  "배터리:AAA배터리" vs the notice "전원 : USB-C타입 충전"; AOFAR GX6 13199738963 "배터리:AAA배터리" vs 부가기능
+  "USB충전식"; both built in, published with a false battery note): when the only dry cell is the value of Naver's
+  battery attribute (spec label in `power.PICKLIST_LABELS`: 배터리) and another spec or notice row states a built-in
+  battery (`built_in`) or charging (충전식, USB / C타입 충전, rechargeable, mAh, 리튬 이온 / 폴리머, Li-ion:
+  `rechargeable`), that row wins; the evidence keeps both (the picklist row as `where: spec_overruled`) and the note
+  `battery_picklist_overruled` ("rechargeable: spec 배터리:AAA배터리 vs <the row>") names the conflict. A dry cell
+  named anywhere else (title, option, another row, a description row) keeps `removable`: both ship, the cells come out.
+- **The images' battery cell, `battery_required` only** (the pilot of 30 of 50002814, 2026-11-30: Tour V7 SHIFT
+  8468274357 and SL MINI 13278770181 held `battery_unknown`, their battery stated only in the images): when
+  `power.screen` found no battery, `power.image_battery` reads the description images' OCR (the current sidecar's
+  rows, `description_images.image_rows`, as the package fields do). Only labelled cells count: a row splits into
+  cells on " / " or "|"; a label cell (배터리, 배터리 유형 / 타입 / 종류 / 사양 / 방식, 건전지 유형, 사용 전원, 전원,
+  전원 방식, 충전 방식; "건전지유형: <value>" in one cell too) makes the next cell its value, and a box-list line
+  "CR2 배터리 1개" is a value. The removable / built-in / accumulator rules run on the values only, never the label
+  (건전지유형 + "Rechargable Internal Battery" is `rechargeable`), so prose (배터리 교체, 배터리 하나로, 거리측정기
+  포켓 / 배터리 수납) never counts. The evidence is `where: description_image`, the note `battery_from_images` (the
+  values read). Values naming a dry cell and an accumulator (MyCaddie 5959799571's images: "배터리 / CR23V 건전지"
+  and "배터리 / 리튬폴리머", several models in one listing) give `removable` and the hold `battery_mixed`. Every other
+  category never reads the images for power. Measured 2026-11-30 on the 39 rangefinders with a sidecar: the two held
+  products read right (CR2 removable, Li-ion rechargeable); where a strong text also states the battery the images
+  agree, except 9984706070 (fixed by the picklist rule) and 5959799571 (title 충전식, the images CR2 and Li-ion: the
+  fallback does not run, it stays `rechargeable`; the owner decides it). On the shop's 5,064: these 4 products change.
 - **Removable**: sold; note `batteries_removed` ("<batteries> (<evidence>)"); the payload appends
   `shopify_payload.BATTERY_NOTE` to the description and writes `fairwardgolf.power` for the warehouse
   ([PUBLISH.md](PUBLISH.md)); describe.py's hint says never to call them included ([DESCRIBE.md](DESCRIBE.md)). A review line saying the batteries
   come in the box is cut (`review_clean.cut_battery_in_box`, text_cut `battery_in_box`; "배터리는 기본한개들어있고",
-  5540324002, the rangefinders' pilot of 5, 2026-11-29).
+  5540324002, the rangefinders' pilot of 5, 2026-11-29); the sentence only, not its line, and "기본 / 본체 배터리 ...
+  있", "배터리가 있어서 / 있으니" too ("기본 배터리가 있어서 ...", 8702320235, the pilot of 30, 2026-11-30; "쓰고 있어요",
+  "마칠수 있습니다" stay).
 - **Built-in or rechargeable**: sold, no note; `fairwardgolf.power` tells the warehouse the parcel carries lithium
   inside a device (FedEx); describe may say the battery is included (`power.battery_ships`).
 - **Held**: `laser_device`, `radio_device`, `mains_220v`, `battery_only` (Held codes), each sold

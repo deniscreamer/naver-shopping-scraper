@@ -1436,3 +1436,41 @@ def test_a_multi_packs_title_states_the_count(tmp_path):
     assert T.verify([junior], json.dumps({"items": [{"id": "j", "en": "Junior Golf Clubs Ages 9-12 Iron Putter Driver "
                                                                       "2-Pack"}]}))[1] == []    # 1+1's digits free
     assert T.pack_word({"count": 2, "from": "title 2켤레"}) == "2 Pairs"
+
+
+@pytest.mark.parametrize("ko, gift, en", [
+    # 11342547681 stayed untranslated: "numbers changed: missing 12" over the answer that obeyed the brief
+    ("(도착보장)[25년신상]보이스캐디 EL2 초미니 레이저 거리측정기+파우치+볼빅골프공 12구", "볼빅골프공 12구",
+     "Voice Caddie EL2 Mini Laser Rangefinder"),
+    # 12088749121 went out "... Black with 12 3-Piece Golf Balls SF": the spaced "+" and the seller's code SF go too
+    ("브이씨 보이스캐디 SL mini 골프거리측정기 블랙 2026년형+ 전용파우치 +3피스 12구골프공 SF", "3피스 12구골프공 SF",
+     "Voice Caddie SL mini Golf Rangefinder"),
+    # 13278770181 (held battery_unknown) would fail on 1, 3 and VIK3
+    ("보이스캐디 SL MINI 오토핀 레이저 골프거리측정기 (전용 파우치 포함)+볼빅 VIK3 골프공 1더즌", "볼빅 VIK3 골프공 1더즌",
+     "Voice Caddie SL MINI Auto Pin Laser Golf Rangefinder"),
+])
+def test_a_rangefinders_gift_after_plus_leaves_the_title(ko, gift, en):
+    """The pilot of 30 of 50002814 (2026-11-30): the brief leaves a gift after "+" out of the title; the gift goes
+    whole from the number and code checks (title_gift), the device and its pouch stay checked."""
+    item = {"id": "t", "kind": "title", "source": sanitize("title", ko, TENANT, "50002814")}
+    T.title_year(item)
+    T.title_gift(item, "50002814")
+    assert gift in item["drop"] and f"{gift} is a free gift beside the device" in item["context"]
+    assert T.verify([item], json.dumps({"items": [{"id": "t", "en": en}]}))[1] == []
+    lost = T.verify([item], json.dumps({"items": [{"id": "t", "en": "Voice Caddie Golf Rangefinder"}]}))[1]
+    assert lost and "codes lost" in " ".join(lost[0]["problems"])           # the model code still must survive
+
+
+def test_a_gift_only_in_the_rangefinders_and_never_a_pack_or_the_device():
+    plus = {"id": "c", "kind": "title", "source": "보이스캐디 레이저핏2 골프거리측정기 + 컬러키트"}    # 12895318812
+    T.title_gift(plus, "50002814")
+    assert plus["drop"] == ["컬러키트"]
+    device = {"id": "d", "kind": "title", "source": "부쉬넬 A1 거리측정기+골프공 3구+레이저 거리측정기 케이스"}
+    T.title_gift(device, "50002814")
+    assert device["drop"] == ["골프공 3구"]                     # a segment with a device word stays checked
+    pack = {"id": "p", "kind": "title", "source": "볼빅 골프공 거리측정기 1+1"}
+    T.title_gift(pack, "50002814")
+    assert "drop" not in pack                                   # "1+1" is a pack, never split
+    bag = {"id": "b", "kind": "title", "source": "타이틀리스트 스탠드백+보스턴백 세트"}
+    T.title_gift(bag, "50002791")                               # a stand bag's set: not a gift (no device words)
+    assert "drop" not in bag and "context" not in bag

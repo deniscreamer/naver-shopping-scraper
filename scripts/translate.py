@@ -57,6 +57,7 @@ from dataclasses import dataclass, field
 from typing import Any, Collection, Protocol
 
 import shop_stores
+from description_measures import OTHER_ITEMS
 from keep_run import SHOPS_ROOT
 from shop_files import append_line, locked, write_atomic
 from shop_view import add_ref_flags, keys_from_args, selection_asked
@@ -559,6 +560,37 @@ def title_year(item: dict[str, Any]) -> None:
              "out of the title")
 
 
+# A free gift after "+" beside the device (the pilot of 30 of 50002814, 2026-11-30): the brief leaves it out of the
+# title, but verify wanted its numbers and codes, so the answer that obeyed failed: 11342547681 "... 레이저
+# 거리측정기+파우치+볼빅골프공 12구" stayed untranslated ("numbers changed: missing 12", 3 calls), 12088749121 "... 2026년형+
+# 전용파우치 +3피스 12구골프공 SF" went out "... with 12 3-Piece Golf Balls SF" (the seller's code SF kept with it),
+# 13278770181 "...+볼빅 VIK3 골프공 1더즌" would fail on 1, 3 and VIK3. A "+" segment after the first that names another
+# item (description_measures.OTHER_ITEMS, the gift words the weight reader already skips, plus the brief's 컬러키트)
+# and no device word goes whole: its numbers, codes and a seller code after it (SF) freed. Per category, the
+# category's device words: a stand bag's "+ 보스턴백" is a set sold, not a gift (not listed: no change). A "+" between
+# digits ("1+1") is a pack, never a split.
+TITLE_GIFT_DEVICE: dict[str, re.Pattern[str]] = {
+    "50002814": re.compile(r"거리\s*측정|레이저|레인지|rangefinder", re.I),
+}
+TITLE_GIFT_MORE: dict[str, re.Pattern[str]] = {"50002814": re.compile(r"컬러\s*키트")}
+TITLE_GIFT_SPLIT = re.compile(r"(?<!\d)\+|\+(?!\d)")
+
+
+def title_gift(item: dict[str, Any], category: str) -> None:
+    """The gifts after "+" of a title (TITLE_GIFT_DEVICE's categories): dropped whole from the check, told to the
+    model."""
+    device = TITLE_GIFT_DEVICE.get(str(category))
+    if device is None:
+        return
+    words = [p for p in (OTHER_ITEMS.get(str(category)), TITLE_GIFT_MORE.get(str(category))) if p is not None]
+    gifts = [s.strip() for s in TITLE_GIFT_SPLIT.split(item["source"])[1:]]
+    gifts = [s for s in gifts if s and any(p.search(s) for p in words) and not device.search(s)]
+    if gifts:
+        item["drop"] = [*(item.get("drop") or []), *gifts]
+        for g in gifts:
+            _say(item, f"{g} is a free gift beside the device: leave it out of the title")
+
+
 def garment_title(item: dict[str, Any], category: str, product: dict[str, Any], seasons: list[str]) -> None:
     """A garment title's words the English must not keep (the golf pants pilot review, 2026-11-24): each is told to
     the model (context), freed from the number / code check (drop) and taken out of the answer (strip, verify), as
@@ -760,6 +792,8 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
             item["drop"] = (item.get("drop") or []) + [sanitize("title", w, tenant, category) for w in unproven]
         if kind == "title" and str(category) not in TITLE_KEEPS_YEAR:
             title_year(item)                        # every category but the clubs (the owner 2026-11-28)
+        if kind == "title":
+            title_gift(item, str(category))         # a gift after "+" (50002814, 2026-11-30)
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])
             if sizes:
