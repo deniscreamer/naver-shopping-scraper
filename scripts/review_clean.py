@@ -631,6 +631,31 @@ def clean(text: str, has_photos: bool = False, category_id: str | None = None) -
     return Verdict(True, out, grade, min(100, quality), cut)
 
 
+# a review line that says the batteries come in the box (the laser rangefinders' pilot of 5, 2026-11-29, 5540324002:
+# "배터리는 기본한개들어있고", "기본 건전지도있고 ... 추가 밧데리 선물"): false for a product whose batteries the
+# warehouse takes out (power.batteries_removed, the owner 2026-11-28), cut there only (transform.prepare)
+BATTERY_IN_BOX_RE = re.compile(r"(?m)^[^\n]*(?:배터리|밧데리|건전지|전지|CR\s*-?2)[^\n]*"
+                               r"(?:들어\s*있|들어\s*와|들었|기본|포함|동봉|증정|선물|주셨|챙겨|총\s*\d|있고|있어요|있습니다|딸려)"
+                               r"[^\n]*(?:\n|$)(?:[ \t]*총\s*\d[^\n]*(?:\n|$))?", re.I)   # and its "총2개 들어있습니다"
+
+
+def cut_battery_in_box(reviews: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """The reviews without their lines that say batteries come in the box (BATTERY_IN_BOX_RE); a review left with no
+    words and no photos goes; text_cut gains "battery_in_box"."""
+    out = []
+    for r in reviews:
+        text = r.get("text_ko") or ""
+        cut = tidy(BATTERY_IN_BOX_RE.sub("", text)) if BATTERY_IN_BOX_RE.search(text) else text
+        if cut == text:
+            out.append(r)
+            continue
+        if not cut and not r.get("photos"):
+            continue
+        out.append(dict(r, text_ko=cut, text_original_ko=r.get("text_original_ko") or text,
+                        text_cut=[*(r.get("text_cut") or []), "battery_in_box"]))
+    return out
+
+
 def clean_reviews(reviews: list[dict[str, Any]], category_id: str | None) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """The prepared reviews ({id, text_ko, photos, ...}) -> all of them but sponsored ones, each with text_ko
     cleaned, text_grade, text_quality, text_original_ko (when the text changed) and text_cut (the topics cut); and

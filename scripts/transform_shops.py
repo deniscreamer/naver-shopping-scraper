@@ -97,6 +97,11 @@ class CategoryRules:
                                          # word, dated; () elsewhere (the owner 2026-11-28: batteries that come out
                                          # are sold with a note, the rest held); the laser rangefinders 50002814
                                          # ("laser_device", "radio_device"), the owner 2026-11-29
+    battery_required: bool = False       # a device category whose every product runs on a battery (the laser
+                                         # rangefinders 50002814, 2026-11-29: a CR2 comes out, a built-in one ships):
+                                         # a product no strong text states the battery of is held battery_unknown
+                                         # (power.py's title, options, spec, notice and power rows), the agent reads
+                                         # its images and decides; the pilot of 5 read 5 of 5 from Naver's 배터리 row
     reviewed: bool = False               # publish.py creates its new products ACTIVE; False: DRAFT, until the agent's
                                          # lens review and the owner's activation (2026-11-16: 369 products, 15.7%,
                                          # of those published were withdrawn later; each new category showed buyers
@@ -311,7 +316,7 @@ RULES = {
                 paid_variants=True, paid_addons=False, description_images=True, gift_axis_out=True,
                 no_choice_out=True, own_brand_wordmark=True,
                 variant_drop=("spare_battery", "used"),
-                power_ok=("laser_device", "radio_device"),
+                power_ok=("laser_device", "radio_device"), battery_required=True,
                 reviewed=False),      # a new category: DRAFT until the pilot's review and the owner's word
         }),
 }

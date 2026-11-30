@@ -1,0 +1,740 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101477719:9834121913",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 4 trimmed"
+  },
+  {
+   "code": "description_images_missing",
+   "detail": "no sidecar: run description_images.py"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/r2g/products/9834121913",
+  "channel_no": "101477719",
+  "product_id": "9834121913",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "알투지 메이트 미니 삼각측정 레이저 골프 거리측정기 R2G MATE MINI",
+  "brand_ko": "R2G",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "밀키 화이트(Milky White)",
+     "스페이스 그레이(Space Gray)",
+     "모노시크 블랙(MonoChic Black)"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"밀키 화이트(Milky White)\"]",
+    "naver_variant_id": "38181056223",
+    "options_ko": [
+     "밀키 화이트(Milky White)"
+    ],
+    "price_krw": 199000,
+    "price_usd": "199.00",
+    "sku": "FW-a8c81952ff6d7589aff4a4a1",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 111.0,
+       "max": 111.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 111g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 8
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 1
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"스페이스 그레이(Space Gray)\"]",
+    "naver_variant_id": "38181056224",
+    "options_ko": [
+     "스페이스 그레이(Space Gray)"
+    ],
+    "price_krw": 199000,
+    "price_usd": "199.00",
+    "sku": "FW-e809cf7ec0e4c2544b188f0a",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 111.0,
+       "max": 111.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 111g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 8
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 1
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"모노시크 블랙(MonoChic Black)\"]",
+    "naver_variant_id": "59798671057",
+    "options_ko": [
+     "모노시크 블랙(MonoChic Black)"
+    ],
+    "price_krw": 199000,
+    "price_usd": "199.00",
+    "sku": "FW-f5bdeac8634ff697188db50f",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 111.0,
+       "max": 111.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 111g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 8
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 1
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 199000,
+   "original_krw": 259000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "알투지피플"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "R2G"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "기타국가"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "USB충전식, 레이저사용, 방수, 거리보정기능, 졸트(진동)기능, 연속스캔, LCD화면, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선), 비거리측정, 거리우선모드"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2024년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "111g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.86,
+   "count": 3270
+  },
+  "reviews": [
+   {
+    "id": "5115457124",
+    "score": 5,
+    "text_ko": "노캐디 라운딩시 이용하려고 구매했어요.\n거리 정확도가 높고,가볍고 작아서 좋아요.\n근데 야간에는 이용 어려운걸 모르고 구입해서 좀 아쉬워요",
+    "created_at": "2026-11-26T18:47:53Z",
+    "writer": "sugi****",
+    "photos": [
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-6901abfde7c3c525.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-avatar-5ce9ad45d9915338.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 89
+   },
+   {
+    "id": "5108201325",
+    "score": 5,
+    "text_ko": "그전에 쓰던 거리측정기가 고장이나서 친구 초전으로 처음 구매해봐요 일단 블랙 간지 너무 이뻐도 빨리 써보고싶네요",
+    "created_at": "2026-11-17T04:26:34Z",
+    "writer": "kvco***",
+    "photos": [
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-d40dbaee861666e4.webp",
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-9f7638cd25c7018d.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-avatar-599e8b197f41edca.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 87,
+    "text_original_ko": "배송이 왜 이렇케 빨라요 \n그전에 쓰던 거리측정기가 고장이나서 친구 초전으로 처음 구매해봐요 일단 블랙 간지 너무 이뻐도 빨리 써보고싶네요",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "5098829578",
+    "score": 5,
+    "text_ko": "일단 무척 너무 가벼워요 스캔도 빠르고요. 여성골퍼분들이 들고다니면 넘 그리고 실리콘 케이스와파우치도 덤으로 받아서 좋았습니다. 배터리는 올때부터 완충으로 바로사용해도 좋네요. 많이 파세용.",
+    "created_at": "2026-11-04T14:33:33Z",
+    "writer": "kjm1***",
+    "photos": [
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-8ab9edc363354a2a.webp",
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-cd706c7012ee1a34.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-avatar-73c31daeec74f82d.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 95,
+    "text_original_ko": "배송이 엄청빠르고 주문하고 2일후 필드가야하는데 그전에 도착하여 넘 좋았습니다. 일단 무척 너무 가벼워요 스캔도 빠르고요. 여성골퍼분들이 들고다니면 넘좋은가격 그리고 실리콘 케이스와파우치도 덤으로 받아서 좋았습니다. 배터리는 올때부터 완충으로 바로사용해도 좋네요. 많이 파세용.",
+    "text_cut": [
+     "price",
+     "shipping"
+    ]
+   },
+   {
+    "id": "5093462381",
+    "score": 5,
+    "text_ko": "반응 속도가 빨라서 바로바로 원하는 포인트까지 거리 확인이 가능해서 좋아요. 삼각측량 기능도 한두번 해보면 바로 활용이 가능해요. 디자인은 일단 디자인 보고 고른거라 더 할말이 없네요. 골린이 아주 만족합니다",
+    "created_at": "2026-10-28T13:19:52Z",
+    "writer": "sixp****",
+    "photos": [
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-c3a6cc0445575e3f.webp",
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-350cdbfcd69aa282.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-avatar-03f39a048bc35fff.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 96,
+    "text_original_ko": "반응 속도가 빨라서 바로바로 원하는 포인트까지 거리 확인이 가능해서 좋아요. 삼각측량 기능도 한두번 해보면 바로 활용이 가능해요. 디자인은 일단 디자인 보고 고른거라 더 할말이 없네요~ 골린이 아주 만족합니다"
+   },
+   {
+    "id": "5092254546",
+    "score": 5,
+    "text_ko": "제 것을 구매하고 너무 만족스러워서 이번에 골프 입문한 아내 것도 구매했습니다. 디자인은 기존하고 동일한데 케이스에 심볼만 조금 다른데 더 멋있어졌네요. 실리콘 케이스까지 줘서 그립감이 아주 좋습니다.\n골프장 가서 사용해봤는데\n성능은 여전히 좋습니다. 아내도 만족을 하네요.",
+    "created_at": "2026-10-27T06:09:31Z",
+    "writer": "whit*******",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-avatar-3c628897d5281405.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 65,
+    "text_original_ko": "제 것을 구매하고 너무 만족스러워서 이번에 골프 입문한 아내 것도 구매했습니다. 디자인은 기존하고 동일한데 케이스에 심볼만 조금 다른데 더 멋있어졌네요. 실리콘 케이스까지 줘서 그립감이 아주 좋습니다.\n골프장 가서 사용해봤는데\n성능은 여전히 좋습니다. 아내도 만족을 하네요. 감사합니다.",
+    "text_cut": [
+     "filler"
+    ]
+   },
+   {
+    "id": "5087876172",
+    "score": 5,
+    "text_ko": "1. 111g 미친 무게 & 한 손에 쏙!\n일단 너무 작고 가볍습니다(111g).\n주머니나 벨트에 차도 스윙할 때 거슬리는 게 전혀 없어요. 손 작으신 분들도 착 감깁니다.\n2. 카트에서 거리 측정하는 '삼각측정' 최고\n카트에서 미리 측정: 공까지 안 걸어가도 카트에서 [핀 + 내 공]만 찍으면 남은 거리가 딱 나옵니다.\n동선 절약: 공 위치 가기 전에 클럽을 미리 챙겨갈 수 있어서 라운딩 진행이 훨씬 빠르고 편해졌어요.\n동반자 거리 찍어주기: 노캐디나 부모님, 동반자 거리를 자리에서 대신 찍어줄 수 있어서 센스쟁이 소리 듣습니다.\n3. 숏게임 소수점 거리 정교함\n100야드 이내 그린 주변에서는 소수점 단위(예: 32.5m)까지 찍어줘서 어프로치 붙이기 너무 좋습니다. 슬로프(고저차) 보정은 기본이에용",
+    "created_at": "2026-10-20T11:21:03Z",
+    "writer": "cuty***",
+    "photos": [
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-a711800a540adeac.webp",
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-b401028c1408424a.webp",
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-d7a2ddc1ec19d66f.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-avatar-8cc5fec8cb84a2fc.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "1. 111g 미친 무게 & 한 손에 쏙!\n 일단 너무 작고 가볍습니다(111g).\n 주머니나 벨트에 차도 스윙할 때 거슬리는 게 전혀 없어요. 손 작으신 분들도 착 감깁니다.\n\n2. 카트에서 거리 측정하는 '삼각측정' 최고\n 카트에서 미리 측정: 공까지 안 걸어가도 카트에서 [핀 + 내 공]만 찍으면 남은 거리가 딱 나옵니다.\n 동선 절약: 공 위치 가기 전에 클럽을 미리 챙겨갈 수 있어서 라운딩 진행이 훨씬 빠르고 편해졌어요.\n 동반자 거리 찍어주기: 노캐디나 부모님, 동반자 거리를 자리에서 대신 찍어줄 수 있어서 센스쟁이 소리 듣습니다.\n\n3. 숏게임 소수점 거리 정교함\n 100야드 이내 그린 주변에서는 소수점 단위(예: 32.5m)까지 찍어줘서 어프로치 붙이기 너무 좋습니다. 슬로프(고저차) 보정은 기본이에용"
+   },
+   {
+    "id": "5078544784",
+    "score": 5,
+    "text_ko": "작고 가볍습니다.\n내부 디스플레이가 검정인게 조금 아쉽지만\n메이트 프로 사용하다\nOLED는 번인이 겪고 나니까 불안해서\n그냥 미니로 샀어요.\n부쉬넬이나 메이트 프로 대비 많이 가볍네요\n거리는 소수점 단위까지 잘 찍힙니다!",
+    "created_at": "2026-10-06T23:44:12Z",
+    "writer": "atdu****",
+    "photos": [
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-8a38bc9e224556c0.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-avatar-7c67cf1d3c340082.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 97,
+    "text_original_ko": "작고 가볍습니다. \n\n내부 디스플레이가 검정인게 조금 아쉽지만 \n\n메이트 프로 사용하다 \n\nOLED는 번인이 겪고 나니까 불안해서 \n\n그냥 미니로 샀어요. \n\n부쉬넬이나 메이트 프로 대비 많이 가볍네요 \n\n거리는 소수점 단위까지 잘 찍힙니다!"
+   },
+   {
+    "id": "5064816191",
+    "score": 5,
+    "text_ko": "작고 가벼워서 좋은데 측정도 잘 됩니다.\n필드에서 아직 못써보긴 했는데\n뒷산 전봇대 400미터 밖에 있는게 핀캐쳐로 한번에 잡히네요.",
+    "created_at": "2026-09-15T00:58:39Z",
+    "writer": "hoop***",
+    "photos": [
+     "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-image-4f69a5edae782787.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/9834121913/fairwardgolf-review-avatar-2292e37b934759e3.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 88,
+    "text_original_ko": "작고 가벼워서 좋은데 측정도 잘 됩니다. \n필드에서 아직 못써보긴 했는데,\n뒷산 전봇대 400미터 밖에 있는게 핀캐쳐로 한번에 잡히네요. \n가성비 짱입니다.",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/9834121913/fairwardgolf-9834121913-001-bc6bee46d7f130cb.webp",
+    "sha256": "bc6bee46d7f130cbed8875972adab2ea97361e1075662d39095f5fbac6625278",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/9834121913/fairwardgolf-9834121913-002-96ba4a5ae72a22be.webp",
+    "sha256": "96ba4a5ae72a22bed16f0a0579e8a56fa34b25ea5e56f89a344501e0f0e379f2",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/9834121913/fairwardgolf-9834121913-003-71613da7e87c84bc.webp",
+    "sha256": "71613da7e87c84bc6cfa866d842c3bf3dd86dc99bab3fa29bdd3b34a74e4b436",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/9834121913/fairwardgolf-9834121913-004-e13b7dbd8c238248.webp",
+    "sha256": "e13b7dbd8c23824840bc6a7131a1e210bbe154ddf417393c96eb7c90d0ba3fda",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/9834121913/fairwardgolf-9834121913-005-ca6c47de832d2946.webp",
+    "sha256": "ca6c47de832d29465285b28206e7f9f8572f45c9c4a7153ede0fc587f1bb6009",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/9834121913/fairwardgolf-9834121913-006-0734d3b3631e70a6.webp",
+    "sha256": "0734d3b3631e70a640b3f81247c56788b9d0ffc8d82ec32e6125d65e798035cb",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/9834121913/fairwardgolf-9834121913-007-aceff13372a6a63b.webp",
+    "sha256": "aceff13372a6a63b6b2ad98761a73b6a89d9d8d5e734f4269bb9d19f0266e68c",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 8000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 8,000원",
+   "lead_time": {
+    "seller_average_days": 0.8659218,
+    "product_average_days": 0.7368421,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.1.(화)",
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261129_219/1795957767197reGiT_PNG/7850938242367468_1359010146.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260826_35/1787727819712OpwpC_JPEG/%E2%98%85MATE_MiNi_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_KR_260313_1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260826_292/17877278938324Ic3o_JPEG/SE-cd581655-b034-4b3f-bdd4-dcbdbbba199b.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260826_277/1787727938695qiAw7_JPEG/%E2%98%85MATE-MiNi-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_KR_260313_1(2).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240322_25/1711076285406cn6QM_GIF/Combine.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20251027_253/1761531780266tLG9J_JPEG/%EB%AF%B8%EB%8B%88,%ED%94%84%EB%A1%9C-%EB%B9%84%EA%B5%90%ED%91%9C_251014.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261012_96/1791792352568GbEzI_JPEG/%E2%98%85MATE_MiNi_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_KR_260313_2(%EA%B3%A0%EA%B0%9D%EC%84%BC%ED%84%B0FAQ_%EC%82%AD%EC%A0%9C)_-_12-10-2026_17-03-34.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20261012_217/1791792362934oUu5w_PNG/%E2%98%85MATE_MiNi_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_KR_260313_2(FAQ)_-_12-10-2026_17-03-34.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250324_2/1742805181003JO2NE_JPEG/KakaoTalk_20250324_172313838_01.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20261119_238/1795064953186MUsEW_JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%B8%94%ED%94%84_%EC%83%81%EC%84%B8%EC%A0%81%EC%9A%A9(0%EC%98%88%EC%8B%9C)_261112_KR.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20261012_264/1791792393280BKlBY_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%9D%B8%ED%8F%AC%EB%A9%94%EC%9D%B4%EC%85%98_%ED%95%9C%EC%A7%84%ED%83%9D%EB%B0%B0_261012.jpg?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "메이트 미니 삼각측정 레이저 골프 거리측정기 R2G MATE MINI"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:6a61e913291cdf3a",
+   "kind": "title",
+   "ko": "알투지 메이트 미니 삼각측정 레이저 골프 거리측정기 R2G MATE MINI"
+  },
+  {
+   "id": "brand:ce1d74e935a200a9",
+   "kind": "brand",
+   "ko": "R2G"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:5b6a113f3fb53e80",
+   "kind": "option_value",
+   "ko": "밀키 화이트(Milky White)"
+  },
+  {
+   "id": "option_value:307aaa615aa396d7",
+   "kind": "option_value",
+   "ko": "스페이스 그레이(Space Gray)"
+  },
+  {
+   "id": "option_value:b3117712b8e19544",
+   "kind": "option_value",
+   "ko": "모노시크 블랙(MonoChic Black)"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:bbdc0e02ed8b910f",
+   "kind": "spec_value",
+   "ko": "알투지피플"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:ce1d74e935a200a9",
+   "kind": "spec_value",
+   "ko": "R2G"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:57f94c2d56dee471",
+   "kind": "spec_value",
+   "ko": "기타국가"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:0a46b2d613a0defa",
+   "kind": "spec_value",
+   "ko": "USB충전식, 레이저사용, 방수, 거리보정기능, 졸트(진동)기능, 연속스캔, LCD화면, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선), 비거리측정, 거리우선모드"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:8040f01b1433a292",
+   "kind": "spec_value",
+   "ko": "2024년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:4a750a0e345d12e3",
+   "kind": "spec_value",
+   "ko": "111g"
+  },
+  {
+   "id": "review:ae2f1c94478d218f",
+   "kind": "review",
+   "ko": "노캐디 라운딩시 이용하려고 구매했어요.\n거리 정확도가 높고,가볍고 작아서 좋아요.\n근데 야간에는 이용 어려운걸 모르고 구입해서 좀 아쉬워요"
+  },
+  {
+   "id": "review:2015d80e6c06945f",
+   "kind": "review",
+   "ko": "그전에 쓰던 거리측정기가 고장이나서 친구 초전으로 처음 구매해봐요 일단 블랙 간지 너무 이뻐도 빨리 써보고싶네요"
+  },
+  {
+   "id": "review:bca4c37fa9f614cb",
+   "kind": "review",
+   "ko": "일단 무척 너무 가벼워요 스캔도 빠르고요. 여성골퍼분들이 들고다니면 넘 그리고 실리콘 케이스와파우치도 덤으로 받아서 좋았습니다. 배터리는 올때부터 완충으로 바로사용해도 좋네요. 많이 파세용."
+  },
+  {
+   "id": "review:4494f7882931e498",
+   "kind": "review",
+   "ko": "반응 속도가 빨라서 바로바로 원하는 포인트까지 거리 확인이 가능해서 좋아요. 삼각측량 기능도 한두번 해보면 바로 활용이 가능해요. 디자인은 일단 디자인 보고 고른거라 더 할말이 없네요. 골린이 아주 만족합니다"
+  },
+  {
+   "id": "review:2fc643bbfe682e99",
+   "kind": "review",
+   "ko": "제 것을 구매하고 너무 만족스러워서 이번에 골프 입문한 아내 것도 구매했습니다. 디자인은 기존하고 동일한데 케이스에 심볼만 조금 다른데 더 멋있어졌네요. 실리콘 케이스까지 줘서 그립감이 아주 좋습니다.\n골프장 가서 사용해봤는데\n성능은 여전히 좋습니다. 아내도 만족을 하네요."
+  },
+  {
+   "id": "review:2c217b2cc504ad4d",
+   "kind": "review",
+   "ko": "1. 111g 미친 무게 & 한 손에 쏙!\n일단 너무 작고 가볍습니다(111g).\n주머니나 벨트에 차도 스윙할 때 거슬리는 게 전혀 없어요. 손 작으신 분들도 착 감깁니다.\n2. 카트에서 거리 측정하는 '삼각측정' 최고\n카트에서 미리 측정: 공까지 안 걸어가도 카트에서 [핀 + 내 공]만 찍으면 남은 거리가 딱 나옵니다.\n동선 절약: 공 위치 가기 전에 클럽을 미리 챙겨갈 수 있어서 라운딩 진행이 훨씬 빠르고 편해졌어요.\n동반자 거리 찍어주기: 노캐디나 부모님, 동반자 거리를 자리에서 대신 찍어줄 수 있어서 센스쟁이 소리 듣습니다.\n3. 숏게임 소수점 거리 정교함\n100야드 이내 그린 주변에서는 소수점 단위(예: 32.5m)까지 찍어줘서 어프로치 붙이기 너무 좋습니다. 슬로프(고저차) 보정은 기본이에용"
+  },
+  {
+   "id": "review:077d2862575474ba",
+   "kind": "review",
+   "ko": "작고 가볍습니다.\n내부 디스플레이가 검정인게 조금 아쉽지만\n메이트 프로 사용하다\nOLED는 번인이 겪고 나니까 불안해서\n그냥 미니로 샀어요.\n부쉬넬이나 메이트 프로 대비 많이 가볍네요\n거리는 소수점 단위까지 잘 찍힙니다!"
+  },
+  {
+   "id": "review:0380ca72bba505e7",
+   "kind": "review",
+   "ko": "작고 가벼워서 좋은데 측정도 잘 됩니다.\n필드에서 아직 못써보긴 했는데\n뒷산 전봇대 400미터 밖에 있는게 핀캐쳐로 한번에 잡히네요."
+  }
+ ]
+}

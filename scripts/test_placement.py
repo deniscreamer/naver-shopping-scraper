@@ -111,6 +111,8 @@ EXPECTED = {
     # Golf Duffel Bags with Shoe Compartments (50002790, 2026-11-29): Titleist's stated body (own_box), a title
     # written into the 브랜드 row (the importer's brand from 원산지)
     "6478853378": ("boston-shoe-compartment-bags",), "6575572420": ("boston-shoe-compartment-bags",),
+    # Laser Rangefinders (50002814, 2026-11-29): a CR2 laser taken out (Twohim TB-01), a built-in battery (R2G)
+    "5015011468": ("laser-rangefinders",), "9834121913": ("laser-rangefinders",),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
 BAGS = {"lightweight-stand-bags", "travel-covers", "boston-shoe-compartment-bags"}   # the first bag fixture (6502624011,
@@ -152,7 +154,8 @@ def test_fixture_sets_go_to_their_sections(name):
         assert got["value"] == value and {x["leaf"]: len(x["fit_skus"]) for x in got["leaves"]} == counts
     assert got["tags"] == list(dict.fromkeys(t for x in got["leaves"] for t in x["tags"]))   # one product, all tags
     for leaf in got["leaves"]:
-        parent = "apparel" if leaf["leaf"] in APPAREL else "bags" if leaf["leaf"] in BAGS else "clubs"
+        parent = "apparel" if leaf["leaf"] in APPAREL else "bags" if leaf["leaf"] in BAGS \
+            else "accessories" if leaf["leaf"] == "laser-rangefinders" else "clubs"
         assert leaf["tags"] == [f"fairwardgolf:leaf:{leaf['leaf']}", f"fairwardgolf:parent:{parent}", "fairwardgolf:showcase"]
 
 

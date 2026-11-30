@@ -89,7 +89,7 @@ from package_measures import (CategoryDefaultsInvalid, count_band, count_kind, c
                               row_unit, row_version, PACK_MAX)
 from spec_variants import (check_specs, hide_title_model_rows, title_cut, title_lofts_not_sold, title_one_variant,
                            title_variant_tail, title_word_unproven)
-from review_clean import clean_reviews
+from review_clean import clean_reviews, cut_battery_in_box
 from shop_types import (CollectedLine, PreparedAddon, PreparedImage, PreparedPack, PreparedPersonalization,
                         PreparedProduct, PreparedRating, PreparedSource, PreparedVariant)
 from transform_shops import CategoryRules, ShopRules
@@ -2995,8 +2995,11 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     for code, what in power.holds(pw):
         if code not in cat.power_ok:
             held.append({"code": code, "detail": f"{what} ({why})"[:200]})
+    if cat.battery_required and not (pw or {}).get("batteries"):     # 50002814 (2026-11-29): which one, unknown
+        held.append({"code": "battery_unknown", "detail": f"no text states the battery ({why or 'no power words'})"[:200]})
     if power.batteries_removed(pw):
         notes.append({"code": "batteries_removed", "detail": f"{(pw or {}).get('batteries')} ({why})"[:200]})
+        picked = cut_battery_in_box(picked)         # a review saying they come in the box (2026-11-29, 5540324002)
     sizes = None
     owner = dict(owner_sizes or {})
     said: list[str] = []

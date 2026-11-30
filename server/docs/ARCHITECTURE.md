@@ -451,6 +451,9 @@ surfaces.
 - 2026-11-20: the page's own product answer names the price-comparison catalog the listing is matched to,
   `epInfo.matchingModelId` (sometimes `matchingNsin`), beside `syncNvMid` (the listing's own nvMid, our `catalog_id`);
   box simple-products has neither; the page HTML's simpleCatalogs lists are empty. -> `parsers.parse_page_catalog`.
+- 2026-11-29: a rangefinder's (50002814) 상품정보 rows carry Naver's own attribute values: `배터리` "CR배터리" or
+  "내장배터리", `종류` "레이저형", `부가기능` a list with "레이저사용", "충전식", "USB충전식" (5 of 5 pilot pages);
+  the battery is read from them, not the images. -> `scripts/power.py` `_REMOVABLE_RE` / `_LASER_RE` comments.
 - A search card clicked at its centre can open the store instead of the product: the product link is a layer over
   the whole card and the store's name link (`inflow/outlink`, then Naver's login page) lies above it under the photo
   (seen 2026-11-05), so the card's photo is clicked. -> `ext_product._card` docstring.

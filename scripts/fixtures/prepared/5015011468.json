@@ -1,0 +1,590 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500137959:5015011468",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 6 trimmed"
+  },
+  {
+   "code": "description_images_missing",
+   "detail": "no sidecar: run description_images.py"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:CR배터리; title: 투힘 버디버디 TB-01 골프 레이저 거리 속도 측정기)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/twohim/products/5015011468",
+  "channel_no": "500137959",
+  "product_id": "5015011468",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "투힘 버디버디 TB-01 골프 레이저 거리 속도 측정기",
+  "brand_ko": "투힘",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "5015011468",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 99000,
+    "price_usd": "99.00",
+    "sku": "FW-dbc446ebb2e746a03252f11c",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 167.0,
+       "max": 167.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 167g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 11
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 1
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 99000,
+   "original_krw": 135000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "투힘"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "투힘"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "600m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "6배율"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "손떨림보정, 거리보정기능, 연속스캔, LCD화면, 측정단위변환기능(m/yb), 핀시커(근거리우선), 비거리측정, 배터리잔량표시, 레이저사용"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "CR배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2020년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "167g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.73,
+   "count": 5272
+  },
+  "reviews": [
+   {
+    "id": "5007760974",
+    "score": 5,
+    "text_ko": "골프장에서 직접 써봤는데 거리 측정 정말 빠르고 정확합니다! 무게도 가벼워서 라운딩 내내 들고 다니기 부담 없네요. 화면도 선명하게 잘 보이고, 이 정도 성능이면 최고인 것 같습니다. 지인들에게도 추천하고 싶을 만큼 대만족입니다",
+    "created_at": "2026-06-26T11:49:07Z",
+    "writer": "cl****",
+    "photos": [
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-1aa62dc020529f24.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-avatar-d71321c1ce952c2a.webp",
+    "tier": "primary",
+    "likes": 5,
+    "text_grade": "full",
+    "text_quality": 98,
+    "text_original_ko": "골프장에서 직접 써봤는데 거리 측정 정말 빠르고 정확합니다! 무게도 가벼워서 라운딩 내내 들고 다니기 부담 없네요. 화면도 선명하게 잘 보이고, 이 가격에 이 정도 성능이면 가성비 최고인 것 같습니다. 지인들에게도 추천하고 싶을 만큼 대만족입니다",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4568114004",
+    "score": 4,
+    "text_ko": "입문용으로 사용하려고 저렴한제품 찾던중 후기가 좋아서 구매했어요. 진동으로 거리측정 알림이라던지 5초정도의 시간은 걸리나 괜찮겠죠?! 일단 잘 써볼게요. 바로써야했는데 좋아요.",
+    "created_at": "2024-09-30T12:26:16Z",
+    "writer": "mk84****",
+    "photos": [
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-9a981008d44938ea.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-avatar-55b7831596bde239.webp",
+    "tier": "primary",
+    "likes": 11,
+    "text_grade": "full",
+    "text_quality": 73,
+    "text_original_ko": "입문용으로 사용하려고 저렴한제품 찾던중 후기가 좋아서 구매했어요. 진동으로 거리측정 알림이라던지 5초정도의 시간은 걸리나 괜찮겠죠?!. 일단 잘 써볼게요. 바로써야했는데 배송도 하루만에 오고 좋아요.",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4544217229",
+    "score": 5,
+    "text_ko": "사용방법도 간단해요. 아쉬운건 글씨와 선 모두 검정색이라서 야간이나 어두울 땐 좀 불편할 것 같아요. 집 안에서 해봤는데 짧은 거리는 꾀 정확하다고 느껴졌어요. 만족합니다",
+    "created_at": "2024-08-26T01:01:11Z",
+    "writer": "kojj***",
+    "photos": [
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-8489c4b12339a938.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-avatar-3ab26a2aa8b5d3ab.webp",
+    "tier": "primary",
+    "likes": 11,
+    "text_grade": "full",
+    "text_quality": 72,
+    "text_original_ko": "배송빠르고, 사용방법도 간단해요. 아쉬운건  글씨와 선 모두 검정색이라서 야간이나 어두울 땐 좀 불편할 것 같아요. 집 안에서 해봤는데 짧은 거리는 꾀 정확하다고 느껴졌어요. 가성비짱! 만족합니다",
+    "text_cut": [
+     "price",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4537331128",
+    "score": 5,
+    "text_ko": "사고 신랑이 필드에 두번 가지고 갔는데 캐드가 알려 주는거랑 거리가 틀리다고 하더라고요\n본인이 직접 측정하니 정확하고 좋다고 하네요\n휴대성은 좋으나 벨트에 잘 안 꺼짐\n나머지는 만족합니다\n진작 살걸 하고 후회 하네요\n추천합니다",
+    "created_at": "2024-08-16T03:56:37Z",
+    "writer": "cym7***",
+    "photos": [
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-44fbe2530935d201.webp",
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-4d544e7d8e2b829a.webp",
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-5d2c2e63e00a56be.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-avatar-b0972d3061065530.webp",
+    "tier": "primary",
+    "likes": 13,
+    "text_grade": "full",
+    "text_quality": 98
+   },
+   {
+    "id": "4491527366",
+    "score": 5,
+    "text_ko": "저녁에 받음. 제품도 좋고 아파트에서 몇군데 찍어봤는데 잘보임. 캐디분이 왜 투힘꺼 괜찮다고했는지 이해감. 선명하고 손떨림도 어느정도 커버 되는것 같음. 라운딩때 거리측정기 없어서 캐디님테 몇미터냐고 계속 물어봐서 좀 미안했는데, 빨리 다음 라운딩 기대됨",
+    "created_at": "2024-06-01T23:14:42Z",
+    "writer": "vfko******",
+    "photos": [
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-321e2e9b00b57e67.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-avatar-3b9afd5698855f9f.webp",
+    "tier": "primary",
+    "likes": 12,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "배송 장난아님 6월1일 아침에 시켰는데 저녁에 받음..ㅎㄷㄷ..제품도 좋고 아파트에서 몇군데 찍어봤는데 잘보임. 캐디분이 왜 투힘꺼 괜찮다고했는지 이해감. 선명하고 손떨림도 어느정도 커버 되는것 같음. 라운딩때 거리측정기 없어서 캐디님테 몇미터냐고 계속 물어봐서 좀 미안했는데, 빨리 다음 라운딩 기대됨ㅋ",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4374680264",
+    "score": 5,
+    "text_ko": "신랑이 좋다네요. 이런거 안써봐서 몰겠지만\n한손에 쏙 들아가는게 작고가볍고 귀엽네요.\n설명서도",
+    "created_at": "2023-11-22T11:27:26Z",
+    "writer": "tomo******",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-avatar-7cb9342ee5822260.webp",
+    "tier": "primary",
+    "likes": 3,
+    "text_grade": "full",
+    "text_quality": 50,
+    "text_original_ko": "신랑이 좋다네요~ 이런거 안써봐서 몰겠지만\n한손에 쏙 들아가는게 작고가볍고 귀엽네요ㅎ\n설명서도 친절히 들어있어서 더 좋습니다~",
+    "text_cut": [
+     "seller"
+    ]
+   },
+   {
+    "id": "4319649227",
+    "score": 5,
+    "text_ko": "컴팩트한 디자인으로 들고다니기 딱 좋은 스타일 이네요. 항상 거리측정기없이 라운딩을 했었는데.\n이제 싱글에 도전해 볼 수 있을듯 합니다.",
+    "created_at": "2023-08-26T01:56:41Z",
+    "writer": "akad******",
+    "photos": [
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-1ea1ef62650202f0.webp",
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-635cf87f52890989.webp",
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-f632d12bd5a9026e.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-avatar-c1eada1b2ef63e0f.webp",
+    "tier": "primary",
+    "likes": 4,
+    "text_grade": "full",
+    "text_quality": 69,
+    "text_original_ko": "컴팩트한 디자인으로 들고다니기 딱 좋은 스타일 이네요..항상 거리측정기없이 라운딩을 했었는데..\n이제 싱글에 도전해 볼 수 있을듯 합니다..^^"
+   },
+   {
+    "id": "4296347090",
+    "score": 5,
+    "text_ko": "구매후 다음날 오후 바로 사용 가능했습니다.\n기존 사용하던 보이스캐디 레이저3 제품의 고장으로 거리측정기 찾아보던중 가격과 품질 모두 잡은 제품으로 유명한 투힘버디버디 구입했습니다.\n필드에서 사용은 1회지만 손떨림 걱정없이 순식간에 거리 측정되니 너무 편하네요.\n부쉬넬, 캐논 사용중인 동반자들과 함께 티박스에서 측정해도 오차 1m 내외로 정확합니다.",
+    "created_at": "2023-07-20T11:58:19Z",
+    "writer": "stdy******",
+    "photos": [
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-6ef87de11e7cf467.webp",
+     "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-image-443d56dc4a5d3f46.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5015011468/fairwardgolf-review-avatar-4c5a2bc320c40553.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "구매후 다음날 오후 배송되어서 바로 사용 가능했습니다.\n기존 사용하던 보이스캐디 레이저3 제품의 고장으로 거리측정기 찾아보던중 가격과 품질 모두 잡은 제품으로 유명한 투힘버디버디 구입했습니다.\n필드에서 사용은 1회지만 손떨림 걱정없이 순식간에 거리 측정되니 너무 편하네요.\n부쉬넬, 캐논 사용중인 동반자들과 함께 티박스에서 측정해도 오차 1m 내외로 정확합니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/5015011468/fairwardgolf-5015011468-001-d506fd2ca7820db2.webp",
+    "sha256": "d506fd2ca7820db2c668ac8ced0829f4efe767f30c6fd1720c23c669893aadd3",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/5015011468/fairwardgolf-5015011468-002-e32b48dbef8668ba.webp",
+    "sha256": "e32b48dbef8668ba6f7dd0740e8da7e26c46045c3684e1cc6d5cd2e2cba665f4",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/5015011468/fairwardgolf-5015011468-003-83d6a2e1fbb8f996.webp",
+    "sha256": "83d6a2e1fbb8f9969ddde07e86d97310edd255c81a6ac23f9d68ba1a07538b25",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/5015011468/fairwardgolf-5015011468-004-9a74654e8d4768e7.webp",
+    "sha256": "9a74654e8d4768e794f0a52022e492161dde1cf73f67df9096185eb5c17ab3b8",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/5015011468/fairwardgolf-5015011468-005-4b3c58d8cdd56d6c.webp",
+    "sha256": "4b3c58d8cdd56d6c0dae067064b4d7fbd9096d92df11be32c61962238d3aebf2",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/5015011468/fairwardgolf-5015011468-006-af8ec67ebb60990f.webp",
+    "sha256": "af8ec67ebb60990f6f445889821d3cdb6abb86b71d47c931b518adf912f6a7f3",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/5015011468/fairwardgolf-5015011468-007-0c9f27c027c20150.webp",
+    "sha256": "0c9f27c027c20150194392a823e58562906ec094e1b5de7c8e772b2304960815",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 4,000원",
+   "lead_time": {
+    "seller_average_days": 1.0208334,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.1.(화)",
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "※거리측정기를 거울에 조준해서 작동할 경우 오작동의 원인이 될 수 있으니\n거울에 조준해서 작동하는 것을 삼가해주시기 바랍니다※",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260703_226/1783063064753mj1H0_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%81%EB%8B%A8-%EB%A7%81%ED%81%AC%EB%B0%B0%EB%84%8811.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_210/1783063070353uNxJj_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%81%EB%8B%A8-%EB%A7%81%ED%81%AC%EB%B0%B0%EB%84%8812.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_238/1783063081968YKSm3_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%81%EB%8B%A8-%EB%A7%81%ED%81%AC%EB%B0%B0%EB%84%8810.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_152/1783063087675ruKue_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%81%EB%8B%A8-%EB%A7%81%ED%81%AC%EB%B0%B0%EB%84%887.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260314_197/1773463471838USCOs_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%81%EB%8B%A8-%EB%A7%81%ED%81%AC%EB%B0%B0%EB%84%88_ionme2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220905_259/16623519968467XIH7_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%81%EB%8B%A8-%EB%A7%81%ED%81%AC%EB%B0%B0%EB%84%889.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201013_165/1602553759753cm0iv_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EB%A6%AC%EB%B7%B0%EC%9D%B4%EB%AF%B8%EC%A7%80.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200715_139/1594777845848rGNjQ_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%801.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200715_250/1594777845780BguCw_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%802.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200715_190/15947778458276ck2n_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%803.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200807_67/1596765174584mtfdF_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%804.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200715_78/1594777845807wRU1P_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%805.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20221117_166/16686688960200tyBQ_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-PRO(New)-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%ED%8D%BC%ED%8C%85.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200715_124/1594777845848sT5ao_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%806.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200818_292/1597719799796qaPAL_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%807.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200818_21/1597725447627dsrnT_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%808.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200818_210/1597725454510wTiet_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%809.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200818_213/1597725454555pcxvh_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%8010.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201208_120/1607411123635RTh6K_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200818_190/1597725461973WLzf8_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%8012.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240523_138/1716454103095t4CKR_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_13.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200806_89/1596676192158jydwt_JPEG/%EB%B2%84%EB%94%94%EB%B2%84%EB%94%94-FAQ.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200721_217/1595296499818DH6gE_JPEG/%EC%A1%B0%EC%9D%B8%ED%8A%B8-%EC%83%81%EC%84%B8-%ED%95%98%EB%8B%A8%EC%9A%A9-%EB%B0%B0%EB%84%88.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20210326_101/1616746038362mh1Bi_JPEG/video_notice.jpg?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:CR배터리"
+    },
+    {
+     "where": "title",
+     "text": "투힘 버디버디 TB-01 골프 레이저 거리 속도 측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:d369499e89f83393",
+   "kind": "title",
+   "ko": "투힘 버디버디 TB-01 골프 레이저 거리 속도 측정기"
+  },
+  {
+   "id": "brand:fdbe27f16bb6b5b6",
+   "kind": "brand",
+   "ko": "투힘"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:fdbe27f16bb6b5b6",
+   "kind": "spec_value",
+   "ko": "투힘"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:22d330942b9ef8d1",
+   "kind": "spec_value",
+   "ko": "600m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:57e89e395a45412f",
+   "kind": "spec_value",
+   "ko": "6배율"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:e15011be25cf61d2",
+   "kind": "spec_value",
+   "ko": "손떨림보정, 거리보정기능, 연속스캔, LCD화면, 측정단위변환기능(m/yb), 핀시커(근거리우선), 비거리측정, 배터리잔량표시, 레이저사용"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:d1ab32a2f5f51aad",
+   "kind": "spec_value",
+   "ko": "CR배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:bd8c63f1284e3e15",
+   "kind": "spec_value",
+   "ko": "2020년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:4aaf9e0a4d8e316e",
+   "kind": "spec_value",
+   "ko": "167g"
+  },
+  {
+   "id": "review:07d82cc4ab281da1",
+   "kind": "review",
+   "ko": "골프장에서 직접 써봤는데 거리 측정 정말 빠르고 정확합니다! 무게도 가벼워서 라운딩 내내 들고 다니기 부담 없네요. 화면도 선명하게 잘 보이고, 이 정도 성능이면 최고인 것 같습니다. 지인들에게도 추천하고 싶을 만큼 대만족입니다"
+  },
+  {
+   "id": "review:ee8de7c44a94ac53",
+   "kind": "review",
+   "ko": "입문용으로 사용하려고 저렴한제품 찾던중 후기가 좋아서 구매했어요. 진동으로 거리측정 알림이라던지 5초정도의 시간은 걸리나 괜찮겠죠?! 일단 잘 써볼게요. 바로써야했는데 좋아요."
+  },
+  {
+   "id": "review:ad5e7104c2826f46",
+   "kind": "review",
+   "ko": "사용방법도 간단해요. 아쉬운건 글씨와 선 모두 검정색이라서 야간이나 어두울 땐 좀 불편할 것 같아요. 집 안에서 해봤는데 짧은 거리는 꾀 정확하다고 느껴졌어요. 만족합니다"
+  },
+  {
+   "id": "review:ae1c6043fd8a567e",
+   "kind": "review",
+   "ko": "사고 신랑이 필드에 두번 가지고 갔는데 캐드가 알려 주는거랑 거리가 틀리다고 하더라고요\n본인이 직접 측정하니 정확하고 좋다고 하네요\n휴대성은 좋으나 벨트에 잘 안 꺼짐\n나머지는 만족합니다\n진작 살걸 하고 후회 하네요\n추천합니다"
+  },
+  {
+   "id": "review:3f680d036fbc040b",
+   "kind": "review",
+   "ko": "저녁에 받음. 제품도 좋고 아파트에서 몇군데 찍어봤는데 잘보임. 캐디분이 왜 투힘꺼 괜찮다고했는지 이해감. 선명하고 손떨림도 어느정도 커버 되는것 같음. 라운딩때 거리측정기 없어서 캐디님테 몇미터냐고 계속 물어봐서 좀 미안했는데, 빨리 다음 라운딩 기대됨"
+  },
+  {
+   "id": "review:eb7e61bfcd0220ad",
+   "kind": "review",
+   "ko": "신랑이 좋다네요. 이런거 안써봐서 몰겠지만\n한손에 쏙 들아가는게 작고가볍고 귀엽네요.\n설명서도"
+  },
+  {
+   "id": "review:1b166b9f478e158b",
+   "kind": "review",
+   "ko": "컴팩트한 디자인으로 들고다니기 딱 좋은 스타일 이네요. 항상 거리측정기없이 라운딩을 했었는데.\n이제 싱글에 도전해 볼 수 있을듯 합니다."
+  },
+  {
+   "id": "review:987ba311cb57726e",
+   "kind": "review",
+   "ko": "구매후 다음날 오후 바로 사용 가능했습니다.\n기존 사용하던 보이스캐디 레이저3 제품의 고장으로 거리측정기 찾아보던중 가격과 품질 모두 잡은 제품으로 유명한 투힘버디버디 구입했습니다.\n필드에서 사용은 1회지만 손떨림 걱정없이 순식간에 거리 측정되니 너무 편하네요.\n부쉬넬, 캐논 사용중인 동반자들과 함께 티박스에서 측정해도 오차 1m 내외로 정확합니다."
+  }
+ ]
+}

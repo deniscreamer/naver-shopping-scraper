@@ -75,9 +75,13 @@ _FEATURES = r"(?:(?:정품|마그넷|마그네틱|자석|슬로프)\s*){0,2}"
 _FOR_IT = (r"(?!\s*" + _FEATURES + r"(?:용|전용|포켓|파우치|케이스(?!\s*(?:포함|증정|구성|제공))|커버|홀더|수납|거치"
            r"|주머니|가방|백|클립(?!\s*형)|스트랩|벨트|보관|넣|pouch|case(?!\s+included)|holder|cover|pocket|strap"
            r"|mount))")
-# a laser device; a bare 레이저 never counts (welding, milling, PGM's bag named "레이저": 100249211:6502624011)
-_LASER_RE = re.compile(r"(?:레이저\s*(?:거리\s*)?(?:측정기|포인터|레벨|빔|모듈|출력|등급|클래스)|거리\s*측정기"
-                       r"|class\s*(?:[123][Ra]?|II|III)\s*laser"
+# a laser device ("레이저 거리 속도 측정기": Twohim TB-01 5015011468, the rangefinders' pilot of 5, 2026-11-29); a bare
+# 레이저 never counts (welding, milling, PGM's bag named "레이저": 100249211:6502624011)
+_LASER_RE = re.compile(r"(?:레이저\s*(?:거리\s*)?(?:속도\s*)?(?:측정기|포인터|레벨|빔|모듈|출력|등급|클래스)|거리\s*측정기"
+                       # Naver's own attribute values, an item of a spec row's list: "종류:레이저형", "부가기능:충전식,
+                       # 레이저사용, ..." (the rangefinders' pilot of 5, 2026-11-29)
+                       r"|(?<=[:,])\s*레이저\s*(?:형|사용)\s*(?=,|$)"
+                       r"|class\s*(?:[123][Ra]?|II|III|1M)\s*laser"
                        r"|laser\s*(?:range\s*finder|rangefinder|pointer|class|product))"
                        + _FOR_IT, re.I)
 _RADIO_RE = re.compile(r"(?:블루투스|bluetooth|와이파이|wi-?fi|2\.4\s*GHz|전파\s*인증|(?<![A-Z])(?:R-[RC]-|MSIP-|KCC-)"

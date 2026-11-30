@@ -1840,3 +1840,16 @@ def test_a_pack_over_the_cap_is_a_note_and_counts_differ_per_variant():
     assert ov["variants"][0]["package"]["product_weight_g"]["central"] == 4 and "pack" not in ov["variants"][1]
     assert ov["variants"][2]["package"]["product_weight_g"]["central"] == 2       # 12: not multiplied
     assert transform.product_pack(ov["variants"]) is None                        # the title states no count
+
+
+def test_a_rangefinder_whose_battery_no_text_states_is_held():
+    """50002814 (2026-11-29): every rangefinder runs on a battery; unstated, the warehouse cannot be told."""
+    cat = RULES.categories["50002814"]
+    assert cat.battery_required and set(cat.power_ok) == {"laser_device", "radio_device"}
+    rules = dataclasses.replace(RULES, categories={k: dataclasses.replace(v, battery_required=True, power_ok=(
+        "laser_device",)) for k, v in RULES.categories.items()})
+    laser = lambda l: _named(l, "레이저 골프 거리측정기 고급형")
+    assert "battery_unknown" in [h["code"] for h in prep("12945108653", laser, rules=rules)["held"]]
+    both = lambda l: (laser(l), _spec("배터리", "CR배터리")(l))
+    p = prep("12945108653", both, rules=rules)
+    assert p["status"] == "ready" and p["product"]["power"]["batteries"] == "removable"

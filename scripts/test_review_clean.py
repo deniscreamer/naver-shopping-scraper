@@ -277,3 +277,14 @@ def test_english_chat_words_are_no_latin_layout_hangul():
     for english in ("tyty", "thxthx", "tysm", "tyvm"):
         assert R.typed_on_latin_layout(english) is False, english
     assert R.typed_on_latin_layout("chlrh") is True                                     # 최고
+
+
+def test_a_review_saying_the_batteries_come_in_the_box_loses_those_lines():
+    # the laser rangefinders' pilot of 5 (2026-11-29, 5540324002): the CR2 is taken out at the warehouse
+    from review_clean import cut_battery_in_box
+    r = {"id": "1", "text_ko": "디자인도 맘에 들고 그립감도 좋아요\n배터리는 기본한개들어있고\n총2개 들어있습니다.\n훌륭한 제품입니다."}
+    got = cut_battery_in_box([r, {"id": "2", "text_ko": "배터리 오래가요. 측정 빨라요"},
+                              {"id": "3", "text_ko": "기본 건전지도있고 추가 밧데리 선물"}])
+    assert [g["id"] for g in got] == ["1", "2"]
+    assert got[0]["text_ko"] == "디자인도 맘에 들고 그립감도 좋아요\n훌륭한 제품입니다." and got[0]["text_cut"] == ["battery_in_box"]
+    assert got[1]["text_ko"] == "배터리 오래가요. 측정 빨라요"

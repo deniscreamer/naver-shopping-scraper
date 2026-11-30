@@ -235,3 +235,14 @@ def test_a_cr_inside_another_word_is_no_dry_cell():
     # "OCR배터리" (a word ending in CR), "MCR2"; the lookbehind keeps them off the CR cells
     for value in ("OCR배터리 표시", "MCR2 3V"):
         assert (_screen("골프 카운터", specs=({"label": "기능", "value": value},)) or {}).get("batteries") != "removable"
+
+
+def test_a_laser_distance_and_speed_meter_is_a_laser():
+    # Twohim TB-01 5015011468 (the rangefinders' pilot of 5, 2026-11-29): its laser was not read
+    assert _screen("투힘 버디버디 TB-01 골프 레이저 거리 속도 측정기")["laser"] is True
+
+
+def test_navers_laser_attribute_values_are_a_laser():
+    for spec in ({"label": "종류", "value": "레이저형"}, {"label": "부가기능", "value": "충전식, 레이저사용, 졸트(진동)기능"}):
+        assert _screen("버디버디 TB-01", specs=(spec,))["laser"] is True
+    assert _screen("골프 퍼터", specs=({"label": "가공", "value": "레이저 사용 각인"},)) is None
