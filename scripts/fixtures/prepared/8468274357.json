@@ -1,0 +1,370 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100875378:8468274357",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "6 of 6 kept (full 3, short 3); 5 trimmed"
+  },
+  {
+   "code": "paid_addons_left_out",
+   "detail": "1 paid add-ons"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "CR2 배터리 1개"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (title: 부쉬넬 투어 V7 SHIFT 거리측정기 V7; description_image: CR2 배터리 1개)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/songdogolmarket/products/8468274357",
+  "channel_no": "100875378",
+  "product_id": "8468274357",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "부쉬넬 투어 V7 SHIFT 거리측정기 V7",
+  "brand_ko": "부쉬넬",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "8468274357",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 539000,
+    "price_usd": "539.00",
+    "sku": "FW-551283a2648457c6aedae7d7",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 539000,
+   "original_krw": 540000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "브랜드",
+    "value_ko": "부쉬넬"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.93,
+   "count": 129
+  },
+  "reviews": [
+   {
+    "id": "4606076144",
+    "score": 5,
+    "text_ko": "해외 거주중인 골린이 인데 한국에 들어 갈 일이 있어수 부모님 집으로 해외 가지고 왔습니가. 돌고돌아 부쉬넬이라길래 가격 부담이 있지만 부쉬넬로 했습니다. 하루라도 빨리 필드에서 사용 하고 싶은데 겨울 시즌이 다가와서 내년을 기약하며 구매 했어여",
+    "created_at": "2024-11-23T14:52:44Z",
+    "writer": "eomd******",
+    "photos": [
+     "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-image-d8ce085700959c7e.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-avatar-87d4c8e46d895b06.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 40,
+    "text_original_ko": "해외 거주중인 골린이 인데 한국에 들어 갈 일이 있어수 부모님 집으로 배송해서 해외 가지고 왔습니가. 돌고돌아 부쉬넬이라길래 가격 부담이 있지만 부쉬넬로 했습니다. 하루라도 빨리 필드에서 사용 하고 싶은데 겨울 시즌이 다가와서 내년을 기약하며 구매 했어여",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4573801031",
+    "score": 5,
+    "text_ko": "부쉬넬 카네 정품 등록 했어요!\n역시 부쉬넬이네요 측정 빨라요!\n완전 강추! 다른 브랜드 저가형 살까 하다가 최종은 부쉬넬이라 한방에 v6 질렀습니다. 앞으로 바꿀일 없을거 같아요. 굿굿",
+    "created_at": "2024-10-09T13:39:49Z",
+    "writer": "char******",
+    "photos": [
+     "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-image-c53c1e7a9c051006.webp",
+     "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-image-877fac973ae56977.webp",
+     "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-image-bcf30c9130cc7a5e.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-avatar-14e46b52b46f6ca4.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 73,
+    "text_original_ko": "부쉬넬 카네 정품 등록 했어요!\n사은품 많이주고 역시 부쉬넬이네요 측정 빨라요!\n완전 강추! 다른 브랜드 저가형 살까 하다가 최종은 부쉬넬이라 한방에 v6 질렀습니다. 앞으로 바꿀일 없을거 같아요. 굿굿",
+    "text_cut": [
+     "gift"
+    ]
+   },
+   {
+    "id": "4404192261",
+    "score": 4,
+    "text_ko": "브랜드명성에 걸맞게좋아요. 다만 제생각에는 국내산 브랜드도 이제는 측정속도나 성능,기능면에서 훨씬 가성비라고생각해요. 나 저렴하지만 성능은 부쉬넬이상인듯해요. 하지만 골프는 장비빨이니까",
+    "created_at": "2024-01-09T12:46:28Z",
+    "writer": "ss****",
+    "photos": [
+     "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-image-092ae5accbef47c5.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-avatar-6e1c65624987258a.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 95,
+    "text_original_ko": "브랜드명성에 걸맞게좋아요. 다만 제생각에는 국내산 브랜드도 이제는 측정속도나 성능,기능면에서 훨씬 가성비라고생각해요. 20만원이나 저렴하지만 성능은 부쉬넬이상인듯해요. 하지만 골프는 장비빨이니까^^",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4290668435",
+    "score": 5,
+    "text_ko": "V3 8년 사용하다가 보내줄 때가 돼서 구입했습니다.\n거리 찍히는거야 뭐 말할필요가.\n타제품 다 사용해봤는데 (니x, 보이스xx, 볼x,미x,xx나비) 부시넬은 부시넬이에요!\n엄지부분에 있는 모드 누르면 M로 전환되니까 참고하세요. 사용설명서 안읽는 1인이라 저같은 분 계실까봐\n너무 좋았어요!@@\n금방 막 굴리게 되겠지만. 당분간은 아끼면서 잘 쓰려구요!@@",
+    "created_at": "2023-07-12T04:47:10Z",
+    "writer": "king*****",
+    "photos": [
+     "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-image-f137dc67e3a87b18.webp",
+     "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-image-3533201f384b5ee0.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-avatar-d11e01c0973718e4.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "short",
+    "text_quality": 40,
+    "text_original_ko": "V3 8년 사용하다가 보내줄 때가 돼서 구입했습니다.\n거리 찍히는거야 뭐 말할필요가 … ㅋㅋㅋ\n 타제품 다 사용해봤는데 (니x, 보이스xx, 볼x,미x,xx나비) 부시넬은 부시넬이에요! 👍👍👍\n  엄지부분에 있는 모드 누르면 M로 전환되니까 참고하세요 ㅋㅋㅋ 사용설명서 안읽는 1인이라 저같은 분 계실까봐 😅😅\n 포장도 꼼꼼히 잘해주셨고, 빠른 배송도 너무 좋았어요!!@@\n 금방 막 굴리게 되겠지만 … ㅋㅋㅋ 당분간은 아끼면서 잘 쓰려구요!!@@",
+    "text_cut": [
+     "packing",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4514135313",
+    "score": 5,
+    "text_ko": "주황주황\n너무 이쁘네요\n남편 거리측정기 다른 것 쓰는데\n뷰쉬넬은 역시 부쉬넬입니다\n거리 찍는것도 너무 편하고\n찍히는 속도도 타 측정기 비해\n빨라서\n남편이 선물로 사주고 자꾸 탐을 냅니다",
+    "created_at": "2024-07-08T03:04:24Z",
+    "writer": "she2***",
+    "photos": [
+     "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-image-41b18d668921c647.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 94,
+    "text_original_ko": "주황주황\n너무 이쁘네요,\n\n남편 거리측정기 다른 것 쓰는데\n뷰쉬넬은 역시 부쉬넬입니다\n거리 찍는것도 너무 편하고\n찍히는 속도도 타 측정기 비해\n빨라서\n남편이 선물로 사주고 자꾸 탐을 냅니다 ㅋㅋ"
+   },
+   {
+    "id": "4332057697",
+    "score": 4,
+    "text_ko": "제품은 쓰던제품이라서 믿고 쓸수 있어서 좋아요.\n목요일에 받는건. 좀. 암튼 최근 3년이내 제일 오래걸린 잘쓰겠습니다.",
+    "created_at": "2023-09-14T01:29:25Z",
+    "writer": "hunt******",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/8468274357/fairwardgolf-review-avatar-20bede0a1bd7c3d7.webp",
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 11,
+    "text_original_ko": "제품은 쓰던제품이라서  믿고 쓸수 있어서 좋아요.\n단 배송은 좀 일요일에 주문해서 목요일에 받는건..좀..,..암튼 최근 3년이내 제일  오래걸린 배송이었습니다.  잘쓰겠습니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/8468274357/fairwardgolf-8468274357-001-e036369c92795476.webp",
+    "sha256": "e036369c927954760aa847c2777ad67b0ea9472ad9b8f90e394f6811a9e3b8c0",
+    "width": 1254,
+    "height": 1254
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 4000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 4,000원",
+   "lead_time": {
+    "seller_average_days": 1.4666667,
+    "product_average_days": 1.0,
+    "today_cutoff": "17:00",
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 100,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261107_121/17940133328125134D_PNG/image.png?type=w848",
+   "https://www.bushnellgolfkorea.co.kr/data/SmartEditContent/20260202173930_8407_1.jpg",
+   "https://shop-phinf.pstatic.net/20261107_160/17940131830794SuXL_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261107_33/17940131929156i64A_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261107_163/1794013272251wWWi9_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261107_164/1794013280797voFyz_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261107_17/1794013287544qEnoR_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261107_187/1794013299014Lp3UE_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261107_36/1794013306095IL8Yd_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261107_208/1794013312467tjIGL_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261107_135/1794013320404A9tdf_PNG/image.png?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "부쉬넬 투어 V7 SHIFT 거리측정기 V7"
+    },
+    {
+     "where": "description_image",
+     "text": "CR2 배터리 1개"
+    }
+   ],
+   "batteries": "removable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:f4af8c1a46cbc0c2",
+   "kind": "title",
+   "ko": "부쉬넬 투어 V7 SHIFT 거리측정기 V7"
+  },
+  {
+   "id": "brand:071b1397140454f7",
+   "kind": "brand",
+   "ko": "부쉬넬"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:071b1397140454f7",
+   "kind": "spec_value",
+   "ko": "부쉬넬"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "review:542ab7295e54ed00",
+   "kind": "review",
+   "ko": "해외 거주중인 골린이 인데 한국에 들어 갈 일이 있어수 부모님 집으로 해외 가지고 왔습니가. 돌고돌아 부쉬넬이라길래 가격 부담이 있지만 부쉬넬로 했습니다. 하루라도 빨리 필드에서 사용 하고 싶은데 겨울 시즌이 다가와서 내년을 기약하며 구매 했어여"
+  },
+  {
+   "id": "review:d0d7057e0dae9891",
+   "kind": "review",
+   "ko": "부쉬넬 카네 정품 등록 했어요!\n역시 부쉬넬이네요 측정 빨라요!\n완전 강추! 다른 브랜드 저가형 살까 하다가 최종은 부쉬넬이라 한방에 v6 질렀습니다. 앞으로 바꿀일 없을거 같아요. 굿굿"
+  },
+  {
+   "id": "review:aec2196879881981",
+   "kind": "review",
+   "ko": "브랜드명성에 걸맞게좋아요. 다만 제생각에는 국내산 브랜드도 이제는 측정속도나 성능,기능면에서 훨씬 가성비라고생각해요. 나 저렴하지만 성능은 부쉬넬이상인듯해요. 하지만 골프는 장비빨이니까"
+  },
+  {
+   "id": "review:eef139d8ab663f55",
+   "kind": "review",
+   "ko": "V3 8년 사용하다가 보내줄 때가 돼서 구입했습니다.\n거리 찍히는거야 뭐 말할필요가.\n타제품 다 사용해봤는데 (니x, 보이스xx, 볼x,미x,xx나비) 부시넬은 부시넬이에요!\n엄지부분에 있는 모드 누르면 M로 전환되니까 참고하세요. 사용설명서 안읽는 1인이라 저같은 분 계실까봐\n너무 좋았어요!@@\n금방 막 굴리게 되겠지만. 당분간은 아끼면서 잘 쓰려구요!@@"
+  },
+  {
+   "id": "review:b9db729d973b93f5",
+   "kind": "review",
+   "ko": "주황주황\n너무 이쁘네요\n남편 거리측정기 다른 것 쓰는데\n뷰쉬넬은 역시 부쉬넬입니다\n거리 찍는것도 너무 편하고\n찍히는 속도도 타 측정기 비해\n빨라서\n남편이 선물로 사주고 자꾸 탐을 냅니다"
+  },
+  {
+   "id": "review:91c78948a542d32e",
+   "kind": "review",
+   "ko": "제품은 쓰던제품이라서 믿고 쓸수 있어서 좋아요.\n목요일에 받는건. 좀. 암튼 최근 3년이내 제일 오래걸린 잘쓰겠습니다."
+  }
+ ]
+}

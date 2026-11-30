@@ -25,6 +25,13 @@ as before), and two that say nothing: Amazon's "배터리 포함 | 아니요" (9
 2026-11-28, multi-packs sold as listed, with their sidecars: Heal Creek's "[1+1]" travel covers 11146858238 (two soft
 covers in one carton, 1100 / 1400 g, 38 x 28 x 16 cm) and 김영주골프's "1+1" pants 13094035472 (two pairs, note
 multi_pack, product.pack).
+2026-11-30, the Laser Rangefinders' pilot of 30 (50002814), with their sidecars (9984706070 and 13199738963 too, the
+picklist's AAA losing to a charging row, added before without them): the battery only in the description images'
+OCR, Bushnell Tour V7 SHIFT 8468274357 ('CR2 배터리 1개': removable, note battery_from_images) and Voice Caddie SL MINI
+13278770181 ('리튬 이온 USB-C 충전식배터리': rechargeable); Dormie T200 11863876681 (the option value '골프거리측정기
+단품(+0)' loses '(+0)', the axis 'T200' noted option_name_placeholder); Nikon Coolshot Pro 2 8702320235 (CR2 taken
+out, review 5014548015's '기본 배터리가 있어서...' sentence cut); R2G MATE X AI 13636083289 (review 5067894747's gift
+sentence '서비스로 ... 챙겨주시다니' cut).
 
 fixtures/description_images/<product id>.json: the description images' OCR sidecars of the same products
 (description_images.py with RapidOCR on the images downloaded 2026-11-07), read by the transform as

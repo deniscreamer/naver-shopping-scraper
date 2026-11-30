@@ -1,0 +1,480 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102516687:13278770181",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 1 trimmed"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "리튬 이온 USB-C 충전식배터리"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/best_company/products/13278770181",
+  "channel_no": "102516687",
+  "product_id": "13278770181",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "보이스캐디 SL MINI 오토핀 레이저 골프거리측정기 (전용 파우치 포함)+볼빅 VIK3 골프공 1더즌",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "화이트",
+     "블랙"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"화이트\"]",
+    "naver_variant_id": "57002919955",
+    "options_ko": [
+     "화이트"
+    ],
+    "price_krw": 351000,
+    "price_usd": "351.00",
+    "sku": "FW-b3812c12a5d1c2fc8520b68f",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"블랙\"]",
+    "naver_variant_id": "57002919956",
+    "options_ko": [
+     "블랙"
+    ],
+    "price_krw": 351000,
+    "price_usd": "351.00",
+    "sku": "FW-682bc08c39f013093783a1f3",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 351000,
+   "original_krw": 397010,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "국산"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.79,
+   "count": 103
+  },
+  "reviews": [
+   {
+    "id": "5086725102",
+    "score": 5,
+    "text_ko": "사용법을 잘 몰라서 헤맸네요. 전원버튼을 꾹 누른 상태에서 깃발과 먼 곳을 번갈아 봐줘야 깃발에 타겟이 갔을때 진동이 오네요. 손이 떨려서 깃발이 정확히 안찍혀서 라운딩때 애먹었어요. 볼투핀은 아직도 사용법을 잘 모르겠어요. 여자 손에도 작게 느껴지니 진짜 미니하고 슬림합니다.",
+    "created_at": "2026-10-19T00:40:23Z",
+    "writer": "nana*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-ffd6153e8a63b1df.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-avatar-6da0ea37b3fd6016.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "사용법을 잘 몰라서 헤맸네요. 전원버튼을 꾹 누른 상태에서 깃발과 먼 곳을 번갈아 봐줘야 깃발에 타겟이 갔을때 진동이 오네요. 손이 떨려서 깃발이 정확히 안찍혀서 라운딩때 애먹었어요. 볼투핀은 아직도 사용법을 잘 모르겠어요^^;; 여자 손에도 작게 느껴지니 진짜 미니하고 슬림합니다."
+   },
+   {
+    "id": "5037507833",
+    "score": 4,
+    "text_ko": "빠르게 잘받았어요.\n너무작고이뻐서 좋아요.\n근데 앱연동되는게 2개는 안된다는게 단점이네요.\n당연히되는줄알고 구매했어요.\nT11시계형도 쓰고있었거든요.",
+    "created_at": "2026-08-06T08:26:23Z",
+    "writer": "momg****",
+    "photos": [
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-cb3423f5c07eba30.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-avatar-9859cc7308c51a0f.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 90,
+    "text_original_ko": "빠르게 잘받았어요^^\n너무작고이뻐서 좋아요.\n근데 앱연동되는게 2개는 안된다는게 단점이네요.\n당연히되는줄알고 구매했어요.\nT11시계형도 쓰고있었거든요."
+   },
+   {
+    "id": "4971581111",
+    "score": 5,
+    "text_ko": "미리 알아보고 구입한거라 제품보고 역시 마음에 들었어요. 미니멀해도 딱 필요한부분이 다 채워져있네요. 빨리 필드나가서 써보고 싶어요",
+    "created_at": "2026-05-08T10:00:23Z",
+    "writer": "ymo2***",
+    "photos": [
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-a14a26641c24ffd9.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-avatar-e1139eb340e4fe20.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 49,
+    "text_original_ko": "미리 알아보고 구입한거라 제품보고 역시 마음에 들었어요. 미니멀해도 딱 필요한부분이 다 채워져있네요. 빨리 필드나가서 써보고 싶어요 ㅎ"
+   },
+   {
+    "id": "4970493042",
+    "score": 5,
+    "text_ko": "첨에 갤럭시골프에디션 사용했는데\n배터리가 너뮤 빨리 달았거든요.\n몇 홀 못 치고 꺼져버려서\n보이스캐디 구매했어요\n명성답게 사용법도 쉽고\n거리측정 잘 되네요! 강추",
+    "created_at": "2026-05-07T07:38:08Z",
+    "writer": "0169*******",
+    "photos": [
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-dd085c015b0d2910.webp",
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-e13d980bc604577b.webp",
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-9e3559ced57ab504.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-avatar-eb420b220a405fc8.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 72,
+    "text_original_ko": "첨에 갤럭시골프에디션 사용했는데\n배터리가 너뮤 빨리 달았거든요 ㅜ\n몇 홀 못 치고 꺼져버려서ㅜ \n보이스캐디 구매했어요\n 명성답게 사용법도 쉽고\n거리측정 잘 되네요~~~~~!강추"
+   },
+   {
+    "id": "5064818836",
+    "score": 5,
+    "text_ko": "왔어요\n화질도 좋고 선명하고 사용하기 좋아요\n다만 아직 익숙하지 않아 흔들려서 초점을 잘 못잡았는데 몇번하다보니 훨 익숙해지네요\n페어웨이나 그린 언둘레이션 볼수 있어 너무 좋아요",
+    "created_at": "2026-09-15T01:02:33Z",
+    "writer": "sin9***",
+    "photos": [],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 59,
+    "text_original_ko": "포장 꼼꼼하게 되어 배송 되어 왔어요\n화질도 좋고 선명하고 사용하기  좋아요\n다만 아직 익숙하지 않아 흔들려서 초점을 잘  못잡았는데 몇번하다보니 훨 익숙해지네요 \n페어웨이나 그린 언둘레이션 볼수 있어 너무 좋아요",
+    "text_cut": [
+     "packing",
+     "shipping"
+    ]
+   },
+   {
+    "id": "5000158578",
+    "score": 5,
+    "text_ko": "거리측정이 쉽고 정확하게 화면에 표시되어 사용하기 편리해요. 전용앱과 연결후 화면에보이는 그린과 각홀맵에 캐디가 탐내하는걸. 이거 보이스캐디 미니야 하구 알려줬어요 덕분에 즐거운라운딩. 스코어는 난 몰라요",
+    "created_at": "2026-06-16T13:27:06Z",
+    "writer": "park********",
+    "photos": [
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-995d8287376f63fd.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 2,
+    "text_grade": "full",
+    "text_quality": 97,
+    "text_original_ko": "거리측정이 쉽고 정확하게 화면에 표시되어 사용하기 편리해요. 전용앱과 연결후 화면에보이는 그린과 각홀맵에 캐디가 탐내하는걸 ...이거 보이스캐디 미니야 하구 알려줬어요 덕분에 즐거운라운딩.., 스코어는 난 몰라요"
+   },
+   {
+    "id": "4996743950",
+    "score": 5,
+    "text_ko": "제품 콤팩트한 사이즈라 필드에서 걸리적 거리지 않을것 같아서 좋습니다. 다양한 기능도 있어서 꽤 쓸만할것같습니다. 추천합니다.",
+    "created_at": "2026-06-12T00:39:36Z",
+    "writer": "meto***",
+    "photos": [
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-63407cdf876d9099.webp",
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-830bd3c3f67b96ad.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 48
+   },
+   {
+    "id": "4973496633",
+    "score": 5,
+    "text_ko": "컴팩트해서 손에 쏙 들어와요. 거리측정도 잘 되고 특히 음성인식기능 너무 편해요! 버튼인식은 손이 떨려서 몇번씩 재측정하게 되는데 음성으로 측정하니깐 확실히 정확해요!",
+    "created_at": "2026-05-11T02:55:12Z",
+    "writer": "rosa***",
+    "photos": [
+     "collected/50002788-fixtures/images/13278770181/fairwardgolf-review-image-a31cbc116a1dd987.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 72,
+    "text_original_ko": "컴팩트해서 손에 쏙 들어와요. 거리측정도 잘 되고 특히 음성인식기능 너무 편해요~!! 버튼인식은 손이 떨려서 몇번씩 재측정하게 되는데 음성으로 측정하니깐 확실히 정확해요~!!"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13278770181/fairwardgolf-13278770181-001-99e6637f5cd21294.webp",
+    "sha256": "99e6637f5cd21294e5d8ecb0cdd9d941a766d04208a0cd48f3fab229f319db0f",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": 5000,
+   "policy_text": "제주 추가 5,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.3409091,
+    "product_average_days": 2.0,
+    "today_cutoff": "13:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": 93,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260320_294/1773979552380pX7LN_PNG/81552653717864607_2075935944.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260320_224/1773979552400sYowF_PNG/7322660058940436_1982349800.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260320_130/1773979552389t4bb9_PNG/62702093625752036_1919767696.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260320_250/17739795739380danN_PNG/SL_%EB%AF%B8%EB%8B%88_1.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260320_95/1773979666246Y4CaC_PNG/SL%EB%AF%B8%EB%8B%88_%EB%A9%94%EC%9D%B8_%EC%88%98%EC%A0%95.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260507_87/1778123879864Cqr5W_PNG/%EB%B3%B4%EC%9D%B4%EC%8A%A4%EC%BA%90%EB%94%94_%EC%A0%9C%ED%92%88%EC%82%AC%EC%96%91-008.png?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "디 SL MINI 오토핀 레이저 골프거리측정기 (전용 파우치 포함)+볼빅 VIK3 골프공 1더즌"
+    },
+    {
+     "where": "description_image",
+     "text": "리튬 이온 USB-C 충전식배터리"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:eae79b1410391c27",
+   "kind": "title",
+   "ko": "보이스캐디 SL MINI 오토핀 레이저 골프거리측정기 (전용 파우치 포함)+볼빅 VIK3 골프공 1더즌"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:4b6304d7eb9d5185",
+   "kind": "option_value",
+   "ko": "화이트"
+  },
+  {
+   "id": "option_value:91f171f68356ec23",
+   "kind": "option_value",
+   "ko": "블랙"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:2c9897140d6cbb96",
+   "kind": "spec_value",
+   "ko": "국산"
+  },
+  {
+   "id": "review:ac3d62acf866a10c",
+   "kind": "review",
+   "ko": "사용법을 잘 몰라서 헤맸네요. 전원버튼을 꾹 누른 상태에서 깃발과 먼 곳을 번갈아 봐줘야 깃발에 타겟이 갔을때 진동이 오네요. 손이 떨려서 깃발이 정확히 안찍혀서 라운딩때 애먹었어요. 볼투핀은 아직도 사용법을 잘 모르겠어요. 여자 손에도 작게 느껴지니 진짜 미니하고 슬림합니다."
+  },
+  {
+   "id": "review:85f5a5d115c7384e",
+   "kind": "review",
+   "ko": "빠르게 잘받았어요.\n너무작고이뻐서 좋아요.\n근데 앱연동되는게 2개는 안된다는게 단점이네요.\n당연히되는줄알고 구매했어요.\nT11시계형도 쓰고있었거든요."
+  },
+  {
+   "id": "review:cfd700bb0978674b",
+   "kind": "review",
+   "ko": "미리 알아보고 구입한거라 제품보고 역시 마음에 들었어요. 미니멀해도 딱 필요한부분이 다 채워져있네요. 빨리 필드나가서 써보고 싶어요"
+  },
+  {
+   "id": "review:f166be559e0a23ab",
+   "kind": "review",
+   "ko": "첨에 갤럭시골프에디션 사용했는데\n배터리가 너뮤 빨리 달았거든요.\n몇 홀 못 치고 꺼져버려서\n보이스캐디 구매했어요\n명성답게 사용법도 쉽고\n거리측정 잘 되네요! 강추"
+  },
+  {
+   "id": "review:85e39f9649753b69",
+   "kind": "review",
+   "ko": "왔어요\n화질도 좋고 선명하고 사용하기 좋아요\n다만 아직 익숙하지 않아 흔들려서 초점을 잘 못잡았는데 몇번하다보니 훨 익숙해지네요\n페어웨이나 그린 언둘레이션 볼수 있어 너무 좋아요"
+  },
+  {
+   "id": "review:bbf357481b70d2c6",
+   "kind": "review",
+   "ko": "거리측정이 쉽고 정확하게 화면에 표시되어 사용하기 편리해요. 전용앱과 연결후 화면에보이는 그린과 각홀맵에 캐디가 탐내하는걸. 이거 보이스캐디 미니야 하구 알려줬어요 덕분에 즐거운라운딩. 스코어는 난 몰라요"
+  },
+  {
+   "id": "review:4b22c282bddcab12",
+   "kind": "review",
+   "ko": "제품 콤팩트한 사이즈라 필드에서 걸리적 거리지 않을것 같아서 좋습니다. 다양한 기능도 있어서 꽤 쓸만할것같습니다. 추천합니다."
+  },
+  {
+   "id": "review:dbe3a35fce480a39",
+   "kind": "review",
+   "ko": "컴팩트해서 손에 쏙 들어와요. 거리측정도 잘 되고 특히 음성인식기능 너무 편해요! 버튼인식은 손이 떨려서 몇번씩 재측정하게 되는데 음성으로 측정하니깐 확실히 정확해요!"
+  }
+ ]
+}

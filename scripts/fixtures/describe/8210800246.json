@@ -1,0 +1,546 @@
+{
+ "prepared": {
+  "key": "fairwardgolf:naver:101477719:8210800246",
+  "shop": "fairwardgolf",
+  "status": "ready",
+  "source": {
+   "category_id": "50002814",
+   "product_id": "8210800246"
+  },
+  "notes": [
+   {
+    "code": "reviews_cleaned"
+   }
+  ],
+  "product": {
+   "title_ko": "알투지 메이트 프로 26년형 삼각측정 레이저 골프 거리측정기 R2G MATE PRO",
+   "brand_ko": "R2G",
+   "specs": [
+    {
+     "label_ko": "제조사",
+     "value_ko": "알투지피플"
+    },
+    {
+     "label_ko": "브랜드",
+     "value_ko": "R2G"
+    },
+    {
+     "label_ko": "모델명",
+     "value_ko": "R2G"
+    },
+    {
+     "label_ko": "원산지",
+     "value_ko": "기타국가"
+    },
+    {
+     "label_ko": "측정거리",
+     "value_ko": "3~1000m"
+    },
+    {
+     "label_ko": "배율",
+     "value_ko": "6배율"
+    },
+    {
+     "label_ko": "종류",
+     "value_ko": "레이저형"
+    },
+    {
+     "label_ko": "부가기능",
+     "value_ko": "USB충전식, 레이저사용, 방수, 거리보정기능, 졸트(진동)기능, 배터리잔량표시, 핀시커(근거리우선), 연속스캔, 거리우선모드, 비거리측정, 측정단위변환기능(m/yb), 충전식"
+    },
+    {
+     "label_ko": "배터리",
+     "value_ko": "내장배터리"
+    },
+    {
+     "label_ko": "출시",
+     "value_ko": "2026년형"
+    },
+    {
+     "label_ko": "무게",
+     "value_ko": "153g"
+    }
+   ],
+   "facts": [],
+   "options": [
+    {
+     "name_ko": "Color Option",
+     "values_ko": [
+      "MATE PRO 화이트 (벨트통과형 파우치)",
+      "MATE PRO 퍼플 (벨트통과형 파우치)",
+      "MATE PRO 그린 (벨트통과형 파우치)"
+     ]
+    }
+   ],
+   "addons": [],
+   "description_ko": null,
+   "description_images_text": {
+    "blocks": 49,
+    "chars": 6216,
+    "dropped": {
+     "fragment": 21,
+     "low_confidence": 5,
+     "photo_label": 25,
+     "promo": 2,
+     "repeat": 17,
+     "shop_policy": 2,
+     "store_name": 4
+    },
+    "en": "translation/8210800246/description_images.en.json",
+    "ko": "translation/8210800246/description_images.ko.json",
+    "sha256": "2e611114c5cdc23517de925887d91e17b1b0439fa9799d6db9da18d4adf3871f",
+    "state": "to_translate"
+   },
+   "variants": [
+    {
+     "options_ko": [
+      "MATE PRO 화이트 (벨트통과형 파우치)"
+     ],
+     "price_krw": 369000,
+     "available": true
+    },
+    {
+     "options_ko": [
+      "MATE PRO 퍼플 (벨트통과형 파우치)"
+     ],
+     "price_krw": 369000,
+     "available": true
+    },
+    {
+     "options_ko": [
+      "MATE PRO 그린 (벨트통과형 파우치)"
+     ],
+     "price_krw": 369000,
+     "available": true
+    }
+   ]
+  }
+ },
+ "translated": {
+  "key": "fairwardgolf:naver:101477719:8210800246",
+  "status": "translated",
+  "en": {
+   "brand:ce1d74e935a200a9": "R2G",
+   "option_name:bb2a19be3ec042d8": "Color Option",
+   "option_value:0befcaec5704b721": "MATE PRO White (Belt-Loop Pouch)",
+   "option_value:2f6f95224d3989d5": "MATE PRO Purple (Belt-Loop Pouch)",
+   "option_value:8a83fb38fdc99164": "MATE PRO Green (Belt-Loop Pouch)",
+   "spec_label:2e6adf4ec98d6823": "Type",
+   "spec_label:35f5385457736f8b": "Weight",
+   "spec_label:39e6367e342276f0": "Additional Features",
+   "spec_label:3ecc0ce552283c4e": "Manufacturer",
+   "spec_label:45ecef3c70c3d0be": "Model",
+   "spec_label:559380a1cea8a17c": "Brand",
+   "spec_label:56e6e1bc38323f62": "Magnification",
+   "spec_label:5e29d5dcb84b4546": "Battery",
+   "spec_label:765723acfadff305": "Country of Origin",
+   "spec_label:80d324eb7737361d": "Range",
+   "spec_label:84af996296131844": "Release Date",
+   "spec_value:46d02a48fd99e8a1": "3~1000m",
+   "spec_value:57e89e395a45412f": "6x Magnification",
+   "spec_value:57f94c2d56dee471": "Other Countries",
+   "spec_value:65e3fa40ade764e8": "USB Rechargeable, Laser, Waterproof, Slope Compensation, Jolt (Vibration), Battery Level Indicator, Pin Seeker (Nearest Target Priority), Continuous Scan, Distance Priority Mode, Distance Measurement, Unit Conversion (m/yd), Rechargeable",
+   "spec_value:794ca096906d5b13": "Laser",
+   "spec_value:a7e9e25eb89a5db9": "Built-in battery",
+   "spec_value:bbdc0e02ed8b910f": "R2G People",
+   "spec_value:ce1d74e935a200a9": "R2G",
+   "spec_value:d2847eec48025ab4": "153g",
+   "spec_value:f36c488b8e796503": "2026",
+   "title:9a4ec400b60e2b5a": "R2G MATE PRO Laser Rangefinder with Triangulation"
+  }
+ },
+ "blocks": [
+  {
+   "id": "b01",
+   "kind": "text",
+   "image": 1,
+   "text": "고객이 직접 남긴 리얼후기!\n사용자총평점 / 추천키워드\n빠른거리측정\n우수한품질\n4.89 / 유명한제품\n베스트 포토 네이버 구매 고객의 실제 리뷰 이미지입니다.",
+   "key": "a275522481d603b1",
+   "shared": 1
+  },
+  {
+   "id": "b02",
+   "kind": "table",
+   "image": 1,
+   "text": "P2C | R2G | R2G",
+   "key": "d642d39d792f02c8",
+   "shared": 1
+  },
+  {
+   "id": "b03",
+   "kind": "text",
+   "image": 1,
+   "text": "ROAD2COF\n상품 구매 리뷰 / 매주 최신 리뷰로 업데이트 됩니다.",
+   "key": "968ca119e6f587d2",
+   "shared": 1
+  },
+  {
+   "id": "b04",
+   "kind": "table",
+   "image": 1,
+   "text": "5 | 정확한 측정 | 유명한 브랜드",
+   "key": "71bb255d168f839f",
+   "shared": 1
+  },
+  {
+   "id": "b05",
+   "kind": "text",
+   "image": 1,
+   "text": "ranI****26.11.27\n이번 골프 모임에서 1등 상품으로 거리 측정기를 준비했네\n요. / 유명한 제품이다 보니 별 고민 없이 선택했어요.잘 쓰\n겠습니다.감사합니다",
+   "key": "936bf0c08e21590a",
+   "shared": 1
+  },
+  {
+   "id": "b06",
+   "kind": "table",
+   "image": 1,
+   "text": "5 | 정확한 거리 측정 | 고급스러운 디자인",
+   "key": "9a42a18466e0c972",
+   "shared": 1
+  },
+  {
+   "id": "b07",
+   "kind": "text",
+   "image": 1,
+   "text": "yuri****26.11.23\n적당한 무게감과 컬러가 주는 시각이 너무 좋네요 거리도\n빨리 측정되고 최고입니다초록색 켤러도 너무 고급지 |네",
+   "key": "8b334ca6df0c19a2",
+   "shared": 1
+  },
+  {
+   "id": "b08",
+   "kind": "table",
+   "image": 1,
+   "text": "5 | 휴대성 | 디자인",
+   "key": "e8b463831f5f1b6b",
+   "shared": 1
+  },
+  {
+   "id": "b09",
+   "kind": "text",
+   "image": 1,
+   "text": "sun7*****26.11.23\n사이즈가 들고다니기 너무좋고 너무예뻐요.실리콘케이스\n께요! / mi\n높은 만족도 / 사용 용이성\nrlag*******26.11.22\n결혼기념일 선물로 남편 한테 선물했는데 엄청 좋아해요.\n거리측정기 잘 몰라서 리뷰 젤많은거로 샀는데 엄청 좋다\n고 엄청 좋아하네요!",
+   "key": "64e20124998d639c",
+   "shared": 1
+  },
+  {
+   "id": "b10",
+   "kind": "text",
+   "image": 2,
+   "text": "정오 역광",
+   "key": "ba81e747cb2f5acc",
+   "shared": 1
+  },
+  {
+   "id": "b11",
+   "kind": "table",
+   "image": 2,
+   "text": "타사 | R2G",
+   "key": "aa69eb7789d39077",
+   "shared": 1
+  },
+  {
+   "id": "b12",
+   "kind": "text",
+   "image": 2,
+   "text": "화면이 뿌영게 들뜸 / 한낮 필드에서도 안정적인 시야\n산그늘/흐린날\nR2G / SLOPE\n타사\n배경과 슷자가 겹쳐보임 / 뚜렷한 고대비 2Color UI\n빠른 타겟팅\n화면 이동 시 미세한 잔상 발생 / 움직임에도빠른 타겟팅\n야간 라운드\n빛 번짐으로 인한 눈의 피로도 증가 / 야간에도 선명한 가독성\nR2G의 2 Color OLED,\n무엇이 다른가요?\nR2G는 정밀도와 완성도에서 세계적인 평가를 받고 있는\n일본의 광학 기술력을 선택했습니다.\n오래 보고 있어도 편안한 시야와 순도 높은 색 구현력.\n그 미세한 차이가 사용감을 좌우하는 핵심 기술입니다.\n단순히 보는 것을 넘어,'골퍼의 시야'를 연구했습니다.\nMATE PRO는 R2G의 철학과 독보적인 기술력이 담긴\n정교한 광학 장비로서 라운드의 품격을 높입니다.",
+   "key": "5903a6bd06983f72",
+   "shared": 1
+  },
+  {
+   "id": "b13",
+   "kind": "table",
+   "image": 3,
+   "text": "멀티 메이트 모드 | 초고속 측정 | 2 Color OLED | 풀메탈바디",
+   "key": "3cc9a3beeb98da62",
+   "shared": 1
+  },
+  {
+   "id": "b14",
+   "kind": "text",
+   "image": 3,
+   "text": "콤팩트 디자인 / 핀캐쳐 / 스마트 졸트\n최적의 그립감 / 손 떨림 보정 / 측정 시 진동 알림\n슬로프모드 / 어프로치 기능 / 내장형 배터리\n실제 거리 공략 / 소수점 표기로 / C-Type 충전으로\n더욱 정밀한 샷 / 최대 13,000회 측정\n따라올 수없는 디테일,\n풀메탈바디\n0.1mm의 오차도 / 허용하지 않는 정교한 C컷팅 디테일과\n일렁이는 빛이 매끄럽게 흐르는 풀메탈 바디의 우아함\n정교한\nC컷팅 디테일\n완벽한 곡선으로\n부드러운 그립\n이음새 없는 심리스 공법\n고품질 알루미늄을 통째로 가공하여 충격에 취약한 연결 부위가 없는 일체형으로,\n정밀 부품을 보호하며 무결점의 견고함을 구현합니다.\n오차 없는 완벽한 정밀도\n모서리마다 적용된 정교한 C컷팅과 정밀한 규격으로\n세련된 입체감과 매끄러운 터치감까지 동시에 잡았습니다.\n최적화된 무게 중심\n0.1mm단위까지 연구하여 찾아낸 최적의 두께에\n불필요한 무게는 덜어내고,구조적 강성은 그대로 살렸습니다.\n손에 쥐었을 때'단단하고 안정적인 그립감'을 선사합니다.\n컬러로 / 퀄리티업!\n3 / Metallic Colors\n빛에따라 / 은은하게 / 변화하는\n메탈 컬러 특 / 특유의 / 색감에 / 반하실 / 거예요.",
+   "key": "cfa707bc21e3f119",
+   "shared": 1
+  },
+  {
+   "id": "b15",
+   "kind": "text",
+   "image": 4,
+   "text": "대구경 / 렌즈",
+   "key": "1a3e22d74b10a6a0",
+   "shared": 1
+  },
+  {
+   "id": "b16",
+   "kind": "table",
+   "image": 4,
+   "text": "광폭 | 시야각 | 7.3'로",
+   "key": "b19f81157a0e7f88",
+   "shared": 1
+  },
+  {
+   "id": "b17",
+   "kind": "text",
+   "image": 4,
+   "text": "한눈에들어오는 핀\n거리측정기의  / 첫번째 조건,란 / 렌즈.\nMATE PRO는 업계 최고 수준의 렌즈 크기와 시야각으로\n더욱 밝고 빠르게 핀을 찾을 수 있습니다.",
+   "key": "a3d6ff473b34d8c5",
+   "shared": 1
+  },
+  {
+   "id": "b18",
+   "kind": "table",
+   "image": 4,
+   "text": "일반렌즈 FOV 6~7° | MATE PRO FOV 7.3",
+   "key": "010e70ea3d6a478e",
+   "shared": 1
+  },
+  {
+   "id": "b19",
+   "kind": "text",
+   "image": 4,
+   "text": "좁고 답답한 시야 / 넓고 시원한 시야\n어둡고 흐릿함 / 밝고 선명함",
+   "key": "808058643f15c81f",
+   "shared": 1
+  },
+  {
+   "id": "b20",
+   "kind": "text",
+   "image": 5,
+   "text": "직관적인 / 측정 / 피드백\n스마트 / 졸트\n측정 / 상황을 구분하여 / 명확하게 진동하는 / 기능으로\n신뢰도 있는 / 정보를 빠르게 캐치할 수 있습니다.\n일반 측정시\n1회 진동\n핀 캐쳐 측정 시\n2회 진동 / MW",
+   "key": "61852c1eab1d4251",
+   "shared": 1
+  },
+  {
+   "id": "b21",
+   "kind": "text",
+   "image": 6,
+   "text": "거리측정 / 기본기,\n슬로프 / 드모드\n어떤 / 지형에서도 / 실제 공략거리를 정확하게.\n레이아웃의 오르막/내리막 경사가 반영된\n슬로프모드OFF시\n'보정 거리'를 안내합니다.슬로프 모드 OFF 시 / LED 점등\n'직선거리'만을 제공하며 공식 경기에 활용 가능합니다.\n보정거리\n높이\n실제거리\n수평거리",
+   "key": "44de6b2eda40126c",
+   "shared": 1
+  },
+  {
+   "id": "b22",
+   "kind": "text",
+   "image": 7,
+   "text": "숫게임\n100m / 이내부터는\n소수점까지 / 확인하세요.\n정확한 어프로치샷을 / 위해 / 측정 거리가",
+   "key": "e78de6e4cd1eccb3",
+   "shared": 1
+  },
+  {
+   "id": "b23",
+   "kind": "table",
+   "image": 7,
+   "text": "100m(Y) | 이내일 | 때는",
+   "key": "035e8986925f08bf",
+   "shared": 1
+  },
+  {
+   "id": "b24",
+   "kind": "text",
+   "image": 7,
+   "text": "정확한 어프로치샷을 위해 / 측정 / 거리가\n100m(Y)이내일 / 때는\n소수점 아래 한 자리(10cm)까지 표기됩니다.\n프로의 / 세밀한 감각을 숫자로 혹 / 확인하세요.",
+   "key": "479c3e1e0badbdea",
+   "shared": 1
+  },
+  {
+   "id": "b25",
+   "kind": "text",
+   "image": 8,
+   "text": "C-Type 충전,",
+   "key": "9e14dbc5931548ee",
+   "shared": 1
+  },
+  {
+   "id": "b26",
+   "kind": "table",
+   "image": 8,
+   "text": "완충시 최대 | 13,000회 | 측정",
+   "key": "b189ee23fa4e1c44",
+   "shared": 1
+  },
+  {
+   "id": "b27",
+   "kind": "text",
+   "image": 8,
+   "text": "배터리 교체가 필요 없는 충전형 배터리로 편리하게\n오랫동안 사용할 수 있습니다.\n(사용 환경에 따라 최대 측정 횟수는 달라질 수 있습니다.)\n빈틈없는 보호를 위한",
+   "key": "5a8e762ad026a1e7",
+   "shared": 1
+  },
+  {
+   "id": "b28",
+   "kind": "table",
+   "image": 8,
+   "text": "R2G | R2G",
+   "key": "bd364c7abeae1a08",
+   "shared": 1
+  },
+  {
+   "id": "b29",
+   "kind": "text",
+   "image": 8,
+   "text": "외부 오염에 강한 고급 인조가죽과 부드러운 극세사 안감을 사용해\n핸드메이드로 정교하게 제작한 전용 파우치를 제공합니다.\n'착'달라붙는 마그네틱 클로저로 MATE PRO를 편하고 안전하게 보관하세요.\n*별매품'MATE PRO 전용 마그넷 실리콘 케이스'제품과도 호환됩니다.\n*제품 컬러와 일체감이 높은 컬러의 파우치로 제공됩니다.(임의 변경 불가)\n[퍼플,다크그린→ 블랙 파우치/화이트 → 화이트 파우치]\nAocess to the World\nIEC 60825-1\nSafety of laser products -\nPart 1: Equipment classification and requirements\nReport reference No. / EDG2302230159L00101R\nTested by. / Tim Zhou / Tim Zhouo\nApproved by. / June Luo / une",
+   "key": "5cd7b96fe785eaed",
+   "shared": 1
+  },
+  {
+   "id": "b30",
+   "kind": "table",
+   "image": 8,
+   "text": "Date of issue | March 15, 2023 | RESTING",
+   "key": "21834ec26329b06a",
+   "shared": 1
+  },
+  {
+   "id": "b31",
+   "kind": "text",
+   "image": 8,
+   "text": "Contents / 13 pages\nName / EMTEK(Dongguan) CO., LTD.\n-1&2F., Building 2, Zone A, Zhongda Marine Biotechnology\nAddress / Research and Development Base, No. 9, Xincheng Avenue,\nSongshanhu High-technology Industrial Development Zone,\nTesting location / Same as above\nApplicant name / R2G PEOPLE CO.,Ltd.\nAddress / 1F, 135, Poseunggongdan-ro 117beon-gil, Poseung-eup,\nPyeongtaek-si, Gyeonggi-do, Republic of Korea\nManufacturer name / R2G PEOPLE CO.,Ltd.\nAddress . / 1F, 135, Poseunggongdan-ro 117beon-gil, Poseung-eup.\nFactory name / R2G PEOPLE CO.,Ltd.\nAddress / 1F, 135, Poseunggongdan-ro 117beon-gi, Poseung-eup,\nStandard. / IEC 60825-1:2014\nTest procedure / Safety\nProduct name. / Golf Laser Rangefinder\nModel and/or type reference / : Mate Pro\nProduct name.. / Golf Laser Rangefinder\nRating(s) / :DC3.7V battery",
+   "key": "623ed30632c18d8b",
+   "shared": 1
+  },
+  {
+   "id": "b32",
+   "kind": "text",
+   "image": 9,
+   "text": "93.2mm / 35mm",
+   "key": "3fd4be5e7b08a81c",
+   "shared": 1
+  },
+  {
+   "id": "b33",
+   "kind": "table",
+   "image": 9,
+   "text": "57mm | R2G",
+   "key": "e74c4c4db98ec3db",
+   "shared": 1
+  },
+  {
+   "id": "b34",
+   "kind": "text",
+   "image": 9,
+   "text": "Size:93.2 x 57 x 35mm / Weight :153g\n제품각부명칭\n전원/측정 버튼 / 포커스 다이얼\n메이트모드 버튼\n모드(설정)버튼\nLED 표시등\n•논슬로프모드\n•충전상태표시 / 접안렌즈\n레이저 수신부\n(대물렌즈)\n레이저 발신부\nUSB 충전 포트\n화면 표시 안내\n목표물 조준선 / 메이트 모드\n슬로프모드 / 배터리 잔량\n핀캐쳐 / 밝기 조절 모드\n측정 거리 / 측정 단위\n√보정 거리(슬로프 모드) / √M(미터)\n√실제 거리(논 슬로프 모드) / √Y(야드)\n고도차 / 실제거리\n√슬로프 모드 / √슬로프 모드\n제품 구성품",
+   "key": "aba544aeba164c45",
+   "shared": 1
+  },
+  {
+   "id": "b35",
+   "kind": "table",
+   "image": 9,
+   "text": "R2G | R2G",
+   "key": "bd364c7abeae1a08",
+   "shared": 1
+  },
+  {
+   "id": "b36",
+   "kind": "text",
+   "image": 9,
+   "text": "본품 / 전용 파우치 / 충전용 USB 케이블\n렌즈 클리너 / 파우치용 고리 / 사용자 매뉴얼\n상품정보고시\n색상 / 화이트(White),퍼플(Purple),다크그린(Dark Green)",
+   "key": "a0959b41aa3da985",
+   "shared": 1
+  },
+  {
+   "id": "b37",
+   "kind": "table",
+   "image": 9,
+   "text": "크기(무게) | 93.2 x 57 x 35mm/153g",
+   "key": "0783a25d126da38a",
+   "shared": 1
+  },
+  {
+   "id": "b38",
+   "kind": "text",
+   "image": 9,
+   "text": "측정 속도 / 0.05초(120m미만 측정시),0.15초 이하(120m이상 측정시)\n측정범위(단위) / 3~1,000m(m/Y,단위변경 지원)\n배율 / 6배율",
+   "key": "a78bde40bb1f95eb",
+   "shared": 1
+  },
+  {
+   "id": "b39",
+   "kind": "table",
+   "image": 9,
+   "text": "디스플레이 화면 | 2 Color OLED (Red & Green) | MADE IN JAPAN\n레이저레벨 | Class1, 905nm",
+   "key": "40c8e154151b03e1",
+   "shared": 1
+  },
+  {
+   "id": "b40",
+   "kind": "text",
+   "image": 9,
+   "text": "전력공급 / 충전식 3.7V,650mAh\n배터리 / 내장형 리튬이온 배터리(완충기준 13,000회 측정)",
+   "key": "dc49c60873c80dac",
+   "shared": 1
+  },
+  {
+   "id": "b41",
+   "kind": "table",
+   "image": 9,
+   "text": "작동온도 | -10°C ~ 50°C",
+   "key": "d7f1acb01c26284d",
+   "shared": 1
+  },
+  {
+   "id": "b42",
+   "kind": "text",
+   "image": 9,
+   "text": "충전방식 / USB- C Type",
+   "key": "5cab085a9a13334c",
+   "shared": 1
+  },
+  {
+   "id": "b43",
+   "kind": "table",
+   "image": 9,
+   "text": "방수등급 | IP54",
+   "key": "e4a755eba09f1492",
+   "shared": 1
+  },
+  {
+   "id": "b44",
+   "kind": "text",
+   "image": 9,
+   "text": "기능관련\n메이트모드 사용 시 사람이 아닌 공을 찍어도 거리가 나오나요?\nA / 메이트 모드 사용 시 사람이 아닌 공을 찍어도 거리는 측정이 됩니다.\n하지만 목표물(공)이 작아 측정값에 오차가 발생할 수 있습니다.\nQ / 메이트모드 사용시 슬로프 기능을 포함하여 보정된 거리를 안내하나요?\nA / 슬로프 모드상황에서 메이트 모드로 측정해 주시면 측정된 거리가\n보정거리로 표시됩니다.\nQ / 연속 졸트기능이 있나요?\nA / 연속 졸트 지원됩니다.연속으로 측정할 때마다 측정값이 진동과 함께\n측정됩니다.\nQ / 핀캐쳐(PIN CATCHER)기능은 뭔가요?\nA / 핀 캐쳐 기능은 손떨림으로 인하여 측정이 어려울 경우 사용하는 기능입니다.\n측정버튼을 누른 채로 핀의 좌-우로 긁어주듯이 스캔해 주시면 2번의 진동과\n함께 핀까지의 거리가 정확하게 측정됩니다.\nQ / 메이트 전용 버튼을 눌러도 전원이 켜지나요?\nA / 메이트 전용 버튼을 눌러도 전원이 켜집니다.전원을 켜는 방식은\n측정 버튼과 메이트 전용 버튼 2가지로 전원을 켤 수 있습니다.\n사용관련\nQ / 손떨림 보정이 되나요?\nA / 핀캐쳐 기능이 탑재되어 있어 손떨림 걱정 없이 측정이 가능합니다.\n측정 버튼을 누른 채로 핀의 좌-우로 긁어주듯이 스캔 해주세요.\nQ / 야간 라운딩시에도 사용 가능한가요?\nA / 어두운 환경일지라도 LCD 창이 보이는 곳이면 문제 없이 측정 가능합니다.\n또한,야간 라운딩에서 라이트가 비치는 상황에서도 문제 없이 사용하실 수\n있습니다.\nQ / OLED 수동 밝기 조절은 어떤 식으로 이용이 가능한가요?\n수동 밝기 조절은 측정 버튼을 누른 상태에서,모드(O)버튼을 누르면\n밝기를 조절 할 수 있습니다.\n방수기능이 있나요?\nA / 메이트 프로는 생활방수가 가능합니다.다만,제품의 보호를 위해\n비가 오거나 수분이 많은 환경에서의 사용은 권장하지 않고 있습니다.\n가장 가까운 거리는 몇 m부터 측정이 가능한가요?\nA / 메이트프로 제품의 측정 범위는 3m~1,000m입니다.\n가장 가까운 거리는 3m부터 측정 가능합니다.\nQ / 디스플레이 화면이 흐릿하게 보여요.\nA / 접안렌즈 쪽의 포커스 다이얼을 좌우로 조정하면서 초점을 맞추고\n사용하시면 됩니다.\n측정기 화면이 거꾸로 보이는데 어떻게 된걸까요?\nA / 대물렌즈에 눈을 대고 보시면,화면이 작아지면서 거꾸로 보이게 됩니다.\n반드시 접안렌즈를 통해 측정해 주셔야 합니다.\nQ / 안개나 우천시에도 사용 가능할까요?\nA / 레이저측정기의 특성상 안개나 우천 시에는 레이저 굴절 및 난반사로 인한\n측정값 오류가 나타납니다.안개나 우천 시에는 사용을 권장하지 않고 있습니다.\nQ / 기존에 쓰고있는 C타입 충전기가 있는데 호환되나요?\nA / 문제 없습니다.일반 핸드폰 충전기를 사용하셔도 무관하며,\n규격은 5V/1A입니다.(고속충전은 제품 고장의 원인이 될 수 있습니다.)",
+   "key": "0f8c14394a5fecfe",
+   "shared": 1
+  },
+  {
+   "id": "b45",
+   "kind": "text",
+   "image": 10,
+   "text": "프로와 미니 한 눈에 보기!\n메이트 프로 / 메이트미니OLED / 메이트미니\n외관\nSLOPE / 5LOPE",
+   "key": "fd50a532b04d7e54",
+   "shared": 1
+  },
+  {
+   "id": "b46",
+   "kind": "table",
+   "image": 10,
+   "text": "디스플레이 | 1888m | 18882 | 88887\n+1888/8887 | +1888/:8887 | +888/8888\n2컬러 | OLED | 2컬러 OLED | 블랙LCD",
+   "key": "f24a5004894d7fba",
+   "shared": 1
+  },
+  {
+   "id": "b47",
+   "kind": "text",
+   "image": 10,
+   "text": "(레드&그린) / (레드&그린)",
+   "key": "3b40fa9c32c7e9f0",
+   "shared": 3
+  },
+  {
+   "id": "b48",
+   "kind": "table",
+   "image": 10,
+   "text": "크기 | 93.2 x 57 x 35mm | 88 x 54 x 33.5mm | 88 x 54 x 33.5mm\n무게 | 153g | 111g | 111g\n완충후 측정횟수 | 최대13,000회 | 최대6,000회 | 최대8,000회\n렌즈크기 | 접안16mm대물23mm | 접안16mm대물18mm | 접안16mm대물18mm\n시야각(FOV) | 7.3° | 7.0° | 7.0°",
+   "key": "7a68ef1a86ccd2b4",
+   "shared": 1
+  },
+  {
+   "id": "b49",
+   "kind": "text",
+   "image": 10,
+   "text": "소재 / 프리미엄메탈바디 / 가벼운플라스틱바디 / 가벼운플라스틱바디\n멀티메이트모드 / O / O / O",
+   "key": "fbb576ff38ef973c",
+   "shared": 1
+  }
+ ]
+}

@@ -1,0 +1,882 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102443100:11863876681",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 4 trimmed"
+  },
+  {
+   "code": "title_names_one_variant",
+   "detail": "골프거리측정기"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 4/4"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "T200"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/dormiekorea1998/products/11863876681",
+  "channel_no": "102443100",
+  "product_id": "11863876681",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "도미 (Dormie) 골프거리측정기, 미니골프거리측정기, T200 삼각측정, 졸트",
+  "brand_ko": "도미",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "T200",
+    "values_ko": [
+     "화이트",
+     "그레이"
+    ]
+   },
+   {
+    "name_ko": "선택 옵션",
+    "values_ko": [
+     "골프거리측정기 단품",
+     "고급 쇼핑백+리본"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"화이트\",\"골프거리측정기 단품(+0)\"]",
+    "naver_variant_id": "60392743231",
+    "options_ko": [
+     "화이트",
+     "골프거리측정기 단품"
+    ],
+    "price_krw": 199000,
+    "price_usd": "199.00",
+    "sku": "FW-03b9688599d18ea2a7bf32df",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 160,
+       "max": 160
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 160g 작고, / 246.6g 크고, / 111g경량,",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"화이트\",\"고급 쇼핑백+리본\"]",
+    "naver_variant_id": "60392743232",
+    "options_ko": [
+     "화이트",
+     "고급 쇼핑백+리본"
+    ],
+    "price_krw": 200000,
+    "price_usd": "200.00",
+    "sku": "FW-c2a8d741701b0c5ba65c187a",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 160,
+       "max": 160
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 160g 작고, / 246.6g 크고, / 111g경량,",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"그레이\",\"골프거리측정기 단품(+0)\"]",
+    "naver_variant_id": "60392743233",
+    "options_ko": [
+     "그레이",
+     "골프거리측정기 단품"
+    ],
+    "price_krw": 199000,
+    "price_usd": "199.00",
+    "sku": "FW-14e73a2cef79aede2ccbe085",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 160,
+       "max": 160
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 160g 작고, / 246.6g 크고, / 111g경량,",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"그레이\",\"고급 쇼핑백+리본\"]",
+    "naver_variant_id": "60392743234",
+    "options_ko": [
+     "그레이",
+     "고급 쇼핑백+리본"
+    ],
+    "price_krw": 200000,
+    "price_usd": "200.00",
+    "sku": "FW-676f3d595dcab764767e2b18",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 160,
+       "max": 160
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 160g 작고, / 246.6g 크고, / 111g경량,",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 199000,
+   "original_krw": 350000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "DORMIE"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "도미"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "T200 거리측정기"
+   },
+   {
+    "label_ko": "품번",
+    "value_ko": "T200"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "914.4m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "7배율"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, 거리우선모드, USB충전식, 레이저사용, 방수, 손떨림보정, 거리보정기능, 졸트(진동)기능, LCD화면, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2025년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "160g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.79,
+   "count": 274
+  },
+  "reviews": [
+   {
+    "id": "5009453624",
+    "score": 5,
+    "text_ko": "솔직히 처음엔 그냥 거리측정기니까 기능만 보고 샀는데, 박스 열자마자 생각이 달라졌어요.\n라운딩 가는 날 회사에서 미리 꺼내 보여줬는데, 다들 \"이게 뭐야, 너무 예쁘다\" 하면서 한 명씩 집어들고 구경하더라고요! 골프 안 치는 동료도 \"이런게 골프 거리 측정기야?\" 할 정도로 디자인이 예뻤어요.\n알루미늄 바디라 플라스틱 측정기랑 급이 다른 느낌이고, 손에 쥐면 그립감도 묵직하면서 안정적이에요.\n실제 필드에서는 골프 치는 지인이 유명 브랜드 제품 가져왔길래 같은 핀 두고 비교해봤어요.\n도미 T200이 확실히 더 빨리 반응했습니다.\n0.02초가 숫자가 아니라 실제로 먼저 '뚝' 하고 진동이 울려요. 핀 잡히는 순간 바로 손에 느낌이 오니까 확인하러 눈 뗄 필요가 없었어요.\n슬로프 모드도 비교해봤는데 경사 보상 거리랑 각도가 동시에 뜨고, 파란 LED로 ON/OFF 상태를 바로 확인할 수 있어서 설정 헷갈릴 일이 없었어요.\n지인 제품은 경사 반영이 됐는지 매번 확인해야 했거든요.\n코치모드도 실전에서 진짜 유용했어요.\n카트 옆에서 공과 핀 사이 거리를 미리 잡아두니까 동반자 샷 흐름 끊지 않고 혼자 조용히 확인할 수 있었습니다. 복잡한 상황에서도 P1·P2 각각 찍으면 P3 거리가 진동으로 알려줘서 직관적이에요.\n무게가 160g이라 주머니에 넣고 다녀도 전혀 부담 없고, PNLC 디스플레이가 어두운 홀에서 붉게 바뀌면서 시인성도 챙겨줘요. 기능이고 디자인이고 다 잡은 제품인데 가격까지 가성비라서 결국 그날 라운딩 같이 간 지인도 하나 더 알아보겠다고 했습니다\n여름 라운딩 준비물로 강력 추천해요!\n일단, 예뻐서 말 해 뭐해요!",
+    "created_at": "2026-06-29T03:45:47Z",
+    "writer": "jins*******",
+    "photos": [
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-3bcde5d4a145d234.webp",
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-ab6a1585cabc6640.webp",
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-cdcfd2313d036c64.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-avatar-094984cc3ec06bb5.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "솔직히 처음엔 그냥 거리측정기니까 기능만 보고 샀는데, 박스 열자마자 생각이 달라졌어요.\n\n라운딩 가는 날 회사에서 미리 꺼내 보여줬는데, 다들 \"이게 뭐야, 너무 예쁘다\" 하면서 한 명씩 집어들고 구경하더라고요! 골프 안 치는 동료도 \"이런게 골프 거리 측정기야?\" 할 정도로 디자인이 예뻤어요. \n\n알루미늄 바디라 플라스틱 측정기랑 급이 다른 느낌이고, 손에 쥐면 그립감도 묵직하면서 안정적이에요.\n\n실제 필드에서는 골프 치는 지인이 유명 브랜드 제품 가져왔길래 같은 핀 두고 비교해봤어요. \n도미 T200이 확실히 더 빨리 반응했습니다. \n0.02초가 숫자가 아니라 실제로 먼저 '뚝' 하고 진동이 울려요. 핀 잡히는 순간 바로 손에 느낌이 오니까 확인하러 눈 뗄 필요가 없었어요.\n\n슬로프 모드도 비교해봤는데 경사 보상 거리랑 각도가 동시에 뜨고, 파란 LED로 ON/OFF 상태를 바로 확인할 수 있어서 설정 헷갈릴 일이 없었어요. \n지인 제품은 경사 반영이 됐는지 매번 확인해야 했거든요.\n\n코치모드도 실전에서 진짜 유용했어요. \n카트 옆에서 공과 핀 사이 거리를 미리 잡아두니까 동반자 샷 흐름 끊지 않고 혼자 조용히 확인할 수 있었습니다. 복잡한 상황에서도 P1·P2 각각 찍으면 P3 거리가 진동으로 알려줘서 직관적이에요.\n\n무게가 160g이라 주머니에 넣고 다녀도 전혀 부담 없고, PNLC 디스플레이가 어두운 홀에서 붉게 바뀌면서 시인성도 챙겨줘요. 기능이고 디자인이고 다 잡은 제품인데 가격까지 가성비라서 결국 그날 라운딩 같이 간 지인도 하나 더 알아보겠다고 했습니다 \n\n여름 라운딩 준비물로 강력 추천해요!\n일단, 예뻐서 말 해 뭐해요! ㅎㅎㅎ"
+   },
+   {
+    "id": "5008961196",
+    "score": 5,
+    "text_ko": "골린이 남편이 필드 나갈 때마다 거리 때문에 고민하길래 선물해 준 도미 T200인데, 정말 대만족이에요!\n우선 디자인부터가 플라스틱 느낌이 아니라 고급 알루미늄 소재라 아주 견고하고 그립감이 정말 좋아요.\n남편이 직접 써보더니 0.02초 만에 거리가 딱 찍히는 측정 속도에 깜짝 놀라더라고요. 특히 PNLC 레드 디스플레이 덕분에 그늘진 곳이나 눈부신 날에도 시인성이 뛰어나서 라운딩 내내 아주 편하게 사용하고 있어요.\n무게도 160g으로 초경량이라 주머니에 쏙 넣고 다니기 부담 없고, 코치모드로 동반자와의 거리까지 잴 수 있어서 필드에서 정말 유용해요.\n골린이부터 상급자까지 누구에게나 가성비 골프거리측정기로 이만한 게 없는 것 같아요.\n고민하시는 분들, 도미 T200으로 선택하시면 절대 후회 안 하실 거예요!",
+    "created_at": "2026-06-28T08:28:19Z",
+    "writer": "seon*****",
+    "photos": [
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-200ba52c5396bdaf.webp",
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-7b574512e5b56981.webp",
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-2fdff96cc70130ea.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-avatar-84e834a33f3b7ba5.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "골린이 남편이 필드 나갈 때마다 거리 때문에 고민하길래 선물해 준 도미 T200인데, 정말 대만족이에요!\n\n​우선 디자인부터가 플라스틱 느낌이 아니라 고급 알루미늄 소재라 아주 견고하고 그립감이 정말 좋아요. \n남편이 직접 써보더니 0.02초 만에 거리가 딱 찍히는 측정 속도에 깜짝 놀라더라고요. 특히 PNLC 레드 디스플레이 덕분에 그늘진 곳이나 눈부신 날에도 시인성이 뛰어나서 라운딩 내내 아주 편하게 사용하고 있어요.\n\n​무게도 160g으로 초경량이라 주머니에 쏙 넣고 다니기 부담 없고, 코치모드로 동반자와의 거리까지 잴 수 있어서 필드에서 정말 유용해요. \n\n골린이부터 상급자까지 누구에게나 가성비 골프거리측정기로 이만한 게 없는 것 같아요. \n고민하시는 분들, 도미 T200으로 선택하시면 절대 후회 안 하실 거예요!"
+   },
+   {
+    "id": "4998267769",
+    "score": 5,
+    "text_ko": "와 정말 여러가지 골프거리측정기를 사용해왔지만 정말 압도적인 크기와 가벼움입니다.\n고리부분도 부드럽고 실용적으로 만들어졌습니다. 집근처에서 살짝 연습해봤는데 완전 맘에 드네요. 빨리 라운드 가고 싶어요!\n라운드 다녀왔는데 정말 없는 기능이 하나도 없고 기존의 무겁고 큰 거리측정기의 모든 기능이 더욱 업그레이드 된 버전입니다.\n번창하십쇼!",
+    "created_at": "2026-06-14T03:31:48Z",
+    "writer": "cauc*******",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-avatar-b3f34638b210d840.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 85,
+    "text_original_ko": "와 정말 여러가지 골프거리측정기를 사용해왔지만 정말 압도적인 크기와 가벼움입니다. \n고리부분도 부드럽고 실용적으로 만들어졌습니다. 집근처에서 살짝 연습해봤는데 완전 맘에 드네요. 빨리 라운드 가고 싶어요!\n라운드 다녀왔는데 정말 가성비가 최고입니다. 없는 기능이 하나도 없고 기존의 무겁고 큰 거리측정기의 모든 기능이 더욱 업그레이드 된 버전입니다. \n감사합니다. 번창하십쇼 ~!",
+    "text_cut": [
+     "filler",
+     "price"
+    ]
+   },
+   {
+    "id": "4985693052",
+    "score": 5,
+    "text_ko": "사실 골프거리측정기 종류가 너무 많잖아요.\n워치형도 있고 레이저형도 있고 가격도 몇만 원부터 백만 원 가까이 가는 제품까지\n다양해서 처음 구매하려고 보면 뭘 골라야 할지 헷갈리기 쉬운데.\n실제 라운딩 많이 다녀보면 결국 중요한 건 딱 몇 가지인데 이게 딱이에요\n거리 잘 찍히고, 빠르게 인식되고, 손떨림 보정 되고, 야간에도 잘보여서 좋아요",
+    "created_at": "2026-05-27T14:42:23Z",
+    "writer": "sko1*****",
+    "photos": [
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-fcd8d7ce78c09b10.webp",
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-ca3034b1ae2c57a4.webp",
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-2d9c6015a6e246c1.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-avatar-ee2a84ea751fe3cd.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "사실 골프거리측정기 종류가 너무 많잖아요~\n\n워치형도 있고 레이저형도 있고 가격도 몇만 원부터 백만 원 가까이 가는 제품까지 \n\n다양해서 처음 구매하려고 보면 뭘 골라야 할지 헷갈리기 쉬운데...\n\n​\n\n실제 라운딩 많이 다녀보면 결국 중요한 건 딱 몇 가지인데 이게 딱이에요\n\n거리 잘 찍히고, 빠르게 인식되고, 손떨림 보정 되고, 가성비 좋고 야간에도 잘보여서 좋아요👍🤭",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4984213330",
+    "score": 5,
+    "text_ko": "라운딩 때마다 정확한 거리를 측정못하는 게 아쉬워서 거리측정기 여러 제품을 비교하다 선택했어요.\n일단 여자라서 중량을 최우선으로 고려했는데 가벼워서 좋고 가죽케이스랑 마그네틱 커버도 포함이라 구매해서 바로 사용하기 좋더라고요.\n옆에서 친구가 사용하는 다른 기기랑 비교했는데 오차도 없는거 같아요! 가격도 미만이라 부담없이 가성비 골프거리측정기로 사용하기 딱 좋아요",
+    "created_at": "2026-05-25T17:57:10Z",
+    "writer": "alla**********",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-avatar-54c96f8539b60932.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 85,
+    "text_original_ko": "라운딩 때마다 정확한 거리를 측정못하는 게 아쉬워서 거리측정기 여러 제품을 비교하다 선택했어요.\n일단 여자라서 중량을 최우선으로 고려했는데 가벼워서 좋고 가죽케이스랑 마그네틱 커버도 포함이라 구매해서 바로 사용하기 좋더라고요.\n옆에서 친구가 사용하는 다른 기기랑 비교했는데 오차도 없는거 같아요! 가격도 20만원 미만이라 부담없이 가성비 골프거리측정기로 사용하기 딱 좋아요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4956249799",
+    "score": 5,
+    "text_ko": "후반대로 디스플레이가 선명하고\n특히 어두울때 레드 색상으로 나오니까\n더 잘 보이더라구요\n그리고 측정속도가 정말 빨라요\n함께 나갔던 동반자들 거리측정할때보다\n훨씬 정확하게 찍혀서 놀랬네요\n요즘 컴팩트한 사이즈가 대세인가봐요\n포켓에도 잘 들어가서 들고 다니기도 편리하고\n손떨림보정도 잘되는편이라 만족스러워요\n골프거리측정기 맞는것같아요!",
+    "created_at": "2026-04-17T10:08:18Z",
+    "writer": "yshr*******",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-avatar-a5e58e2d79511654.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 85,
+    "text_original_ko": "10만원 후반대로 디스플레이가 선명하고\n특히 어두울때 레드 색상으로 나오니까\n더 잘 보이더라구요\n그리고 측정속도가 정말 빨라요\n함께 나갔던 동반자들 거리측정할때보다\n훨씬 정확하게 찍혀서 놀랬네요\n요즘 컴팩트한 사이즈가 대세인가봐요\n포켓에도 잘 들어가서 들고 다니기도 편리하고\n손떨림보정도 잘되는편이라 만족스러워요\n가성비 끝판왕 골프거리측정기 맞는것같아요!",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4952348975",
+    "score": 5,
+    "text_ko": "요즘 골프 치시는 분들 사이에서 입소문 제대로 난 제품!\n도미 T200 거리측정기 드디어 필드에서 직접 사용해봤어요.\n측정 속도 진짜 빠름\n삼각측정 + 슬로프 기능 대박\n핀 맞추면 “띡” 하고 진동 오는데\n이게 생각보다 엄청 편해요\n초보도 핀 찾기 최고\n햇빛 강한 필드에서도 잘 보이고\n흐린 날에도 선명하게 보임 추천드려요",
+    "created_at": "2026-04-12T13:18:06Z",
+    "writer": "dnfd*******",
+    "photos": [
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-a24b585e0e0c77c5.webp",
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-4d3d79dc5f8c4278.webp",
+     "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-image-df6e5b2ec8488db9.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-avatar-d70d46425c5eddbd.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "요즘 골프 치시는 분들 사이에서 입소문 제대로 난 제품!\n도미 T200 거리측정기 드디어 필드에서 직접 사용해봤어요.\n\n측정 속도 진짜 빠름\n삼각측정 + 슬로프 기능 대박\n핀 맞추면 “띡” 하고 진동 오는데\n이게 생각보다 엄청 편해요\n초보도 핀 찾기 최고\n햇빛 강한 필드에서도 잘 보이고\n흐린 날에도 선명하게 보임 추천드려요"
+   },
+   {
+    "id": "4949624653",
+    "score": 5,
+    "text_ko": "골프 시즌을 맞이해서 골프 거리측정기를 찾아보던 중에 만난 도미 T200는 단단한 알루미늄 바디의 묵짐함과 빠른 측정 속도가 가장 인상 깊었네요.\n요즘 대세인 작은 사이즈도 한 몫을 해서 들고 다니기에도 전혀 부담이 되지 않았어요.\n대부분 6배줌인데 광학 7배줌이라 별차이 없을 거라고 생각했는데 핀을 찍을 때 조금 더 정확하게 볼 수 있게 해주네요.\n처음 한번 들고 나간거지만 올 한해는 도미T200으로 사용할 것 같아요.",
+    "created_at": "2026-04-09T01:21:53Z",
+    "writer": "gh****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/11863876681/fairwardgolf-review-avatar-cf958a810f8127f9.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 85
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-001-bfc39f40767a21cc.webp",
+    "sha256": "bfc39f40767a21cc2d57d889777fbda3a835881a56c4ec14e9206dc200baf84a",
+    "width": 1024,
+    "height": 1024
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-002-7ab235ed4f52247f.webp",
+    "sha256": "7ab235ed4f52247f4963a307afbfa7f13ae332b3717a8678c8924a89208b4b6a",
+    "width": 1024,
+    "height": 1024
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-003-5736116fc3a76cdc.webp",
+    "sha256": "5736116fc3a76cdc2bc9852a2949c7f1e53b622389ec00f65721f53c0a6140f6",
+    "width": 1024,
+    "height": 1024
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-004-874c1c3b54adb93e.webp",
+    "sha256": "874c1c3b54adb93e80ed4de8fe23d205148f0d078b3af16edb4a7141ddbfd130",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-005-dd92213740ba5c6d.webp",
+    "sha256": "dd92213740ba5c6dc8e4bb66c8e338f0f4d377792089b1d18d6e24fdb9555eb3",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-006-55afe3f41980a964.webp",
+    "sha256": "55afe3f41980a964632c7bf43d6741f8ffd828635d6a17408945e285f2a273f0",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-007-248dee41671d82e6.webp",
+    "sha256": "248dee41671d82e6eb85914a72ea67c7d55de2d2b8dd7a54c27ec4becdc0ef8d",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-008-a4314eed025340de.webp",
+    "sha256": "a4314eed025340debac2d3cc8a0df573541a831281aee4204e330203dad5c2bf",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/11863876681/fairwardgolf-11863876681-009-4235025bfe8c912c.webp",
+    "sha256": "4235025bfe8c912c392ce05ec5facc312206e371845ca423e4fe3b57629025ce",
+    "width": 1024,
+    "height": 1024
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3500,
+   "extra_fee_area3": 3500,
+   "policy_text": "제주 추가 3,500원, 제주 외 도서지역 추가 3,500원",
+   "lead_time": {
+    "seller_average_days": 1.7058823,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": 92,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주/도서산간3500"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20251118_213/176345523301025SQ6_GIF/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%80%EA%B8%B0_%EB%A9%94%ED%83%88+%EC%BC%80%EC%9D%B4%EC%8A%A4+%EB%B2%84%ED%8A%BC+%EC%A7%84%EB%8F%99%ED%85%8C%EC%8A%A4%ED%8A%B8_%EC%B5%9C%EC%A2%85%EB%B2%84%EC%A0%84_251118.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20261016_163/1792113856102WmBcV_PNG/%EC%84%A0%EB%AC%BC%ED%8F%AC%EC%9E%A5%EC%84%B8%ED%8A%B8_T200_780x1351.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260611_236/1781158999586LHVP9_PNG/%EB%8F%84%EB%AF%B8_T200_W_%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_%EB%B0%B0%EB%84%88_260611.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260907_168/1788760108948tVdHg_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%EB%A6%AC%EB%B7%B0_260907.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_64/1779435852908Kg1wk_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_1.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_216/1758775659636itqmI_PNG/T200_%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_%EB%B8%8C%EB%9E%9C%EB%93%9C_%EC%8A%A4%ED%86%A0%EB%A6%AC_.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_32/1779435934254c9Ylj_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_2.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_244/17794361489250X2n4_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_3.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_44/1779436827048m6fMk_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_4.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_61/1779437476291KMAF9_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_5.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_218/1779436385879mTnlq_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_6.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_230/17794376086361hrix_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_7.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_10/1779437828191xLjTR_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_8.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260526_266/1779783473800b95fH_JPEG/%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_t200_2_09_260526.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260522_240/1779437918088SuB4L_PNG/T200%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_V2.0_10.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260722_75/1784708034666ulzAK_PNG/T200_%EA%B3%A8%ED%94%84%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_down_260722.png?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "도미 (Dormie) 골프거리측정기, 미니골프거리측정기, T200 삼각측정, 졸트"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:4de9e2b700da7ac0",
+   "kind": "title",
+   "ko": "도미 (Dormie) 골프거리측정기, 미니골프거리측정기, T200 삼각측정, 졸트"
+  },
+  {
+   "id": "brand:1fa77cc7104aab63",
+   "kind": "brand",
+   "ko": "도미"
+  },
+  {
+   "id": "option_name:39d26700ceca574e",
+   "kind": "option_name",
+   "ko": "T200"
+  },
+  {
+   "id": "option_value:4b6304d7eb9d5185",
+   "kind": "option_value",
+   "ko": "화이트"
+  },
+  {
+   "id": "option_value:bd53a7367d81c004",
+   "kind": "option_value",
+   "ko": "그레이"
+  },
+  {
+   "id": "option_name:4e7c2418c93bfbe5",
+   "kind": "option_name",
+   "ko": "선택 옵션"
+  },
+  {
+   "id": "option_value:d7b09ee12a6ada33",
+   "kind": "option_value",
+   "ko": "골프거리측정기 단품"
+  },
+  {
+   "id": "option_value:4f61d2d22a8191da",
+   "kind": "option_value",
+   "ko": "고급 쇼핑백+리본"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:e4dbc1cc1dc6bba0",
+   "kind": "spec_value",
+   "ko": "DORMIE"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:1fa77cc7104aab63",
+   "kind": "spec_value",
+   "ko": "도미"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:95d0ac8aaf5c291b",
+   "kind": "spec_value",
+   "ko": "T200 거리측정기"
+  },
+  {
+   "id": "spec_label:7dbbfd2926fa3a6f",
+   "kind": "spec_label",
+   "ko": "품번"
+  },
+  {
+   "id": "spec_value:39d26700ceca574e",
+   "kind": "spec_value",
+   "ko": "T200"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:975d4aaa21ef37ea",
+   "kind": "spec_value",
+   "ko": "914.4m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:17df488683f94661",
+   "kind": "spec_value",
+   "ko": "7배율"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:011e42e5fd61a879",
+   "kind": "spec_value",
+   "ko": "비거리측정, 거리우선모드, USB충전식, 레이저사용, 방수, 손떨림보정, 거리보정기능, 졸트(진동)기능, LCD화면, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:6aea4c4b3fb65e70",
+   "kind": "spec_value",
+   "ko": "2025년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:58234c66e217110d",
+   "kind": "spec_value",
+   "ko": "160g"
+  },
+  {
+   "id": "review:835763e0e06f770e",
+   "kind": "review",
+   "ko": "솔직히 처음엔 그냥 거리측정기니까 기능만 보고 샀는데, 박스 열자마자 생각이 달라졌어요.\n라운딩 가는 날 회사에서 미리 꺼내 보여줬는데, 다들 \"이게 뭐야, 너무 예쁘다\" 하면서 한 명씩 집어들고 구경하더라고요! 골프 안 치는 동료도 \"이런게 골프 거리 측정기야?\" 할 정도로 디자인이 예뻤어요.\n알루미늄 바디라 플라스틱 측정기랑 급이 다른 느낌이고, 손에 쥐면 그립감도 묵직하면서 안정적이에요.\n실제 필드에서는 골프 치는 지인이 유명 브랜드 제품 가져왔길래 같은 핀 두고 비교해봤어요.\n도미 T200이 확실히 더 빨리 반응했습니다.\n0.02초가 숫자가 아니라 실제로 먼저 '뚝' 하고 진동이 울려요. 핀 잡히는 순간 바로 손에 느낌이 오니까 확인하러 눈 뗄 필요가 없었어요.\n슬로프 모드도 비교해봤는데 경사 보상 거리랑 각도가 동시에 뜨고, 파란 LED로 ON/OFF 상태를 바로 확인할 수 있어서 설정 헷갈릴 일이 없었어요.\n지인 제품은 경사 반영이 됐는지 매번 확인해야 했거든요.\n코치모드도 실전에서 진짜 유용했어요.\n카트 옆에서 공과 핀 사이 거리를 미리 잡아두니까 동반자 샷 흐름 끊지 않고 혼자 조용히 확인할 수 있었습니다. 복잡한 상황에서도 P1·P2 각각 찍으면 P3 거리가 진동으로 알려줘서 직관적이에요.\n무게가 160g이라 주머니에 넣고 다녀도 전혀 부담 없고, PNLC 디스플레이가 어두운 홀에서 붉게 바뀌면서 시인성도 챙겨줘요. 기능이고 디자인이고 다 잡은 제품인데 가격까지 가성비라서 결국 그날 라운딩 같이 간 지인도 하나 더 알아보겠다고 했습니다\n여름 라운딩 준비물로 강력 추천해요!\n일단, 예뻐서 말 해 뭐해요!"
+  },
+  {
+   "id": "review:8a424a8b7ffc12ae",
+   "kind": "review",
+   "ko": "골린이 남편이 필드 나갈 때마다 거리 때문에 고민하길래 선물해 준 도미 T200인데, 정말 대만족이에요!\n우선 디자인부터가 플라스틱 느낌이 아니라 고급 알루미늄 소재라 아주 견고하고 그립감이 정말 좋아요.\n남편이 직접 써보더니 0.02초 만에 거리가 딱 찍히는 측정 속도에 깜짝 놀라더라고요. 특히 PNLC 레드 디스플레이 덕분에 그늘진 곳이나 눈부신 날에도 시인성이 뛰어나서 라운딩 내내 아주 편하게 사용하고 있어요.\n무게도 160g으로 초경량이라 주머니에 쏙 넣고 다니기 부담 없고, 코치모드로 동반자와의 거리까지 잴 수 있어서 필드에서 정말 유용해요.\n골린이부터 상급자까지 누구에게나 가성비 골프거리측정기로 이만한 게 없는 것 같아요.\n고민하시는 분들, 도미 T200으로 선택하시면 절대 후회 안 하실 거예요!"
+  },
+  {
+   "id": "review:7f45f9b7f66a9683",
+   "kind": "review",
+   "ko": "와 정말 여러가지 골프거리측정기를 사용해왔지만 정말 압도적인 크기와 가벼움입니다.\n고리부분도 부드럽고 실용적으로 만들어졌습니다. 집근처에서 살짝 연습해봤는데 완전 맘에 드네요. 빨리 라운드 가고 싶어요!\n라운드 다녀왔는데 정말 없는 기능이 하나도 없고 기존의 무겁고 큰 거리측정기의 모든 기능이 더욱 업그레이드 된 버전입니다.\n번창하십쇼!"
+  },
+  {
+   "id": "review:48570bea2af25005",
+   "kind": "review",
+   "ko": "사실 골프거리측정기 종류가 너무 많잖아요.\n워치형도 있고 레이저형도 있고 가격도 몇만 원부터 백만 원 가까이 가는 제품까지\n다양해서 처음 구매하려고 보면 뭘 골라야 할지 헷갈리기 쉬운데.\n실제 라운딩 많이 다녀보면 결국 중요한 건 딱 몇 가지인데 이게 딱이에요\n거리 잘 찍히고, 빠르게 인식되고, 손떨림 보정 되고, 야간에도 잘보여서 좋아요"
+  },
+  {
+   "id": "review:097ef6b4c5bd6fba",
+   "kind": "review",
+   "ko": "라운딩 때마다 정확한 거리를 측정못하는 게 아쉬워서 거리측정기 여러 제품을 비교하다 선택했어요.\n일단 여자라서 중량을 최우선으로 고려했는데 가벼워서 좋고 가죽케이스랑 마그네틱 커버도 포함이라 구매해서 바로 사용하기 좋더라고요.\n옆에서 친구가 사용하는 다른 기기랑 비교했는데 오차도 없는거 같아요! 가격도 미만이라 부담없이 가성비 골프거리측정기로 사용하기 딱 좋아요"
+  },
+  {
+   "id": "review:737ade109d2bc1fc",
+   "kind": "review",
+   "ko": "후반대로 디스플레이가 선명하고\n특히 어두울때 레드 색상으로 나오니까\n더 잘 보이더라구요\n그리고 측정속도가 정말 빨라요\n함께 나갔던 동반자들 거리측정할때보다\n훨씬 정확하게 찍혀서 놀랬네요\n요즘 컴팩트한 사이즈가 대세인가봐요\n포켓에도 잘 들어가서 들고 다니기도 편리하고\n손떨림보정도 잘되는편이라 만족스러워요\n골프거리측정기 맞는것같아요!"
+  },
+  {
+   "id": "review:f5d02cc6ffa55c8b",
+   "kind": "review",
+   "ko": "요즘 골프 치시는 분들 사이에서 입소문 제대로 난 제품!\n도미 T200 거리측정기 드디어 필드에서 직접 사용해봤어요.\n측정 속도 진짜 빠름\n삼각측정 + 슬로프 기능 대박\n핀 맞추면 “띡” 하고 진동 오는데\n이게 생각보다 엄청 편해요\n초보도 핀 찾기 최고\n햇빛 강한 필드에서도 잘 보이고\n흐린 날에도 선명하게 보임 추천드려요"
+  },
+  {
+   "id": "review:638f9c0cbda7b8ca",
+   "kind": "review",
+   "ko": "골프 시즌을 맞이해서 골프 거리측정기를 찾아보던 중에 만난 도미 T200는 단단한 알루미늄 바디의 묵짐함과 빠른 측정 속도가 가장 인상 깊었네요.\n요즘 대세인 작은 사이즈도 한 몫을 해서 들고 다니기에도 전혀 부담이 되지 않았어요.\n대부분 6배줌인데 광학 7배줌이라 별차이 없을 거라고 생각했는데 핀을 찍을 때 조금 더 정확하게 볼 수 있게 해주네요.\n처음 한번 들고 나간거지만 올 한해는 도미T200으로 사용할 것 같아요."
+  }
+ ]
+}

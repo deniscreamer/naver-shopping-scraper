@@ -1,0 +1,542 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101878037:8702320235",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 4 trimmed"
+  },
+  {
+   "code": "gift_hidden",
+   "detail": "CR2배터리"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:CR배터리; title: 니콘 골프 거리측정기 쿨샷 프로 2)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/daewanggolf/products/8702320235",
+  "channel_no": "101878037",
+  "product_id": "8702320235",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "니콘 골프 거리측정기 쿨샷 프로 2",
+  "brand_ko": "니콘",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "8702320235",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 380000,
+    "price_usd": "380.00",
+    "sku": "FW-fe19e4423f252358c3d4ea7e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 180.0,
+       "max": 180.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 180g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 10
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 1,
+      "compared": {
+       "value": 180,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 380000,
+   "original_krw": 498000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "니콘"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "니콘"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "COOLSHOT PROII STABILIZED"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "손떨림보정, 측정단위변환기능(m/yb), 방수, 레이저사용"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "CR배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2021년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "180g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.87,
+   "count": 193
+  },
+  "reviews": [
+   {
+    "id": "5075716693",
+    "score": 5,
+    "text_ko": "쿨샷 프로2를 6년째 사용중인데 떨어트린후에 평지에선 맞는데 내리막에서 오차가 커서 재구매 했습니다.\n프로3을 고민했으나 2와 큰 차이 없다해서 좋은 2를 재구매 했네요.\n부쉬넬 보이스캐디 다 써봤는데 니콘이 최고인듯 해요.",
+    "created_at": "2026-10-02T03:59:52Z",
+    "writer": "jiny********",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-avatar-24b824c933ccb532.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 42,
+    "text_original_ko": "쿨샷 프로2를 6년째 사용중인데 떨어트린후에 평지에선 맞는데 내리막에서 오차가 커서 재구매 했습니다.\n\n프로3을 고민했으나 2와 큰 차이 없다해서 가격대비 좋은 2를 재구매 했네요.\n잘쓸께요.\n\n부쉬넬 보이스캐디 다 써봤는데 니콘이 최고인듯 해요.",
+    "text_cut": [
+     "filler",
+     "price"
+    ]
+   },
+   {
+    "id": "5014548015",
+    "score": 5,
+    "text_ko": "거리측정기 처음인데 작동쉽고 핀 찍기 쉽네요. 박스는 조금 찢어져있지만 만족합니다",
+    "created_at": "2026-07-05T09:52:06Z",
+    "writer": "di****",
+    "photos": [
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-309c7b578b5f1027.webp",
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-cc4af1b604ece7e8.webp",
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-8bcba10086c3a860.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-avatar-a09aab3a5a9be353.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 88,
+    "text_original_ko": "거리측정기 처음인데 작동쉽고 핀 찍기 쉽네요. 기본 배터리가 있어서 사은품은 서브용으로 가지고 다니면 될것같아요. 박스는 조금 찢어져있지만 만족합니다",
+    "text_cut": [
+     "gift",
+     "battery_in_box"
+    ]
+   },
+   {
+    "id": "5042287522",
+    "score": 5,
+    "text_ko": "거리측정기 첫 구매인데 지인들이 사용하고 있는 거리측정기를 이용해본 결과 손떨림이 있는 저에게는 가장 사용하기 좋은 제품이어서 신형 모델은 아니지만, 프로2로 구매하였습니다. 빨리 라운딩에서 사용하고 싶군요. 졸트기능 되신 사운드 기능도 기대가 됩니다.",
+    "created_at": "2026-08-13T01:52:53Z",
+    "writer": "wj****",
+    "photos": [
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-8787e1f6e51d29a7.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "빠른 배송 감사드리며, 거리측정기 첫 구매인데 지인들이 사용하고 있는 거리측정기를 이용해본 결과 손떨림이 있는 저에게는 가장 사용하기 좋은 제품이어서 신형 모델은 아니지만, 프로2로 구매하였습니다. 빨리 라운딩에서 사용하고 싶군요. 졸트기능 되신 사운드 기능도 기대가 됩니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4921184761",
+    "score": 5,
+    "text_ko": "라운딩시 흔들림없이 타겟을 잘 잡아주고 빠른 거리측정으로 굉장히 도움이 많이 되네요. 싸이즈도 손에 딱 들어오고 적당합니다",
+    "created_at": "2026-03-03T20:24:30Z",
+    "writer": "kong****",
+    "photos": [
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-bcf24df7cd1f858c.webp",
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-74715a54e3cee8f9.webp",
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-d7ee2d44d1f847d9.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 68,
+    "text_original_ko": "라운딩시 흔들림없이 타겟을 잘 잡아주고 빠른 거리측정으로 굉장히 도움이 많이 되네요~ 싸이즈도 손에 딱 들어오고 적당합니다~"
+   },
+   {
+    "id": "4918642632",
+    "score": 4,
+    "text_ko": "초보가 사용하기에 좋다고 들었음\n손떨림 보정에 편리한 기능\n디자인도 좋고 보증기간도 좋고\n아직 사용전이지만 만족\n단 크기가 좀 있음 필드에서 잘 사용해 보겠음",
+    "created_at": "2026-02-27T22:32:40Z",
+    "writer": "wc****",
+    "photos": [
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-f0d1789b0928a59c.webp",
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-58539f941835dba0.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 91
+   },
+   {
+    "id": "4814169382",
+    "score": 5,
+    "text_ko": "직접사용은 아직이지만 필드에서 다른동반자꺼 한번 사용해봤어요. 손떨림 완전없고 빠르게 바로 측정되는게 너무 좋더라구요. 다음 라운드 기대됩니다.",
+    "created_at": "2025-09-30T13:08:43Z",
+    "writer": "sona******",
+    "photos": [
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-ea80359bc54ac295.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 90,
+    "text_original_ko": "직접사용은 아직이지만 필드에서 다른동반자꺼 한번 사용해봤어요.  손떨림 완전없고 빠르게 바로 측정되는게 너무 좋더라구요.  사은품 가죽케이스 퀄리티 좋구요. 다음 라운드 기대됩니다.",
+    "text_cut": [
+     "gift"
+    ]
+   },
+   {
+    "id": "4772270020",
+    "score": 5,
+    "text_ko": "아직 라운딩 가서 직접 써보진 않았지만 대체적으로\n만족 합니다! 색감 도 이쁘고 타 제품을 사용 해 보진 않았는지만 손이 많이 떨리는 사람이라 손떨림 방지가 있어서 좋은거 같아요!",
+    "created_at": "2025-07-27T08:35:33Z",
+    "writer": "te****",
+    "photos": [
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-746d8d23c03f6cd6.webp",
+     "collected/50002788-fixtures/images/8702320235/fairwardgolf-review-image-070ae8165f1a711a.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 93,
+    "text_original_ko": "아직 라운딩 가서 직접 써보진 않았지만 대체적으로\n만족 합니다! 색감 도 이쁘고 타 제품을 사용 해 보진 않았는지만 손이 많이 떨리는 사람이라 손떨림 방지가 있어서 좋은거 같아요!!"
+   },
+   {
+    "id": "4959033044",
+    "score": 5,
+    "text_ko": "시계형을 쓰고 있지만 거리측정기가 필요하다고 해서 구매해서 쓰고 있는데, 도움이 많이 되어요\n골린이라면 시계도 충분하지만 구력 6년차가 되니 정확한 거리를 아는게 좋더라구요\n니콘이 렌즈로 좋은 회사고 프로님 추천으로 샀는데 너무 좋아요.",
+    "created_at": "2026-04-21T10:42:24Z",
+    "writer": "open***",
+    "photos": [],
+    "avatar": null,
+    "tier": "text",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 64
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/8702320235/fairwardgolf-8702320235-001-98568971c4a0c00d.webp",
+    "sha256": "98568971c4a0c00dfdf28dcdc8db315846fe01804d50b26d6ba1d5f7d7e693e9",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/8702320235/fairwardgolf-8702320235-002-d940268f0f9828ac.webp",
+    "sha256": "d940268f0f9828ac02fd1f4862118111b55ad4dfaf4c9f36305bcb8ed67ff6f1",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/8702320235/fairwardgolf-8702320235-003-0b4c4d508f39eff7.webp",
+    "sha256": "0b4c4d508f39eff75a674255429157cae2034494d577380157ae11418aee7bbe",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/8702320235/fairwardgolf-8702320235-004-4a241e2426a34216.webp",
+    "sha256": "4a241e2426a34216bacb6bbd62778a45a59e5d7c9f8e9229509db3b6fca13f50",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/8702320235/fairwardgolf-8702320235-005-1176e2574972f11d.webp",
+    "sha256": "1176e2574972f11d86865afda86dcb6fdc80713bb2752d08d7f2b347b703452f",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/8702320235/fairwardgolf-8702320235-006-f4d4fe852334305f.webp",
+    "sha256": "f4d4fe852334305f662a6643cf6326c6615e6ae0ed8c028e8d559b77e856a5ad",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.362069,
+    "product_average_days": 2.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": 92,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "니콘 니콘 쿨샷 프로2 COOLSHOT PROII STABILIZED 골프거리측정기",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20230613_235/1686627188294y4PF8_JPEG/%EB%8B%88%EC%BD%98_intro_d_860_1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230613_61/1686627415201NTQ52_JPEG/COOL_D_860_3.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:CR배터리"
+    },
+    {
+     "where": "title",
+     "text": "니콘 골프 거리측정기 쿨샷 프로 2"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:414d17d79e7033c7",
+   "kind": "title",
+   "ko": "니콘 골프 거리측정기 쿨샷 프로 2"
+  },
+  {
+   "id": "brand:19dc589a55e08744",
+   "kind": "brand",
+   "ko": "니콘"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:19dc589a55e08744",
+   "kind": "spec_value",
+   "ko": "니콘"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:5bc1125b18ec6af4",
+   "kind": "spec_value",
+   "ko": "COOLSHOT PROII STABILIZED"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:45ea3bf406c48c36",
+   "kind": "spec_value",
+   "ko": "손떨림보정, 측정단위변환기능(m/yb), 방수, 레이저사용"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:d1ab32a2f5f51aad",
+   "kind": "spec_value",
+   "ko": "CR배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:6d2d10e4d5df41e6",
+   "kind": "spec_value",
+   "ko": "2021년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:332b4c4b287ea2db",
+   "kind": "spec_value",
+   "ko": "180g"
+  },
+  {
+   "id": "review:c8ce67d624c916d6",
+   "kind": "review",
+   "ko": "쿨샷 프로2를 6년째 사용중인데 떨어트린후에 평지에선 맞는데 내리막에서 오차가 커서 재구매 했습니다.\n프로3을 고민했으나 2와 큰 차이 없다해서 좋은 2를 재구매 했네요.\n부쉬넬 보이스캐디 다 써봤는데 니콘이 최고인듯 해요."
+  },
+  {
+   "id": "review:698f4d3f200d7f0f",
+   "kind": "review",
+   "ko": "거리측정기 처음인데 작동쉽고 핀 찍기 쉽네요. 박스는 조금 찢어져있지만 만족합니다"
+  },
+  {
+   "id": "review:3c8c4aeb36be284f",
+   "kind": "review",
+   "ko": "거리측정기 첫 구매인데 지인들이 사용하고 있는 거리측정기를 이용해본 결과 손떨림이 있는 저에게는 가장 사용하기 좋은 제품이어서 신형 모델은 아니지만, 프로2로 구매하였습니다. 빨리 라운딩에서 사용하고 싶군요. 졸트기능 되신 사운드 기능도 기대가 됩니다."
+  },
+  {
+   "id": "review:321c57ec6f1c0fd1",
+   "kind": "review",
+   "ko": "라운딩시 흔들림없이 타겟을 잘 잡아주고 빠른 거리측정으로 굉장히 도움이 많이 되네요. 싸이즈도 손에 딱 들어오고 적당합니다"
+  },
+  {
+   "id": "review:6d785d297ec51775",
+   "kind": "review",
+   "ko": "초보가 사용하기에 좋다고 들었음\n손떨림 보정에 편리한 기능\n디자인도 좋고 보증기간도 좋고\n아직 사용전이지만 만족\n단 크기가 좀 있음 필드에서 잘 사용해 보겠음"
+  },
+  {
+   "id": "review:840cefc473ad37f7",
+   "kind": "review",
+   "ko": "직접사용은 아직이지만 필드에서 다른동반자꺼 한번 사용해봤어요. 손떨림 완전없고 빠르게 바로 측정되는게 너무 좋더라구요. 다음 라운드 기대됩니다."
+  },
+  {
+   "id": "review:c100318466c969b1",
+   "kind": "review",
+   "ko": "아직 라운딩 가서 직접 써보진 않았지만 대체적으로\n만족 합니다! 색감 도 이쁘고 타 제품을 사용 해 보진 않았는지만 손이 많이 떨리는 사람이라 손떨림 방지가 있어서 좋은거 같아요!"
+  },
+  {
+   "id": "review:761b3e44d38dcdf5",
+   "kind": "review",
+   "ko": "시계형을 쓰고 있지만 거리측정기가 필요하다고 해서 구매해서 쓰고 있는데, 도움이 많이 되어요\n골린이라면 시계도 충분하지만 구력 6년차가 되니 정확한 거리를 아는게 좋더라구요\n니콘이 렌즈로 좋은 회사고 프로님 추천으로 샀는데 너무 좋아요."
+  }
+ ]
+}

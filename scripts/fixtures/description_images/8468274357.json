@@ -1,0 +1,746 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 475830,
+   "height": 596,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_121/17940133328125134D_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.918,
+       "text": "부쉬넬 골프 (주)카네 정품 안내",
+       "y": 72
+      },
+      {
+       "conf": 0.663,
+       "text": "공식 수입원(주)카네 / E000000000 / 201911",
+       "y": 197
+      },
+      {
+       "conf": 0.996,
+       "text": "Bushnell",
+       "y": 211
+      },
+      {
+       "conf": 0.619,
+       "text": "MR 수리에 / GOLF",
+       "y": 234
+      },
+      {
+       "conf": 0.583,
+       "text": "오니슨하지 마십시오",
+       "y": 244
+      },
+      {
+       "conf": 0.927,
+       "text": "000000 / 000000000",
+       "y": 258
+      },
+      {
+       "conf": 0.891,
+       "text": "0245",
+       "y": 268
+      },
+      {
+       "conf": 0.929,
+       "text": "부쉬넬 골프 정품시리얼 예시",
+       "y": 305
+      },
+      {
+       "conf": 0.946,
+       "text": "(주)카네에서 발행한 정품 스티커와 본 제품의 스티커가 아닌 임의 스티커가 부착되어 있거나,",
+       "y": 387
+      },
+      {
+       "conf": 0.924,
+       "text": "정품 스티커 및 본 제품의 스티커가 웨손된 경우에는 가품 가능성을 배제할 수 없습니다.",
+       "y": 411
+      },
+      {
+       "conf": 0.92,
+       "text": "이러한 제품은 당사의 모든 AS 서비스혜택을 받으실 수 없습니다.",
+       "y": 436
+      },
+      {
+       "conf": 0.998,
+       "text": "Bushnell",
+       "y": 504
+      },
+      {
+       "conf": 0.876,
+       "text": "GOLF",
+       "y": 533
+      }
+     ],
+     "y0": 0,
+     "y1": 596
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 297705,
+   "height": 710,
+   "host": "seller",
+   "link": "https://www.bushnellgolfkorea.co.kr/data/SmartEditContent/20260202173930_8407_1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.941,
+       "text": "Bushnell",
+       "y": 128
+      },
+      {
+       "conf": 0.983,
+       "text": "Bushnell",
+       "y": 412
+      },
+      {
+       "conf": 0.808,
+       "text": "TOLR",
+       "y": 515
+      },
+      {
+       "conf": 0.856,
+       "text": "SHIFT",
+       "y": 599
+      }
+     ],
+     "y0": 0,
+     "y1": 710
+    }
+   ],
+   "status": "read",
+   "width": 1260
+  },
+  {
+   "bytes": 604341,
+   "height": 647,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_160/17940131830794SuXL_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.929,
+       "text": "Bushngll / TOURV7S",
+       "y": 114
+      },
+      {
+       "conf": 0.642,
+       "text": "+88",
+       "y": 267
+      },
+      {
+       "conf": 0.755,
+       "text": "I8888X",
+       "y": 314
+      },
+      {
+       "conf": 0.804,
+       "text": "UOL / -188%-8888/",
+       "y": 342
+      },
+      {
+       "conf": 0.956,
+       "text": "SETUP AEOUT",
+       "y": 366
+      },
+      {
+       "conf": 0.558,
+       "text": "•....",
+       "y": 377
+      },
+      {
+       "conf": 0.886,
+       "text": "핀시커 비주얼졸트 닥 미LED 디스플레이",
+       "y": 399
+      },
+      {
+       "conf": 0.953,
+       "text": "PINSEEKER VISUALJOLT / OLED DISPLAY / 사용자가 깃발을 정확하게 타켓팅 하였을 때,진동과 비주얼 신호를 주는",
+       "y": 438
+      },
+      {
+       "conf": 0.9,
+       "text": "비주얼졸트 기능과 시리즈 최초 Red & Green DLED 디스플레이로",
+       "y": 467
+      },
+      {
+       "conf": 0.945,
+       "text": "뚜렷하고 선명한 화면을 제공합니다.",
+       "y": 493
+      }
+     ],
+     "y0": 0,
+     "y1": 647
+    }
+   ],
+   "status": "read",
+   "width": 1130
+  },
+  {
+   "bytes": 505237,
+   "height": 641,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_33/17940131929156i64A_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.823,
+       "text": "8i",
+       "y": 257
+      },
+      {
+       "conf": 0.635,
+       "text": "9 / $",
+       "y": 271
+      },
+      {
+       "conf": 0.801,
+       "text": "Bushnell / 3% / 158",
+       "y": 310
+      },
+      {
+       "conf": 0.988,
+       "text": "측정 거리 기록 [RANGE RECALL]",
+       "y": 374
+      },
+      {
+       "conf": 0.971,
+       "text": "측정 거리기록[Range Recal]기능을사용하면 / RANGE RECALL",
+       "y": 409
+      },
+      {
+       "conf": 0.928,
+       "text": "메뉴버튼을 한 번 누르는것만으로도 디스플레이에서",
+       "y": 443
+      },
+      {
+       "conf": 0.987,
+       "text": "가장 최근에 측정한 거리가 표시됩니다.",
+       "y": 469
+      },
+      {
+       "conf": 0.944,
+       "text": "방금 측정한 거리를 잊지말고 다시 볼 수 있습니다.",
+       "y": 493
+      },
+      {
+       "conf": 0.986,
+       "text": "이기능은목표물을측정한뒤카트로이동하거나",
+       "y": 510
+      },
+      {
+       "conf": 0.945,
+       "text": "잠시 시간이 지난후 측정거리를 기억하지 못하는 경우 특히 유용합니다.",
+       "y": 536
+      }
+     ],
+     "y0": 0,
+     "y1": 641
+    }
+   ],
+   "status": "read",
+   "width": 1132
+  },
+  {
+   "bytes": 691495,
+   "height": 642,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_163/1794013272251wWWi9_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.954,
+       "text": "9274",
+       "y": 92
+      },
+      {
+       "conf": 0.856,
+       "text": "T 498",
+       "y": 99
+      },
+      {
+       "conf": 0.877,
+       "text": "0 472",
+       "y": 111
+      },
+      {
+       "conf": 0.899,
+       "text": "±450",
+       "y": 121
+      },
+      {
+       "conf": 0.567,
+       "text": "dars tisp",
+       "y": 131
+      },
+      {
+       "conf": 0.652,
+       "text": "Cuue / CARRY",
+       "y": 147
+      },
+      {
+       "conf": 0.749,
+       "text": "or / 249",
+       "y": 163
+      },
+      {
+       "conf": 0.823,
+       "text": "3h",
+       "y": 173
+      },
+      {
+       "conf": 0.762,
+       "text": "aw / 228",
+       "y": 179
+      },
+      {
+       "conf": 0.997,
+       "text": "3h / 196",
+       "y": 196
+      },
+      {
+       "conf": 0.906,
+       "text": "41 / 188",
+       "y": 213
+      },
+      {
+       "conf": 0.925,
+       "text": "6i / 171",
+       "y": 229
+      },
+      {
+       "conf": 0.774,
+       "text": "Bushnell",
+       "y": 232
+      },
+      {
+       "conf": 0.996,
+       "text": "160",
+       "y": 245
+      },
+      {
+       "conf": 0.758,
+       "text": "8i / 151",
+       "y": 262
+      },
+      {
+       "conf": 0.702,
+       "text": "9i / 139",
+       "y": 278
+      },
+      {
+       "conf": 0.979,
+       "text": "Pw / 127",
+       "y": 295
+      },
+      {
+       "conf": 0.783,
+       "text": "Ow / 114 / 0",
+       "y": 305
+      },
+      {
+       "conf": 0.939,
+       "text": "54* / 102",
+       "y": 328
+      },
+      {
+       "conf": 0.876,
+       "text": "60* / 81",
+       "y": 345
+      },
+      {
+       "conf": 0.947,
+       "text": "MY BAG 기능 [부쉬넬 App 화면] / MYBAG 기능 추가로게임 개선",
+       "y": 399
+      },
+      {
+       "conf": 0.942,
+       "text": "MyBag기술을사용하려면 / 거리를 측정하면",
+       "y": 442
+      },
+      {
+       "conf": 0.921,
+       "text": "Bushnell Golf 모바일 앱계정과 / 측정된 거리와 개인 맞춤 PayAs 거리를 함께 표시하며,",
+       "y": 469
+      },
+      {
+       "conf": 0.927,
+       "text": "Foresight 앱계정이 필요합니다 / 최대두개의 추천 클럽을 제안합니다.",
+       "y": 494
+      }
+     ],
+     "y0": 0,
+     "y1": 642
+    }
+   ],
+   "status": "read",
+   "width": 1127
+  },
+  {
+   "bytes": 214754,
+   "height": 702,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_164/1794013280797voFyz_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.897,
+       "text": "TDUR V7 SHIFT 특장점",
+       "y": 70
+      },
+      {
+       "conf": 0.977,
+       "text": "TOUR 시리즈의 강점에 새로운 기능을 더하다",
+       "y": 123
+      },
+      {
+       "conf": 0.589,
+       "text": "J",
+       "y": 201
+      },
+      {
+       "conf": 0.87,
+       "text": "Bushmell",
+       "y": 310
+      },
+      {
+       "conf": 0.995,
+       "text": "새로운 슬로프-스위치 잠금 기능",
+       "y": 370
+      },
+      {
+       "conf": 0.964,
+       "text": "거리측정기외부의슬로프-스위치 잠금기술을통해",
+       "y": 436
+      },
+      {
+       "conf": 0.897,
+       "text": "슬로프 모드와 논슬로프 모드를 손쉽게 ON/DFF할 수 있습니다.",
+       "y": 459
+      },
+      {
+       "conf": 0.963,
+       "text": "SLOPE ENABLED",
+       "y": 594
+      }
+     ],
+     "y0": 0,
+     "y1": 702
+    }
+   ],
+   "status": "read",
+   "width": 1124
+  },
+  {
+   "bytes": 358817,
+   "height": 541,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_17/1794013287544qEnoR_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.956,
+       "text": "'BITE 자석' 부착 기능",
+       "y": 201
+      },
+      {
+       "conf": 0.942,
+       "text": "TOURV7 SHIFT 에는 부쉬넬의 특징인'BITE 자석'이 내장되어",
+       "y": 267
+      },
+      {
+       "conf": 0.996,
+       "text": "메탈 소재의 클럽,카트 등에 쉽게 거리측정기를 부착하여",
+       "y": 292
+      },
+      {
+       "conf": 0.984,
+       "text": "사용할 수 있습니다.",
+       "y": 317
+      }
+     ],
+     "y0": 0,
+     "y1": 541
+    }
+   ],
+   "status": "read",
+   "width": 1121
+  },
+  {
+   "bytes": 325612,
+   "height": 528,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_187/1794013299014Lp3UE_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "'VISUAL JOLT'핀시커 기능",
+       "y": 163
+      },
+      {
+       "conf": 0.703,
+       "text": "12v / 사용자가 깃발을 정확하게 타겟팅 하였을 때,진동과 빨간링이",
+       "y": 226
+      },
+      {
+       "conf": 0.981,
+       "text": "9> / 반짝이는 신호를 통해 정확한 피드백으로 인지시켜주는 기능입니다.",
+       "y": 250
+      },
+      {
+       "conf": 0.967,
+       "text": "둘 이상의 물체[예:깃발과 그 뒤의 나무들]가 인지될 경우,",
+       "y": 273
+      },
+      {
+       "conf": 0.995,
+       "text": "더 가까운 물체[깃발]의 거리를 인지하는 부쉬넬만의",
+       "y": 299
+      },
+      {
+       "conf": 0.636,
+       "text": "8% / 171 / 특별한 기능을 사용해보세요",
+       "y": 313
+      }
+     ],
+     "y0": 0,
+     "y1": 528
+    }
+   ],
+   "status": "read",
+   "width": 1126
+  },
+  {
+   "bytes": 485322,
+   "height": 573,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_36/1794013306095IL8Yd_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.844,
+       "text": "Bushnelr",
+       "y": 185
+      },
+      {
+       "conf": 0.968,
+       "text": "TOUR V7 SHIFT 전용 케이스",
+       "y": 209
+      },
+      {
+       "conf": 0.924,
+       "text": "세련된 블랙 6 부쉬넬 골프 시그니쳐 오렌지 케이스에",
+       "y": 276
+      },
+      {
+       "conf": 0.993,
+       "text": "전용 카라비너 포함으로 활용도를 높였습니다.",
+       "y": 298
+      },
+      {
+       "conf": 0.901,
+       "text": "Bushnell'",
+       "y": 335
+      },
+      {
+       "conf": 0.951,
+       "text": "GOLF",
+       "y": 353
+      }
+     ],
+     "y0": 0,
+     "y1": 573
+    }
+   ],
+   "status": "read",
+   "width": 1133
+  },
+  {
+   "bytes": 250998,
+   "height": 625,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_208/1794013312467tjIGL_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.904,
+       "text": "제품 구성",
+       "y": 33
+      },
+      {
+       "conf": 0.983,
+       "text": "Bushnell",
+       "y": 154
+      },
+      {
+       "conf": 0.917,
+       "text": "TOUR V7 SHIFT 제품 구성",
+       "y": 193
+      },
+      {
+       "conf": 0.972,
+       "text": "·TOUR V7 레이저 거리측정기",
+       "y": 239
+      },
+      {
+       "conf": 0.989,
+       "text": "·거리측정기 케이스",
+       "y": 283
+      },
+      {
+       "conf": 0.957,
+       "text": "·세탁 가능한 극세사 천",
+       "y": 329
+      },
+      {
+       "conf": 0.97,
+       "text": "CR2 배터리 1개",
+       "y": 372
+      },
+      {
+       "conf": 0.984,
+       "text": "간단 사용 안내서",
+       "y": 414
+      },
+      {
+       "conf": 0.955,
+       "text": "Bushnell",
+       "y": 442
+      },
+      {
+       "conf": 0.997,
+       "text": "사양",
+       "y": 588
+      }
+     ],
+     "y0": 0,
+     "y1": 625
+    }
+   ],
+   "status": "read",
+   "width": 1137
+  },
+  {
+   "bytes": 66821,
+   "height": 768,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261107_135/1794013320404A9tdf_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "사양",
+       "y": 0
+      },
+      {
+       "conf": 0.999,
+       "text": "구조 / 전자기술",
+       "y": 62
+      },
+      {
+       "conf": 0.93,
+       "text": "길이: / 4.5\"/11.43cm / 디스플레이: / RED & GREEN OLED",
+       "y": 121
+      },
+      {
+       "conf": 0.926,
+       "text": "너비: / 1.6*/4.06cm / 건전지유형: / 3볼트 리튬 건전지 (CR-2)",
+       "y": 161
+      },
+      {
+       "conf": 0.93,
+       "text": "높이: / 3.07* /7.80cm / 블루투스 / 지원",
+       "y": 203
+      },
+      {
+       "conf": 0.888,
+       "text": "무게: / 8.70z / 247g / Slope Switch : / 지원",
+       "y": 244
+      },
+      {
+       "conf": 0.945,
+       "text": "방수: / 가능, IPX6",
+       "y": 285
+      },
+      {
+       "conf": 1.0,
+       "text": "광학",
+       "y": 386
+      },
+      {
+       "conf": 0.981,
+       "text": "확대율: / 6배율",
+       "y": 443
+      },
+      {
+       "conf": 0.939,
+       "text": "렌즈지름: / 24mm",
+       "y": 485
+      },
+      {
+       "conf": 0.991,
+       "text": "사출동공: / 4mm",
+       "y": 527
+      },
+      {
+       "conf": 0.982,
+       "text": "사출동 거리: / 16mm",
+       "y": 572
+      },
+      {
+       "conf": 0.944,
+       "text": "측정 거리: / 5~ 1,300 yards /5 ~ 1,188 m",
+       "y": 612
+      },
+      {
+       "conf": 0.935,
+       "text": "측정 거리 정확도: / +/-1 yard",
+       "y": 656
+      },
+      {
+       "conf": 0.965,
+       "text": "Field of View: / 330ft.@1,000yards / 110meters",
+       "y": 699
+      }
+     ],
+     "y0": 0,
+     "y1": 768
+    }
+   ],
+   "status": "read",
+   "width": 1176
+  }
+ ],
+ "key": "fairwardgolf:naver:100875378:8468274357",
+ "links_sha256": "df9d06d28fa9e85d3cf72a9ccb8e889028e8687995e900f6d7098a4a5bfa81f2",
+ "product_id": "8468274357",
+ "seconds": 20.6,
+ "skipped": []
+}

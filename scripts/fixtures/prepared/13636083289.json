@@ -1,0 +1,696 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101477719:13636083289",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 2 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 2/2"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/r2g/products/13636083289",
+  "channel_no": "101477719",
+  "product_id": "13636083289",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "알투지 메이트 엑스 AI 골프 거리측정기 R2G MATE X",
+  "brand_ko": "R2G",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "핸드폰 기종 선택",
+    "values_ko": [
+     "갤럭시 버전",
+     "iOS 버전"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label_ko": "필수 확인",
+    "value_ko": "상세페이지 내 호환기종 ★확인완료★"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"갤럭시 버전\",\"상세페이지 내 호환기종 ★확인완료★\"]",
+    "naver_variant_id": "60536223605",
+    "options_ko": [
+     "갤럭시 버전"
+    ],
+    "price_krw": 329000,
+    "price_usd": "329.00",
+    "sku": "FW-19dad7a9d00cc46ea1085c15",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 63,
+       "max": 63
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / W 60.5mm × D 60.5mm × H 23.2mm/63g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"iOS 버전\",\"상세페이지 내 호환기종 ★확인완료★\"]",
+    "naver_variant_id": "60536223606",
+    "options_ko": [
+     "iOS 버전"
+    ],
+    "price_krw": 329000,
+    "price_usd": "329.00",
+    "sku": "FW-aeac4120eca7edb3c6f1dd5f",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 63,
+       "max": 63
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / W 60.5mm × D 60.5mm × H 23.2mm/63g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 329000,
+   "original_krw": 389000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "알투지피플"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "R2G"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "MATE X"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "600m"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "GPS거리측정기, 레이저형, 기타"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "골프장맵저장, 비거리측정, 무료업데이트, 코스자동인식, 위성채널수신, 다이나믹그린뷰, 스코어관리, 거리우선모드, USB충전식, 레이저사용, 손떨림보정, 거리보정기능, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "63g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.49,
+   "count": 168
+  },
+  "reviews": [
+   {
+    "id": "5067995597",
+    "score": 4,
+    "text_ko": "일단 컨셉은 좋습니다. 앱을 이용한 가능성이 무궁무진합니다만 개선할 필요가 있어 보입니다.\n1. 일단 구장 해당 홀안에 있어야 모든 기능을 쓸 수 있는데 기능 사용방법에 익숙해 지기가 어렵습니다. 집에서도 이리저리 써보고 할 수 있어야 필드 나가서 바로바로 쓰는데 뭘 눌러서 어떻게 해야하는지 어렵습니다. 안그래도 진행에 쫒기는데 이것저것 눌러볼 시간이 없어서 안쓰게 됩니다.\n2. 카메라로 찍은 점이 어디찍었는지 명확하게 안보이고 거리만 나와서 지도에 내가 어디있고 어디를 찍었는지 표시가 되었으면 좋겠습니다.\n3. 그린위에서는 그린 표시가 크게 되서 핀위치를 쉽게 바로바로 찍을수 있게 되었으면 하네요.\n실제 필드에서는 시간이 없으니 속도와 직관성이 생명이란 점을 바탕으로 앱을 개선해 주시면 좋겠습니다. 일단 앱업데이트를 기다리며.",
+    "created_at": "2026-09-19T01:02:31Z",
+    "writer": "sh****",
+    "photos": [
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-07f3f39d139e167f.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-avatar-aa11c6cd68ca54a6.webp",
+    "tier": "primary",
+    "likes": 14,
+    "text_grade": "full",
+    "text_quality": 80,
+    "text_original_ko": "일단 컨셉은 좋습니다. 앱을 이용한 가능성이 무궁무진합니다만 개선할 필요가 있어 보입니다. \n\n1. 일단 구장 해당 홀안에 있어야 모든 기능을 쓸 수 있는데 기능 사용방법에 익숙해 지기가 어렵습니다. 집에서도 이리저리 써보고 할 수 있어야 필드 나가서 바로바로 쓰는데 뭘 눌러서 어떻게 해야하는지 어렵습니다. 안그래도 진행에 쫒기는데 이것저것 눌러볼 시간이 없어서 안쓰게 됩니다. \n\n2. 카메라로 찍은 점이 어디찍었는지 명확하게 안보이고 거리만 나와서 지도에 내가 어디있고 어디를 찍었는지 표시가 되었으면 좋겠습니다. \n\n3. 그린위에서는 그린 표시가 크게 되서 핀위치를 쉽게 바로바로 찍을수 있게 되었으면 하네요. \n\n실제 필드에서는 시간이 없으니 속도와 직관성이 생명이란 점을 바탕으로 앱을 개선해 주시면 좋겠습니다. 일단 앱업데이트를 기다리며…."
+   },
+   {
+    "id": "5067894747",
+    "score": 5,
+    "text_ko": "예상했던\nMATE X 거리측정기와 파우치 모두 흠집 하나 없이 있어서 받을 때 기분이 참 좋았어요. \n아직 필드에서 직접 사용해보기 전이지만 제품 실물을 보니 벌써부터 무척 기대가 되네요.\n예쁘게 잘 쓰겠습니다!",
+    "created_at": "2026-09-18T16:28:00Z",
+    "writer": "fors***",
+    "photos": [
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-c02d7eee83b6cac0.webp",
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-2b140e61992c5ab2.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-avatar-98eb72d737c6ccb1.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 95,
+    "text_original_ko": "예상했던 배송 시간보다 훨씬 빠르게 도착했습니다! \nMATE X 거리측정기와 파우치 모두 흠집 하나 없이 포장이 정말 깔끔하게 되어 있어서 받을 때 기분이 참 좋았어요.  \n게다가 서비스로 R2G 2피스 골프공(화이트, 오렌지 컬러)을 두 박스나 챙겨주시다니 정말 감동입니다. \n아직 필드에서 직접 사용해보기 전이지만 제품 실물을 보니 벌써부터 무척 기대가 되네요. \n예쁘게 잘 쓰겠습니다!",
+    "text_cut": [
+     "gift",
+     "packing",
+     "shipping"
+    ]
+   },
+   {
+    "id": "5066758361",
+    "score": 5,
+    "text_ko": "일단! 이쁩니다! 작아요! 휴대폰으로 화면 확인하니 신세계입니다! 실제 필드에서 사용성은 한달후기 때 올리겠습니다. 기분이가 좋네요",
+    "created_at": "2026-09-17T07:29:56Z",
+    "writer": "thor****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-avatar-d023699f6a963d01.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 73,
+    "text_original_ko": "일단! 이쁩니다! 작아요! 휴대폰으로 화면 확인하니 신세계입니다! 실제 필드에서 사용성은 한달후기 때 올리겠습니다. 사은품도 많이 주셔서 기분이가 좋네요~",
+    "text_cut": [
+     "gift"
+    ]
+   },
+   {
+    "id": "5063586700",
+    "score": 5,
+    "text_ko": "골린이 필드나가기전 파3 뿌시는 중인데 광고보고 괜찮을것 같아서 주문해봤어요! 골프도 처음이고 거리측정기도 처음이라 처음 시작할때 약간 헤맸는데 쓰다보니 빨리적응했어요! 다른거보다 크기가 작아서 휴대하기 간편하고 무엇보다 폰에붙여서 쓰니까 더더 굿. 거리 잴때마다 폰열어야되고(페이스아이디인데 마스크랑 선글라스 끼고 있으면 자동으로 안켜짐) 앱켜야되고 살짝 불편하긴 해요. 근데 메이트엑스 앱으로 거리재고 사용하니까 자동으로 스코어 기록이 되서 그건 진짜 편하고 좋은것 같아요! 추천합니다",
+    "created_at": "2026-09-13T01:30:24Z",
+    "writer": "koko*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-cdeb509fd5247396.webp",
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-e7e02b48d610a785.webp",
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-4e61c363cbff0e2d.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-avatar-413fbe03e4207a1e.webp",
+    "tier": "primary",
+    "likes": 4,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "골린이 필드나가기전 파3 뿌시는 중인데 광고보고 괜찮을것 같아서 주문해봤어요!! 골프도 처음이고 거리측정기도 처음이라ㅋㅋㅋ 처음 시작할때 약간 헤맸는데 쓰다보니 빨리적응했어요!! 다른거보다 크기가 작아서 휴대하기 간편하고 무엇보다 폰에붙여서 쓰니까 더더 굿👍 거리 잴때마다 폰열어야되고(페이스아이디인데 마스크랑 선글라스 끼고 있으면 자동으로 안켜짐) 앱켜야되고 살짝 불편하긴 해요 ;; 근데 메이트엑스 앱으로 거리재고 사용하니까 자동으로 스코어 기록이 되서 그건 진짜 편하고 좋은것 같아요!! 추천합니다🙂"
+   },
+   {
+    "id": "5060283979",
+    "score": 1,
+    "text_ko": "웬만하면 나쁜 리뷰는 안쓰는데, 이건 좀 심하다 싶어서. 이걸 실제 필드에서 테스트를 해 보고 만든건지 의문입니다. 엄청 흔들려서 핀까지 거리 재기도 힘들고, 거리측정기가 핀까지의 거리만 측정하는게 아닌데, 다른 거 측정하기는 거의 불가능입니다. 결국 GPS로 나오는 지도 상 거리만 보게 되는데, 그럴거면 이걸 왜 사나 모르겠습니다. 일반적으로 우리나라 골프장 사정상, 치고 나서 폰 꺼내고 샷 기록하고 하는 절차를 할 수 있을 정도로 여유 있는 플레이어가 몇이나 있을지도 모르겠습니다. 절대 사지 마시라고 말리고 싶습니다.",
+    "created_at": "2026-09-08T10:14:41Z",
+    "writer": "ja****",
+    "photos": [
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-081c65914638a724.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-avatar-771ee00eb6dfbcc7.webp",
+    "tier": "primary",
+    "likes": 23,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "웬만하면 나쁜 리뷰는 안쓰는데, 이건 좀 심하다 싶어서…. 이걸 실제 필드에서 테스트를 해 보고 만든건지 의문입니다. 엄청 흔들려서 핀까지 거리 재기도 힘들고, 거리측정기가 핀까지의 거리만 측정하는게 아닌데, 다른 거 측정하기는 거의 불가능입니다. 결국 GPS로 나오는 지도 상 거리만 보게 되는데, 그럴거면 이걸 왜 사나 모르겠습니다. 일반적으로 우리나라 골프장 사정상, 치고 나서 폰 꺼내고 샷 기록하고 하는 절차를 할 수 있을 정도로 여유 있는 플레이어가 몇이나 있을지도 모르겠습니다. 절대 사지 마시라고 말리고 싶습니다."
+   },
+   {
+    "id": "5059979205",
+    "score": 5,
+    "text_ko": "거리측정기를 하나 더 들고 다니는 게 늘 번거로웠는데, 이 제품은 스마트폰 뒤에 맥세이프로 붙여서 쓰는 방식이라 그 부담이 확 줄었어요.\n따로 챙길 것 없이 폰에 딱 붙이면 되니까 가방도 가벼워지고 좋더라고요.\n맥세이프라 탈부착도 간편하고 위치도 잘 잡혀서 편합니다.\n무엇보다 폰 화면을 그대로 뷰파인더처럼 크게 볼 수 있어서, 예전에 작은 창에 눈 대고 조준하던 것보다 필드가 훨씬 시원하게 보입니다.",
+    "created_at": "2026-09-08T04:34:14Z",
+    "writer": "zose***",
+    "photos": [
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-8d10e67a0d625ad4.webp",
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-4043d3ab647576e8.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-avatar-d5ae6cf50e7cdd4d.webp",
+    "tier": "primary",
+    "likes": 3,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "거리측정기를 하나 더 들고 다니는 게 늘 번거로웠는데, 이 제품은 스마트폰 뒤에 맥세이프로 붙여서 쓰는 방식이라 그 부담이 확 줄었어요. \n따로 챙길 것 없이 폰에 딱 붙이면 되니까 가방도 가벼워지고 좋더라고요.\n맥세이프라 탈부착도 간편하고 위치도 잘 잡혀서 편합니다. \n무엇보다 폰 화면을 그대로 뷰파인더처럼 크게 볼 수 있어서, 예전에 작은 창에 눈 대고 조준하던 것보다 필드가 훨씬 시원하게 보입니다."
+   },
+   {
+    "id": "5049214161",
+    "score": 5,
+    "text_ko": "예약구매로 했습니다 아직 필드 나가기 전이라 성능\n확인은 못했습니다 기존에 아이폰을 사용 중인데 맥세이프 되는 케이스에는 자력이 약한지 잘 고정이\n안되고 제품에 맥세이프를 부착하면 기존 케이스의 맥세이프랑 위치가 맞지 않는게 흠이네요",
+    "created_at": "2026-08-23T23:19:09Z",
+    "writer": "sukj*****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-avatar-7dea92294b28457a.webp",
+    "tier": "primary",
+    "likes": 2,
+    "text_grade": "full",
+    "text_quality": 65
+   },
+   {
+    "id": "5100659335",
+    "score": 4,
+    "text_ko": "갤럭시 S24+ 사용 유저이고, 거리측정기는 사용한 적 없는 만성 백돌이입니다. 필드에서 아주 잘 적용됩니다.\n다만 필드에서만 기능을 사용할 수 있는 것이 단점입니다. 처음 나간 긴장된 필드에서 미리 연습해 볼 튜토리얼조차 없다 보니 초반에 사용하는 데 적응이 필요합니다. 결국 핀캐쳐 기능, 그린의 핀 위치를 옮기는 것, 음성으로 측정하는 것, 그리고 공략 지점에 몇 m인지 보기 위해 찍어보는 것은 사용해보지도 못하고 와서 아쉬웠습니다.\n거리 측정은 기기에 자체 GPS가 있어서 그런지 실시간 측정은 잘 되는 편이었습니다. 직선거리와 높이에 따라 보상거리를 분석해 주는 것은 아주 놀라웠고, 바람까지 측정이 되는데 원리는 모르겠지만 무척 신기했습니다. 핀 위치 옮기는 기능을 활용했으면 더 정확히 할 수 있었을 것 같은데 어느 타이밍에 옮겨야 할지 모르겠습니다. 아마 전·후반 홀 시작 전에 캐디님께 물어보고 세팅해 두어야 하지 않을까 합니다.\n샷 기록 버튼도 공 치기 전에 눌러두면 좋습니다. [공 앞에 도착 샷 버튼 누르기 거리 측정 클럽 정하기] 순이 가장 좋은 것 같습니다. 샷이 끝나고 누르려고 하면 정신없이 지나갈 수 있습니다. 그린으로 올라가면 별도 조작을 안 해도 퍼팅으로 기록되어 편합니다. 해저드나 오비(OB)일 경우 카운트할 수 있는 기능은 없고, 샷을 연속적으로 누르는 것도 어느 정도 대기를 해야 합니다. 그래도 내가 공을 칠 때마다 누르니 나의 정확한 스코어를 기록할 수 있어서 좋았습니다.\n스마트폰을 사용하고 있으니 어플이 계속 개선되길 기대하며 별점 4개( ) 드립니다.",
+    "created_at": "2026-11-07T00:57:39Z",
+    "writer": "pjw8***",
+    "photos": [
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-681a09a453175b31.webp",
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-6b4fca9dc05c04b6.webp",
+     "collected/50002788-fixtures/images/13636083289/fairwardgolf-review-image-407d0b5bc4abedd5.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 2,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "갤럭시 S24+ 사용 유저이고, 거리측정기는 사용한 적 없는 만성 백돌이입니다. 필드에서 아주 잘 적용됩니다.\n\n다만 필드에서만 기능을 사용할 수 있는 것이 단점입니다. 처음 나간 긴장된 필드에서 미리 연습해 볼 튜토리얼조차 없다 보니 초반에 사용하는 데 적응이 필요합니다. 결국 핀캐쳐 기능, 그린의 핀 위치를 옮기는 것, 음성으로 측정하는 것, 그리고 공략 지점에 몇 m인지 보기 위해 찍어보는 것은 사용해보지도 못하고 와서 아쉬웠습니다.\n\n거리 측정은 기기에 자체 GPS가 있어서 그런지 실시간 측정은 잘 되는 편이었습니다. 직선거리와 높이에 따라 보상거리를 분석해 주는 것은 아주 놀라웠고, 바람까지 측정이 되는데 원리는 모르겠지만 무척 신기했습니다. 핀 위치 옮기는 기능을 활용했으면 더 정확히 할 수 있었을 것 같은데 어느 타이밍에 옮겨야 할지 모르겠습니다. 아마 전·후반 홀 시작 전에 캐디님께 물어보고 세팅해 두어야 하지 않을까 합니다.\n\n샷 기록 버튼도 공 치기 전에 눌러두면 좋습니다. [공 앞에 도착 → 샷 버튼 누르기 → 거리 측정 → 클럽 정하기] 순이 가장 좋은 것 같습니다. 샷이 끝나고 누르려고 하면 정신없이 지나갈 수 있습니다. 그린으로 올라가면 별도 조작을 안 해도 퍼팅으로 기록되어 편합니다. 해저드나 오비(OB)일 경우 카운트할 수 있는 기능은 없고, 샷을 연속적으로 누르는 것도 어느 정도 대기를 해야 합니다. 그래도 내가 공을 칠 때마다 누르니 나의 정확한 스코어를 기록할 수 있어서 좋았습니다.\n\n스마트폰을 사용하고 있으니 어플이 계속 개선되길 기대하며 별점 4개(★★★★☆) 드립니다."
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13636083289/fairwardgolf-13636083289-001-fd653b03145a8c7d.webp",
+    "sha256": "fd653b03145a8c7d71e971ff210e59498bfcc20a6f30d69c733c9a0f040d5236",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13636083289/fairwardgolf-13636083289-002-50c874209b71f334.webp",
+    "sha256": "50c874209b71f3341b63dbe4142cf8d6f3ffa349519d3a0d92ce63520ff25544",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13636083289/fairwardgolf-13636083289-003-0d21cc42f8012b85.webp",
+    "sha256": "0d21cc42f8012b853c885bf04b6ed9ec55c53bb214451423739a1392c66dbb39",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/13636083289/fairwardgolf-13636083289-004-470b6c0ab2cf5513.webp",
+    "sha256": "470b6c0ab2cf55131802c286964cb4115d7e7c97601d044774d16b0d99322fec",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/13636083289/fairwardgolf-13636083289-005-a1c9ca8ac380238f.webp",
+    "sha256": "a1c9ca8ac380238f1601edc2e85344c5a9cf9062d715466ee36c4f5560f22996",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/13636083289/fairwardgolf-13636083289-006-59222ebfecda3c63.webp",
+    "sha256": "59222ebfecda3c63947cb70dc47f6dbc71b7290423f39afdd9f56455fd6105aa",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/13636083289/fairwardgolf-13636083289-007-9bc4867b57c198be.webp",
+    "sha256": "9bc4867b57c198be55487df2473da6d3e1a57d73368c3c5b632fa77daaf8f7ad",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 8000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 8,000원",
+   "lead_time": {
+    "seller_average_days": 0.8659218,
+    "product_average_days": 1.5454545,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.1.(화)",
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "https://www.youtube.com/watch?v=NkMcUAihLJo&t=5s",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261104_57/17937504095162WJdw_JPEG/MATE-X_%ED%98%B8%ED%99%98-%EA%B8%B0%EC%A2%85-%EC%95%88%EB%82%B4_261029_%EA%B8%B0%EC%A2%85%EC%B6%94%EA%B0%80.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260917_226/1789608396276Y9Pxm_JPEG/MATE-X-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_12/1783056064188AaKcT_JPEG/1._%EC%83%81%EB%8B%A8%EB%A1%9C%EA%B3%A0.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_17/1783056064400iDE8L_JPEG/3._%ED%94%84%EB%A1%A4%EB%A1%9C%EA%B7%B8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260705_278/17832239280043YrxR_JPEG/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260705_254/178322393061499Pmj_GIF/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-02GIF.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260705_130/1783223928047HNYdt_JPEG/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-03.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260705_142/17832239285614cDDk_GIF/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-04GIF.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260705_46/1783223928169X7gPp_JPEG/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-05.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260708_208/17834749508262eeQI_JPEG/TOP.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260708_186/1783474961578Gysz4_GIF/part2_860_bottom.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260821_41/1787291933168cpg3t_GIF/%ED%95%80%EC%BA%90%EC%B3%90_860_30fps_%EC%88%98%EC%A0%95.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260705_164/1783223929855onzUA_GIF/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-08GIF.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260705_173/1783223929690IcW9d_JPEG/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-09.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260705_4/1783223929597P371h_JPEG/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260705_149/1783223929713Ln3oy_GIF/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-11GIF.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260705_148/1783223930291fEBzD_GIF/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-12GIF.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260705_159/1783223928654Q1jRf_JPEG/MATE_X_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_7.6_%EC%8B%A0%EC%83%81%EC%9C%84%ED%81%AC_%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD_%EC%98%A4%ED%94%88-13.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260902_176/1788327141715P7lUg_GIF/%EB%A7%88%EC%9D%B4%EB%9D%BC%EC%9A%B4%EB%93%9C_860%E2%98%85.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260917_196/1789608408775E9P8A_JPEG/MATE-X-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-7(2).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261104_148/1793781313827zTkyN_JPEG/MATE_X_detail_18.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20261012_14/17917900920197A9Yp_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%9D%B8%ED%8F%AC%EB%A9%94%EC%9D%B4%EC%85%98_CJ%EB%8C%80%ED%95%9C%ED%86%B5%EC%9A%B4_261012.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20261119_30/1795065145406hbU8Y_JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%B8%94%ED%94%84_%EC%87%BC%ED%95%91%EC%8A%A4%ED%86%A0%EB%A6%AC_261112_KR.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20261119_174/1795065152370cMTiH_JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%B8%94%ED%94%84_%EC%83%81%EC%84%B8%EC%A0%81%EC%9A%A9(1-2)_261112_KR.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20261119_186/1795065165087VPgIf_JPEG/%EB%84%A4%EC%9D%B4%EB%B2%84_%EB%B8%94%ED%94%84_%EC%83%81%EC%84%B8%EC%A0%81%EC%9A%A9(2-2)_261112_KR.jpg?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "radio": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "알투지 메이트 엑스 AI 골프 거리측정기 R2G MATE X"
+    },
+    {
+     "where": "notice",
+     "text": "KC 인증정보:R-R-r2g-MATEX"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:38e30451dde6d0a2",
+   "kind": "title",
+   "ko": "알투지 메이트 엑스 AI 골프 거리측정기 R2G MATE X"
+  },
+  {
+   "id": "brand:ce1d74e935a200a9",
+   "kind": "brand",
+   "ko": "R2G"
+  },
+  {
+   "id": "option_name:9cad71b8a37d3c4b",
+   "kind": "option_name",
+   "ko": "핸드폰 기종 선택"
+  },
+  {
+   "id": "option_value:dcdcf0e7b6ab3d9a",
+   "kind": "option_value",
+   "ko": "갤럭시 버전"
+  },
+  {
+   "id": "option_value:90a14e04f0224fa0",
+   "kind": "option_value",
+   "ko": "iOS 버전"
+  },
+  {
+   "id": "fact_label:ca323fd24e67f1e4",
+   "kind": "fact_label",
+   "ko": "필수 확인"
+  },
+  {
+   "id": "fact_value:87cab8d60ca8a7c0",
+   "kind": "fact_value",
+   "ko": "상세페이지 내 호환기종 ★확인완료★"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:bbdc0e02ed8b910f",
+   "kind": "spec_value",
+   "ko": "알투지피플"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:ce1d74e935a200a9",
+   "kind": "spec_value",
+   "ko": "R2G"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:aba1f52226ef375f",
+   "kind": "spec_value",
+   "ko": "MATE X"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:22d330942b9ef8d1",
+   "kind": "spec_value",
+   "ko": "600m"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:99aec4003b147f81",
+   "kind": "spec_value",
+   "ko": "GPS거리측정기, 레이저형, 기타"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:d36de3a5bb0febfa",
+   "kind": "spec_value",
+   "ko": "골프장맵저장, 비거리측정, 무료업데이트, 코스자동인식, 위성채널수신, 다이나믹그린뷰, 스코어관리, 거리우선모드, USB충전식, 레이저사용, 손떨림보정, 거리보정기능, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:0ab3312b69ac9a54",
+   "kind": "spec_value",
+   "ko": "63g"
+  },
+  {
+   "id": "review:22fd402fe77608d0",
+   "kind": "review",
+   "ko": "일단 컨셉은 좋습니다. 앱을 이용한 가능성이 무궁무진합니다만 개선할 필요가 있어 보입니다.\n1. 일단 구장 해당 홀안에 있어야 모든 기능을 쓸 수 있는데 기능 사용방법에 익숙해 지기가 어렵습니다. 집에서도 이리저리 써보고 할 수 있어야 필드 나가서 바로바로 쓰는데 뭘 눌러서 어떻게 해야하는지 어렵습니다. 안그래도 진행에 쫒기는데 이것저것 눌러볼 시간이 없어서 안쓰게 됩니다.\n2. 카메라로 찍은 점이 어디찍었는지 명확하게 안보이고 거리만 나와서 지도에 내가 어디있고 어디를 찍었는지 표시가 되었으면 좋겠습니다.\n3. 그린위에서는 그린 표시가 크게 되서 핀위치를 쉽게 바로바로 찍을수 있게 되었으면 하네요.\n실제 필드에서는 시간이 없으니 속도와 직관성이 생명이란 점을 바탕으로 앱을 개선해 주시면 좋겠습니다. 일단 앱업데이트를 기다리며."
+  },
+  {
+   "id": "review:61612cd9bfe1f37e",
+   "kind": "review",
+   "ko": "예상했던\nMATE X 거리측정기와 파우치 모두 흠집 하나 없이 있어서 받을 때 기분이 참 좋았어요. \n아직 필드에서 직접 사용해보기 전이지만 제품 실물을 보니 벌써부터 무척 기대가 되네요.\n예쁘게 잘 쓰겠습니다!"
+  },
+  {
+   "id": "review:f033154077d727e8",
+   "kind": "review",
+   "ko": "일단! 이쁩니다! 작아요! 휴대폰으로 화면 확인하니 신세계입니다! 실제 필드에서 사용성은 한달후기 때 올리겠습니다. 기분이가 좋네요"
+  },
+  {
+   "id": "review:15a0c21aecc2da9b",
+   "kind": "review",
+   "ko": "골린이 필드나가기전 파3 뿌시는 중인데 광고보고 괜찮을것 같아서 주문해봤어요! 골프도 처음이고 거리측정기도 처음이라 처음 시작할때 약간 헤맸는데 쓰다보니 빨리적응했어요! 다른거보다 크기가 작아서 휴대하기 간편하고 무엇보다 폰에붙여서 쓰니까 더더 굿. 거리 잴때마다 폰열어야되고(페이스아이디인데 마스크랑 선글라스 끼고 있으면 자동으로 안켜짐) 앱켜야되고 살짝 불편하긴 해요. 근데 메이트엑스 앱으로 거리재고 사용하니까 자동으로 스코어 기록이 되서 그건 진짜 편하고 좋은것 같아요! 추천합니다"
+  },
+  {
+   "id": "review:7ba18dfa9427a2c5",
+   "kind": "review",
+   "ko": "웬만하면 나쁜 리뷰는 안쓰는데, 이건 좀 심하다 싶어서. 이걸 실제 필드에서 테스트를 해 보고 만든건지 의문입니다. 엄청 흔들려서 핀까지 거리 재기도 힘들고, 거리측정기가 핀까지의 거리만 측정하는게 아닌데, 다른 거 측정하기는 거의 불가능입니다. 결국 GPS로 나오는 지도 상 거리만 보게 되는데, 그럴거면 이걸 왜 사나 모르겠습니다. 일반적으로 우리나라 골프장 사정상, 치고 나서 폰 꺼내고 샷 기록하고 하는 절차를 할 수 있을 정도로 여유 있는 플레이어가 몇이나 있을지도 모르겠습니다. 절대 사지 마시라고 말리고 싶습니다."
+  },
+  {
+   "id": "review:e2c1eaee2a33b235",
+   "kind": "review",
+   "ko": "거리측정기를 하나 더 들고 다니는 게 늘 번거로웠는데, 이 제품은 스마트폰 뒤에 맥세이프로 붙여서 쓰는 방식이라 그 부담이 확 줄었어요.\n따로 챙길 것 없이 폰에 딱 붙이면 되니까 가방도 가벼워지고 좋더라고요.\n맥세이프라 탈부착도 간편하고 위치도 잘 잡혀서 편합니다.\n무엇보다 폰 화면을 그대로 뷰파인더처럼 크게 볼 수 있어서, 예전에 작은 창에 눈 대고 조준하던 것보다 필드가 훨씬 시원하게 보입니다."
+  },
+  {
+   "id": "review:aace276344013fdd",
+   "kind": "review",
+   "ko": "예약구매로 했습니다 아직 필드 나가기 전이라 성능\n확인은 못했습니다 기존에 아이폰을 사용 중인데 맥세이프 되는 케이스에는 자력이 약한지 잘 고정이\n안되고 제품에 맥세이프를 부착하면 기존 케이스의 맥세이프랑 위치가 맞지 않는게 흠이네요"
+  },
+  {
+   "id": "review:744ec5dd454d09c3",
+   "kind": "review",
+   "ko": "갤럭시 S24+ 사용 유저이고, 거리측정기는 사용한 적 없는 만성 백돌이입니다. 필드에서 아주 잘 적용됩니다.\n다만 필드에서만 기능을 사용할 수 있는 것이 단점입니다. 처음 나간 긴장된 필드에서 미리 연습해 볼 튜토리얼조차 없다 보니 초반에 사용하는 데 적응이 필요합니다. 결국 핀캐쳐 기능, 그린의 핀 위치를 옮기는 것, 음성으로 측정하는 것, 그리고 공략 지점에 몇 m인지 보기 위해 찍어보는 것은 사용해보지도 못하고 와서 아쉬웠습니다.\n거리 측정은 기기에 자체 GPS가 있어서 그런지 실시간 측정은 잘 되는 편이었습니다. 직선거리와 높이에 따라 보상거리를 분석해 주는 것은 아주 놀라웠고, 바람까지 측정이 되는데 원리는 모르겠지만 무척 신기했습니다. 핀 위치 옮기는 기능을 활용했으면 더 정확히 할 수 있었을 것 같은데 어느 타이밍에 옮겨야 할지 모르겠습니다. 아마 전·후반 홀 시작 전에 캐디님께 물어보고 세팅해 두어야 하지 않을까 합니다.\n샷 기록 버튼도 공 치기 전에 눌러두면 좋습니다. [공 앞에 도착 샷 버튼 누르기 거리 측정 클럽 정하기] 순이 가장 좋은 것 같습니다. 샷이 끝나고 누르려고 하면 정신없이 지나갈 수 있습니다. 그린으로 올라가면 별도 조작을 안 해도 퍼팅으로 기록되어 편합니다. 해저드나 오비(OB)일 경우 카운트할 수 있는 기능은 없고, 샷을 연속적으로 누르는 것도 어느 정도 대기를 해야 합니다. 그래도 내가 공을 칠 때마다 누르니 나의 정확한 스코어를 기록할 수 있어서 좋았습니다.\n스마트폰을 사용하고 있으니 어플이 계속 개선되길 기대하며 별점 4개( ) 드립니다."
+  }
+ ]
+}

@@ -10,10 +10,6 @@
    "detail": "8 of 8 kept (full 8); 4 trimmed"
   },
   {
-   "code": "description_images_missing",
-   "detail": "no sidecar: run description_images.py"
-  },
-  {
    "code": "shipping_paid",
    "detail": "CONDITIONAL_FREE 3000 KRW"
   },

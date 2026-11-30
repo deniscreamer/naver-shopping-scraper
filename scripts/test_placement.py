@@ -114,6 +114,11 @@ EXPECTED = {
     # Laser Rangefinders (50002814, 2026-11-29): a CR2 laser taken out (Twohim TB-01), a built-in battery (R2G)
     "5015011468": ("laser-rangefinders",), "9834121913": ("laser-rangefinders",),
     "9984706070": ("laser-rangefinders",), "13199738963": ("laser-rangefinders",),
+    # the pilot of 30 (2026-11-30): the battery only in the images' OCR (Tour V7 SHIFT CR2, SL MINI's USB-C cell), a
+    # '(+0)' price hint and a model-code axis (Dormie T200), review cuts (Coolshot Pro 2's battery, MATE X's gift)
+    "8468274357": ("laser-rangefinders",), "13278770181": ("laser-rangefinders",),
+    "11863876681": ("laser-rangefinders",), "8702320235": ("laser-rangefinders",),
+    "13636083289": ("laser-rangefinders",),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
 BAGS = {"lightweight-stand-bags", "travel-covers", "boston-shoe-compartment-bags"}   # the first bag fixture (6502624011,

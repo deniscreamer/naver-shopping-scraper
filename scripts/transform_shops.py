@@ -317,7 +317,7 @@ RULES = {
                 no_choice_out=True, own_brand_wordmark=True,
                 variant_drop=("spare_battery", "used"),
                 power_ok=("laser_device", "radio_device"), battery_required=True,
-                reviewed=False),      # a new category: DRAFT until the pilot's review and the owner's word
+                reviewed=True),       # the owner 2026-11-30 after the pilot of 30's review: 35 activated
         }),
 }
 

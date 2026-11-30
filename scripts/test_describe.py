@@ -1,7 +1,7 @@
 """Offline tests for describe.py: the packet built before the request, the checks and the HTML after the answer,
 the store, and the description's way into publication. A fake model, no network.
 
-The inputs are six real products of the first 105 (fixtures/describe/<Naver product id>.json: the prepared record
+The inputs are real products, the first six of the first 105 (fixtures/describe/<Naver product id>.json: the prepared record
 cut to what the packet reads, the English the shop shows, the cleaned OCR blocks):
   13627933340  PRGR Sweep M17: image text only, a non-conforming driver, one origin
   8974646004   Callaway X HOT: a long typed text, the buyer picks the shaft
@@ -9,6 +9,7 @@ cut to what the packet reads, the English the shop shows, the cleaned OCR blocks
   7595182520   PING + TaylorMade mixed set: the origin row and the image text disagree
   12606747315  Majesty Sterna: a paid extra putter described in an image block
   11061911792  Callaway Warbird: an image of buyers' reviews of other products, a hedged origin
+  8210800246   R2G MATE PRO (2026-11-30, the rangefinders' pilot of 30): a display's MADE IN JAPAN, 원산지 기타국가
 
     .venv/bin/python -m pytest scripts/test_describe.py -q
 """
@@ -1197,3 +1198,14 @@ def test_a_parts_made_in_is_no_origin_of_the_product():
     assert D.origin("중국", ["소재:폴리에스터95%, 스판5%제조국:중국"]) == ("China", None)
     # a made-in in a row's first cell stays (a club row, 5182294301: as before)
     assert D.origin("미국산", ['MADE IN JAPAN | #5 | 22° | 40.5" | R | C9'])[0] is None
+
+
+def test_the_r2g_display_made_in_japan_gives_no_origin_on_the_real_packet():
+    """8210800246 (R2G MATE PRO, fixtures/describe): the shop's real blocks, whose spec cell of the OLED display says
+    "MADE IN JAPAN" (b39), and the 원산지 row 기타국가: no country in the packet; the image text alone names none."""
+    fx = load("8210800246")
+    assert any("MADE IN JAPAN" in b["text"] for b in fx["blocks"])
+    p = packet("8210800246")
+    assert p["origin"] is None and p["origin_note"] == "origin not stated (hedged)"
+    assert "Origin: do not state" in p["message"] and "Japan" not in p["message"]
+    assert D.origin(None, [b["text"] for b in fx["blocks"]]) == (None, None)
