@@ -60,8 +60,10 @@ GALLERY_MAX_RATIO = 2.2                       # long side / short side: a strip 
 GALLERY_MAX_GREEN = 0.15                      # share of grass-green pixels: over it, a course or a range (_shown)
 # the batteries are taken out at the warehouse (the owner 2026-11-28; power.py): the description says so, in English
 # in every shop, built by code (never the model's); after describe's text, before a size chart
+# 2026-11-29, the owner: the package is opened at the warehouse to take them out ("без батареек, поэтому упаковка будет
+# вскрыта перед доставкой"); no product published with the note before (0 of the store's, read 2026-11-29)
 BATTERY_NOTE = ("<p><strong>Batteries not included.</strong> The batteries are taken out before international "
-                "shipping; fit new ones of the type the product takes.</p>")
+                "shipping, so the package is opened before it ships; fit new ones of the type the product takes.</p>")
 PURCHASE_TOPICS = {"seller", "packing", "shipping", "gift"}   # review_clean's cut topics that tell of the delivery
 # the text of a review that is photos only (or whose every sentence was cut): one of these, picked by the review's id
 # (the owner, 2026-11-09: the photo is worth showing, a row needs words); none says more than that there are photos

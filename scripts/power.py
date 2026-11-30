@@ -54,7 +54,12 @@ _REMOVABLE_RE = re.compile(
     r"|(?<![A-Za-z0-9])(?-i:AAA?|CR\d{1,4}A?|LR\d{2})\s*"
     r"(?:건전지|배터리|전지|batter(?:y|ies)|[x×]\s*\d|\d\s*(?:개|ea|pcs))"
     r"|(?:배터리|batter(?:y|ies))\s*[:(]?\s*\d?\s*[x×]?\s*(?-i:AAA?|CR\d{1,4}A?|LR\d{2})(?![A-Za-z0-9])"
-    r"|보조\s*배터리|(?:여분|예비|스페어)\s*(?:배터리|밧데리)|power\s*bank|spare\s+batter", re.I)
+    r"|보조\s*배터리|(?:여분|예비|스페어)\s*(?:배터리|밧데리)|power\s*bank|spare\s+batter"
+    # a rangefinder's lithium coin and photo cells (the owner 2026-11-29: the laser rangefinders' CR2 comes out):
+    # Naver's own attribute value "CR배터리", "CR2 3V", "CR-2", a power row's "전원: CR2"
+    r"|(?<![A-Za-z0-9])(?-i:CR)\s*(?:배터리|밧데리|전지|타입)"
+    r"|(?<![A-Za-z0-9])(?-i:CR)-?\d{1,4}A?\s*(?:\(?\s*3\s*V|리튬|lithium)"
+    r"|(?:전원|전지|전원\s*방식|사용\s*전원)\s*[:|]?\s*\u200e?\s*(?-i:CR)-?\d{1,4}A?(?![A-Za-z0-9])", re.I)
 # an accumulator not said to be built in (a rechargeable cell, a bare "battery", a replaceable pack): it ships in
 # the device (2026-11-28); never 충전재 (fill)
 _CELL_RE = re.compile(r"배터리|밧데리|리튬\s*(?:이온|폴리머)|충전\s*(?:식|기|케이블|시간|단자|포트)|USB\s*충전|\d\s*mAh"

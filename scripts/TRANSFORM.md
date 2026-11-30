@@ -630,7 +630,8 @@ product in `prepare()`:
 - **`product.power`** `{batteries, laser, radio, mains, battery_only, evidence: [{where, text}]}` (`shop_types.
   PreparedPower`), each key only when found; no `power` key at all when nothing is (every record without it is as it
   was: no resend). `batteries`: `removable` (a dry cell: 건전지, 알카라인, 코인전지, AA / AAA / CR2032 / LR44 cells,
-  alkaline, dry cell; or a loose battery packed with the product: 보조배터리, 여분 / 예비 / 스페어 배터리, power bank,
+  alkaline, dry cell; a rangefinder's CR cells since 2026-11-29: Naver's value "CR배터리", "CR2 3V", "CR-2", a power
+  row's "전원: CR2"; or a loose battery packed with the product: 보조배터리, 여분 / 예비 / 스페어 배터리, power bank,
   spare battery; first, so a remote's AAA beside a rechargeable device is `removable`), else `built_in` (내장 / 일체형
   배터리, 배터리 내장, 충전식 내장, 배터리 분리 불가, built-in battery, non-removable, also split across a row's label
   and value: {배터리: 내장형}, "Battery \| Built-in"), else `rechargeable` (a bare 배터리 / battery, 리튬 이온, 충전식,
@@ -641,7 +642,9 @@ product in `prepare()`:
 - **Built-in or rechargeable**: sold, no note; `fairwardgolf.power` tells the warehouse the parcel carries lithium
   inside a device (FedEx); describe may say the battery is included (`power.battery_ships`).
 - **Held**: `laser_device`, `radio_device`, `mains_220v`, `battery_only` (Held codes), each sold
-  anyway in a category whose `CategoryRules.power_ok` names it (on the owner's word, dated; `()` everywhere today).
+  anyway in a category whose `CategoryRules.power_ok` names it (on the owner's word, dated): the laser rangefinders
+  50002814 sell `laser_device` and `radio_device` (the owner 2026-11-29: "давай разрешим laser_device и radio_device";
+  the FDA data given at customs), `()` elsewhere.
 - **Measured** (2026-11-28, the 5,064 prepared products of fairwardgolf with their collected rows): one product has
   `power`, the held pump 13548176584 (`rechargeable` since the split of 2026-11-28, no new hold: it stays held `not_wedge_set`); 0 live
   products change. The false positives the rules keep out: 레이저 welding / milling / etching (15 live), rangefinder

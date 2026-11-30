@@ -121,6 +121,9 @@ PROFILES: dict[str, dict[str, Any]] = {
                    "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),   # the stand
                    "imported": True,                                               # bags): the shoe space, the size
                    "agency_origin": True},
+    "rangefinder": {"categories": ("50002814",),         # golf laser rangefinders (2026-11-29): what is in the box
+                    "lists": (("included", "What's included", 6), ("highlights", "Highlights", 4)),   # (never the
+                    "agency_origin": True},                                     # battery), range, slope, the power
     "skirt": {"categories": ("50002802",),               # women's golf skirts and culottes (2026-11-22, as the tops)
               "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),
               "no_measures": True,

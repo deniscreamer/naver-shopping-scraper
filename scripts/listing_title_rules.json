@@ -5401,6 +5401,364 @@
      }
     ]
    }
+  ],
+  "50002814": [
+   {
+    "code": "not_laser_rangefinder",
+    "why": "The owner 2026-11-29: a title must say 레이저|laser and 거리측정|rangefinder. 2026-11-29 (Laser Rangefinders, laser-rangefinders under accessories; the probe 50002814-default-20261130T031424Z of 2 queries, 197 rows, 127 distinct titles read on their photos): the owner's words kept 57 of the 96 lasers of 레이저 골프 거리측정기; most lasers never write 레이저 (부쉬넬 A1 SLOPE 슬로프 거리측정기, 니콘 쿨샷 50i 골프거리측정기, 캐디톡 미니온2 골프 거리측정기) or write 거리 측정기 / 거리 속도 측정기 apart (투힘 TB-01), 거리계 (니콘 COOLSHOT 20G II): widened to a laser or a measuring word and a measuring word; the GPS devices of the leaf, launch monitors and accessories that pass are left out by the rules below.",
+    "requires": [
+     [
+      "레이저",
+      "레이져",
+      "laser",
+      "거리측정",
+      "거리계",
+      "rangefinder",
+      "레인지파인더"
+     ],
+     [
+      "측정",
+      "거리계",
+      "rangefinder",
+      "레인지파인더"
+     ]
+    ],
+    "tokens": []
+   },
+   {
+    "code": "gps_device",
+    "why": "2026-11-29 (Laser Rangefinders, laser-rangefinders under accessories; the probe 50002814-default-20261130T031424Z of 2 queries, 197 rows, 127 distinct titles read on their photos): the leaf holds GPS devices (보이스캐디 T9 / T13 PRO 시계형, VC4 음성형, 마이에이밍 GPS, 리카타 스마트 워치, 갤럭시 워치8 골프에디션): not the section's. A hybrid laser with GPS stays (알투지 메이트 하이브리드 레이저 GPS). Voice Caddie's GPS watch models by their codes (T9, T11, T13, TL1; '[골프공 증정] 2026 보이스캐디 T13 PRO 골프거리측정기' says no watch word); its lasers are L5, L6, SL, EL, LASER FIT.",
+    "unless": [
+     "레이저",
+     "레이져",
+     "laser",
+     "하이브리드",
+     "hybrid"
+    ],
+    "tokens": [
+     {
+      "text": "gps",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "시계형",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "워치",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "watch",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "음성형",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "손목",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "t13",
+      "notFollowedBy": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "t11",
+      "notFollowedBy": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "t9",
+      "notFollowedBy": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "tl1",
+      "notFollowedBy": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "launch_monitor",
+    "why": "2026-11-29 (Laser Rangefinders, laser-rangefinders under accessories; the probe 50002814-default-20261130T031424Z of 2 queries, 197 rows, 127 distinct titles read on their photos): launch monitors and swing analysers filed under the leaf (SHOT5 런치모니터, PRGR 포켓 런치모니터, 보이스캐디 SC200 론치모니터, 가민 R10): not rangefinders.",
+    "tokens": [
+     {
+      "text": "런치모니터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "론치모니터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스윙분석",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "launchmonitor",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "accessory",
+    "why": "2026-11-29 (Laser Rangefinders, laser-rangefinders under accessories; the probe 50002814-default-20261130T031424Z of 2 queries, 197 rows, 127 distinct titles read on their photos): a case, a pouch, a screen film or a charging dock sold alone ('보이스캐디 레이저FIT 거리측정기 케이스' W24,500, '포켓몬스터 ... 거리측정기 가죽케이스 레인지파인더케이스', '볼빅 투어퍼펙트 골프거리측정기 프리미엄 전용케이스', '볼빅 ... 거리측정기 파우치 골프가방', '코아이골프 ... 거리측정기 케이스 클립형'); never a device with its case ('전용 케이스 포함', '+케이스', '[케이스 증정]').",
+    "tokens": [
+     {
+      "text": "거리측정기케이스",
+      "notFollowedBy": [
+       "포함",
+       "증정",
+       "세트",
+       "구성"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "레인지파인더케이스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "거리측정기파우치",
+      "notFollowedBy": [
+       "포함",
+       "증정",
+       "세트",
+       "구성"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전용케이스",
+      "notFollowedBy": [
+       "포함",
+       "증정",
+       "세트",
+       "구성"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "실리콘케이스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "케이스클립형",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "보호필름",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "액정필름",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "충전독",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "충전케이블",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "spare_battery",
+    "why": "2026-11-29 (Laser Rangefinders, laser-rangefinders under accessories; the probe 50002814-default-20261130T031424Z of 2 queries, 197 rows, 127 distinct titles read on their photos): a CR2 battery sold alone ('파나소닉 리튬 CR2 골프 거리측정기 부쉬넬 니콘 건전지 배터리' W5,500, '부쉬넬 거리측정기건전지 CR2 배터리'): the warehouse takes batteries out (the owner 2026-11-29); as a variant ('+ 여분 배터리') the variant is left out. Never a device's built-in or included battery (내장, 충전식, 포함).",
+    "tokens": [
+     {
+      "text": "건전지",
+      "notFollowedBy": [
+       "포함",
+       "증정",
+       "내장"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리튬전지",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "배터리",
+      "notFollowedBy": [
+       "포함",
+       "증정",
+       "내장",
+       "일체"
+      ],
+      "notPrecededBy": [
+       "내장",
+       "충전식",
+       "충전",
+       "대용량",
+       "일체형"
+      ]
+     }
+    ]
+   },
+   {
+    "code": "not_golf_laser",
+    "why": "2026-11-29 (Laser Rangefinders, laser-rangefinders under accessories; the probe 50002814-default-20261130T031424Z of 2 queries, 197 rows, 127 distinct titles read on their photos): a forestry or hunting rangefinder ('니콘정품 FORESTRY PRO ll 레이저 거리측정기 포레스트리 프로 2') and building tools (a laser tape, a level): not golf. Not 삼각측량 (triangulation: 파인캐디 UPL9 mini, the probe).",
+    "tokens": [
+     {
+      "text": "forestry",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "포레스트리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "사냥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "수렵",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "hunting",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "레이저줄자",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "레이저레벨",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "줄자",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "측량",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "삼각"
+      ]
+     },
+     {
+      "text": "건축",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "used",
+    "why": "2026-11-29 (Laser Rangefinders, laser-rangefinders under accessories; the probe 50002814-default-20261130T031424Z of 2 queries, 197 rows, 127 distinct titles read on their photos): a used, display or refurbished unit is not sold as new (as the other sections); rentals are the shared file's.",
+    "tokens": [
+     {
+      "text": "중고",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전시상품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "반품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "b급",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스크래치",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   }
   ]
  },
  "together": {

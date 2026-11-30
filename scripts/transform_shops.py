@@ -94,9 +94,9 @@ class CategoryRules:
                                          # the word nothing is left out and the product holds off_section_variant
     power_ok: tuple[str, ...] = ()        # the power holds this category sells anyway (power.py: laser_device,
                                          # radio_device, mains_220v, battery_only), each on the owner's
-                                         # word, dated; () in every category today (the owner 2026-11-28: batteries
-                                         # that come out are sold with a note, the rest held), e.g. a rangefinder
-                                         # category ("laser_device", "radio_device")
+                                         # word, dated; () elsewhere (the owner 2026-11-28: batteries that come out
+                                         # are sold with a note, the rest held); the laser rangefinders 50002814
+                                         # ("laser_device", "radio_device"), the owner 2026-11-29
     reviewed: bool = False               # publish.py creates its new products ACTIVE; False: DRAFT, until the agent's
                                          # lens review and the owner's activation (2026-11-16: 369 products, 15.7%,
                                          # of those published were withdrawn later; each new category showed buyers
@@ -300,6 +300,19 @@ RULES = {
                 variant_drop=("wheeled", "used"),
                 reviewed=True),       # the owner 2026-11-29 ('Все да'): 30 drafts of the pilots of 5 and 30 activated
                                       # after the review; 5 held or withdrawn (3 PXG totes, 2 Benz logo bags)
+            # 2026-11-29, the owner: Laser Rangefinders (laser-rangefinders under accessories, one section, no
+            # split; the leaf shared with GPS devices, the title screen keeps the lasers). Lasers and radio devices
+            # sold ("давай разрешим laser_device и radio_device": the forwarder gets the FDA data at customs); the
+            # dry cells (CR2) taken out at the warehouse, the description says so and that the box is opened (the
+            # owner 2026-11-29, power.py, shopify_payload.BATTERY_NOTE); every brand the listing gives. As the bags:
+            # paid variants sold (a colour, a slope model), paid add-ons not (a case, a battery), the images read (the
+            # device's weight and size); a spare battery, a used or a rental unit sold as a variant left out
+            "50002814": CategoryRules(
+                paid_variants=True, paid_addons=False, description_images=True, gift_axis_out=True,
+                no_choice_out=True, own_brand_wordmark=True,
+                variant_drop=("spare_battery", "used"),
+                power_ok=("laser_device", "radio_device"),
+                reviewed=False),      # a new category: DRAFT until the pilot's review and the owner's word
         }),
 }
 

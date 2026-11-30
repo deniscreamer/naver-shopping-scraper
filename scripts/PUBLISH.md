@@ -184,8 +184,8 @@ The owner's rules (`shopify_payload.py`):
   option named for its colour is "Color" ("Windproof Cardigan Color"; 2026-11-20); the clubs' options are untouched.
 - **Batteries** (every shop, the owner 2026-11-28; `power.py`, TRANSFORM.md "Power"): a product whose `power.batteries`
   is `removable` (dry cells, a loose battery) gets `BATTERY_NOTE` after describe's text and before a size chart
-  ("Batteries not included. The batteries are taken out before international shipping; fit new ones of the type the
-  product takes."), English in every shop, built here, never by the model; a product with no describe row gets the
+  ("Batteries not included. The batteries are taken out before international shipping, so the package is opened
+  before it ships; fit new ones of the type the product takes."; the opened package the owner's, 2026-11-29), English in every shop, built here, never by the model; a product with no describe row gets the
   note alone. An accumulator in the device (`built_in`, `rechargeable`) ships with it: no note (2026-11-28). Nothing else changes for a product without `power`: no resend (`VERSION` unchanged).
 - **Title clean-up** (`clean_title`): "(Parallel Import)", a word written twice in a row, a model code written
   twice. SEO title = the title (the site's page `<title>`), cut at a whole word within 70 characters.

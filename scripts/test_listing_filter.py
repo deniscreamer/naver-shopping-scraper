@@ -681,3 +681,31 @@ def test_golf_travel_covers_need_a_travel_and_a_cover_word_and_leave_out_hard_ca
 def test_golf_boston_bags_need_a_boston_and_a_shoe_word_and_leave_out_wheels(title, code):
     assert Screen("50002790", namespace="fairwardgolf").check(
         {"name": title, "category_id": "50002790", "product_id": "1", "store": {"channel_no": "2"}}) == code
+
+
+@pytest.mark.parametrize("title, code", [
+    # 50002814, Laser Rangefinders (2026-11-29): the probe's titles, the owner's words widened
+    ("알투지 메이트 미니 삼각측정 레이저 골프 거리측정기 R2G MATE MINI", None),
+    ("부쉬넬 A1 SLOPE A1 슬로프 거리측정기", None),                                       # no 레이저: a laser
+    ("투힘 버디버디 TB-01 골프 레이저 거리 속도 측정기", None),                             # 거리 ... 측정기 apart
+    ("니콘 쿨샷 COOLSHOT 20G II 골프용 거리계", None),                                    # 거리계
+    ("알투지 메이트 하이브리드 레이저 GPS 지자기 골프 거리측정기 R2G MATE HYBRID", None),       # a hybrid stays
+    ("파인캐디 UPL9 mini 골프 거리측정기 스캔기능 삼각측량 초소형 초경량 레이저", None),          # 삼각측량, not 측량
+    ("[카네정품]부쉬넬 PRO XM 레이저 거리측정기 (전용 케이스 포함)", None),                    # its case included
+    ("부쉬넬 A1 슬로프 골프 거리측정기 전용케이스 포함", None),
+    ("캐디톡 미니온 미니온플러스 거리측정기 듀오팩 1+1세트", None),                           # a pack: sold as is
+    ("[증정] 보이스캐디 T9 시계형 골프거리측정기 + 시계파우치", "title:gps_device"),
+    ("[골프공 증정] 2026 보이스캐디 T13 PRO 골프거리측정기 + Npay 1만", "title:gps_device"),   # a GPS watch's code
+    ("도미 DORMIE 골프 레이저 거리측정기 T200 풀메탈 삼각측정", None),                        # T200, not T20
+    ("보이스캐디 VC4 음성형 충전식 골프거리측정기", "title:gps_device"),
+    ("[슈퍼적립] PRGR 블랙 포켓 런치모니터 골프 속도 거리측정기", "title:launch_monitor"),
+    ("보이스캐디 레이저FIT 거리측정기 케이스", "title:accessory"),
+    ("볼빅 투어퍼펙트 골프거리측정기 프리미엄 전용케이스", "title:accessory"),
+    ("파나소닉 리튬 CR2 골프 거리측정기 부쉬넬 니콘 건전지 배터리", "title:spare_battery"),
+    ("니콘정품 FORESTRY PRO ll 레이저 거리측정기 포레스트리 프로 2 신제품", "title:not_golf_laser"),
+    ("삼성전자 갤럭시 워치8 골프에디션 40mm (스마트캐디 3년 이용권 포함)", "title:not_laser_rangefinder"),
+    ("[대여] 골프 거리측정기 대여 파인캐디 UPL5 미니 레이저 단기 렌탈 5일기준", "rental"),
+])
+def test_laser_rangefinders_keep_the_lasers_and_leave_out_gps_accessories_and_batteries(title, code):
+    assert Screen("50002814", namespace="fairwardgolf").check(
+        {"name": title, "category_id": "50002814", "product_id": "1", "store": {"channel_no": "2"}}) == code

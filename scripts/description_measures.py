@@ -540,7 +540,8 @@ _G_AFTER_SIZE = re.compile(r"^\s*[/,]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + _G_LES
 _G_LIGHT = re.compile(r"경\s*량\s*[(（]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + r"\s*[)）]", re.I)
 _G_COMPARE = re.compile(r"대비|보다|기존|타사|줄였|감소|차이")
 G_HEADER_ROWS = 3
-OWN_ITEM: dict[str, tuple[float, float]] = {"50002793": (300, 6000), "50002790": (400, 3500)}   # Naver leaf category id -> the item's band
+OWN_ITEM: dict[str, tuple[float, float]] = {"50002793": (300, 6000), "50002790": (400, 3500),   # Naver leaf
+                                             "50002814": (40, 600)}   # category id -> the item's band
 # Another item's words per category (the owner 2026-11-28: yes): a row naming one, or one of the OTHER_ROWS rows above
 # it, gives no own weight and no size of the product, on every path: the core's kg row ("보스턴백" over "무게 / 1.2kg",
 # "무게 / 1.2kg (보스턴백)"), the own-box path (own_g: _own_weights) and the OWN_ITEM path ("보스턴백" / "Details" /
@@ -560,6 +561,10 @@ OTHER_ITEMS: dict[str, re.Pattern[str] | None] = {
     # the Boston bags' (50002790, 2026-11-29): a caddie, stand or half bag, a travel cover or a pouch beside the bag;
     # never 보스턴, 더플, 토트 or the shoe words: the bag's own (its shoe compartment, its shoe bag in the set)
     "50002790": re.compile(r"캐디\s*백|스탠드\s*백|하프\s*백|항공\s*커버|파우치|pouch|caddie|stand\s*bag", re.I),
+    # the laser rangefinders' (50002814, 2026-11-29): the gifts beside the device (a dozen balls "볼빅 VIK3 골프공 12구",
+    # a 45.9 g ball inside the device's band; a tote, a GPS watch); never its cell ("165g (배터리 포함)"), its
+    # 케이스 or 파우치: the device's own
+    "50002814": re.compile(r"골프\s*공|골프\s*볼|볼빅|golf\s*balls?|토트|시계|워치|watch", re.I),
 }
 OTHER_ROWS = 3        # the rows above a row that may name its item: a heading, a label row, a spec header (G_HEADER_ROWS)
 

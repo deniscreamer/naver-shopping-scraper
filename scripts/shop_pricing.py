@@ -505,6 +505,17 @@ FAIRWARDGOLF = Delivered(
             duty_flat=Decimal("0.176"),
             decided={"coefficients": "2026-11-29 (the owner: the stand bags' rule, x1.10, 'Да все')",
                      "duty": "2026-11-29 flat 17.6 %, HTS 4202.92 (the stand bags', the owner's 'Да все')"}),
+        # 2026-11-29, Laser Rangefinders (the owner: "пошлину делай 12,5%", the prices by our rules "как и ранее":
+        # the bags' x1.10 at every level, a small retail box; HTS 9015.10.40, MFN free, Section 301 on Korea 12.5 %)
+        "50002814": CategoryPrice(
+            coefficients={5: Decimal("1.10"), 4: Decimal("1.10"), 3: Decimal("1.10"), 2: Decimal("1.10"),
+                          1: Decimal("1.10")},
+            duty_by_fibre={"wool": Decimal("0.125"), "cotton": Decimal("0.125"), "cashmere": Decimal("0.125"),
+                           "man-made": Decimal("0.125"), "other": Decimal("0.125"), "unknown": Decimal("0.125")},
+            hts="9015.10",
+            duty_flat=Decimal("0.125"),
+            decided={"coefficients": "2026-11-29 (the bags' rule, x1.10; the owner: our rules as before)",
+                     "duty": "2026-11-29 flat 12.5 %, HTS 9015.10 (the owner: 'пошлину делай 12,5%')"}),
     },
     # the leaves priced by the shop's own coefficients and duty on purpose (PRICE.md, the five club categories). The
     # owner 2026-11-28, "да делай" the preflight: a new leaf stops at job.py new / scroll without its own rule above or

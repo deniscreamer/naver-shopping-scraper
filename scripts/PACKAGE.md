@@ -202,6 +202,11 @@ body; no kinds
 (wheeled bags are left out by the title screen). Its own weight is read as an `OWN_ITEM` (400-3500 g), its
 `OTHER_ITEMS` a caddie, stand or half bag, a travel cover, a pouch, never 보스턴, 더플, 토트 or a shoe word (the bag's own
 shoe compartment and shoe bag). Table version 32, the row's `defaults_version` 32; to review again on the pilot of 30.
+50002814 거리측정기 (golf laser rangefinders, the agent's, 2026-11-29): one device in its retail box with a case or
+pouch, 18 x 13 x 8 cm, 450 g (the device about 170 g: mini units 72-99 g, pro units 200-300 g); no kinds (GPS devices
+are left out by the title screen). Its own weight is read as an `OWN_ITEM` (40-600 g), its `OTHER_ITEMS` the gifts
+beside it (golf balls, a tote, a GPS watch), never its case, pouch or cell. Table version 33, the row's
+`defaults_version` 33; to review on the pilots of 5 and 30.
 Product sizes (not the package: kind product or unknown) are kept apart, optional.
 
 **`own_box`** (2026-11-27, the stand bags' pilot of 30; `description_measures.own_box`, checked by `check_row`, never

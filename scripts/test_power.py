@@ -213,3 +213,25 @@ def test_the_agencys_one_line_rows_are_read():
     assert power.rows(wilson) == ["- 배터리 포함 : 아니요"]
     got = _screen("휴대용 공기 펌프", description="- 유형 : 펌프; - 배터리 종류 : 리튬 이온; - 전원 : 배터리 구동; - 상표 : 윌슨")
     assert got is not None and got["batteries"] == "rechargeable"
+
+
+@pytest.mark.parametrize("label, value, batteries", [
+    # the laser rangefinders (the owner 2026-11-29: the CR2 comes out at the warehouse): Naver's attribute values and
+    # the sellers' power rows
+    ("전원방식", "CR배터리", "removable"),
+    ("배터리", "CR2", "removable"),
+    ("전원", "CR2 3V", "removable"),
+    ("전원", "CR-2", "removable"),
+    ("배터리종류", "내장배터리", "built_in"),
+    ("배터리", "리튬이온 충전식", "rechargeable"),
+])
+def test_a_rangefinders_cr2_comes_out_and_its_built_in_battery_ships(label, value, batteries):
+    got = _screen("부쉬넬 A1 슬로프 거리측정기", specs=({"label": label, "value": value},))
+    assert got is not None and got["batteries"] == batteries and got["laser"] is True
+    assert power.batteries_removed(got) == (batteries == "removable")
+
+
+def test_a_cr_inside_another_word_is_no_dry_cell():
+    # "OCR배터리" (a word ending in CR), "MCR2"; the lookbehind keeps them off the CR cells
+    for value in ("OCR배터리 표시", "MCR2 3V"):
+        assert (_screen("골프 카운터", specs=({"label": "기능", "value": value},)) or {}).get("batteries") != "removable"
