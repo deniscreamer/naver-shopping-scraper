@@ -1,0 +1,596 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101448887:8262396351",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "4 of 4 kept (full 4); 2 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 2/2"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/jjglobally/products/8262396351",
+  "channel_no": "101448887",
+  "product_id": "8262396351",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "골프거리측정기 미니 거리측정기 캐디 초소형 보이스 핀더뷰플러스",
+  "brand_ko": "핀더뷰",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "컬러",
+    "values_ko": [
+     "White",
+     "Grey"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"1.White\"]",
+    "naver_variant_id": "45233203674",
+    "options_ko": [
+     "White"
+    ],
+    "price_krw": 164000,
+    "price_usd": "164.00",
+    "sku": "FW-24e1a463945840c6af4e3823",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 119,
+       "max": 119
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 119g / 149g / 배터리 포함",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"2.Grey\"]",
+    "naver_variant_id": "45233203675",
+    "options_ko": [
+     "Grey"
+    ],
+    "price_krw": 164000,
+    "price_usd": "164.00",
+    "sku": "FW-d2dac2691ec47144e5296c95",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 119,
+       "max": 119
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 119g / 149g / 배터리 포함",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 164000,
+   "original_krw": 326000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "제이제이글로벌"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "핀더뷰"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "USP-BL8, USP-WL8"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "800m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "6배율"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2024년형"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "159g"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "LCD화면, 연속스캔, 졸트(진동)기능, 거리보정기능, 손떨림보정, 방수, 레이저사용, USB충전식, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선), 비거리측정, 거리우선모드"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.55,
+   "count": 22
+  },
+  "reviews": [
+   {
+    "id": "4221653351",
+    "score": 5,
+    "text_ko": "가볍고 한손에 확 감기고 초미니 초소형이네요.\n가죽케이스도 무척 좋습니다. 아파트 베란다에서 멀리 건물 찍어보니 손떨림 방지기능, 진동졸트기능 잘됩니다.",
+    "created_at": "2023-03-30T23:49:53Z",
+    "writer": "paul***",
+    "photos": [
+     "collected/50002788-fixtures/images/8262396351/fairwardgolf-review-image-16dcf8a740938e0d.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/8262396351/fairwardgolf-review-avatar-ece73c55a49ad71f.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 91
+   },
+   {
+    "id": "4437476755",
+    "score": 5,
+    "text_ko": "오늘 도착해 충전후 테스트해보더니\n사용법도 간단하고, 잘산것같아요.\n이번주 주말에 운동나가서 제대로 거리측정해보고 다음에",
+    "created_at": "2024-03-05T13:21:09Z",
+    "writer": "geke****",
+    "photos": [
+     "collected/50002788-fixtures/images/8262396351/fairwardgolf-review-image-781fe7cbe5ce4b26.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 68,
+    "text_original_ko": "오늘 도착해 충전후 테스트해보더니\n사용법도 간단하고, 잘산것같아요.\n이번주 주말에 운동나가서 제대로 거리측정해보고 다음에 또 리뷰올릴께요~",
+    "text_cut": [
+     "platform"
+    ]
+   },
+   {
+    "id": "4427042578",
+    "score": 4,
+    "text_ko": "선물로 주문햇는데 일단 받은 분이 좋아 하시네요. 라운딩 사용전이긴 한데 조작방법 확인차 근처 거리 재고 하는거 좀 해봣다 하시는데 조작간편하고 좋다하시더라고",
+    "created_at": "2024-02-17T02:18:55Z",
+    "writer": "youn*******",
+    "photos": [
+     "collected/50002788-fixtures/images/8262396351/fairwardgolf-review-image-985794c85c159133.webp",
+     "collected/50002788-fixtures/images/8262396351/fairwardgolf-review-image-9781d3b444a2efea.webp",
+     "collected/50002788-fixtures/images/8262396351/fairwardgolf-review-image-6b8a1d7bac698cf8.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 51,
+    "text_original_ko": "선물로 주문햇는데 일단 받은 분이 좋아 하시네요^^ 라운딩 사용전이긴 한데  조작방법 확인차 근처 거리 재고 하는거 좀 해봣다 하시는데 조작간편하고 좋다하시더라고 빠른배송감사합니다 .",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4235503781",
+    "score": 5,
+    "text_ko": "기존 거리측정기가 다소 무거워서 새로 구입하게 되었습니다. 확실히 무게의 차이가 느껴지네요. 내일 라운딩인데 필드에서도 정확하게 잘 거리가 측정되면 좋겠네요!",
+    "created_at": "2023-04-19T13:37:57Z",
+    "writer": "prim*****",
+    "photos": [
+     "collected/50002788-fixtures/images/8262396351/fairwardgolf-review-image-468a26d48639dd7b.webp",
+     "collected/50002788-fixtures/images/8262396351/fairwardgolf-review-image-36ff020ed95970b1.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 91,
+    "text_original_ko": "기존 거리측정기가 다소 무거워서 새로 구입하게 되었습니다. 확실히 무게의 차이가 느껴지네요. 내일 라운딩인데 필드에서도 정확하게 잘 거리가 측정되면 좋겠네요!^^"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-001-beb6e41fd193ef56.webp",
+    "sha256": "beb6e41fd193ef562db3da017fc0e2b2c40e4a20ab6707c47253e645f45f2591",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-002-bf2b5246e00791ae.webp",
+    "sha256": "bf2b5246e00791ae7c618cf8c58d3ae03430738df5ca6ec77fd38bfaea9dd7ab",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-003-dbff5c68272e93df.webp",
+    "sha256": "dbff5c68272e93dfc37784937efcfcd6757d4a5cdc51c3732454136044e6ea66",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-004-577a877d0ebb58e7.webp",
+    "sha256": "577a877d0ebb58e7bab42a200de863f25d1f2af104fed138775b5d2170a9bebf",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-005-3416bbc3da05f06b.webp",
+    "sha256": "3416bbc3da05f06be59cf71d8d8ebad9e3c39aac7b82a25b2f2cc50dda578d5c",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-006-ed7cf019aab35560.webp",
+    "sha256": "ed7cf019aab35560f9677226f66cda0932569e26e29959f9b57d7ba940a10631",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-007-e72fcb085f05d2a6.webp",
+    "sha256": "e72fcb085f05d2a6a9e954ff75dbf46ba286586784da8a753dc2c2aa93e6feca",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-008-52cec398f152aa4f.webp",
+    "sha256": "52cec398f152aa4fa00bc8306d2462490e1a844df20e79a4d4b6795f2d60c3c7",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/8262396351/fairwardgolf-8262396351-009-ae1cd6f0cc05de51.webp",
+    "sha256": "ae1cd6f0cc05de518f79c7e817a3bdc8ed3c53197ceb0bdccfadb4f6210096d5",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": 8000,
+   "policy_text": "제주 추가 5,000원, 제주 외 도서지역 추가 8,000원",
+   "lead_time": {
+    "seller_average_days": 0.6,
+    "product_average_days": null,
+    "today_cutoff": "16:00",
+    "today_off": false,
+    "arrival_days": 1,
+    "arrival_date_text": null,
+    "arrival_probability": 100,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/a002.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/a003.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/a004.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/001.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/002.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/003.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/004.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/005.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/006.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/007.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/008.png",
+   "https://gi.esmplus.com/jjjmyshop/03plus-250526/009.png"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "골프거리측정기 미니 거리측정기 캐디 초소형 보이스 핀더뷰플러스"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:e47e835846b1efa6",
+   "kind": "title",
+   "ko": "골프거리측정기 미니 거리측정기 캐디 초소형 보이스 핀더뷰플러스"
+  },
+  {
+   "id": "brand:a0fdf5733d1d41d5",
+   "kind": "brand",
+   "ko": "핀더뷰"
+  },
+  {
+   "id": "option_name:5a2fdefe4a62f26a",
+   "kind": "option_name",
+   "ko": "컬러"
+  },
+  {
+   "id": "option_value:3495e757855a5c67",
+   "kind": "option_value",
+   "ko": "White"
+  },
+  {
+   "id": "option_value:d4ac58091b024645",
+   "kind": "option_value",
+   "ko": "Grey"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:09a444e092e59dc3",
+   "kind": "spec_value",
+   "ko": "제이제이글로벌"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:a0fdf5733d1d41d5",
+   "kind": "spec_value",
+   "ko": "핀더뷰"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:302b417d8dd7d7f8",
+   "kind": "spec_value",
+   "ko": "USP-BL8, USP-WL8"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:21d47d034bd92c72",
+   "kind": "spec_value",
+   "ko": "800m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:57e89e395a45412f",
+   "kind": "spec_value",
+   "ko": "6배율"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:8040f01b1433a292",
+   "kind": "spec_value",
+   "ko": "2024년형"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:28236eb7af31c6ca",
+   "kind": "spec_value",
+   "ko": "159g"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:5068edf068b5bc59",
+   "kind": "spec_value",
+   "ko": "LCD화면, 연속스캔, 졸트(진동)기능, 거리보정기능, 손떨림보정, 방수, 레이저사용, USB충전식, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선), 비거리측정, 거리우선모드"
+  },
+  {
+   "id": "review:0b612b44e9bc386d",
+   "kind": "review",
+   "ko": "가볍고 한손에 확 감기고 초미니 초소형이네요.\n가죽케이스도 무척 좋습니다. 아파트 베란다에서 멀리 건물 찍어보니 손떨림 방지기능, 진동졸트기능 잘됩니다."
+  },
+  {
+   "id": "review:e20b60fbaab99fa7",
+   "kind": "review",
+   "ko": "오늘 도착해 충전후 테스트해보더니\n사용법도 간단하고, 잘산것같아요.\n이번주 주말에 운동나가서 제대로 거리측정해보고 다음에"
+  },
+  {
+   "id": "review:5bf098460764b286",
+   "kind": "review",
+   "ko": "선물로 주문햇는데 일단 받은 분이 좋아 하시네요. 라운딩 사용전이긴 한데 조작방법 확인차 근처 거리 재고 하는거 좀 해봣다 하시는데 조작간편하고 좋다하시더라고"
+  },
+  {
+   "id": "review:5119fdfbb7f02d6e",
+   "kind": "review",
+   "ko": "기존 거리측정기가 다소 무거워서 새로 구입하게 되었습니다. 확실히 무게의 차이가 느껴지네요. 내일 라운딩인데 필드에서도 정확하게 잘 거리가 측정되면 좋겠네요!"
+  }
+ ]
+}

@@ -1,0 +1,1448 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 464490,
+   "height": 371,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260901_146/1788242402178QPokl_JPEG/%EC%A0%9C%EB%A1%9C.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "가성비 / 거리측정기 원한다면?",
+       "y": 52
+      },
+      {
+       "conf": 0.893,
+       "text": "이보다 / 좋은 / 가성비는 / 없다 / BLACK",
+       "y": 103
+      },
+      {
+       "conf": 0.922,
+       "text": "EAGLECOLF",
+       "y": 148
+      },
+      {
+       "conf": 0.878,
+       "text": "필요 / 기능만 / 쏙, / 블랙이글 / 제로",
+       "y": 169
+      },
+      {
+       "conf": 0.997,
+       "text": "WS-801",
+       "y": 217
+      },
+      {
+       "conf": 1.0,
+       "text": "바로가기",
+       "y": 272
+      }
+     ],
+     "y0": 0,
+     "y1": 371
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1282415,
+   "height": 371,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260901_153/17882424021859HWyq_PNG/%ED%94%84%EB%A1%9C.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "무게 / IDOWN 가격 DOWN",
+       "y": 54
+      },
+      {
+       "conf": 0.996,
+       "text": "프리미엄 / 기능은 그대로 / WS-804",
+       "y": 105
+      },
+      {
+       "conf": 0.743,
+       "text": "WELLSENS=GoU",
+       "y": 155
+      },
+      {
+       "conf": 0.927,
+       "text": "더 가벼워진 / 블랙이글 / PRO",
+       "y": 169
+      },
+      {
+       "conf": 0.809,
+       "text": "[PCAMOOE]",
+       "y": 201
+      },
+      {
+       "conf": 1.0,
+       "text": "바로가기",
+       "y": 271
+      }
+     ],
+     "y0": 0,
+     "y1": 371
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 443140,
+   "height": 371,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260901_199/1788242402170tVQk3_JPEG/%EB%A9%94%ED%83%88_%EC%88%98%EC%A0%9501.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "현직 캐디, / 캐디데이 PICK!",
+       "y": 50
+      },
+      {
+       "conf": 0.88,
+       "text": "국내 특허 / 러 기술 모드와",
+       "y": 104
+      },
+      {
+       "conf": 0.989,
+       "text": "WELLSENSE",
+       "y": 143
+      },
+      {
+       "conf": 0.992,
+       "text": "탄탄한 내구성 / 블랙이글 / 메탈",
+       "y": 171
+      },
+      {
+       "conf": 1.0,
+       "text": "바로가기",
+       "y": 272
+      }
+     ],
+     "y0": 0,
+     "y1": 371
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 436497,
+   "height": 371,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260901_179/1788242402176EwSFv_JPEG/%EB%A9%94%ED%83%88%EB%AF%B8%EB%8B%882.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.937,
+       "text": "여성 골퍼/선물 TOP",
+       "y": 55
+      },
+      {
+       "conf": 0.984,
+       "text": "KLPGA / 조이현 / 프로 / PICK.",
+       "y": 110
+      },
+      {
+       "conf": 1.0,
+       "text": "콤팩트한 / 휴대성 / 메탈 / 미니",
+       "y": 169
+      },
+      {
+       "conf": 1.0,
+       "text": "바로가기",
+       "y": 272
+      }
+     ],
+     "y0": 0,
+     "y1": 371
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 945434,
+   "height": 2328,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261116_36/1794800261898FM77k_JPEG/%EB%B8%94%ED%94%84_2611_901%EB%AF%B8%EB%8B%88.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "1년에 딱 한번 / 역대급 할인!",
+       "y": 175
+      },
+      {
+       "conf": 0.808,
+       "text": "LAEK",
+       "y": 213
+      },
+      {
+       "conf": 0.897,
+       "text": "FRIUAY",
+       "y": 387
+      },
+      {
+       "conf": 0.995,
+       "text": "BLACK",
+       "y": 702
+      },
+      {
+       "conf": 0.912,
+       "text": "WELLSENSEO",
+       "y": 825
+      },
+      {
+       "conf": 0.997,
+       "text": "BLACK / FRIDAY",
+       "y": 918
+      },
+      {
+       "conf": 0.947,
+       "text": "웰센스 / 블랙프라이데I이 UPTO~27%",
+       "y": 1235
+      },
+      {
+       "conf": 0.995,
+       "text": "#프로PICK / #올해마지막혜택가",
+       "y": 1301
+      },
+      {
+       "conf": 0.988,
+       "text": "거리측정기 전품목 / 빅세일",
+       "y": 1365
+      }
+     ],
+     "y0": 0,
+     "y1": 1464
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.939,
+       "text": "2026년 / ! 마지막 최대 혜택가",
+       "y": 70
+      },
+      {
+       "conf": 0.998,
+       "text": "웰센스 / 블랙이글MINI1개",
+       "y": 110
+      },
+      {
+       "conf": 0.974,
+       "text": "소비자가 / -300,000원",
+       "y": 184
+      },
+      {
+       "conf": 1.0,
+       "text": "혜택가 / 235,000원",
+       "y": 235
+      },
+      {
+       "conf": 0.962,
+       "text": "[1+1] 함께라서 더 좋은 가성비 SET",
+       "y": 474
+      },
+      {
+       "conf": 0.99,
+       "text": "웰센스 블랙이글MINI2개",
+       "y": 515
+      },
+      {
+       "conf": 0.994,
+       "text": "+",
+       "y": 586
+      },
+      {
+       "conf": 0.955,
+       "text": "소비자가 / -600,000원",
+       "y": 589
+      },
+      {
+       "conf": 0.999,
+       "text": "혜택가 / 440,000원",
+       "y": 637
+      }
+     ],
+     "y0": 1464,
+     "y1": 2328
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 1102399,
+   "height": 3136,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261117_102/17948935784543z9cb_JPEG/%EB%A6%AC%EB%B7%B0%EC%A0%81%EB%A6%BD_261117.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.93,
+       "text": "N",
+       "y": 9
+      },
+      {
+       "conf": 0.994,
+       "text": "REVIEW EVENT",
+       "y": 159
+      },
+      {
+       "conf": 0.941,
+       "text": "웰센스와 함께한 / 라운딩( / 어떠셨나요?",
+       "y": 288
+      },
+      {
+       "conf": 0.904,
+       "text": "솔직한 / 라운딩그 / 후기 남겨주시면",
+       "y": 387
+      },
+      {
+       "conf": 0.999,
+       "text": "Npay / 최대 / 2만원 / 증정",
+       "y": 460
+      },
+      {
+       "conf": 0.975,
+       "text": "N",
+       "y": 909
+      },
+      {
+       "conf": 0.913,
+       "text": "사",
+       "y": 1114
+      },
+      {
+       "conf": 0.958,
+       "text": "EVENT O1",
+       "y": 1459
+      },
+      {
+       "conf": 0.917,
+       "text": "누구나 100% N pay 증정",
+       "y": 1516
+      },
+      {
+       "conf": 1.0,
+       "text": "일반 / 한달",
+       "y": 1646
+      },
+      {
+       "conf": 0.506,
+       "text": "=",
+       "y": 1679
+      },
+      {
+       "conf": 0.962,
+       "text": "텍스트 / 5,000P / 5,000P",
+       "y": 1706
+      },
+      {
+       "conf": 0.968,
+       "text": "10,000P / 10,000P",
+       "y": 1819
+      },
+      {
+       "conf": 1.0,
+       "text": "포토/영상",
+       "y": 1849
+      }
+     ],
+     "y0": 0,
+     "y1": 2013
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "EVENT 02",
+       "y": 84
+      },
+      {
+       "conf": 1.0,
+       "text": "베스트 / 리뷰 / 10명을 / 선정하여",
+       "y": 156
+      },
+      {
+       "conf": 0.952,
+       "text": "타이틀리스트 PRO V1 6구 증정",
+       "y": 206
+      },
+      {
+       "conf": 0.97,
+       "text": "Titleist / Titleist",
+       "y": 361
+      },
+      {
+       "conf": 0.795,
+       "text": "I ballin gol / \"ballin goil",
+       "y": 383
+      },
+      {
+       "conf": 1.0,
+       "text": "10명",
+       "y": 398
+      },
+      {
+       "conf": 0.505,
+       "text": "JutReise / TitReue",
+       "y": 442
+      },
+      {
+       "conf": 0.943,
+       "text": "Titleist",
+       "y": 450
+      },
+      {
+       "conf": 0.853,
+       "text": "ball ingolf",
+       "y": 476
+      },
+      {
+       "conf": 0.882,
+       "text": "PROVI / PROVI",
+       "y": 513
+      },
+      {
+       "conf": 0.513,
+       "text": "TitReise",
+       "y": 543
+      },
+      {
+       "conf": 0.997,
+       "text": "1",
+       "y": 559
+      },
+      {
+       "conf": 0.967,
+       "text": "별점 5개, / 이벤트 혜택은 MAX!",
+       "y": 643
+      },
+      {
+       "conf": 0.982,
+       "text": "**제품과 무관한 사진,영상,내용은 지급 대상에서 제외됩니다.",
+       "y": 870
+      },
+      {
+       "conf": 0.99,
+       "text": "당첨 TIP.포토&영상을 첨부하시면 당첨 확률 UP!",
+       "y": 949
+      },
+      {
+       "conf": 0.972,
+       "text": "한달 사용 리뷰의 경우,당첨 확률 2X UP!",
+       "y": 1001
+      }
+     ],
+     "y0": 2013,
+     "y1": 3136
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 2084292,
+   "height": 873,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261002_108/1790915652036v4BEd_PNG/SE-1a68477f-ad5c-45c3-a12d-f1bf6abea237.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "왜블랙이글인가",
+       "y": 64
+      },
+      {
+       "conf": 0.956,
+       "text": "멀리 보고,",
+       "y": 225
+      },
+      {
+       "conf": 0.998,
+       "text": "빠르게 / 측정하고,",
+       "y": 299
+      },
+      {
+       "conf": 0.99,
+       "text": "정확하게 / 겨냥하다.",
+       "y": 375
+      }
+     ],
+     "y0": 0,
+     "y1": 873
+    }
+   ],
+   "status": "read",
+   "width": 1086
+  },
+  {
+   "bytes": 469727,
+   "height": 1400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_251/1776733856089pm3Qc_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "BEYOND THE LIMIT",
+       "y": 250
+      },
+      {
+       "conf": 0.977,
+       "text": "손끝에서 느껴지는 완벽한 무게감과 품격",
+       "y": 364
+      },
+      {
+       "conf": 0.998,
+       "text": "BLACK",
+       "y": 1275
+      },
+      {
+       "conf": 0.976,
+       "text": "EAGLEGOLF",
+       "y": 1309
+      }
+     ],
+     "y0": 0,
+     "y1": 1400
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 413769,
+   "height": 1937,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260422_238/1776837984413QLufq_JPEG/1-1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "압도적인 선명함",
+       "y": 142
+      },
+      {
+       "conf": 0.976,
+       "text": "단렌즈가 만드는 정교한 스코어",
+       "y": 222
+      },
+      {
+       "conf": 0.973,
+       "text": "일반(듀얼렌즈 구조) / WS-903 / (단렌즈 구조)",
+       "y": 397
+      },
+      {
+       "conf": 0.988,
+       "text": "대물렌즈",
+       "y": 542
+      },
+      {
+       "conf": 0.989,
+       "text": "접안렌즈 / 단렌즈",
+       "y": 570
+      },
+      {
+       "conf": 0.993,
+       "text": "M",
+       "y": 741
+      },
+      {
+       "conf": 0.857,
+       "text": "+ / M2",
+       "y": 808
+      },
+      {
+       "conf": 0.957,
+       "text": "5.1m",
+       "y": 843
+      },
+      {
+       "conf": 0.987,
+       "text": "다중렌즈반사로 다소어두움 / 광량 손실 최소화로 압도적 밝기",
+       "y": 989
+      },
+      {
+       "conf": 0.916,
+       "text": "주변부 굴절 및 색수차발생가능 / 왜곡 없는 Flat-View 실현",
+       "y": 1040
+      },
+      {
+       "conf": 0.939,
+       "text": "포커싱 대기 시간발생 / 버튼 클릭과 동시에 즉시 측정",
+       "y": 1093
+      },
+      {
+       "conf": 0.975,
+       "text": "단렌즈 사용으로 3번 놀라게 됩니다.",
+       "y": 1352
+      },
+      {
+       "conf": 0.988,
+       "text": "컴팩트한 디자인에 / 놀라고",
+       "y": 1492
+      },
+      {
+       "conf": 0.991,
+       "text": "빠르게 반응해서 놀라고",
+       "y": 1585
+      },
+      {
+       "conf": 0.999,
+       "text": "정확해서 다시 놀랍니다",
+       "y": 1676
+      }
+     ],
+     "y0": 0,
+     "y1": 1937
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 396544,
+   "height": 1394,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_78/1776757024162WiV7c_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.982,
+       "text": "압도적인 내구성 및 콤팩트한 가벼움",
+       "y": 142
+      },
+      {
+       "conf": 0.995,
+       "text": "거친 필드 환경에서도 변함없는",
+       "y": 246
+      },
+      {
+       "conf": 0.95,
+       "text": "풀 메탈 바디와 프리미엄 가죽의 조화",
+       "y": 316
+      },
+      {
+       "conf": 0.987,
+       "text": "WS-903",
+       "y": 1046
+      },
+      {
+       "conf": 0.963,
+       "text": "※프리미엄 인조 가죽을 사용하였습니다.",
+       "y": 1257
+      }
+     ],
+     "y0": 0,
+     "y1": 1394
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 656045,
+   "height": 2039,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_60/1776733856490OPCvN_JPEG/5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "슬로프 측정모드",
+       "y": 132
+      },
+      {
+       "conf": 0.97,
+       "text": "실제 거리와 높낮이를 반영하여 보정된 거리를",
+       "y": 255
+      },
+      {
+       "conf": 0.99,
+       "text": "자동으로 계산하여 표시합니다.",
+       "y": 328
+      },
+      {
+       "conf": 1.0,
+       "text": "보정거리",
+       "y": 571
+      },
+      {
+       "conf": 0.999,
+       "text": "실제거리 / 높이",
+       "y": 679
+      },
+      {
+       "conf": 1.0,
+       "text": "수평거리",
+       "y": 779
+      },
+      {
+       "conf": 1.0,
+       "text": "거리",
+       "y": 1629
+      },
+      {
+       "conf": 0.654,
+       "text": "MI / 높이",
+       "y": 1673
+      },
+      {
+       "conf": 0.944,
+       "text": "LOCK",
+       "y": 1693
+      },
+      {
+       "conf": 0.738,
+       "text": "M / 수평거리",
+       "y": 1721
+      },
+      {
+       "conf": 0.533,
+       "text": "[0)",
+       "y": 1755
+      },
+      {
+       "conf": 0.946,
+       "text": "슬로프 모드표시 / 목표 거리와높이 자동 계산",
+       "y": 1826
+      }
+     ],
+     "y0": 0,
+     "y1": 2039
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 420203,
+   "height": 1199,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_248/1776752877925peAbf_JPEG/5-1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.933,
+       "text": "직접 거리 / 측정모드",
+       "y": 126
+      },
+      {
+       "conf": 0.923,
+       "text": "멀리 있는 홀도신 / 선명하고 / 정확하게",
+       "y": 253
+      },
+      {
+       "conf": 0.934,
+       "text": "확인하실 수 있습니다.",
+       "y": 325
+      },
+      {
+       "conf": 0.975,
+       "text": "측정 시 깃대보다 깃발에 맞추시면 더욱 정확하게 측정이 가능합니다.",
+       "y": 429
+      },
+      {
+       "conf": 0.875,
+       "text": "IYd",
+       "y": 809
+      },
+      {
+       "conf": 0.741,
+       "text": "MC",
+       "y": 892
+      },
+      {
+       "conf": 0.949,
+       "text": "직접 거리 측정 모드표시",
+       "y": 1087
+      }
+     ],
+     "y0": 0,
+     "y1": 1199
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 402468,
+   "height": 1161,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_239/1776734088777UXkU2_JPEG/0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.985,
+       "text": "7X",
+       "y": 943
+      }
+     ],
+     "y0": 0,
+     "y1": 1161
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 243750,
+   "height": 1167,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_9/1776733856770Tluof_JPEG/8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "언제 / 어디서나 간편한",
+       "y": 139
+      },
+      {
+       "conf": 0.995,
+       "text": "C-Type / 충전",
+       "y": 218
+      },
+      {
+       "conf": 0.934,
+       "text": "쉽고 빠르게 완충 / 시녹색LED / 점등으로",
+       "y": 338
+      },
+      {
+       "conf": 0.986,
+       "text": "충전 / 상태를 / 직관적으로 확인하세요.",
+       "y": 405
+      }
+     ],
+     "y0": 0,
+     "y1": 1167
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 337683,
+   "height": 1400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_67/1776733856536td0Mj_JPEG/9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "Drive Black-드라이브 블랙",
+       "y": 61
+      },
+      {
+       "conf": 0.997,
+       "text": "BLACK",
+       "y": 425
+      },
+      {
+       "conf": 0.975,
+       "text": "EAGLEGOL",
+       "y": 441
+      },
+      {
+       "conf": 0.59,
+       "text": "C",
+       "y": 726
+      },
+      {
+       "conf": 0.633,
+       "text": "0",
+       "y": 811
+      },
+      {
+       "conf": 0.617,
+       "text": "|",
+       "y": 760
+      }
+     ],
+     "y0": 0,
+     "y1": 1400
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 250741,
+   "height": 1400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_19/17767338560945CKxE_JPEG/10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.95,
+       "text": "Flag Whit-플래그 화이트",
+       "y": 60
+      },
+      {
+       "conf": 0.995,
+       "text": "BLACK",
+       "y": 417
+      },
+      {
+       "conf": 0.993,
+       "text": "EAGLE",
+       "y": 435
+      }
+     ],
+     "y0": 0,
+     "y1": 1400
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 334120,
+   "height": 1400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_281/1776733856089K6dyH_JPEG/11.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.957,
+       "text": "Fairway Blue-페어웨이 블루",
+       "y": 61
+      },
+      {
+       "conf": 0.997,
+       "text": "BLACK",
+       "y": 418
+      },
+      {
+       "conf": 0.993,
+       "text": "EAGLE",
+       "y": 435
+      }
+     ],
+     "y0": 0,
+     "y1": 1400
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 338279,
+   "height": 1400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_297/17767338560890g2ri_JPEG/12.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.927,
+       "text": "Blush Pink-블러쉬 핑크",
+       "y": 62
+      },
+      {
+       "conf": 0.985,
+       "text": "BLACK",
+       "y": 418
+      },
+      {
+       "conf": 0.99,
+       "text": "EAGLE",
+       "y": 435
+      },
+      {
+       "conf": 0.984,
+       "text": "EAGL",
+       "y": 754
+      },
+      {
+       "conf": 0.966,
+       "text": "WS-903",
+       "y": 832
+      },
+      {
+       "conf": 0.672,
+       "text": "E06-S/",
+       "y": 924
+      }
+     ],
+     "y0": 0,
+     "y1": 1400
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 220423,
+   "height": 1184,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251204_13/1764828233015ubwsM_JPEG/%EC%9B%B0%EC%84%BC%EC%8A%A4-%EC%86%8C%EA%B0%9C.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "웰센스는 어떤 브랜드인가요?",
+       "y": 149
+      },
+      {
+       "conf": 0.968,
+       "text": "정밀 분석 계측장비를 개발해온",
+       "y": 257
+      },
+      {
+       "conf": 0.962,
+       "text": "기술 기반 브랜드입니다.",
+       "y": 305
+      },
+      {
+       "conf": 0.961,
+       "text": "연구실의 ±0.01 오차 기준을",
+       "y": 367
+      },
+      {
+       "conf": 0.989,
+       "text": "그대로 골프 장비에도 적용했습니다.",
+       "y": 417
+      },
+      {
+       "conf": 0.736,
+       "text": "WLSG / 주싸",
+       "y": 576
+      },
+      {
+       "conf": 0.992,
+       "text": "√정확성 중심 브랜드",
+       "y": 917
+      },
+      {
+       "conf": 0.982,
+       "text": "√산업용 계측 노하우 기반",
+       "y": 972
+      },
+      {
+       "conf": 0.991,
+       "text": "√기술력+프리미엄 감성 결합",
+       "y": 1024
+      }
+     ],
+     "y0": 0,
+     "y1": 1184
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 130685,
+   "height": 944,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260421_225/1776733856427KKTMv_JPEG/13.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "모델명 / BLACK EAGLE GOLF WS-903",
+       "y": 88
+      },
+      {
+       "conf": 0.946,
+       "text": "측정범위 / 5 ~1000m",
+       "y": 140
+      },
+      {
+       "conf": 0.99,
+       "text": "시야각 / 6.6°",
+       "y": 191
+      },
+      {
+       "conf": 0.988,
+       "text": "배율 / 7X",
+       "y": 243
+      },
+      {
+       "conf": 0.918,
+       "text": "전원공급 장치 / 리튬배터리800mha",
+       "y": 299
+      },
+      {
+       "conf": 0.942,
+       "text": "측정단위 / 미터(m) 야드(yd)",
+       "y": 350
+      },
+      {
+       "conf": 0.937,
+       "text": "정확도 / ±1M + D*0.2%",
+       "y": 404
+      },
+      {
+       "conf": 0.93,
+       "text": "레이저 / 905nm (Class I레이저)",
+       "y": 452
+      },
+      {
+       "conf": 1.0,
+       "text": "조리개 / 24mm",
+       "y": 505
+      },
+      {
+       "conf": 0.998,
+       "text": "직경 / 3mm",
+       "y": 556
+      },
+      {
+       "conf": 0.994,
+       "text": "접안렌즈 / 16mm",
+       "y": 609
+      },
+      {
+       "conf": 0.995,
+       "text": "무게 / 163g",
+       "y": 659
+      },
+      {
+       "conf": 0.956,
+       "text": "크기 / 105mm X 47mm X 38mm",
+       "y": 713
+      },
+      {
+       "conf": 0.896,
+       "text": "온도 / -10°C ~40°C",
+       "y": 769
+      },
+      {
+       "conf": 0.973,
+       "text": "충전 / Type-C",
+       "y": 816
+      }
+     ],
+     "y0": 0,
+     "y1": 944
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 332489,
+   "height": 1024,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261006_239/1791262087117XLamV_JPEG/%EC%B7%A8%EA%B8%89-%EC%8B%9C-%EC%A3%BC%EC%9D%98-%EC%82%AC%ED%95%AD.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "SAFETY FIRST",
+       "y": 52
+      },
+      {
+       "conf": 0.999,
+       "text": "레이저 골프거리측정기",
+       "y": 98
+      },
+      {
+       "conf": 0.986,
+       "text": "취급 시 주의사항",
+       "y": 170
+      },
+      {
+       "conf": 0.986,
+       "text": "소중한 측정기를 오랫동안 안전하게 사용하기 위한 필수 수칙!",
+       "y": 252
+      },
+      {
+       "conf": 0.968,
+       "text": "01|눈·태양조사금지 / 02|고온 방치 주의",
+       "y": 319
+      },
+      {
+       "conf": 0.861,
+       "text": "70°C",
+       "y": 370
+      },
+      {
+       "conf": 0.828,
+       "text": "9",
+       "y": 373
+      },
+      {
+       "conf": 0.926,
+       "text": "사람이나동물의눈을향해레이저를절대쓰지 / 여름철차량내부나트렁크 방치를피해주세요",
+       "y": 455
+      },
+      {
+       "conf": 0.92,
+       "text": "마시고, 태양이나강한빛을 직접바라보지마세요 / 배터리팽창및렌즈손상을 유발합니다",
+       "y": 478
+      },
+      {
+       "conf": 0.942,
+       "text": "03 |생활방수 준수 / 04|전용천사용",
+       "y": 544
+      },
+      {
+       "conf": 0.92,
+       "text": "흐르는물세척및완전침수는절대금지입니다. / 반드시전용 극세사 클리너를사용하세요",
+       "y": 678
+      },
+      {
+       "conf": 0.92,
+       "text": "젖었을때는 마른 천으로닦아그늘에건조해 주세요 / 옷자락이나휴지는코팅에스크래치를냅니다",
+       "y": 702
+      },
+      {
+       "conf": 0.93,
+       "text": "05 |정격충전 권장 / 06 |낙하 충격 주의",
+       "y": 768
+      },
+      {
+       "conf": 0.997,
+       "text": "5V",
+       "y": 837
+      },
+      {
+       "conf": 0.923,
+       "text": "5V/1A~2A일반충전기 사용을권장합니다. / 정밀계측기기이므로낙하에 주의하세요",
+       "y": 902
+      },
+      {
+       "conf": 0.905,
+       "text": "고전압 초고속충전시기기가손상될수있습니다 / 강한충격시내부레이저 축이 어긋날수있습니다",
+       "y": 927
+      },
+      {
+       "conf": 0.944,
+       "text": "※사용자 잘못으로인한 고장은무상A/S가 제한될수있으니주의해 주시기바랍니다.",
+       "y": 985
+      }
+     ],
+     "y0": 0,
+     "y1": 1024
+    }
+   ],
+   "status": "read",
+   "width": 765
+  },
+  {
+   "bytes": 4430707,
+   "height": 2295,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260518_191/1779093177683ojfR6_PNG/Gemini_Generated_Image_rlknu8rlknu8rlkn.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "100%",
+       "y": 232
+      },
+      {
+       "conf": 0.941,
+       "text": "환불 보장",
+       "y": 472
+      },
+      {
+       "conf": 0.987,
+       "text": "-단순 변심으로 인한 반품 및 교환은 수령 후 7일 안에 가능합니다.",
+       "y": 637
+      },
+      {
+       "conf": 0.98,
+       "text": "(왕복 택배비 고객님 부담)",
+       "y": 690
+      },
+      {
+       "conf": 0.981,
+       "text": "-제품의 하자 혹은 불량의 경우,수령 후 30일 이내 가능하며 고객님의",
+       "y": 741
+      },
+      {
+       "conf": 0.981,
+       "text": "부주의로 인한 파손 및 고장으로 확인될 경우 처리가 불가합니다.",
+       "y": 793
+      },
+      {
+       "conf": 0.937,
+       "text": "(본사입고 후처리,맞교환 불가)",
+       "y": 843
+      },
+      {
+       "conf": 0.981,
+       "text": "-제품의 실제 색상은 사진과 다를 수 있으며,반품 희망 시 고객님의",
+       "y": 893
+      },
+      {
+       "conf": 0.983,
+       "text": "단순변심으로 처리됩니다.",
+       "y": 947
+      },
+      {
+       "conf": 0.964,
+       "text": "-별도의 보증이 없는 제품의 A/S는 수리비 및 배송비가 청구될 수 있습니다.",
+       "y": 998
+      },
+      {
+       "conf": 0.992,
+       "text": "-주문 제작 상품은 불량 및 하자 외 반품 및 교환이 절대 불가합니다.",
+       "y": 1048
+      },
+      {
+       "conf": 0.974,
+       "text": "-제품의 포장재 및 부속품이 없는 경우 반품 및 교환이 불가합니다.",
+       "y": 1099
+      }
+     ],
+     "y0": 0,
+     "y1": 1522
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "1YEAR무상보증",
+       "y": 0
+      },
+      {
+       "conf": 0.967,
+       "text": "·전문적인 기술로 완벽한 A/S 처리",
+       "y": 172
+      },
+      {
+       "conf": 0.982,
+       "text": "·빠르고 확실한A/S",
+       "y": 270
+      },
+      {
+       "conf": 0.971,
+       "text": "·확실하고 인증된 사후관리",
+       "y": 367
+      }
+     ],
+     "y0": 1522,
+     "y1": 2295
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 183421,
+   "height": 400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251218_267/1766041639348QKpth_PNG/38991638789420984_401805783.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.959,
+       "text": "웰센스는 / 사후관리를 무엇보다",
+       "y": 56
+      },
+      {
+       "conf": 0.947,
+       "text": "으뜸으로 / 생각할 것을 약속합니다.",
+       "y": 86
+      },
+      {
+       "conf": 0.931,
+       "text": "본 제품을 사용하시는 / 중에 장애 또는",
+       "y": 141
+      },
+      {
+       "conf": 0.946,
+       "text": "고장 시 서비스센터로 / 언제든 / 연락주세요.",
+       "y": 164
+      },
+      {
+       "conf": 0.946,
+       "text": "A/S 고객센터 / 031.967.8021",
+       "y": 211
+      },
+      {
+       "conf": 0.973,
+       "text": "제품 이미지는 실물과 다를 수 있으며,",
+       "y": 333
+      },
+      {
+       "conf": 0.76,
+       "text": "W≡LLS=NS= / 사정에 따라 일부 변경될 수 있습니다.",
+       "y": 335
+      }
+     ],
+     "y0": 0,
+     "y1": 400
+    }
+   ],
+   "status": "read",
+   "width": 800
+  }
+ ],
+ "key": "fairwardgolf:naver:500257542:13430456197",
+ "links_sha256": "a568d6f2b640a5141eb430e369c3203ad108101db33405ab43307690ac61314f",
+ "product_id": "13430456197",
+ "seconds": 50.3,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20250320_144/1742437294657u34u0_GIF/%EC%9B%B0%EC%84%BC%EC%8A%A4_%EA%B3%B5%EC%8B%9D_%EC%87%BC%ED%95%91%EB%AA%B0_%EB%B0%B0%EB%84%88.gif?type=wg848",
+   "rule": "first_header"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20260421_230/1776752878761hOAmL_GIF/5-2.gif",
+   "rule": "gif_animated"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20260421_69/1776733856911tNKaJ_GIF/6.gif",
+   "rule": "gif_animated"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20260421_251/1776733857132TAPnS_GIF/7.gif",
+   "rule": "gif_animated"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20250926_112/1758867506981hV49w_GIF/%EB%B2%A0%EC%86%A1-%EA%B4%80%EB%A0%A8-%EC%95%88%EB%82%B4-%EC%B5%9C%EC%8B%A0-%EB%B2%84%EC%A0%84.gif",
+   "rule": "gif_animated"
+  }
+ ]
+}

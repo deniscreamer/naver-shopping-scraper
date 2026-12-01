@@ -392,6 +392,17 @@ def _sides(triple: re.Match) -> list[float]:
     return sorted((_num(triple.group(k)) * scale for k in (1, 2, 3)), reverse=True)
 
 
+def _packed_triple(row: str, packed: re.Match, first: re.Match) -> re.Match:
+    """The box's three sides on a row that states the product's too: the first triple after the packed word, else
+    the last before it (2026-11-30, the rangefinders' review: "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x
+    59mm", Biseek 7073215624, went out with the device's 98 x 67 x 36 mm as its package). One triple: that one."""
+    triples = [first, *_TRIPLE_RE.finditer(row, first.end())]
+    if len(triples) == 1:
+        return first
+    after = [t for t in triples if t.start() >= packed.start()]
+    return after[0] if after else triples[-1]
+
+
 def _readable(rows: list[str]) -> list[tuple[int, str]]:
     """(index, row) of the rows that may be read: before a cross-sell heading, not a shop rule / person / price."""
     out = []
@@ -772,11 +783,11 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                     if _in(count, p.count):
                         facts["item_counts"].append({**where, "count": count})
             # core: packed, then stated set / product values
-            if _PACKED_WORD.search(row):
+            if packed := _PACKED_WORD.search(row):
                 if kgs:
                     facts["packed_weights"].append({**where, "g": max(kgs)})
                 if triple:
-                    facts["packed_boxes"].append({**where, "mm": _sides(triple)})
+                    facts["packed_boxes"].append({**where, "mm": _sides(_packed_triple(row, packed, triple))})
                 continue
             if kgs and _SET_WORD.search(row):              # "캐디백 포함 풀세트 무게 약 7.5kg": the set's
                 facts["set_weights"].append({**where, "g": max(kgs)})

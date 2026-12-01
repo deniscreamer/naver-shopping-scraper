@@ -1,0 +1,458 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100016213:4977429739",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (full 1, rating_only 1); 0 trimmed"
+  },
+  {
+   "code": "title_names_one_variant",
+   "detail": "800"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "옵션"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "UNIT_QUANTITY_PAID 38000 KRW"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "750mAh리튬"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/kongpupanda2017/products/4977429739",
+  "channel_no": "100016213",
+  "product_id": "4977429739",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "옵션",
+    "values_ko": [
+     "SNDWAY 측정기 SW800B",
+     "SNDWAY 측정기 SW1000B",
+     "SNDWAY 측정기 SW1500B"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"SNDWAY 측정기 SW800B\"]",
+    "naver_variant_id": "14613585345",
+    "options_ko": [
+     "SNDWAY 측정기 SW800B"
+    ],
+    "price_krw": 84400,
+    "price_usd": "84.40",
+    "sku": "FW-43ae8d99eb800a04f855503e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"SNDWAY 측정기 SW1000B\"]",
+    "naver_variant_id": "15370201071",
+    "options_ko": [
+     "SNDWAY 측정기 SW1000B"
+    ],
+    "price_krw": 122400,
+    "price_usd": "122.40",
+    "sku": "FW-9c86d589932b2ee19a6d99f7",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"SNDWAY 측정기 SW1500B\"]",
+    "naver_variant_id": "15370201072",
+    "options_ko": [
+     "SNDWAY 측정기 SW1500B"
+    ],
+    "price_krw": 162400,
+    "price_usd": "162.40",
+    "sku": "FW-389e7e06ad90b68ba0dc74aa",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 84400,
+   "original_krw": 224400,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.5,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "5054805894",
+    "score": 4,
+    "text_ko": "",
+    "created_at": "2026-09-01T02:22:35Z",
+    "writer": "hoon****",
+    "photos": [
+     "collected/50002788-fixtures/images/4977429739/fairwardgolf-review-image-be3c2e869e9d7ae3.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 15,
+    "text_original_ko": "배송이 조금 늦기는 했지만 잘 받았습니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4923534140",
+    "score": 5,
+    "text_ko": "충전 잘 됩니다. 성판하세요.",
+    "created_at": "2026-03-06T11:01:31Z",
+    "writer": "wjda******",
+    "photos": [
+     "collected/50002788-fixtures/images/4977429739/fairwardgolf-review-image-fc985e1a2a8a3355.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 37
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/4977429739/fairwardgolf-4977429739-001-e84bb2bb2ce671c0.webp",
+    "sha256": "e84bb2bb2ce671c07d7d514e81b5e3f21c8da59304cea063d2449b82acc80daa",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/4977429739/fairwardgolf-4977429739-002-613b30ac1beb351e.webp",
+    "sha256": "613b30ac1beb351e67b4772d63e906cc9048355aa8668ef6d1022f067ca6d233",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/4977429739/fairwardgolf-4977429739-003-760f6db1b47a7f88.webp",
+    "sha256": "760f6db1b47a7f881aa86b1a64b32746dba803666006e0aefdbdbf66b084b1b3",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/4977429739/fairwardgolf-4977429739-004-f888e398d633e1a0.webp",
+    "sha256": "f888e398d633e1a0ca4721703bde0c088d8a0a81c85e08cd462ec935890d317e",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/4977429739/fairwardgolf-4977429739-005-4b37cd88b8c80988.webp",
+    "sha256": "4b37cd88b8c80988ca592e91e2b0dddeab924714de07f0931bcb125591208e86",
+    "width": 800,
+    "height": 800
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 38000,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "1개마다 부과",
+   "lead_time": {
+    "seller_average_days": 5.5,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20200618_225/1592450734309yjfQB_JPEG/p-4960606910-s-1-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20200618_233/15924507342684Iyrs_JPEG/p-4960606910-s-1-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20200618_218/1592450734237dgB6g_JPEG/p-4960606910-s-1-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20200618_105/1592450734309vkPdp_JPEG/p-4960606910-s-1-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20200618_114/159245073436517WI2_JPEG/p-4960606910-s-1-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20200618_277/15924507343339OyLf_JPEG/p-4960606910-s-1-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20200618_187/1592450734344qLXJ5_JPEG/p-4960606910-s-1-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20200618_230/1592450734318HbyIR_JPEG/p-4960606910-s-1-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20200618_173/15924507343587RuXX_JPEG/p-4960606910-s-1-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20200618_10/1592450734398I2TAj_JPEG/p-4960606910-s-1-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20200618_215/1592450734360fVzef_JPEG/p-4960606910-s-1-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20200618_134/15924507344807Wwb1_JPEG/p-4960606910-s-1-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20200618_300/1592450734482eqClu_JPEG/p-4960606910-s-1-A-12.jpg",
+   "https://shop-phinf.pstatic.net/20200618_36/1592450734382FbyqH_JPEG/p-4960606910-s-1-A-13.jpg",
+   "https://shop-phinf.pstatic.net/20200618_234/1592450734409q3fzk_JPEG/p-4960606910-s-1-A-14.jpg",
+   "https://shop-phinf.pstatic.net/20200618_216/15924507345127zT7e_JPEG/p-4960606910-s-1-A-15.jpg",
+   "https://shop-phinf.pstatic.net/20200618_221/1592450734490iLXjc_JPEG/p-4960606910-s-1-A-16.jpg"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B"
+    },
+    {
+     "where": "description_image",
+     "text": "750mAh리튬"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:acf56e73509bd7c4",
+   "kind": "title",
+   "ko": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B"
+  },
+  {
+   "id": "option_name:cb076d9796f531e2",
+   "kind": "option_name",
+   "ko": "옵션"
+  },
+  {
+   "id": "option_value:370e0fe0c0388f2b",
+   "kind": "option_value",
+   "ko": "SNDWAY 측정기 SW800B"
+  },
+  {
+   "id": "option_value:238c35e5b14d56a4",
+   "kind": "option_value",
+   "ko": "SNDWAY 측정기 SW1000B"
+  },
+  {
+   "id": "option_value:38d4295d1f81b258",
+   "kind": "option_value",
+   "ko": "SNDWAY 측정기 SW1500B"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "review:6e1ef2231b88eda1",
+   "kind": "review",
+   "ko": "충전 잘 됩니다. 성판하세요."
+  }
+ ]
+}

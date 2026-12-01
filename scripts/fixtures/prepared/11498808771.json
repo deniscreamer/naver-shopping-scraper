@@ -1,0 +1,627 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500042006:11498808771",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 4, short 4); 4 trimmed"
+  },
+  {
+   "code": "paid_addons_left_out",
+   "detail": "2 paid add-ons"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/dreamworld/products/11498808771",
+  "channel_no": "500042006",
+  "product_id": "11498808771",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "보이스캐디 EL2 초미니 레이저 거리측정기+12구골프공+파우치 + 나이키 골프모자+임팩트스티커 5매",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "화이트그레이",
+     "라이트민트"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"화이트그레이\"]",
+    "naver_variant_id": "47156143673",
+    "options_ko": [
+     "화이트그레이"
+    ],
+    "price_krw": 259000,
+    "price_usd": "259.00",
+    "sku": "FW-e7ec386dbed7b6a71f91de4e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 138.0,
+       "max": 138.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 138g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 6
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0,
+      "compared": {
+       "value": 205,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"라이트민트\"]",
+    "naver_variant_id": "47156143676",
+    "options_ko": [
+     "라이트민트"
+    ],
+    "price_krw": 229000,
+    "price_usd": "229.00",
+    "sku": "FW-a2957a6c3eefa34e69ae4087",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 138.0,
+       "max": 138.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 138g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 6
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0,
+      "compared": {
+       "value": 205,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 259000,
+   "original_krw": 259000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "브이씨"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "EL2 레이저 골프거리측정기"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "800yd"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "138g"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "USB충전식, 레이저사용, 거리보정기능, 졸트(진동)기능, 연속스캔, LCD화면, 충전식, 측정단위변환기능(m/yb)"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.8,
+   "count": 10
+  },
+  "reviews": [
+   {
+    "id": "4873427155",
+    "score": 5,
+    "text_ko": "좋은",
+    "created_at": "2025-12-30T04:04:05Z",
+    "writer": "3073***",
+    "photos": [
+     "collected/50002788-fixtures/images/11498808771/fairwardgolf-review-image-76d91543d5bd7199.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11498808771/fairwardgolf-review-avatar-80d2f1c6ebde1d3a.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 15,
+    "text_original_ko": "빠른배송 좋은 사은품 감사합니다",
+    "text_cut": [
+     "gift",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4848885970",
+    "score": 3,
+    "text_ko": "손 떨림으로 거리측정 오차나요. 나만 못하는거 같아요",
+    "created_at": "2025-11-25T05:54:26Z",
+    "writer": "da****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 45
+   },
+   {
+    "id": "4835235291",
+    "score": 5,
+    "text_ko": "물품 잘 받았습니다.",
+    "created_at": "2025-11-05T04:31:16Z",
+    "writer": "hapa******",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2,
+    "text_original_ko": "물품 잘 받았습니다.감사합니다.",
+    "text_cut": [
+     "filler"
+    ]
+   },
+   {
+    "id": "4810065721",
+    "score": 5,
+    "text_ko": "쓰던거 잊어 버려서 샀는데. 컴팩트해서 가지고 다니기 좋고 여러기능 사용하지는 않아서 기능도 만족해요",
+    "created_at": "2025-09-24T09:05:26Z",
+    "writer": "nans*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 10,
+    "text_original_ko": "쓰던거 잊어 버려서 샀는데... 컴팩트해서 가지고 다니기 좋고 여러기능 사용하지는 않아서 기능도 만족해요"
+   },
+   {
+    "id": "4774512816",
+    "score": 5,
+    "text_ko": "크기도 작고 전에 쓰던거보다 밝기가 많이 밝은거 같습니다.",
+    "created_at": "2025-07-31T01:31:34Z",
+    "writer": "nans*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 66
+   },
+   {
+    "id": "4759020562",
+    "score": 5,
+    "text_ko": "영점도잘맞고\n가볍고 콤펙트합니자",
+    "created_at": "2025-07-07T12:49:14Z",
+    "writer": "delp******",
+    "photos": [
+     "collected/50002788-fixtures/images/11498808771/fairwardgolf-review-image-cb61158ae282d6c1.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11498808771/fairwardgolf-review-avatar-240d403a2ebaf97b.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 38
+   },
+   {
+    "id": "4741634592",
+    "score": 5,
+    "text_ko": "사용하기 편리하고",
+    "created_at": "2025-06-12T00:25:30Z",
+    "writer": "booi********",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2,
+    "text_original_ko": "사용하기 편리하고 가성비 좋네요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4691890154",
+    "score": 5,
+    "text_ko": "디자인이 이뻐요",
+    "created_at": "2025-03-29T07:32:03Z",
+    "writer": "booi********",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 41,
+    "text_original_ko": "배송도 빠르고 디자인이 이뻐요",
+    "text_cut": [
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11498808771/fairwardgolf-11498808771-001-b0987987625ab00c.webp",
+    "sha256": "b0987987625ab00cb0ec9c20e415f8b3f30f5df498eb21d990d22ad08ea3545a",
+    "width": 600,
+    "height": 600
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11498808771/fairwardgolf-11498808771-002-7be86be1e13cd3b5.webp",
+    "sha256": "7be86be1e13cd3b54bc7a0d0be3e776e53cdec7bc02e3b95658f624f7931e6d5",
+    "width": 600,
+    "height": 600
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11498808771/fairwardgolf-11498808771-003-2ad4923278bcdcb0.webp",
+    "sha256": "2ad4923278bcdcb0736cc08ee025ffad77c1d4a16cb50d999f9146398f1ed87f",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11498808771/fairwardgolf-11498808771-004-3b7f027bd7dd3437.webp",
+    "sha256": "3b7f027bd7dd34370c6de5f6eafd3fa199921ddb4bd548e2d2094ce1b4eea209",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/11498808771/fairwardgolf-11498808771-005-0d79e9e6ef95a552.webp",
+    "sha256": "0d79e9e6ef95a552f0cde72fe7d2fa289d5c33e4ec543dd05b29b7c278e2a108",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/11498808771/fairwardgolf-11498808771-006-cb4fadf76a8e2654.webp",
+    "sha256": "cb4fadf76a8e26542a2d79e7653cef75830140573aa2d39f6cefc94a860b3bf6",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/11498808771/fairwardgolf-11498808771-007-6e88b508a209e67f.webp",
+    "sha256": "6e88b508a209e67f999b2d3280e1f6e673030f69a8272fa1618d8609c7eabf89",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/11498808771/fairwardgolf-11498808771-008-5882c59652ab88b9.webp",
+    "sha256": "5882c59652ab88b923228a682f6436ff01e818b2d95d6df2eaba5f1183220be9",
+    "width": 200,
+    "height": 184
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 1.5957447,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주/도서 3500/7000"
+  },
+  "description_ko": "EL2사은품 볼빅골프공",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20250321_163/17425496846078fJLo_JPEG/sf_el2_con01.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20250321_41/1742549693710BdQSE_JPEG/sf_el2_con0_02.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20250811_125/1754882648483iEYsu_JPEG/SF_MZ-pouch_detail.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250321_178/17425498833762lagu_JPEG/sf_el2_con0_03.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "rechargeable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "부가기능:USB충전식, 레이저사용, 거리보정기능, 졸트(진동)기능, 연속스캔, LCD화면,"
+    },
+    {
+     "where": "title",
+     "text": "보이스캐디 EL2 초미니 레이저 거리측정기+12구골프공+파우치 + 나이키 골프모자+임팩트스티커 5매"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:a2ff62de24c7bd7b",
+   "kind": "title",
+   "ko": "보이스캐디 EL2 초미니 레이저 거리측정기+12구골프공+파우치 + 나이키 골프모자+임팩트스티커 5매"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:a0818b70f88f8c16",
+   "kind": "option_value",
+   "ko": "화이트그레이"
+  },
+  {
+   "id": "option_value:0ce28211e6b3e960",
+   "kind": "option_value",
+   "ko": "라이트민트"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:68fea39aa03d26eb",
+   "kind": "spec_value",
+   "ko": "브이씨"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:fcd993b42c82a5d0",
+   "kind": "spec_value",
+   "ko": "EL2 레이저 골프거리측정기"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:e29f5023a36ba71f",
+   "kind": "spec_value",
+   "ko": "800yd"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:ab3f5ae441cc4b84",
+   "kind": "spec_value",
+   "ko": "138g"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:d12081395101ca84",
+   "kind": "spec_value",
+   "ko": "USB충전식, 레이저사용, 거리보정기능, 졸트(진동)기능, 연속스캔, LCD화면, 충전식, 측정단위변환기능(m/yb)"
+  },
+  {
+   "id": "review:dc3caaaf06a600dc",
+   "kind": "review",
+   "ko": "좋은"
+  },
+  {
+   "id": "review:a95d75e1fbd1af5a",
+   "kind": "review",
+   "ko": "손 떨림으로 거리측정 오차나요. 나만 못하는거 같아요"
+  },
+  {
+   "id": "review:44a9306731898740",
+   "kind": "review",
+   "ko": "물품 잘 받았습니다."
+  },
+  {
+   "id": "review:f352da33267d6c68",
+   "kind": "review",
+   "ko": "쓰던거 잊어 버려서 샀는데. 컴팩트해서 가지고 다니기 좋고 여러기능 사용하지는 않아서 기능도 만족해요"
+  },
+  {
+   "id": "review:facc82b90976472f",
+   "kind": "review",
+   "ko": "크기도 작고 전에 쓰던거보다 밝기가 많이 밝은거 같습니다."
+  },
+  {
+   "id": "review:ecb1803f7b5c46be",
+   "kind": "review",
+   "ko": "영점도잘맞고\n가볍고 콤펙트합니자"
+  },
+  {
+   "id": "review:ade8f9e69d5f6f3f",
+   "kind": "review",
+   "ko": "사용하기 편리하고"
+  },
+  {
+   "id": "review:61207ac3146267b4",
+   "kind": "review",
+   "ko": "디자인이 이뻐요"
+  }
+ ]
+}

@@ -1,0 +1,1260 @@
+{
+ "key": "fairwardgolf:naver:500014455:6202633616",
+ "listing": {
+  "product_id": "6202633616",
+  "nv_mid": "83747133193",
+  "link": "https://smartstore.naver.com/sbgolf/products/6202633616",
+  "name": "보이스캐디/L5 레이저 거리측정기 스타워즈",
+  "store": {
+   "name": "SB골프",
+   "slug": "sbgolf",
+   "link": "https://smartstore.naver.com/sbgolf",
+   "channel_no": "500014455",
+   "grade": "PREMIUM",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 159000,
+   "discounted_price": 159000,
+   "discount_ratio": 0,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 30,
+   "average_score": 4.7
+  },
+  "stock_quantity": 984,
+  "image": "https://shopping-phinf.pstatic.net/main_8374713/83747133193.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 2,
+  "seen_at": "2026-11-30T11:13:58+00:00",
+  "key": "fairwardgolf:naver:500014455:6202633616"
+ },
+ "details": {
+  "id": "6202633616",
+  "origin_product_id": "6173233889",
+  "name": "보이스캐디/L5 레이저 거리측정기 스타워즈",
+  "link": "https://smartstore.naver.com/sbgolf/products/6202633616",
+  "catalog_id": "83747133193",
+  "catalog_link": "https://search.shopping.naver.com/catalog/83747133193",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 159000,
+   "discounted_price": 159000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 1590,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 984,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20230918_201/1695015674215Ajqkk_JPEG/MRVmH_112986_1.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": "보이스캐디",
+  "brand_id": "185478",
+  "manufacturer": "보이스캐디",
+  "model_name": "L5레이저거리측정기",
+  "tags": null,
+  "page_title": null,
+  "reviews": {
+   "count": 30,
+   "average_score": 4.7,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 7,
+    "5": 22
+   },
+   "text_count": 19,
+   "photo_count": 11,
+   "video_count": 0,
+   "after_use_count": 6,
+   "best_count": 1,
+   "recent": {
+    "count": 2,
+    "average_score": 5.0
+   },
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4953678142",
+     "score": 5,
+     "text": "이번주 금욜에 란딩 잡혔는데, 이제는 거리측정기가 있어야겠다 싶었어요. 검색중에 지금 딱 이벤트로 행사를 하고 있어서 스타워즈 매니아로써 이거다 싶었죠~~\n역시 받아보니 잘 구매했네요~\n본체도 케이스도 너무 이뽀요 ㅎㅎ",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260414_296/17761595941478iIWv_JPEG/1000041775.jpg"
+    },
+    {
+     "id": "5011572472",
+     "score": 5,
+     "text": "고장없이 잘 쓰고있어요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260701_162/1782915423682ze0Gd_JPEG/IMG_2731.jpeg"
+    },
+    {
+     "id": "4955639269",
+     "score": 4,
+     "text": "연습장에서 거리를 알수 없었는데 좀 더 편리하게 알수 있네요^^",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260417_154/17763545157683Raac_JPEG/tmp_4378569683275290642.jpg"
+    },
+    {
+     "id": "4934335134",
+     "score": 4,
+     "text": "빠르게 측정이 되는것 같이 좋은데 크기가 조금은 커서 한손에 잡고 있기엔 약간 불편함이 있어요~~",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260320_234/1773967926850IqLcx_JPEG/1773967906001.jpg"
+    },
+    {
+     "id": "4921751474",
+     "score": 4,
+     "text": "디자인과 크기가 한손에 딱 들어오네요!",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260304_116/1772623245481JiE8D_JPEG/tmp_7740160586230526627.jpg"
+    },
+    {
+     "id": "5106494675",
+     "score": 5,
+     "text": "아... 그저께.. 사진 찍는다는걸 깜빡했네요;;\n솔라고 가면서 썼는데..잘됩니다.\n처음 쓰는건데.. 역시 간지납니다.,",
+     "image": null
+    },
+    {
+     "id": "5117631804",
+     "score": 5,
+     "text": "간편하고 사용하기 좋습니다",
+     "image": null
+    },
+    {
+     "id": "4918063398",
+     "score": 5,
+     "text": "디자인 예뻐서 아부지 선물해드렸는데 좋아하시네요!😆",
+     "image": null
+    },
+    {
+     "id": "4807898844",
+     "score": 5,
+     "text": "모양 너무 이쁘고 조작법이 간단 명료합니다. 조만간 실전 투입이라 기대됩니다.",
+     "image": null
+    },
+    {
+     "id": "4749187070",
+     "score": 5,
+     "text": "실물이 이쁩니다 \n필드에서 점수 잘나오길 바라며 오래오래 했으면합니다",
+     "image": null
+    },
+    {
+     "id": "4668849630",
+     "score": 4,
+     "text": "잘 사용하겠습니다.\n감사합니다.",
+     "image": null
+    },
+    {
+     "id": "4587390360",
+     "score": 4,
+     "text": "감사합니다 잘받았습니다",
+     "image": null
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "SELLER_GUARANTEE",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": true,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": true,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<p align=\"center\"><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://sbgolf.speedgabia.com/event/sbgolf_holiday_20251003.jpg\"  /></p><br /><p align=\"center\">  <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/c2Jnb2xmLnNwZWVkZ2FiaWEuY29tL1ZvaWNlLUNhZGRpZS8yMDIxL3NiX3ZvaWNlY2FkZGllXzIwX0w1X1N0YXJ3YXJzX2VkaXRpb24uanBn?token=b8c46acc8b3bb56e94e9774989ff32b2\"  />  </p><br /><p align=\"center\"><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://sbgolf.speedgabia.com/event/seller-sbgolf-1.jpg\"  /></p>",
+   "text": null,
+   "editor_type": "NONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20261019_141/1792396478251yOBld_JPEG/p-6173233889-s-13-A-0.jpg",
+    "https://shop-phinf.pstatic.net/20261019_258/1792396478247mSUIo_JPEG/p-6173233889-s-13-A-1.jpg",
+    "https://shop-phinf.pstatic.net/20261019_178/179239647825081hjH_JPEG/p-6173233889-s-13-A-2.jpg",
+    "https://shop-phinf.pstatic.net/20261019_227/17923964782485YKvj_JPEG/p-6173233889-s-13-A-3.jpg",
+    "https://shop-phinf.pstatic.net/20261019_52/17923964782528RQqz_JPEG/p-6173233889-s-13-A-4.jpg",
+    "https://shop-phinf.pstatic.net/20261019_10/1792396478243E8PmT_JPEG/p-6173233889-s-13-A-5.jpg",
+    "https://shop-phinf.pstatic.net/20261019_40/1792396478252Cjars_JPEG/p-6173233889-s-13-A-6.jpg",
+    "https://shop-phinf.pstatic.net/20261019_88/1792396478250AcB1N_JPEG/p-6173233889-s-13-A-7.jpg",
+    "https://shop-phinf.pstatic.net/20261019_60/1792396478252XIGmt_JPEG/p-6173233889-s-13-A-8.jpg",
+    "https://shop-phinf.pstatic.net/20261019_33/17923964782496OuRK_JPEG/p-6173233889-s-13-A-9.jpg",
+    "https://shop-phinf.pstatic.net/20261019_113/1792396478341YTqfr_JPEG/p-6173233889-s-13-A-10.jpg",
+    "https://shop-phinf.pstatic.net/20261019_84/1792396478342XFbhc_JPEG/p-6173233889-s-13-A-11.jpg",
+    "https://shop-phinf.pstatic.net/20261019_76/1792396478341npI9m_JPEG/p-6173233889-s-13-A-12.jpg",
+    "https://shop-phinf.pstatic.net/20261019_30/1792396478345JjsAs_JPEG/p-6173233889-s-13-A-13.jpg",
+    "https://shop-phinf.pstatic.net/20261019_66/1792396478354us110_JPEG/p-6173233889-s-13-A-14.jpg",
+    "https://shop-phinf.pstatic.net/20261019_194/17923964783510u0Py_JPEG/p-6173233889-s-13-A-15.jpg",
+    "https://shop-phinf.pstatic.net/20261019_205/17923964783515VFnq_JPEG/p-6173233889-s-13-A-16.jpg",
+    "https://shop-phinf.pstatic.net/20261019_269/1792396478385R0xiy_JPEG/p-6173233889-s-13-A-17.jpg",
+    "https://shop-phinf.pstatic.net/20261019_264/179239647845736rdr_JPEG/p-6173233889-s-13-A-18.jpg",
+    "https://shop-phinf.pstatic.net/20261019_93/1792396478441tPOhl_JPEG/p-6173233889-s-13-A-19.jpg",
+    "https://shop-phinf.pstatic.net/20261019_116/1792396478352SxOgv_JPEG/p-6173233889-s-13-A-20.jpg",
+    "https://shop-phinf.pstatic.net/20261019_176/1792396478437BwFaR_JPEG/p-6173233889-s-13-A-21.jpg",
+    "https://shop-phinf.pstatic.net/20261019_45/1792396478450k1AjM_JPEG/p-6173233889-s-13-A-22.jpg",
+    "https://shop-phinf.pstatic.net/20261019_67/1792396478454D6k0U_JPEG/p-6173233889-s-13-A-23.jpg",
+    "https://shop-phinf.pstatic.net/20261019_170/1792396478457dgmvb_JPEG/p-6173233889-s-13-A-24.jpg",
+    "https://shop-phinf.pstatic.net/20261019_265/1792396478460w78V6_JPEG/p-6173233889-s-13-A-25.jpg",
+    "https://shop-phinf.pstatic.net/20261019_229/1792396478495vYMSe_JPEG/p-6173233889-s-13-A-26.jpg",
+    "https://shop-phinf.pstatic.net/20261019_246/1792396478460OKeAz_JPEG/p-6173233889-s-13-A-27.jpg",
+    "https://shop-phinf.pstatic.net/20261019_60/179239647835674D37_JPEG/p-6173233889-s-13-A-28.jpg",
+    "https://shop-phinf.pstatic.net/20261019_196/1792396478472KqKuD_JPEG/p-6173233889-s-13-A-29.jpg",
+    "https://shop-phinf.pstatic.net/20261019_110/1792396478530uNip3_JPEG/p-6173233889-s-13-A-30.jpg"
+   ]
+  },
+  "notice": {
+   "type": "SPORTS_EQUIPMENT",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "보이스캐디 / L5 레이저 거리측정기 스타워즈",
+     "is_see_description": false
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "Y",
+     "is_see_description": false
+    },
+    {
+     "label": "크기",
+     "value": "가로×세로×두께:약39.2×72×107.9(mm)/ 중량:약156(g)",
+     "is_see_description": false
+    },
+    {
+     "label": "중량",
+     "value": "가로×세로×두께:약39.2×72×107.9(mm)",
+     "is_see_description": false
+    },
+    {
+     "label": "색상",
+     "value": "화이트 외 (상세설명 이미지 참조)",
+     "is_see_description": false
+    },
+    {
+     "label": "재질",
+     "value": "바디:ABS, 배색:스프레이&도금 (상세이미지 참조)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품구성",
+     "value": "본체, 파우치, 사용설명서, 품질보증카드",
+     "is_see_description": false
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "2022-01",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "보이스캐디/ (주)브이씨",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(중국)",
+     "is_see_description": false
+    },
+    {
+     "label": "상품별 세부사양",
+     "value": "상세페이지 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "품질보증기준",
+     "value": "관련법 및 소비자분쟁해결 규정에 따름",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "보이스캐디",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "보이스캐디",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "L5레이저거리측정기",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "중국산(중국)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "500014455",
+   "uid": "2sWDvQ0xuRY0RzUPrFNwy",
+   "name": "SB골프",
+   "slug": "sbgolf",
+   "link": "https://smartstore.naver.com/sbgolf",
+   "type": "smart_store",
+   "grade": "FIRST",
+   "sale_count": 3138,
+   "merchant_id": "500014455",
+   "business": {
+    "legal_name": "(주)에스비스포츠",
+    "representative": "조현억",
+    "type": "CORPORATION",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "6202633616",
+  "name": "보이스캐디/L5 레이저 거리측정기 스타워즈",
+  "link": "https://smartstore.naver.com/sbgolf/products/6202633616",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "6202633616"
+   },
+   {
+    "label": "제조사",
+    "value": "보이스캐디"
+   },
+   {
+    "label": "브랜드",
+    "value": "보이스캐디"
+   },
+   {
+    "label": "모델명",
+    "value": "L5레이저거리측정기"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(중국)"
+   },
+   {
+    "label": "제조일자",
+    "value": "2022.01.01."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "보이스캐디",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "보이스캐디",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "L5레이저거리측정기",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "중국산(중국)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 984,
+   "option_groups": [
+    {
+     "id": "6036112723",
+     "name": "색상",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "34877731522",
+     "name": "(L5)",
+     "options": [
+      "(L5)"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 984,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2023-09-18"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "100,000원 이상 구매 시 무료",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "SELLER_GUARANTEE",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.4738562,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": "60918269026",
+   "nsin": "N000032848301"
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [
+    {
+     "value": {
+      "min": 156.0,
+      "max": 156.0
+     },
+     "unit": "g",
+     "matched": "156(g)",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": true,
+     "count": null,
+     "flags": [],
+     "quote": "크기: 가로×세로×두께:약39.2×72×107.9(mm)/ 중량:약156(g)",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "34877731522"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [
+    {
+     "values": [
+      39.2,
+      72.0,
+      107.9
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "39.2×72×107.9(mm)",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "크기: 가로×세로×두께:약39.2×72×107.9(mm)/ 중량:약156(g)",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "34877731522"
+      ]
+     },
+     "origin": "source_stated"
+    },
+    {
+     "values": [
+      39.2,
+      72.0,
+      107.9
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "39.2×72×107.9(mm)",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "중량: 가로×세로×두께:약39.2×72×107.9(mm)",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "34877731522"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-11-30T12:19:49Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 159000,
+  "variants": [
+   {
+    "id": "34877731522",
+    "name": "(L5)",
+    "options": [
+     "(L5)"
+    ],
+    "extra_price": 0,
+    "price": 159000,
+    "price_in_name": null,
+    "stock_quantity": 984,
+    "is_available": true
+   }
+  ],
+  "available": 1,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "34877731522",
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 156.0,
+      "max": 156.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "크기: 가로×세로×두께:약39.2×72×107.9(mm)/ 중량:약156(g)",
+     "from": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": true,
+     "flags": [],
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "34877731522"
+      ]
+     },
+     "also": 0
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": [
+    {
+     "values": [
+      39.2,
+      72.0,
+      107.9
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "39.2×72×107.9(mm)",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "크기: 가로×세로×두께:약39.2×72×107.9(mm)/ 중량:약156(g)",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "34877731522"
+      ]
+     },
+     "origin": "source_stated"
+    },
+    {
+     "values": [
+      39.2,
+      72.0,
+      107.9
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "39.2×72×107.9(mm)",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "중량: 가로×세로×두께:약39.2×72×107.9(mm)",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "34877731522"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ]
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "6202633616",
+   "name": "보이스캐디/L5 레이저 거리측정기 스타워즈",
+   "link": "https://smartstore.naver.com/sbgolf/products/6202633616"
+  },
+  "summary": {
+   "count": 30,
+   "average_score": 4.7,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 7,
+    "5": 22
+   },
+   "text_count": 19,
+   "photo_count": 11,
+   "video_count": 0,
+   "after_use_count": 6,
+   "best_count": 1,
+   "recent": {
+    "count": 2,
+    "average_score": 5.0
+   },
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4953678142",
+     "score": 5,
+     "text": "이번주 금욜에 란딩 잡혔는데, 이제는 거리측정기가 있어야겠다 싶었어요. 검색중에 지금 딱 이벤트로 행사를 하고 있어서 스타워즈 매니아로써 이거다 싶었죠~~\n역시 받아보니 잘 구매했네요~\n본체도 케이스도 너무 이뽀요 ㅎㅎ",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260414_296/17761595941478iIWv_JPEG/1000041775.jpg"
+    },
+    {
+     "id": "5011572472",
+     "score": 5,
+     "text": "고장없이 잘 쓰고있어요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260701_162/1782915423682ze0Gd_JPEG/IMG_2731.jpeg"
+    },
+    {
+     "id": "4955639269",
+     "score": 4,
+     "text": "연습장에서 거리를 알수 없었는데 좀 더 편리하게 알수 있네요^^",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260417_154/17763545157683Raac_JPEG/tmp_4378569683275290642.jpg"
+    },
+    {
+     "id": "4934335134",
+     "score": 4,
+     "text": "빠르게 측정이 되는것 같이 좋은데 크기가 조금은 커서 한손에 잡고 있기엔 약간 불편함이 있어요~~",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260320_234/1773967926850IqLcx_JPEG/1773967906001.jpg"
+    },
+    {
+     "id": "4921751474",
+     "score": 4,
+     "text": "디자인과 크기가 한손에 딱 들어오네요!",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260304_116/1772623245481JiE8D_JPEG/tmp_7740160586230526627.jpg"
+    },
+    {
+     "id": "5106494675",
+     "score": 5,
+     "text": "아... 그저께.. 사진 찍는다는걸 깜빡했네요;;\n솔라고 가면서 썼는데..잘됩니다.\n처음 쓰는건데.. 역시 간지납니다.,",
+     "image": null
+    },
+    {
+     "id": "5117631804",
+     "score": 5,
+     "text": "간편하고 사용하기 좋습니다",
+     "image": null
+    },
+    {
+     "id": "4918063398",
+     "score": 5,
+     "text": "디자인 예뻐서 아부지 선물해드렸는데 좋아하시네요!😆",
+     "image": null
+    },
+    {
+     "id": "4807898844",
+     "score": 5,
+     "text": "모양 너무 이쁘고 조작법이 간단 명료합니다. 조만간 실전 투입이라 기대됩니다.",
+     "image": null
+    },
+    {
+     "id": "4749187070",
+     "score": 5,
+     "text": "실물이 이쁩니다 \n필드에서 점수 잘나오길 바라며 오래오래 했으면합니다",
+     "image": null
+    },
+    {
+     "id": "4668849630",
+     "score": 4,
+     "text": "잘 사용하겠습니다.\n감사합니다.",
+     "image": null
+    },
+    {
+     "id": "4587390360",
+     "score": 4,
+     "text": "감사합니다 잘받았습니다",
+     "image": null
+    }
+   ]
+  },
+  "mode": "quality",
+  "count": 4,
+  "scanned": 30,
+  "passes": [
+   {
+    "media": "photo_video",
+    "pages": 1,
+    "total_count": 11,
+    "is_exhausted": true
+   },
+   {
+    "media": "text",
+    "pages": 1,
+    "total_count": 19,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "4953678142",
+    "score": 5,
+    "text": "이번주 금욜에 란딩 잡혔는데, 이제는 거리측정기가 있어야겠다 싶었어요. 검색중에 지금 딱 이벤트로 행사를 하고 있어서 스타워즈 매니아로써 이거다 싶었죠~~\n역시 받아보니 잘 구매했네요~\n본체도 케이스도 너무 이뽀요 ㅎㅎ",
+    "created_at": "2026-04-14T09:40:00Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: (L5)",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "kuma*****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260414_296/17761595941478iIWv_JPEG/1000041775.jpg",
+      "width": 3000,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260414_174/1776159594136GLiIN_JPEG/1000041776.jpg",
+      "width": 3000,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260414_265/1776159593796gyqJC_JPEG/1000041774.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "6202633616",
+     "origin_product_id": "6173233889",
+     "name": "보이스캐디/L5 레이저 거리측정기 스타워즈"
+    },
+    "likes": null,
+    "tier": "photo"
+   },
+   {
+    "id": "4404538241",
+    "score": 5,
+    "text": "내돈내산 리뷰입니다\n현재 캐디로 일하고 있습니다.\n전에 사용했던 L5로 재구매를 하고 싶었는데 한정판이 있어 구매하였습니다\n물론 더 좋은 신상품이 있겠지만 전에 사용했을 때 너무 좋았던 장점과, 확신이 있어 구매를 했습니다\nL5는 손떨림 보정은 물론, 진동을 통해 거리 측정이 되었는지 확인이 가능하며 슬로프 기능을 통해 더욱 정확한 거리를 파악하여 손님들께 정확한 정보를 드릴 수 있었습니다\n스타워즈를 좋아하지는 않지만 보다시피 색감과 디자인이 너무 예뻐서 이 거리측정기를 보자마자 골프장 인싸가 될 수 있을거라고 생각합니다\n거리측정기를 구매하실 생각이 있으신 분들은 이 제품을 추천드립니다\n합리적인 가격으로 예쁘고 귀여운 디자인의 한정판 거리측정기 너무 추천합니다\n(센스있는 사장님의 배터리까지 포함되어 있네요^^)\n정말 정말 찐 후기 입니다!!",
+    "created_at": "2024-01-10T04:31:39Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: (L5)",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "engy***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240110_70/1704861083262HliFl_JPEG/IMG_9747.jpeg",
+      "width": 3024,
+      "height": 4032
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240110_287/1704861082645oBk3A_JPEG/IMG_9748.jpeg",
+      "width": 3024,
+      "height": 4032
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240110_76/1704861083039jzNWK_JPEG/IMG_9750.jpeg",
+      "width": 3024,
+      "height": 4032
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240110_70/1704861083556qyhBc_JPEG/IMG_9749.jpeg",
+      "width": 3024,
+      "height": 4032
+     }
+    ],
+    "product": {
+     "id": "6202633616",
+     "origin_product_id": "6173233889",
+     "name": "보이스캐디 / L5 레이저 거리측정기 스타워즈 한정판"
+    },
+    "likes": 1,
+    "tier": "photo"
+   },
+   {
+    "id": "4363239063",
+    "score": 5,
+    "text": "보이스캐디 스타워즈 디자인이 취향저격이라\nl6가 나왔음에도 l5를 구매했습니다\n성능은 조금 떨어지더라도 이뻐야 더 가지고 나갈것 같기도하고요 보이스캐디 기본성능을 믿고\n재미있게 노캐디 골프 즐기겠습니다",
+    "created_at": "2023-11-04T11:15:52Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: (L5)",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "kdh3***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20231104_22/1699096547108AkAWf_JPEG/20231104_184124.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "6202633616",
+     "origin_product_id": "6173233889",
+     "name": "보이스캐디 / L5 레이저 거리측정기 스타워즈 한정판"
+    },
+    "likes": null,
+    "tier": "photo"
+   },
+   {
+    "id": "4452285347",
+    "score": 5,
+    "text": "거리도 잘찍히고 가볍고 \n일단 외관이 예쁜데 거기다가 \n사용하는데도 완벽하니 5점줍니다~~\n아주 가성비 짱!!활용도짱!!!입니다",
+    "created_at": "2024-03-29T01:23:13Z",
+    "type": "AFTER_USE",
+    "content_type": "TEXT",
+    "option": "색상: (L5)",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "lhy8***",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "6202633616",
+     "origin_product_id": "6173233889",
+     "name": "보이스캐디 / L5 레이저 거리측정기 스타워즈 한정판"
+    },
+    "likes": null,
+    "tier": "text"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 1,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230918_201/1695015674215Ajqkk_JPEG/MRVmH_112986_1.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230918_201/1695015674215Ajqkk_JPEG/MRVmH_112986_1.jpg",
+    "source_sha256": "b9096062a6c982836f5871925793f768f15ae2a8f494f318e9170acb88a4107e",
+    "source_bytes": 211806,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-6202633616-001-de94ceb93c578e9d.webp",
+    "sha256": "de94ceb93c578e9d1fb5405bc4cf7c5caa344efb0d6ca3869da7ab4b3894d56f",
+    "bytes": 33500,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 1
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "4953678142",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260414_296/17761595941478iIWv_JPEG/1000041775.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260414_296/17761595941478iIWv_JPEG/1000041775.jpg",
+    "source_sha256": "bb6a286a08e30a9aeb856f6f00c797febc7e93d3a4a7be4109868edf26987805",
+    "source_bytes": 3716319,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-review-image-0e79d074d4b5e333.webp",
+    "sha256": "0e79d074d4b5e33343b706993a02150f599e13da8966900e3810ea643fdd60bc",
+    "bytes": 137796,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4953678142",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260414_174/1776159594136GLiIN_JPEG/1000041776.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260414_174/1776159594136GLiIN_JPEG/1000041776.jpg",
+    "source_sha256": "c39b5303da236eaa9fb2f3da55d45d65971fde62396467554a60dec3d236a68f",
+    "source_bytes": 3856461,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-review-image-60137b4eec13b7e9.webp",
+    "sha256": "60137b4eec13b7e92e46f8e4d5cb989ca5a79048fdbc96a542b9ab57ee4d8cdc",
+    "bytes": 151954,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4953678142",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260414_265/1776159593796gyqJC_JPEG/1000041774.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260414_265/1776159593796gyqJC_JPEG/1000041774.jpg",
+    "source_sha256": "85383f5e6382ab754174deba325bf9eb2e81aad20fdbf05bc15a75eadacea826",
+    "source_bytes": 3209361,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-review-image-3313f5c7300b475a.webp",
+    "sha256": "3313f5c7300b475af89294d0def9e86ed27b661026e4dccd1b07425ae695246f",
+    "bytes": 107522,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4404538241",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240110_70/1704861083262HliFl_JPEG/IMG_9747.jpeg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240110_70/1704861083262HliFl_JPEG/IMG_9747.jpeg",
+    "source_sha256": "b429e371caa3a27ad5bf9ce379e709b761ad7fd8f7eec4491d708e814de4d347",
+    "source_bytes": 2332635,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-review-image-f039cd7ad3841155.webp",
+    "sha256": "f039cd7ad38411552aeb9a87bcc636504ea187aeaa3a340e5c5b0510233b0aa8",
+    "bytes": 43050,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4404538241",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240110_287/1704861082645oBk3A_JPEG/IMG_9748.jpeg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240110_287/1704861082645oBk3A_JPEG/IMG_9748.jpeg",
+    "source_sha256": "d509be8109401d1381b8c0a09fb8a30c997aeeb7e97be2028e347757291033b4",
+    "source_bytes": 1881183,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-review-image-76712e8862a68e45.webp",
+    "sha256": "76712e8862a68e45505eab0f2f52834c74d4304d8dc7b04da650c0b56dcb2c0f",
+    "bytes": 60954,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4404538241",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240110_76/1704861083039jzNWK_JPEG/IMG_9750.jpeg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240110_76/1704861083039jzNWK_JPEG/IMG_9750.jpeg",
+    "source_sha256": "6ab2fd594aee2176dc57598fc39600b3581b14fbb7aca88198b342e80e160f78",
+    "source_bytes": 2095585,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-review-image-abaaa19ac75ac2aa.webp",
+    "sha256": "abaaa19ac75ac2aa076fab6c612b6d9ac00cffee77e5e82140163b83e5dfc930",
+    "bytes": 51690,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4404538241",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240110_70/1704861083556qyhBc_JPEG/IMG_9749.jpeg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240110_70/1704861083556qyhBc_JPEG/IMG_9749.jpeg",
+    "source_sha256": "c196f7a242d0beaa1d103c12267960653ff153347ccab7ec601aa48e5efaea07",
+    "source_bytes": 2590993,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-review-image-47d2965dc9d8336e.webp",
+    "sha256": "47d2965dc9d8336e13b4331271bfee702a99d1674ae582b27a5aa488553c265c",
+    "bytes": 95442,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4363239063",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20231104_22/1699096547108AkAWf_JPEG/20231104_184124.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20231104_22/1699096547108AkAWf_JPEG/20231104_184124.jpg",
+    "source_sha256": "8b5cf7714886061443605bea5da61cb40e84b324142f63c0097655ca5c522d78",
+    "source_bytes": 3141787,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/6202633616/fairwardgolf-review-image-43b30bddcf4bac31.webp",
+    "sha256": "43b30bddcf4bac31006a22687ca08931f1fbb1a9937a9505ff73d38a5f20f7c3",
+    "bytes": 186566,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

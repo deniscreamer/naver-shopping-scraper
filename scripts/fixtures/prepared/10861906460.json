@@ -1,0 +1,316 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102279178:10861906460",
+ "shop": "fairwardgolf",
+ "status": "held",
+ "held": [
+  {
+   "code": "battery_unknown",
+   "detail": "no text states the battery (title: 신콘 골프 거리측정기 SRF-1000 골프 레이저 거리측정기)"
+  }
+ ],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (full 1, short 1); 0 trimmed"
+  },
+  {
+   "code": "description_images_partial",
+   "detail": "14 of 15 images not read (gone 14)"
+  },
+  {
+   "code": "gift_hidden",
+   "detail": "♡♡ 15만원 이상 레벨기 구매시 고급 줄자 증정 (색상랜덤) ♡♡"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/sincon_ic/products/10861906460",
+  "channel_no": "102279178",
+  "product_id": "10861906460",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "신콘 골프 거리측정기 SRF-1000 골프 레이저 거리측정기",
+  "brand_ko": "신콘",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "10861906460",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 110000,
+    "price_usd": "110.00",
+    "sku": "FW-daadc2696a4c2fd8425b34dd",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 110000,
+   "original_krw": 153400,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "신영측기"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "신콘"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "5010562118",
+    "score": 5,
+    "text_ko": "좋습니다 좋아요.\n구매하셔요",
+    "created_at": "2026-06-30T11:41:19Z",
+    "writer": "82bo******",
+    "photos": [
+     "collected/50002788-fixtures/images/10861906460/fairwardgolf-review-image-9e9de3abf8547867.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/10861906460/fairwardgolf-review-avatar-59b4dd9ecd2af01f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 18
+   },
+   {
+    "id": "4987515090",
+    "score": 5,
+    "text_ko": "휴대좋고 정확합니딘",
+    "created_at": "2026-05-30T04:29:44Z",
+    "writer": "82bo******",
+    "photos": [
+     "collected/50002788-fixtures/images/10861906460/fairwardgolf-review-image-9e9de3abf8547867.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/10861906460/fairwardgolf-review-avatar-59b4dd9ecd2af01f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 57
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/10861906460/fairwardgolf-10861906460-001-a51ecc8d8ebb08d1.webp",
+    "sha256": "a51ecc8d8ebb08d1c106f57f9d137755253d9e0df4fef785d6a271b7526518d3",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/10861906460/fairwardgolf-10861906460-002-7d5c633b5fc1bab1.webp",
+    "sha256": "7d5c633b5fc1bab12ff6f8f8544ce5660044ca724a990f5a517d29fcfd32cf85",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/10861906460/fairwardgolf-10861906460-003-a49ad6b3e5ab1859.webp",
+    "sha256": "a49ad6b3e5ab1859a0df3879b9a27c33529adef58081ccac95962c95b418d15a",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/10861906460/fairwardgolf-10861906460-004-25328833906abfd3.webp",
+    "sha256": "25328833906abfd373512603515c441acbb880b978b316d317a87bfc172bdd04",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/10861906460/fairwardgolf-10861906460-005-4f69466171d32145.webp",
+    "sha256": "4f69466171d3214571f230901fc76d965fd74a0321ad0367bbee6a7b40c9e8d8",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/10861906460/fairwardgolf-10861906460-006-47e12356b399c24d.webp",
+    "sha256": "47e12356b399c24d28520ab52d799044a583a92e524e1aed5f018817eca89deb",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": 5000,
+   "policy_text": "제주 추가 4,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.4444444,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 100,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20240627_141/17194688291217oNsn_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%83%81%EB%8B%A8_%EA%B3%B5%EC%8B%9D%EC%9D%B8%EC%A6%9D%EC%A7%80%EC%A0%90%EC%9D%B4%EB%AF%B8%EC%A7%80.jpg?type=w848",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDEuanBn?token=56796c110dc62c0ced5f0bdcc2e6ddf3",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDIuanBn?token=df65c9d04fcb94402c34ba0c90070ae5",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDMuanBn?token=936a8a5ed9536f1e556228c517aaaca4",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDQuanBn?token=b061dff4bf861a2a07979302be32d748",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDUuanBn?token=be96caaca63eff3614aaf38eba659523",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDYuanBn?token=cf70304972657b1aa33d65c48e22af17",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzJfMDEuanBn?token=5259d95df2c4a1839393333829f6e197",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzJfMDIuanBn?token=4871a5ca4e1d69bb7829a20ed8e7ce69",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzJfMDMuanBn?token=71a12c247388c1909c7e86078dafe593",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzJfMDQuanBn?token=02cd6318679594618c124df0f8972b86",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzNfMDEuanBn?token=68466088aa3d9526557866966fc0e7d6",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzNfMDIuanBn?token=9fed4f3720c1e74b7a156dd9ff057b8d",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzNfMDMuanBn?token=f8fc9bcf90162d29030d3d9f8c57ad67",
+   "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzNfMDQuanBn?token=9dc4a47521480c071792792158c17bc9"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "신콘 골프 거리측정기 SRF-1000 골프 레이저 거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:0b2e5c2feced6bc6",
+   "kind": "title",
+   "ko": "신콘 골프 거리측정기 SRF-1000 골프 레이저 거리측정기"
+  },
+  {
+   "id": "brand:ecc1bb4a1e23ffd4",
+   "kind": "brand",
+   "ko": "신콘"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:cabe0eba281a653f",
+   "kind": "spec_value",
+   "ko": "신영측기"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:ecc1bb4a1e23ffd4",
+   "kind": "spec_value",
+   "ko": "신콘"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "review:1ce3c81284c846b4",
+   "kind": "review",
+   "ko": "좋습니다 좋아요.\n구매하셔요"
+  },
+  {
+   "id": "review:4b9187882b9f4886",
+   "kind": "review",
+   "ko": "휴대좋고 정확합니딘"
+  }
+ ]
+}

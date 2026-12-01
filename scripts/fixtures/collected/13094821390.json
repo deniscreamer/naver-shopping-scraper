@@ -1,0 +1,1413 @@
+{
+ "key": "fairwardgolf:naver:102203998:13094821390",
+ "listing": {
+  "product_id": "13094821390",
+  "nv_mid": "90639332483",
+  "link": "https://smartstore.naver.com/golfcore/products/13094821390",
+  "name": "(26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기+사은품",
+  "store": {
+   "name": "골프코어",
+   "slug": "golfcore",
+   "link": "https://smartstore.naver.com/golfcore",
+   "channel_no": "102203998",
+   "grade": "BIG_POWER",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 279000,
+   "discounted_price": 279000,
+   "discount_ratio": 0,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 5,
+   "average_score": 4.8
+  },
+  "stock_quantity": 5988,
+  "image": "https://shopping-phinf.pstatic.net/main_9063933/90639332483.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 3,
+  "seen_at": "2026-11-30T14:51:39+00:00",
+  "key": "fairwardgolf:naver:102203998:13094821390"
+ },
+ "details": {
+  "id": "13094821390",
+  "origin_product_id": "13036769159",
+  "name": "(26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기+사은품",
+  "link": "https://smartstore.naver.com/golfcore/products/13094821390",
+  "catalog_id": "90639332483",
+  "catalog_link": "https://search.shopping.naver.com/catalog/90639332483",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 279000,
+   "discounted_price": 279000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 2790,
+    "text_review": 1000,
+    "photo_video_review": 2000,
+    "after_use_text_review": 2000,
+    "after_use_photo_video_review": 5000,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 5988,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20260210_72/1770712925066YXORS_JPEG/42680415183912802_1290619006.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": "보이스캐디",
+  "brand_id": "185478",
+  "manufacturer": "보이스캐디",
+  "model_name": "보이스캐디 LASER FIT 2 (레이저핏) 골프거리측정기+사은품",
+  "tags": [
+   "골프거리측정기",
+   "보이스캐디거리측정기",
+   "레이저거리측정기"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 5,
+   "average_score": 4.8,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 4
+   },
+   "text_count": 3,
+   "photo_count": 2,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": {
+    "count": 2,
+    "average_score": 5.0
+   },
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "5037481045",
+     "score": 5,
+     "text": "잘받았습니다 \n케이스는 없습니다.\n참고하세요.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260806_284/17860028245538kGSS_JPEG/11837.jpg"
+    },
+    {
+     "id": "4933110374",
+     "score": 4,
+     "text": "화면이 선명하게 잘 보입니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260318_40/1773823105051r2cT8_JPEG/1000011539.jpg"
+    },
+    {
+     "id": "5011134596",
+     "score": 5,
+     "text": "가볍고 들고 라운딩하기도 좋구 아주좋아합니다",
+     "image": null
+    },
+    {
+     "id": "4953376403",
+     "score": 5,
+     "text": "거리측정도좋구 가벼워서 아주좋아요",
+     "image": null
+    },
+    {
+     "id": "4939590019",
+     "score": 5,
+     "text": "작고 귀여워요 성능도 좋겠죠?",
+     "image": null
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "한진택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": true,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div align=\"center\"><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYxMTEzTkFWRVJfUkVWRUlXX1BPSU5ULmpwZw==?token=ac713f6da7ad021c4595e5a0adb71762\"  /></div><br /><div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfQ0hPSUNFM19HSUZULmpwZw==?token=c682644f054f36cbaa3f049c3d7e1dc5\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDEuanBn?token=bc972a3f8a2bc4c4ef3e7290ef0e5f21\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDIuZ2lm?token=bc53a8be5206e034cb553b522279482b\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDMuZ2lm?token=b33801d4afcbf80dc32c343a9d28dbcb\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDQuZ2lm?token=bce72b80e2be9e7e8b882fac199cec1f\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDUuZ2lm?token=e07bbba42a5e29433c3255a616a222c5\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDYuZ2lm?token=c437f1302117c9823cdc52bd2895f29d\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDcuZ2lm?token=f6efff256c73533d4b35bbc4b37ef854\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDguZ2lm?token=b8cfc70e0fc8983ca56e3fd02bd8048a\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMDkuanBn?token=87e5abc623f913886a7adfff9945190b\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMTAuanBn?token=a4aab8e69efa83906b28de95e35ad31b\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMTEuanBn?token=5af9c87dd908aec14cc81b360afa6693\"  /> </div> <div align=\"center\">     <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/d3d3LmNvcmVzcG9ydHMuY28ua3IvMjZnb2xmY29yZS9pbWFnZXMvMjYwMjAzVk9JQ0VDQURESUVfTEFTRVJfRklUXzJfMTIuanBn?token=db02ad7957d74105e875c8beaa07adf5\"  /> </div>",
+   "text": null,
+   "editor_type": "NONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20261113_202/1794561562175zlg72_JPEG/p-13036769159-s-3-A-0.jpg",
+    "https://shop-phinf.pstatic.net/20261113_279/1794561562169RCC2R_JPEG/p-13036769159-s-3-A-1.jpg",
+    "https://shop-phinf.pstatic.net/20261113_4/1794561562172OWYFV_JPEG/p-13036769159-s-3-A-2.jpg",
+    "https://shop-phinf.pstatic.net/20261113_192/1794561562166CYy0y_JPEG/p-13036769159-s-3-A-3.jpg",
+    "https://shop-phinf.pstatic.net/20261113_164/1794561562171rsjdW_JPEG/p-13036769159-s-3-A-4.jpg",
+    "https://shop-phinf.pstatic.net/20261113_179/1794561562176EOqYt_JPEG/p-13036769159-s-3-A-5.jpg",
+    "https://shop-phinf.pstatic.net/20261113_103/1794561562175vTJ7b_JPEG/p-13036769159-s-3-A-6.jpg",
+    "https://shop-phinf.pstatic.net/20261113_100/1794561562172kaHfz_JPEG/p-13036769159-s-3-A-7.jpg",
+    "https://shop-phinf.pstatic.net/20261113_135/1794561562171tsgDY_JPEG/p-13036769159-s-3-A-8.jpg",
+    "https://shop-phinf.pstatic.net/20261113_274/1794561562175zBhVN_JPEG/p-13036769159-s-3-A-9.jpg",
+    "https://shop-phinf.pstatic.net/20261113_187/1794561562268rw90q_JPEG/p-13036769159-s-3-A-10.jpg",
+    "https://shop-phinf.pstatic.net/20261113_160/1794561562271Ybj1b_JPEG/p-13036769159-s-3-A-11.jpg",
+    "https://shop-phinf.pstatic.net/20261113_103/1794561562269LjxTi_JPEG/p-13036769159-s-3-A-12.jpg",
+    "https://shop-phinf.pstatic.net/20261113_93/1794561562265QNwmN_JPEG/p-13036769159-s-3-A-13.jpg",
+    "https://shop-phinf.pstatic.net/20261113_209/1794561562282phME5_JPEG/p-13036769159-s-3-A-14.jpg",
+    "https://shop-phinf.pstatic.net/20261113_166/1794561562270pKopt_JPEG/p-13036769159-s-3-A-15.jpg",
+    "https://shop-phinf.pstatic.net/20261113_252/1794561562282xmAm3_JPEG/p-13036769159-s-3-A-16.jpg",
+    "https://shop-phinf.pstatic.net/20261113_10/17945615622782v9YI_JPEG/p-13036769159-s-3-A-17.jpg",
+    "https://shop-phinf.pstatic.net/20261113_47/17945615622888o41K_JPEG/p-13036769159-s-3-A-18.jpg"
+   ]
+  },
+  "notice": {
+   "type": "SPORTS_EQUIPMENT",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "보이스캐디 LASER FIT 2 (레이저핏) 골프거리측정기+사은품 / 보이스캐디 LASER FIT 2 (레이저핏) 골프거리측정기+사은품",
+     "is_see_description": false
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "제품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "크기",
+     "value": "제품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "중량",
+     "value": "제품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "색상",
+     "value": "그레이,블루",
+     "is_see_description": false
+    },
+    {
+     "label": "재질",
+     "value": "제품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품구성",
+     "value": "거리측정기",
+     "is_see_description": false
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "2026-02",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "브이씨 / 브이씨",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(보이스캐디)",
+     "is_see_description": false
+    },
+    {
+     "label": "상품별 세부사양",
+     "value": "제품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "품질보증기준",
+     "value": "관련법 및 소비자분쟁해결 규정에 따름/브랜드에 따라 상이하며 3년~1년",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "보이스캐디",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "보이스캐디",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "보이스캐디 LASER FIT 2 (레이저핏) 골프거리측정기+사은품",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "중국산(보이스캐디)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "102203998",
+   "uid": "2v9JwowjhWOmkzkJskfqB",
+   "name": "골프코어",
+   "slug": "golfcore",
+   "link": "https://smartstore.naver.com/golfcore",
+   "type": "smart_store",
+   "grade": "SECOND",
+   "sale_count": 354,
+   "merchant_id": "512104128",
+   "business": {
+    "legal_name": "주식회사 골프코어",
+    "representative": "정종환",
+    "type": "CORPORATION",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "13094821390",
+  "name": "(26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기+사은품",
+  "link": "https://smartstore.naver.com/golfcore/products/13094821390",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "13094821390"
+   },
+   {
+    "label": "제조사",
+    "value": "보이스캐디"
+   },
+   {
+    "label": "브랜드",
+    "value": "보이스캐디"
+   },
+   {
+    "label": "모델명",
+    "value": "보이스캐디 LASER FIT 2 (레이저핏) 골프거리측정기+사은품"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(보이스캐디)"
+   },
+   {
+    "label": "제조일자",
+    "value": "2026.02.01."
+   },
+   {
+    "label": "종류",
+    "value": "레이저형"
+   },
+   {
+    "label": "부가기능",
+    "value": "레이저사용, USB충전식, 졸트(진동)기능, LCD화면"
+   },
+   {
+    "label": "배터리",
+    "value": "C배터리"
+   },
+   {
+    "label": "출시",
+    "value": "2026년형"
+   },
+   {
+    "label": "무게",
+    "value": "130g"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "보이스캐디",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "보이스캐디",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "보이스캐디 LASER FIT 2 (레이저핏) 골프거리측정기+사은품",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "중국산(보이스캐디)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 5988,
+   "option_groups": [
+    {
+     "id": "11342453517",
+     "name": "색상",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "55981895689",
+     "name": "미스티그레이_세인트나인볼",
+     "options": [
+      "미스티그레이_세인트나인볼"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 996,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-02-10"
+    },
+    {
+     "id": "55981895690",
+     "name": "미스티그레이_볼빅볼+아이체크프로1p",
+     "options": [
+      "미스티그레이_볼빅볼+아이체크프로1p"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 998,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-02-10"
+    },
+    {
+     "id": "55981895695",
+     "name": "미스티그레이_아이체크프로2p",
+     "options": [
+      "미스티그레이_아이체크프로2p"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 998,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-02-10"
+    },
+    {
+     "id": "55981895697",
+     "name": "프로스트블루_세인트나인볼",
+     "options": [
+      "프로스트블루_세인트나인볼"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 998,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-02-10"
+    },
+    {
+     "id": "55981895699",
+     "name": "프로스트블루_볼빅볼+아이체크프로1p",
+     "options": [
+      "프로스트블루_볼빅볼+아이체크프로1p"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 999,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-02-10"
+    },
+    {
+     "id": "55981895704",
+     "name": "프로스트블루_아이체크프로2p",
+     "options": [
+      "프로스트블루_아이체크프로2p"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 999,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-02-10"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": "제주,도서지역 추가 4,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "한진택배",
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.2857143,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 91,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [
+    {
+     "value": {
+      "min": 130.0,
+      "max": 130.0
+     },
+     "unit": "g",
+     "matched": "130g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "무게: 130g",
+     "source": "specs",
+     "locator": {
+      "block": "상품정보",
+      "row": 10
+     },
+     "binding": {
+      "scope": "context",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [],
+   "references": [
+    {
+     "quote": "크기: 제품 상세설명 참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "measure": "size",
+     "reason": "description_reference"
+    },
+    {
+     "quote": "중량: 제품 상세설명 참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "measure": "weight",
+     "reason": "description_reference"
+    }
+   ],
+   "review": []
+  },
+  "read_at": "2026-11-30T16:29:09Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 279000,
+  "variants": [
+   {
+    "id": "55981895689",
+    "name": "미스티그레이_세인트나인볼",
+    "options": [
+     "미스티그레이_세인트나인볼"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 996,
+    "is_available": true
+   },
+   {
+    "id": "55981895690",
+    "name": "미스티그레이_볼빅볼+아이체크프로1p",
+    "options": [
+     "미스티그레이_볼빅볼+아이체크프로1p"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 998,
+    "is_available": true
+   },
+   {
+    "id": "55981895695",
+    "name": "미스티그레이_아이체크프로2p",
+    "options": [
+     "미스티그레이_아이체크프로2p"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 998,
+    "is_available": true
+   },
+   {
+    "id": "55981895697",
+    "name": "프로스트블루_세인트나인볼",
+    "options": [
+     "프로스트블루_세인트나인볼"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 998,
+    "is_available": true
+   },
+   {
+    "id": "55981895699",
+    "name": "프로스트블루_볼빅볼+아이체크프로1p",
+    "options": [
+     "프로스트블루_볼빅볼+아이체크프로1p"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 999,
+    "is_available": true
+   },
+   {
+    "id": "55981895704",
+    "name": "프로스트블루_아이체크프로2p",
+    "options": [
+     "프로스트블루_아이체크프로2p"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 999,
+    "is_available": true
+   }
+  ],
+  "available": 6,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "55981895689",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "55981895690",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "55981895695",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "55981895697",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "55981895699",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "55981895704",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "13094821390",
+   "name": "(26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기+사은품",
+   "link": "https://smartstore.naver.com/golfcore/products/13094821390"
+  },
+  "summary": {
+   "count": 5,
+   "average_score": 4.8,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 4
+   },
+   "text_count": 3,
+   "photo_count": 2,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": {
+    "count": 2,
+    "average_score": 5.0
+   },
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "5037481045",
+     "score": 5,
+     "text": "잘받았습니다 \n케이스는 없습니다.\n참고하세요.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260806_284/17860028245538kGSS_JPEG/11837.jpg"
+    },
+    {
+     "id": "4933110374",
+     "score": 4,
+     "text": "화면이 선명하게 잘 보입니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260318_40/1773823105051r2cT8_JPEG/1000011539.jpg"
+    },
+    {
+     "id": "5011134596",
+     "score": 5,
+     "text": "가볍고 들고 라운딩하기도 좋구 아주좋아합니다",
+     "image": null
+    },
+    {
+     "id": "4953376403",
+     "score": 5,
+     "text": "거리측정도좋구 가벼워서 아주좋아요",
+     "image": null
+    },
+    {
+     "id": "4939590019",
+     "score": 5,
+     "text": "작고 귀여워요 성능도 좋겠죠?",
+     "image": null
+    }
+   ]
+  },
+  "mode": "small_source",
+  "count": 5,
+  "scanned": 5,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 5,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "5037481045",
+    "score": 5,
+    "text": "잘받았습니다 \n케이스는 없습니다.\n참고하세요.",
+    "created_at": "2026-08-06T07:53:52Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: 미스티그레이_세인트나인볼",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "skwk***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260806_284/17860028245538kGSS_JPEG/11837.jpg",
+      "width": 1848,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260806_144/17860028245823d81K_JPEG/11838.jpg",
+      "width": 1848,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "13094821390",
+     "origin_product_id": "13036769159",
+     "name": "(26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기+사은품"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "5011134596",
+    "score": 5,
+    "text": "가볍고 들고 라운딩하기도 좋구 아주좋아합니다",
+    "created_at": "2026-07-01T05:43:43Z",
+    "type": "AFTER_USE",
+    "content_type": "TEXT",
+    "option": "색상: 미스티그레이_세인트나인볼",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "gsov***",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "13094821390",
+     "origin_product_id": "13036769159",
+     "name": "(26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기+사은품"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4953376403",
+    "score": 5,
+    "text": "거리측정도좋구 가벼워서 아주좋아요",
+    "created_at": "2026-04-14T04:14:17Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "색상: 미스티그레이_세인트나인볼",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "gsov***",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "13094821390",
+     "origin_product_id": "13036769159",
+     "name": "(26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기+사은품"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4939590019",
+    "score": 5,
+    "text": "작고 귀여워요 성능도 좋겠죠?",
+    "created_at": "2026-03-26T22:51:04Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "색상: 미스티그레이_볼빅볼+아이체크프로1p",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "misu*****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "13094821390",
+     "origin_product_id": "13036769159",
+     "name": "[사전예약2종+추가사은품](26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4933110374",
+    "score": 4,
+    "text": "화면이 선명하게 잘 보입니다",
+    "created_at": "2026-03-18T08:52:39Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: 미스티그레이_세인트나인볼",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "stor*****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260318_40/1773823105051r2cT8_JPEG/1000011539.jpg",
+      "width": 3024,
+      "height": 3024
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260318_136/1773823105143l2m7C_JPEG/1000011538.jpg",
+      "width": 3024,
+      "height": 3024
+     }
+    ],
+    "product": {
+     "id": "13094821390",
+     "origin_product_id": "13036769159",
+     "name": "[사전예약2종+추가사은품](26년신상)보이스캐디 Laser FIT2 레이저핏2 레이저 거리측정기"
+    },
+    "likes": null,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 1,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260210_72/1770712925066YXORS_JPEG/42680415183912802_1290619006.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260210_72/1770712925066YXORS_JPEG/42680415183912802_1290619006.jpg",
+    "source_sha256": "8737a4c17abfbd4a6e9521aa083601ff0633ae1f883be6f52e2aee65d23c8036",
+    "source_bytes": 161760,
+    "source_format": "JPEG",
+    "source_width": 600,
+    "source_height": 600,
+    "first_frame_of": null,
+    "file": "images/13094821390/fairwardgolf-13094821390-001-7b8bfbb20670ad9b.webp",
+    "sha256": "7b8bfbb20670ad9bda6863d05ac307a7fb5e389f729d7d1dec4efd87c29d33b5",
+    "bytes": 36746,
+    "width": 600,
+    "height": 600,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 1
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "5037481045",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260806_284/17860028245538kGSS_JPEG/11837.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260806_284/17860028245538kGSS_JPEG/11837.jpg",
+    "source_sha256": "f52fde723e1e3a08a6a4bb5ecb375673205515d08197282c1def0b6c8c3697ae",
+    "source_bytes": 1267778,
+    "source_format": "JPEG",
+    "source_width": 1848,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13094821390/fairwardgolf-review-image-3979186cca41be63.webp",
+    "sha256": "3979186cca41be63bad4469d2d49520be554206efb00484303de2e5a4bd2f42e",
+    "bytes": 23514,
+    "width": 473,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "5037481045",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260806_144/17860028245823d81K_JPEG/11838.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260806_144/17860028245823d81K_JPEG/11838.jpg",
+    "source_sha256": "742d27a89b03c7f60a38296d0bf2abcbed7e8cddb82bff3582249c9e32d5c4f3",
+    "source_bytes": 1800477,
+    "source_format": "JPEG",
+    "source_width": 1848,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13094821390/fairwardgolf-review-image-a477574fb08dbf77.webp",
+    "sha256": "a477574fb08dbf77a20f6fbf33ee54f0a6fa8c0831ee20d42cf7ff7f7e9609b0",
+    "bytes": 96890,
+    "width": 473,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4933110374",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260318_40/1773823105051r2cT8_JPEG/1000011539.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260318_40/1773823105051r2cT8_JPEG/1000011539.jpg",
+    "source_sha256": "dbc77eb0cd1bf690cc74ab624da05e1033fe39cb90f65a270448158efa80f12a",
+    "source_bytes": 2653113,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "images/13094821390/fairwardgolf-review-image-240c1e562889d9c8.webp",
+    "sha256": "240c1e562889d9c81c3c40b2af2a3079a46287df5d647c8e73f124fb581b2bcc",
+    "bytes": 33948,
+    "width": 1024,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4933110374",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260318_136/1773823105143l2m7C_JPEG/1000011538.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260318_136/1773823105143l2m7C_JPEG/1000011538.jpg",
+    "source_sha256": "a78449b43bf922f89567a6f5ff32672a6dc23f6d27e7883e5dac694ca312e910",
+    "source_bytes": 3146692,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "images/13094821390/fairwardgolf-review-image-b927debd6ccdb98d.webp",
+    "sha256": "b927debd6ccdb98d7da791fc629265d8b5d6b9cb932fa33679a8337d4f78675a",
+    "bytes": 53004,
+    "width": 1024,
+    "height": 1024,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

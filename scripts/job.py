@@ -31,6 +31,10 @@ Files, scripts/output/jobs/<job id>/:
                    fixed since, 2026-11-20: card_not_found after a fast resume) undo a key's closing
     tmp/           a product's line and photos until they are kept (keep_run), then removed
 
+Right after collect the page's own name goes through the listing screen's words (page_title_step, 2026-11-30): a hit
+is `not_taken` with the screen's reason (title:<code>; the event's `where` page_title, `title` the page name) and the
+line is not kept (13086232982: '[중고]' only on the page, a used unit published as new).
+
 A product's stage is read from the files, not from the log: collected = its key in the shop's kept runs
 (run_transform.latest_lines); images = the category's switch off, or a current sidecar (description_images.current);
 prepared = its key in prepared/products.jsonl, and its images read as above unless it is in the store (2026-11-17:
@@ -199,6 +203,7 @@ class Context(TypedDict, total=False):
     describer: Any                     # describe.build_chain, at the first description
     publisher: tuple[Any, Any, dict[str, Any]]   # publish.clients, at the first publication
     specs: Any                         # scroll: the listing tab's specs reader (Tab.specs)
+    page_screen: Any                   # listing_filter.Screen for the page title, at the first collect (2026-11-30)
 
 
 # ---- the job folder ------------------------------------------------------------------------------------------
@@ -771,6 +776,24 @@ def keep_line(job: Job, line: dict, tmp: str) -> str:
     raise Stop(f"keep: {path}: run id taken three times")
 
 
+def page_title_step(job: Job, ctx: Context, key: str, line: dict) -> str | None:
+    """The listing screen's words on the collected page's name, right after collect (new / run and scroll alike):
+    -> what happened when a word hits (logged not_taken, reason title:<code> or the stop word's code, as the listing
+    screen gives it; the line is not kept), else None (go on). 2026-11-30, the review of the 92 laser rangefinders of
+    fairwardgolf-50002814-20261130T102942Z: 13086232982's row read '당일출고 [카네] 2026 부쉬넬 투어 V7 쉬프트
+    거리측정기', its page '[중고] 당일출고 [카네] ...': a used unit was published as new."""
+    from listing_filter import Screen
+    screen = ctx.get("page_screen")
+    if screen is None:
+        screen = ctx["page_screen"] = Screen(job.category, "", leaf=job.meta.get("leaf"))
+    hit = screen.page_title_hit(line)
+    if hit is None:
+        return None
+    reason, name = hit
+    job.log(key, "not_taken", reason=reason, where="page_title", title=name[:200])
+    return f"not taken: {reason} (page title)"
+
+
 DEDUPE_EVENTS = ("duplicate_seen", "duplicate_better")
 PARKED = "parked_same_item:"                    # not_taken reason prefix: a same-item candidate collected only
 
@@ -970,6 +993,10 @@ def one(job: Job, ctx: Context, key: str, stage_now: str | None, n: int = 0) -> 
             shutil.rmtree(tmp, ignore_errors=True)
             return f"{outcome.status}: {outcome.reason}"
         line = {"key": key, **outcome.data}
+        dropped = page_title_step(job, ctx, key, line)
+        if dropped:                                             # never kept: nothing to prepare or publish
+            shutil.rmtree(tmp, ignore_errors=True)
+            return dropped
         kept = keep_line(job, line, tmp)
         shutil.rmtree(tmp, ignore_errors=True)
         job.log(key, "collected", run=os.path.basename(kept), seconds=round(time.monotonic() - t0))

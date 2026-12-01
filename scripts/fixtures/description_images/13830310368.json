@@ -1,0 +1,136 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 164249,
+   "height": 1124,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261024_136/1792839543988s48Er_JPEG/p-13768963032-s-1-A-0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.933,
+       "text": "옵션 안내",
+       "y": 18
+      },
+      {
+       "conf": 0.985,
+       "text": "브론즈 / 블랙",
+       "y": 76
+      },
+      {
+       "conf": 0.999,
+       "text": "Wedges Set",
+       "y": 174
+      },
+      {
+       "conf": 0.979,
+       "text": "for Adults",
+       "y": 195
+      },
+      {
+       "conf": 0.827,
+       "text": "52°/ 56°/ 60°",
+       "y": 226
+      },
+      {
+       "conf": 0.989,
+       "text": "Black/ Bronze/Silver",
+       "y": 255
+      },
+      {
+       "conf": 0.97,
+       "text": "Golf Club Set",
+       "y": 363
+      },
+      {
+       "conf": 0.994,
+       "text": "for Juniors",
+       "y": 383
+      },
+      {
+       "conf": 0.932,
+       "text": "4 Clubs/ 5 Clubs",
+       "y": 413
+      },
+      {
+       "conf": 0.973,
+       "text": "Mint/ Blue/Pink",
+       "y": 444
+      },
+      {
+       "conf": 0.984,
+       "text": "골프클럽플렉스 / 일반",
+       "y": 560
+      },
+      {
+       "conf": 0.999,
+       "text": "손방향 / 오른쪽",
+       "y": 602
+      },
+      {
+       "conf": 0.989,
+       "text": "골프클럽로프트 / 52도",
+       "y": 646
+      },
+      {
+       "conf": 0.996,
+       "text": "그립유형 / 고무",
+       "y": 688
+      },
+      {
+       "conf": 0.993,
+       "text": "헤드유형 / Blade",
+       "y": 732
+      },
+      {
+       "conf": 0.91,
+       "text": "골프클럽권장핸디캡레벨 / 중급 핸디캡(10-19)",
+       "y": 774
+      },
+      {
+       "conf": 0.953,
+       "text": "재료 / 스테인리스 스틸",
+       "y": 815
+      },
+      {
+       "conf": 0.994,
+       "text": "샤프트소재 / 스테인리스강",
+       "y": 858
+      },
+      {
+       "conf": 0.995,
+       "text": "그립소재 / 합성고무",
+       "y": 903
+      },
+      {
+       "conf": 0.994,
+       "text": "색상 / 브론즈",
+       "y": 945
+      }
+     ],
+     "y0": 0,
+     "y1": 1124
+    }
+   ],
+   "status": "read",
+   "width": 945
+  }
+ ],
+ "key": "fairwardgolf:naver:1100167681:13830310368",
+ "links_sha256": "9dece3a3c973773932e7b00097a821a64d673f4620f9efa37f7ee1dfae90a6ba",
+ "product_id": "13830310368",
+ "seconds": 2.5,
+ "skipped": []
+}

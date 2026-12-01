@@ -1,0 +1,402 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102443100:11206677153",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (full 2); 1 trimmed"
+  },
+  {
+   "code": "gift_axis_dropped",
+   "detail": "선택 옵션: gift wrapping (골프거리측정기 단품(+0), 고급 쇼핑백+리본), not a version; 2 -> 1 rows"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:CR배터리; title: DORMIE T100 레이저 골프 거리측정기)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/dormiekorea1998/products/11206677153",
+  "channel_no": "102443100",
+  "product_id": "11206677153",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "도미 DORMIE T100 레이저 골프 거리측정기",
+  "brand_ko": "도미 DORMIE",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"골프거리측정기 단품(+0)\"]",
+    "naver_variant_id": "60392757144",
+    "options_ko": [],
+    "price_krw": 149000,
+    "price_usd": "149.00",
+    "sku": "FW-05803ab0c77fc0fddbf5e9cc",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 149000,
+   "original_krw": 260000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "도미 DORMIE"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "도미 DORMIE"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "도미 DORMIE T100/T100 PRO 골프 거리측정기"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형, 스코프측정기"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "측정단위변환기능(m/yb), 연속스캔, 거리우선모드, 거리보정기능, 비거리측정, 배터리잔량표시, 졸트(진동)기능, 레이저사용, LCD화면, 핀시커(근거리우선), 방수"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "CR배터리"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "184g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.5,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "5071589569",
+    "score": 4,
+    "text_ko": "필드에서 직접사용해보니 펀리하긴한데 정확한거리측정이 좀 까다롭네요",
+    "created_at": "2026-09-25T04:11:48Z",
+    "writer": "jaes*********",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 47,
+    "text_original_ko": "필드에서 직접사용해보니 펀리하긴한데 정확한거리측정이 좀 까다롭네요~"
+   },
+   {
+    "id": "5051203716",
+    "score": 5,
+    "text_ko": "디자인 고급지고 맘에듭니다",
+    "created_at": "2026-08-26T10:33:00Z",
+    "writer": "jaes*********",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 23,
+    "text_original_ko": "배송이 참 빠르네요~\n디자인 고급지고 맘에듭니다~~",
+    "text_cut": [
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-001-6c242f6e38384430.webp",
+    "sha256": "6c242f6e383844304b0571e8a02e7dc8ba159020d114be268150198440b4316c",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-002-4462b2c6a36eadc2.webp",
+    "sha256": "4462b2c6a36eadc2085e62a9c7c27835ddc9e80562b96b3a6d060bbb1ce25952",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-003-c9dcfbd159290d63.webp",
+    "sha256": "c9dcfbd159290d63a8d36e2770c96e485ca7f95881f170109d854b203d71f349",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-004-1958c7328eb76ccd.webp",
+    "sha256": "1958c7328eb76ccdbd69f195c47cff6e4762bdd7c0fc5c5ba4e3a62c070bf863",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-005-74cfe5c628b48e6e.webp",
+    "sha256": "74cfe5c628b48e6e191c9266226b6952b96b70d1908331cea3a08e08b7ba0ab2",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-006-668d2f5250711722.webp",
+    "sha256": "668d2f52507117225dfed6520a495b1c3dd007a655073fafc657fd0c9f33adad",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-007-41f8af2aec04874b.webp",
+    "sha256": "41f8af2aec04874b180d1f35b50847e5d18093068f2426c6d5e722ee8e881212",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-008-a8bc1e2122d93e28.webp",
+    "sha256": "a8bc1e2122d93e28e19a38ad17fede1a4c1c8296a49f621ef97a9d0ee5e6ae81",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/11206677153/fairwardgolf-11206677153-009-c2394723aea8b74f.webp",
+    "sha256": "c2394723aea8b74f46053b6b105ab6c7a7937e89a9f65329954c2f14cae42867",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3500,
+   "extra_fee_area3": 3500,
+   "policy_text": "제주 추가 3,500원, 제주 외 도서지역 추가 3,500원",
+   "lead_time": {
+    "seller_average_days": 1.4285715,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": 90,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주/도서산간3500"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261016_180/17921140554376mijX_PNG/%EC%84%A0%EB%AC%BC%ED%8F%AC%EC%9E%A5%EC%84%B8%ED%8A%B8_T100_780x1351.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_154/1758772802588rowEL_PNG/T100%EC%B5%9C%EC%83%81%EB%8B%A8_250918.png?type=w848",
+   "https://shop-phinf.pstatic.net/20251017_223/17606778488333AfMw_PNG/T100PROT100_%EB%B8%8C%EB%9E%9C%EB%93%9C_%EC%8A%A4%ED%86%A0%EB%A6%AC_%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8__2.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260224_85/1771907760040Bxogh_PNG/T100%ED%95%98%EB%8B%A81_260224.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_173/1758772836405EeT7q_PNG/T100_%ED%8F%AC%ED%86%A0%EB%A6%AC%EB%B7%B0_%EC%82%AC%EC%9A%A9_%EA%B7%BC%EA%B1%B0_2.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_259/1758772852420UcWFI_PNG/T100PROT100__%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%ED%8F%AC%ED%86%A0%EB%A6%AC%EB%B7%B0__(1).png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_88/175877288169020foh_PNG/T100%ED%95%98%EB%8B%A83_250918.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_68/1758772872326TDbjC_PNG/T100_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%9A%94%EC%95%BD_%EA%B0%9C%EA%B4%84.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_6/17587729875875EHzQ_PNG/T100%ED%95%98%EB%8B%A81_250925.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_86/1758773335492W1H83_PNG/T100%ED%95%98%EB%8B%A82_250925.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_36/1758773345504jBTDt_PNG/T100PROPNLCT100%EB%B8%94%EB%9E%99LDC_%EC%9E%91%EC%97%85.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250925_69/1758773601403wrtxk_PNG/T100PRO%ED%95%98%EB%8B%A81_250925.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260224_163/1771907815519x4CVE_PNG/T100%ED%95%98%EB%8B%A82_260224.png?type=w848",
+   "https://shop-phinf.pstatic.net/20251017_240/17606779002478D2cT_PNG/T100PRO%ED%95%98%EB%8B%A82_251017.png?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:CR배터리"
+    },
+    {
+     "where": "title",
+     "text": "DORMIE T100 레이저 골프 거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:e4899e34175894c1",
+   "kind": "title",
+   "ko": "도미 DORMIE T100 레이저 골프 거리측정기"
+  },
+  {
+   "id": "brand:b05f7e6457ddbaab",
+   "kind": "brand",
+   "ko": "도미 DORMIE"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:b05f7e6457ddbaab",
+   "kind": "spec_value",
+   "ko": "도미 DORMIE"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:0c165fc60a8825b0",
+   "kind": "spec_value",
+   "ko": "도미 DORMIE T100/T100 PRO 골프 거리측정기"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:10e02945f880d6a0",
+   "kind": "spec_value",
+   "ko": "레이저형, 스코프측정기"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:1bcd9a24e5a4b67a",
+   "kind": "spec_value",
+   "ko": "측정단위변환기능(m/yb), 연속스캔, 거리우선모드, 거리보정기능, 비거리측정, 배터리잔량표시, 졸트(진동)기능, 레이저사용, LCD화면, 핀시커(근거리우선), 방수"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:d1ab32a2f5f51aad",
+   "kind": "spec_value",
+   "ko": "CR배터리"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:90f25a38c3242d5d",
+   "kind": "spec_value",
+   "ko": "184g"
+  },
+  {
+   "id": "review:5d5c527b1a08def2",
+   "kind": "review",
+   "ko": "필드에서 직접사용해보니 펀리하긴한데 정확한거리측정이 좀 까다롭네요"
+  },
+  {
+   "id": "review:fe77ebeea2fcd1c3",
+   "kind": "review",
+   "ko": "디자인 고급지고 맘에듭니다"
+  }
+ ]
+}

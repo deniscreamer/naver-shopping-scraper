@@ -528,7 +528,51 @@ def test_the_shop_check_tells_the_network_from_the_shop(tmp_path):
     assert not isinstance(e.value, J.NetworkStop)
 
 
-# ---- scroll: a held listing tab, its cards clicked (2026-11-14) -------------------------------------------------
+def _fixture_job(tmp_path, pid, monkeypatch):
+    """A 50002814 job of one real product (fixtures/collected/<pid>.json) whose collect answers the fixture's line."""
+    with open(os.path.join(os.path.dirname(__file__), "fixtures", "collected", f"{pid}.json"), encoding="utf-8") as f:
+        line = json.load(f)
+    folder = tmp_path / "jobs" / "j1"
+    folder.mkdir(parents=True)
+    (folder / "job.json").write_text(json.dumps({"shop": SHOP, "category": "50002814", "paid": False, "reviews": 20,
+                                                 "shops_root": str(tmp_path / "shops")}))
+    (folder / "listing.jsonl").write_text(json.dumps({**line["listing"], "key": line["key"]}, ensure_ascii=False) + "\n")
+    data = {k: v for k, v in line.items() if k != "key"}
+    monkeypatch.setattr(J, "collect_with_waits", lambda *a, **kw: Outcome("complete", data=data))
+    return J.Job(str(folder)), line["key"]
+
+
+class _Kept(Exception):
+    pass
+
+
+def test_a_page_title_word_closes_the_product_before_it_is_kept(tmp_path, monkeypatch):
+    """2026-11-30, 13086232982 (fixtures/collected): the row '당일출고 [카네] 2026 부쉬넬 투어 V7 쉬프트 거리측정기' passed
+    the screen, the page '[중고] 당일출고 ...' did not: published as new before. Now not_taken title:used, never kept;
+    one() serves new / run and scroll alike."""
+    job, key = _fixture_job(tmp_path, "13086232982", monkeypatch)
+    monkeypatch.setattr(J, "keep_line", lambda *a: (_ for _ in ()).throw(_Kept()))
+    ctx = {"catalog": Catalog(), "api": None, "store": None, "table": {}, "guard": None}
+    assert J.one(job, ctx, key, None) == "not taken: title:used (page title)"
+    e = job.events()[-1]
+    assert (e["event"], e["reason"], e["where"]) == ("not_taken", "title:used", "page_title")
+    assert e["title"] == "[중고] 당일출고 [카네] 2026 부쉬넬 투어 V7 쉬프트 거리측정기"
+    assert key in J.closed(job) and J.next_key(job, {}) is None
+    assert not os.path.exists(os.path.join(job.folder, "tmp", "13086232982"))
+
+
+@pytest.mark.parametrize("pid", ["12291358609", "7073215624"])
+def test_a_page_title_without_a_hit_goes_on_to_be_kept(tmp_path, monkeypatch, pid):
+    """Real rangefinders sold with their cases (fixtures/collected: Canon PowerShot '+하드쉘케이스+프리미엄 자석 케이스'
+    12291358609, 제핏 비시크 '+ 하드케이스포함' 7073215624): the page title check lets them on to keep_line."""
+    job, key = _fixture_job(tmp_path, pid, monkeypatch)
+    monkeypatch.setattr(J, "keep_line", lambda *a: (_ for _ in ()).throw(_Kept()))
+    with pytest.raises(_Kept):
+        J.one(job, {"catalog": Catalog(), "api": None, "store": None, "table": {}, "guard": None}, key, None)
+    assert not any(e["event"] == "not_taken" for e in job.events())
+
+
+# ---- scroll: a held listing tab, its cards clicked (2026-11-14)-------------------------------------------------
 
 def tab_row(n, batch=1, category="50002788"):
     return {"product_id": str(n), "nv_mid": None, "link": f"https://smartstore.naver.com/s/products/{n}",

@@ -1504,6 +1504,24 @@ def test_a_stated_bag_weight_goes_into_the_package_with_its_carton():
 
 
 # ---- the stand-bag 100 review (2026-11-27): stated values the own_box reader missed ---------------------------
+def test_the_box_size_wins_on_a_row_that_states_the_product_size_too():
+    """Biseek (제핏 비.시크) 7073215624, the rangefinders' review 2026-11-30: its OCR row "제품 규격 / 98 x 67 x 36mm /
+    박스규격 / 150 x 97 x 59mm" gave the device's 98 x 67 x 36 mm as the package (shipping understated). The real
+    sidecar (fixtures/description_images/7073215624.json), with its OCR confidences."""
+    from description_images import image_rows
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "description_images", "7073215624.json")
+    with open(path, encoding="utf-8") as f:
+        images = image_rows(json.load(f), with_conf=True)
+    facts = D.read_rows(images)
+    assert [f["mm"] for f in facts["packed_boxes"]] == [[150, 97, 59]]
+    assert facts["packed_boxes"][0]["quote"] == "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x 59mm"
+    assert [values(D.guess(facts))[n] for n in D.FIELDS[2:]] == [150, 97, 59]
+    # the other orders of the same row, and a row of one triple as before
+    for row in ("박스규격 / 150 x 97 x 59mm / 제품 규격 / 98 x 67 x 36mm", "제품 98x67x36mm / 150x97x59mm 박스"):
+        assert D.read_rows([[row]])["packed_boxes"][0]["mm"] == [150, 97, 59], row
+    assert D.read_rows([["박스 포함 / 제품 규격 98 x 67 x 36mm"]])["packed_boxes"][0]["mm"] == [98, 67, 36]
+
+
 def test_a_packing_size_is_the_carton_not_the_body():
     # 9145583325 (PGM): "패킹사이즈" is the carton; read as the body it gave 104 x 42 x 31 cm with the margins
     facts = D.read_rows([["무게 / 3.12kg", "패킹사이즈 / 40cm x 29cm x 99cm"]], None, None, own_g=OWN_G)

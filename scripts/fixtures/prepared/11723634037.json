@@ -1,0 +1,241 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102489238:11723634037",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "few_pieces",
+   "detail": "3종"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 1/1"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/smartwooah/products/11723634037",
+  "channel_no": "102489238",
+  "product_id": "11723634037",
+  "category_id": "50002787"
+ },
+ "product": {
+  "title_ko": "WOOAH 주니어 풀세트 골프 가방 골프채 3종+JB19SK 6~8세, 6-8세골프채3종+JB19SK가",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "11723634037",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 174910,
+    "price_usd": "174.91",
+    "sku": "FW-e071fb8013621940e06438a6",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 1320,
+       "max": 1320
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated set weight",
+      "quote": "제품 무게:1.32kg(커버,어깨끈 포함)",
+      "compared": {
+       "value": 3500,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 2500,
+      "central": 4500,
+      "high": 8000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 7,
+      "approved_by": "owner",
+      "approved_at": "2026-11-11"
+     },
+     "package_length_mm": {
+      "low": 800,
+      "central": 1050,
+      "high": 1200,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 7,
+      "approved_by": "owner",
+      "approved_at": "2026-11-11"
+     },
+     "package_width_mm": {
+      "low": 150,
+      "central": 280,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 7,
+      "approved_by": "owner",
+      "approved_at": "2026-11-11"
+     },
+     "package_height_mm": {
+      "low": 120,
+      "central": 250,
+      "high": 300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 7,
+      "approved_by": "owner",
+      "approved_at": "2026-11-11"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 174910,
+   "original_krw": 176580,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "모델명",
+    "value_ko": "해당없음"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "수입산_아시아_중국"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": null,
+  "reviews": [],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11723634037/fairwardgolf-11723634037-001-1886bc956e6e07e4.webp",
+    "sha256": "1886bc956e6e07e49eb175af8700abca424ffb74b585c2282ee0a8e5ab8e085d",
+    "width": 760,
+    "height": 760
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 6000,
+   "extra_fee_area3": 10000,
+   "policy_text": "제주 추가 6,000원, 제주 외 도서지역 추가 10,000원",
+   "lead_time": {
+    "seller_average_days": null,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20250416_34/1744735420828Uv2yk_JPEG/p-11669242607-s-1-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20250416_121/1744735420802ybzU0_JPEG/p-11669242607-s-1-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20250416_13/1744735420558PR1tf_JPEG/p-11669242607-s-1-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20250416_68/1744735420460TxDvO_JPEG/p-11669242607-s-1-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20250416_3/1744735420461xuicT_JPEG/p-11669242607-s-1-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20250416_85/1744735420459eQpTn_JPEG/p-11669242607-s-1-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20250416_209/1744735420801SlcXI_JPEG/p-11669242607-s-1-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20250416_167/17447354204563I390_JPEG/p-11669242607-s-1-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20250416_23/1744735420455paaDo_JPEG/p-11669242607-s-1-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20250416_43/1744735420459GqFY0_JPEG/p-11669242607-s-1-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20250416_240/1744735420458NQxnp_JPEG/p-11669242607-s-1-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20250416_155/1744735420460udbsM_JPEG/p-11669242607-s-1-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20250416_269/1744735420817M16Ys_JPEG/p-11669242607-s-1-A-12.jpg",
+   "https://shop-phinf.pstatic.net/20250416_67/1744735420783gPUee_JPEG/p-11669242607-s-1-A-13.jpg",
+   "https://shop-phinf.pstatic.net/20250416_106/1744735420461jLHGf_JPEG/p-11669242607-s-1-A-14.jpg",
+   "https://shop-phinf.pstatic.net/20250416_41/1744735420456DLCit_JPEG/p-11669242607-s-1-A-15.jpg",
+   "https://shop-phinf.pstatic.net/20250416_9/1744735420574WlxxP_JPEG/p-11669242607-s-1-A-16.jpg",
+   "https://shop-phinf.pstatic.net/20250416_190/1744735420791tD8Vj_JPEG/p-11669242607-s-1-A-17.jpg",
+   "https://shop-phinf.pstatic.net/20250416_269/1744735420575Gv8J0_JPEG/p-11669242607-s-1-A-18.jpg",
+   "https://shop-phinf.pstatic.net/20250416_29/1744735420818P5IGu_JPEG/p-11669242607-s-1-A-19.jpg",
+   "https://shop-phinf.pstatic.net/20250416_205/1744735420801ju8rm_JPEG/p-11669242607-s-1-A-20.jpg",
+   "https://shop-phinf.pstatic.net/20250416_49/1744735420580hP1Bh_JPEG/p-11669242607-s-1-A-21.jpg",
+   "https://shop-phinf.pstatic.net/20250416_32/1744735420575rX16q_JPEG/p-11669242607-s-1-A-22.jpg",
+   "https://shop-phinf.pstatic.net/20250416_205/1744735420580QK4qw_JPEG/p-11669242607-s-1-A-23.jpg",
+   "https://shop-phinf.pstatic.net/20250416_78/1744735420585HaHwL_JPEG/p-11669242607-s-1-A-24.jpg",
+   "https://shop-phinf.pstatic.net/20250416_218/1744735420679vOmBk_JPEG/p-11669242607-s-1-A-25.jpg",
+   "https://shop-phinf.pstatic.net/20250416_75/1744735420683y8qcw_JPEG/p-11669242607-s-1-A-26.jpg",
+   "https://shop-phinf.pstatic.net/20250416_142/1744735420582cTaTu_JPEG/p-11669242607-s-1-A-27.jpg",
+   "https://shop-phinf.pstatic.net/20250416_156/1744735420581GnU8p_JPEG/p-11669242607-s-1-A-28.jpg",
+   "https://shop-phinf.pstatic.net/20250416_198/1744735420671QB7dM_JPEG/p-11669242607-s-1-A-29.jpg",
+   "https://shop-phinf.pstatic.net/20250416_96/1744735420673NPrIr_JPEG/p-11669242607-s-1-A-30.jpg",
+   "https://shop-phinf.pstatic.net/20250416_268/1744735420686sJzS9_JPEG/p-11669242607-s-1-A-31.jpg",
+   "https://shop-phinf.pstatic.net/20250416_254/1744735420692NEwcd_JPEG/p-11669242607-s-1-A-32.jpg",
+   "https://shop-phinf.pstatic.net/20250416_224/1744735420697F4d9m_JPEG/p-11669242607-s-1-A-33.jpg",
+   "https://shop-phinf.pstatic.net/20250416_57/17447354206973C2qF_JPEG/p-11669242607-s-1-A-34.jpg",
+   "https://shop-phinf.pstatic.net/20250416_271/1744735421146Yu3DB_JPEG/p-11669242607-s-1-A-35.jpg",
+   "https://shop-phinf.pstatic.net/20250416_95/1744735420783Vm3vH_JPEG/p-11669242607-s-1-A-36.jpg",
+   "https://shop-phinf.pstatic.net/20250416_210/17447354210257K8aO_JPEG/p-11669242607-s-1-A-37.jpg",
+   "https://shop-phinf.pstatic.net/20250416_201/17447354211548jdgq_JPEG/p-11669242607-s-1-A-38.jpg",
+   "https://shop-phinf.pstatic.net/20250416_136/1744735421146AfJpd_JPEG/p-11669242607-s-1-A-39.jpg",
+   "https://shop-phinf.pstatic.net/20250416_9/174473542114031Xx5_JPEG/p-11669242607-s-1-A-40.jpg",
+   "https://shop-phinf.pstatic.net/20250416_188/1744735420568f3Vl9_JPEG/p-11669242607-s-1-A-41.jpg",
+   "https://shop-phinf.pstatic.net/20250416_141/1744735421040qaVO8_JPEG/p-11669242607-s-1-A-42.jpg",
+   "https://shop-phinf.pstatic.net/20250416_166/1744735420685xyK39_JPEG/p-11669242607-s-1-A-43.jpg",
+   "https://shop-phinf.pstatic.net/20250416_122/1744735420704iNVmz_JPEG/p-11669242607-s-1-A-44.jpg",
+   "https://shop-phinf.pstatic.net/20250416_233/1744735420823NvJrQ_JPEG/p-11669242607-s-1-A-45.jpg",
+   "https://shop-phinf.pstatic.net/20250416_176/1744735420902xgH8n_JPEG/p-11669242607-s-1-A-46.jpg",
+   "https://shop-phinf.pstatic.net/20250416_75/1744735420902t6Yms_JPEG/p-11669242607-s-1-A-47.jpg",
+   "https://shop-phinf.pstatic.net/20250416_129/1744735420902LpSbQ_JPEG/p-11669242607-s-1-A-48.jpg",
+   "https://shop-phinf.pstatic.net/20250416_261/1744735420912H5WMv_JPEG/p-11669242607-s-1-A-49.jpg",
+   "https://shop-phinf.pstatic.net/20250416_175/1744735420916adve2_JPEG/p-11669242607-s-1-A-50.jpg",
+   "https://shop-phinf.pstatic.net/20250416_69/1744735420916mzRMR_JPEG/p-11669242607-s-1-A-51.jpg"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:975467e50cbb634a",
+   "kind": "title",
+   "ko": "WOOAH 주니어 풀세트 골프 가방 골프채 3종+JB19SK 6~8세, 6-8세골프채3종+JB19SK가"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:864e6bcf445fc0ba",
+   "kind": "spec_value",
+   "ko": "해당없음"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f7e1c5ca2fa7cdeb",
+   "kind": "spec_value",
+   "ko": "수입산_아시아_중국"
+  }
+ ]
+}

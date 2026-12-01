@@ -1,0 +1,618 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100141213:5535728774",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "off_section_variants_left_out",
+   "detail": "2 variants: Coolshot 20i 배터리추가, Coolshot 20 배터리추가"
+  },
+  {
+   "code": "reviews_cleaned",
+   "detail": "5 of 5 kept (full 2, rating_only 1, short 2); 1 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "UNIT_QUANTITY_PAID 45500 KRW"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (option: Coolshot 20i 배터리추가; title: 니콘 쿨샷 20i 골프 거리측정기 Nikon Coolshot 20i GII Golf)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/usbrother/products/5535728774",
+  "channel_no": "100141213",
+  "product_id": "5535728774",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "니콘 쿨샷 20i 골프 거리측정기 Nikon Coolshot 20i GII Golf",
+  "brand_ko": "니콘",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "모델",
+    "values_ko": [
+     "Coolshot 20i 케이스추가",
+     "Coolshot 20 케이스추가",
+     "Coolshot 20i"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"Coolshot 20i 케이스추가\"]",
+    "naver_variant_id": "17577567334",
+    "options_ko": [
+     "Coolshot 20i 케이스추가"
+    ],
+    "price_krw": 269500,
+    "price_usd": "269.50",
+    "sku": "FW-8ff46fdac638cb3451cd4b63",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"Coolshot 20 케이스추가\"]",
+    "naver_variant_id": "17577567336",
+    "options_ko": [
+     "Coolshot 20 케이스추가"
+    ],
+    "price_krw": 239500,
+    "price_usd": "239.50",
+    "sku": "FW-f53419561b6d765e895e737a",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"Coolshot 20i\"]",
+    "naver_variant_id": "20634081528",
+    "options_ko": [
+     "Coolshot 20i"
+    ],
+    "price_krw": 239500,
+    "price_usd": "239.50",
+    "sku": "FW-0056a59473c95c415e1d2708",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 239500,
+   "original_krw": 267000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "니콘"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "니콘"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "Coolshot 20i"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 5
+  },
+  "reviews": [
+   {
+    "id": "3401036516",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2022-04-01T03:39:58Z",
+    "writer": "rial*****",
+    "photos": [
+     "collected/50002788-fixtures/images/5535728774/fairwardgolf-review-image-be4c5d66200a43bf.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 15,
+    "text_original_ko": "배송도 빼르고 가격도 저렴하네요",
+    "text_cut": [
+     "price",
+     "shipping"
+    ]
+   },
+   {
+    "id": "3400285568",
+    "score": 5,
+    "text_ko": "필드에서 사용했는데 너무 좋았어요",
+    "created_at": "2022-03-31T04:33:17Z",
+    "writer": "jw_l*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 3
+   },
+   {
+    "id": "3367711807",
+    "score": 5,
+    "text_ko": "잘 구매했습니다!",
+    "created_at": "2022-02-15T02:08:51Z",
+    "writer": "jw_l*****",
+    "photos": [
+     "collected/50002788-fixtures/images/5535728774/fairwardgolf-review-image-e7a1a7892b361742.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 16,
+    "text_original_ko": "싸게 잘 구매했습니다! 해외배송인데 배송도 빨랐어요",
+    "text_cut": [
+     "price",
+     "shipping"
+    ]
+   },
+   {
+    "id": "3350317621",
+    "score": 5,
+    "text_ko": "거리측정 너무 잘되요",
+    "created_at": "2022-01-19T12:20:30Z",
+    "writer": "pkd1***",
+    "photos": [
+     "collected/50002788-fixtures/images/5535728774/fairwardgolf-review-image-7fe232ca2bf3bd7d.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 37
+   },
+   {
+    "id": "3339715928",
+    "score": 5,
+    "text_ko": "가볍고 쓰기 편해요",
+    "created_at": "2022-01-05T10:16:25Z",
+    "writer": "pkd1***",
+    "photos": [
+     "collected/50002788-fixtures/images/5535728774/fairwardgolf-review-image-7fe232ca2bf3bd7d.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 37
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-001-db7a3fc3a22f5ffc.webp",
+    "sha256": "db7a3fc3a22f5ffcf701addf4cb96c035242bac623b52750373906ebbda9bcf9",
+    "width": 1068,
+    "height": 788
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-002-a253790f5194c9c7.webp",
+    "sha256": "a253790f5194c9c7647b1687e141fdd6f5351b0e0aad81d6b19bf02791cbe0d0",
+    "width": 1043,
+    "height": 1212
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-003-039f2b7a804f8caa.webp",
+    "sha256": "039f2b7a804f8caa51196ec14e584751cd4695970daf45449ab823350a77ef89",
+    "width": 796,
+    "height": 937
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-004-8732864347be4851.webp",
+    "sha256": "8732864347be4851f35e73f8a708343a1f1d7c19fab6a4bcc2fedf69890ae83b",
+    "width": 1021,
+    "height": 1205
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-005-20403158c836bf19.webp",
+    "sha256": "20403158c836bf19b7bc19d6d2b79f7569bffc9b44b59d570bb2ade366490c40",
+    "width": 1116,
+    "height": 1110
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-006-e7a28fb1cc77edf8.webp",
+    "sha256": "e7a28fb1cc77edf8e69361c3d58f309fdf05c395f1d03f2b5dccc097bdad746a",
+    "width": 475,
+    "height": 1278
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-007-6db224ecc046a58e.webp",
+    "sha256": "6db224ecc046a58ea4a937b3a887703971d84a5261b09641488f5602f3307fde",
+    "width": 1024,
+    "height": 683
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-008-58273ac2abc3b5d0.webp",
+    "sha256": "58273ac2abc3b5d095d7f0fd2571df13e717e29630ab3a6c57a74a3b0ac75223",
+    "width": 466,
+    "height": 1243
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-009-7cf4a919567f257b.webp",
+    "sha256": "7cf4a919567f257bd885feaf536881ff0cbba360954b34a0a1696e59f63c576b",
+    "width": 499,
+    "height": 454
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/5535728774/fairwardgolf-5535728774-010-113327060a42ab74.webp",
+    "sha256": "113327060a42ab74ae73034bd6ed39690d7df1e4ecbf9ed8deaccc5c1686cb4c",
+    "width": 1235,
+    "height": 900
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 45500,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "1개마다 부과",
+   "lead_time": {
+    "seller_average_days": 4.5384617,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "안녕하세요 ~ ^^\n오늘은 니콘 Coolshot 20i, Coolshot 20 모델 골프 레인지파인더를 소개드립니다.\n레이저방식으로 거리를 정확히 측정하여 적합한 클럽을 선택하여 케디 도움없이 자발적인 판단으로\n타수를 줄일 수 있는 필드 필수 아이템입니다.\nCoolshot 20i는 경사지형을 보정하여 보다 정확한 거리를 측정가능하게 하는 기능이 추가되었습니다.\n주문하신 상품은 매일 저녁 아시아나 항공을 통해 LA에서 인천으로 출발하여,\n당사 통관사를 통해 신속통관후 주문하신 곳까지 빠른 배송을 약속드립니다.\n빠른 통관/배송을 위해 정확한 '개인통관부호' 입력을 꼭 부탁드립니다.\n\n[ 옵션 : Coolshot 20i - 경사 보정 기능 ]\n\n[ 옵션 : Coolshot 20 ]",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20210420_256/16188814418615w4nl_JPEG/a.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_233/1618881441732sUNam_JPEG/b.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_135/1618881457124yPLpI_JPEG/1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_53/1618881457243YhI9z_JPEG/2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_115/1618881457242mlXcF_JPEG/3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_147/1618881457013lWr9L_JPEG/4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_6/16188814573563nyHY_JPEG/5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_74/1618881457239sKaYH_JPEG/6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_176/1618881458399CGIGW_JPEG/7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_238/1618881457964nuYQo_JPEG/8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_130/1618881458632aK8bb_JPEG/10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_191/1618881458278Y4bUJ_JPEG/11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210420_128/1618879797557eB3hg_JPEG/%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD_R2.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "store_name",
+    "text": "오늘도 불철주야 최고의 가성비 제품을 공급하기위해 뛰고 있는 ' 미국오빠 ' 입니다."
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20210420_135/1618879797066p3Fsl_JPEG/%ED%95%B4%EC%99%B8_%EB%B0%B0%EC%86%A1_%EC%A0%88%EC%B0%A8_%EC%95%88%EB%82%B4.JPG?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "option",
+     "text": "Coolshot 20i 배터리추가"
+    },
+    {
+     "where": "title",
+     "text": "니콘 쿨샷 20i 골프 거리측정기 Nikon Coolshot 20i GII Golf"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:38e697490159b16c",
+   "kind": "title",
+   "ko": "니콘 쿨샷 20i 골프 거리측정기 Nikon Coolshot 20i GII Golf"
+  },
+  {
+   "id": "brand:19dc589a55e08744",
+   "kind": "brand",
+   "ko": "니콘"
+  },
+  {
+   "id": "option_name:f9f4d4113aa12904",
+   "kind": "option_name",
+   "ko": "모델"
+  },
+  {
+   "id": "option_value:f414989f2cbcd4ff",
+   "kind": "option_value",
+   "ko": "Coolshot 20i 케이스추가"
+  },
+  {
+   "id": "option_value:01732b34cbda07dc",
+   "kind": "option_value",
+   "ko": "Coolshot 20 케이스추가"
+  },
+  {
+   "id": "option_value:96b17d86eeac2b1d",
+   "kind": "option_value",
+   "ko": "Coolshot 20i"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:19dc589a55e08744",
+   "kind": "spec_value",
+   "ko": "니콘"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:96b17d86eeac2b1d",
+   "kind": "spec_value",
+   "ko": "Coolshot 20i"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "review:ffa83ceed3effd7d",
+   "kind": "review",
+   "ko": "필드에서 사용했는데 너무 좋았어요"
+  },
+  {
+   "id": "review:8cb5c4af6a91e1e8",
+   "kind": "review",
+   "ko": "잘 구매했습니다!"
+  },
+  {
+   "id": "review:2e1a6ef05bf10a84",
+   "kind": "review",
+   "ko": "거리측정 너무 잘되요"
+  },
+  {
+   "id": "review:a1e68cdc2f85806b",
+   "kind": "review",
+   "ko": "가볍고 쓰기 편해요"
+  }
+ ]
+}

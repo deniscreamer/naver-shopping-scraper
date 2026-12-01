@@ -1,0 +1,455 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100278655:11785036199",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "5 of 5 kept (full 3, short 2); 1 trimmed"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/shotnavi/products/11785036199",
+  "channel_no": "100278655",
+  "product_id": "11785036199",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기",
+  "brand_ko": "샷네비",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "11785036199",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 192500,
+    "price_usd": "192.50",
+    "sku": "FW-a09523e3f1cd357ebf42b1b7",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 116.0,
+       "max": 116.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 116g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 8
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 1,
+      "compared": {
+       "value": 116,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 192500,
+   "original_krw": 275000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "테크타이토 주식회사"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "샷네비"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "일본산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "USB충전식, 레이저사용, 방수, 손떨림보정, 거리보정기능, 졸트(진동)기능, 연속스캔, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2025년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "116g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.4,
+   "count": 5
+  },
+  "reviews": [
+   {
+    "id": "4802667983",
+    "score": 5,
+    "text_ko": "작고 이쁘고 좋습니다",
+    "created_at": "2025-09-12T20:17:49Z",
+    "writer": "cl****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 42
+   },
+   {
+    "id": "4784667042",
+    "score": 3,
+    "text_ko": "제가 잘못사용하는건지 저는 전에 사용하던것보다 약간 불편해요",
+    "created_at": "2025-08-16T06:55:26Z",
+    "writer": "kok9***",
+    "photos": [
+     "collected/50002788-fixtures/images/11785036199/fairwardgolf-review-image-1b046ea02829283e.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 21,
+    "text_original_ko": "제가 잘못사용하는건지 저는 전에 사용하던것보다 약간 불편해요 ㅠㅠ"
+   },
+   {
+    "id": "4782547530",
+    "score": 5,
+    "text_ko": "거리측정도 편하고 정확합니다",
+    "created_at": "2025-08-12T10:49:09Z",
+    "writer": "cl****",
+    "photos": [
+     "collected/50002788-fixtures/images/11785036199/fairwardgolf-review-image-9f9cf14ae2178977.webp",
+     "collected/50002788-fixtures/images/11785036199/fairwardgolf-review-image-0ca00a36092119c8.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 58,
+    "text_original_ko": "배송도 빠르고 거리측정도 편하고 정확합니다\n사은품이 같이 안 왔습니다\n안마기 보내실때 같이 보내주세요",
+    "text_cut": [
+     "gift",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4767736911",
+    "score": 5,
+    "text_ko": "이쁘고 가볍읍니다.\n라운딩 시 소지하기가 좋읍니다",
+    "created_at": "2025-07-20T07:44:45Z",
+    "writer": "ijin****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/11785036199/fairwardgolf-review-avatar-7ef2f0d14fff734c.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 45
+   },
+   {
+    "id": "4764573829",
+    "score": 4,
+    "text_ko": "제가 사용을 잘못하는건지 거리가 맞았다 안 맞았다해서 아직 평가하기는 좀 그렇네요",
+    "created_at": "2025-07-15T13:32:39Z",
+    "writer": "kok9***",
+    "photos": [
+     "collected/50002788-fixtures/images/11785036199/fairwardgolf-review-image-bb89e641516e466b.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 23
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11785036199/fairwardgolf-11785036199-001-8ddc17d8ec4a9890.webp",
+    "sha256": "8ddc17d8ec4a989005459d1dbb01899b36627b6f384ed52ace91a5decedc02b1",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11785036199/fairwardgolf-11785036199-002-201bf450883f1253.webp",
+    "sha256": "201bf450883f12534570120366772ae387829b646cdc30a2a84144aa8bc9bcf8",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11785036199/fairwardgolf-11785036199-003-b99610538b588e78.webp",
+    "sha256": "b99610538b588e7818f265cec9a9593a03b72a27672904d11342169c85315ec0",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11785036199/fairwardgolf-11785036199-004-f0fd8f79cf89de27.webp",
+    "sha256": "f0fd8f79cf89de2742c7b6ba8a72f89cd969d1630d7da476c25b4ee963c552e2",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/11785036199/fairwardgolf-11785036199-005-cacae1489da3fdae.webp",
+    "sha256": "cacae1489da3fdae7adcd38bbc399691451093b3dca75cca365d97bd5d1b65fc",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/11785036199/fairwardgolf-11785036199-006-557e9566366dc6a8.webp",
+    "sha256": "557e9566366dc6a8841296511fda109454bdfd41f6dec2a00651c865483ecd90",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "도서산간지역 2,000원, 제주 5,000원 추가"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vRVZFTlQvQ29vbGluZy5wbmc=?token=ca316d55d483fbd7d6e5f31fba52f2d5",
+   "https://shop-phinf.pstatic.net/20250509_196/1746787102492HHQdY_JPEG/72418633986322017_3266065.jpg?type=w848",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wMV9CbGFjay5qcGc=?token=1da3320dd4e12fa0785467b6076852d8",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wMl9CbGFjay5qcGc=?token=164e408d4fcf12e9e3f53d979a06f297",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wM19TdG9yeV9CbGFjay5qcGc=?token=77da24f38be56493db701b47cc7a30ba",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNF8zRC5qcGc=?token=a35385351163cc6d7e28df13d659af8d",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNV9PcmlnaW5hbGl0eS5qcGc=?token=0e801c652e134093c5df4f8b79bead38",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNl9TbG9wZV9CbGFjay5qcGc=?token=e3740e5be67a18c19c09b7108bbf7d78",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wN19UZWNobm9sb2d5X0JsYWNrLmpwZw==?token=2d602448070a4c08a65c6d229add6033",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wOF9QYXJ0c19CbGFjay5qcGc=?token=8957b46e18f3aa22a758a4645a2ddc43",
+   "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wOV9TcGVjaWZpY2F0aW9uLmpwZw==?token=3ed92193a0dd4620ce169b182a44cfca"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "사] 샷네비 와일드 아이 레이저 골프거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:b4c2ece5f54af382",
+   "kind": "title",
+   "ko": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기"
+  },
+  {
+   "id": "brand:5fb2ebfe1ffd48a3",
+   "kind": "brand",
+   "ko": "샷네비"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:ebbb9fc44f8ba0b2",
+   "kind": "spec_value",
+   "ko": "테크타이토 주식회사"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:5fb2ebfe1ffd48a3",
+   "kind": "spec_value",
+   "ko": "샷네비"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:2d5ea77cf8032c99",
+   "kind": "spec_value",
+   "ko": "일본산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:8fd1f728b5c5b6ce",
+   "kind": "spec_value",
+   "ko": "USB충전식, 레이저사용, 방수, 손떨림보정, 거리보정기능, 졸트(진동)기능, 연속스캔, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:6aea4c4b3fb65e70",
+   "kind": "spec_value",
+   "ko": "2025년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:65c7ef1cbfe82804",
+   "kind": "spec_value",
+   "ko": "116g"
+  },
+  {
+   "id": "review:351eae2027ebb624",
+   "kind": "review",
+   "ko": "작고 이쁘고 좋습니다"
+  },
+  {
+   "id": "review:b85b098a5e6954e8",
+   "kind": "review",
+   "ko": "제가 잘못사용하는건지 저는 전에 사용하던것보다 약간 불편해요"
+  },
+  {
+   "id": "review:68099ccf7b690c9f",
+   "kind": "review",
+   "ko": "거리측정도 편하고 정확합니다"
+  },
+  {
+   "id": "review:25d418c71a51f9ff",
+   "kind": "review",
+   "ko": "이쁘고 가볍읍니다.\n라운딩 시 소지하기가 좋읍니다"
+  },
+  {
+   "id": "review:a57d09300f74beaf",
+   "kind": "review",
+   "ko": "제가 사용을 잘못하는건지 거리가 맞았다 안 맞았다해서 아직 평가하기는 좀 그렇네요"
+  }
+ ]
+}

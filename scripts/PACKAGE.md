@@ -417,7 +417,9 @@ over 20 products for the worker's memory and time per product.
 The guess (`description_measures.py`, offline, in the transform) has two layers:
 
 * the **core**, for every category: what a seller writes of the product itself: a packed weight / box (박스 / 포장 /
-  택배 / 패키지), a set / product weight (세트 / 본품 / 제품 / 상품 무게; a row labelled 무게 / 중량 / weight with kg,
+  택배 / 패키지; on a row that states the product's size too, the triple after the box word, else the last before it:
+  "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x 59mm" gave Biseek 7073215624 the device's 98 x 67 x 36 mm as its
+  package, 2026-11-30, `_packed_triple`; the one such row of the shop's sidecars), a set / product weight (세트 / 본품 / 제품 / 상품 무게; a row labelled 무게 / 중량 / weight with kg,
   even when OCR split the label: "무 / 0.6kg"), a product size triple (크기 / 사이즈 / 규격 / size, or with a unit:
   "W53 x D38 x H62.5 cm"; read as a fact and, since 2026-11-10, no field's: a product is not its box). Since
   2026-11-17: in a category of `description_measures.LONG_UNITS` (50002783, whose row has a band) also kilograms,

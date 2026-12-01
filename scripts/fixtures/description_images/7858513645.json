@@ -1,0 +1,1202 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 82809,
+   "height": 842,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230103_28/1672747309401ztDrO_JPEG/61gykKRpurL._AC_SL1000_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "MILESEEY",
+       "y": 265
+      },
+      {
+       "conf": 0.968,
+       "text": "GOLF LASER",
+       "y": 306
+      },
+      {
+       "conf": 0.987,
+       "text": "RANGEFINDER",
+       "y": 355
+      },
+      {
+       "conf": 0.997,
+       "text": "PF",
+       "y": 555
+      },
+      {
+       "conf": 0.99,
+       "text": "SERIES",
+       "y": 567
+      },
+      {
+       "conf": 0.907,
+       "text": "PRO",
+       "y": 583
+      },
+      {
+       "conf": 0.969,
+       "text": "RANGEFINDER",
+       "y": 664
+      },
+      {
+       "conf": 0.935,
+       "text": "MILESEEY",
+       "y": 676
+      },
+      {
+       "conf": 0.894,
+       "text": "IN GOLF",
+       "y": 704
+      }
+     ],
+     "y0": 0,
+     "y1": 842
+    }
+   ],
+   "status": "read",
+   "width": 885
+  },
+  {
+   "bytes": 45940,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230113_43/16736158923569UDdY_JPEG/1731907995.g_600-w-st_g.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "MILESEEY",
+       "y": 45
+      },
+      {
+       "conf": 0.899,
+       "text": "||",
+       "y": 263
+      }
+     ],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 744939,
+   "height": 2000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230113_300/1673615584043K5Up0_JPEG/157233700729857087a5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.96,
+       "text": "미니 휴대용 레이저 망원경",
+       "y": 163
+      },
+      {
+       "conf": 0.983,
+       "text": "골퍼를 위한 전용포켓 망원경",
+       "y": 300
+      },
+      {
+       "conf": 0.961,
+       "text": "CR2-3V",
+       "y": 729
+      },
+      {
+       "conf": 0.739,
+       "text": "6x",
+       "y": 918
+      },
+      {
+       "conf": 0.929,
+       "text": "6X확대 고정 / 깃대잠금기능 / 골프전용 / 거리측정기능",
+       "y": 1023
+      },
+      {
+       "conf": 0.999,
+       "text": "초점시스템",
+       "y": 1042
+      },
+      {
+       "conf": 1.0,
+       "text": "핵심기술",
+       "y": 1204
+      },
+      {
+       "conf": 0.906,
+       "text": "MiLESEEYO",
+       "y": 1465
+      },
+      {
+       "conf": 0.995,
+       "text": "CR2-3V",
+       "y": 1564
+      },
+      {
+       "conf": 0.998,
+       "text": "미니휴대용 / 골프고도보정거리 / 빠른측정 / 고화질렌즈 / 초절전으로",
+       "y": 1910
+      },
+      {
+       "conf": 0.995,
+       "text": "긴시간사용가능",
+       "y": 1928
+      }
+     ],
+     "y0": 0,
+     "y1": 2000
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 591175,
+   "height": 2000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230113_271/16736155869315dF8t_JPEG/157233700731448be5db.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.956,
+       "text": "골프 보점측점 / 모델",
+       "y": 39
+      },
+      {
+       "conf": 0.98,
+       "text": "오르막경사보정 거리31.7m=수평거리20m+고도10도",
+       "y": 129
+      },
+      {
+       "conf": 0.942,
+       "text": "스윙거리가 너무멀어거리와 스윙 각도를측정 할수없는경우골프탄도보정모드가활성화되고",
+       "y": 162
+      },
+      {
+       "conf": 0.978,
+       "text": "탄도 보정거리와 각도가 빠르게 계산되어 골퍼에게 정확한 데이터를 제공합니다.",
+       "y": 192
+      },
+      {
+       "conf": 0.927,
+       "text": "탄도 보정 각도기울기 범위: -20°<a<20°)",
+       "y": 235
+      },
+      {
+       "conf": 0.894,
+       "text": "20.0m",
+       "y": 379
+      },
+      {
+       "conf": 0.994,
+       "text": "실제거리",
+       "y": 394
+      },
+      {
+       "conf": 0.621,
+       "text": "31?m / 보정거리",
+       "y": 429
+      },
+      {
+       "conf": 0.729,
+       "text": "4 / :00°",
+       "y": 451
+      },
+      {
+       "conf": 0.994,
+       "text": "탄도곡선",
+       "y": 516
+      },
+      {
+       "conf": 0.999,
+       "text": "실제거리",
+       "y": 571
+      },
+      {
+       "conf": 0.994,
+       "text": "탄도보상거리",
+       "y": 656
+      },
+      {
+       "conf": 0.934,
+       "text": "거리 측정 기능",
+       "y": 886
+      },
+      {
+       "conf": 0.978,
+       "text": "측정 거리의 빠른 획득을위한 원 버튼 측정",
+       "y": 964
+      },
+      {
+       "conf": 0.987,
+       "text": "95.7\"",
+       "y": 1121
+      },
+      {
+       "conf": 0.992,
+       "text": "축정거리",
+       "y": 1284
+      },
+      {
+       "conf": 0.962,
+       "text": "K",
+       "y": 1373
+      },
+      {
+       "conf": 0.97,
+       "text": "깃대 잠금기능",
+       "y": 1649
+      },
+      {
+       "conf": 0.985,
+       "text": "멀리 떨어진 물체를 측정 할 때 주변 장치 간섭을 제거하는 깃대 잠금 모드",
+       "y": 1730
+      },
+      {
+       "conf": 0.965,
+       "text": "(근접 범위 우선 순위).우선 순위는 가장 최근의 측정 목표를 고정시컵니다.",
+       "y": 1762
+      },
+      {
+       "conf": 0.659,
+       "text": "음25",
+       "y": 1930
+      }
+     ],
+     "y0": 0,
+     "y1": 2000
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 1011849,
+   "height": 2000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230113_235/1673615585705Lb5Vx_JPEG/1572337007314bb7cf51.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.92,
+       "text": "골프 전용",
+       "y": 101
+      },
+      {
+       "conf": 0.99,
+       "text": "소형 미니 레이저는 망원경을 사용하여 휴대가 편리하고 골프 도우이로 좋습니다",
+       "y": 196
+      },
+      {
+       "conf": 0.985,
+       "text": "MiLESEEY",
+       "y": 678
+      },
+      {
+       "conf": 0.966,
+       "text": "GOLF LASER",
+       "y": 722
+      },
+      {
+       "conf": 0.98,
+       "text": "RANGEFINDER",
+       "y": 753
+      },
+      {
+       "conf": 0.938,
+       "text": "컴팩트한 미니 사이즈로 / 휴대가 용이함",
+       "y": 1112
+      },
+      {
+       "conf": 0.953,
+       "text": "간단한 디자인,작은 크기,휴대가 간편한 소형 내부 구조",
+       "y": 1191
+      }
+     ],
+     "y0": 0,
+     "y1": 2000
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 900570,
+   "height": 2000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230113_70/1673615588179gb6eJ_JPEG/15723370073140b0cd20.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "6X 망원 고정 초점 시스템",
+       "y": 583
+      },
+      {
+       "conf": 0.971,
+       "text": "6X 고정 초점 광학 망원경 시스템,7 개의 시야각,코팅 렌즈,밝은 시야,",
+       "y": 668
+      },
+      {
+       "conf": 0.971,
+       "text": "더 선명한 물체,멀리있는 측정 거리,보기,범위 설정,골프를치기위한 최고 시스템",
+       "y": 702
+      },
+      {
+       "conf": 0.827,
+       "text": "MiLESEEY",
+       "y": 1022
+      },
+      {
+       "conf": 0.954,
+       "text": "CR2-3V",
+       "y": 1188
+      },
+      {
+       "conf": 0.968,
+       "text": "야외 측정 활동에서 활용 가능",
+       "y": 1611
+      },
+      {
+       "conf": 0.981,
+       "text": "골프 측정 요구를 충즉시킬 수있을뿐만 아니라 임업 공학,",
+       "y": 1694
+      },
+      {
+       "conf": 0.94,
+       "text": "전력 공학과 같은 야외 활동 및 측정에 사용 가능.",
+       "y": 1729
+      }
+     ],
+     "y0": 0,
+     "y1": 2000
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 899122,
+   "height": 2000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230113_195/1673615590074rRFuI_JPEG/1572337007314fb97b47.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.767,
+       "text": "500.0m",
+       "y": 12
+      },
+      {
+       "conf": 0.764,
+       "text": "믕용 프로그램 / 앱 표시",
+       "y": 547
+      },
+      {
+       "conf": 0.966,
+       "text": "골프 측정 요구 사항을 충족시킬 뿐만 아니라 사냥, 경기 관람,전력공사,",
+       "y": 633
+      },
+      {
+       "conf": 0.948,
+       "text": "임업공학등 야외활등및 측정",
+       "y": 669
+      },
+      {
+       "conf": 0.671,
+       "text": "18.0°",
+       "y": 990
+      },
+      {
+       "conf": 0.997,
+       "text": "골프",
+       "y": 1075
+      },
+      {
+       "conf": 0.864,
+       "text": "200.0m",
+       "y": 1285
+      },
+      {
+       "conf": 0.999,
+       "text": "전력공학",
+       "y": 1496
+      },
+      {
+       "conf": 0.83,
+       "text": "5크0.Gm",
+       "y": 1696
+      }
+     ],
+     "y0": 0,
+     "y1": 2000
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 690165,
+   "height": 2000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230113_1/16736155914450gsl2_JPEG/157233700731482f9658.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.804,
+       "text": "150.0m",
+       "y": 130
+      },
+      {
+       "conf": 1.0,
+       "text": "거리측정",
+       "y": 341
+      },
+      {
+       "conf": 0.873,
+       "text": "281.0m",
+       "y": 542
+      },
+      {
+       "conf": 0.699,
+       "text": "0",
+       "y": 597
+      },
+      {
+       "conf": 0.999,
+       "text": "임업조사",
+       "y": 750
+      },
+      {
+       "conf": 0.948,
+       "text": "제품 버튼 / 소개",
+       "y": 974
+      },
+      {
+       "conf": 0.964,
+       "text": "측정 버튼/전원 버튼",
+       "y": 1114
+      },
+      {
+       "conf": 0.951,
+       "text": "측정 모드/단위 전환",
+       "y": 1139
+      },
+      {
+       "conf": 0.961,
+       "text": "1.짧게 눌려 측정을 시작합니다.",
+       "y": 1154
+      },
+      {
+       "conf": 0.899,
+       "text": "2,길게 누르면 연속 측정, / 1.짧게 누르면 측정 모드로 전환",
+       "y": 1174
+      },
+      {
+       "conf": 0.908,
+       "text": "해제 및경지가커집니다 / 2.길게 누르면 m/rd로 전환",
+       "y": 1194
+      },
+      {
+       "conf": 0.996,
+       "text": "레이저렌즈",
+       "y": 1275
+      },
+      {
+       "conf": 0.855,
+       "text": "접았렌즈/",
+       "y": 1312
+      },
+      {
+       "conf": 0.911,
+       "text": "접안 렌츠 손잡이",
+       "y": 1333
+      },
+      {
+       "conf": 0.969,
+       "text": "선명도를 조정하려면 접안",
+       "y": 1377
+      },
+      {
+       "conf": 0.984,
+       "text": "렌즈손잡이를돌립니다",
+       "y": 1397
+      },
+      {
+       "conf": 0.91,
+       "text": "배터리함 / CR2-3V / 레이저 수신 거울",
+       "y": 1455
+      },
+      {
+       "conf": 0.517,
+       "text": "OO",
+       "y": 1609
+      },
+      {
+       "conf": 0.92,
+       "text": "배터리함 / 측정 버튼/전원 버튼 측정 모드단위 전환 / 레이저렌즈 / 레이저수신거울 / 접안렌즈/",
+       "y": 1741
+      },
+      {
+       "conf": 0.969,
+       "text": "접안렌즈회전",
+       "y": 1761
+      }
+     ],
+     "y0": 0,
+     "y1": 2000
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 434537,
+   "height": 2000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230113_47/1673615597808HowMd_JPEG/15723370073148bb3fa7.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Instructions",
+       "y": 0
+      },
+      {
+       "conf": 0.952,
+       "text": "Golf Slope Adjust Mode / 200.0m",
+       "y": 183
+      },
+      {
+       "conf": 0.581,
+       "text": "Short press  to  golf slope adjusted mode, / 237m",
+       "y": 244
+      },
+      {
+       "conf": 0.718,
+       "text": "100",
+       "y": 262
+      },
+      {
+       "conf": 0.942,
+       "text": "aiming at target B and short press  ; the",
+       "y": 279
+      },
+      {
+       "conf": 0.963,
+       "text": "measured distance between A and B. slope",
+       "y": 297
+      },
+      {
+       "conf": 0.968,
+       "text": "adjusted distance,angle will be displayed",
+       "y": 318
+      },
+      {
+       "conf": 0.988,
+       "text": "on the screen accordingly",
+       "y": 336
+      },
+      {
+       "conf": 0.967,
+       "text": "Slope adjusted angle",
+       "y": 372
+      },
+      {
+       "conf": 0.998,
+       "text": "H",
+       "y": 399
+      },
+      {
+       "conf": 0.957,
+       "text": "golf adjusted distance",
+       "y": 443
+      },
+      {
+       "conf": 0.96,
+       "text": "2 / Flagpole lock mode / 200.0m",
+       "y": 562
+      },
+      {
+       "conf": 0.563,
+       "text": "(Close-range priority ) / +",
+       "y": 586
+      },
+      {
+       "conf": 0.961,
+       "text": "Short press switch plagpole lock mode,aim at",
+       "y": 635
+      },
+      {
+       "conf": 0.956,
+       "text": "the target B,short press  (flag icon flashing)",
+       "y": 658
+      },
+      {
+       "conf": 0.967,
+       "text": "scan back and forth around the traget, the flag will",
+       "y": 682
+      },
+      {
+       "conf": 0.962,
+       "text": "stop flashing after 1.5s.the measured distance will / B",
+       "y": 704
+      },
+      {
+       "conf": 0.984,
+       "text": "be displayed.(this mode is mainly for long distance",
+       "y": 729
+      },
+      {
+       "conf": 0.97,
+       "text": "when target size is small, Close-range priority in / Measured distance",
+       "y": 726
+      },
+      {
+       "conf": 0.94,
+       "text": "principle)",
+       "y": 770
+      },
+      {
+       "conf": 0.992,
+       "text": "Product Specification",
+       "y": 901
+      },
+      {
+       "conf": 0.991,
+       "text": "Model / PF210",
+       "y": 1043
+      },
+      {
+       "conf": 0.997,
+       "text": "Range / 600m",
+       "y": 1077
+      },
+      {
+       "conf": 0.939,
+       "text": "Battery type / 3V,CR2*1",
+       "y": 1109
+      },
+      {
+       "conf": 0.997,
+       "text": "Units / MYD",
+       "y": 1143
+      },
+      {
+       "conf": 0.981,
+       "text": "Accuracy / ±0.5m",
+       "y": 1177
+      },
+      {
+       "conf": 0.948,
+       "text": "Laser type / 905 nm",
+       "y": 1210
+      },
+      {
+       "conf": 0.93,
+       "text": "Eye safety / FDA (CFR 21)",
+       "y": 1241
+      },
+      {
+       "conf": 0.816,
+       "text": "View of field / 70",
+       "y": 1275
+      },
+      {
+       "conf": 0.983,
+       "text": "Magnification / 6X",
+       "y": 1307
+      },
+      {
+       "conf": 0.957,
+       "text": "Objective len diameter / 22mm",
+       "y": 1343
+      },
+      {
+       "conf": 0.961,
+       "text": "Eye piece diameter / 16mm",
+       "y": 1373
+      },
+      {
+       "conf": 0.996,
+       "text": "exit pupil diameter / 3.7mm",
+       "y": 1404
+      },
+      {
+       "conf": 0.941,
+       "text": "Diopter / ±5D",
+       "y": 1440
+      },
+      {
+       "conf": 0.995,
+       "text": "Diopter adjustment method / Eyepiece adjustment",
+       "y": 1474
+      },
+      {
+       "conf": 0.907,
+       "text": "Operating temperature / 0°C~+40°C",
+       "y": 1506
+      },
+      {
+       "conf": 0.98,
+       "text": "Golf slope adjusted mode / √",
+       "y": 1539
+      },
+      {
+       "conf": 0.982,
+       "text": "Flagpole lock / √",
+       "y": 1573
+      },
+      {
+       "conf": 0.968,
+       "text": "Distance measurement / √",
+       "y": 1606
+      },
+      {
+       "conf": 0.959,
+       "text": "Continuous measurement / √",
+       "y": 1638
+      },
+      {
+       "conf": 0.944,
+       "text": "Display / LCD",
+       "y": 1667
+      },
+      {
+       "conf": 0.995,
+       "text": "size / 110*65*38mm",
+       "y": 1701
+      },
+      {
+       "conf": 0.994,
+       "text": "Weight without battery(g) / 164g",
+       "y": 1732
+      }
+     ],
+     "y0": 0,
+     "y1": 2000
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 1288595,
+   "height": 5400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230103_154/1672747366307dL5FF_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.728,
+       "text": "등 올유원",
+       "y": 64
+      },
+      {
+       "conf": 0.891,
+       "text": "는가족에게 보낸다는 그까음으로",
+       "y": 358
+      },
+      {
+       "conf": 0.813,
+       "text": "빠르고 / 꼼끔한",
+       "y": 430
+      },
+      {
+       "conf": 0.777,
+       "text": "Ⅲ대행!",
+       "y": 592
+      },
+      {
+       "conf": 0.98,
+       "text": "https:!/smartstore.nave",
+       "y": 977
+      },
+      {
+       "conf": 0.97,
+       "text": "r.com/allyouwant303",
+       "y": 994
+      },
+      {
+       "conf": 0.984,
+       "text": "올유원",
+       "y": 1148
+      },
+      {
+       "conf": 0.876,
+       "text": "— 기족에게 보낸다는 / 음으로",
+       "y": 1225
+      },
+      {
+       "conf": 0.962,
+       "text": "수취인이 / 개인통관고유부호를 / 입력해주세요",
+       "y": 1286
+      },
+      {
+       "conf": 0.885,
+       "text": "통관을 / 위해 / 아래의 / 사항을 / 꼭 입력해주시기 / 바랍니다.",
+       "y": 1370
+      },
+      {
+       "conf": 0.978,
+       "text": "아래 / 3가지 / 사항은 / 모두 / 수령인이 / 정보와 / 일치해야합",
+       "y": 1409
+      },
+      {
+       "conf": 0.958,
+       "text": "니다.",
+       "y": 1459
+      },
+      {
+       "conf": 0.837,
+       "text": "1.상품을 / 받으시는 틀 / 분의 / 주민등록상 본명",
+       "y": 1494
+      },
+      {
+       "conf": 0.995,
+       "text": "2.개인통 / 관고유부호",
+       "y": 1539
+      },
+      {
+       "conf": 0.99,
+       "text": "3 / 휴대폰",
+       "y": 1576
+      },
+      {
+       "conf": 0.906,
+       "text": "해외구매대행 / 제품입니다.",
+       "y": 1620
+      }
+     ],
+     "y0": 0,
+     "y1": 1675
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.95,
+       "text": "개인통관고유부호 / 피입력하시게나 잘못 기재하시면 뼈",
+       "y": 28
+      },
+      {
+       "conf": 0.94,
+       "text": "송지연이 원인이 될 수 있습니다.이로 인한 통관 보류,",
+       "y": 60
+      },
+      {
+       "conf": 0.961,
+       "text": "재통관으로 인한 추가비용은 구매자 부담입니따.",
+       "y": 106
+      },
+      {
+       "conf": 0.994,
+       "text": "개인통관고유부호가 없을 시 관세청 전자통관시스템을",
+       "y": 189
+      },
+      {
+       "conf": 0.946,
+       "text": "이l용하시길 H랍LI[.(unipass.customs.go.kr)",
+       "y": 233
+      },
+      {
+       "conf": 0.977,
+       "text": "https:/lsmartstore.nave",
+       "y": 386
+      },
+      {
+       "conf": 0.995,
+       "text": "r.com/allyouwant303",
+       "y": 403
+      },
+      {
+       "conf": 0.989,
+       "text": "올유원",
+       "y": 556
+      },
+      {
+       "conf": 0.887,
+       "text": "는 가족에게 보낸다는 그 마음으로",
+       "y": 628
+      },
+      {
+       "conf": 0.934,
+       "text": "달러기준 / $150 / )초과하여서 구패하실 경우,관부가세",
+       "y": 672
+      },
+      {
+       "conf": 0.959,
+       "text": "가 청구될 수 / 있습니다.구매처와 관계없이 동일 수령인",
+       "y": 712
+      },
+      {
+       "conf": 0.954,
+       "text": "명이로 / 같은 / 날짜에 입항하는 수입물품",
+       "y": 753
+      },
+      {
+       "conf": 0.972,
+       "text": "나",
+       "y": 805
+      },
+      {
+       "conf": 0.992,
+       "text": "해외째송과정",
+       "y": 881
+      },
+      {
+       "conf": 0.756,
+       "text": "해외구매대행 / 특성상 / 배송기간이 후 / 유동적일",
+       "y": 919
+      },
+      {
+       "conf": 0.951,
+       "text": "다.아래와 같은 과정 상 배송/교환/반품은",
+       "y": 961
+      },
+      {
+       "conf": 0.986,
+       "text": "제한될 수 있음을 알려드립니다.",
+       "y": 1000
+      },
+      {
+       "conf": 0.963,
+       "text": "결제완료상품주문국내로 배송)통관진행>제품 수령",
+       "y": 1086
+      },
+      {
+       "conf": 0.966,
+       "text": "배송대행지에서 국내로 상품을 발송시 송장번호가 부",
+       "y": 1123
+      },
+      {
+       "conf": 0.957,
+       "text": "여대,통관 이후에 배송조회가 가능합니다.",
+       "y": 1170
+      },
+      {
+       "conf": 0.958,
+       "text": "구매대행을 통하여 유통되는 제품이며 ‘전기",
+       "y": 1249
+      },
+      {
+       "conf": 0.979,
+       "text": "안전관리법'에 파른 안전관리대상 제",
+       "y": 1289
+      },
+      {
+       "conf": 0.978,
+       "text": "https://smartstore.nave",
+       "y": 1466
+      },
+      {
+       "conf": 0.992,
+       "text": "r.com/allyouwant303",
+       "y": 1481
+      },
+      {
+       "conf": 0.874,
+       "text": "몰유원",
+       "y": 1634
+      },
+      {
+       "conf": 0.89,
+       "text": "는 가족에게 보낸다는 그 마음으로",
+       "y": 1706
+      },
+      {
+       "conf": 0.937,
+       "text": "<화물택째 배송비>",
+       "y": 1756
+      },
+      {
+       "conf": 0.949,
+       "text": "가로x세로x높이 합160cm이상 or 한 변의 길이가 1",
+       "y": 1797
+      },
+      {
+       "conf": 0.977,
+       "text": "m이상 or 중량 25kg이l상",
+       "y": 1838
+      }
+     ],
+     "y0": 1675,
+     "y1": 3595
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.95,
+       "text": "위 / 사항에 / 한가지라도 / 해당된다면 / 일반택배에서 / 화물",
+       "y": 4
+      },
+      {
+       "conf": 0.884,
+       "text": "택배로 / 변경될 / 수 있습 / 니다.변경여부는 등 / 통관이후에",
+       "y": 43
+      },
+      {
+       "conf": 0.905,
+       "text": "악이 가능하여 / 부득이 / 입항 / 후 수 / 령지까지 / 화물택째",
+       "y": 84
+      },
+      {
+       "conf": 0.567,
+       "text": "o",
+       "y": 109
+      },
+      {
+       "conf": 0.975,
+       "text": "송비가 추가로 / 발생할 / 있음을 / 알려드립니다.",
+       "y": 124
+      },
+      {
+       "conf": 0.895,
+       "text": "(취소, 반품, / 환불,교환>",
+       "y": 207
+      },
+      {
+       "conf": 0.818,
+       "text": "해외 / 현지에 / 주문접수 / 이후에는 / 교환이나 극 / 취소가 불가",
+       "y": 252
+      },
+      {
+       "conf": 0.809,
+       "text": "합",
+       "y": 294
+      },
+      {
+       "conf": 0.937,
+       "text": "품에 / 문제가 있는  / 경우,문제이 제품을 / 촬영(동영상)",
+       "y": 336
+      },
+      {
+       "conf": 0.864,
+       "text": "셔서 / 문의해주시면 / 면 감사하겠습니다.",
+       "y": 378
+      },
+      {
+       "conf": 0.659,
+       "text": "변 / 인한 / 반품,교환은 / 일정이 / 취소 수수료가",
+       "y": 426
+      },
+      {
+       "conf": 0.959,
+       "text": "발생하며, / 그로 / 인해 / 발생하는 / 배송비는 / 고객님이 부담",
+       "y": 457
+      },
+      {
+       "conf": 0.976,
+       "text": "임을 / 알려드립니다.",
+       "y": 505
+      },
+      {
+       "conf": 0.973,
+       "text": "https:!/smartstore.nave",
+       "y": 623
+      },
+      {
+       "conf": 0.991,
+       "text": "r.com/allyouwant303",
+       "y": 642
+      },
+      {
+       "conf": 0.831,
+       "text": "올유원",
+       "y": 793
+      },
+      {
+       "conf": 0.907,
+       "text": "가족에게 보낸다는 / 그 음으로",
+       "y": 867
+      },
+      {
+       "conf": 0.911,
+       "text": "본 상품은 / 해외 제품으로 부득이 a/s가( / 어려운 점 안내",
+       "y": 917
+      },
+      {
+       "conf": 0.896,
+       "text": "드립니따.",
+       "y": 958
+      },
+      {
+       "conf": 0.835,
+       "text": "개매대행을 / 통하여 / 유통괴는 / 제품이며,'전기",
+       "y": 1042
+      },
+      {
+       "conf": 0.962,
+       "text": "안전관리법'에 파른 / 안전관리대상 제",
+       "y": 1084
+      },
+      {
+       "conf": 0.911,
+       "text": "반품째송비 / 30000원(편도,1 / 단 최초배송비 / I 무료인 경",
+       "y": 1205
+      },
+      {
+       "conf": 0.959,
+       "text": "60000원 부과) / 교환배송비 / 60000(왕복)",
+       "y": 1245
+      },
+      {
+       "conf": 0.936,
+       "text": "올유원에서 / 취급하는 모든 / 제품은",
+       "y": 1326
+      },
+      {
+       "conf": 0.946,
+       "text": "정품입니띠!",
+       "y": 1392
+      },
+      {
+       "conf": 0.989,
+       "text": "https:/lsmartstore.nave",
+       "y": 1705
+      },
+      {
+       "conf": 0.979,
+       "text": "r.com/allyouwant303",
+       "y": 1721
+      }
+     ],
+     "y0": 3595,
+     "y1": 5400
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  }
+ ],
+ "key": "fairwardgolf:naver:101764337:7858513645",
+ "links_sha256": "bae6109cda69e475b36571bc74e510f11a3b592a45bf4ad949c6c94b228b1e00",
+ "product_id": "7858513645",
+ "seconds": 19.2,
+ "skipped": []
+}

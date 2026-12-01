@@ -1,0 +1,382 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500007709:7085629829",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "3 of 3 kept (full 2, rating_only 1); 0 trimmed"
+  },
+  {
+   "code": "multi_pack",
+   "detail": "2 (title 1+1)"
+  },
+  {
+   "code": "paid_addons_left_out",
+   "detail": "1 paid add-ons"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:CR배터리; title: 맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/tmax/products/7085629829",
+  "channel_no": "500007709",
+  "product_id": "7085629829",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "",
+    "value_ko": "티맥스 레이저캐디 S22"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"티맥스 레이저캐디 S22\"]",
+    "naver_variant_id": "39670707207",
+    "options_ko": [],
+    "price_krw": 148000,
+    "price_usd": "148.00",
+    "sku": "FW-e0d1563a0f3a305d1369add8",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 332,
+       "max": 332
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 166g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 6
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": [
+        "39670707207"
+       ]
+      },
+      "also": 1,
+      "compared": {
+       "value": 166,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      },
+      "pack": {
+       "count": 2,
+       "one": 166.0
+      }
+     },
+     "package_weight_g": {
+      "low": 416,
+      "central": 616,
+      "high": 1066,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 450
+      }
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   }
+  ],
+  "pricing": {
+   "base_krw": 148000,
+   "original_krw": 148000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "레이저사용, 방수, 거리보정기능, 핀시커(근거리우선)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "CR배터리"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "166g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 3
+  },
+  "reviews": [
+   {
+    "id": "5108609575",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2026-11-17T11:41:46Z",
+    "writer": "su****",
+    "photos": [
+     "collected/50002788-fixtures/images/7085629829/fairwardgolf-review-image-97427b9fc60e1ee8.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 15,
+    "text_original_ko": "잘 쓸게요 감사합니다",
+    "text_cut": [
+     "filler"
+    ]
+   },
+   {
+    "id": "4984310031",
+    "score": 5,
+    "text_ko": "화질 좋고 측정 잘 되고 작아서 좋아요.",
+    "created_at": "2026-05-26T01:02:04Z",
+    "writer": "om****",
+    "photos": [
+     "collected/50002788-fixtures/images/7085629829/fairwardgolf-review-image-9741807529968b32.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 58
+   },
+   {
+    "id": "4958921432",
+    "score": 5,
+    "text_ko": "기능은 많으나 조작버튼이 단순해서 사용하기 좋네요. 디자인도 좋고 화질도 아주 깨끗합니다",
+    "created_at": "2026-04-21T08:51:57Z",
+    "writer": "om****",
+    "photos": [
+     "collected/50002788-fixtures/images/7085629829/fairwardgolf-review-image-bb407d66bd1ef234.webp",
+     "collected/50002788-fixtures/images/7085629829/fairwardgolf-review-image-b1f68691601270a5.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 64,
+    "text_original_ko": "기능은 많으나 조작버튼이 단순해서 사용하기 좋네요~ 디자인도 좋고 화질도 아주 깨끗합니다~~"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/7085629829/fairwardgolf-7085629829-001-2086768a1d92fa2b.webp",
+    "sha256": "2086768a1d92fa2bd4acaff02f19088fda307889556e3fbb96974edbb9ecab3e",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/7085629829/fairwardgolf-7085629829-002-1efab0b00f04937e.webp",
+    "sha256": "1efab0b00f04937ee35717824d11314ddcfe923ec04e1ab5cc445b5723bc0aab",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/7085629829/fairwardgolf-7085629829-003-1ae9b1e9451702ac.webp",
+    "sha256": "1ae9b1e9451702ac485c45104d49fec8460ef392d8d47cd894836c1fcba0efe9",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.1891892,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주 및 도서산간 추가 배송비용 발생"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20251119_242/1763531805746fvdgb_JPEG/b_TLCS22.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230619_102/16871416201843YQhO_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230619_283/1687141628326ehKzj_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230619_131/1687141636575N7Snd_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_03.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "pack": {
+   "count": 2,
+   "from": "title 1+1"
+  },
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:CR배터리"
+    },
+    {
+     "where": "title",
+     "text": "맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:a54747c01e15ca56",
+   "kind": "title",
+   "ko": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1"
+  },
+  {
+   "id": "fact_value:967e0b5a13a73249",
+   "kind": "fact_value",
+   "ko": "티맥스 레이저캐디 S22"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:89c8a90fa4dfd209",
+   "kind": "spec_value",
+   "ko": "레이저사용, 방수, 거리보정기능, 핀시커(근거리우선)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:d1ab32a2f5f51aad",
+   "kind": "spec_value",
+   "ko": "CR배터리"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:4783306f691135c3",
+   "kind": "spec_value",
+   "ko": "166g"
+  },
+  {
+   "id": "review:a9774170c646941e",
+   "kind": "review",
+   "ko": "화질 좋고 측정 잘 되고 작아서 좋아요."
+  },
+  {
+   "id": "review:0466d262fda315db",
+   "kind": "review",
+   "ko": "기능은 많으나 조작버튼이 단순해서 사용하기 좋네요. 디자인도 좋고 화질도 아주 깨끗합니다"
+  }
+ ]
+}

@@ -647,6 +647,19 @@ def _gender(word: str) -> str | None:
     return "M" if _MALE_RE.search(word) else "F" if _FEMALE_RE.search(word) else None
 
 
+# A lowercase letter glued to a model number ("20i") is the model's, not a word of its own, when the values without it
+# sell the same number bare (2026-11-30, the review of the 92 published rangefinders: Nikon 5535728774 "니콘 쿨샷 20i
+# 골프 거리측정기 Nikon Coolshot 20i GII Golf", 모델 "Coolshot 20i 케이스추가" / "Coolshot 20 케이스추가" / "Coolshot 20i":
+# the note's "i" made the title "Nikon Coolshot 20 GII" while two of three variants are the 20i). The title names one
+# of two models sold; dropping the letter names the other, so no note (title_names_one_variant, specs_name_one_variant).
+def _model_suffix(w: str, having: list[str], lacking: list[str]) -> bool:
+    if not re.fullmatch(r"[a-z]", w):
+        return False
+    numbers = {m.group(1) for v in having for m in re.finditer(rf"(?<![0-9.])(\d+){w}(?![A-Za-z])", v)}
+    return bool(numbers) and all(re.search(rf"(?<![0-9.])\d+{w}(?![A-Za-z])", v) for v in having) and any(
+        re.search(rf"(?<![0-9.]){x}(?![0-9.A-Za-z])", v) for x in numbers for v in lacking)
+
+
 def _names_some(found_in: Callable[[str], bool], options: list[dict[str, Any]],
                 both_genders: bool) -> list[tuple[str, str]]:
     """Words for which `found_in(word)` holds that belong to some values of an axis but not all, when together
@@ -669,6 +682,8 @@ def _names_some(found_in: Callable[[str], bool], options: list[dict[str, Any]],
             if not 0 < len(has) < n or not found_in(w):
                 return False
             lack = [vals[i] for i in range(n) if i not in has]
+            if _model_suffix(w, [vals[i] for i in has], lack):
+                return False
             if _GENDER_RE.match(w):
                 other = _FEMALE_RE if _gender(w) == "M" else _MALE_RE
                 return all(other.search(v) for v in lack)
@@ -772,6 +787,9 @@ _COLOURS = {"블랙": ("Black",), "실버": ("Silver",), "화이트": ("White",)
             "골드": ("Gold",)}
 _COLOUR_KO = {latin.casefold(): ko for ko, latins in _COLOURS.items() for latin in latins}
 _JOIN = r"(?:및|과|와|또는|/|,|&)"
+# a colour word in Hangul (the model row's words hide only these: 블랙 of 블랙이글, 2026-11-30)
+_COLOUR_WORD_KO = re.compile(r"블랙|화이트|레드|블루|그레이|네이비|실버|골드|핑크|그린|옐로|오렌지|퍼플|브라운|베이지|민트|"
+                             r"아이보리|카키|와인")
 
 
 def _joined_hangul(title: str, options: list[dict[str, Any]]) -> str:
@@ -787,26 +805,35 @@ def _joined_hangul(title: str, options: list[dict[str, Any]]) -> str:
     return title
 
 
-def title_one_variant(title: str, options: list[dict[str, Any]], brand: str | None = None) -> list[str]:
+def title_one_variant(title: str, options: list[dict[str, Any]], brand: str | None = None,
+                      model: str | None = None) -> list[str]:
     """Words of the title that fit part of the values only, while the product sells others too ("12종" in the
     title, values 12종 / 9종; "10.5R" with 10.5 / 9 and R / S), as the title writes them, touching ones as one span
     ("XR26"): the translation must not promise that one. A title naming words of two values (여성용 / 남성용)
     names the choice; "선택1" numbering is not a word; a title count can name a part list ("(클럽10개)" with
     "드라이버 유틸 7아이언 퍼터" = 10 / "드라이버 우드 유틸 7아이언 퍼터" = 11: 5182294301). A colour counts in
     either script (블랙 / Black); a Hangul value inside the `brand` as the title writes it is not the value ("블랙"
-    in the brand 블랙티, 12826584649; both 2026-11-17, C47)."""
+    in the brand 블랙티, 12826584649; both 2026-11-17, C47), nor a colour word inside a Hangul word of three syllables
+    or more of the `model` row (모델명) that no value is ("블랙" in 블랙이글, Welsense 13430456197 모델명 "블랙이글 메탈 미니" over
+    the colours "드라이브 블랙" ...; 2026-11-30; a row that repeats the title names nothing apart)."""
     title = re.sub(r"(\d)\s+(?=[A-Za-z]{2,}\b)", r"\1", title or "")         # "13 PCS" -> "13PCS"
     title = _joined_hangul(title, options)
     both = bool(re.search(r"여성|여자", title)) and bool(re.search(r"남성|남자", title))
     in_brand = [(m.start(), m.end()) for m in re.finditer(re.escape(brand), title)] if brand and len(brand) >= 2 else []
+    sold = {re.sub(r"\s+", "", str(v)) for o in options for v in o.get("values_ko") or []}
+    in_model = [(m.start(), m.end()) for word in re.findall(r"[가-힣]{3,}", "" if model_repeats_title(model, title)
+                                                            else model or "") if word not in sold
+                for m in re.finditer(re.escape(word), title)]
 
-    def outside(spans: list[tuple[int, int]]) -> list[tuple[int, int]]:
-        return [x for x in spans if not any(a <= x[0] and x[1] <= b and b - a > x[1] - x[0] for a, b in in_brand)]
+    def outside(spans: list[tuple[int, int]], colour: bool = False) -> list[tuple[int, int]]:
+        around = in_brand + (in_model if colour else [])
+        return [x for x in spans if not any(a <= x[0] and x[1] <= b and b - a > x[1] - x[0] for a, b in around)]
 
     def found(w: str) -> bool:
         if in_text(w, title):
-            if re.fullmatch(r"[가-힣]+", w) and in_brand and w != brand:
-                return bool(outside([m.span() for m in re.finditer(_word_pattern(w), title)]))
+            colour = bool(_COLOUR_WORD_KO.search(w))
+            if re.fullmatch(r"[가-힣]+", w) and (in_brand or colour and in_model) and w != brand:
+                return bool(outside([m.span() for m in re.finditer(_word_pattern(w), title)], colour))
             return True
         if w in _COLOURS:
             pattern = r"(?<![A-Za-z])(?:" + "|".join(_COLOURS[w]) + r")(?![A-Za-z])"
@@ -815,7 +842,7 @@ def title_one_variant(title: str, options: list[dict[str, Any]], brand: str | No
         else:
             return False
         return any(not re.match(r"\s*" + _JOIN, title[b:]) and not re.search(_JOIN + r"\s*$", title[:a])
-                   for a, b in outside([m.span() for m in re.finditer(pattern, title, re.I)]))
+                   for a, b in outside([m.span() for m in re.finditer(pattern, title, re.I)], True))
 
     hits = _names_some(found, options, both)
     whole = value_spans(title, options)

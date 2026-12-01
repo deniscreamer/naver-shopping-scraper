@@ -1,0 +1,688 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101649438:7073215624",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 5, short 3); 2 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "package_height_mm 2/2, package_length_mm 2/2, package_width_mm 2/2"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/jefitstore/products/7073215624",
+  "channel_no": "101649438",
+  "product_id": "7073215624",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[제핏] 비시크 골프거리측정기 + 하드케이스포함",
+  "brand_ko": "제핏",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "민트",
+     "그레이"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"민트\"]",
+    "naver_variant_id": "24924924182",
+    "options_ko": [
+     "민트"
+    ],
+    "price_krw": 313000,
+    "price_usd": "313.00",
+    "sku": "FW-114fb04284d1ef10221594a0",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 150.0,
+       "max": 150.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 150g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 11
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 1
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "value": {
+       "min": 150,
+       "max": 150
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated box size",
+      "quote": "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x 59mm",
+      "compared": {
+       "value": 180,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_width_mm": {
+      "value": {
+       "min": 97,
+       "max": 97
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated box size",
+      "quote": "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x 59mm",
+      "compared": {
+       "value": 130,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_height_mm": {
+      "value": {
+       "min": 59,
+       "max": 59
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated box size",
+      "quote": "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x 59mm",
+      "compared": {
+       "value": 80,
+       "source": "category_default",
+       "confidence": 1
+      }
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"그레이\"]",
+    "naver_variant_id": "24924924183",
+    "options_ko": [
+     "그레이"
+    ],
+    "price_krw": 313000,
+    "price_usd": "313.00",
+    "sku": "FW-a9f0905d7d5156ad5591a048",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 150.0,
+       "max": 150.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 150g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 11
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 1
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "value": {
+       "min": 150,
+       "max": 150
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated box size",
+      "quote": "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x 59mm",
+      "compared": {
+       "value": 180,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_width_mm": {
+      "value": {
+       "min": 97,
+       "max": 97
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated box size",
+      "quote": "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x 59mm",
+      "compared": {
+       "value": 130,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_height_mm": {
+      "value": {
+       "min": 59,
+       "max": 59
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated box size",
+      "quote": "제품 규격 / 98 x 67 x 36mm / 박스규격 / 150 x 97 x 59mm",
+      "compared": {
+       "value": 80,
+       "source": "category_default",
+       "confidence": 1
+      }
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 313000,
+   "original_krw": 330000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "베프컴"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "제핏"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "JIFET-BEF-G01"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, 거리우선모드, USB충전식, 백라이트, 방수, 레이저사용, 손떨림보정, 거리보정기능, 졸트(진동)기능, 연속스캔, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2022년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "150g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.63,
+   "count": 8
+  },
+  "reviews": [
+   {
+    "id": "4565051503",
+    "score": 5,
+    "text_ko": "잘쓰고있습니다. 좋네요",
+    "created_at": "2024-09-26T01:12:37Z",
+    "writer": "mhj4****",
+    "photos": [
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-14fc3933bc0f269b.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 17,
+    "text_original_ko": "잘쓰고있습니다~ 좋네요"
+   },
+   {
+    "id": "4540573142",
+    "score": 5,
+    "text_ko": "주말에 잘써볼게요!",
+    "created_at": "2024-08-21T06:08:55Z",
+    "writer": "mhj4****",
+    "photos": [
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-b9f6fb2b356fd75c.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 17,
+    "text_original_ko": "빠른배송 감사합니다 주말에 잘써볼게요!",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4464462939",
+    "score": 4,
+    "text_ko": "오 사무실에서 사용도하고 필드에나가서 사용할게요",
+    "created_at": "2024-04-18T14:00:05Z",
+    "writer": "lim9***",
+    "photos": [
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-0494c5c340031d47.webp",
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-4b4d698273809ece.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 20,
+    "text_original_ko": "오 사무실에서 사용도하고 필드에나가서 사용할게요~~"
+   },
+   {
+    "id": "4423107545",
+    "score": 4,
+    "text_ko": "단순한 조작법으로 편하게 사용하고 있습니다",
+    "created_at": "2024-02-09T01:34:04Z",
+    "writer": "astr*****",
+    "photos": [
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-425e0edd4078493f.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-avatar-fdbdbfa9e2359f56.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 39
+   },
+   {
+    "id": "4381006202",
+    "score": 4,
+    "text_ko": "처음 사용하는 기기입니다. 가벼운 본체, 단단한 케이스, 직관적인 디스플레이 입니다.",
+    "created_at": "2023-12-02T08:34:54Z",
+    "writer": "astr*****",
+    "photos": [
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-7b00beb9a1f15358.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-avatar-fdbdbfa9e2359f56.webp",
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 63,
+    "text_original_ko": "처음 사용하는 기기입니다. 가벼운 본체, 단단한 케이스, 빠른 배송, 직관적인 디스플레이 입니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4374369888",
+    "score": 5,
+    "text_ko": "거리정확도와 선명도가 맘에드네요",
+    "created_at": "2023-11-22T04:23:22Z",
+    "writer": "reds*****",
+    "photos": [
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-b93402e299992e8a.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 58
+   },
+   {
+    "id": "4090033269",
+    "score": 5,
+    "text_ko": "거리측정반응속도 짱이에요\n거의 실시간",
+    "created_at": "2022-09-23T23:30:25Z",
+    "writer": "wjso****",
+    "photos": [
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-4c60127ff31c4189.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 2,
+    "text_grade": "full",
+    "text_quality": 59,
+    "text_original_ko": "거리측정반응속도 짱이에요\n거의 실시간~~~"
+   },
+   {
+    "id": "4076690731",
+    "score": 5,
+    "text_ko": "상품 받았는데 컬러가 너무 예쁘네요.\n사이즈도 작아서 손에 쏙\n가벼워서 휴대하기에 너무 좋아요. %\n배프로님 추천 상품이니 기대해볼게요",
+    "created_at": "2022-09-02T07:11:06Z",
+    "writer": "girl********",
+    "photos": [
+     "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-image-4d3545a831e13804.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/7073215624/fairwardgolf-review-avatar-80708752324da434.webp",
+    "tier": "small",
+    "likes": 2,
+    "text_grade": "full",
+    "text_quality": 88,
+    "text_original_ko": "상품 받았는데 컬러가 너무 예쁘네요~\n사이즈도 작아서 손에 쏙~\n가벼워서 휴대하기에 너무 좋아요~^^%\n배프로님 추천 상품이니 기대해볼게요~ㅎ"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/7073215624/fairwardgolf-7073215624-001-4d6cdc854ecc4257.webp",
+    "sha256": "4d6cdc854ecc4257c4d92882b0db9de725e710966badd5b6a4c19fe0bbb501ff",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/7073215624/fairwardgolf-7073215624-002-814261f9a29c80fa.webp",
+    "sha256": "814261f9a29c80fae4a979cf6c0332191fd11e0b838ba5dc15f45869e9729cf1",
+    "width": 1440,
+    "height": 1180
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/7073215624/fairwardgolf-7073215624-003-e40fe60d794c95c8.webp",
+    "sha256": "e40fe60d794c95c8534733ef0feb09bbf4efa93a83a2dd075948f32367e26f6a",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/7073215624/fairwardgolf-7073215624-004-21bfc04b3e8042fb.webp",
+    "sha256": "21bfc04b3e8042fbe80f3f8fc6920cbcde91ada485922c50c12ba6118f9c2319",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/7073215624/fairwardgolf-7073215624-005-ef86c7d1ee5639ce.webp",
+    "sha256": "ef86c7d1ee5639ce4a95b8235a039e4cdffb2be7c83d2e883be22de530ba442e",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/7073215624/fairwardgolf-7073215624-006-934a940e64dd1b99.webp",
+    "sha256": "934a940e64dd1b998b4319c7ed751297ba951f2934074a2ce08662d091587a53",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/7073215624/fairwardgolf-7073215624-007-d01245544ac2709b.webp",
+    "sha256": "d01245544ac2709bb2522a73c6c85341a07cffcd39bcead6a54b0f01f0dda612",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 5000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20230125_148/1674621349640WoSn3_JPEG/1_01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_7/1674621396392TEKxu_JPEG/1_02.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_265/1674621396381VTEIO_JPEG/1_03.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_95/1674621396317Cc4sS_JPEG/1_04.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_135/1674621396344E1Xog_JPEG/1_05.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_232/1674621396374Xzu2D_JPEG/1_06.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_3/1674621408547MPFEL_GIF/1_07_09%EC%9B%80%EC%A7%A4.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20230125_74/1674621408143Y7iro_JPEG/1_10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_170/167462140815661n8m_JPEG/1_11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_139/1674621408198kDwmt_JPEG/1_12.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_185/16746214081637uLRo_JPEG/1_13.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_156/1674621408173G77B7_JPEG/1_14.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_242/1674621408433x9DJt_JPEG/1_15.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_136/1674621408464PJP46_JPEG/1_16.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230125_264/1674621408505VsFJ5_JPEG/1_17.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20230213_129/16762639752384iExO_PNG/refund_notice_golfranger860.png?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "radio": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "[제핏] 비시크 골프거리측정기 + 하드케이스포함"
+    },
+    {
+     "where": "notice",
+     "text": "KC 인증정보:R-R-BeF-JEFIT-BEF-G01"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:9af31adbc9646a08",
+   "kind": "title",
+   "ko": "[제핏] 비시크 골프거리측정기 + 하드케이스포함"
+  },
+  {
+   "id": "brand:62ba173ce8c90920",
+   "kind": "brand",
+   "ko": "제핏"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:21e6a90932fb328d",
+   "kind": "option_value",
+   "ko": "민트"
+  },
+  {
+   "id": "option_value:bd53a7367d81c004",
+   "kind": "option_value",
+   "ko": "그레이"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:f9a7ddf162d70ee3",
+   "kind": "spec_value",
+   "ko": "베프컴"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:62ba173ce8c90920",
+   "kind": "spec_value",
+   "ko": "제핏"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:0b55e810be4d50cf",
+   "kind": "spec_value",
+   "ko": "JIFET-BEF-G01"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:ae40a53465b2432b",
+   "kind": "spec_value",
+   "ko": "비거리측정, 거리우선모드, USB충전식, 백라이트, 방수, 레이저사용, 손떨림보정, 거리보정기능, 졸트(진동)기능, 연속스캔, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:1bb71fabcfb2e7d7",
+   "kind": "spec_value",
+   "ko": "2022년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:c7b674ef249f8521",
+   "kind": "spec_value",
+   "ko": "150g"
+  },
+  {
+   "id": "review:fcbccc34432ee3a9",
+   "kind": "review",
+   "ko": "잘쓰고있습니다. 좋네요"
+  },
+  {
+   "id": "review:eb6e09897d942a36",
+   "kind": "review",
+   "ko": "주말에 잘써볼게요!"
+  },
+  {
+   "id": "review:7cfdfbeff88e8589",
+   "kind": "review",
+   "ko": "오 사무실에서 사용도하고 필드에나가서 사용할게요"
+  },
+  {
+   "id": "review:90662259e81d2de0",
+   "kind": "review",
+   "ko": "단순한 조작법으로 편하게 사용하고 있습니다"
+  },
+  {
+   "id": "review:207578fd498fa1ed",
+   "kind": "review",
+   "ko": "처음 사용하는 기기입니다. 가벼운 본체, 단단한 케이스, 직관적인 디스플레이 입니다."
+  },
+  {
+   "id": "review:26207b90e3d477bf",
+   "kind": "review",
+   "ko": "거리정확도와 선명도가 맘에드네요"
+  },
+  {
+   "id": "review:8969f7a1807584e8",
+   "kind": "review",
+   "ko": "거리측정반응속도 짱이에요\n거의 실시간"
+  },
+  {
+   "id": "review:85de74ee52e36496",
+   "kind": "review",
+   "ko": "상품 받았는데 컬러가 너무 예쁘네요.\n사이즈도 작아서 손에 쏙\n가벼워서 휴대하기에 너무 좋아요. %\n배프로님 추천 상품이니 기대해볼게요"
+  }
+ ]
+}

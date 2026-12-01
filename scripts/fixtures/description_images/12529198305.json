@@ -1,0 +1,1219 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 402266,
+   "height": 1239,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/385f/193bb265de318a9264cb87c2966d9dbf30aa282eecb85407d227e0a056cc.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "CCAGU",
+       "y": 9
+      },
+      {
+       "conf": 0.939,
+       "text": "골프 전용 설계",
+       "y": 796
+      },
+      {
+       "conf": 0.904,
+       "text": "튼튼하고 / 콤팩트하고 / 인체공학적 / 정밀하고",
+       "y": 1095
+      },
+      {
+       "conf": 0.907,
+       "text": "내구성우수 / 휴대성 강함 / 그립 / 지속력우수",
+       "y": 1123
+      }
+     ],
+     "y0": 0,
+     "y1": 1239
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 266633,
+   "height": 1258,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/b1ef/aa685622690d651a39af7f25e7d67ad13346f5e1623c32ee33d76f71530e.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "야외측정",
+       "y": 151
+      },
+      {
+       "conf": 0.968,
+       "text": "1500m 까지가능해요!",
+       "y": 233
+      },
+      {
+       "conf": 0.999,
+       "text": "야외용 레이저 거리측정기",
+       "y": 364
+      },
+      {
+       "conf": 0.885,
+       "text": "초고화질 6배 줌 망원경",
+       "y": 415
+      },
+      {
+       "conf": 0.965,
+       "text": "정밀 거리 측정+골프 모드+다층 코팅 렌즈",
+       "y": 946
+      }
+     ],
+     "y0": 0,
+     "y1": 1258
+    }
+   ],
+   "status": "read",
+   "width": 779
+  },
+  {
+   "bytes": 100567,
+   "height": 1229,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/462e/ea444164f8392e4d0a96d116e18c2930c70c48b19fba0897ef0381486bfa.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "CCAGU",
+       "y": 80
+      },
+      {
+       "conf": 1.0,
+       "text": "실용적인 측정",
+       "y": 157
+      },
+      {
+       "conf": 0.973,
+       "text": "더 많은 기능 제공",
+       "y": 248
+      },
+      {
+       "conf": 0.975,
+       "text": "다양한 모드,동일한 정확도",
+       "y": 366
+      },
+      {
+       "conf": 0.997,
+       "text": "M / M",
+       "y": 548
+      },
+      {
+       "conf": 0.999,
+       "text": "M / M/Y",
+       "y": 565
+      },
+      {
+       "conf": 0.914,
+       "text": "거리 측정 / 수평거리 / 수직 높이 / 단위변경",
+       "y": 646
+      },
+      {
+       "conf": 0.959,
+       "text": "6배광학줌 / 진동알림 / 눈안전 / 초장시간 배터리",
+       "y": 884
+      },
+      {
+       "conf": 0.921,
+       "text": "골프모드 / 거리 보정 / 눈안전",
+       "y": 1111
+      }
+     ],
+     "y0": 0,
+     "y1": 1229
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 250939,
+   "height": 1765,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/8714/393fee795a5320fbdcdcce4a46e0c722559c11fc8fb74239f4d670f81fa2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "다양한 측정 모드",
+       "y": 64
+      },
+      {
+       "conf": 0.983,
+       "text": "다양한 분야에 적용 가능",
+       "y": 137
+      },
+      {
+       "conf": 0.926,
+       "text": "골프,사냥전력,임업등야외활동및 측정작업에최적화",
+       "y": 235
+      },
+      {
+       "conf": 0.907,
+       "text": "골프 탄도 보정 기능",
+       "y": 400
+      },
+      {
+       "conf": 0.914,
+       "text": "타겟 자동추적",
+       "y": 712
+      },
+      {
+       "conf": 0.96,
+       "text": "단일거리 측정 / 연속측정모드",
+       "y": 1026
+      },
+      {
+       "conf": 0.99,
+       "text": "393m",
+       "y": 1100
+      },
+      {
+       "conf": 0.997,
+       "text": "423m / 378m",
+       "y": 1166
+      },
+      {
+       "conf": 0.996,
+       "text": "343m",
+       "y": 1229
+      },
+      {
+       "conf": 0.938,
+       "text": "높이 측정 기능 / 각도측정기능",
+       "y": 1338
+      },
+      {
+       "conf": 0.529,
+       "text": "Woos",
+       "y": 1426
+      }
+     ],
+     "y0": 0,
+     "y1": 1765
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 154225,
+   "height": 1404,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/3fba/b7845f84cde9be2ace2a7c82a0de9511c42cd40b0997318cffbde0bc64da.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.951,
+       "text": "광각 대형 시야",
+       "y": 177
+      },
+      {
+       "conf": 0.997,
+       "text": "고투과율 렌즈",
+       "y": 254
+      },
+      {
+       "conf": 0.964,
+       "text": "대물렌즈 MAX,다층 코팅 정밀도 향상을 위한",
+       "y": 349
+      },
+      {
+       "conf": 0.977,
+       "text": "코팅 처리된 유리 렌즈 관측 성능 강화",
+       "y": 386
+      },
+      {
+       "conf": 0.995,
+       "text": "24mm대물렌즈",
+       "y": 788
+      },
+      {
+       "conf": 0.883,
+       "text": "6.5°시야각",
+       "y": 853
+      },
+      {
+       "conf": 0.96,
+       "text": "HIGH",
+       "y": 1037
+      },
+      {
+       "conf": 0.999,
+       "text": "독립형수신기",
+       "y": 1213
+      }
+     ],
+     "y0": 0,
+     "y1": 1404
+    }
+   ],
+   "status": "read",
+   "width": 779
+  },
+  {
+   "bytes": 229839,
+   "height": 1535,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/1b93/a00209b57ae94b588e69a45656e018d6dade0fb53a9075912b3473b158b9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "적외선 펄스 레이저",
+       "y": 126
+      },
+      {
+       "conf": 0.985,
+       "text": "1.5km밖도 한 번에 측정",
+       "y": 200
+      },
+      {
+       "conf": 0.967,
+       "text": "+Dx0.23",
+       "y": 367
+      },
+      {
+       "conf": 0.857,
+       "text": "1,500m / ±1.0",
+       "y": 371
+      },
+      {
+       "conf": 0.997,
+       "text": "측정범위 / 측정정확도",
+       "y": 431
+      },
+      {
+       "conf": 0.962,
+       "text": "|||",
+       "y": 691
+      },
+      {
+       "conf": 0.944,
+       "text": "5nm / 적외선 파장대역",
+       "y": 1051
+      },
+      {
+       "conf": 0.555,
+       "text": ".",
+       "y": 1294
+      },
+      {
+       "conf": 0.967,
+       "text": "Measure / P1:mean(C1)",
+       "y": 1405
+      },
+      {
+       "conf": 0.853,
+       "text": "value / 2.025 V",
+       "y": 1418
+      },
+      {
+       "conf": 0.957,
+       "text": "mean / 2.018996 V",
+       "y": 1427
+      },
+      {
+       "conf": 0.963,
+       "text": "min / 2.015V",
+       "y": 1439
+      },
+      {
+       "conf": 0.915,
+       "text": "max / 2.025 V",
+       "y": 1452
+      },
+      {
+       "conf": 0.987,
+       "text": "sdev / 2.980mV",
+       "y": 1459
+      },
+      {
+       "conf": 0.997,
+       "text": "num / 15",
+       "y": 1475
+      },
+      {
+       "conf": 0.994,
+       "text": "status",
+       "y": 1486
+      },
+      {
+       "conf": 0.75,
+       "text": "DC1M / -46 μs / G1DC",
+       "y": 1496
+      },
+      {
+       "conf": 0.825,
+       "text": "2.00 VIdiv / 100 μs/di / 2.00V",
+       "y": 1509
+      },
+      {
+       "conf": 0.886,
+       "text": "-2.00 V oftset / 1.00 MS  1.00 GS/s",
+       "y": 1519
+      }
+     ],
+     "y0": 0,
+     "y1": 1535
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 159883,
+   "height": 1539,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/5c06/65bce692cb9a888e43cd02ecb60e5d7b6229fa4d7505cecb304398bd2fff.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "증강 투과 그린 코팅",
+       "y": 133
+      },
+      {
+       "conf": 0.921,
+       "text": "6배 / 즘,선명함 그대로",
+       "y": 205
+      },
+      {
+       "conf": 0.994,
+       "text": "1",
+       "y": 1178
+      },
+      {
+       "conf": 0.999,
+       "text": "2배 / 4배 / 6배",
+       "y": 1356
+      },
+      {
+       "conf": 0.948,
+       "text": "더욱사실적인색감 / 향상된밝기표현 / 극대화된 선명도",
+       "y": 1414
+      }
+     ],
+     "y0": 0,
+     "y1": 1539
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 228373,
+   "height": 1183,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/48aa/de121b7f184063ab22c98833826413e47e2a6f049a548442eec991ac8673.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "골프 탄도 보정 시스템",
+       "y": 107
+      },
+      {
+       "conf": 0.99,
+       "text": "정밀 탄도 계산으로 완벽한 샷 컨트롤",
+       "y": 194
+      }
+     ],
+     "y0": 0,
+     "y1": 1183
+    }
+   ],
+   "status": "read",
+   "width": 779
+  },
+  {
+   "bytes": 123477,
+   "height": 1560,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/4b50/48959ccc5b7304e6fadc7f59d2a7aa6f20e1c5a6cec70cf2925f348ed9f3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "프라이머리 타겟 록온",
+       "y": 155
+      },
+      {
+       "conf": 0.998,
+       "text": "손쉬운 피사체 추적",
+       "y": 230
+      },
+      {
+       "conf": 0.773,
+       "text": "$8$",
+       "y": 832
+      },
+      {
+       "conf": 0.974,
+       "text": "m",
+       "y": 937
+      },
+      {
+       "conf": 0.943,
+       "text": "물체를 성공적으로 잠갔을때,기기는",
+       "y": 1325
+      },
+      {
+       "conf": 0.564,
+       "text": "<8} / 진동을통해피드백을 제공하여현재",
+       "y": 1359
+      },
+      {
+       "conf": 0.953,
+       "text": "데이터의 신뢰성을 확보합니다.",
+       "y": 1391
+      }
+     ],
+     "y0": 0,
+     "y1": 1560
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 101399,
+   "height": 1197,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/bbf4/3c37d5e612a799a9a9ad92674452a2dfdbc589adfd4947cde0d039877f38.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "6°굴절 조절 회전식 포커싱",
+       "y": 122
+      },
+      {
+       "conf": 0.992,
+       "text": "안경 없이 선명한 관찰",
+       "y": 183
+      },
+      {
+       "conf": 0.939,
+       "text": "근시와 노안사용자도 안경없이맨눈으로관찰가능하며,",
+       "y": 271
+      },
+      {
+       "conf": 0.903,
+       "text": "도수 조절로 시야를 자유롭게 조정할 수 있습니다.",
+       "y": 296
+      },
+      {
+       "conf": 0.899,
+       "text": "Golf Range / GREAT SH",
+       "y": 687
+      },
+      {
+       "conf": 0.997,
+       "text": "HD&S",
+       "y": 772
+      }
+     ],
+     "y0": 0,
+     "y1": 1197
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 105017,
+   "height": 1401,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/3982/542c305a12c946f262ad72d3f696b2b971e78f624939ee4b1c6001f2f151.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "USB 리튬 배터리 / |직충전",
+       "y": 183
+      },
+      {
+       "conf": 0.998,
+       "text": "저전력 설계로 장시간 사용 가능",
+       "y": 269
+      },
+      {
+       "conf": 0.993,
+       "text": "750 / mAh",
+       "y": 390
+      },
+      {
+       "conf": 0.996,
+       "text": "배터리용량",
+       "y": 453
+      },
+      {
+       "conf": 0.919,
+       "text": "10,000",
+       "y": 524
+      },
+      {
+       "conf": 0.943,
+       "text": "초저전력 소비",
+       "y": 583
+      },
+      {
+       "conf": 0.986,
+       "text": "30,000회",
+       "y": 657
+      },
+      {
+       "conf": 0.953,
+       "text": "완충시 사용횟수",
+       "y": 715
+      }
+     ],
+     "y0": 0,
+     "y1": 1401
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 133887,
+   "height": 1756,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/80f9/dfc8019a58e05c0e513f9050e4f32043c2168c1d32ca5ab9093bdd31fdb2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "다양한 측정 모드",
+       "y": 100
+      },
+      {
+       "conf": 0.873,
+       "text": "거리 측정,각도측정,높이 측정,두점높이 측정,측정잠금,경사보정.",
+       "y": 204
+      },
+      {
+       "conf": 0.903,
+       "text": "다양한 상황에 맞춰 한 번의 클릭으로 간편하게 전환 가능.",
+       "y": 241
+      },
+      {
+       "conf": 0.824,
+       "text": "+ / 22",
+       "y": 525
+      },
+      {
+       "conf": 0.999,
+       "text": "45",
+       "y": 577
+      },
+      {
+       "conf": 0.938,
+       "text": "1693m",
+       "y": 599
+      },
+      {
+       "conf": 0.966,
+       "text": "직선 거리 측정",
+       "y": 653
+      },
+      {
+       "conf": 0.895,
+       "text": "45' / 관측자와 목표물사이의 직선",
+       "y": 677
+      },
+      {
+       "conf": 0.894,
+       "text": "거리 값을 측정합니다.",
+       "y": 720
+      },
+      {
+       "conf": 0.726,
+       "text": "+",
+       "y": 972
+      },
+      {
+       "conf": 0.96,
+       "text": "145m",
+       "y": 1037
+      },
+      {
+       "conf": 0.73,
+       "text": "693m / 수직 거리 측정",
+       "y": 1123
+      },
+      {
+       "conf": 0.863,
+       "text": "V / 관측자와목표물사이의상대적인",
+       "y": 1161
+      },
+      {
+       "conf": 0.96,
+       "text": "수직거리를 측정합니다",
+       "y": 1191
+      },
+      {
+       "conf": 0.533,
+       "text": "$",
+       "y": 1480
+      },
+      {
+       "conf": 0.929,
+       "text": "골프측정 모드",
+       "y": 1519
+      },
+      {
+       "conf": 0.954,
+       "text": "6.5 / m / 골프비행궤적알고리즘을활용하여",
+       "y": 1557
+      },
+      {
+       "conf": 0.932,
+       "text": "스윙 보정거리를빠르게계산하고,",
+       "y": 1589
+      },
+      {
+       "conf": 0.973,
+       "text": "골퍼에게권장타구거리를제공합니다.",
+       "y": 1613
+      },
+      {
+       "conf": 0.939,
+       "text": "6.7m",
+       "y": 1616
+      }
+     ],
+     "y0": 0,
+     "y1": 1756
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 90316,
+   "height": 846,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/a99d/0f0ab7c34dd704a475db6c49fa88b6ecd44bfe3aed3bf3afbb551a715133.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.974,
+       "text": "경사가양(+)일때,비거리는더멀어진다",
+       "y": 24
+      },
+      {
+       "conf": 0.96,
+       "text": "거리:AB간격=AC간격실제거리대로쳤을때,공의궤적은1번처럼날아가지만,경사가",
+       "y": 64
+      },
+      {
+       "conf": 0.929,
+       "text": "양(+)일경우실제로는D지점까지만날아갑니다.B지점에 도달하려면2번 궤적처럼쳐야 하며,",
+       "y": 87
+      },
+      {
+       "conf": 0.904,
+       "text": "이때의 비행 거리는 AE간격이 되어야 합니다.",
+       "y": 110
+      },
+      {
+       "conf": 0.99,
+       "text": "실선:보정된궤적 / 점선:원래궤적",
+       "y": 149
+      },
+      {
+       "conf": 1.0,
+       "text": "2",
+       "y": 183
+      },
+      {
+       "conf": 1.0,
+       "text": "B",
+       "y": 222
+      },
+      {
+       "conf": 0.686,
+       "text": "실제거리 / 0",
+       "y": 257
+      },
+      {
+       "conf": 0.964,
+       "text": "'A",
+       "y": 338
+      },
+      {
+       "conf": 0.958,
+       "text": "경사가음(-)일때,비거리는더짧아진다",
+       "y": 396
+      },
+      {
+       "conf": 0.945,
+       "text": "거리: AB간격=AC간격실제거리대로쳤을때, 공의궤적은1번처럼날아가지만,경사가음(-)일",
+       "y": 436
+      },
+      {
+       "conf": 0.944,
+       "text": "경우실제로는D지점까지만날아갑니다.B지점에도달하려면2번 궤적처럼쳐야 하며,이때의",
+       "y": 458
+      },
+      {
+       "conf": 0.914,
+       "text": "비행 거리는 AE간격이 되어야 합니다.",
+       "y": 483
+      },
+      {
+       "conf": 0.987,
+       "text": "실선:보정된궤적 / 점선:원래궤적",
+       "y": 510
+      },
+      {
+       "conf": 0.999,
+       "text": "2",
+       "y": 542
+      },
+      {
+       "conf": 0.998,
+       "text": "1",
+       "y": 567
+      },
+      {
+       "conf": 0.503,
+       "text": "E / C",
+       "y": 633
+      },
+      {
+       "conf": 0.998,
+       "text": "실제거리",
+       "y": 661
+      },
+      {
+       "conf": 0.997,
+       "text": "B / D",
+       "y": 725
+      }
+     ],
+     "y0": 0,
+     "y1": 846
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 92499,
+   "height": 1133,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/01fa/59c863e0469148c70e509f533b9978ea673e526942b5d4a0a91adefbb751.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "제품 정보",
+       "y": 38
+      },
+      {
+       "conf": 0.987,
+       "text": "제품 외관",
+       "y": 223
+      },
+      {
+       "conf": 0.997,
+       "text": "Type-C",
+       "y": 328
+      },
+      {
+       "conf": 0.994,
+       "text": "충전포트",
+       "y": 363
+      },
+      {
+       "conf": 0.995,
+       "text": "아이피스",
+       "y": 510
+      },
+      {
+       "conf": 0.999,
+       "text": "고도모드키",
+       "y": 554
+      },
+      {
+       "conf": 0.999,
+       "text": "모드키",
+       "y": 614
+      },
+      {
+       "conf": 1.0,
+       "text": "전원/측정키",
+       "y": 657
+      },
+      {
+       "conf": 0.935,
+       "text": "포커스 조절링 / 레이저발사렌즈",
+       "y": 746
+      },
+      {
+       "conf": 0.963,
+       "text": "스트랩 고리",
+       "y": 883
+      },
+      {
+       "conf": 0.922,
+       "text": "Golt Rangefinder",
+       "y": 905
+      },
+      {
+       "conf": 0.793,
+       "text": "GREAT SHOT-1800 / HOESTABILIZED",
+       "y": 926
+      },
+      {
+       "conf": 0.957,
+       "text": "레이저 수신 렌즈",
+       "y": 961
+      }
+     ],
+     "y0": 0,
+     "y1": 1133
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 153394,
+   "height": 1251,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/ced9/80440fa995e6d089e32bf84b2ffe79d5ce5e2204dfc0bcf29d5a15ff7697.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "제품제원",
+       "y": 34
+      },
+      {
+       "conf": 0.995,
+       "text": "제품모델명:BRT-1500",
+       "y": 114
+      },
+      {
+       "conf": 0.979,
+       "text": "레이저타입:적외선레이저",
+       "y": 168
+      },
+      {
+       "conf": 0.923,
+       "text": "거리측정 정밀도: +(1.0m+D*0.2%)",
+       "y": 228
+      },
+      {
+       "conf": 1.0,
+       "text": "거리측정범위:3-1500",
+       "y": 290
+      },
+      {
+       "conf": 0.988,
+       "text": "디스플레이패널:고투과LCD",
+       "y": 349
+      },
+      {
+       "conf": 0.998,
+       "text": "파장:905+5nm",
+       "y": 406
+      },
+      {
+       "conf": 0.983,
+       "text": "안전등급:class1",
+       "y": 466
+      },
+      {
+       "conf": 0.997,
+       "text": "측정기능:거리측정/높이측정/각도측정/잠금측정/구배보상",
+       "y": 527
+      },
+      {
+       "conf": 0.988,
+       "text": "대물렌즈구경:21mm",
+       "y": 585
+      },
+      {
+       "conf": 0.955,
+       "text": "접안렌즈구경:15.0mm",
+       "y": 643
+      },
+      {
+       "conf": 0.868,
+       "text": "배율: (6.0±5%)X",
+       "y": 705
+      },
+      {
+       "conf": 0.977,
+       "text": "출경:3.70.5mm",
+       "y": 764
+      },
+      {
+       "conf": 0.876,
+       "text": "시야:7.0°± 5%",
+       "y": 823
+      },
+      {
+       "conf": 0.983,
+       "text": "전원공급:Type-C 5V/2A900mAH",
+       "y": 883
+      },
+      {
+       "conf": 0.953,
+       "text": "제품중량: 약1629",
+       "y": 941
+      },
+      {
+       "conf": 0.891,
+       "text": "방수:IP54",
+       "y": 998
+      },
+      {
+       "conf": 0.971,
+       "text": "제품사이즈: 99.5*75*44mm",
+       "y": 1057
+      },
+      {
+       "conf": 0.976,
+       "text": "풀가동 횟수:32,000회(근거리)19,000회(원거리)",
+       "y": 1120
+      }
+     ],
+     "y0": 0,
+     "y1": 1251
+    }
+   ],
+   "status": "read",
+   "width": 779
+  },
+  {
+   "bytes": 59027,
+   "height": 899,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/d680/9b33b24a8eb4bb67047f42fef1dedf1172d50fd5c24cab2663ed113dea44.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "다양한 색상 선택 가능",
+       "y": 132
+      },
+      {
+       "conf": 0.869,
+       "text": "Gl Rangefinder",
+       "y": 513
+      },
+      {
+       "conf": 0.911,
+       "text": "●아이보리화이트 / 미스터리 블랙",
+       "y": 728
+      }
+     ],
+     "y0": 0,
+     "y1": 899
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 90733,
+   "height": 1349,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/a21c/487c16e3845adc3b6db6ee5400608a77d0f7983a4bc4a8fcc19459ee1fb2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.919,
+       "text": "제품 전시",
+       "y": 23
+      },
+      {
+       "conf": 0.879,
+       "text": "Golf Rangefinder / GREAT SHOT-1800",
+       "y": 990
+      },
+      {
+       "conf": 0.889,
+       "text": "HDSSTABILIZED",
+       "y": 1033
+      }
+     ],
+     "y0": 0,
+     "y1": 1349
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 91254,
+   "height": 1190,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/7a39/96276b5c950829c18dbcab9d621a2fe27d76f6a9d3734c67741423f37163.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1190
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 60828,
+   "height": 635,
+   "host": "seller",
+   "link": "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/f119/69339de3ceb82e25aa53672fa16bb5e73e67aaabe72b32068c35f72d7665.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "Golf Rangefinder",
+       "y": 274
+      },
+      {
+       "conf": 0.994,
+       "text": "GREAT SHOT-1500",
+       "y": 303
+      },
+      {
+       "conf": 0.992,
+       "text": "HD&STABILIZED",
+       "y": 320
+      },
+      {
+       "conf": 0.814,
+       "text": "PRECI",
+       "y": 477
+      }
+     ],
+     "y0": 0,
+     "y1": 635
+    }
+   ],
+   "status": "read",
+   "width": 779
+  },
+  {
+   "bytes": 249006,
+   "height": 720,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251012_252/1760238707689nfvmR_PNG/IMG_4921.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "판매 / 방식",
+       "y": 71
+      },
+      {
+       "conf": 0.927,
+       "text": "공지 안내",
+       "y": 152
+      },
+      {
+       "conf": 0.944,
+       "text": "안녕하세요,원작 판매자님!우리 스토어는 리셀 판매 방식 기반 스토어로써 판매자",
+       "y": 264
+      },
+      {
+       "conf": 0.987,
+       "text": "님의 상품을 판매한 뒤 주문이 발생하면 해당 상품을 온라인 소매 가격 그대로 판매",
+       "y": 292
+      },
+      {
+       "conf": 0.931,
+       "text": "자님의 오픈마켓 스토어에서 재구매를 진행합니다.소비자와 판매자와 우리 스토",
+       "y": 316
+      },
+      {
+       "conf": 0.895,
+       "text": "어 모두 공생할 수있는 방법임을 알리며, 그 어떠한 피해및 영업 방해에는 목적과",
+       "y": 342
+      },
+      {
+       "conf": 0.898,
+       "text": "의도가 없음을 밝히는 바입니다.하지만 원작자의 상품 삭제 요구에는 정중히 응할",
+       "y": 367
+      },
+      {
+       "conf": 0.921,
+       "text": "예정이니 아래 이메일로 먼저 연락 주신다면 친절히 응대하도록하겠습니다. 감사",
+       "y": 393
+      },
+      {
+       "conf": 0.918,
+       "text": "합니다.",
+       "y": 421
+      },
+      {
+       "conf": 0.969,
+       "text": "대표 이메일",
+       "y": 448
+      },
+      {
+       "conf": 0.995,
+       "text": "1powerkopk@naver.com",
+       "y": 501
+      }
+     ],
+     "y0": 0,
+     "y1": 720
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "fairwardgolf:naver:102692817:12529198305",
+ "links_sha256": "d2d67ade44b59041fa0096f8725993381172ac8c5f4105c30a7a400aa11a3a12",
+ "product_id": "12529198305",
+ "seconds": 25.4,
+ "skipped": []
+}

@@ -1901,14 +1901,16 @@ def _dormie(groups, rows, title="도미 (Dormie) 골프거리측정기, 미니�
     return prep("12945108653", change)
 
 
-_DORMIE_ROWS = [(["화이트", "골프거리측정기 단품(+0)"], 0), (["화이트", "고급 쇼핑백+리본"], 1000),
-                (["그레이", "골프거리측정기 단품(+0)"], 0), (["그레이", "고급 쇼핑백+리본"], 1000)]
+# the second axis a paid choice of the device (the real one, "고급 쇼핑백+리본" at +1,000 KRW, is gift wrapping and goes:
+# test_gift_wrapping_is_never_an_axis, 2026-11-30)
+_DORMIE_ROWS = [(["화이트", "골프거리측정기 단품(+0)"], 0), (["화이트", "하드케이스 세트"], 10000),
+                (["그레이", "골프거리측정기 단품(+0)"], 0), (["그레이", "하드케이스 세트"], 10000)]
 
 
 def test_a_price_hint_leaves_the_option_value():
     """Dormie 11863876681 / 13030227647: "골프거리측정기 단품(+0)" went out as "Golf Rangefinder Only (+0)"."""
     p = _dormie(["T200", "선택 옵션"], _DORMIE_ROWS)
-    assert p["product"]["options"][1]["values_ko"] == ["골프거리측정기 단품", "고급 쇼핑백+리본"]
+    assert p["product"]["options"][1]["values_ko"] == ["골프거리측정기 단품", "하드케이스 세트"]
     assert p["product"]["variants"][0]["options_ko"] == ["화이트", "골프거리측정기 단품"]
     assert p["product"]["variants"][0]["source_id"] == 'observed:["화이트","골프거리측정기 단품(+0)"]'   # the raw
     assert transform._without_price_hints(["화이트 (+5,000원)", "블랙(-3000원)", "레드(+0원)"]) == ["화이트", "블랙", "레드"]
@@ -1932,3 +1934,165 @@ def test_an_axis_named_by_the_model_code_is_a_placeholder():
     assert not transform._model_code_axis("컬러", rows, "T200")                          # a Hangul name
     assert not transform._model_code_axis("SIZE", rows, "SIZE T200")                    # no digit
     assert not transform._model_code_axis("X200", rows, "도미 T200")                     # another code
+
+
+# ---- the review of the 92 published rangefinders (job fairwardgolf-50002814-20261130T102942Z, 2026-11-30): variants,
+# packs and title notes; real collected lines in fixtures/collected/<id>.json -------------------------------------
+
+def _real(pid):
+    return prepare(_fixture(pid), RULES, "r", 1)
+
+
+def _gift_notes(p):
+    return [n["detail"] for n in p["notes"] if n["code"] == "gift_axis_dropped"]
+
+
+@pytest.mark.parametrize("pid, options, plain", [
+    # Voice Caddie L6: 2 models x 4 wrappings were 8 variants ("Gift Wrap (Serenity Navy)")
+    ("10164278170", [("옵션선택", ["L6 (블랙)", "L6 PLUS (베이지)"])], "선물포장 안함"),
+    ("13720124429", [], "선물 포장 X"),                        # Bushnell A1 Slope: 선물 포장 O / X its only axis
+    ("13095895709", [("칼라 선택", ["프로스트 블루", "미스트 그레이"])], "선물 포장X"),   # Laser FIT 2, + a gift pouch
+    ("13076632750", [("색상", ["미스트 그레이(민트)", "프로스트 블루(핑크)"])], "포장 X"),
+    ("11206677153", [], "골프거리측정기 단품(+0)"),                # Dormie: "고급 쇼핑백+리본" at +1,000 KRW
+    ("11327161910", [("색상", ["BLACK", "BK/WH COMBINATION"])], "일반배송"),   # a PXG Boston bag (50002790): 쇼핑백
+])
+def test_gift_wrapping_is_never_an_axis(pid, options, plain):
+    p = _real(pid)
+    assert [(o["name_ko"], o["values_ko"]) for o in p["product"]["options"]] == options
+    assert len(p["product"]["variants"]) == max(1, len(options and options[0][1]))
+    assert all(plain in v["source_id"] for v in p["product"]["variants"])          # the plain row is the one sold
+    assert any("gift wrapping" in d for d in _gift_notes(p))
+    assert all(v["price_krw"] == p["product"]["pricing"]["base_krw"] for v in p["product"]["variants"])  # no +1,000
+
+
+@pytest.mark.parametrize("name, values", [
+    ("구성", ["골프거리측정기 단품", "하드케이스 세트"]),            # a case sold with the device: a version
+    ("구성", ["선물박스 세트", "단품"]),                           # a ball set's gift box: not wrapping
+    ("색상", ["블랙", "화이트"]),
+    ("포장", ["단품", "2개 묶음"]),
+])
+def test_an_axis_that_is_not_gift_wrapping_stays(name, values):
+    rows = [{"options": [v], "price": 1000 * k, "is_available": True} for k, v in enumerate(values)]
+    assert transform._drop_wrap_axes([name], [0], rows) == ([0], rows, None)
+
+
+def test_a_packaging_random_colour_is_no_random_design():
+    """13076632750: "색상 (쇼핑백 랜덤 출고)", a random shopping bag over two named device colours, was held."""
+    assert transform._random_said("색상 (쇼핑백 랜덤 출고)") is None
+    assert transform._axis_name("색상 (쇼핑백 랜덤 출고)") == "색상"
+    p = _real("13076632750")
+    assert "random_design" not in [h["code"] for h in p["held"]]
+    for said in ("골프백(랜덤발송)", "캐디백 색상 랜덤", "볼마커 색상랜덤"):       # the product's own random: still read
+        assert transform._random_said(said), said
+    assert transform._axis_name("골프백(랜덤발송)") == "골프백(랜덤발송)"
+
+
+def test_a_gift_crossed_with_the_colours_is_cut_to_the_colour():
+    """Laser FIT 2 13094821390 "...거리측정기+사은품": 색상 "미스티그레이_세인트나인볼" x 3 gifts x 2 colours."""
+    p = _real("13094821390")
+    assert p["product"]["options"] == [{"name_ko": "색상", "values_ko": ["미스티그레이", "프로스트블루"]}]
+    assert [v["source_id"] for v in p["product"]["variants"]] == ['observed:["미스티그레이_세인트나인볼"]',
+                                                                  'observed:["프로스트블루_세인트나인볼"]']   # raw
+    assert _gift_notes(p) == ["색상: the free gift after '_' (세인트나인볼, 볼빅볼+아이체크프로1p, 아이체크프로2p), "
+                              "not a version; 6 -> 2 rows"]
+    rows = lambda values: [{"options": [v], "price": 0, "is_available": True} for v in values]
+    cross = rows(["블랙_세인트나인볼", "블랙_아이체크프로2p", "화이트_세인트나인볼", "화이트_아이체크프로2p"])
+    assert transform._split_gift_values(["색상"], [0], cross, "레이저 거리측정기")[1] is None      # no gift word
+    for versions in (["블랙_M", "블랙_L", "화이트_M", "화이트_L"], ["블랙_왼손", "블랙_오른손", "화이트_왼손", "화이트_오른손"],
+                     ["블랙_화이트", "블랙_네이비", "레드_화이트", "레드_네이비"]):
+        assert transform._split_gift_values(["색상"], [0], rows(versions), "장갑+사은품")[1] is None, versions
+
+
+def test_a_count_after_a_gift_plus_is_no_pack():
+    """Voice Caddie EL2 11498808771 "... 거리측정기+12구골프공+파우치 + 나이키 골프모자+임팩트스티커 5매" was a 5-pack."""
+    p = _real("11498808771")
+    assert p["product"].get("pack") is None and "multi_pack" not in [n["code"] for n in p["notes"]]
+    for pid in ("12057643689", "7085629829"):                     # "1+1" (TLC-S22 "... 거리측정기 1+1"): two units
+        assert _real(pid)["product"]["pack"] == {"count": 2, "from": "title 1+1"}, pid
+    assert transform._after_a_gift("거리측정기+임팩트스티커 5매", "5매")
+    assert not transform._after_a_gift("골프장갑 3장 + 볼마커", "3장")
+    assert not transform._after_a_gift("[1+1] 골프장갑 3장", "3장")                  # a deal's '+', no gift
+
+
+def test_a_model_name_value_is_no_colour_fact():
+    """Voice Caddie L5 Star Wars 6202633616: its one 색상 value "(L5)" showed "Color: L5"."""
+    p = _real("6202633616")
+    assert p["product"]["facts"] == [] and [v["options_ko"] for v in p["product"]["variants"]] == [[]]
+
+    def renamed(line):                                            # under another name a model value stays a fact
+        line["specs"]["options"]["option_groups"][0]["name"] = "제품"
+    line = _fixture("6202633616")
+    renamed(line)
+    assert prepare(line, RULES, "r", 1)["product"]["facts"] == [{"label_ko": "제품", "value_ko": "L5"}]
+    rows = [{"label": "모델명", "value": "L5레이저거리측정기"}]
+    assert transform._model_code_value("L5", rows, "보이스캐디/L5 레이저 거리측정기")
+    for kept in ("3XL", "95", "M", "블랙"):
+        assert not transform._model_code_value(kept, rows, f"보이스캐디 {kept} L5"), kept
+
+
+def test_a_model_axis_of_colours_is_named_colour():
+    """8262396351: 모델 over "1.White" / "2.Grey" showed "Model: White / Grey"."""
+    assert _real("8262396351")["product"]["options"] == [{"name_ko": "컬러", "values_ko": ["White", "Grey"]}]
+    assert _real("7858513645")["product"]["options"][0]["name_ko"] == "모델"          # "PF210(블루)": models
+    assert _real("5535728774")["product"]["options"][0]["name_ko"] == "모델"          # Coolshot 20i / 20
+    for v in ("화이트블랙", "라이트베이지", "아이보리 (크림화이트)", "옐로우", "Grey"):
+        assert transform._colours_only(v), v
+    for v in ("블랙옵스+크롬 GEN7 풀세트 11개", "레드컬러 EM-01", "IXG2000 PRO 블랙", "Preferred"):
+        assert not transform._colours_only(v), v
+
+
+def test_a_model_suffix_letter_names_no_one_variant():
+    """Nikon 5535728774: "i" of "Coolshot 20i" made the title "Nikon Coolshot 20 GII" (two of three variants 20i)."""
+    p = _real("5535728774")
+    assert not {"title_names_one_variant", "specs_name_one_variant"} & {n["code"] for n in p["notes"]}
+    opts = [{"name_ko": "모델", "values_ko": ["Coolshot 20i 케이스추가", "Coolshot 20 케이스추가", "Coolshot 20i"]}]
+    assert spec_variants.title_one_variant("니콘 쿨샷 20i Nikon Coolshot 20i GII", opts) == []
+    one = [{"name_ko": "모델", "values_ko": ["Coolshot 20i", "Coolshot 30"]}]       # no bare 20 sold: the model named
+    assert spec_variants.title_one_variant("니콘 쿨샷 20i Nikon Coolshot 20i GII", one) == ["20i"]
+    assert not spec_variants._model_suffix("i", ["Coolshot 20i"], ["Coolshot 30"])
+    assert not spec_variants._model_suffix("R", ["10.5R"], ["10.5"])                     # a flex letter: a word
+
+
+def test_a_colour_inside_the_model_name_names_no_one_variant():
+    """Welsense 13430456197 "웰센스 블랙이글 메탈 미니 ...": 블랙 of 블랙이글 (모델명 "블랙이글 메탈 미니") is no
+    colour; 13719864286 / 11158564401 (블랙이글 프로 / 메탈) the same."""
+    p = _real("13430456197")
+    assert "title_names_one_variant" not in [n["code"] for n in p["notes"]]
+    colours = [{"name_ko": "색상", "values_ko": ["페어웨이 블루", "드라이브 블랙", "플래그 화이트", "블러쉬 핑크"]}]
+    model = "블랙이글 메탈 미니"
+    assert spec_variants.title_one_variant("웰센스 블랙이글 메탈 미니 레이저", colours, "웰센스", model) == []
+    assert spec_variants.title_one_variant("웰센스 블랙이글 메탈 블랙 레이저", colours, "웰센스", model) == ["블랙"]
+    assert spec_variants.title_one_variant("웰센스 블랙이글 메탈 미니 레이저", colours, "웰센스", None) == ["블랙"]
+    title = "웰센스 블랙이글 메탈 미니 레이저"                       # a 모델명 that repeats the title hides nothing
+    assert spec_variants.title_one_variant(title, colours, "웰센스", title) == ["블랙"]
+
+
+# ---- a spare battery left out off-section reaches power.screen (2026-11-30, transform.options_and_variants) -----
+
+def test_a_spare_battery_variant_left_out_makes_the_cell_removable():
+    """Nikon Coolshot 20i GII 5535728774: "Coolshot 20i 배터리추가" (+30000) and "Coolshot 20 배터리추가" left out
+    (spare_battery, off_section_variants_left_out) beside Naver's "배터리:내장배터리"; the device takes a CR2. prepare
+    read the kept values only (built_in): the left-out values now reach power.screen's left_out_options."""
+    import power
+    p = prepare(_fixture("5535728774"), RULES, "r", 1)
+    assert {"code": "off_section_variants_left_out",
+            "detail": "2 variants: Coolshot 20i 배터리추가, Coolshot 20 배터리추가"} in p["notes"]   # the note as it was
+    assert p["product"]["options"] == [{"name_ko": "모델", "values_ko": [
+        "Coolshot 20i 케이스추가", "Coolshot 20 케이스추가", "Coolshot 20i"]}]                    # still left out
+    pw = p["product"]["power"]
+    assert pw["batteries"] == "removable" and power.batteries_removed(pw) and power.overruled(pw) is None
+    assert pw["evidence"][0] == {"where": "option", "text": "Coolshot 20i 배터리추가"}
+    assert "batteries_removed" in {n["code"] for n in p["notes"]} and p["status"] == "ready"
+
+
+def test_a_used_variant_left_out_keeps_the_picklist_battery():
+    """must not: the same line with its two spare-battery variants named as used units (중고, the category's `used`
+    drop) leaves them out and says nothing of the cell: Naver's 배터리:내장배터리 stands (built_in), no battery note."""
+    line = _fixture("5535728774")
+    for v in line["specs"]["options"]["variants"]:
+        v["options"] = [o.replace("배터리추가", "중고") for o in v["options"]]
+        v["name"] = v["name"].replace("배터리추가", "중고")
+    p = prepare(line, RULES, "r", 1)
+    assert any(n["code"] == "off_section_variants_left_out" and "중고" in n["detail"] for n in p["notes"])
+    assert p["product"]["power"]["batteries"] == "built_in"
+    assert "batteries_removed" not in {n["code"] for n in p["notes"]}

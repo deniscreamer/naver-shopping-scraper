@@ -1,0 +1,1056 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100022442:12057643689",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "6 of 6 kept (full 6); 2 trimmed"
+  },
+  {
+   "code": "multi_pack",
+   "detail": "2 (title 1+1)"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/caddytalk/products/12057643689",
+  "channel_no": "100022442",
+  "product_id": "12057643689",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "캐디톡 미니온 미니온플러스 거리측정기 듀오팩 1+1세트",
+  "brand_ko": "캐디톡",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "미니온",
+    "values_ko": [
+     "그레이&화이트",
+     "그레이&옐로우",
+     "화이트&핑크"
+    ]
+   },
+   {
+    "name_ko": "미니온 플러스",
+    "values_ko": [
+     "블랙",
+     "옐로우&블루"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"그레이&화이트\",\"블랙\"]",
+    "naver_variant_id": "54114481625",
+    "options_ko": [
+     "그레이&화이트",
+     "블랙"
+    ],
+    "price_krw": 326000,
+    "price_usd": "326.00",
+    "sku": "FW-560db5bb721f419d844ae908",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 140,
+      "central": 340,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 170
+      }
+     },
+     "package_weight_g": {
+      "low": 320,
+      "central": 620,
+      "high": 1300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 450
+      }
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"그레이&화이트\",\"옐로우&블루\"]",
+    "naver_variant_id": "54351160552",
+    "options_ko": [
+     "그레이&화이트",
+     "옐로우&블루"
+    ],
+    "price_krw": 326000,
+    "price_usd": "326.00",
+    "sku": "FW-d4e858c6f9b996ca41157c2a",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 140,
+      "central": 340,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 170
+      }
+     },
+     "package_weight_g": {
+      "low": 320,
+      "central": 620,
+      "high": 1300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 450
+      }
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"그레이&옐로우\",\"블랙\"]",
+    "naver_variant_id": "54114481626",
+    "options_ko": [
+     "그레이&옐로우",
+     "블랙"
+    ],
+    "price_krw": 326000,
+    "price_usd": "326.00",
+    "sku": "FW-cd46c985ab77d9d73f74d324",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 140,
+      "central": 340,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 170
+      }
+     },
+     "package_weight_g": {
+      "low": 320,
+      "central": 620,
+      "high": 1300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 450
+      }
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"그레이&옐로우\",\"옐로우&블루\"]",
+    "naver_variant_id": "54351160554",
+    "options_ko": [
+     "그레이&옐로우",
+     "옐로우&블루"
+    ],
+    "price_krw": 326000,
+    "price_usd": "326.00",
+    "sku": "FW-9ed06f4ba9584b74c4f22785",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 140,
+      "central": 340,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 170
+      }
+     },
+     "package_weight_g": {
+      "low": 320,
+      "central": 620,
+      "high": 1300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 450
+      }
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"화이트&핑크\",\"블랙\"]",
+    "naver_variant_id": "54114481627",
+    "options_ko": [
+     "화이트&핑크",
+     "블랙"
+    ],
+    "price_krw": 326000,
+    "price_usd": "326.00",
+    "sku": "FW-e9b426882fba98a9aff4ea16",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 140,
+      "central": 340,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 170
+      }
+     },
+     "package_weight_g": {
+      "low": 320,
+      "central": 620,
+      "high": 1300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 450
+      }
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   },
+   {
+    "source_id": "observed:[\"화이트&핑크\",\"옐로우&블루\"]",
+    "naver_variant_id": "54351160557",
+    "options_ko": [
+     "화이트&핑크",
+     "옐로우&블루"
+    ],
+    "price_krw": 326000,
+    "price_usd": "326.00",
+    "sku": "FW-3ce2f446352b805f1d5ef266",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 140,
+      "central": 340,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 170
+      }
+     },
+     "package_weight_g": {
+      "low": 320,
+      "central": 620,
+      "high": 1300,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 450
+      }
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "pack": {
+       "count": 2,
+       "one": 80
+      }
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null,
+    "pack": {
+     "count": 2,
+     "from": "title 1+1"
+    }
+   }
+  ],
+  "pricing": {
+   "base_krw": 326000,
+   "original_krw": 589000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "알앤더스"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "캐디톡"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "미니온 거리측정기"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "국내개발, 중국공장 제조"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "700m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "6배율"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "방수, 레이저사용, 핀시커(근거리우선), 졸트(진동)기능, 거리보정기능, 연속스캔, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), USB충전식, 비거리측정"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2024년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "99g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 22
+  },
+  "reviews": [
+   {
+    "id": "4944856660",
+    "score": 5,
+    "text_ko": "캐디톡 미니온 거리측정기는 가볍고 휴대하기 편해요\n골프갈 때 매번 잘 사용하고 있습니다.\n잊어버리지만 않는다면 오래 사용해 볼려구요",
+    "created_at": "2026-04-02T22:20:53Z",
+    "writer": "saro***",
+    "photos": [
+     "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-image-6bac2ed4078fa0e9.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-avatar-0a8d555d5595d305.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 89
+   },
+   {
+    "id": "4875407554",
+    "score": 5,
+    "text_ko": "추워서 많이 못 나가지만 거리는 정확해요. 걸쇠부분이 느슨해서 떨어진다는게 단점이지만 그래도 거리만 정확하면 되니깐요",
+    "created_at": "2026-01-02T02:06:14Z",
+    "writer": "goni****",
+    "photos": [
+     "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-image-4bd6518b720db366.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-avatar-e0b3b9e7110cd552.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 47,
+    "text_original_ko": "추워서 많이 못 나가지만 거리는 정확해요.  걸쇠부분이 느슨해서 떨어진다는게 단점이지만 그래도 거리만 정확하면 되니깐요"
+   },
+   {
+    "id": "4830732801",
+    "score": 5,
+    "text_ko": "두개 다 플러스인줄 알았는데 블랙만 플러스 제품이네요. 여자들 쓰기엔 캐디 모드 필요없어서 괜찮아요. 크기도 작고 어느 옷이건 꽂기만 해도 좋구요",
+    "created_at": "2025-10-29T08:34:18Z",
+    "writer": "goni****",
+    "photos": [
+     "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-image-cf0781379735d859.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-avatar-e0b3b9e7110cd552.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 90
+   },
+   {
+    "id": "4847771652",
+    "score": 5,
+    "text_ko": "미니온플러스 2개인 줄 착각하고 구입.\n상품설명에 좀 더 확실하게 표시해두면 좋을 듯.\n카트에서 캐디모드로 공에서 핀까지 측정 거리와 공에 가서 측정한 핀까지 측정거리가 동일했슴.\n부쉬넬을 수년 사용했었는데, 부쉬넬보다 빨리 목표물을 잡는 듯 느껴짐.\n작고 가벼워서 좋고 좋은 상품.",
+    "created_at": "2025-11-23T10:03:09Z",
+    "writer": "ykpo***",
+    "photos": [
+     "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-image-dad419a774098d83.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "미니온플러스 2개인 줄 착각하고 구입.\n상품설명에 좀 더 확실하게 표시해두면 좋을 듯.\n카트에서 캐디모드로 공에서 핀까지 측정 거리와 공에 가서 측정한 핀까지 측정거리가 동일했슴.\n부쉬넬을 수년 사용했었는데, 부쉬넬보다 빨리 목표물을 잡는 듯 느껴짐.\n작고 가벼워서 좋고 가성비 좋은 상품.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4802079233",
+    "score": 5,
+    "text_ko": "케이스 무게까지 400g 수준의 측정기를 정리하고\n미니온을 허리춤에 차고 다니기 시작했는데 정말 필드에서 너무 상쾌하고 거리 측정 빠르고 그제 블루문CC에서 야간에 사용해보니 시인성 좋고 여튼 너무 만족합니다.\n가볍고 꺼내기 편하고 측정 속도가 빠르니 예전보다 측정기 살펴보는 횟수가 두배는 늘어난거 같네요.\n집사람도 색상 이쁘고 간편하다고 좋아합니다.",
+    "created_at": "2025-09-12T01:32:09Z",
+    "writer": "term****",
+    "photos": [
+     "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-image-6a0bb63e4a3c8ee3.webp",
+     "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-image-a0c5d441f70bd2c1.webp",
+     "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-image-31d5efb18d7b92af.webp",
+     "collected/50002788-fixtures/images/12057643689/fairwardgolf-review-image-c7a907ca250a270e.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "케이스 무게까지 400g 수준의 측정기를 정리하고,\n\n미니온을 허리춤에 차고 다니기 시작했는데 정말 필드에서 너무 상쾌하고 거리 측정 빠르고 그제 블루문CC에서 야간에 사용해보니 시인성 좋고 여튼 너무 만족합니다.\n\n가볍고 꺼내기 편하고 측정 속도가 빠르니 예전보다 측정기 살펴보는 횟수가 두배는 늘어난거 같네요.\n\n집사람도 색상 이쁘고 간편하다고 좋아합니다."
+   },
+   {
+    "id": "4843364144",
+    "score": 5,
+    "text_ko": "귀찮은거 딱 질색인데 가볍고 손에쏙 들어어와서 너무 좋네요\n아쉬운게 안개가좀 끼니까 확실히 버벅거리네요\n좋습니다 추천해요",
+    "created_at": "2025-11-17T02:54:41Z",
+    "writer": "ryum****",
+    "photos": [],
+    "avatar": null,
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 33,
+    "text_original_ko": "귀찮은거 딱 질색인데 가볍고 손에쏙 들어어와서 너무 좋네요\n아쉬운게 안개가좀 끼니까 확실히 버벅거리네요\n가격대비 좋습니다 추천해요",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-001-38f8aeb4e3056da5.webp",
+    "sha256": "38f8aeb4e3056da53da6ab32d94146d733e3e22e05e6b8ca4135756df2ce39c9",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-002-991190d414b42c43.webp",
+    "sha256": "991190d414b42c43b01fd3835d6be479b0d46c493796b7b2a5f2c8ad2503304a",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-003-736aa743fe4bb52e.webp",
+    "sha256": "736aa743fe4bb52e8c7bb18ffd052baa9fec836cbbb506edb66f0a16ee1bdf27",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-004-a46a4d06df42fa8d.webp",
+    "sha256": "a46a4d06df42fa8d828b6fe7830acc80b92684f99711187e168f4f6a3e8bef51",
+    "width": 600,
+    "height": 600
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-005-c01b90d3d9946def.webp",
+    "sha256": "c01b90d3d9946def37a25e600e542849828b67b4bbbd2ff9b06f49fb648b3d4b",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-006-95ebb0f3d09ef7e1.webp",
+    "sha256": "95ebb0f3d09ef7e1328d75d3947436e4475d12e0fbf7b777e3f4d3200f0a215d",
+    "width": 600,
+    "height": 600
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-007-64a295849b588601.webp",
+    "sha256": "64a295849b588601b624e9b92b6e1a183d0a7507df7a174b75e945103ad4225d",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-008-e10a1937ebd343cb.webp",
+    "sha256": "e10a1937ebd343cbfe7bc738d90318893c60eba5910d4758c904dcc4e7451e0e",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-009-48d96a269f162aaa.webp",
+    "sha256": "48d96a269f162aaa671796d08a5206d9efd90f5e6224ea84c1a17c3eff7afd38",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/12057643689/fairwardgolf-12057643689-010-24d149f7f2ab9d24.webp",
+    "sha256": "24d149f7f2ab9d242a3163bcfbb39bb191e56549ea4b254667936a53e591174d",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "50,000원 이상 구매 시 무료",
+   "lead_time": {
+    "seller_average_days": 0.82625484,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.1.(화)",
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주 추가 3,000원, 제주외 도서지역 추가 8,000원"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261116_21/1794793243197pbXqc_PNG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250704_45/17516204494776eQrT_JPEG/KakaoTalk_20250704_170118817.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261027_254/1793083027177oxHKY_JPEG/minion_detail_v2_1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261027_49/17930830389550fR5T_GIF/minion_detail_v2_2.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20261027_252/1793083046253xMUEw_GIF/minion_detail_v2_3.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20261027_86/1793083051449gxzpe_GIF/minion_detail_v2_4.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20261027_182/1793083056316Wke0q_JPEG/minion_detail_v2_5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261027_90/1793083066190CzxA0_JPEG/minion_detail_v2_6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261027_59/1793083079313w9v8n_JPEG/minion_detail_v2_7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261027_4/17930830881891R0BE_JPEG/minion_detail_v2_8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250704_36/1751620193407U0u9y_JPEG/KakaoTalk_20250704_170144526.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20260610_230/1781058352755xLPN5_JPEG/caddytalk_n%EB%B0%B0%EC%86%A1.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20251027_46/1761534889883fK17D_PNG/%EC%BA%90%EB%94%94%ED%86%A1_AS%EC%84%BC%ED%84%B0_%EC%9D%B4%EC%A0%84_%EA%B3%B5%EC%A7%80_2025.png?type=w848"
+   }
+  ],
+  "pack": {
+   "count": 2,
+   "from": "title 1+1"
+  },
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "캐디톡 미니온 미니온플러스 거리측정기 듀오팩 1+1세트"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:b9cba5b1dcca7cbb",
+   "kind": "title",
+   "ko": "캐디톡 미니온 미니온플러스 거리측정기 듀오팩 1+1세트"
+  },
+  {
+   "id": "brand:95f95ed7beaa7398",
+   "kind": "brand",
+   "ko": "캐디톡"
+  },
+  {
+   "id": "option_name:81b393e8047ac104",
+   "kind": "option_name",
+   "ko": "미니온"
+  },
+  {
+   "id": "option_value:f23a1b8e64781600",
+   "kind": "option_value",
+   "ko": "그레이&화이트"
+  },
+  {
+   "id": "option_value:45c720146dfa779d",
+   "kind": "option_value",
+   "ko": "그레이&옐로우"
+  },
+  {
+   "id": "option_value:12b8734477046ed6",
+   "kind": "option_value",
+   "ko": "화이트&핑크"
+  },
+  {
+   "id": "option_name:abe8a55ba87146f8",
+   "kind": "option_name",
+   "ko": "미니온 플러스"
+  },
+  {
+   "id": "option_value:91f171f68356ec23",
+   "kind": "option_value",
+   "ko": "블랙"
+  },
+  {
+   "id": "option_value:b8ced8f6f4bebff8",
+   "kind": "option_value",
+   "ko": "옐로우&블루"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:6cf5e743020fe8bd",
+   "kind": "spec_value",
+   "ko": "알앤더스"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:95f95ed7beaa7398",
+   "kind": "spec_value",
+   "ko": "캐디톡"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:1fe5bd874c57b21e",
+   "kind": "spec_value",
+   "ko": "미니온 거리측정기"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:1fa32e972eea40cf",
+   "kind": "spec_value",
+   "ko": "국내개발, 중국공장 제조"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:8aab2e3be3e33586",
+   "kind": "spec_value",
+   "ko": "700m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:57e89e395a45412f",
+   "kind": "spec_value",
+   "ko": "6배율"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:48da9871af8f1c21",
+   "kind": "spec_value",
+   "ko": "방수, 레이저사용, 핀시커(근거리우선), 졸트(진동)기능, 거리보정기능, 연속스캔, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), USB충전식, 비거리측정"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:8040f01b1433a292",
+   "kind": "spec_value",
+   "ko": "2024년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:047e149d761c971c",
+   "kind": "spec_value",
+   "ko": "99g"
+  },
+  {
+   "id": "review:72d3322bd0038189",
+   "kind": "review",
+   "ko": "캐디톡 미니온 거리측정기는 가볍고 휴대하기 편해요\n골프갈 때 매번 잘 사용하고 있습니다.\n잊어버리지만 않는다면 오래 사용해 볼려구요"
+  },
+  {
+   "id": "review:36f022a81e1dc0fa",
+   "kind": "review",
+   "ko": "추워서 많이 못 나가지만 거리는 정확해요. 걸쇠부분이 느슨해서 떨어진다는게 단점이지만 그래도 거리만 정확하면 되니깐요"
+  },
+  {
+   "id": "review:ae5189f9cd40870b",
+   "kind": "review",
+   "ko": "두개 다 플러스인줄 알았는데 블랙만 플러스 제품이네요. 여자들 쓰기엔 캐디 모드 필요없어서 괜찮아요. 크기도 작고 어느 옷이건 꽂기만 해도 좋구요"
+  },
+  {
+   "id": "review:7c6469cfec5a6953",
+   "kind": "review",
+   "ko": "미니온플러스 2개인 줄 착각하고 구입.\n상품설명에 좀 더 확실하게 표시해두면 좋을 듯.\n카트에서 캐디모드로 공에서 핀까지 측정 거리와 공에 가서 측정한 핀까지 측정거리가 동일했슴.\n부쉬넬을 수년 사용했었는데, 부쉬넬보다 빨리 목표물을 잡는 듯 느껴짐.\n작고 가벼워서 좋고 좋은 상품."
+  },
+  {
+   "id": "review:b89422bbf1bff348",
+   "kind": "review",
+   "ko": "케이스 무게까지 400g 수준의 측정기를 정리하고\n미니온을 허리춤에 차고 다니기 시작했는데 정말 필드에서 너무 상쾌하고 거리 측정 빠르고 그제 블루문CC에서 야간에 사용해보니 시인성 좋고 여튼 너무 만족합니다.\n가볍고 꺼내기 편하고 측정 속도가 빠르니 예전보다 측정기 살펴보는 횟수가 두배는 늘어난거 같네요.\n집사람도 색상 이쁘고 간편하다고 좋아합니다."
+  },
+  {
+   "id": "review:fe7bb465b1f3fbd1",
+   "kind": "review",
+   "ko": "귀찮은거 딱 질색인데 가볍고 손에쏙 들어어와서 너무 좋네요\n아쉬운게 안개가좀 끼니까 확실히 버벅거리네요\n좋습니다 추천해요"
+  }
+ ]
+}

@@ -1,0 +1,1121 @@
+{
+ "key": "fairwardgolf:naver:100278655:11785036199",
+ "listing": {
+  "product_id": "11785036199",
+  "nv_mid": "89329546786",
+  "link": "https://smartstore.naver.com/shotnavi/products/11785036199",
+  "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기",
+  "store": {
+   "name": "ShotNavi",
+   "slug": "shotnavi",
+   "link": "https://smartstore.naver.com/shotnavi",
+   "channel_no": "100278655",
+   "grade": "SEED",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 275000,
+   "discounted_price": 192500,
+   "discount_ratio": 30,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 5,
+   "average_score": 4.4
+  },
+  "stock_quantity": 9,
+  "image": "https://shopping-phinf.pstatic.net/main_8932954/89329546786.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 3,
+  "seen_at": "2026-11-30T14:51:39+00:00",
+  "key": "fairwardgolf:naver:100278655:11785036199"
+ },
+ "details": {
+  "id": "11785036199",
+  "origin_product_id": "11730444999",
+  "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기",
+  "link": "https://smartstore.naver.com/shotnavi/products/11785036199",
+  "catalog_id": "89329546786",
+  "catalog_link": "https://search.shopping.naver.com/catalog/89329546786",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 275000,
+   "discounted_price": 192500,
+   "discount_ratio": 30,
+   "seller_discount": 82500,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 1925,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 9,
+  "has_options": false,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20250430_287/17460083746467sUTA_JPEG/544150068169428_1581439923.jpg",
+   "https://shop-phinf.pstatic.net/20250430_189/1746008380627MxNI0_JPEG/71640014659131899_1039817406.jpg",
+   "https://shop-phinf.pstatic.net/20250430_271/1746008387363DUUaz_JPEG/21626395908251806_1381074113.jpg",
+   "https://shop-phinf.pstatic.net/20250430_177/1746008393600BdwtM_PNG/80141161739503230_502621240.png",
+   "https://shop-phinf.pstatic.net/20250430_107/1746008402666YRaN6_PNG/80141180167821187_608191651.png",
+   "https://shop-phinf.pstatic.net/20250514_23/1747203852857NPLSz_JPEG/7248020005324796_830689971.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": "샷네비",
+  "brand_id": "2573692",
+  "manufacturer": "테크타이토 주식회사",
+  "model_name": null,
+  "tags": [
+   "골프대회",
+   "골프선물",
+   "레이저거리측정기",
+   "골프용품",
+   "골프거리측정기",
+   "초소형",
+   "3차원멀티측정",
+   "메이트모드",
+   "3각측정",
+   "선물용"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 5,
+   "average_score": 4.4,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 1,
+    "5": 3
+   },
+   "text_count": 2,
+   "photo_count": 3,
+   "video_count": 0,
+   "after_use_count": 2,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4782547530",
+     "score": 5,
+     "text": "배송도 빠르고 거리측정도 편하고 정확합니다\n사은품이 같이 안 왔습니다\n안마기 보내실때 같이 보내주세요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20250812_172/1754995734221nRRzK_JPEG/IMG_8687.jpeg"
+    },
+    {
+     "id": "4764573829",
+     "score": 4,
+     "text": "제가 사용을 잘못하는건지 거리가 맞았다 안 맞았다해서 아직 평가하기는 좀 그렇네요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20250715_121/1752586353440aTCUj_JPEG/1752586343243.jpg"
+    },
+    {
+     "id": "4802667983",
+     "score": 5,
+     "text": "작고 이쁘고 좋습니다",
+     "image": null
+    },
+    {
+     "id": "4767736911",
+     "score": 5,
+     "text": "이쁘고 가볍읍니다.\n라운딩 시 소지하기가 좋읍니다",
+     "image": null
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY",
+    "VISIT_RECEIPT"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "로젠택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": "도서산간지역 2,000원, 제주 5,000원 추가"
+  },
+  "is_free_delivery": true,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-20dcebee-58a6-11f0-bcbb-af1691504b20\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-20dcebee-58a6-11f0-bcbb-af1691504b20&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/EVENT/Cooling.png&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;430&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vRVZFTlQvQ29vbGluZy5wbmc=?token=ca316d55d483fbd7d6e5f31fba52f2d5\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-20dcebee-58a6-11f0-bcbb-af1691504b20&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-14710760-9b22-49d8-aaf9-88a08ab12d6e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-14710760-9b22-49d8-aaf9-88a08ab12d6e&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20250509_196/1746787102492HHQdY_JPEG/72418633986322017_3266065.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1200&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20250509_196/1746787102492HHQdY_JPEG/72418633986322017_3266065.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-14710760-9b22-49d8-aaf9-88a08ab12d6e&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc778c41-25ac-11f0-b980-b7d1fddaf78d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc778c41-25ac-11f0-b980-b7d1fddaf78d&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_01_Black.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;859&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wMV9CbGFjay5qcGc=?token=1da3320dd4e12fa0785467b6076852d8\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc778c41-25ac-11f0-b980-b7d1fddaf78d&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc778c43-25ac-11f0-b980-ebc01d12785c\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc778c43-25ac-11f0-b980-ebc01d12785c&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_02_Black.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1051&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wMl9CbGFjay5qcGc=?token=164e408d4fcf12e9e3f53d979a06f297\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc778c43-25ac-11f0-b980-ebc01d12785c&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc778c45-25ac-11f0-b980-2d5e2fe3768d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc778c45-25ac-11f0-b980-2d5e2fe3768d&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_03_Story_Black.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;603&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wM19TdG9yeV9CbGFjay5qcGc=?token=77da24f38be56493db701b47cc7a30ba\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc778c45-25ac-11f0-b980-2d5e2fe3768d&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc778c47-25ac-11f0-b980-cb8913489f0a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc778c47-25ac-11f0-b980-cb8913489f0a&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_04_3D.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1556&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNF8zRC5qcGc=?token=a35385351163cc6d7e28df13d659af8d\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc778c47-25ac-11f0-b980-cb8913489f0a&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc778c49-25ac-11f0-b980-99ce09f9f666\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc778c49-25ac-11f0-b980-99ce09f9f666&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_05_Originality.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1906&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNV9PcmlnaW5hbGl0eS5qcGc=?token=0e801c652e134093c5df4f8b79bead38\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc778c49-25ac-11f0-b980-99ce09f9f666&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc778c4b-25ac-11f0-b980-934674dcb73b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc778c4b-25ac-11f0-b980-934674dcb73b&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_06_Slope_Black.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1558&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNl9TbG9wZV9CbGFjay5qcGc=?token=e3740e5be67a18c19c09b7108bbf7d78\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc778c4b-25ac-11f0-b980-934674dcb73b&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc778c4d-25ac-11f0-b980-b57a86b5f098\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc778c4d-25ac-11f0-b980-b57a86b5f098&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_07_Technology_Black.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;3306&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wN19UZWNobm9sb2d5X0JsYWNrLmpwZw==?token=2d602448070a4c08a65c6d229add6033\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc778c4d-25ac-11f0-b980-b57a86b5f098&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc778c4f-25ac-11f0-b980-69c1afc8ee61\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc778c4f-25ac-11f0-b980-69c1afc8ee61&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_08_Parts_Black.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;728&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wOF9QYXJ0c19CbGFjay5qcGc=?token=8957b46e18f3aa22a758a4645a2ddc43\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc778c4f-25ac-11f0-b980-69c1afc8ee61&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dc77b361-25ac-11f0-b980-bb7d7ae48058\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dc77b361-25ac-11f0-b980-bb7d7ae48058&quot;,&quot;src&quot;:&quot;http://dwkim.speedgabia.com/20_Wild_Eye/WILDEYE_09_Specification.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1679&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wOV9TcGVjaWZpY2F0aW9uLmpwZw==?token=3ed92193a0dd4620ce169b182a44cfca\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dc77b361-25ac-11f0-b980-bb7d7ae48058&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-dc77b365-25ac-11f0-b980-6f338a3dac52\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-dc77b364-25ac-11f0-b980-eb71122e80dd\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-dc77b363-25ac-11f0-b980-b9a62d593c20\"> </span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-dc77b365-25ac-11f0-b980-6f338a3dac52&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": null,
+   "editor_type": "SEONE",
+   "images": [
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vRVZFTlQvQ29vbGluZy5wbmc=?token=ca316d55d483fbd7d6e5f31fba52f2d5",
+    "https://shop-phinf.pstatic.net/20250509_196/1746787102492HHQdY_JPEG/72418633986322017_3266065.jpg?type=w848",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wMV9CbGFjay5qcGc=?token=1da3320dd4e12fa0785467b6076852d8",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wMl9CbGFjay5qcGc=?token=164e408d4fcf12e9e3f53d979a06f297",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wM19TdG9yeV9CbGFjay5qcGc=?token=77da24f38be56493db701b47cc7a30ba",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNF8zRC5qcGc=?token=a35385351163cc6d7e28df13d659af8d",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNV9PcmlnaW5hbGl0eS5qcGc=?token=0e801c652e134093c5df4f8b79bead38",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNl9TbG9wZV9CbGFjay5qcGc=?token=e3740e5be67a18c19c09b7108bbf7d78",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wN19UZWNobm9sb2d5X0JsYWNrLmpwZw==?token=2d602448070a4c08a65c6d229add6033",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wOF9QYXJ0c19CbGFjay5qcGc=?token=8957b46e18f3aa22a758a4645a2ddc43",
+    "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wOV9TcGVjaWZpY2F0aW9uLmpwZw==?token=3ed92193a0dd4620ce169b182a44cfca"
+   ]
+  },
+  "notice": {
+   "type": "SPORTS_EQUIPMENT",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "샷네비 와일드 아이 레이저 골프거리측정기 / 샷네비 와일드 아이 레이저 골프거리측정기",
+     "is_see_description": false
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "YU101506-21001B",
+     "is_see_description": false
+    },
+    {
+     "label": "크기",
+     "value": "93.2 x 56.5 x 32.6mm",
+     "is_see_description": false
+    },
+    {
+     "label": "중량",
+     "value": "116g",
+     "is_see_description": false
+    },
+    {
+     "label": "색상",
+     "value": "블랙",
+     "is_see_description": false
+    },
+    {
+     "label": "재질",
+     "value": "PC + ABS 외 기타",
+     "is_see_description": false
+    },
+    {
+     "label": "제품구성",
+     "value": "본체, 파우치, 렌즈 클리너, C-Type USB케이블, 퀵가이드/보증서",
+     "is_see_description": false
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "2025.05",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "테크타이토 주식회사",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "일본산(테크타이토 코리아 주식회사)",
+     "is_see_description": false
+    },
+    {
+     "label": "상품별 세부사양",
+     "value": "0.05초 측정속도, 3차원 거리측정, 거리보정기능, 핀시커 졸트 기능, 연속 스캔 기능, 리튬이온 배터리 및 잔량 표시, 측정단위변환기능(m/y), 생활방수, USB C Type 충전",
+     "is_see_description": false
+    },
+    {
+     "label": "품질보증기준",
+     "value": "보증기간 : 구매 후 1년\n고객 부주의에 의한 파손 및 고장의 경우 무상 서비스 대상이 아닙니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배등",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 4500원 (최초 배송비 무료인 경우 9000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "샷네비",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "테크타이토 주식회사",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "일본산(테크타이토 코리아 주식회사)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100278655",
+   "uid": "2sWDvgMT49ipLeuJAfSyl",
+   "name": "ShotNavi",
+   "slug": "shotnavi",
+   "link": "https://smartstore.naver.com/shotnavi",
+   "type": "smart_store",
+   "grade": "FIFTH",
+   "sale_count": 1,
+   "merchant_id": "510260495",
+   "business": {
+    "legal_name": "테크타이토코리아(주)",
+    "representative": "김호석",
+    "type": "CORPORATION",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "11785036199",
+  "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기",
+  "link": "https://smartstore.naver.com/shotnavi/products/11785036199",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "11785036199"
+   },
+   {
+    "label": "제조사",
+    "value": "테크타이토 주식회사"
+   },
+   {
+    "label": "브랜드",
+    "value": "샷네비"
+   },
+   {
+    "label": "원산지",
+    "value": "일본산(테크타이토 코리아 주식회사)"
+   },
+   {
+    "label": "종류",
+    "value": "레이저형"
+   },
+   {
+    "label": "부가기능",
+    "value": "USB충전식, 레이저사용, 방수, 손떨림보정, 거리보정기능, 졸트(진동)기능, 연속스캔, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선)"
+   },
+   {
+    "label": "배터리",
+    "value": "내장배터리"
+   },
+   {
+    "label": "출시",
+    "value": "2025년형"
+   },
+   {
+    "label": "무게",
+    "value": "116g"
+   },
+   {
+    "label": "인증정보",
+    "value": "판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "샷네비",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "테크타이토 주식회사",
+    "source": "specs:제조사"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "일본산(테크타이토 코리아 주식회사)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": false,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 9,
+   "option_groups": [],
+   "variants": [],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY",
+    "VISIT_RECEIPT"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "로젠택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": "도서산간지역 2,000원, 제주 5,000원 추가",
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [
+    {
+     "value": {
+      "min": 116.0,
+      "max": 116.0
+     },
+     "unit": "g",
+     "matched": "116g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "무게: 116g",
+     "source": "specs",
+     "locator": {
+      "block": "상품정보",
+      "row": 8
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    },
+    {
+     "value": {
+      "min": 116.0,
+      "max": 116.0
+     },
+     "unit": "g",
+     "matched": "116g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "중량: 116g",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [
+    {
+     "values": [
+      93.2,
+      56.5,
+      32.6
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "93.2 x 56.5 x 32.6mm",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "크기: 93.2 x 56.5 x 32.6mm",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-11-30T16:23:30Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 192500,
+  "variants": [],
+  "available": 0,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": null,
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 116.0,
+      "max": 116.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "무게: 116g",
+     "from": "specs",
+     "locator": {
+      "block": "상품정보",
+      "row": 8
+     },
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "flags": [],
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "also": 1
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": [
+    {
+     "values": [
+      93.2,
+      56.5,
+      32.6
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "93.2 x 56.5 x 32.6mm",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "크기: 93.2 x 56.5 x 32.6mm",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ]
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "11785036199",
+   "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기",
+   "link": "https://smartstore.naver.com/shotnavi/products/11785036199"
+  },
+  "summary": {
+   "count": 5,
+   "average_score": 4.4,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 1,
+    "5": 3
+   },
+   "text_count": 2,
+   "photo_count": 3,
+   "video_count": 0,
+   "after_use_count": 2,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4782547530",
+     "score": 5,
+     "text": "배송도 빠르고 거리측정도 편하고 정확합니다\n사은품이 같이 안 왔습니다\n안마기 보내실때 같이 보내주세요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20250812_172/1754995734221nRRzK_JPEG/IMG_8687.jpeg"
+    },
+    {
+     "id": "4764573829",
+     "score": 4,
+     "text": "제가 사용을 잘못하는건지 거리가 맞았다 안 맞았다해서 아직 평가하기는 좀 그렇네요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20250715_121/1752586353440aTCUj_JPEG/1752586343243.jpg"
+    },
+    {
+     "id": "4802667983",
+     "score": 5,
+     "text": "작고 이쁘고 좋습니다",
+     "image": null
+    },
+    {
+     "id": "4767736911",
+     "score": 5,
+     "text": "이쁘고 가볍읍니다.\n라운딩 시 소지하기가 좋읍니다",
+     "image": null
+    }
+   ]
+  },
+  "mode": "small_source",
+  "count": 5,
+  "scanned": 5,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 5,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "4802667983",
+    "score": 5,
+    "text": "작고 이쁘고 좋습니다",
+    "created_at": "2025-09-12T20:17:49Z",
+    "type": "AFTER_USE",
+    "content_type": "TEXT",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "cl****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "11785036199",
+     "origin_product_id": "11730444999",
+     "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4784667042",
+    "score": 3,
+    "text": "제가 잘못사용하는건지 저는 전에 사용하던것보다 약간 불편해요 ㅠㅠ",
+    "created_at": "2025-08-16T06:55:26Z",
+    "type": "AFTER_USE",
+    "content_type": "PHOTO",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "kok9***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20250816_163/1755327321034CgHgl_JPEG/1755327297861.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "11785036199",
+     "origin_product_id": "11730444999",
+     "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4782547530",
+    "score": 5,
+    "text": "배송도 빠르고 거리측정도 편하고 정확합니다\n사은품이 같이 안 왔습니다\n안마기 보내실때 같이 보내주세요",
+    "created_at": "2025-08-12T10:49:09Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "cl****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20250812_172/1754995734221nRRzK_JPEG/IMG_8687.jpeg",
+      "width": 3024,
+      "height": 4032
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20250812_97/1754995734421nnyFi_JPEG/IMG_8688.jpeg",
+      "width": 3024,
+      "height": 4032
+     }
+    ],
+    "product": {
+     "id": "11785036199",
+     "origin_product_id": "11730444999",
+     "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기"
+    },
+    "likes": 1,
+    "tier": "small"
+   },
+   {
+    "id": "4767736911",
+    "score": 5,
+    "text": "이쁘고 가볍읍니다.\n라운딩 시 소지하기가 좋읍니다",
+    "created_at": "2025-07-20T07:44:45Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "ijin****",
+     "profile_image": "https://phinf.pstatic.net/contact/20231113_219/16998655532334J3RG_JPEG/image.jpg"
+    },
+    "attachments": [],
+    "product": {
+     "id": "11785036199",
+     "origin_product_id": "11730444999",
+     "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4764573829",
+    "score": 4,
+    "text": "제가 사용을 잘못하는건지 거리가 맞았다 안 맞았다해서 아직 평가하기는 좀 그렇네요",
+    "created_at": "2025-07-15T13:32:39Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": null,
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "kok9***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20250715_121/1752586353440aTCUj_JPEG/1752586343243.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "11785036199",
+     "origin_product_id": "11730444999",
+     "name": "[본사] 샷네비 와일드 아이 레이저 골프거리측정기"
+    },
+    "likes": null,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 6,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250430_287/17460083746467sUTA_JPEG/544150068169428_1581439923.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250430_287/17460083746467sUTA_JPEG/544150068169428_1581439923.jpg",
+    "source_sha256": "94d1bc97e71bff0e56e2f3883d4e0d2fdda0127007419da2ecdf4c50eaeb3c97",
+    "source_bytes": 83304,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-11785036199-001-8ddc17d8ec4a9890.webp",
+    "sha256": "8ddc17d8ec4a989005459d1dbb01899b36627b6f384ed52ace91a5decedc02b1",
+    "bytes": 39252,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250430_189/1746008380627MxNI0_JPEG/71640014659131899_1039817406.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250430_189/1746008380627MxNI0_JPEG/71640014659131899_1039817406.jpg",
+    "source_sha256": "0f21736dffb47b1dcca2ccb20d5583c9c7cf45f6dd7c78a2f4a5107b756d3e3c",
+    "source_bytes": 76905,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-11785036199-002-201bf450883f1253.webp",
+    "sha256": "201bf450883f12534570120366772ae387829b646cdc30a2a84144aa8bc9bcf8",
+    "bytes": 36780,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250430_271/1746008387363DUUaz_JPEG/21626395908251806_1381074113.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250430_271/1746008387363DUUaz_JPEG/21626395908251806_1381074113.jpg",
+    "source_sha256": "e71f8d13c983e8a94272bd1a0243490964bde61cb55e0e3dbb0bac646065a6a9",
+    "source_bytes": 132194,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-11785036199-003-b99610538b588e78.webp",
+    "sha256": "b99610538b588e7818f265cec9a9593a03b72a27672904d11342169c85315ec0",
+    "bytes": 73500,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250430_177/1746008393600BdwtM_PNG/80141161739503230_502621240.png",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250430_177/1746008393600BdwtM_PNG/80141161739503230_502621240.png",
+    "source_sha256": "09d1ed6d8826ef715953ae588c8bac4cba0fed58d5ab31b834dcc85b3852af14",
+    "source_bytes": 623956,
+    "source_format": "PNG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-11785036199-004-f0fd8f79cf89de27.webp",
+    "sha256": "f0fd8f79cf89de2742c7b6ba8a72f89cd969d1630d7da476c25b4ee963c552e2",
+    "bytes": 37934,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250430_107/1746008402666YRaN6_PNG/80141180167821187_608191651.png",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250430_107/1746008402666YRaN6_PNG/80141180167821187_608191651.png",
+    "source_sha256": "cd6e680dd39dd71a76cd52fa17c324fc95e6564276b1a83d339ea4bc2f215c69",
+    "source_bytes": 895314,
+    "source_format": "PNG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-11785036199-005-cacae1489da3fdae.webp",
+    "sha256": "cacae1489da3fdae7adcd38bbc399691451093b3dca75cca365d97bd5d1b65fc",
+    "bytes": 43726,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250514_23/1747203852857NPLSz_JPEG/7248020005324796_830689971.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250514_23/1747203852857NPLSz_JPEG/7248020005324796_830689971.jpg",
+    "source_sha256": "97304c23a86b671441b86d14fae6d93b57adcac820195312ea6fa90ffee6404d",
+    "source_bytes": 182297,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-11785036199-006-557e9566366dc6a8.webp",
+    "sha256": "557e9566366dc6a8841296511fda109454bdfd41f6dec2a00651c865483ecd90",
+    "bytes": 51016,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 6
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "4784667042",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20250816_163/1755327321034CgHgl_JPEG/1755327297861.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20250816_163/1755327321034CgHgl_JPEG/1755327297861.jpg",
+    "source_sha256": "a8d600d119a760879b1f583792bded32bc6b63235739b2343ddaf27d21b6968e",
+    "source_bytes": 4066225,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-review-image-1b046ea02829283e.webp",
+    "sha256": "1b046ea02829283e22be1b6c16a5a25df417325f6f9bf0c8ebee0ef229e27e2f",
+    "bytes": 42918,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4782547530",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20250812_172/1754995734221nRRzK_JPEG/IMG_8687.jpeg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20250812_172/1754995734221nRRzK_JPEG/IMG_8687.jpeg",
+    "source_sha256": "365afac8dd3fb217e36b9d5adda6d62ecca5d5eaaf60406cc9e214a7eab7c8f3",
+    "source_bytes": 2277291,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-review-image-9f9cf14ae2178977.webp",
+    "sha256": "9f9cf14ae2178977c43383e1a0e104e9c31b9643617ccdcc44abafdff47f909d",
+    "bytes": 36376,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4782547530",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20250812_97/1754995734421nnyFi_JPEG/IMG_8688.jpeg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20250812_97/1754995734421nnyFi_JPEG/IMG_8688.jpeg",
+    "source_sha256": "f4e2d860faaf0c45bc210687cb4c98a462509e88c917bbba21ab8157f2f81caf",
+    "source_bytes": 2391562,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-review-image-0ca00a36092119c8.webp",
+    "sha256": "0ca00a36092119c8188fe64fbca3068d2fa853adecd82c8dd24f76ca8f5ec77f",
+    "bytes": 42188,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4767736911",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20231113_219/16998655532334J3RG_JPEG/image.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20231113_219/16998655532334J3RG_JPEG/image.jpg",
+    "source_sha256": "a72fd0d91d9317ff1d05a1f13fa2d24c6fe6ea70792bf394460bcfa7d77f53ea",
+    "source_bytes": 2240118,
+    "source_format": "JPEG",
+    "source_width": 2103,
+    "source_height": 2944,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-review-avatar-7ef2f0d14fff734c.webp",
+    "sha256": "7ef2f0d14fff734ce6daab8e2ffcb124db551bafeb036d8d661174f516089e72",
+    "bytes": 146962,
+    "width": 731,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4764573829",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20250715_121/1752586353440aTCUj_JPEG/1752586343243.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20250715_121/1752586353440aTCUj_JPEG/1752586343243.jpg",
+    "source_sha256": "2e033ed1c735cc9338339178f017a1211577b7a4b6fa89be6cf42b2ce95b74da",
+    "source_bytes": 4655328,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/11785036199/fairwardgolf-review-image-bb89e641516e466b.webp",
+    "sha256": "bb89e641516e466bb89654b2697c4d3a0dbc6bdf05dc190ada77e18301e698a4",
+    "bytes": 145650,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

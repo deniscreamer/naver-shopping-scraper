@@ -194,7 +194,11 @@ def test_no_fixture_left_out_unnamed():
 # held by the transform (nothing to translate into a product): 10504295292 choice_in_text_only, 13683785691 single_only
 # the apparel size fixtures that stay held (2026-11-25): 754260851, 4509557063, 10332996284 size_unmapped (5176506757
 # sized since the owner's adidas letters, 2026-11-25)
-HELD = {"10504295292", "13683785691", "754260851", "4509557063", "10332996284"}
+# the laser rangefinders of the review of job fairwardgolf-50002814-20261130T102942Z held today (2026-11-30):
+# battery_unknown, and 13076632750 random_design
+HELD = {"10504295292", "13683785691", "754260851", "4509557063", "10332996284",
+        "5941843503", "5697589841", "8425170916", "10849485365", "13650985373", "12529198305", "10470206426",
+        "4977429739", "13098555543", "10861906460", "13076632750"}
 SOLD = [n for n in FIXTURES if n not in HELD]
 # 2026-11-25: the rainwear fixtures 10603405721 / 10608961987 waited for the 50002816 backup (done 2026-11-25)
 LABELS_AFTER_BACKUP: set[str] = set()
@@ -1474,3 +1478,91 @@ def test_a_gift_only_in_the_rangefinders_and_never_a_pack_or_the_device():
     bag = {"id": "b", "kind": "title", "source": "타이틀리스트 스탠드백+보스턴백 세트"}
     T.title_gift(bag, "50002791")                               # a stand bag's set: not a gift (no device words)
     assert "drop" not in bag and "context" not in bag
+
+
+# ---- the review of the 92 published rangefinders (50002814, 2026-11-30) -------------------------------------------
+
+def _title_item(pending):
+    return next(i for i in pending if i["kind"] == "title")
+
+
+@pytest.mark.parametrize("name, en, out", [
+    # 7214192075 (Nohawk) went out with the real brand Voice Caddie as its model
+    ("7214192075", "Nohawk Voice Caddie Golf Rangefinder 800m with LCD Touchscreen",
+     "Nohawk Golf Rangefinder 800m with LCD Touchscreen"),
+    # 10296004705 (핀더뷰) went out "... with Voice": 캐디 and 보이스 are search words
+    ("10296004705", "Finder View Mini Golf Rangefinder with Voice", "Finder View Mini Golf Rangefinder"),
+])
+def test_another_brands_search_words_leave_the_rangefinders_title(tmp_path, name, en, out):
+    p = fixture(name)
+    item = _title_item(T.plan(p, D.Dictionaries(str(tmp_path / "live")), {}, TENANT)[2])
+    assert "search words for the Voice Caddie brand" in item["context"]
+    got, failed = T.verify([item], json.dumps({"items": [{"id": item["id"], "en": en}]}))
+    assert failed == [] and got[item["id"]] == out
+
+
+def test_voice_caddies_own_title_and_a_bare_caddie_keep_their_words():
+    # Voice Caddie's own title (10824468028's brand word, 13869072690's brand_ko) keeps the brand
+    for ko, brand in (("보이스캐디 레이저핏 2  동반자측정가능", "보이스캐디"),
+                      ("[보상판매] 보이스캐디 LASERPRO (레이저프로) 손떨림캔슬링 레이저 골프거리측정기", "보이스캐디")):
+        item = {"id": "t", "kind": "title", "source": ko}
+        T.title_other_brand(item, "50002814", brand)
+        assert "strip" not in item and "context" not in item
+    # a 캐디 without 보이스 (11946231197 Dormie) is not asked; another category is never
+    dormie = {"id": "t", "kind": "title", "source": "Dormie T200 삼각측정 미니 골프 거리측정기 레이져 경량 캐디 필드용품"}
+    T.title_other_brand(dormie, "50002814", "도미")
+    assert "strip" not in dormie
+    other = {"id": "t", "kind": "title", "source": "보이스 골프백"}
+    T.title_other_brand(other, "50002791", "")
+    assert "strip" not in other
+
+
+def test_a_pack_of_two_models_names_both(tmp_path):
+    # 12057643689 "캐디톡 미니온 미니온플러스 거리측정기 듀오팩 1+1세트" went out as two Minion Plus
+    p = fixture("12057643689")
+    item = _title_item(T.plan(p, D.Dictionaries(str(tmp_path / "live")), {}, TENANT)[2])
+    assert item["models"] == ["미니온", "미니온플러스"] and "one 미니온 and one 미니온플러스" in item["context"]
+    _, failed = T.verify([item], json.dumps({"items": [{"id": item["id"],
+                                                        "en": "CaddyTalk Minion Plus Golf Rangefinder 2-Pack"}]}))
+    assert "two models in the pack" in " ".join(failed[0]["problems"])
+    got, failed = T.verify([item], json.dumps({"items": [{"id": item["id"], "en": "CaddyTalk Minion + Minion Plus Golf "
+                                                                                  "Rangefinder 2-Pack"}]}))
+    assert failed == []
+    # a pack without such a pair is as before (13094821390's title is no pack; a pair outside a pack is not asked)
+    pack = {"id": "p", "kind": "title", "source": "볼빅 골프공 거리측정기 1+1"}
+    T.pack_models(pack, {"count": 2, "from": "title 1+1"})
+    assert "models" not in pack
+
+
+@pytest.mark.parametrize("key, ko, en, out", [
+    # 셀포유골프 (channel 500042006): 10824468028 went out "Voice Caddie 2 SF Golf Rangefinder ..."
+    ("fairwardgolf:naver:500042006:10824468028", "보이스캐디 레이저핏 2  동반자측정가능   SF",
+     "Voice Caddie Laser Fit 2 SF Golf Rangefinder", "Voice Caddie Laser Fit 2 Golf Rangefinder"),
+    # 12459501112 "Bushnell A1 Slope Golf Rangefinder SF"
+    ("fairwardgolf:naver:500042006:12459501112", "[카네]  부쉬넬 A1  슬로프 거리측정 부쉬넬 케이스 SF",
+     "Bushnell A1 Slope Golf Rangefinder SF", "Bushnell A1 Slope Golf Rangefinder"),
+    # 10120308328 ends "sf"
+    ("fairwardgolf:naver:500042006:10120308328", "보이스캐디 레이저핏 거리측정기 볼투핀 삼각측정 동반자측정가능  sf",
+     "Voice Caddie Laser Fit Golf Rangefinder with Ball-to-Pin", "Voice Caddie Laser Fit Golf Rangefinder with Ball-to-Pin"),
+])
+def test_the_stores_tag_leaves_the_title(key, ko, en, out):
+    item = {"id": "t", "kind": "title", "source": sanitize("title", ko, TENANT, "50002814")}
+    T.title_store_tag(item, key)
+    assert not re.search(r"(?i)\bSF\b", item["source"])
+    got, failed = T.verify([item], json.dumps({"items": [{"id": "t", "en": en}]}))
+    assert failed == [] and got["t"] == out
+
+
+def test_the_store_tag_before_the_gift_and_only_that_stores():
+    # 12088749121: the tag goes first, then the gift after "+" (its 3 and 12 freed, as before)
+    item = {"id": "t", "kind": "title", "source": sanitize(
+        "title", "브이씨 보이스캐디 SL mini 골프거리측정기 블랙 2026년형+ 전용파우치 +3피스 12구골프공 SF", TENANT, "50002814")}
+    T.title_store_tag(item, "fairwardgolf:naver:500042006:12088749121")
+    T.title_year(item)
+    T.title_gift(item, "50002814")
+    assert "3피스 12구골프공" in item["drop"]
+    assert T.verify([item], json.dumps({"items": [{"id": "t", "en": "Voice Caddie SL Mini Golf Rangefinder"}]}))[1] == []
+    # another store's SF at the end stays (a model's own letters are not this store's tag)
+    other = {"id": "t", "kind": "title", "source": "테스트 드라이버 SF"}
+    T.title_store_tag(other, "fairwardgolf:naver:100022442:1")
+    assert other["source"] == "테스트 드라이버 SF" and "strip" not in other

@@ -197,7 +197,10 @@ END = (r"(?:(?<=[았었])어요(?=[가-힣])|(?:고|구|서|며|는데|지만|�
        r"[ \t.,!?~^;:)ㅎㅋ]*")
 SENT_START = r"(?:(?<=^)|(?<=^ )|(?<=[.!?~^;\n])|(?<=[.!?~^;\n] )|(?<=요 )|(?<=다 )|(?<=네 )|(?<=ㅎ )|(?<=ㅋ ))"
 LEAD = (r"(?:(?:정말|너무|엄청|완전|생각보다|생\S?각보다|오늘|아침에|빠르게|빨리|안전하게|안전히|신속하게|무사히|일단|그리고|또한?"
-        r"|무엇보다|단|다만|암튼|무튼|그래도)\s*){0,2}")
+        r"|무엇보다|단|다만|암튼|무튼|그래도"
+        # what the buyer expected, before the delivery it qualifies (the review of 50002814, 2026-11-30: 13636083289's
+        # review 5067894747 "예상했던 배송 시간보다 훨씬 빠르게 도착했습니다!" had left "예상했던" alone on its line)
+        r"|(?:예상|생각|기대)했던|(?:예상|생각|기대)한)\s*){0,2}")
 
 
 # a line (or a sentence ending a line) that is only what the purchase cost besides the price: "세금 배송10",
@@ -369,6 +372,17 @@ def _spans(guard: str) -> list[tuple[str, str, str]]:
          r"{1,3}(?=(?:사은품|증정품)(?:까지|도|은|을)))?"
          r"(?:귀여운\s*)?(?:추가\s*)?(?:사은품|증정품|서비스템|서비스\s*상품)(?:도|은|을|이|으로|까지)?\s*" + b30 + END),
         ("gift", "given", r"(?:선물|서비스)(?:도|을|까지)\s*(?:많이|엄청|이것저것|푸짐하게|빵빵하게|잘)?\s*(?:주|챙겨)[가-힣]*" + END),
+        # the review of the 92 published rangefinders (50002814, 2026-11-30): a sentence asking the seller to send
+        # something along goes whole (11785036199's review 4782547530 "안마기 보내실때 같이 보내주세요", the massager
+        # freebie that did not come); a request without 같이 / 함께 stays ("3개 더 보내주세요", the missing clubs of
+        # 6728924905; "트임을 상하의 몇군데 넣어주세요", a wish for the rain suit), and so does one naming the product
+        ("gift", "send_request", r"(?:(?<=^)|(?<=\n)|(?<=[.!?]))[ \t]*" + _body(guard, 30)
+         + r"(?:같이|함께)\s*(?:보내|챙겨|넣어)\s*주(?:세요|시면\s*좋겠|셨으면)[가-힣]*[ \t.!?~]*"),
+        # a short exclamation listing what came on top: "X에 Y까지!" (12291358609's review 4938120627 "32GB 메모리에
+        # 모자까지!", a memory card and a cap with a Canon PowerShot Golf); a product word keeps it ("거리측정에 슬로프까지!"),
+        # and so does a quality ("적당한 길이에 편안하기까지!", 10285353068: the 까지 word is no noun)
+        ("gift", "extras_too", r"(?:(?<=^)|(?<=\n)|(?<=[.!?])|(?<=[.!?] ))[ \t]*(?:(?!" + guard + r")[^.!?\n]){1,20}?"
+         r"(?:에|과|와|이랑|랑|하고)\s+(?:(?!" + guard + r")[^.!?\n\s]){1,10}(?<![기함음])까지\s*[!]+"),
         ("platform", "review_promise", r"(?:(?:일단\s*)?(?:사용해|사용|써|쳐)\s*보고\s*)?(?:또|다시)?\s*(?:한\s*달\s*|일주일\s*)?"
          r"(?:리뷰|후기|품평)\s*(?:또|다시)?\s*(?:남길|올릴|작성할|남기|올리(?!니)|쓸|올리게)[가-힣]*"
          r"(?:\s*(?:수\s*)?(?:있음|있으면)\s*남길[가-힣]*)?" + r"(?:" + END + r")?"),

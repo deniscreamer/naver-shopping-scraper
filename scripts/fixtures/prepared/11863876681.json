@@ -10,12 +10,12 @@
    "detail": "8 of 8 kept (full 8); 4 trimmed"
   },
   {
-   "code": "title_names_one_variant",
-   "detail": "골프거리측정기"
+   "code": "gift_axis_dropped",
+   "detail": "선택 옵션: gift wrapping (골프거리측정기 단품(+0), 고급 쇼핑백+리본), not a version; 4 -> 2 rows"
   },
   {
    "code": "measures_from_images",
-   "detail": "product_weight_g 4/4"
+   "detail": "product_weight_g 2/2"
   },
   {
    "code": "option_name_placeholder",
@@ -42,13 +42,6 @@
      "화이트",
      "그레이"
     ]
-   },
-   {
-    "name_ko": "선택 옵션",
-    "values_ko": [
-     "골프거리측정기 단품",
-     "고급 쇼핑백+리본"
-    ]
    }
   ],
   "facts": [],
@@ -57,8 +50,7 @@
     "source_id": "observed:[\"화이트\",\"골프거리측정기 단품(+0)\"]",
     "naver_variant_id": "60392743231",
     "options_ko": [
-     "화이트",
-     "골프거리측정기 단품"
+     "화이트"
     ],
     "price_krw": 199000,
     "price_usd": "199.00",
@@ -128,163 +120,14 @@
     "today_dispatch": null
    },
    {
-    "source_id": "observed:[\"화이트\",\"고급 쇼핑백+리본\"]",
-    "naver_variant_id": "60392743232",
-    "options_ko": [
-     "화이트",
-     "고급 쇼핑백+리본"
-    ],
-    "price_krw": 200000,
-    "price_usd": "200.00",
-    "sku": "FW-c2a8d741701b0c5ba65c187a",
-    "available": true,
-    "package": {
-     "product_weight_g": {
-      "value": {
-       "min": 160,
-       "max": 160
-      },
-      "source": "description_image",
-      "confidence": 4,
-      "how": "stated weight",
-      "quote": "무게 / 160g 작고, / 246.6g 크고, / 111g경량,",
-      "compared": {
-       "value": 170,
-       "source": "category_default",
-       "confidence": 1
-      }
-     },
-     "package_weight_g": {
-      "low": 250,
-      "central": 450,
-      "high": 900,
-      "source": "category_default",
-      "confidence": 1,
-      "reliability": "estimated_average",
-      "table_version": 33,
-      "approved_by": "agent",
-      "approved_at": "2026-11-29"
-     },
-     "package_length_mm": {
-      "low": 140,
-      "central": 180,
-      "high": 240,
-      "source": "category_default",
-      "confidence": 1,
-      "reliability": "estimated_average",
-      "table_version": 33,
-      "approved_by": "agent",
-      "approved_at": "2026-11-29"
-     },
-     "package_width_mm": {
-      "low": 100,
-      "central": 130,
-      "high": 170,
-      "source": "category_default",
-      "confidence": 1,
-      "reliability": "estimated_average",
-      "table_version": 33,
-      "approved_by": "agent",
-      "approved_at": "2026-11-29"
-     },
-     "package_height_mm": {
-      "low": 60,
-      "central": 80,
-      "high": 110,
-      "source": "category_default",
-      "confidence": 1,
-      "reliability": "estimated_average",
-      "table_version": 33,
-      "approved_by": "agent",
-      "approved_at": "2026-11-29"
-     }
-    },
-    "today_dispatch": null
-   },
-   {
     "source_id": "observed:[\"그레이\",\"골프거리측정기 단품(+0)\"]",
     "naver_variant_id": "60392743233",
     "options_ko": [
-     "그레이",
-     "골프거리측정기 단품"
+     "그레이"
     ],
     "price_krw": 199000,
     "price_usd": "199.00",
     "sku": "FW-14e73a2cef79aede2ccbe085",
-    "available": true,
-    "package": {
-     "product_weight_g": {
-      "value": {
-       "min": 160,
-       "max": 160
-      },
-      "source": "description_image",
-      "confidence": 4,
-      "how": "stated weight",
-      "quote": "무게 / 160g 작고, / 246.6g 크고, / 111g경량,",
-      "compared": {
-       "value": 170,
-       "source": "category_default",
-       "confidence": 1
-      }
-     },
-     "package_weight_g": {
-      "low": 250,
-      "central": 450,
-      "high": 900,
-      "source": "category_default",
-      "confidence": 1,
-      "reliability": "estimated_average",
-      "table_version": 33,
-      "approved_by": "agent",
-      "approved_at": "2026-11-29"
-     },
-     "package_length_mm": {
-      "low": 140,
-      "central": 180,
-      "high": 240,
-      "source": "category_default",
-      "confidence": 1,
-      "reliability": "estimated_average",
-      "table_version": 33,
-      "approved_by": "agent",
-      "approved_at": "2026-11-29"
-     },
-     "package_width_mm": {
-      "low": 100,
-      "central": 130,
-      "high": 170,
-      "source": "category_default",
-      "confidence": 1,
-      "reliability": "estimated_average",
-      "table_version": 33,
-      "approved_by": "agent",
-      "approved_at": "2026-11-29"
-     },
-     "package_height_mm": {
-      "low": 60,
-      "central": 80,
-      "high": 110,
-      "source": "category_default",
-      "confidence": 1,
-      "reliability": "estimated_average",
-      "table_version": 33,
-      "approved_by": "agent",
-      "approved_at": "2026-11-29"
-     }
-    },
-    "today_dispatch": null
-   },
-   {
-    "source_id": "observed:[\"그레이\",\"고급 쇼핑백+리본\"]",
-    "naver_variant_id": "60392743234",
-    "options_ko": [
-     "그레이",
-     "고급 쇼핑백+리본"
-    ],
-    "price_krw": 200000,
-    "price_usd": "200.00",
-    "sku": "FW-676f3d595dcab764767e2b18",
     "available": true,
     "package": {
      "product_weight_g": {
@@ -702,21 +545,6 @@
    "id": "option_value:bd53a7367d81c004",
    "kind": "option_value",
    "ko": "그레이"
-  },
-  {
-   "id": "option_name:4e7c2418c93bfbe5",
-   "kind": "option_name",
-   "ko": "선택 옵션"
-  },
-  {
-   "id": "option_value:d7b09ee12a6ada33",
-   "kind": "option_value",
-   "ko": "골프거리측정기 단품"
-  },
-  {
-   "id": "option_value:4f61d2d22a8191da",
-   "kind": "option_value",
-   "ko": "고급 쇼핑백+리본"
   },
   {
    "id": "spec_label:3ecc0ce552283c4e",

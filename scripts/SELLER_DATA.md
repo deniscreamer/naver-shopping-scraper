@@ -106,6 +106,17 @@ Code: `ext_product.search_queries`, `listing_filter.Screen`.
 - A click on the card's photo opens nothing about 1 time in 20; the read tries again.
 - Ad cards (`is_ad`) are products like the others and are kept by the listing screen (the owner, 2026-11-06);
   rental, another category, already in the shop and deferred stay screened -> `listing_filter.Screen`.
+- A word the listing row does not say, written only in the page's own name ('[중고] 당일출고 [카네] 2026 부쉬넬 투어
+  V7 쉬프트 거리측정기' 13086232982, the row without '[중고]': a used rangefinder published as new, 2026-11-30): the
+  page name (details / specs `name`, not the HTML title) goes through the same screen right after collect, a hit is
+  `not_taken` `title:<code>`, never kept -> `listing_filter.Screen.page_title_hit`, `job.page_title_step`. On the
+  shop's 5,377 collected products it adds two: that one and a wedge set whose page adds '샤프트 제외' (13803938082,
+  title:parts).
+- Golf laser rangefinders (50002814, the review of 2026-11-30): a builder's laser meter ('[보쉬] ... GLM-40'
+  4975293319; '머레이 ... 길이 부피 높이 면적' 5604850183: title:not_golf_laser on 면적, 부피, 피타고라스, 보쉬,
+  bosch, GLM, 머레이), a cover or case for a model sold alone (5941843503 TUSITA '... 커버 케이스', 5697589841
+  JAWEGOLF '호환용 하드쉘 운반 케이스 거리계 커버': title:accessory on 호환, 커버, 스킨, not before 포함 / 증정 / 세트 /
+  구성), a trade-in offer ('[보상판매]' 13869072690, title:trade_in) -> `listing_title_rules.json` 50002814.
 - Naver sometimes answers a page with its own `maintenance/internal-error.html` (about 1 read in 25, for minutes,
   on any product); it passes within ~2-15 min. Two reads of one product right after each other made it likelier.
   A run waits 2 min and tries again, then skips the product for later (research runners).
@@ -244,7 +255,16 @@ Code: `transform.options_and_variants`.
 - An axis named by the product's model code ("T200" over 화이트 / 그레이, its 품번 "T200"; Dormie 11863876681, the
   pilot of 30 of 50002814, 2026-11-30): option_name_placeholder, named from its values. The code equals the 품번 /
   모델명 value or its first word (spacing, case aside), or is a bare Latin+digits code the title writes ("RV9",
-  13747912659) (`transform._model_code_axis`).
+  13747912659) (`transform._model_code_axis`). A colour axis whose one value is that code ("(L5)" under 색상, Voice
+  Caddie L5 6202633616, 2026-11-30: "Color: L5" in the store) gives no fact (`transform._model_code_value`).
+- An axis named 모델 over colours only ("1.White" / "2.Grey", 8262396351, 2026-11-30: "Model: White / Grey") is named
+  컬러; models named with a colour stay 모델 ("PF210(블루)" 7858513645, "레드컬러 EM-01" 5843929397)
+  (`transform._colours_only`).
+- A note about the packaging in an axis name ("색상 (쇼핑백 랜덤 출고)", 13076632750, 2026-11-30: the shopping bag's
+  colour is random, the device's two are named) leaves the name and holds nothing (`transform._PACKAGING_NOTE_RE`).
+- A model number with a letter and without it sold side by side ("Coolshot 20i" / "Coolshot 20", Nikon 5535728774,
+  2026-11-30): the letter is no title word of one variant (`spec_variants._model_suffix`); a colour inside a model
+  word of the 모델명 row ("블랙이글", Welsense 13430456197) is no colour (`spec_variants.title_one_variant`'s `model`).
 - Naver's price hint at the end of an option value ("골프거리측정기 단품(+0)", "(+5,000원)", "(-3000원)"; Dormie
   11863876681 / 13030227647, 2026-11-30: "Golf Rangefinder Only (+0)" in the store) leaves the shown value and so the
   translation and its dictionary key; the SKU keeps the raw tuple; a value that would then equal another keeps its
@@ -537,6 +557,15 @@ Code: `transform.prepare`, `brand_fallback.py` (2026-11-08).
 - A free gift as an option axis (2026-11-18, the chipper review): Missile 10421264752 lists one club as 7 variants
   "휠라 양피장갑 왼손 19호 ... 25호 1장" under 사은품, one price -> dropped in chippers (`gift_axis_out`,
   `transform._drop_gift_axes`, note `gift_axis_dropped`).
+- Gift wrapping as an option axis (2026-11-30, the rangefinders' review; `gift_axis_out`, `transform._drop_wrap_axes`,
+  note `gift_axis_dropped`): 선물포장 (세레니티 네이비) .. 선물포장 안함 (Voice Caddie L6 10164278170, 8 variants for 2
+  models), 선물 포장 O / X (13720124429, 13095895709), 포장선택 포장 O / X (13076632750), "골프거리측정기 단품(+0)" / "고급
+  쇼핑백+리본" +1,000 KRW (Dormie 11206677153, 11210311274, 11863876681, 13030227647, 13732838651), 일반배송 / 쇼핑백 (PXG
+  Boston bag 11327161910) -> the plain value's rows, the axis gone.
+- A gift crossed with the colours in one value, "미스티그레이_세인트나인볼" .. "프로스트블루_아이체크프로2p" (Laser FIT 2
+  13094821390, "+사은품" in the title, 2026-11-30) -> the colour alone (`transform._split_gift_values`).
+- A count word after a gift '+' in the title counts the gift ("...거리측정기+12구골프공+파우치 + 나이키 골프모자+임팩트스티커
+  5매", Voice Caddie EL2 11498808771, 2026-11-30: sold as a 5-pack) -> no pack (`transform._after_a_gift`).
 - A paid add-on as an option axis (2026-11-20, the knit cardigan review): DGB 10972881555 offers trousers beside the
   cardigan, "면스판바지(2000추가할인)" = "선택없음" (+0) / "베이지M(55)".."블랙XL(77)" (+31,900): the cardigan alone in 3
   colours at its price, the axis left out where paid add-ons are off (`transform._paid_addon_axis`, note
@@ -632,6 +661,9 @@ Research 2026-11-07 on the 50 fixture products, then the runs dated below. Code:
   A, 10816781893); the step between two irons is about as small (343 / 348 / 354).
 
 ## Not handled yet (known)
+- A builder's laser meter whose title names neither its maker nor a builder's word ('적외선 레이저 거리측정기 휴대용
+  골프거리측정기', Murray BD-40 5449895381, 2026-11-30: 40 m, area and volume, Pythagoras on the page, published in
+  laser-rangefinders): no title word tells it (적외선 is every laser's); the screen does not read the brand row.
 - Banners inside snapshot tiles (OCR reads them; their address, hours, services and stations / shops of the map
   are cut from the text since 2026-11-08, a map's restaurant names are not); per-buyer purchase limits; YouTube in descriptions;
   the notice's 제품구성 not carried; the return fee near the item price; spanned table cells (colspan) lose their column.

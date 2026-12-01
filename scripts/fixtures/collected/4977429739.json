@@ -1,0 +1,995 @@
+{
+ "key": "fairwardgolf:naver:100016213:4977429739",
+ "listing": {
+  "product_id": "4977429739",
+  "nv_mid": "82521950063",
+  "link": "https://smartstore.naver.com/kongpupanda2017/products/4977429739",
+  "name": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B",
+  "store": {
+   "name": "쿵푸팬더착한직구",
+   "slug": "kongpupanda2017",
+   "link": "https://smartstore.naver.com/kongpupanda2017",
+   "channel_no": "100016213",
+   "grade": "SEED",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 224400,
+   "discounted_price": 84400,
+   "discount_ratio": 62,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 2,
+   "average_score": 4.5
+  },
+  "stock_quantity": 29984,
+  "image": "https://shopping-phinf.pstatic.net/main_8252195/82521950063.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 4,
+  "seen_at": "2026-11-30T17:05:36+00:00",
+  "key": "fairwardgolf:naver:100016213:4977429739"
+ },
+ "details": {
+  "id": "4977429739",
+  "origin_product_id": "4960606910",
+  "name": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B",
+  "link": "https://smartstore.naver.com/kongpupanda2017/products/4977429739",
+  "catalog_id": "82521950063",
+  "catalog_link": "https://search.shopping.naver.com/catalog/82521950063",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 224400,
+   "discounted_price": 84400,
+   "discount_ratio": 62,
+   "seller_discount": 140000,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 844,
+    "text_review": 200,
+    "photo_video_review": 200,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 29984,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20200618_283/159245072052543rC0_JPEG/202006181225021.jpg",
+   "https://shop-phinf.pstatic.net/20200618_215/1592450721473ymPCR_JPEG/202006181225022.jpg",
+   "https://shop-phinf.pstatic.net/20200618_86/1592450722352xX24E_JPEG/202006181225023.jpg",
+   "https://shop-phinf.pstatic.net/20200618_216/15924507232891xRsB_JPEG/202006181225024.jpg",
+   "https://shop-phinf.pstatic.net/20200618_277/1592450724185legSA_JPEG/202006181225025.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": null,
+  "brand_id": null,
+  "manufacturer": null,
+  "model_name": null,
+  "tags": null,
+  "page_title": null,
+  "reviews": {
+   "count": 2,
+   "average_score": 4.5,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 1
+   },
+   "text_count": 0,
+   "photo_count": 2,
+   "video_count": 0,
+   "after_use_count": 0,
+   "best_count": 0,
+   "recent": {
+    "count": 1,
+    "average_score": 4.0
+   },
+   "evaluations": null,
+   "representative_reviews": null
+  },
+  "delivery": {
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 38000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "한진택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": [
+   {
+    "id": "4198550636",
+    "name": "옵션",
+    "type": "COMBINATION"
+   }
+  ],
+  "variants": [
+   {
+    "id": "14613585345",
+    "name": "SNDWAY 측정기 SW800B",
+    "options": [
+     "SNDWAY 측정기 SW800B"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 9986,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2020-06-18"
+   },
+   {
+    "id": "15370201071",
+    "name": "SNDWAY 측정기 SW1000B",
+    "options": [
+     "SNDWAY 측정기 SW1000B"
+    ],
+    "extra_price": 38000,
+    "stock_quantity": 9999,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2020-09-27"
+   },
+   {
+    "id": "15370201072",
+    "name": "SNDWAY 측정기 SW1500B",
+    "options": [
+     "SNDWAY 측정기 SW1500B"
+    ],
+    "extra_price": 78000,
+    "stock_quantity": 9999,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2020-09-27"
+   }
+  ],
+  "supplements": [],
+  "description": {
+   "html": "<p style=\"text-align: center;\"><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_01.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_02.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_03.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_04.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_05.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_06.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_07.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_08.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_09.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_10.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_11.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_12.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_13.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_14.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_15.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_16.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_17.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_18.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_19.jpg\"  /><br /><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://gi.esmplus.com/pandalyt02/%E4%BD%93%E8%82%B2%E6%88%B7%E5%A4%96%E9%AB%98%E5%B0%94%E5%A4%AB/%E6%B7%B1%E8%BE%BE%E5%A8%81%E6%B5%8B%E8%B7%9D%E4%BB%AA%E8%A7%A6%E5%B1%8F%E6%98%BE%E7%A4%BA800%E7%B1%B3/%E6%B7%B1%E8%BE%BE%E5%A8%81SW800B%E6%B5%8B%E8%B7%9D%E4%BB%AA_20.jpg\"  /></p><br />",
+   "text": null,
+   "editor_type": "NONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20200618_225/1592450734309yjfQB_JPEG/p-4960606910-s-1-A-0.jpg",
+    "https://shop-phinf.pstatic.net/20200618_233/15924507342684Iyrs_JPEG/p-4960606910-s-1-A-1.jpg",
+    "https://shop-phinf.pstatic.net/20200618_218/1592450734237dgB6g_JPEG/p-4960606910-s-1-A-2.jpg",
+    "https://shop-phinf.pstatic.net/20200618_105/1592450734309vkPdp_JPEG/p-4960606910-s-1-A-3.jpg",
+    "https://shop-phinf.pstatic.net/20200618_114/159245073436517WI2_JPEG/p-4960606910-s-1-A-4.jpg",
+    "https://shop-phinf.pstatic.net/20200618_277/15924507343339OyLf_JPEG/p-4960606910-s-1-A-5.jpg",
+    "https://shop-phinf.pstatic.net/20200618_187/1592450734344qLXJ5_JPEG/p-4960606910-s-1-A-6.jpg",
+    "https://shop-phinf.pstatic.net/20200618_230/1592450734318HbyIR_JPEG/p-4960606910-s-1-A-7.jpg",
+    "https://shop-phinf.pstatic.net/20200618_173/15924507343587RuXX_JPEG/p-4960606910-s-1-A-8.jpg",
+    "https://shop-phinf.pstatic.net/20200618_10/1592450734398I2TAj_JPEG/p-4960606910-s-1-A-9.jpg",
+    "https://shop-phinf.pstatic.net/20200618_215/1592450734360fVzef_JPEG/p-4960606910-s-1-A-10.jpg",
+    "https://shop-phinf.pstatic.net/20200618_134/15924507344807Wwb1_JPEG/p-4960606910-s-1-A-11.jpg",
+    "https://shop-phinf.pstatic.net/20200618_300/1592450734482eqClu_JPEG/p-4960606910-s-1-A-12.jpg",
+    "https://shop-phinf.pstatic.net/20200618_36/1592450734382FbyqH_JPEG/p-4960606910-s-1-A-13.jpg",
+    "https://shop-phinf.pstatic.net/20200618_234/1592450734409q3fzk_JPEG/p-4960606910-s-1-A-14.jpg",
+    "https://shop-phinf.pstatic.net/20200618_216/15924507345127zT7e_JPEG/p-4960606910-s-1-A-15.jpg",
+    "https://shop-phinf.pstatic.net/20200618_221/1592450734490iLXjc_JPEG/p-4960606910-s-1-A-16.jpg"
+   ]
+  },
+  "notice": {
+   "type": "OPTICS_APPLIANCES",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "[상세설명참조] / [상세설명참조]",
+     "is_see_description": true
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "인증타입:해당없음 / 인증번호:[상세설명참조]",
+     "is_see_description": false
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "[상세설명참조]",
+     "is_see_description": true
+    },
+    {
+     "label": "제조자(사)",
+     "value": "[상세설명참조]",
+     "is_see_description": true
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(kongpupanda)",
+     "is_see_description": false
+    },
+    {
+     "label": "크기",
+     "value": "[상세설명참조]",
+     "is_see_description": true
+    },
+    {
+     "label": "무게",
+     "value": "[상세설명참조]",
+     "is_see_description": true
+    },
+    {
+     "label": "주요 사양",
+     "value": "[상세설명참조]",
+     "is_see_description": true
+    },
+    {
+     "label": "품질보증기준",
+     "value": "[상세설명참조]",
+     "is_see_description": true
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 30000원 (최초 배송비 무료인 경우 60000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": null,
+   "manufacturer": null,
+   "model_name": null,
+   "origin": {
+    "value": "중국산(kongpupanda)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100016213",
+   "uid": "2sWDwM4Q4sOq4DB6siuOZ",
+   "name": "쿵푸팬더착한직구",
+   "slug": "kongpupanda2017",
+   "link": "https://smartstore.naver.com/kongpupanda2017",
+   "type": "smart_store",
+   "grade": "FIFTH",
+   "sale_count": 30,
+   "merchant_id": "510023490",
+   "business": {
+    "legal_name": "LYT TRADE LIMITED",
+    "representative": "JIN YAN",
+    "type": "CORPORATION",
+    "is_business": true,
+    "is_overseas": true,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "4977429739",
+  "name": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B",
+  "link": "https://smartstore.naver.com/kongpupanda2017/products/4977429739",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "4977429739"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(kongpupanda)"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": null,
+   "manufacturer": null,
+   "model_name": null,
+   "origin": {
+    "value": "중국산(kongpupanda)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 29984,
+   "option_groups": [
+    {
+     "id": "4198550636",
+     "name": "옵션",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "14613585345",
+     "name": "SNDWAY 측정기 SW800B",
+     "options": [
+      "SNDWAY 측정기 SW800B"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 9986,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2020-06-18"
+    },
+    {
+     "id": "15370201071",
+     "name": "SNDWAY 측정기 SW1000B",
+     "options": [
+      "SNDWAY 측정기 SW1000B"
+     ],
+     "extra_price": 38000,
+     "stock_quantity": 9999,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2020-09-27"
+    },
+    {
+     "id": "15370201072",
+     "name": "SNDWAY 측정기 SW1500B",
+     "options": [
+      "SNDWAY 측정기 SW1500B"
+     ],
+     "extra_price": 78000,
+     "stock_quantity": 9999,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2020-09-27"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 38000,
+   "is_free": false,
+   "policy_text": "1개마다 부과",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "한진택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": true,
+   "scope": "international",
+   "customs_tax_type": "NOT_APPLICABLE",
+   "lead_time": {
+    "seller_average_days": 5.5,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [
+    {
+     "quote": "크기: [상세설명참조]",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 5
+     },
+     "measure": "size",
+     "reason": "description_reference"
+    },
+    {
+     "quote": "무게: [상세설명참조]",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 6
+     },
+     "measure": "weight",
+     "reason": "description_reference"
+    }
+   ],
+   "review": []
+  },
+  "read_at": "2026-11-30T17:51:24Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 84400,
+  "variants": [
+   {
+    "id": "14613585345",
+    "name": "SNDWAY 측정기 SW800B",
+    "options": [
+     "SNDWAY 측정기 SW800B"
+    ],
+    "extra_price": 0,
+    "price": 84400,
+    "price_in_name": null,
+    "stock_quantity": 9986,
+    "is_available": true
+   },
+   {
+    "id": "15370201071",
+    "name": "SNDWAY 측정기 SW1000B",
+    "options": [
+     "SNDWAY 측정기 SW1000B"
+    ],
+    "extra_price": 38000,
+    "price": 122400,
+    "price_in_name": null,
+    "stock_quantity": 9999,
+    "is_available": true
+   },
+   {
+    "id": "15370201072",
+    "name": "SNDWAY 측정기 SW1500B",
+    "options": [
+     "SNDWAY 측정기 SW1500B"
+    ],
+    "extra_price": 78000,
+    "price": 162400,
+    "price_in_name": null,
+    "stock_quantity": 9999,
+    "is_available": true
+   }
+  ],
+  "available": 3,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "14613585345",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "15370201071",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "15370201072",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "4977429739",
+   "name": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B",
+   "link": "https://smartstore.naver.com/kongpupanda2017/products/4977429739"
+  },
+  "summary": {
+   "count": 2,
+   "average_score": 4.5,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 1
+   },
+   "text_count": 0,
+   "photo_count": 2,
+   "video_count": 0,
+   "after_use_count": 0,
+   "best_count": 0,
+   "recent": {
+    "count": 1,
+    "average_score": 4.0
+   },
+   "evaluations": null,
+   "representative_reviews": null
+  },
+  "mode": "small_source",
+  "count": 2,
+  "scanned": 2,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 2,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "5054805894",
+    "score": 4,
+    "text": "배송이 조금 늦기는 했지만 잘 받았습니다.",
+    "created_at": "2026-09-01T02:22:35Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "옵션: SNDWAY 측정기 SW800B",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "hoon****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260901_111/17882293465026r5Tw_JPEG/1000052472.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "4977429739",
+     "origin_product_id": "4960606910",
+     "name": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4923534140",
+    "score": 5,
+    "text": "충전 잘 됩니다. 성판하세요.",
+    "created_at": "2026-03-06T11:01:31Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "옵션: SNDWAY 측정기 SW800B",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "wjda******",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260306_134/1772794868660Wsfoi_JPEG/1772794861282.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "4977429739",
+     "origin_product_id": "4960606910",
+     "name": "SNDWAY 골프 터치스크린 레이저 측정기 SW800B"
+    },
+    "likes": null,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 5,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200618_283/159245072052543rC0_JPEG/202006181225021.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200618_283/159245072052543rC0_JPEG/202006181225021.jpg",
+    "source_sha256": "2981f659fa256a2d93354aece6d245f1da8aec03ced777916aab8b22a209f3d9",
+    "source_bytes": 92164,
+    "source_format": "JPEG",
+    "source_width": 800,
+    "source_height": 800,
+    "first_frame_of": null,
+    "file": "images/4977429739/fairwardgolf-4977429739-001-e84bb2bb2ce671c0.webp",
+    "sha256": "e84bb2bb2ce671c07d7d514e81b5e3f21c8da59304cea063d2449b82acc80daa",
+    "bytes": 14842,
+    "width": 800,
+    "height": 800,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200618_215/1592450721473ymPCR_JPEG/202006181225022.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200618_215/1592450721473ymPCR_JPEG/202006181225022.jpg",
+    "source_sha256": "fe9821a4a58985eecea4c1d35e8778de45137e59b120002290fc5afb7cab88c2",
+    "source_bytes": 104930,
+    "source_format": "JPEG",
+    "source_width": 800,
+    "source_height": 800,
+    "first_frame_of": null,
+    "file": "images/4977429739/fairwardgolf-4977429739-002-613b30ac1beb351e.webp",
+    "sha256": "613b30ac1beb351e67b4772d63e906cc9048355aa8668ef6d1022f067ca6d233",
+    "bytes": 20018,
+    "width": 800,
+    "height": 800,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200618_86/1592450722352xX24E_JPEG/202006181225023.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200618_86/1592450722352xX24E_JPEG/202006181225023.jpg",
+    "source_sha256": "88f614eb089f132fd8c4d3a606ed3ba587d84349f8e860194a63dc84ed6c5edb",
+    "source_bytes": 139714,
+    "source_format": "JPEG",
+    "source_width": 800,
+    "source_height": 800,
+    "first_frame_of": null,
+    "file": "images/4977429739/fairwardgolf-4977429739-003-760f6db1b47a7f88.webp",
+    "sha256": "760f6db1b47a7f881aa86b1a64b32746dba803666006e0aefdbdbf66b084b1b3",
+    "bytes": 23308,
+    "width": 800,
+    "height": 800,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200618_216/15924507232891xRsB_JPEG/202006181225024.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200618_216/15924507232891xRsB_JPEG/202006181225024.jpg",
+    "source_sha256": "493e00d9bb95aaff96c8ea16e4f4fd9ccda88fa9199727714fcc832f9f19cd99",
+    "source_bytes": 214109,
+    "source_format": "JPEG",
+    "source_width": 800,
+    "source_height": 800,
+    "first_frame_of": null,
+    "file": "images/4977429739/fairwardgolf-4977429739-004-f888e398d633e1a0.webp",
+    "sha256": "f888e398d633e1a0ca4721703bde0c088d8a0a81c85e08cd462ec935890d317e",
+    "bytes": 49790,
+    "width": 800,
+    "height": 800,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200618_277/1592450724185legSA_JPEG/202006181225025.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200618_277/1592450724185legSA_JPEG/202006181225025.jpg",
+    "source_sha256": "b74b9c0934e3d5dfebeb02ec801ab7d3c61057dfe4ed6462b76a6b511cc43e8b",
+    "source_bytes": 123073,
+    "source_format": "JPEG",
+    "source_width": 800,
+    "source_height": 800,
+    "first_frame_of": null,
+    "file": "images/4977429739/fairwardgolf-4977429739-005-4b37cd88b8c80988.webp",
+    "sha256": "4b37cd88b8c80988ca592e91e2b0dddeab924714de07f0931bcb125591208e86",
+    "bytes": 20716,
+    "width": 800,
+    "height": 800,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 5
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "5054805894",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260901_111/17882293465026r5Tw_JPEG/1000052472.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260901_111/17882293465026r5Tw_JPEG/1000052472.jpg",
+    "source_sha256": "1d8cbaf238a97f66d8d7850ec6990d611960d9af8c44179b4d0fffe1511fd389",
+    "source_bytes": 4343048,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/4977429739/fairwardgolf-review-image-be3c2e869e9d7ae3.webp",
+    "sha256": "be3c2e869e9d7ae323d128f6d85492e696f0c6939eed992bca5427e8b6771826",
+    "bytes": 78144,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4923534140",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260306_134/1772794868660Wsfoi_JPEG/1772794861282.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260306_134/1772794868660Wsfoi_JPEG/1772794861282.jpg",
+    "source_sha256": "f719e4bf6d58502fe552bd2a36480b07b4e50bd17eb68bdc19586549ebdc6709",
+    "source_bytes": 3314097,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/4977429739/fairwardgolf-review-image-fc985e1a2a8a3355.webp",
+    "sha256": "fc985e1a2a8a335514eed76441417c19cb2b34de60f945a026b548b0bd825def",
+    "bytes": 68114,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

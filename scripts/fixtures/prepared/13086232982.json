@@ -1,0 +1,414 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500283596:13086232982",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "3 of 3 kept (full 1, short 2); 2 trimmed"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:CR배터리; title: 2026 부쉬넬 투어 V7 쉬프트 거리측정기)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/susunggolf/products/13086232982",
+  "channel_no": "500283596",
+  "product_id": "13086232982",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[중고] 당일출고 [카네] 2026 부쉬넬 투어 V7 쉬프트 거리측정기",
+  "brand_ko": "부쉬넬",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "13086232982",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 590000,
+    "price_usd": "590.00",
+    "sku": "FW-fed4de8cde4c33c04089dc94",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 247.0,
+       "max": 247.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 247g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 9
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 590000,
+   "original_krw": 590000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "부쉬넬"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "부쉬넬"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "카네정품"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, 코스자동인식, 거리우선모드, LCD화면, 졸트(진동)기능, 거리보정기능, 손떨림보정, 방수, 레이저사용, 배터리잔량표시, 측정단위변환기능(m/yb), 캐스팅기능, 핀시커(근거리우선)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "CR배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "247g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.96,
+   "count": 23
+  },
+  "reviews": [
+   {
+    "id": "4954632506",
+    "score": 5,
+    "text_ko": "선물해드리는거 혹시나해서 감사해요. 좋은 제품 구매하게 해주셔서 감사드립니다!",
+    "created_at": "2026-04-15T10:51:06Z",
+    "writer": "knig******",
+    "photos": [
+     "collected/50002788-fixtures/images/13086232982/fairwardgolf-review-image-cfedde8f6516aad4.webp",
+     "collected/50002788-fixtures/images/13086232982/fairwardgolf-review-image-7c69022f513f7990.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13086232982/fairwardgolf-review-avatar-2b39479cd943db6f.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 23,
+    "text_original_ko": "사장님 ㅜㅜ너무 감사합니다. 선물해드리는거 혹시나해서 연락드렸는데 친절히 답해주시고 너무 좋은 선물 드리는거 같아서 감사해요. 최저가보다 훨씬 저렴하고 좋은 제품 저렴하게 구매하게 해주셔서 감사드립니다!!!!",
+    "text_cut": [
+     "price",
+     "seller"
+    ]
+   },
+   {
+    "id": "4948018751",
+    "score": 5,
+    "text_ko": "만족합니다.\n필드나가기전에 안올까봐 걱정했는데 왔어요.\n한번 사용했지만 저번꺼보다 훨씬 좋았어요.\n더 사용해보고 후기 쓰고싶네요",
+    "created_at": "2026-04-07T05:08:33Z",
+    "writer": "kjsh****",
+    "photos": [
+     "collected/50002788-fixtures/images/13086232982/fairwardgolf-review-image-277549423c073f60.webp",
+     "collected/50002788-fixtures/images/13086232982/fairwardgolf-review-image-c03f0f5aa19a5501.webp",
+     "collected/50002788-fixtures/images/13086232982/fairwardgolf-review-image-b23ec6702083fcc0.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 28,
+    "text_original_ko": "빠른 배송에 만족합니다.\n필드나가기전에 안올까봐 걱정했는데 왔어요 ㅎㅎ\n한번 사용했지만 저번꺼보다 훨씬 좋았어요^^\n더 사용해보고  후기 쓰고싶네요",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4940899903",
+    "score": 5,
+    "text_ko": "최근 라운딩에서 거리측정기 필요성을 알고 알아보던 중 돌고 돌아 부쉬넬로 돌아온다는 말을 듣고 큰 맘먹고 구매했습니다. 다른 거리측정기를 써보지 않아서 비교를 할 순 없지만 믿고 써보려고 합니다.",
+    "created_at": "2026-03-28T11:23:02Z",
+    "writer": "chle*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13086232982/fairwardgolf-review-image-3cf8c504be0696a2.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 55
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13086232982/fairwardgolf-13086232982-001-30d55973117b1346.webp",
+    "sha256": "30d55973117b134662c5def0d8e5e6ddc616e12c8ccbf0fe737b4852cd686ae0",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13086232982/fairwardgolf-13086232982-002-f9b9c424b22f34a8.webp",
+    "sha256": "f9b9c424b22f34a863847de3f4b1c2940c9003689ba67d291d61f39627d02da7",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13086232982/fairwardgolf-13086232982-003-1718a4cb641e2a24.webp",
+    "sha256": "1718a4cb641e2a2483f97f0cda65244588f2aa68af52705df058aa5cb5fc8aab",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/13086232982/fairwardgolf-13086232982-004-550a723bef58d176.webp",
+    "sha256": "550a723bef58d1768342c40ca0f457eb34ea48e243193133a9d0eaeb37627a9e",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/13086232982/fairwardgolf-13086232982-005-2a645c336d013bbb.webp",
+    "sha256": "2a645c336d013bbbcb59480096b386d36f35efe7e9d8e15431612755de84c92f",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/13086232982/fairwardgolf-13086232982-006-40933cefdcb9dd17.webp",
+    "sha256": "40933cefdcb9dd1730af3543f140c0cc753f17311d91890f8a6939439a1a116c",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 4,000원",
+   "lead_time": {
+    "seller_average_days": 1.6774193,
+    "product_average_days": null,
+    "today_cutoff": "16:00",
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 91,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260123_213/1769152339759VJltA_JPEG/KakaoTalk_20260121_152429232_02.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20241223_13/1734948900145VAzD8_JPEG/Screenshot_2023-10-25_at_18.02.55.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20241223_217/1734948900152BUkzh_JPEG/Screenshot_2023-10-25_at_18.03.16.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20241223_23/1734948907070OUDPk_JPEG/Screenshot_2023-10-25_at_18.03.22.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260209_52/17705649343838rc3J_JPEG/Screenshot_2026-02-09_at_00.32.56.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260209_299/1770564930330IrBOH_JPEG/Screenshot_2026-02-09_at_00.32.59.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20241223_222/1734948915599s2sOX_JPEG/Screenshot_2023-10-25_at_18.04.00.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20241223_289/1734948915600nPaG8_JPEG/Screenshot_2023-10-25_at_18.04.09.JPG?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:CR배터리"
+    },
+    {
+     "where": "title",
+     "text": "2026 부쉬넬 투어 V7 쉬프트 거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:87c65c8d5fd6605a",
+   "kind": "title",
+   "ko": "[중고] 당일출고 [카네] 2026 부쉬넬 투어 V7 쉬프트 거리측정기"
+  },
+  {
+   "id": "brand:071b1397140454f7",
+   "kind": "brand",
+   "ko": "부쉬넬"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:071b1397140454f7",
+   "kind": "spec_value",
+   "ko": "부쉬넬"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:45071af70e0b555d",
+   "kind": "spec_value",
+   "ko": "카네정품"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:f1a4e3707eab1981",
+   "kind": "spec_value",
+   "ko": "비거리측정, 코스자동인식, 거리우선모드, LCD화면, 졸트(진동)기능, 거리보정기능, 손떨림보정, 방수, 레이저사용, 배터리잔량표시, 측정단위변환기능(m/yb), 캐스팅기능, 핀시커(근거리우선)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:d1ab32a2f5f51aad",
+   "kind": "spec_value",
+   "ko": "CR배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:7c3b3b075b63135b",
+   "kind": "spec_value",
+   "ko": "247g"
+  },
+  {
+   "id": "review:351c86dbed385735",
+   "kind": "review",
+   "ko": "선물해드리는거 혹시나해서 감사해요. 좋은 제품 구매하게 해주셔서 감사드립니다!"
+  },
+  {
+   "id": "review:5db989107bdf805d",
+   "kind": "review",
+   "ko": "만족합니다.\n필드나가기전에 안올까봐 걱정했는데 왔어요.\n한번 사용했지만 저번꺼보다 훨씬 좋았어요.\n더 사용해보고 후기 쓰고싶네요"
+  },
+  {
+   "id": "review:3e0b5c289cfebe7c",
+   "kind": "review",
+   "ko": "최근 라운딩에서 거리측정기 필요성을 알고 알아보던 중 돌고 돌아 부쉬넬로 돌아온다는 말을 듣고 큰 맘먹고 구매했습니다. 다른 거리측정기를 써보지 않아서 비교를 할 순 없지만 믿고 써보려고 합니다."
+  }
+ ]
+}

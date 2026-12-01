@@ -143,6 +143,10 @@ _ITEM_NO_NAME_RE = re.compile(r"상품\s*번호")
 _ITEM_NO_MARK_RE = re.compile(r"\s*[「(\[]\s*상품\s*번호\s*[」)\]]\s*")
 _ITEM_NO_VALUE_RE = re.compile(r"\s*(?:「\s*[A-Za-z0-9_\-]{1,12}\s*」|\(\s*\d{3,6}\s*\))\s*$")
 _CHOOSE_TAG_RE = re.compile(r"^\s*[\[(]\s*(?:선택|필수|옵션)\s*[\])]\s*")
+# a bracket about the packaging in an option name (2026-11-30, 13076632750 "색상 (쇼핑백 랜덤 출고)": a random shopping
+# bag's colour, not the device's): out of the shown name; _random_said reads no random there either
+_PACKAGING_WORD = r"쇼핑\s*백|포장지|선물\s*포장|봉투"
+_PACKAGING_NOTE_RE = re.compile(r"\s*[(\[][^)\]]*(?:" + _PACKAGING_WORD + r")[^)\]]*[)\]]\s*")
 _COUNT_ROW_RE = re.compile(r"^\s*(\d{1,2})\s*개")                    # 총클럽개수 "3개"
 _POINTS_RE = re.compile(r"포인트|적립|쿠폰|할인|페이|마일리지|캐시")     # a promotion, not a thing in the box
 _AREA_WORD_RE = re.compile(r"제주|도서|산간|지역|섬")
@@ -257,6 +261,37 @@ def _model_code_axis(name: str, spec_rows: list[dict[str, Any]], title: str) -> 
     return bool(_MODEL_CODE_RE.match(name.strip())) and flat in re.sub(r"\s+", "", title or "").casefold()
 
 
+# The one value of an axis that is the model's name says no choice (2026-11-30, the review of the 92 published
+# rangefinders: Voice Caddie L5 Star Wars 6202633616 "보이스캐디/L5 레이저 거리측정기 스타워즈", 모델명 "L5레이저거리측정기",
+# its one 색상 value "(L5)": the store showed "Color: L5"): no fact, the product's one Standard variant. Under a colour
+# name only (색상 / 컬러 / color: also "XJ3" 6580544648, "JP8387" 13642984160), by the test of an axis named by the
+# model code (_model_code_axis), never a size ("3XL", "95", "M") nor a value with Hangul: a size or a type kept
+# ("115-135cm" 13136672548, "7i" 10393592170, "G3 elfa full set" 10366049932).
+# An axis named 모델 (model) whose every value is a colour (2026-11-30, the same review: 8262396351 "골프거리측정기 미니
+# ... 핀더뷰플러스", 모델: "1.White" / "2.Grey", the store showed "Model: White / Grey") is named 컬러 like a colour axis
+# under a product noun, never beside another colour axis. Every word of every value a colour ("화이트블랙", "라이트베이지",
+# "아이보리 (크림화이트)"): not 모델 over models (Nikon 5535728774 "Coolshot 20i ..."), models named with a colour
+# ("PF210(블루)" / "PF2E(화이트)" 7858513645, "레드컬러 EM-01" 5843929397, "IXG2000 PRO 블랙" 11619210063) nor a model
+# word that starts with one ("블랙옵스+크롬 GEN7 풀세트 11개", Callaway Black Ops 10737373975).
+_MODEL_AXIS_RE = re.compile(r"^(?:모델|모델명|모델\s*선택|model)$", re.I)
+_COLOUR_END_RE = re.compile(r"(?:" + _COLOUR_WORD_RE.pattern + r")(?:우|색)?$", re.I)
+_LATIN_COLOUR_RE = re.compile(r"black|white|red|blue|gr[ae]y|navy|silver|gold|pink|green|yellow|orange|purple|brown|"
+                              r"beige|mint|ivory|khaki|wine", re.I)
+
+
+def _colours_only(value: str) -> bool:
+    words = re.findall(r"[가-힣]+|[A-Za-z]+|\d+", value or "")
+    return bool(words) and all(_LATIN_COLOUR_RE.fullmatch(w) if w.isascii() and w.isalpha()
+                               else bool(re.fullmatch(r"[가-힣]+", w)) and bool(_COLOUR_END_RE.search(w)) for w in words)
+
+
+_SIZE_CODE_RE = re.compile(r"^\d*X{0,3}[SML]$|^\d+(?:\.\d+)?$", re.I)
+
+
+def _model_code_value(value: str, spec_rows: list[dict[str, Any]], title: str) -> bool:
+    return not _SIZE_CODE_RE.match((value or "").strip()) and _model_code_axis(value, spec_rows, title)
+
+
 _GIFT_RE = re.compile(r"사은품|증정")
 # a value that only points to the description (server/naver_shopping/parsers.py _SEE_DESCRIPTION_RE, 2026-11-01)
 _POINTER_RE = re.compile(
@@ -345,6 +380,104 @@ def _drop_gift_axes(names: list[str], keep: list[int], rows: list[dict[str, Any]
     kept = [{**g[0], "is_available": _any_in_stock(g)} for g in groups.values()]
     said = "; ".join(f"{_tidy(names[i])} ({len({r['options'][i] for r in rows})} values)" for i in gift)
     return rest, kept, f"{said}: a free gift, not a version; {len(rows)} -> {len(kept)} rows"
+
+
+# Gift wrapping is never a version (2026-11-30, the review of the 92 published rangefinders of job
+# fairwardgolf-50002814-20261130T102942Z): Voice Caddie L6 10164278170 "선물포장 선택": "선물포장 (세레니티 네이비)" ..
+# "선물포장 안함" made 2 models 8 variants ("Gift Wrap (Serenity Navy)"); Bushnell A1 Slope 13720124429 "선물 포장: 선물
+# 포장 O / X", Laser FIT 2 13095895709 "포장 선택: 선물 포장O / X", 13076632750 "포장선택: 포장 O / X"; Dormie 11206677153
+# "선택 옵션": "골프거리측정기 단품(+0)" / "고급 쇼핑백+리본" at +1,000 KRW (a bag and a ribbon); a PXG Boston bag 11327161910
+# "포장: 일반배송 / 쇼핑백". Where the category leaves a free gift out (CategoryRules.gift_axis_out) such an axis goes:
+# every value wraps (선물포장, 쇼핑백, "포장 O" or a bare O under a wrapping name) or is the plain one (포장 X / 안함 /
+# 없음, 미포장, 일반배송, 단품), one wraps at least; the rows of the plain value kept (the cheapest row of each remaining
+# tuple when none is plain). Never a colour, a box set or a case: a value that is neither keeps the axis.
+_WRAP_NAME_RE = re.compile(r"선물\s*포장|^\s*포장\s*(?:선택|여부|유무|방법)?\s*$|쇼핑\s*백")
+_WRAP_VALUE_RE = re.compile(r"선물\s*포장|쇼핑\s*백|^\W*포장\s*[(\[]?\s*(?:O|ㅇ|함|있음)?\s*[)\]]?\W*$", re.I)
+_NO_WRAP_RE = re.compile(r"포장\s*[(\[]?\s*(?:X(?![A-Za-z])|안\s*함|안\s*해|없음|불필요|필요\s*없|미\s*선택)|미\s*포장"
+                         r"|일반\s*(?:배송|포장)|단품|본품\s*만", re.I)
+
+
+def _wrap_kind(name: str, value: str) -> str | None:
+    """"plain" (no wrapping), "wrap" or None (neither) for one value of the axis `name`."""
+    v = _tidy(value)
+    named = bool(_WRAP_NAME_RE.search(_tidy(name)))
+    if _NO_WRAP_RE.search(v) or _NO_CHOICE_RE.match(v) or named and re.fullmatch(r"[Xx×]|안\s*함", v):
+        return "plain"
+    if _WRAP_VALUE_RE.search(v) or named and re.fullmatch(r"[Oo○ㅇ]|함", v):
+        return "wrap"
+    return None
+
+
+def _drop_wrap_axes(names: list[str], keep: list[int], rows: list[dict[str, Any]]) \
+        -> tuple[list[int], list[dict[str, Any]], str | None]:
+    """Axis indexes to keep, the rows left once a gift-wrapping axis is gone (per remaining tuple the row of its
+    plain value, else the cheapest) and what went (note gift_axis_dropped)."""
+    said: list[str] = []
+    before = len(rows)
+    for i in list(keep):
+        kinds = {_wrap_kind(names[i], r["options"][i]) for r in rows}
+        if len({r["options"][i] for r in rows}) < 2 or None in kinds or "wrap" not in kinds:
+            continue
+        rest = [k for k in keep if k != i]
+        values = list(dict.fromkeys(_tidy(r["options"][i]) for r in rows))
+        groups: dict[tuple[str, ...], list[dict[str, Any]]] = {}
+        for r in rows:
+            groups.setdefault(tuple(r["options"][k] for k in rest), []).append(r)
+        rows = [min(g, key=lambda r: (_wrap_kind(names[i], r["options"][i]) != "plain",
+                                      r["price"] if r["price"] is not None else float("inf"))) for g in groups.values()]
+        keep = rest
+        said.append(f"{_tidy(names[i])}: gift wrapping ({', '.join(values)})"[:160])
+    if not said:
+        return keep, rows, None
+    return keep, rows, f"{'; '.join(said)}, not a version; {before} -> {len(rows)} rows"
+
+
+# A free gift crossed with the colours in one value (2026-11-30, the same review: Voice Caddie Laser FIT 2 13094821390
+# "(26년신상)보이스캐디 Laser FIT2 ... 거리측정기+사은품", one axis 색상 of 6 values "미스티그레이_세인트나인볼",
+# "미스티그레이_볼빅볼+아이체크프로1p", "미스티그레이_아이체크프로2p", "프로스트블루_..." at one price: the store showed
+# "Misty Gray_Saintnine Golf Balls"). Where the category leaves a free gift out (gift_axis_out): an axis whose every
+# value is "<colour>_<other>", the pairs every colour with every other part (two at least), all at one price per
+# colour, while the title or an axis name says 사은품 / 증정 -> the colour alone, one row per colour (the first, in
+# stock when any is), the raw tuple kept for the SKU.
+_GIFT_JOIN = "_"
+_GIFT_PART_RE = re.compile(r"[가-힣]{2,}")             # a gift is named in Hangul ("세인트나인볼", "아이체크프로2p")
+# never a colour, a size or a hand ("블랙_M", "화이트_95", "블랙_왼손" are versions, crossed in one value)
+_NOT_A_GIFT_RE = re.compile(r"블랙|화이트|레드|블루|그레이|네이비|실버|골드|핑크|그린|옐로|오렌지|퍼플|브라운|베이지|민트|아이보리|"
+                            r"카키|와인|왼손|오른손|사이즈|^\s*(?:\d*X{0,3}[SML]|\d+(?:\.\d+)?\s*(?:호|cm|mm|인치)?)\s*$",
+                            re.I)
+
+
+def _split_gift_values(names: list[str], keep: list[int], rows: list[dict[str, Any]], title: str) \
+        -> tuple[list[dict[str, Any]], str | None]:
+    """The rows with a colour x gift axis cut to the colour, and what went (note gift_axis_dropped)."""
+    if not (_GIFT_AXIS_RE.search(title or "") or any(_GIFT_AXIS_RE.search(n) for n in names)):
+        return rows, None
+    for i in keep:
+        values = list(dict.fromkeys(r["options"][i] for r in rows))
+        parts = [v.split(_GIFT_JOIN) for v in values]
+        if len(values) < 2 or any(len(p) != 2 or not p[0].strip() or not p[1].strip() for p in parts):
+            continue
+        colours = list(dict.fromkeys(p[0].strip() for p in parts))
+        gifts = list(dict.fromkeys(p[1].strip() for p in parts))
+        if len(gifts) < 2 or len(values) != len(colours) * len(gifts) \
+                or not all(_AXIS_VALUE_KINDS["colour"].search(c) for c in colours) \
+                or not all(_GIFT_PART_RE.search(g) and not _NOT_A_GIFT_RE.search(g) for g in gifts):
+            continue
+        groups: dict[tuple[str, ...], list[dict[str, Any]]] = {}
+        for r in rows:
+            k = tuple(r["options"][j] if j != i else r["options"][i].split(_GIFT_JOIN)[0].strip() for j in keep)
+            groups.setdefault(k, []).append(r)
+        if any(len({r["price"] for r in g}) > 1 for g in groups.values()):
+            continue
+        out = []
+        for g in groups.values():
+            r = g[0]
+            new = [*r["options"][:i], r["options"][i].split(_GIFT_JOIN)[0].strip(), *r["options"][i + 1:]]
+            out.append({**r, "options": new, "raw_options": r.get("raw_options") or r["options"],
+                        "is_available": _any_in_stock(g)})
+        return out, (f"{_tidy(names[i])}: the free gift after '{_GIFT_JOIN}' ({', '.join(gifts)})"[:160]
+                     + f", not a version; {len(rows)} -> {len(out)} rows")
+    return rows, None
 
 
 # a value that says "no choice" is not a version (the owner, 2026-11-19, knit cardigans: "선택안함" / "없음" next to
@@ -549,6 +682,7 @@ def _axis_name(name: str) -> str:
     """"(선택)샤프트/드라이버/아이언" -> "샤프트/드라이버/아이언"; "칼라/스트랩 「상품 번호」" -> "칼라/스트랩"."""
     name = _tidy(_PHONE_RE.sub("", _CONTACT_PAREN_RE.sub("", name or ""))) or _tidy(name)   # a phone note goes
     name = _tidy(_ITEM_NO_MARK_RE.sub(" ", name)) or name                 # the item number's mark (2026-11-27)
+    name = _tidy(_PACKAGING_NOTE_RE.sub(" ", name)) or name              # "(쇼핑백 랜덤 출고)" (2026-11-30)
     return _CHOOSE_TAG_RE.sub("", name) or name
 
 
@@ -1284,9 +1418,15 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         if model_rows and len(model_rows) * 2 < len(rows):
             rows = [r for r in rows if r not in model_rows]
             model_left_out = f"{leave_out_model} ({len(model_rows)} variants)"
+    left_out_values: list[str] = []
     if cat.variant_drop and rows:                  # a garment the section does not sell, sold as a design (2026-11-25)
+        all_rows = rows
         rows, left_out, mixed = _drop_off_section(names, rows, cat.variant_drop,
                                                   str(((specs.get("category") or {}).get("id"))))
+        # the left-out rows' option values for power.screen's left_out_options (2026-11-30, Nikon Coolshot 20i GII
+        # 5535728774: "Coolshot 20i 배터리추가" (+30000) left out as off-section says its CR2 comes out, against
+        # Naver's "배터리:내장배터리"); the note keeps its "N variants: values" text
+        left_out_values = list(dict.fromkeys(_tidy(v) for r in all_rows if r not in rows for v in r["options"]))
     package = {p.get("variant_id"): p.get("fields") and current_defaults(
         current_bands(on_scale(p["fields"]), line.get("specs") or {}, p.get("variant_id"), _measures_table()),
         line.get("specs") or {}, p.get("variant_id"), _measures_table()) for p in line.get("package") or []}
@@ -1299,7 +1439,12 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
                 "variants": [_variant(rules, key, product_id, [], base, None, True, package.get(None))],
                 "skipped_paid": skipped, "duplicate_values": [], "capped": None}
     keep, rows = _drop_promo_axes(names, rows)
+    wrapped = crossed = None
+    if cat.gift_axis_out:                          # gift wrapping, a gift crossed with the colours (2026-11-30)
+        keep, rows, wrapped = _drop_wrap_axes(names, keep, rows)
+        rows, crossed = _split_gift_values(names, keep, rows, line["details"].get("name") or "")
     keep, rows, gifts = _drop_gift_axes(names, keep, rows) if cat.gift_axis_out else (keep, rows, None)
+    gifts = "; ".join(x for x in (wrapped, crossed, gifts) if x) or None
     keep, rows, no_choice = _drop_no_choice(names, keep, rows, cat.paid_addons) if cat.no_choice_out \
         else (keep, rows, None)
     rows = _spacing_merged(rows, keep)
@@ -1359,6 +1504,11 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
                     _COLOUR_IN_NAME_RE.search(n) for j, n in enumerate(names) if j != i):
                 colour_named.add(i)                # "글렌 남성용" over colours: 컬러, never "Men's"; never a second
                 # 컬러 axis beside one (the review of the second round, 2026-11-28: Shopify needs unique option names)
+    for i in axes:                                 # "모델" over "1.White" / "2.Grey": 컬러 (8262396351, 2026-11-30)
+        if _MODEL_AXIS_RE.match(_tidy(names[i])) and all(_colours_only(v) for v in values[i]) \
+                and not any(_COLOUR_IN_NAME_RE.search(n) for j, n in enumerate(names) if j != i and j in axes) \
+                and not colour_named - {i}:
+            colour_named.add(i)
     if cat.wedge_sets and len(axes) == 2:          # one axis repeating the other: one axis (the wedge pilot; a full
         # set's iron axis repeating the driver's flex, 13318598728 / 11054109357, names the set's parts: both kept)
         drop = _repeated_axis([(shown[axes[0]][_tidy(r["options"][axes[0]])],
@@ -1373,6 +1523,9 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
             label = _tidy(names[i])                            # "선택: 남성풀세트": the value says it all
             label = _axis_name(label)
             one = _unwrapped(_without_price_hint(values[i][0]))   # "(블랙)" (7868705192, 2026-11-28), "단품(+0)"
+            if _COLOUR_IN_NAME_RE.search(label) and _model_code_value(one, specs.get("specs") or [],
+                                                                      line["details"].get("name") or ""):
+                continue                           # "(L5)" under 색상: the model's name, no choice (6202633616)
             facts.append({"label_ko": _fact_label(label, one), "value_ko": one})   # (11863876681, 2026-11-30)
     today = {v.get("id"): v.get("is_today_dispatch") for v in (specs["options"] or {}).get("variants") or []}
     variants = [_variant(rules, key, product_id, r.get("raw_options") or r["options"], r["price"], r.get("id"),
@@ -1390,6 +1543,7 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
             "variants": variants, "held": held, "skipped_paid": skipped, "duplicate_values": duplicate,
             "capped": capped, "axes_repeated": repeated, "slot_rows": slots, "gift_axes": gifts, "no_choice": no_choice,
             "slot_axes": [k for k, i in enumerate(axes) if i in slot_axes], "left_out": left_out,
+            "left_out_values": left_out_values,
             "mixed_garments": mixed, "model_left_out": model_left_out, "by_owner": by_owner}
 
 
@@ -1770,6 +1924,24 @@ def _over_package(ov: dict[str, Any], row: dict[str, Any], profile: Any, title: 
             (max(limit[0], boxed[0]), min(limit[1], boxed[1])))
 
 
+# A title's count word after a '+' that adds a gift counts the gift, not the product (2026-11-30, the review of the 92
+# published rangefinders: Voice Caddie EL2 11498808771 "보이스캐디 EL2 초미니 레이저 거리측정기+12구골프공+파우치 + 나이키
+# 골프모자+임팩트스티커 5매" was sold as a 5-pack: title, handle, description, package and price five times over). A '+'
+# between two digits is a deal ("1+1": 12057712267, 12057643689, 7085629829 "TLC-S22 ... 거리측정기 1+1"), never a gift.
+def _after_a_gift(title: str, said: str) -> bool:
+    """`said` (a count word pack_count read in `title`, not an a+b) stands after the title's first gift '+' (one
+    without a digit on both sides)."""
+    text = title or ""
+    at = text.find(said)
+    if "+" in said or at < 0:
+        return False
+    for m in re.finditer(r"\+", text[:at]):
+        before, after = text[:m.start()].rstrip()[-1:], text[m.end():].lstrip()[:1]
+        if not (before.isdigit() and after.isdigit()):
+            return True
+    return False
+
+
 def _packs(ov: dict[str, Any], title: str, category_id: str | None) -> list[dict[str, str]]:
     """A multi-pack, sold as listed (the owner, 2026-11-28: "1+1 или набор из несколько штук ... не отбрасывать"):
     each variant's count (package_measures.pack_count) -> its `pack` {count, from} and, in a piece row, its package
@@ -1781,7 +1953,7 @@ def _packs(ov: dict[str, Any], title: str, category_id: str | None) -> list[dict
     large: list[str] = []
     for v in ov["variants"]:
         got = pack_count(row, title, " / ".join(v.get("options_ko") or []))
-        if not got or got[0] < 2:
+        if not got or got[0] < 2 or got[1].startswith("title ") and _after_a_gift(title, got[1][len("title "):]):
             continue
         n, where = got
         v["pack"] = {"count": n, "from": where, **({"boxes": n} if row_unit(row) == "set" and n <= PACK_MAX else {})}
@@ -2068,7 +2240,9 @@ def _split_joined(ov: dict[str, Any], asian: bool = False) -> None:
 # (색상랜덤발송)"; the description is not read at all). A bracket is a clause of its own (review 2026-11-28: the whole
 # title was read as one clause, and 24 prepared titles carry a gift word with no separator, 13651312197 "[사은품증정]
 # 아디다스 ...": "[사은품증정] 골프 장갑 색상랜덤" holds). 덤 only as a word ("덤으로", "덤 증정", "(덤)"): never in 랜덤,
-# 덤벨, the brand 스타덤 (5731972465 "카타나 스타덤골프"), 덤플링 (13762640879 "... 덤플링 웨지"), 프리덤, 킹덤.
+# 덤벨, the brand 스타덤 (5731972465 "카타나 스타덤골프"), 덤플링 (13762640879 "... 덤플링 웨지"), 프리덤, 킹덤. Nor the
+# packaging's random colour (_PACKAGING_WORD: 쇼핑백, 포장지, 선물포장, 봉투; 2026-11-30, the rangefinders' review:
+# 13076632750's option "색상 (쇼핑백 랜덤 출고)" over two named device colours was held random_design).
 _RANDOM_RE = re.compile(r"랜덤|random", re.I)
 _RANDOM_GIFT_RE = re.compile(r"증정|사은품|서비스|(?<![가-힣])덤(?:으로|이|을|도)?(?![가-힣])")
 _CLAUSE_SEP_RE = re.compile(r"[,/+|]")
@@ -2140,8 +2314,8 @@ def _random_said(text: str | None) -> str | None:
             context = clause[a:b] + " " + before
         else:
             context = " ".join(clause[x:y] for x, y, inside in segments if not inside)
-        if not _RANDOM_GIFT_RE.search(context):
-            return clause.strip()
+        if not _RANDOM_GIFT_RE.search(context) and not re.search(_PACKAGING_WORD, context):
+            return clause.strip()           # nor the packaging's: "(쇼핑백 랜덤 출고)" (13076632750, 2026-11-30)
     return None
 
 
@@ -2891,7 +3065,8 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     # a merged picker's slots (C01) each pick one club: fewer values per slot is no title word naming one variant
     # ("52+56+60도" over slots without 60 in the first); the title's lofts vs the sets sold is title_lofts_not_sold's
     word_options = [o for k, o in enumerate(ov["options"]) if k not in set(ov.get("slot_axes") or [])]
-    one = title_one_variant(details["name"], word_options, str(brand.get("value") or ""))
+    one = title_one_variant(details["name"], word_options, str(brand.get("value") or ""),     # 블랙이글 (2026-11-30)
+                            next((r.get("value") for r in specs.get("specs") or [] if r.get("label") == "모델명"), None))
     tail = title_variant_tail(details["name"], (specs.get("options") or {}).get("variants") or [],
                               {str(v["naver_variant_id"]) for v in ov["variants"] if v.get("naver_variant_id")})
     if tail:                                        # an import title's appended option: one span, the words in it
@@ -3034,10 +3209,18 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     # product sold with a note, an accumulator ships in the device; a laser, a radio, mains-only 220 V and the battery itself held, unless
     # the category's power_ok sells it (power.py; the title, options, spec and notice rows, the description's rows)
     pw = power.screen(details["name"], [v for o in ov["options"] for v in o["values_ko"]], specs.get("specs") or [],
-                      (details.get("notice") or {}).get("items") or [], cleaned["text"])
+                      (details.get("notice") or {}).get("items") or [], cleaned["text"],
+                      ov.get("left_out_values") or [])   # a spare battery left out off-section (5535728774)
     if was := power.overruled(pw):                  # Naver's picklist dry cell vs a charging row (2026-11-30, 9984706070)
         notes.append({"code": "battery_picklist_overruled",
                       "detail": f"{(pw or {}).get('batteries')}: spec {was} vs {(pw or {})['evidence'][0]['text']}"[:200]})
+    # Naver's picklist accumulator vs the images' dry cell, nothing else (2026-11-30, Mileseey PF210 7858513645:
+    # "배터리:내장배터리" vs its images' "Battery type / 3V,CR2 x 1"): removable, a battery_required category only
+    if cat.battery_required and (rb := power.picklist_rebutted(pw, power.image_battery(
+            image_rows(images_text if current(images_text, line) else None)))):
+        pw = rb
+        notes.append({"code": "battery_picklist_overruled",
+                      "detail": f"removable: spec {power.overruled(rb)} vs {rb['evidence'][0]['text']}"[:200]})
     # a battery_required category (50002814): the description images' labelled cells when no text stated the battery
     # (the pilot of 30, 2026-11-30: Tour V7 SHIFT 8468274357 "건전지유형: / 3볼트 리튬 건전지 (CR-2)", SL MINI
     # 13278770181 "배터리 / 리튬 이온 USB-C 충전식배터리"); every other category never reads the images for power

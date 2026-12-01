@@ -1,0 +1,425 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101462782:8425170916",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "6 of 6 kept (full 4, short 2); 6 trimmed"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/devicemart_official/products/8425170916",
+  "channel_no": "101462782",
+  "product_id": "8425170916",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "유니티 레이저 범위 골프 거리측정기 LM800",
+  "brand_ko": "UNI-T",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "측정거리",
+    "value_ko": "LM800"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"LM800\"]",
+    "naver_variant_id": "31018889005",
+    "options_ko": [],
+    "price_krw": 55000,
+    "price_usd": "55.00",
+    "sku": "FW-30b0353abd71ee1bda0bdc25",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29",
+      "compared": {
+       "value": 2600,
+       "source": "description_image",
+       "confidence": 5,
+       "how": "stated packed weight",
+       "from": "description_text",
+       "rejected": "implausible_for_category"
+      }
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 55000,
+   "original_krw": 55000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "UNI-T"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "UNI-T"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "LM600/800"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.67,
+   "count": 6
+  },
+  "reviews": [
+   {
+    "id": "4976867368",
+    "score": 5,
+    "text_ko": "잘 구입했네요",
+    "created_at": "2026-05-15T05:00:06Z",
+    "writer": "ancc****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/8425170916/fairwardgolf-review-avatar-b43d07cdd196aba8.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 1,
+    "text_original_ko": "저렴하게 잘 구입했네요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4779047774",
+    "score": 4,
+    "text_ko": "거리측정 정확합니다",
+    "created_at": "2025-08-07T02:29:22Z",
+    "writer": "2048***",
+    "photos": [
+     "collected/50002788-fixtures/images/8425170916/fairwardgolf-review-image-1794b26348fa22f0.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 57,
+    "text_original_ko": "가성비 좋습니다\n거리측정 정확합니다",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4759321194",
+    "score": 4,
+    "text_ko": "배송빨라",
+    "created_at": "2025-07-08T03:51:47Z",
+    "writer": "2048***",
+    "photos": [
+     "collected/50002788-fixtures/images/8425170916/fairwardgolf-review-image-1794b26348fa22f0.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 36,
+    "text_original_ko": "가성비 최고예요\n배송빨라",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4400378650",
+    "score": 5,
+    "text_ko": "쓸만하네요.",
+    "created_at": "2024-01-03T11:34:42Z",
+    "writer": "dark********",
+    "photos": [
+     "collected/50002788-fixtures/images/8425170916/fairwardgolf-review-image-16d1e53538c27808.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/8425170916/fairwardgolf-review-avatar-7a9bec58c61489be.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 16,
+    "text_original_ko": "저렴하게 쓸만하네요.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4330515327",
+    "score": 5,
+    "text_ko": "성능이 훌륭하네요",
+    "created_at": "2023-09-12T01:06:06Z",
+    "writer": "nt****",
+    "photos": [
+     "collected/50002788-fixtures/images/8425170916/fairwardgolf-review-image-2ef730d21bc1f8b1.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 37,
+    "text_original_ko": "가격대비 성능이 훌륭하네요 감사합니다",
+    "text_cut": [
+     "filler",
+     "price"
+    ]
+   },
+   {
+    "id": "4310782505",
+    "score": 5,
+    "text_ko": "제품 성능 괜찮은거 같아요",
+    "created_at": "2023-08-12T06:57:19Z",
+    "writer": "nt****",
+    "photos": [
+     "collected/50002788-fixtures/images/8425170916/fairwardgolf-review-image-2ef730d21bc1f8b1.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 37,
+    "text_original_ko": "제품 배송 빠르고 성능 괜찮은거 같아요",
+    "text_cut": [
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/8425170916/fairwardgolf-8425170916-001-46e49cd8c5a7a3aa.webp",
+    "sha256": "46e49cd8c5a7a3aad90aa0c61fbb893f971e564d8324e214e3f477caaeaf8db1",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/8425170916/fairwardgolf-8425170916-002-e148ea7fc2a46568.webp",
+    "sha256": "e148ea7fc2a46568d6f2366b118f43b14f7265ac2de1f866d30fd70676ec0536",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/8425170916/fairwardgolf-8425170916-003-c06738dcc44f16d4.webp",
+    "sha256": "c06738dcc44f16d464ee39214b8a46803de3b5e532c7132000d15601cd4282d5",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/8425170916/fairwardgolf-8425170916-004-65f3d599551a0c37.webp",
+    "sha256": "65f3d599551a0c37891305b06b3e7ea70776d84972efe6ee58342ade022efa41",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/8425170916/fairwardgolf-8425170916-005-47060bec371967c6.webp",
+    "sha256": "47060bec371967c601fc50967790bc830b0deef79c2822fbcb5ff089ff0a28b4",
+    "width": 800,
+    "height": 800
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 2.3244681,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 3,
+    "arrival_date_text": null,
+    "arrival_probability": 81,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "본 상품은 수입상품으로 제품의 기술상담 제공이 어렵습니다.\n\n측정각도 범위: ±45℃ / 고화질 광학렌즈를 사용한 Uni-Trend의 레이저 골프 거리측정기\n속도,거리,높이,각도를 한 눈에 측정 / USB 충전방식으로 어디서든 간편하게 충전 가능\n\nLM600/800\nLM Series\n\nLM Series Laser Rangefinders\nUNI-T’s new LM series laser rangefinders enable accurate measurement of height, distance, and angle. The new speed measurement function adopts low power pulsed laser that is safe for the eyes. The new and improved LM series laser rangefinders are perfect tools for a wide variety of applications such as engineering surveying, navigation, golf and hunting.\n\nFEATURES\n● 7X optical zoom telescope\n● HD coating\n● Skidproof\n● Built-in Li-ion battery\n● Distance: 5~1500yd\n● Height: 0~600yd\n● Speed: 0~300km/h (0~186mi/h)\n● Angle: ±45℃\nSpecifications\n\nSpecifications | LM600 | LM800\nDistance range | 5~600yd | 5~800yd\nAccuracy | ±1yd ± DX 0.2%\nMagnification | 7X\nObjective caliber | 25mm\nHeight | 250yd | 300yd\nHeight error | ±0.5yd\nVelocity range | 0-300km/h\nAngle | ±45°\nAngle error | ±1°\nFeatures\nPulse laser | Harmless to eyes\nFast distance measurement/LCD display | √\nSilent operation | Auto power off system\nGeneral Characterisitics\nPower | 3.7V Li-ion battery 1500mAh\nProduct color | Red and grey\nProduct net weight | 230g\nProduct size | 114mm x 76mm x 48mm\nStandard accessories | Carrying bag, hanging cord, USB interface cable\nStandard individual packing | Gift box, English manual\nStandard quantity per carton | 6pcs\nStandard carton measurement | 350mm x 315mm x 112mm\nStandard carton gross weight | 2.6kg",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20230519_210/1684475034940rfyVP_PNG/78262968298986327_364643890.png?type=w848",
+   "https://www.devicemart.co.kr/data/editor/goods/1/2019/03/10884032_15616162627814.jpg",
+   "https://igdevice.speedgabia.com/dev/storefarm/storefarm_caution.jpg",
+   "https://shop-phinf.pstatic.net/20230418_210/1681797275838QHy0J_JPEG/79287690823611983_463738010.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "rechargeable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "description_row",
+     "text": "Power | 3.7V Li-ion battery 1500mAh"
+    },
+    {
+     "where": "title",
+     "text": "유니티 레이저 범위 골프 거리측정기 LM800"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:f2b70bb3f704b52f",
+   "kind": "title",
+   "ko": "유니티 레이저 범위 골프 거리측정기 LM800"
+  },
+  {
+   "id": "brand:ed6b4023ee763a3d",
+   "kind": "brand",
+   "ko": "UNI-T"
+  },
+  {
+   "id": "fact_label:80d324eb7737361d",
+   "kind": "fact_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "fact_value:078c74d8d9e6a3ac",
+   "kind": "fact_value",
+   "ko": "LM800"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:ed6b4023ee763a3d",
+   "kind": "spec_value",
+   "ko": "UNI-T"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:34d4a3a2cc65c4b4",
+   "kind": "spec_value",
+   "ko": "LM600/800"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "review:500260dffb0321d5",
+   "kind": "review",
+   "ko": "잘 구입했네요"
+  },
+  {
+   "id": "review:34fd45e1c80ddc56",
+   "kind": "review",
+   "ko": "거리측정 정확합니다"
+  },
+  {
+   "id": "review:8d4a321d78d93994",
+   "kind": "review",
+   "ko": "배송빨라"
+  },
+  {
+   "id": "review:a68f0bde53da7b24",
+   "kind": "review",
+   "ko": "쓸만하네요."
+  },
+  {
+   "id": "review:7c79ff2e4e7229e4",
+   "kind": "review",
+   "ko": "성능이 훌륭하네요"
+  },
+  {
+   "id": "review:b4c84d627014d6e7",
+   "kind": "review",
+   "ko": "제품 성능 괜찮은거 같아요"
+  }
+ ]
+}

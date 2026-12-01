@@ -1,0 +1,862 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 245887,
+   "height": 710,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260206_94/1770377178287jwIbJ_JPEG/102349828363228946_795731937.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.934,
+       "text": "용산 동서골프",
+       "y": 84
+      },
+      {
+       "conf": 0.952,
+       "text": "르노코리아",
+       "y": 124
+      },
+      {
+       "conf": 0.923,
+       "text": "자동차서비스 / 혼다선비스센터",
+       "y": 147
+      },
+      {
+       "conf": 0.974,
+       "text": "동서골프 / 실외 연습장(비거리 약100m)",
+       "y": 172
+      },
+      {
+       "conf": 0.856,
+       "text": "GTX-A(공사중) / 시타 가능",
+       "y": 200
+      },
+      {
+       "conf": 0.893,
+       "text": "현대오일뱅크",
+       "y": 293
+      },
+      {
+       "conf": 0.953,
+       "text": "삼일교회",
+       "y": 303
+      },
+      {
+       "conf": 0.926,
+       "text": "!인재관 / 평일 / 10시-21시 30분",
+       "y": 325
+      },
+      {
+       "conf": 0.978,
+       "text": "삼성스토어",
+       "y": 353
+      },
+      {
+       "conf": 0.994,
+       "text": "공휴일/주말 / 10시-20시(연중무휴)",
+       "y": 379
+      },
+      {
+       "conf": 0.84,
+       "text": "10 / 님잉동",
+       "y": 408
+      },
+      {
+       "conf": 0.981,
+       "text": "2 / 주민센터",
+       "y": 430
+      },
+      {
+       "conf": 0.878,
+       "text": "정파어린이 / 청파동 / 구복만두",
+       "y": 433
+      },
+      {
+       "conf": 0.959,
+       "text": "영어도서관 / 주민센터",
+       "y": 453
+      },
+      {
+       "conf": 1.0,
+       "text": "고객센터",
+       "y": 463
+      },
+      {
+       "conf": 0.926,
+       "text": "숙대입구역 / 010-3906-5901/02-713-1103",
+       "y": 513
+      },
+      {
+       "conf": 0.978,
+       "text": "한입소반 / 남영동",
+       "y": 532
+      },
+      {
+       "conf": 0.973,
+       "text": "6",
+       "y": 563
+      },
+      {
+       "conf": 0.836,
+       "text": "올리브임",
+       "y": 579
+      },
+      {
+       "conf": 0.994,
+       "text": "서울 용산구 / 청파로314",
+       "y": 590
+      }
+     ],
+     "y0": 0,
+     "y1": 710
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 465466,
+   "height": 1426,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260209_155/1770628545857ACwNR_JPEG/KakaoTalk_20260208_123507644.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.796,
+       "text": "SOFT WHITE / SOFT WHILG",
+       "y": 73
+      },
+      {
+       "conf": 0.884,
+       "text": "SRIXON / SRIXON",
+       "y": 121
+      },
+      {
+       "conf": 0.992,
+       "text": "SOFT FEEL / SOFT FEEL",
+       "y": 296
+      },
+      {
+       "conf": 0.603,
+       "text": "SOFTRE",
+       "y": 1031
+      }
+     ],
+     "y0": 0,
+     "y1": 1426
+    }
+   ],
+   "status": "read",
+   "width": 951
+  },
+  {
+   "bytes": 159967,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260209_209/1770628560948NUdwj_JPEG/img_largeupfilenm_1673946135_2.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 54973,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260209_75/1770628735594l2SEI_JPEG/upfile_imagebox_1565686699_a.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 86267,
+   "height": 1218,
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368935_0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "색 다른 골프",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "LASER FIT2",
+       "y": 175
+      },
+      {
+       "conf": 0.998,
+       "text": "LASERFIT",
+       "y": 715
+      },
+      {
+       "conf": 0.992,
+       "text": "VOICE CADDIE",
+       "y": 1142
+      }
+     ],
+     "y0": 0,
+     "y1": 1218
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "error": "as_given: ChunkedEncodingError: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))",
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368935_1.gif",
+   "status": "failed"
+  },
+  {
+   "error": "as_given: ChunkedEncodingError: ('Connection broken: IncompleteRead(393216 bytes read, 1901726 more expected)', IncompleteRead(393216 bytes read, 1901726 more expected))",
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368935_2.gif",
+   "status": "failed"
+  },
+  {
+   "error": "as_given: ChunkedEncodingError: ('Connection broken: IncompleteRead(917504 bytes read, 3662242 more expected)', IncompleteRead(917504 bytes read, 3662242 more expected))",
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368935_3.gif",
+   "status": "failed"
+  },
+  {
+   "error": "as_given: ChunkedEncodingError: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))",
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_4.gif",
+   "status": "failed"
+  },
+  {
+   "error": "as_given: ChunkedEncodingError: ('Connection broken: IncompleteRead(720896 bytes read, 7566130 more expected)', IncompleteRead(720896 bytes read, 7566130 more expected))",
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_5.gif",
+   "status": "failed"
+  },
+  {
+   "error": "as_given: ChunkedEncodingError: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))",
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_6.gif",
+   "status": "failed"
+  },
+  {
+   "error": "as_given: ChunkedEncodingError: ('Connection broken: IncompleteRead(393216 bytes read, 1665825 more expected)', IncompleteRead(393216 bytes read, 1665825 more expected))",
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_7.gif",
+   "status": "failed"
+  },
+  {
+   "bytes": 178814,
+   "height": 2283,
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.922,
+       "text": "4,000개의 리얼 후기!",
+       "y": 172
+      },
+      {
+       "conf": 0.984,
+       "text": "재구매 의사 100%",
+       "y": 269
+      },
+      {
+       "conf": 0.953,
+       "text": "이만한 게 없어요!",
+       "y": 356
+      },
+      {
+       "conf": 0.932,
+       "text": "역대급‘FIT'의 휴대성 - 주머니에 쏙,안정적인 그립감!",
+       "y": 1139
+      },
+      {
+       "conf": 0.863,
+       "text": "역대급'FT'의 휴대성! 이거 진짜 작고 가법습니다.",
+       "y": 1177
+      },
+      {
+       "conf": 0.928,
+       "text": "기존레이저 측정기들은파우치에넣고캐디백에 매달고다녀서번거로운데,레이저",
+       "y": 1207
+      },
+      {
+       "conf": 0.928,
+       "text": "핏은그냥바지주머니에쏙들어가요.무게감이 거의없어서라운딩 내내 착용했는",
+       "y": 1237
+      },
+      {
+       "conf": 0.919,
+       "text": "지도 모를정도였어요.손이 작은 저한테는 그립감도 오히려 안정적이었습니다.",
+       "y": 1268
+      },
+      {
+       "conf": 0.947,
+       "text": "빠르고너무 잘보여요 / 레이저핏으로라베했어요!",
+       "y": 1649
+      },
+      {
+       "conf": 0.933,
+       "text": "너무잘 보이고,반응도 빠르고가벼워 / 필드에서 볼투핀 기능 잘 쓰고 있어요",
+       "y": 1689
+      },
+      {
+       "conf": 0.918,
+       "text": "요!충전도 C 타입이라 전날 충전하거 / 그리고누르자마자거리 찍히고,핀에",
+       "y": 1719
+      },
+      {
+       "conf": 0.933,
+       "text": "나 까먹어도 이동하면서 차에서 충전 / 서 누르면 자동으로 잡아주는 거 진짜",
+       "y": 1749
+      },
+      {
+       "conf": 0.902,
+       "text": "하면 돼서 배터리 걱정 없어요 / 편합니다.핏 쓰고 라베 했어요~!",
+       "y": 1778
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.94,
+       "text": "요!충전도 C 타입이라 전날 충전하거 / 그리고 누르자마자 거리 찍히고,핀에",
+       "y": 0
+      },
+      {
+       "conf": 0.907,
+       "text": "나 까먹어도 이동하면서 차에서 충전 / 서 누르면 자동으로잡아주는 거 진짜",
+       "y": 29
+      },
+      {
+       "conf": 0.927,
+       "text": "하면 돼서 배터리 걱정 없어요 / 편합니다.핏 쓰고 라베 했어요~!",
+       "y": 60
+      },
+      {
+       "conf": 0.926,
+       "text": "캐디 언니가 추천해서 사용해봤는데, 진짜완벽해요!",
+       "y": 171
+      },
+      {
+       "conf": 0.88,
+       "text": "카트 쪽에서 채를 준비할 때 공과 핀 거리를정확하게 알수있어 매우 편리합니다.",
+       "y": 210
+      },
+      {
+       "conf": 0.918,
+       "text": "가격은 절반인데 성능은 좋네요.가성비 짱입니다!는",
+       "y": 323
+      },
+      {
+       "conf": 0.93,
+       "text": "근래에 써 본 거리측정기 중 성능,크기,가격 모두 퍼펙트하고 진짜완벽해요",
+       "y": 362
+      }
+     ],
+     "y0": 1720,
+     "y1": 2283
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 287250,
+   "height": 778,
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "AS 걱정없는",
+       "y": 147
+      },
+      {
+       "conf": 0.951,
+       "text": "보이스캐디 2년 무상",
+       "y": 195
+      },
+      {
+       "conf": 0.943,
+       "text": "안심 서비스 센터",
+       "y": 253
+      },
+      {
+       "conf": 0.976,
+       "text": "1:1 엔지니어 상담|당일 즉시 접수·처리|직영 고객센터 운영",
+       "y": 331
+      },
+      {
+       "conf": 0.902,
+       "text": "VVOICE CADDIE / 보이스캐디 고객센터",
+       "y": 399
+      }
+     ],
+     "y0": 0,
+     "y1": 778
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 518685,
+   "height": 1953,
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "Frost Blue",
+       "y": 104
+      },
+      {
+       "conf": 0.956,
+       "text": "LASERFIT",
+       "y": 296
+      },
+      {
+       "conf": 0.609,
+       "text": "O",
+       "y": 555
+      },
+      {
+       "conf": 1.0,
+       "text": "Mist Gray",
+       "y": 1076
+      },
+      {
+       "conf": 0.943,
+       "text": "LASERFIT",
+       "y": 1275
+      },
+      {
+       "conf": 0.882,
+       "text": "O",
+       "y": 1531
+      }
+     ],
+     "y0": 0,
+     "y1": 1953
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 163488,
+   "height": 993,
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_11.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "구성품",
+       "y": 102
+      },
+      {
+       "conf": 0.934,
+       "text": "LASER FIT2",
+       "y": 250
+      },
+      {
+       "conf": 0.993,
+       "text": "User Manual",
+       "y": 273
+      },
+      {
+       "conf": 0.922,
+       "text": "VOICE CADOI",
+       "y": 372
+      },
+      {
+       "conf": 0.98,
+       "text": "LASER FIT 2 / 클리너 / 충전케이블 / 사용설명서",
+       "y": 418
+      },
+      {
+       "conf": 0.999,
+       "text": "본품 / (C-type)",
+       "y": 443
+      },
+      {
+       "conf": 1.0,
+       "text": "별매품",
+       "y": 574
+      },
+      {
+       "conf": 0.998,
+       "text": "컬러키트",
+       "y": 861
+      },
+      {
+       "conf": 0.939,
+       "text": "(2컬러 구성)",
+       "y": 888
+      }
+     ],
+     "y0": 0,
+     "y1": 993
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 85421,
+   "height": 1263,
+   "host": "seller",
+   "link": "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_12.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "SPEC",
+       "y": 71
+      },
+      {
+       "conf": 0.897,
+       "text": "제품명 / 보이스캐디 LASER FIT 2",
+       "y": 153
+      },
+      {
+       "conf": 0.937,
+       "text": "모델명 / LASER FIT 2",
+       "y": 205
+      },
+      {
+       "conf": 0.933,
+       "text": "사이즈/무게 / 가로39mm ×세로 57mm ×88mm/130g",
+       "y": 261
+      },
+      {
+       "conf": 0.974,
+       "text": "색상 / 프로스트블루,미스트그레이",
+       "y": 319
+      },
+      {
+       "conf": 0.88,
+       "text": "구성품 / 본품, 충전케이블, 클리너, 사용설명서",
+       "y": 373
+      },
+      {
+       "conf": 0.912,
+       "text": "주요기능 / Ballto Pin, Dual Display, 핀트레이서, V-알고리즘,슬로프/논슬로프",
+       "y": 423
+      },
+      {
+       "conf": 0.781,
+       "text": "광학배율 / 6X",
+       "y": 482
+      },
+      {
+       "conf": 0.878,
+       "text": "측정범위 / 5 ~8000드 (100드 = 0.91m)",
+       "y": 536
+      },
+      {
+       "conf": 0.851,
+       "text": "오차범위 / 10야드 이내",
+       "y": 592
+      },
+      {
+       "conf": 0.937,
+       "text": "배터리 / 리튬이온USB-C충전식배터리",
+       "y": 647
+      },
+      {
+       "conf": 0.999,
+       "text": "출시일 / 2026년3월",
+       "y": 701
+      },
+      {
+       "conf": 0.941,
+       "text": "기자재명칭 / 보이스캐디 LASER FIT2",
+       "y": 762
+      },
+      {
+       "conf": 0.984,
+       "text": "제조자/제조국 / (주)브이씨/중국",
+       "y": 815
+      },
+      {
+       "conf": 0.978,
+       "text": "수입자/판매자 / (주)브이씨",
+       "y": 869
+      },
+      {
+       "conf": 0.998,
+       "text": "제조연월 / 별도표시",
+       "y": 925
+      },
+      {
+       "conf": 0.976,
+       "text": "레이저안전등급 / CLASS 1M",
+       "y": 981
+      },
+      {
+       "conf": 0.958,
+       "text": "인증번호 / R-R-UCT-VCO2GLNBEO7",
+       "y": 1034
+      },
+      {
+       "conf": 0.972,
+       "text": "품질보증기준 / 소비자분쟁해결기준에의거하여보상(구입일로부터2년/기타구성품6개월)",
+       "y": 1092
+      },
+      {
+       "conf": 0.953,
+       "text": "A/S / 보이스캐디 고객센터/1577-2862",
+       "y": 1143
+      }
+     ],
+     "y0": 0,
+     "y1": 1263
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 272387,
+   "height": 1451,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260208_248/1770518896714rF8pt_JPEG/17777101610182828_671969189.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "용산 동서골프",
+       "y": 55
+      },
+      {
+       "conf": 0.986,
+       "text": "르노코리아",
+       "y": 83
+      },
+      {
+       "conf": 0.951,
+       "text": "자동차서비스 / 혼다선비스센터",
+       "y": 97
+      },
+      {
+       "conf": 0.967,
+       "text": "동서골프 / 실외 연습장(비거리약100m)",
+       "y": 117
+      },
+      {
+       "conf": 0.591,
+       "text": "투",
+       "y": 145
+      },
+      {
+       "conf": 0.933,
+       "text": "GTX-A(공사중) / 시타가능",
+       "y": 147
+      },
+      {
+       "conf": 0.848,
+       "text": "상일교회 / 현대오일뱅크",
+       "y": 195
+      },
+      {
+       "conf": 0.959,
+       "text": "인재관 / 평일 / 10시-21시30분",
+       "y": 217
+      },
+      {
+       "conf": 0.991,
+       "text": "삼성스토어",
+       "y": 234
+      },
+      {
+       "conf": 0.997,
+       "text": "공휴일/주말10시-20시(연중무휴)",
+       "y": 251
+      },
+      {
+       "conf": 0.998,
+       "text": "① / 남영동",
+       "y": 266
+      },
+      {
+       "conf": 0.514,
+       "text": "- / 10 / R",
+       "y": 273
+      },
+      {
+       "conf": 0.761,
+       "text": "청파어린이 / 2 / 주민센터",
+       "y": 286
+      },
+      {
+       "conf": 0.977,
+       "text": "청파동 / 구복만두",
+       "y": 291
+      },
+      {
+       "conf": 1.0,
+       "text": "3",
+       "y": 302
+      },
+      {
+       "conf": 0.984,
+       "text": "영어도서관 / 주민센터",
+       "y": 304
+      },
+      {
+       "conf": 0.958,
+       "text": "9 / 4 / 고객센터",
+       "y": 309
+      },
+      {
+       "conf": 0.808,
+       "text": "1 / 숙대입구역 / 010-3906-5901/02-713-1103",
+       "y": 341
+      },
+      {
+       "conf": 0.945,
+       "text": "5 / 남영동",
+       "y": 358
+      },
+      {
+       "conf": 0.813,
+       "text": "한입소반 / 6",
+       "y": 366
+      },
+      {
+       "conf": 0.981,
+       "text": "올리브영",
+       "y": 388
+      },
+      {
+       "conf": 0.934,
+       "text": "서울 용산구 청파로 314",
+       "y": 395
+      },
+      {
+       "conf": 0.735,
+       "text": "서골프 / 샵 / T.713- / Ticleist",
+       "y": 502
+      },
+      {
+       "conf": 0.993,
+       "text": "동 / TSERIES",
+       "y": 518
+      },
+      {
+       "conf": 0.804,
+       "text": "CMARPEN YOUI",
+       "y": 527
+      },
+      {
+       "conf": 0.996,
+       "text": "동서골프배송안내",
+       "y": 877
+      },
+      {
+       "conf": 0.943,
+       "text": "·평일오후3시까지 주문시 당일출고해드립니다.(평균배송일2일/단,재고여부에따라며칠 소요될수있음)",
+       "y": 911
+      },
+      {
+       "conf": 0.925,
+       "text": "·퀵서비스/고속버스의배송을원할 시 배송비는고객님이부담하시면됩니다.",
+       "y": 940
+      },
+      {
+       "conf": 0.945,
+       "text": "·조건부로무료/유료배송이 적용되며 도서,산간,오지일부지역은배송비가 추가될 수 있습니다.",
+       "y": 969
+      },
+      {
+       "conf": 0.939,
+       "text": "·해외배송은 유료입니다.(상품의 부피,무게국가에따라 배송비가다르며 일부 국가는배송이 불가능합니다.)",
+       "y": 995
+      },
+      {
+       "conf": 0.964,
+       "text": "동서골프교환/환불안내",
+       "y": 1052
+      },
+      {
+       "conf": 0.94,
+       "text": "·교환및 반품은상품수령 후7일이내에 하셔야 정상적으로처리됩니다.(단,사용하신제품은교환및 환불불가능)",
+       "y": 1087
+      },
+      {
+       "conf": 0.947,
+       "text": "·고객님의 단순변심에의한 교환/환불은처음배송비를포함한왕복택배비는고객님 부담으로처리됩니다.",
+       "y": 1114
+      },
+      {
+       "conf": 0.919,
+       "text": "동서골프 A/S 및 반품주소",
+       "y": 1168
+      },
+      {
+       "conf": 0.939,
+       "text": "·구매하시는 전 상품은수입원의 규정에따라A/S가가능합니다",
+       "y": 1203
+      },
+      {
+       "conf": 0.966,
+       "text": "·서울용산구청파로314 (청파동1가) 1층/전화번호:02-713-1103",
+       "y": 1231
+      }
+     ],
+     "y0": 0,
+     "y1": 1451
+    }
+   ],
+   "status": "read",
+   "width": 860
+  }
+ ],
+ "key": "fairwardgolf:naver:101054995:13076632750",
+ "links_sha256": "499b8e74409b2c67d06c987625ee2cbd50095d37425db3b189916c15875cf07d",
+ "product_id": "13076632750",
+ "seconds": 864.1,
+ "skipped": []
+}

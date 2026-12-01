@@ -1,0 +1,348 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100408519:4975293319",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "3 of 3 kept (rating_only 1, short 2); 1 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3000 KRW"
+  },
+  {
+   "code": "gift_hidden",
+   "detail": "BNR장갑"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:CR배터리; title: [보쉬] 레이저 거리 측정기 GLM-40)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/sungwon29/products/4975293319",
+  "channel_no": "100408519",
+  "product_id": "4975293319",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[보쉬] 레이저 거리 측정기 GLM-40",
+  "brand_ko": "보쉬",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "4975293319",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 115000,
+    "price_usd": "115.00",
+    "sku": "FW-67dbcd286e9d7dd9f1406d47",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 115000,
+   "original_krw": 120000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "보쉬"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보쉬"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "쿨샷 프로 스태빌라이즈드"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "레이저사용"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "CR배터리"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 3
+  },
+  "reviews": [
+   {
+    "id": "4467550483",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2024-04-23T22:01:45Z",
+    "writer": "pyg7***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 0,
+    "text_original_ko": "잘 받았습니다~~~",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "3127743698",
+    "score": 5,
+    "text_ko": "보쉬 좋아요 간편해요 굿굿",
+    "created_at": "2021-03-08T03:50:56Z",
+    "writer": "ju****",
+    "photos": [
+     "collected/50002788-fixtures/images/4975293319/fairwardgolf-review-image-723d8e04b0b16145.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 17
+   },
+   {
+    "id": "3106703305",
+    "score": 5,
+    "text_ko": "좋아요",
+    "created_at": "2021-02-04T07:44:14Z",
+    "writer": "ju****",
+    "photos": [
+     "collected/50002788-fixtures/images/4975293319/fairwardgolf-review-image-cbdcae6f07586d62.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 15,
+    "text_original_ko": "배송이엄청빠르고 좋아요",
+    "text_cut": [
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/4975293319/fairwardgolf-4975293319-001-d5eb5798ae8422ee.webp",
+    "sha256": "d5eb5798ae8422eebafee588d5920357d8ea11f3918a226e5466c6ec0bc63b18",
+    "width": 200,
+    "height": 200
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.3783784,
+    "product_average_days": null,
+    "today_cutoff": "12:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": 94,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20200616_118/159230714739041e21_JPEG/SE-92e0c440-d60a-4ca7-92cd-3eb87c8db617.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20200616_49/1592307157573q6P4F_JPEG/_DCS474058.0.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:CR배터리"
+    },
+    {
+     "where": "title",
+     "text": "[보쉬] 레이저 거리 측정기 GLM-40"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:849f8f831fb02cfd",
+   "kind": "title",
+   "ko": "[보쉬] 레이저 거리 측정기 GLM-40"
+  },
+  {
+   "id": "brand:2f35f19a294a7e03",
+   "kind": "brand",
+   "ko": "보쉬"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:2f35f19a294a7e03",
+   "kind": "spec_value",
+   "ko": "보쉬"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:16080e952a42a963",
+   "kind": "spec_value",
+   "ko": "쿨샷 프로 스태빌라이즈드"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:09759daae2351628",
+   "kind": "spec_value",
+   "ko": "레이저사용"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:d1ab32a2f5f51aad",
+   "kind": "spec_value",
+   "ko": "CR배터리"
+  },
+  {
+   "id": "review:8b5634fe02004811",
+   "kind": "review",
+   "ko": "보쉬 좋아요 간편해요 굿굿"
+  },
+  {
+   "id": "review:4e89f12afd275d8a",
+   "kind": "review",
+   "ko": "좋아요"
+  }
+ ]
+}

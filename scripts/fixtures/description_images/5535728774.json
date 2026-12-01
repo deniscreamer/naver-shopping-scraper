@@ -1,0 +1,838 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 391343,
+   "height": 1670,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_256/16188814418615w4nl_JPEG/a.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.897,
+       "text": "GOOLSHOT 20iGI",
+       "y": 39
+      },
+      {
+       "conf": 0.969,
+       "text": "PREPARE FOR ANY SHOT.",
+       "y": 82
+      },
+      {
+       "conf": 0.945,
+       "text": "ANY ANGLE",
+       "y": 111
+      },
+      {
+       "conf": 0.929,
+       "text": "The Nikon COOLSHOT 2Oi Gl golf",
+       "y": 137
+      },
+      {
+       "conf": 0.983,
+       "text": "laser rangefinder provides incredibly",
+       "y": 163
+      },
+      {
+       "conf": 0.998,
+       "text": "fast, accurate distance",
+       "y": 191
+      },
+      {
+       "conf": 0.989,
+       "text": "measurements for every shot—even",
+       "y": 218
+      },
+      {
+       "conf": 0.984,
+       "text": "those involving slope (elevation",
+       "y": 243
+      },
+      {
+       "conf": 0.996,
+       "text": "changes).",
+       "y": 269
+      },
+      {
+       "conf": 0.998,
+       "text": "id",
+       "y": 457
+      },
+      {
+       "conf": 0.858,
+       "text": "SLOPE-ADJUSTING ID TECHNOLOGY / T EC H NOL OG Y",
+       "y": 540
+      },
+      {
+       "conf": 0.966,
+       "text": "Get the slope-adjusted distance for any uphill or downhill shot, thanks to Nikon's highly advanced ID Technology.",
+       "y": 574
+      },
+      {
+       "conf": 0.97,
+       "text": "The CooLSHoT 2oi GIl displays both slope-adjusted (play-as) distance and straight distance, so that you can",
+       "y": 600
+      },
+      {
+       "conf": 0.938,
+       "text": "select the right club and hit the ball with confidence. You can also easily turn the slope technology off to comply / 150 Yards 'Play As' Distance",
+       "y": 622
+      },
+      {
+       "conf": 0.96,
+       "text": "with USGA Local Rule 14-3 for tournament play. / 179 Yards Straight Distance",
+       "y": 652
+      },
+      {
+       "conf": 0.971,
+       "text": "BIG PERFORMANCE FEATURES IN A VERY COMPACT PACKAGE",
+       "y": 853
+      },
+      {
+       "conf": 0.978,
+       "text": "RANGE YOUR TARGET,",
+       "y": 905
+      },
+      {
+       "conf": 0.98,
+       "text": "NOT THE BACKGROUND / 8-SECOND",
+       "y": 925
+      },
+      {
+       "conf": 0.998,
+       "text": "MEASUREMENT",
+       "y": 962
+      },
+      {
+       "conf": 0.875,
+       "text": "87yd. / 132 yd.",
+       "y": 1058
+      },
+      {
+       "conf": 0.732,
+       "text": "187n",
+       "y": 1172
+      },
+      {
+       "conf": 0.97,
+       "text": "First Target Priority Mode / 8-Second Continuous Measurement / Bright, 6x Monocular",
+       "y": 1311
+      },
+      {
+       "conf": 0.98,
+       "text": "First Target Priority automatically displays the / No longer do you need to \"pump\" the button. For / Featuring Nikon glass & multicoating technology,",
+       "y": 1347
+      },
+      {
+       "conf": 0.927,
+       "text": "range to the first/nearest target among the / 8-second continuous measurement, press and hold / for clear, high contrast views, COOLSHOT 2Oi GlIl's",
+       "y": 1374
+      },
+      {
+       "conf": 0.959,
+       "text": "multiple measurements obtained. Without the / down the Power button to activate the continuous / 6-power monocular has eyeglass-friendly long eye",
+       "y": 1400
+      },
+      {
+       "conf": 0.96,
+       "text": "wait for a secondary indicator, such as a vibration / measurement function. The rangefinder will / relief and adjustable diopter for tack-sharp",
+       "y": 1423
+      },
+      {
+       "conf": 0.966,
+       "text": "or LED, this assures that the measurement shown / continuously measure the range for approximately / focusing.",
+       "y": 1452
+      },
+      {
+       "conf": 0.958,
+       "text": "is the pin and not any objects in the background. / eight seconds. This is useful when trying to find",
+       "y": 1478
+      },
+      {
+       "conf": 0.987,
+       "text": "measurements of multiple or very small or thin",
+       "y": 1504
+      },
+      {
+       "conf": 0.965,
+       "text": "objects, allowing you to know the distance to",
+       "y": 1530
+      },
+      {
+       "conf": 0.99,
+       "text": "hazards, pins, mounds, and trees in one push-and-",
+       "y": 1556
+      },
+      {
+       "conf": 0.969,
+       "text": "hold of the button. With this feature, you have the",
+       "y": 1579
+      },
+      {
+       "conf": 0.956,
+       "text": "ability to scan across the green to easily pick out a",
+       "y": 1608
+      },
+      {
+       "conf": 0.974,
+       "text": "flagstick from the background.",
+       "y": 1632
+      }
+     ],
+     "y0": 0,
+     "y1": 1670
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 225281,
+   "height": 1488,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_233/1618881441732sUNam_JPEG/b.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.985,
+       "text": "Highly Versatile Tool",
+       "y": 5
+      },
+      {
+       "conf": 0.997,
+       "text": "Confident Ranging Means Confident Swings",
+       "y": 43
+      },
+      {
+       "conf": 0.927,
+       "text": "The CooLSHOT 2oi GIl rangefinder can range virtually any object",
+       "y": 79
+      },
+      {
+       "conf": 0.962,
+       "text": "within sight. This includes hills, doglegs, trees, bunkers, lakes, golf",
+       "y": 104
+      },
+      {
+       "conf": 0.94,
+       "text": "carts, and on approach, the flagstick. No need for satellites or / Rugged Construction for Year-",
+       "y": 133
+      },
+      {
+       "conf": 0.957,
+       "text": "reflectors to find a distance to any desired object. / Round Play",
+       "y": 158
+      },
+      {
+       "conf": 0.967,
+       "text": "The materials and technology used",
+       "y": 192
+      },
+      {
+       "conf": 0.878,
+       "text": "in the CoOLSHOT 2Oi Gll will allow",
+       "y": 214
+      },
+      {
+       "conf": 0.995,
+       "text": "for continued use during inclement",
+       "y": 236
+      },
+      {
+       "conf": 0.96,
+       "text": "Nikon / weather. Having a wide temperature",
+       "y": 254
+      },
+      {
+       "conf": 0.943,
+       "text": "tolerance and being rainproof, there",
+       "y": 276
+      },
+      {
+       "conf": 0.961,
+       "text": "is no need to put this rangefinder",
+       "y": 298
+      },
+      {
+       "conf": 0.884,
+       "text": "COOLSHOT 20iGI / away when the weather turns poor.",
+       "y": 303
+      },
+      {
+       "conf": 0.814,
+       "text": "YEAR",
+       "y": 406
+      },
+      {
+       "conf": 0.958,
+       "text": "Fast, Easy Distance Measurements",
+       "y": 539
+      },
+      {
+       "conf": 0.98,
+       "text": "6x21",
+       "y": 924
+      },
+      {
+       "conf": 0.945,
+       "text": "WATERPROOF",
+       "y": 929
+      },
+      {
+       "conf": 0.892,
+       "text": "FUNCTION COMPARISONS / COOLSHOT PRO STABILIZED / COOLSHOT 2Oi GII / COOLSHOT 20 GII",
+       "y": 1019
+      },
+      {
+       "conf": 0.91,
+       "text": "Guide for maximum distance / 1200yd. / 800yd. / 800yd.",
+       "y": 1064
+      },
+      {
+       "conf": 0.985,
+       "text": "STABILIZED Technology / √",
+       "y": 1109
+      },
+      {
+       "conf": 0.981,
+       "text": "LOCKED ON (Green circle sign) / √",
+       "y": 1156
+      },
+      {
+       "conf": 0.965,
+       "text": "Slope (Incline/Decline) / √ / √",
+       "y": 1205
+      },
+      {
+       "conf": 0.994,
+       "text": "Adjustment (ID Technology)",
+       "y": 1234
+      },
+      {
+       "conf": 0.956,
+       "text": "Measurement response / Approx. 0.3sec",
+       "y": 1282
+      },
+      {
+       "conf": 0.967,
+       "text": "(HYPER READ)",
+       "y": 1307
+      },
+      {
+       "conf": 0.965,
+       "text": "Continuous Measurement / Press & hold button (Approx. / Press & hold button (Approx. / Press & hold button (Approx.",
+       "y": 1350
+      },
+      {
+       "conf": 0.998,
+       "text": "8sec) / 8sec) / 8sec)",
+       "y": 1380
+      },
+      {
+       "conf": 0.995,
+       "text": "Weather Resistance / Waterproof/Fogproof / Rainproof / Rainproof",
+       "y": 1426
+      }
+     ],
+     "y0": 0,
+     "y1": 1488
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 47474,
+   "height": 788,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_135/1618881457124yPLpI_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Nikon",
+       "y": 288
+      },
+      {
+       "conf": 0.912,
+       "text": "COOLSHOT 2O iGI",
+       "y": 419
+      }
+     ],
+     "y0": 0,
+     "y1": 788
+    }
+   ],
+   "status": "read",
+   "width": 1068
+  },
+  {
+   "bytes": 55608,
+   "height": 1212,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_53/1618881457243YhI9z_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "Nikon",
+       "y": 311
+      },
+      {
+       "conf": 0.9,
+       "text": "COOLSHOT 20iGI",
+       "y": 493
+      },
+      {
+       "conf": 0.791,
+       "text": "5X20",
+       "y": 852
+      }
+     ],
+     "y0": 0,
+     "y1": 1212
+    }
+   ],
+   "status": "read",
+   "width": 1043
+  },
+  {
+   "bytes": 47201,
+   "height": 937,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_115/1618881457242mlXcF_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "3.6\"",
+       "y": 66
+      },
+      {
+       "conf": 0.994,
+       "text": "2.9\"",
+       "y": 285
+      },
+      {
+       "conf": 0.89,
+       "text": "Nikon / COOLSHOT 20iGII",
+       "y": 361
+      },
+      {
+       "conf": 0.99,
+       "text": "1.5\"",
+       "y": 875
+      }
+     ],
+     "y0": 0,
+     "y1": 937
+    }
+   ],
+   "status": "read",
+   "width": 796
+  },
+  {
+   "bytes": 69797,
+   "height": 1205,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_147/1618881457013lWr9L_JPEG/4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.906,
+       "text": "COOLSHOT 20IGI",
+       "y": 410
+      }
+     ],
+     "y0": 0,
+     "y1": 1205
+    }
+   ],
+   "status": "read",
+   "width": 1021
+  },
+  {
+   "bytes": 94892,
+   "height": 1110,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_6/16188814573563nyHY_JPEG/5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "Nikon",
+       "y": 251
+      },
+      {
+       "conf": 0.956,
+       "text": "COOLSHOT 20iGI",
+       "y": 458
+      }
+     ],
+     "y0": 0,
+     "y1": 1110
+    }
+   ],
+   "status": "read",
+   "width": 1116
+  },
+  {
+   "bytes": 33316,
+   "height": 1278,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_74/1618881457239sKaYH_JPEG/6.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "6x20",
+       "y": 936
+      }
+     ],
+     "y0": 0,
+     "y1": 1278
+    }
+   ],
+   "status": "read",
+   "width": 475
+  },
+  {
+   "bytes": 112004,
+   "height": 683,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_176/1618881458399CGIGW_JPEG/7.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "Nikon",
+       "y": 272
+      },
+      {
+       "conf": 0.922,
+       "text": "Kit inclides BoiHINeoprene 'ever-ready' Case (et) and Standard Nylon Case (tight)",
+       "y": 539
+      }
+     ],
+     "y0": 0,
+     "y1": 683
+    }
+   ],
+   "status": "read",
+   "width": 1024
+  },
+  {
+   "bytes": 27474,
+   "height": 1243,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_238/1618881457964nuYQo_JPEG/8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.613,
+       "text": "OSYW D",
+       "y": 528
+      },
+      {
+       "conf": 0.826,
+       "text": "300W",
+       "y": 738
+      }
+     ],
+     "y0": 0,
+     "y1": 1243
+    }
+   ],
+   "status": "read",
+   "width": 466
+  },
+  {
+   "bytes": 68731,
+   "height": 900,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_130/1618881458632aK8bb_JPEG/10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Nikon",
+       "y": 341
+      },
+      {
+       "conf": 0.955,
+       "text": "COOLSHOT 20 GⅡ",
+       "y": 484
+      }
+     ],
+     "y0": 0,
+     "y1": 900
+    }
+   ],
+   "status": "read",
+   "width": 1235
+  },
+  {
+   "bytes": 80136,
+   "height": 1252,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_191/1618881458278Y4bUJ_JPEG/11.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.858,
+       "text": "Nikon / COOLSHOT 20 GI1",
+       "y": 444
+      }
+     ],
+     "y0": 0,
+     "y1": 1252
+    }
+   ],
+   "status": "read",
+   "width": 1052
+  },
+  {
+   "bytes": 1371024,
+   "height": 1656,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210420_128/1618879797557eB3hg_JPEG/%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD_R2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.978,
+       "text": "AMAZING BLISS CREATOR INC.",
+       "y": 104
+      },
+      {
+       "conf": 0.952,
+       "text": "※ 유의사항",
+       "y": 187
+      },
+      {
+       "conf": 0.999,
+       "text": "[개인통관 부호 안내]",
+       "y": 251
+      },
+      {
+       "conf": 0.984,
+       "text": "-고객님께서 구매하는 제품은 해외직배송 제품으로 인천 세관의 수입절차에 의하여 개인통관부호가 꼭!!!필요 합니다.",
+       "y": 279
+      },
+      {
+       "conf": 0.97,
+       "text": "-개인통관고유부호란?고객님의 개인정보 보호를 위해서 만들어진 것으로 아래의 링크를 이용하여 쉽게 발급 받으실 수 있습니다.",
+       "y": 310
+      },
+      {
+       "conf": 0.989,
+       "text": "https://unipass.customs.go.kr/csp/perslndex.do",
+       "y": 342
+      },
+      {
+       "conf": 0.993,
+       "text": "만약, 개인통관고유부호를 만드시기 번거로우시다면?",
+       "y": 368
+      },
+      {
+       "conf": 0.995,
+       "text": "1.고객님의 주민번호로도 세관 신고가 가능합니다.",
+       "y": 397
+      },
+      {
+       "conf": 0.989,
+       "text": "2.고객님의 여권정보(여권번호/여권 기재된 이름/국적) 로도 세관신고가 가능합니다.고객님의 이름이 가명 또는 예명을",
+       "y": 427
+      },
+      {
+       "conf": 0.984,
+       "text": "사용하실 경우 세관신고가 진행 되지 않아 배송지연 되는 경우가 종종 발생하고 있습니다.항상 고객님의 본명을 사용 하여 주시길",
+       "y": 456
+      },
+      {
+       "conf": 0.999,
+       "text": "당부드립니다.",
+       "y": 484
+      },
+      {
+       "conf": 0.969,
+       "text": "[도로명 주소 기입 안내]",
+       "y": 540
+      },
+      {
+       "conf": 0.975,
+       "text": "· 도로명주소법 시행령에 의거 고객님들의 주소를 도로명주소로 꼭 기입 하여 주시길 당부 드립니다.",
+       "y": 573
+      },
+      {
+       "conf": 0.974,
+       "text": "·지번주소를 이용하심에 대한 배송 불이익은 책임지지 않으며,꼭!! 도로명 주소로 기입 요청 드립니다.",
+       "y": 602
+      },
+      {
+       "conf": 1.0,
+       "text": "[통관안내]",
+       "y": 661
+      },
+      {
+       "conf": 0.973,
+       "text": "- 고객님께서 구매하시는 모든 제품은 해외 수입 제품으로 정식으로 세관 통관 절차를 완료 후 안전하게 배송 됩니다.",
+       "y": 688
+      },
+      {
+       "conf": 0.988,
+       "text": "-세관에서 시행하는 통관 절차로 인하여 관세사에서 고객님께 개인통관부호 확인 요청을 할 수 있으며 다를 경우,지연이 발생 할",
+       "y": 720
+      },
+      {
+       "conf": 0.951,
+       "text": "수 있습니다.",
+       "y": 748
+      },
+      {
+       "conf": 0.997,
+       "text": "[관부가세 발생 제품]",
+       "y": 807
+      },
+      {
+       "conf": 0.983,
+       "text": "– 구매하시는 모든 제품의 가격은 최종가격입니다.",
+       "y": 836
+      },
+      {
+       "conf": 0.976,
+       "text": "-관부가세/추가운임비용 발생시 모두 저희가 부담 할 것을 약속 드리오니 부담없이 구매 하여 주시기 바랍니다.",
+       "y": 866
+      },
+      {
+       "conf": 0.974,
+       "text": "※ 단, 타 사이트와 합산 과세 발생 시 고객님 부담으로 진행 되오니 이 점 유의하시어 구매 하여 주시기 바랍니다.",
+       "y": 896
+      },
+      {
+       "conf": 0.999,
+       "text": "[주문취소]",
+       "y": 953
+      },
+      {
+       "conf": 0.969,
+       "text": "- 고객님께서 주문 하신 제품이 \"배송준비중\"으로 변경 된 후에는 이미 항공운송중 이기 때문에 주문취소시 추가적인 시간이 더 소요될 수",
+       "y": 981
+      },
+      {
+       "conf": 0.989,
+       "text": "있습니다.주문 취소시 항공 운송전 주문취소가 될수 있도록 부탁드립니다.",
+       "y": 1012
+      },
+      {
+       "conf": 0.992,
+       "text": "[AS 및 교환/반품 안내]",
+       "y": 1071
+      },
+      {
+       "conf": 0.98,
+       "text": "-본 제품은 해외 배송 물품으로 A/S는 가능 하지 않습니다.A/S 를 원하실 경우 한국 내 유상 A/S 를 받으셔야 합니다.",
+       "y": 1098
+      },
+      {
+       "conf": 0.979,
+       "text": "-교환/반품의 경우 제품의 하자 또는 오배송으로 인한경우 제품 수령하신 후 7일 이내에 알려 주시면 제품 회수 후 교환/환불/반품",
+       "y": 1127
+      },
+      {
+       "conf": 0.994,
+       "text": "진행이 가능 합니다.하지만,고객님의 단순 변심/컴퓨터선명도에 따른 색차이/기간초과( 수령 후 7일 이내)로 인한 반품은",
+       "y": 1157
+      },
+      {
+       "conf": 0.97,
+       "text": "명시되어 있는\"반품시 배송비용\"을 고객님께서 부담하셔야 하오니 이 점 유의 하시기 바랍니다.",
+       "y": 1186
+      },
+      {
+       "conf": 0.981,
+       "text": "[Q&A 방법]",
+       "y": 1247
+      },
+      {
+       "conf": 0.976,
+       "text": "– 미국과 한국의 시간 차이로 전화 문의는 어려울 수 있다는 점 안내 드립니다.",
+       "y": 1276
+      },
+      {
+       "conf": 0.966,
+       "text": "-제품/배송 등 궁금하신 점 이 있으시면 요&A 게시판을 이용하여 주시면 확인 즉시 답변 드리도록 하겠습니다.",
+       "y": 1304
+      },
+      {
+       "conf": 1.0,
+       "text": "[기타]",
+       "y": 1362
+      },
+      {
+       "conf": 0.973,
+       "text": "-제품의 색상은 고객님의 모니터 설정에 따라 다소 차이가 있을 수 있습니다.",
+       "y": 1390
+      },
+      {
+       "conf": 0.988,
+       "text": "당사는 해당 물품의 제조사가 아니므로,제품의 상세내용에 대한 답변은 제공 하기 어렵습니다.",
+       "y": 1421
+      },
+      {
+       "conf": 0.985,
+       "text": "건강기능식품은 최대 6개 까지 구매 가능 하며,그 이상을 구매하실 경우 세관법에 의거 물품 폐기 및 비용 발생은 고객님",
+       "y": 1450
+      },
+      {
+       "conf": 0.997,
+       "text": "부담임을 안내 드립니다.",
+       "y": 1481
+      },
+      {
+       "conf": 0.985,
+       "text": "전자제품의 경우 미국 내수용이기 때문에 110V 입니다.해당 제품의 전압 확인 및 변압기 혹은 돼지코 구입은 고객님의 몫 입니다.",
+       "y": 1510
+      }
+     ],
+     "y0": 0,
+     "y1": 1656
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "fairwardgolf:naver:100141213:5535728774",
+ "links_sha256": "1d7ed4f7aa7a846c2d7502937374c00b0984f46e71346e026c4e00e21da517b3",
+ "product_id": "5535728774",
+ "seconds": 20.0,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20210420_135/1618879797066p3Fsl_JPEG/%ED%95%B4%EC%99%B8_%EB%B0%B0%EC%86%A1_%EC%A0%88%EC%B0%A8_%EC%95%88%EB%82%B4.JPG?type=w848",
+   "rule": "boilerplate_name"
+  }
+ ]
+}

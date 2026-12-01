@@ -1,0 +1,631 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500283596:10849485365",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "5 of 5 kept (full 1, rating_only 1, short 3); 1 trimmed"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "5V/1A 이상, 3.7V Lithium-polymer 1,00omAh"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/susunggolf/products/10849485365",
+  "channel_no": "500283596",
+  "product_id": "10849485365",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "보이스캐디 SL3 골프 레이저 거리측정기 브이씨정품",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "컬러 선택",
+    "values_ko": [
+     "그린",
+     "그레이"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"그린\"]",
+    "naver_variant_id": "44081413657",
+    "options_ko": [
+     "그린"
+    ],
+    "price_krw": 617000,
+    "price_usd": "617.00",
+    "sku": "FW-395809c5441272a714a38c10",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 220.0,
+       "max": 220.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 220g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 7
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0,
+      "compared": {
+       "value": 220,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"그레이\"]",
+    "naver_variant_id": "44081413658",
+    "options_ko": [
+     "그레이"
+    ],
+    "price_krw": 617000,
+    "price_usd": "617.00",
+    "sku": "FW-43611c55340bd77f245f6dd3",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 220.0,
+       "max": 220.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 220g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 7
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0,
+      "compared": {
+       "value": 220,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 617000,
+   "original_krw": 617000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "브이씨"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "보이스캐디 SL3 레이저 골프 거리측정기 브이씨정품"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "브이씨정품"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "220g"
+   }
+  ],
+  "personalization": [],
+  "addons": [
+   {
+    "group_ko": "서비스 장갑 사이즈 선택",
+    "name_ko": "18호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "서비스 장갑 사이즈 선택",
+    "name_ko": "19호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "서비스 장갑 사이즈 선택",
+    "name_ko": "20호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "서비스 장갑 사이즈 선택",
+    "name_ko": "21호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "서비스 장갑 사이즈 선택",
+    "name_ko": "22호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "서비스 장갑 사이즈 선택",
+    "name_ko": "23호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "서비스 장갑 사이즈 선택",
+    "name_ko": "24호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "서비스 장갑 사이즈 선택",
+    "name_ko": "25호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   }
+  ],
+  "rating": {
+   "value": 5.0,
+   "count": 5
+  },
+  "reviews": [
+   {
+    "id": "4632180962",
+    "score": 5,
+    "text_ko": "잘 사용하고 있어요. 이름값 합니다.",
+    "created_at": "2024-12-30T08:09:29Z",
+    "writer": "eunj******",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 3
+   },
+   {
+    "id": "4631145288",
+    "score": 5,
+    "text_ko": "다가 만족합니다.",
+    "created_at": "2024-12-28T11:55:59Z",
+    "writer": "mt_c***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 1,
+    "text_original_ko": "빠른 배송에다가 포장도 꼼꼼하게 해줘서 만족합니다.",
+    "text_cut": [
+     "packing",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4629226572",
+    "score": 5,
+    "text_ko": "빠른 거리 측정 너무 좋고요\n디자인이 너무 좋아요",
+    "created_at": "2024-12-25T15:26:14Z",
+    "writer": "kim1****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 45
+   },
+   {
+    "id": "4609318142",
+    "score": 5,
+    "text_ko": "삐까뻔쩍 하네요. 좋아요.",
+    "created_at": "2024-11-28T05:07:56Z",
+    "writer": "eunj******",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2
+   },
+   {
+    "id": "4599156478",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2024-11-14T07:12:45Z",
+    "writer": "kim1****",
+    "photos": [
+     "collected/50002788-fixtures/images/10849485365/fairwardgolf-review-image-a22f832017b62cfb.webp",
+     "collected/50002788-fixtures/images/10849485365/fairwardgolf-review-image-84a0f52573f969d1.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 15,
+    "text_original_ko": "빠른배송과 꼼꼼한 포장에 감사드립니다.",
+    "text_cut": [
+     "packing",
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/10849485365/fairwardgolf-10849485365-001-1b00b53ff87b257e.webp",
+    "sha256": "1b00b53ff87b257ece82eeef0412865f55536440ec857c64215f4ee3f5cbbff6",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/10849485365/fairwardgolf-10849485365-002-ee91d10c982831d5.webp",
+    "sha256": "ee91d10c982831d5cb8c9519d25bbb0668cfa753ef346388e588049e749436ed",
+    "width": 461,
+    "height": 541
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/10849485365/fairwardgolf-10849485365-003-639e52e19c4f2fdf.webp",
+    "sha256": "639e52e19c4f2fdfc69087002d739abb893b073cf23c771aa592899dad9a6733",
+    "width": 500,
+    "height": 499
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/10849485365/fairwardgolf-10849485365-004-cb465cb7a6d97ae0.webp",
+    "sha256": "cb465cb7a6d97ae0b87985ee2d9fec4593ef011c8e4b543fcb5bca4cae1101fc",
+    "width": 504,
+    "height": 495
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 4,000원",
+   "lead_time": {
+    "seller_average_days": 1.7430556,
+    "product_average_days": null,
+    "today_cutoff": "16:00",
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 86,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주/도서산간은 3300원 추가됩니다."
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20230829_152/1693297279482hmsQj_PNG/1%EA%B2%80%EC%88%98.png?type=w848",
+   "https://shop-phinf.pstatic.net/20230829_257/1693297279469P17SY_PNG/3%ED%8F%AC%EC%9D%B8%ED%8A%B8.png?type=w848",
+   "https://shop-phinf.pstatic.net/20240907_48/1725709523861DSVSf_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2024-09-07_172654.png?type=w848",
+   "https://shop-phinf.pstatic.net/20240907_84/1725709559884rjdhu_JPEG/Screenshot_2024-09-07_at_18.46.48.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20240907_7/1725709560656GdVNE_JPEG/Screenshot_2024-09-07_at_18.47.59.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20230829_23/1693297279551MCVw0_JPEG/%EA%B0%80%EA%B2%8C1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230829_237/16932972795304yvLo_JPEG/%EA%B0%80%EA%B2%8C2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230829_223/1693297279613ktbTK_JPEG/%EA%B0%80%EA%B2%8C4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230829_137/16932972795624tQPm_JPEG/%EA%B0%80%EA%B2%8C3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230829_34/169329727943347CO7_PNG/4%EC%A0%95%ED%92%88.png?type=w848",
+   "https://shop-phinf.pstatic.net/20230829_148/1693297279436zWpVv_PNG/5%EC%A0%84%ED%99%94.png?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20230829_162/1693297279429a07eO_PNG/2%EB%B0%B0%EC%86%A1.png?type=w848"
+   }
+  ],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "보이스캐디 SL3 골프 레이저 거리측정기 브이씨정품"
+    },
+    {
+     "where": "description_image",
+     "text": "5V/1A 이상, 3.7V Lithium-polymer 1,00omAh"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:d89551e71d4b6976",
+   "kind": "title",
+   "ko": "보이스캐디 SL3 골프 레이저 거리측정기 브이씨정품"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "option_name:6c36e427904fab57",
+   "kind": "option_name",
+   "ko": "컬러 선택"
+  },
+  {
+   "id": "option_value:8b9236867da1c7c5",
+   "kind": "option_value",
+   "ko": "그린"
+  },
+  {
+   "id": "option_value:bd53a7367d81c004",
+   "kind": "option_value",
+   "ko": "그레이"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:68fea39aa03d26eb",
+   "kind": "spec_value",
+   "ko": "브이씨"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:121ef22e309a2eaf",
+   "kind": "spec_value",
+   "ko": "보이스캐디 SL3 레이저 골프 거리측정기 브이씨정품"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:dbd8f57078e56445",
+   "kind": "spec_value",
+   "ko": "브이씨정품"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:8b90c574ac35624e",
+   "kind": "spec_value",
+   "ko": "220g"
+  },
+  {
+   "id": "addon_group:bc5d03d4a217432a",
+   "kind": "addon_group",
+   "ko": "서비스 장갑 사이즈 선택"
+  },
+  {
+   "id": "addon_name:21a80231bd2a09e8",
+   "kind": "addon_name",
+   "ko": "18호"
+  },
+  {
+   "id": "addon_name:3b823d7591cb48b3",
+   "kind": "addon_name",
+   "ko": "19호"
+  },
+  {
+   "id": "addon_name:544827bd30177edb",
+   "kind": "addon_name",
+   "ko": "20호"
+  },
+  {
+   "id": "addon_name:2e84f82be046282b",
+   "kind": "addon_name",
+   "ko": "21호"
+  },
+  {
+   "id": "addon_name:d90786d4739759cf",
+   "kind": "addon_name",
+   "ko": "22호"
+  },
+  {
+   "id": "addon_name:c3980a770469c3a7",
+   "kind": "addon_name",
+   "ko": "23호"
+  },
+  {
+   "id": "addon_name:5ec438cd3b88b2cd",
+   "kind": "addon_name",
+   "ko": "24호"
+  },
+  {
+   "id": "addon_name:c260d45b1e878b95",
+   "kind": "addon_name",
+   "ko": "25호"
+  },
+  {
+   "id": "review:7be8cfb8f573a385",
+   "kind": "review",
+   "ko": "잘 사용하고 있어요. 이름값 합니다."
+  },
+  {
+   "id": "review:2f98e9fa07249459",
+   "kind": "review",
+   "ko": "다가 만족합니다."
+  },
+  {
+   "id": "review:aaf7fa3bcdd4f868",
+   "kind": "review",
+   "ko": "빠른 거리 측정 너무 좋고요\n디자인이 너무 좋아요"
+  },
+  {
+   "id": "review:051587a94cde53b5",
+   "kind": "review",
+   "ko": "삐까뻔쩍 하네요. 좋아요."
+  }
+ ]
+}

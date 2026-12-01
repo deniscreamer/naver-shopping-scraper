@@ -1,0 +1,500 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101396515:7214192075",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "7 of 7 kept (full 5, short 2); 3 trimmed"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/papamore/products/7214192075",
+  "channel_no": "101396515",
+  "product_id": "7214192075",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "차쉬넬 거리측정기 골프거리측정 LCD터치스크린 보이스캐디 800m",
+  "brand_ko": "Nohawk",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "7214192075",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 175000,
+    "price_usd": "175.00",
+    "sku": "FW-54c592655d5950a145ff204c",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 175000,
+   "original_krw": 270000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "PAPAMORE 협력사"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "Nohawk"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "골프거리측정기"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "USB충전식, 손떨림보정, 방수, 충전식, LCD화면, 졸트(진동)기능, 거리보정기능, 측정단위변환기능(m/yb), 핀시커(근거리우선), 캐스팅기능, 배터리잔량표시, 백라이트, 레이저사용"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2021년형"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.71,
+   "count": 7
+  },
+  "reviews": [
+   {
+    "id": "4865874858",
+    "score": 4,
+    "text_ko": "그래도 부쉬넬이네요. 사용은 잘하고 있습니다.",
+    "created_at": "2025-12-18T22:06:44Z",
+    "writer": "redo*****",
+    "photos": [
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-94c55f1ffc6d1cdf.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 19,
+    "text_original_ko": "그래도 부쉬넬이네요..ㅋㅋ 저렴하게 사용은 잘하고 있습니다.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4842044675",
+    "score": 4,
+    "text_ko": "아직사용전이라 잘 모르겠는데 일단 디자인은 맘에드네요",
+    "created_at": "2025-11-14T23:32:49Z",
+    "writer": "redo*****",
+    "photos": [
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-8c9519a0b63db97e.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 41
+   },
+   {
+    "id": "4532030643",
+    "score": 5,
+    "text_ko": "믿고 구매할 수 있는 제품 입니다. 추천합니다.",
+    "created_at": "2024-08-06T22:22:50Z",
+    "writer": "sky0****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-avatar-a7869faac1126831.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 4
+   },
+   {
+    "id": "4507177519",
+    "score": 5,
+    "text_ko": "무게도 적당하고 필드나가서 사용 후",
+    "created_at": "2024-06-26T16:39:31Z",
+    "writer": "sky0****",
+    "photos": [
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-6670004a3aa40804.webp",
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-c07150df24f6190b.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-avatar-a7869faac1126831.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 38,
+    "text_original_ko": "무게도 적당하고 필드나가서 사용 후 한달후기남길께요",
+    "text_cut": [
+     "platform"
+    ]
+   },
+   {
+    "id": "4272253424",
+    "score": 5,
+    "text_ko": "첨에 사용법이 익숙치 않았으나 지금은 아주 잘 사용합니다. 특히 핀 자동인식기능까지 있어 아주 편리하네요.",
+    "created_at": "2023-06-13T16:27:12Z",
+    "writer": "ty****",
+    "photos": [
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-8c22bf2f1917b982.webp",
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-95cc19c38812966a.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 46,
+    "text_original_ko": "첨에 사용법이 익숙치 않았으나 지금은 아주 잘 사용합니다. 특히 10만원대에 핀 자동인식기능까지 있어 아주 편리하네요.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4256652121",
+    "score": 5,
+    "text_ko": "성능과 기능이 생각외로 다양해서 잘 쓸 것갔습니다",
+    "created_at": "2023-05-21T00:48:30Z",
+    "writer": "jisc****",
+    "photos": [
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-d0ee7c0537487e48.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 40
+   },
+   {
+    "id": "4246792560",
+    "score": 5,
+    "text_ko": "무게가 가볍고 휴대하기 간편합니다.\n사용방법도 간단하고 측정결과를 소리로 들을수 있어 매우 편리하네요.",
+    "created_at": "2023-05-06T13:54:07Z",
+    "writer": "ty****",
+    "photos": [
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-97a3ccf76f065ec7.webp",
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-8ca542728a9cfc07.webp",
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-9fe71a73f8311026.webp",
+     "collected/50002788-fixtures/images/7214192075/fairwardgolf-review-image-49163df283249a08.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 86
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/7214192075/fairwardgolf-7214192075-001-933b81bb0e1acb7d.webp",
+    "sha256": "933b81bb0e1acb7d3e870a4754fec0216c76e8baa7956e87500f6ed336c16084",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/7214192075/fairwardgolf-7214192075-002-c5b8407e25cf7c60.webp",
+    "sha256": "c5b8407e25cf7c60349910f6f2304a65c44a40baa31217e60adc4e4072b7a4e4",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/7214192075/fairwardgolf-7214192075-003-03c14c1c8344dd37.webp",
+    "sha256": "03c14c1c8344dd37e7fc620240d30df5f7eb76e2f3eff4bc05571184529db5e3",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/7214192075/fairwardgolf-7214192075-004-99ffc34fb43ba833.webp",
+    "sha256": "99ffc34fb43ba8335416b42ea87cb0becb2d4c8367654698066ffde82ab79605",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": 7000,
+   "policy_text": "제주 추가 5,000원, 제주 외 도서지역 추가 7,000원",
+   "lead_time": {
+    "seller_average_days": null,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "가장 진보된 골프거리측정기\n부쉬넬 OEM 제조사가 만들어\n성능과 기능 모두 최고로 업그레이드\n\n정확도 떨어지고, 자주 에러나는\n일반적인 차쉬넬과 비교 불가입니다\n해외평점 4.9점 (5점만점)\n★★★★★5스타 획득제품\n선명한 LCD 터치스트린, 광학 6배줌\n'졸트기능'으로 깃대 찍기가 너무 쉽습니다\n\n본 제품은 최대측정거리는 800m 입니다\n시중의 최대 600m 측정기와는\n성능 자체가 다릅니다\n\n골프뿐만 아니라 건설현장등\n여러분야에서 다양하게 활용하세요\n(거리, 길이, 면적, 높이, 속도측정가능)\n이젠 더이상 차쉬넬이 아닙니다\n최고의 골프거리측정기를 만나보세요\n*유사품에 주의하세요*",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20220919_202/1663549159735b0Bdr_JPEG/%EC%83%81%EC%84%B81.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_209/1663549159869uz0X4_JPEG/%EC%83%81%EC%84%B82.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_190/16635491598549c6EC_JPEG/%EC%83%81%EC%84%B83.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_222/1663549160233wuFNP_JPEG/%EC%83%81%EC%84%B84.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_286/16635491598732rVFJ_JPEG/%EC%83%81%EC%84%B85.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_217/16635491598616EHyp_JPEG/%EC%83%81%EC%84%B86.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_202/16635491598656ctEm_JPEG/%EC%83%81%EC%84%B87.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_94/1663549160262JEXTU_JPEG/%EC%83%81%EC%84%B88.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_270/1663549160241smrXp_JPEG/%EC%83%81%EC%84%B89.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_132/1663549160341qJJoz_JPEG/%EC%83%81%EC%84%B810.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_157/1663549160243iCSk5_JPEG/%EC%83%81%EC%84%B811.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_12/1663549160575XgBu1_JPEG/%EC%83%81%EC%84%B812.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_267/1663549160617RSpJi_JPEG/%EC%83%81%EC%84%B813.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_99/1663549160361Jctie_JPEG/%EC%83%81%EC%84%B814.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220919_213/1663549160672TQzRQ_JPEG/%EC%83%81%EC%84%B815.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220919_228/1663549102953uKVlr_JPEG/%ED%95%B4%EC%99%B8%EA%B5%AC%EB%8C%80-%EB%84%A4%EC%9D%B4%EB%B2%84_%EA%B3%B5%EC%A7%80_%EC%95%9E%EB%8B%A8-%EC%88%98%EC%A0%95(%EB%AC%B4%EB%A3%8C).jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220919_28/1663549123229DPBjC_JPEG/%ED%95%B4%EC%99%B8%EA%B5%AC%EB%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EA%B8%B0%EB%B3%B8.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220919_234/1663549131784JnH6C_JPEG/%ED%95%B4%EC%99%B8%EA%B5%AC%EB%8C%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95.jpg?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "차쉬넬 거리측정기 골프거리측정 LCD터치스크린 보이스캐디 800m"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:029502f917f84bc9",
+   "kind": "title",
+   "ko": "차쉬넬 거리측정기 골프거리측정 LCD터치스크린 보이스캐디 800m"
+  },
+  {
+   "id": "brand:7f6571e68ebcf13f",
+   "kind": "brand",
+   "ko": "Nohawk"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:10a76bf1bf47a6b8",
+   "kind": "spec_value",
+   "ko": "PAPAMORE 협력사"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:7f6571e68ebcf13f",
+   "kind": "spec_value",
+   "ko": "Nohawk"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:839fb01c6a7f1baf",
+   "kind": "spec_value",
+   "ko": "골프거리측정기"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:97c93a3bf68a8118",
+   "kind": "spec_value",
+   "ko": "USB충전식, 손떨림보정, 방수, 충전식, LCD화면, 졸트(진동)기능, 거리보정기능, 측정단위변환기능(m/yb), 핀시커(근거리우선), 캐스팅기능, 배터리잔량표시, 백라이트, 레이저사용"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:6d2d10e4d5df41e6",
+   "kind": "spec_value",
+   "ko": "2021년형"
+  },
+  {
+   "id": "review:95b45dc33918d66e",
+   "kind": "review",
+   "ko": "그래도 부쉬넬이네요. 사용은 잘하고 있습니다."
+  },
+  {
+   "id": "review:c78e87fcca848962",
+   "kind": "review",
+   "ko": "아직사용전이라 잘 모르겠는데 일단 디자인은 맘에드네요"
+  },
+  {
+   "id": "review:2b2666143053cd5b",
+   "kind": "review",
+   "ko": "믿고 구매할 수 있는 제품 입니다. 추천합니다."
+  },
+  {
+   "id": "review:6bd45c76f4140bc3",
+   "kind": "review",
+   "ko": "무게도 적당하고 필드나가서 사용 후"
+  },
+  {
+   "id": "review:5185c05d16272b05",
+   "kind": "review",
+   "ko": "첨에 사용법이 익숙치 않았으나 지금은 아주 잘 사용합니다. 특히 핀 자동인식기능까지 있어 아주 편리하네요."
+  },
+  {
+   "id": "review:7abbfef8b85d49e4",
+   "kind": "review",
+   "ko": "성능과 기능이 생각외로 다양해서 잘 쓸 것갔습니다"
+  },
+  {
+   "id": "review:657efc06cf0c23d3",
+   "kind": "review",
+   "ko": "무게가 가볍고 휴대하기 간편합니다.\n사용방법도 간단하고 측정결과를 소리로 들을수 있어 매우 편리하네요."
+  }
+ ]
+}

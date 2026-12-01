@@ -698,3 +698,153 @@ def test_polo_is_never_found_in_a_title():
     # 2026-11-29: 폴로 (a shop brand from a Boston bag's brand row) read in polo-shirt titles
     assert B.in_title("남성 골프웨어 스판 카라 긴팔 티셔츠 폴로티 기능성 피케", ["폴로", "타이틀리스트"]) == []
     assert B.in_title("POLO shirt golf", ["Polo"]) == []
+
+
+# ---- the rangefinders' review (2026-11-30): the importer, a unit label and the title's own brand -------------------
+def _line(pid):
+    """A real collected line (fixtures/collected/<id>.json): its title and its 원산지 as the page states it."""
+    import json
+    import os
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "collected", pid + ".json")
+    with open(path, encoding="utf-8") as f:
+        line = json.load(f)
+    origin = (((line.get("specs") or {}).get("facts") or {}).get("origin") or {}).get("value")
+    return line["details"]["name"], origin
+
+
+RANGEFINDER_BRANDS = ["UNI-T", "부쉬넬", "니콘", "보이스캐디", "캐디톡", "TUSITA", "EENOUR", "DUKA", "PGM", "GYMAX",
+                      "인파로", "inpa.ro"]
+
+
+def test_an_importer_in_the_origin_gives_way_to_the_latin_brand_leading_the_title():
+    """4977429739: "SNDWAY 골프 터치스크린 레이저 측정기 SW800B", origin "중국산(kongpupanda)" (the importer, the shop's
+    slug kongpupanda2017) went out as the brand kongpupanda; every option names SNDWAY."""
+    title, origin = _line("4977429739")
+    assert origin == "중국산(kongpupanda)"
+    assert B.decide(title, origin, RANGEFINDER_BRANDS, _rows("4977429739")) == ("SNDWAY", "title_lead", [])
+
+
+def test_a_latin_brand_leading_the_title_before_no_brand():
+    """7851370145: "CNJ 레이저 골프 거리측정기 핏 실속형 ...", origin "중국산(워너비씨엔제이)" (the seller's own shop, no
+    importer): 노브랜드, and the store printed the house vendor Fairward Golf in the title."""
+    title, origin = _line("7851370145")
+    assert B.decide(title, origin, RANGEFINDER_BRANDS, _rows("7851370145"), [], None, None, {"워너비씨엔제이"}) == (
+        "CNJ", "title_lead", [])
+
+
+@pytest.mark.parametrize("title, lead", [
+    ("SNDWAY 골프 터치스크린 레이저 측정기 SW800B", "SNDWAY"),                          # 4977429739
+    ("[이벤트] CNJ 레이저 골프 거리측정기", "CNJ"),                                       # a bracket tag first
+    ("FINCHLEY 남녀공용 단조 골프 웨지 세트 52 56 60도", "FINCHLEY"),                    # 13830310368 (none before)
+    # must not: a model, a tour, a spec or sales word, an English title, a word too short, a mixed-case word
+    ("SW800B 골프 레이저 측정기", None), ("KPGA 권동현프로 발볼편한골프화 국산 mnx15", None),   # 4813923922
+    ("PGA 투어 주니어 골프 클럽 세트 8-12세", None),                                     # 13830317073
+    ("LCD 골프 거리측정기", None), ("GPS 골프 거리측정기", None), ("NEW 골프 레이저 거리측정기", None),
+    ("GOLF 레이저 거리측정기", None), ("GOLF LASER RANGEFINDER 600M", None), ("JX 골프 거리측정기", None),
+    ("MiLESEEY 골프거리 레이저 측정기 PF260", None), ("골프 레이저 측정기 터치스크린 SW800B", None),
+    ("SNDWAY", None),
+])
+def test_the_latin_brand_leading_a_title(title, lead):
+    assert B.latin_lead(title) == lead
+
+
+def test_a_lead_the_images_contradict_is_a_line_not_the_brand():
+    """11674983361 "UTIMATE 주니어 골프클럽 세트 4종" (its images: GYMAX) and 7151166811 "PMG 아동용 주니어 ..." (its
+    images: PGM): the shop brand the images name stays."""
+    assert B.decide("UTIMATE 주니어 골프클럽 세트 4종 5~7세용 가방 포함", None, RANGEFINDER_BRANDS,
+                    _rows("11674983361"))[:2] == ("GYMAX", "images_text")
+    assert B.decide("PMG 아동용 주니어 어린이 골프채 유아 초등학생 골프클럽세트", "중국(스퀘어홀딩)", RANGEFINDER_BRANDS,
+                    _rows("7151166811"))[:2] == ("PGM", "images_text")
+
+
+def _description_text(pid):
+    import json
+    import os
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "collected", pid + ".json")
+    with open(path, encoding="utf-8") as f:
+        return ((json.load(f)["details"].get("description") or {}).get("text")) or ""
+
+
+@pytest.mark.parametrize("brands", [[], RANGEFINDER_BRANDS])
+def test_a_title_lead_does_not_depend_on_the_other_products_of_the_run(brands):
+    """2026-11-30: the guard of 3f read the shop's brands (the other products of the run), so 11674983361 "UTIMATE
+    주니어 골프클럽 세트 4종 ..." went out as UTIMATE in a run without the product stating GYMAX (test_run_transform's
+    junior agency imports). Its own texts refuse the lead, with the shop's brands or with none."""
+    utimate = "UTIMATE 주니어 골프클럽 세트 4종 5~7세용 가방 포함"
+    rows = _rows("11674983361")
+    assert "브랜드명 / GYMAX" in rows
+    assert B.contradicted_lead("UTIMATE", utimate, rows, None, []) == "GYMAX"                  # its images' 브랜드 row
+    description = _description_text("11674983361")
+    assert "GYMAX 주니어 골프클럽 세트 4종 5~7세용 가방 포함" in description
+    assert B.contradicted_lead("UTIMATE", utimate, [], description, []) == "GYMAX"             # its description
+    assert B.decide(utimate, None, brands, [], description=description)[1] != "title_lead"
+    assert B.decide(utimate, None, brands, rows)[1] != "title_lead"
+    pmg = "PMG 아동용 주니어 어린이 골프채 유아 초등학생 골프클럽세트"                                 # "PGM GOLF" 26 times
+    assert B.contradicted_lead("PMG", pmg, _rows("7151166811"), None, []) == "PGM GOLF"
+    assert B.decide(pmg, "중국(스퀘어홀딩)", brands, _rows("7151166811"))[1] != "title_lead"
+    wooah = "WOOAH 주니어 풀세트 골프 가방 골프채 3종+JB19SK 6~8세"                                # 11723634037
+    assert B.contradicted_lead("WOOAH", wooah, _rows("11723634037"), None, ["Challenger", "Inparo"]) == "Challenger"
+    assert B.decide(wooah, None, brands, _rows("11723634037"), ["Challenger", "Inparo"])[1] != "title_lead"
+    # must still match, with the shop's brands or with none: CNJ (its images say POINT 10, LASER RANGEFINDER twice),
+    # SNDWAY (its images misread it SNWAY), FINCHLEY (its images: WEDGES SET, GOLF CLUB SET once each)
+    for pid, title, origin in [("7851370145", *_line("7851370145")), ("4977429739", *_line("4977429739")),
+                               ("13830310368", "FINCHLEY 남녀공용 단조 골프 웨지 세트 52 56 60도 밀드 페이스 오른손 브론즈 1개",
+                                None)]:
+        lead = B.latin_lead(title)
+        assert lead and B.contradicted_lead(lead, title, _rows(pid), None, ["Challenger", "Inparo", "PGM"]) is None
+        assert B.decide(title, origin, brands, _rows(pid), [], None, None, {"워너비씨엔제이"})[:2] == (lead, "title_lead")
+    # the lead read in its own images is never contradicted (the images' other brand does not outvote it)
+    assert B.contradicted_lead("SNDWAY", "SNDWAY 골프 레이저 측정기", ["SNDWAY", "브랜드 / UNI-T"], None, ["UNI-T"]) is None
+
+
+def test_a_unit_label_is_no_hyphenated_brand():
+    """10470206426 (an SNDWAY SW800B): the shop brand UNI-T was read in the OCR cell "unit M/Y" (a unit selector); its
+    images say SNDWAY 4 times, the brand another title of the shop leads with (4977429739)."""
+    title, origin = _line("10470206426")
+    rows = _rows("10470206426")
+    assert "unit M/Y" in rows
+    assert B.in_images(rows, ["UNI-T"]) == {}
+    assert B.in_images(rows, ["UNI-T", "SNDWAY"]) == {"SNDWAY": 4}
+    assert B.decide(title, origin, RANGEFINDER_BRANDS, rows) == (B.NO_BRAND, "none", [])
+    assert B.decide(title, origin, RANGEFINDER_BRANDS, rows, leads=["SNDWAY", "CNJ"]) == ("SNDWAY", "images_text", [])
+    # must still match: the brand as written, with a space or a dot, and a hyphenated brand of longer words glued
+    assert B.in_images(["UNI-T UT390B", "uni t 정품", "UNI.T"], ["UNI-T"]) == {"UNI-T": 3}
+    assert B.in_images(["unity", "units", "H one", "hone"], ["UNI-T", "H-one"]) == {"H-one": 1}
+    assert B.in_images(["FLITBOX 정품", "flit-box"], ["FLIT-BOX"]) == {"FLIT-BOX": 2}
+
+
+def test_fill_counts_the_latin_leads_of_products_with_no_brand_in_the_images():
+    """The pool of leads: titles of the shop's products with no brand of their own; a product with its 브랜드 row
+    gives none (BURDION / 버디온, 5817400265: its images say BURDION more often than 버디온, a spelling change)."""
+    def item(key, title, brand=None):
+        return {"key": key, "notes": [], "texts": [], "product": {
+            "title_ko": title, "brand_ko": brand, "brand_source": "specs:브랜드" if brand else None}}
+    prepared = [item("lead", "SNDWAY 골프 터치스크린 레이저 측정기 SW800B"),
+                item("photo", "골프 레이저 측정기 터치스크린 SW800B"),
+                item("own", "BURDION 주니어 골프채", "버디온"),
+                item("other", "주니어 아이언 블랙 골프채 3-7세용")]
+    rows = {"photo": ["SNDWAY", "unit M/Y"], "other": ["BURDION", "BURDION", "버디온"]}
+    B.fill(prepared, lambda key: rows.get(key, []), {"lead": "중국산(kongpupanda)"}, lambda product: [])
+    assert [(p["product"]["brand_ko"], p["product"]["brand_source"]) for p in prepared] == [
+        ("SNDWAY", "title_lead"), ("SNDWAY", "images_text"), ("버디온", "specs:브랜드"), ("버디온", "images_text")]
+
+
+def test_the_images_brand_row_the_title_names_before_the_origins_maker():
+    """7085629829 "[이벤트] 티맥스 레이저캐디 TLC-S22 ...": origin "중국산(매트로)" (the images' "제조사/제조국 / (주)매트로/
+    중국") went out as the vendor Matro; the images' spec table says "브랜드 / 티맥스"."""
+    title, origin = _line("7085629829")
+    rows = _rows("7085629829")
+    assert "브랜드 / 티맥스" in rows and origin == "중국산(매트로)"
+    assert B.images_row(rows, title) == "티맥스"
+    assert B.decide(title, origin, RANGEFINDER_BRANDS, rows) == ("티맥스", "images_row", [])
+
+
+@pytest.mark.parametrize("rows, title", [
+    (["브랜드 / 티맥스"], "골프 레이저 거리측정기 1+1"),                                    # the title does not name it
+    (["브랜드 / 기타 BRAND"], "(병행) USPA P200T 웨지세트"),                               # 13582215582: no firm
+    (["브랜드 / 비전품질론 역량을 강화하여 PGM을 전 세계 고객"], "머스코 PGM 남성 골프 클럽 풀세트"),   # 12979037187: a slogan
+    (["브랜드이름 / 다른사람들"], "경량 골프 클럽 풀세트"),                                   # 13024206977: "others"
+    (["제조사/제조국 / (주)매트로/ 중국"], "매트로 골프 거리측정기"),                          # the maker's row is no 브랜드 row
+])
+def test_these_images_rows_name_no_brand_of_the_title(rows, title):
+    assert B.images_row(rows, title) is None

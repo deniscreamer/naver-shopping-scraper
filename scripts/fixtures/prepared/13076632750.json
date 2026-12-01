@@ -1,0 +1,732 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101054995:13076632750",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 2, short 6); 3 trimmed"
+  },
+  {
+   "code": "gift_axis_dropped",
+   "detail": "포장선택: gift wrapping (포장 O, 포장 X), not a version; 4 -> 2 rows"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 2/2"
+  },
+  {
+   "code": "description_images_partial",
+   "detail": "7 of 18 images not read (failed 7)"
+  },
+  {
+   "code": "gift_hidden",
+   "detail": "소프트필2줄+장갑+자석티 증정~"
+  },
+  {
+   "code": "description_mentions_gifts",
+   "detail": "사은품"
+  },
+  {
+   "code": "description_all_boilerplate",
+   "detail": "1 dropped"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/dongsugolf/products/13076632750",
+  "channel_no": "101054995",
+  "product_id": "13076632750",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[선물포장] 2026 보이스캐디 레이저 핏2 골프 거리측정기",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "미스트 그레이(민트)",
+     "프로스트 블루(핑크)"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"미스트 그레이(민트)\",\"포장 X\"]",
+    "naver_variant_id": "57993343349",
+    "options_ko": [
+     "미스트 그레이(민트)"
+    ],
+    "price_krw": 279000,
+    "price_usd": "279.00",
+    "sku": "FW-61f26c213702393756e627e9",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 130,
+       "max": 130
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / 가로39mm ×세로 57mm x 88mm/130g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"프로스트 블루(핑크)\",\"포장 X\"]",
+    "naver_variant_id": "57993343351",
+    "options_ko": [
+     "프로스트 블루(핑크)"
+    ],
+    "price_krw": 279000,
+    "price_usd": "279.00",
+    "sku": "FW-892be5fa79035f6fbd5c1532",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 130,
+       "max": 130
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / 가로39mm ×세로 57mm x 88mm/130g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 279000,
+   "original_krw": 279000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "(주)브이씨"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "기타국가"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, 거리우선모드, 충전식, 측정단위변환기능(m/yb), 졸트(진동)기능, 거리보정기능, 레이저사용, 핀시커(근거리우선)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "130g"
+   }
+  ],
+  "personalization": [],
+  "addons": [
+   {
+    "group_ko": "사은품 장갑 사이즈 선택",
+    "name_ko": "18호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "사은품 장갑 사이즈 선택",
+    "name_ko": "19호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "사은품 장갑 사이즈 선택",
+    "name_ko": "20호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "사은품 장갑 사이즈 선택",
+    "name_ko": "21호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "사은품 장갑 사이즈 선택",
+    "name_ko": "22호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "사은품 장갑 사이즈 선택",
+    "name_ko": "23호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "사은품 장갑 사이즈 선택",
+    "name_ko": "24호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   },
+   {
+    "group_ko": "사은품 장갑 사이즈 선택",
+    "name_ko": "25호",
+    "required": false,
+    "price_krw": 0,
+    "price_usd": "0.00"
+   }
+  ],
+  "rating": {
+   "value": 5.0,
+   "count": 10
+  },
+  "reviews": [
+   {
+    "id": "5011423862",
+    "score": 5,
+    "text_ko": "좋아요",
+    "created_at": "2026-07-01T11:21:30Z",
+    "writer": "cryn******",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13076632750/fairwardgolf-review-avatar-30e2d67686fb6e4e.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 0,
+    "text_original_ko": "배송 빠르고 좋아요",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "5006929667",
+    "score": 5,
+    "text_ko": "제품도 좋아요",
+    "created_at": "2026-06-25T11:22:38Z",
+    "writer": "qnfr*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 1,
+    "text_original_ko": "배송도 빠르고 제품도 좋아요",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4976669984",
+    "score": 5,
+    "text_ko": "선물용으로 준비했는데 좋아요",
+    "created_at": "2026-05-15T01:14:35Z",
+    "writer": "naya****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 3
+   },
+   {
+    "id": "4968798388",
+    "score": 5,
+    "text_ko": "아주좋은제품입니다. 추천합니다.",
+    "created_at": "2026-05-05T06:02:35Z",
+    "writer": "magn****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13076632750/fairwardgolf-review-avatar-0bfb6fcc7455fe9f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 3
+   },
+   {
+    "id": "4958550580",
+    "score": 5,
+    "text_ko": "시용하기 편리해서 넘 좋네요",
+    "created_at": "2026-04-21T01:57:29Z",
+    "writer": "mym1***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 3
+   },
+   {
+    "id": "4954860414",
+    "score": 5,
+    "text_ko": "카트에서 거리 측정해서 너무 좋아요",
+    "created_at": "2026-04-15T16:36:27Z",
+    "writer": "kr****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 43
+   },
+   {
+    "id": "4949221387",
+    "score": 5,
+    "text_ko": "사용하기 너무 편하네요",
+    "created_at": "2026-04-08T10:22:11Z",
+    "writer": "mym1***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2
+   },
+   {
+    "id": "4944554386",
+    "score": 5,
+    "text_ko": "예쁘게 잘 쓰겠습니다",
+    "created_at": "2026-04-02T09:53:41Z",
+    "writer": "naya****",
+    "photos": [
+     "collected/50002788-fixtures/images/13076632750/fairwardgolf-review-image-03e4343671330c1b.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 37,
+    "text_original_ko": "예쁘게 포장해주셨어요 잘 쓰겠습니다",
+    "text_cut": [
+     "packing"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13076632750/fairwardgolf-13076632750-001-268c794070de1e1c.webp",
+    "sha256": "268c794070de1e1cf1bf9787657d94faf2ebe7389b7719b3efd443889e6a8a9a",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13076632750/fairwardgolf-13076632750-002-e7ecb65159d6b73d.webp",
+    "sha256": "e7ecb65159d6b73dcf4a294645642c715fb53caeb35bd49cbf556a4f9b1e68b5",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13076632750/fairwardgolf-13076632750-003-92231ae8edd75d54.webp",
+    "sha256": "92231ae8edd75d54f398b1a08ab920b7cd98f08cc94a3593b572e114a108a171",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/13076632750/fairwardgolf-13076632750-004-51bf7bc182a57d90.webp",
+    "sha256": "51bf7bc182a57d9096fc60e954867f029216976284ca3fdf856415cb6e377d25",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/13076632750/fairwardgolf-13076632750-005-c8aa35a497b35cc1.webp",
+    "sha256": "c8aa35a497b35cc12495dafc74965f7a5ea2d9ec10ff35268df9ee62043762f0",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/13076632750/fairwardgolf-13076632750-006-b90e76bd228c74f0.webp",
+    "sha256": "b90e76bd228c74f025d2a742fc332eeeb68adc0b5d2f22dff6e7f03a9e549f65",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.75,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260206_94/1770377178287jwIbJ_JPEG/102349828363228946_795731937.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260209_155/1770628545857ACwNR_JPEG/KakaoTalk_20260208_123507644.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260209_209/1770628560948NUdwj_JPEG/img_largeupfilenm_1673946135_2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260209_75/1770628735594l2SEI_JPEG/upfile_imagebox_1565686699_a.jpg?type=w848",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368935_0.jpg",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368935_1.gif",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368935_2.gif",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368935_3.gif",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_4.gif",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_5.gif",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_6.gif",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_7.gif",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_8.jpg",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_9.jpg",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_10.jpg",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_11.jpg",
+   "https://jjnu10.igearmall.biz/upload/product/imgdetail/product_1770368936_12.jpg",
+   "https://shop-phinf.pstatic.net/20260208_248/1770518896714rF8pt_JPEG/17777101610182828_671969189.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "gift",
+    "text": "사은품 3종\n(재고에 따라 변경될 수 있습니다)"
+   }
+  ],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "026 보이스캐디 레이저 핏2 골프 거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:16d8b2ef3b3aae3b",
+   "kind": "title",
+   "ko": "[선물포장] 2026 보이스캐디 레이저 핏2 골프 거리측정기"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:a217413b1e1b6d5f",
+   "kind": "option_value",
+   "ko": "미스트 그레이(민트)"
+  },
+  {
+   "id": "option_value:7324dfd4aff0336c",
+   "kind": "option_value",
+   "ko": "프로스트 블루(핑크)"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:84f4bec1212c6cf2",
+   "kind": "spec_value",
+   "ko": "(주)브이씨"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:57f94c2d56dee471",
+   "kind": "spec_value",
+   "ko": "기타국가"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:affeeafe75c70817",
+   "kind": "spec_value",
+   "ko": "비거리측정, 거리우선모드, 충전식, 측정단위변환기능(m/yb), 졸트(진동)기능, 거리보정기능, 레이저사용, 핀시커(근거리우선)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:c0b868f1849bb8b3",
+   "kind": "spec_value",
+   "ko": "130g"
+  },
+  {
+   "id": "addon_group:b8bcc2f4eb7a122c",
+   "kind": "addon_group",
+   "ko": "사은품 장갑 사이즈 선택"
+  },
+  {
+   "id": "addon_name:21a80231bd2a09e8",
+   "kind": "addon_name",
+   "ko": "18호"
+  },
+  {
+   "id": "addon_name:3b823d7591cb48b3",
+   "kind": "addon_name",
+   "ko": "19호"
+  },
+  {
+   "id": "addon_name:544827bd30177edb",
+   "kind": "addon_name",
+   "ko": "20호"
+  },
+  {
+   "id": "addon_name:2e84f82be046282b",
+   "kind": "addon_name",
+   "ko": "21호"
+  },
+  {
+   "id": "addon_name:d90786d4739759cf",
+   "kind": "addon_name",
+   "ko": "22호"
+  },
+  {
+   "id": "addon_name:c3980a770469c3a7",
+   "kind": "addon_name",
+   "ko": "23호"
+  },
+  {
+   "id": "addon_name:5ec438cd3b88b2cd",
+   "kind": "addon_name",
+   "ko": "24호"
+  },
+  {
+   "id": "addon_name:c260d45b1e878b95",
+   "kind": "addon_name",
+   "ko": "25호"
+  },
+  {
+   "id": "review:4e89f12afd275d8a",
+   "kind": "review",
+   "ko": "좋아요"
+  },
+  {
+   "id": "review:07eab4bcbe2a80d1",
+   "kind": "review",
+   "ko": "제품도 좋아요"
+  },
+  {
+   "id": "review:9bd23ddac329f927",
+   "kind": "review",
+   "ko": "선물용으로 준비했는데 좋아요"
+  },
+  {
+   "id": "review:001da13e6e6c1280",
+   "kind": "review",
+   "ko": "아주좋은제품입니다. 추천합니다."
+  },
+  {
+   "id": "review:874d67b480c382b7",
+   "kind": "review",
+   "ko": "시용하기 편리해서 넘 좋네요"
+  },
+  {
+   "id": "review:7206d342a42425fb",
+   "kind": "review",
+   "ko": "카트에서 거리 측정해서 너무 좋아요"
+  },
+  {
+   "id": "review:8c85034281f8cd84",
+   "kind": "review",
+   "ko": "사용하기 너무 편하네요"
+  },
+  {
+   "id": "review:4bee3ef15b1cc739",
+   "kind": "review",
+   "ko": "예쁘게 잘 쓰겠습니다"
+  }
+ ]
+}

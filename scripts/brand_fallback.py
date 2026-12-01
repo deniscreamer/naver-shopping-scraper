@@ -27,9 +27,20 @@ order, the first that gives a value (`brand_source` says which):
                                                         "- Brand : X" and "브랜드 이름 | X" too; a bare number
                                                         ("69") takes the Manufacturer row that starts with it
                                                         ("69 Golf", 2026-11-16)
-  4. the importer / distributor in 원산지's brackets   "origin" ("일본산(혼마코리아)": 혼마코리아)
+  3e. the images' 브랜드 row when the title names it  "images_row" ("브랜드 / 티맥스" and "[이벤트] 티맥스 레이저캐디 ...":
+                                                        7085629829, 2026-11-30, where the origin's brackets named the
+                                                        maker (주)매트로)
+  3f. a Latin brand in capitals leading the title      "title_lead" ("SNDWAY 골프 터치스크린 레이저 측정기", "CNJ 레이저
+                                                        골프 거리측정기 ...": 2026-11-30, the rangefinders' review); not
+                                                        when its own texts name another brand and its images not the
+                                                        lead (contradicted_lead: never the run's other products)
+  4. the importer / distributor in 원산지's brackets   "origin" ("일본산(혼마코리아)": 혼마코리아); after every word of
+                                                        the title: an importer, never the maker's brand ("중국산
+                                                        (kongpupanda)" on an SNDWAY, 4977429739)
   5. a brand of the shop in the images' text           "images_text": the one read most often (a Korean
-                                                        brand only where a word starts: 쇼핑 is not 핑)
+                                                        brand only where a word starts: 쇼핑 is not 핑); the Latin
+                                                        brands other titles of the shop lead with (3f) count too
+                                                        ("SNDWAY" 4 times in 10470206426's images, 2026-11-30)
   5b. the shop's own brand: the shop's name           "shop_wordmark" (own_brand_shown: its slug read 3 times in its
                                                         texts, or "브랜드 <name>", "<name>의 상표권"; Tee And Golf,
                                                         2026-11-19); transform.prepare keeps a brand row the reseller
@@ -385,8 +396,18 @@ def _count_pattern(brand: str) -> re.Pattern[str] | None:
         # a Latin brand is counted as whole words only: 13425122164, 2026-11-12, a junior seller's brand GB was read
         # in "golf bag" (spaces taken out: "golfbag") and a Ben Sayers set became GB. Its own words may be written
         # apart or together ("U.S. Kids Golf", "US KIDS GOLF"); a word of it is never cut.
-        words = re.findall(r"[a-z0-9]+", brand.casefold())
-        return re.compile(r"(?<![a-z0-9])" + r"[\s.\-&']*".join(map(re.escape, words)) + r"(?![a-z0-9])")
+        # ... except across a hyphen next to a single letter (2026-11-30, the rangefinders' review: the shop brand UNI-T
+        # was read in the OCR cell "unit M/Y", a unit selector, and an SNDWAY SW800B, 10470206426, went out as UNI-T):
+        # "UNI-T", "UNI T", "UNI.T" count, "unit" does not
+        parts = re.findall(r"[a-z0-9]+|[^a-z0-9]+", brand.casefold())
+        out = []
+        for i, part in enumerate(parts):
+            if re.match(r"[a-z0-9]", part):
+                out.append(re.escape(part))
+            elif 0 < i < len(parts) - 1:
+                single = len(parts[i - 1]) == 1 or len(parts[i + 1]) == 1
+                out.append(r"[\s.\-]+" if "-" in part and single else r"[\s.\-&']*")
+        return re.compile(r"(?<![a-z0-9])" + "".join(out) + r"(?![a-z0-9])")
     return None
 
 
@@ -559,6 +580,85 @@ def release_brand(value: str | None, title: str | None) -> str | None:
     return name if name and words and _norm(words[0]) == _norm(name) else None
 
 
+# 3f: a Latin brand in capitals leading the title, before its Korean words (2026-11-30, the rangefinders' review:
+# "SNDWAY 골프 터치스크린 레이저 측정기 SW800B", 4977429739, went out under the importer of its origin's brackets,
+# kongpupanda; "CNJ 레이저 골프 거리측정기 핏 실속형 ...", 7851370145, as 노브랜드 and the shop's name). Three to twelve
+# capitals, no digit (a model: SW800B, T200), a Korean word after it (not an English title), a firm (clean), not a
+# spec heading or one of these words; measured on the shop's 2 300 titles (TRANSFORM.md "A brand for every product")
+_LATIN_LEAD = re.compile(r"[A-Z][A-Z&]{2,11}")
+_NOT_A_LEAD = frozenset({
+    "GPS", "LED", "LCD", "OLED", "USB", "HD", "UV", "AI", "LTE", "OEM", "ODM", "DIY", "VIP", "NEW", "HOT", "BEST",
+    "SALE", "EVENT", "GIFT", "FREE", "SPECIAL", "OUTLET", "KOREA", "MADE", "PRO", "MINI", "MAX", "SET", "TOP", "ONE",
+    "ALL", "AND", "THE", "FOR", "XXL", "XXXL", "RED", "BLUE", "BLACK", "WHITE", "PINK", "NAVY", "GRAY", "GREY",
+    "KIDS", "JUNIOR", "LADY", "LADIES", "MEN", "MENS", "WOMEN", "WOMENS", "LASER", "TOUR", "USA",
+    # a tour's name, a pro's endorsement or a licence, never the maker ("KPGA 권동현프로 ...", 4813923922; "PGA 투어
+    # 주니어 골프 클럽 세트", 13830317073)
+    "PGA", "KPGA", "LPGA", "KLPGA", "JLPGA", "JPGA"})
+
+
+def latin_lead(title: str | None) -> str | None:
+    """The title's first word (after its bracket tags) when it is a Latin brand in capitals before Korean words."""
+    words = _LEAD_TAGS.sub("", title or "").split()
+    if len(words) < 2 or not _LATIN_LEAD.fullmatch(words[0]) or not re.match(r"[가-힣]", words[1]):
+        return None
+    word = words[0]
+    return word if word not in _NOT_A_LEAD and word not in _SPEC_WORDS and clean(word) else None
+
+
+def contradicted_lead(lead: str, title: str | None, rows: list[str], description: str | None,
+                      known: list[str]) -> str | None:
+    """The brand the product's own texts give instead of the title's Latin lead (3f), or None: only its own images,
+    its description and the brand dictionary decide, never the other products of the run (2026-11-30: the guard read
+    the shop's brands, so 11674983361 "UTIMATE 주니어 골프클럽 세트 4종 ..." went out as UTIMATE in a run without the
+    product that states GYMAX). Not when its images read the lead itself. Else, in this order:
+    - its images' 브랜드 row names another firm ("브랜드명 / GYMAX", 11674983361);
+    - its description or images put another Latin word before the title's next three words ("GYMAX 주니어 골프클럽
+      세트 4종", 11674983361's description);
+    - its images name a brand of the dictionary ("WOOAH 주니어 풀세트": Challenger 18 and Inparo 12 times,
+      11723634037);
+    - its images repeat a Latin phrase MIN_LATIN times or more that starts with a word a lead could be and has not the
+      lead ("PMG 아동용 주니어 ...": "PGM GOLF" 26 times, 7151166811; "LASER RANGEFINDER" and "HOT MADE FOR NORMAL"
+      start with a word no lead is)."""
+    if in_images(rows, [lead]):
+        return None
+    for row in rows:
+        m = _IMAGE_BRAND_ROW.match(row)
+        name = clean(re.split(r"\s*/\s*", m.group(1))[0]) if m else None
+        if name and _norm(name) != _norm(lead):
+            return name
+    words = _LEAD_TAGS.sub("", title or "").split()
+    rest = _norm(" ".join(words[1:4]))
+    for line in [*rows, *(description or "").splitlines()]:
+        other = _LEAD_TAGS.sub("", line).split()
+        if len(other) >= 2 and re.fullmatch(r"[A-Za-z][A-Za-z&]{2,11}", other[0]) \
+                and _norm(other[0]) != _norm(lead) and _norm(" ".join(other[1:4])) == rest:
+            return other[0]
+    named = in_images(rows, known)
+    if named:
+        return named.most_common(1)[0][0]
+    for phrase, n in latin_phrases(rows).most_common():
+        first = phrase.split()[0]
+        if n >= MIN_LATIN and first not in _NOT_A_LEAD and lead.upper() not in phrase.split():
+            return phrase
+    return None
+
+
+# 3e: the images' 브랜드 row ("브랜드 / 티맥스": the OCR writes a table's cells apart with " / ") when the title names
+# the same firm as a word of its own (2026-11-30, the rangefinders' review: "[이벤트] 티맥스 레이저캐디 TLC-S22 ...",
+# 7085629829, went out as the vendor Matro, the "(주)매트로" of the images' 제조사 row and of "중국산(매트로)")
+_IMAGE_BRAND_ROW = re.compile(r"(?i)^\s*(?:브랜드(?:\s*(?:명|이름))?|brand(?:\s*name)?)\s*[/:|：]\s*(.+?)\s*$")
+
+
+def images_row(rows: list[str], title: str | None) -> str | None:
+    """The first firm an images' 브랜드 row names (the cell after the label) that the title names as a word."""
+    for row in rows:
+        m = _IMAGE_BRAND_ROW.match(row)
+        name = clean(re.split(r"\s*/\s*", m.group(1))[0]) if m else None
+        if name and len(name.split()) <= 3 and (pattern := _word_pattern(name)) and pattern.search(title or ""):
+            return name
+    return None
+
+
 def _own_shop(name: str, store: set[str]) -> bool:
     words = name.split()
     return len(words) <= 3 and any(_norm("".join(w)) in store for w in itertools.permutations(words))
@@ -567,11 +667,13 @@ def _own_shop(name: str, store: set[str]) -> bool:
 def decide(title: str | None, origin: str | None, brands: list[str], rows: list[str],
            known: list[str] | None = None, description: str | None = None,
            release: str | None = None, store: set[str] | None = None,
-           shop: dict[str, Any] | None = None, own_row: bool = False) -> tuple[str, str, list[str]]:
+           shop: dict[str, Any] | None = None, own_row: bool = False,
+           leads: list[str] | None = None) -> tuple[str, str, list[str]]:
     """-> (brand, source, other candidates) for a product with no brand of its own (steps 3-7; known: the brand
     dictionary's Korean names, for a title that starts with one; release: the notice's 동일 모델의 출시연월 row;
     own_row: its 브랜드 row named the seller's own shop and the reseller rule dropped it, in a category with
-    own_brand_wordmark: no Latin phrase of the images then)."""
+    own_brand_wordmark: no Latin phrase of the images then; leads: the Latin brands the shop's titles lead with
+    (latin_lead), counted in the images as the shop's brands)."""
     titled = in_title(title, brands)
     if titled:
         return titled[0], "title", titled[1:]
@@ -590,6 +692,17 @@ def decide(title: str | None, origin: str | None, brands: list[str], rows: list[
                   for n in described(description)]
     if rows_named:
         return rows_named[0], "description_row", rows_named[1:3]
+    row = images_row(rows, title)                                       # 3e (7085629829, 2026-11-30)
+    if row:
+        return row, "images_row", []
+    counted = brands + [b for b in leads or [] if b not in brands]
+    lead = latin_lead(title)                                            # 3f (4977429739, 7851370145, 2026-11-30)
+    # ... not the start of a longer brand of the shop or the dictionary: a stem too short for title_stem ("AGX 웨지
+    # 세트" is no brand AGX beside AGXGOLF, C27)
+    if lead and any(_norm(b).startswith(_norm(lead)) for b in [*brands, *(known or [])]):
+        lead = None
+    if lead and not contradicted_lead(lead, title, rows, description, known or []):   # its own texts only
+        return lead, "title_lead", []
     # the seller's own shop in the brackets is no importer ("중국산(수수협력사 co.)" by the shop 수수: 2026-11-18, once
     # resellers_own dropped the same phrase from the brand row; store: the shop's name and legal name, normalized), its
     # words in any order too ("중국산(프롬 조이 협력사)" by the shop 조이프롬, 12657977112)
@@ -600,7 +713,7 @@ def decide(title: str | None, origin: str | None, brands: list[str], rows: list[
         label = shop_label(shop, title, own_row)  # "Volvik" prop in 봉선댁's photos became the vendor, 6465420393)
         if label:
             return label, "shop_label", []
-    seen = in_images(rows, brands)
+    seen = in_images(rows, counted)
     if seen:
         top = [b for b, _ in seen.most_common()]
         return top[0], "images_text", top[1:3]
@@ -674,6 +787,11 @@ def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
             shop_named[p["key"]] = product["brand_ko"]
             product["brand_ko"] = product["brand_source"] = None
     brands = shop_brands(prepared)
+    # the Latin brands the titles of the shop's products with no brand of their own lead with (3f), counted in the
+    # images too (2026-11-30: 10470206426's images say SNDWAY 4 times, 4977429739's title leads with it); a product
+    # with its brand row is left out: its lead is that brand's other spelling (BURDION / 버디온, 5817400265)
+    leads = sorted({lead for p in prepared if (not p["product"].get("brand_ko") or p["key"] in by_owner)
+                    and (lead := latin_lead(p["product"].get("title_ko")))})
     n = 0
     for p in prepared:
         product = p["product"]
@@ -686,7 +804,7 @@ def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
             brand, source, others = decide(product.get("title_ko"), origins.get(p["key"]), brands, rows_of(p["key"]),
                                            known, _description(product.get("description_ko")),
                                            (releases or {}).get(p["key"]), (stores or {}).get(p["key"]),
-                                           (shops or {}).get(p["key"]), p["key"] in (own_rows or set()))
+                                           (shops or {}).get(p["key"]), p["key"] in (own_rows or set()), leads)
         p["product"]["brand_ko"], p["product"]["brand_source"] = brand, source
         p["notes"] = [x for x in p["notes"] if x["code"] != "brand_fallback"] + [
             {"code": "brand_fallback", "detail": f"{source}: {brand}" + (f"; also {', '.join(others)}" if others else "")

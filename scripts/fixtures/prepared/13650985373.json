@@ -1,0 +1,321 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500020721:13650985373",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (full 1, short 1); 0 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 1/1"
+  },
+  {
+   "code": "paid_addons_left_out",
+   "detail": "3 paid add-ons"
+  },
+  {
+   "code": "gift_hidden",
+   "detail": "볼빅6구증정(색상랜덤)+블랙가죽파우치"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "3.7V/520mAh,li-ion"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/livingstore/products/13650985373",
+  "channel_no": "500020721",
+  "product_id": "13650985373",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "마이캐디 MH4 거리측정기 음성인식",
+  "brand_ko": "마이캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "13650985373",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 282000,
+    "price_usd": "282.00",
+    "sku": "FW-19a32d5c92a79ede4618cf9d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 158,
+       "max": 158
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 158G",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 282000,
+   "original_krw": 289000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "마이캐디"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "마이캐디"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "GPS거리측정기, 레이저형"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "5116770830",
+    "score": 5,
+    "text_ko": "너무 작고 한손에 꼭 집어지고\n디자인도 너무 이뻐요",
+    "created_at": "2026-11-28T12:02:17Z",
+    "writer": "rhkd******",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 65,
+    "text_original_ko": "너무 작고 한손에 꼭 집어지고\n디자인도 너무 이뻐요^^"
+   },
+   {
+    "id": "5096757211",
+    "score": 5,
+    "text_ko": "너무너무 좋아요. 최고에요",
+    "created_at": "2026-11-02T07:26:08Z",
+    "writer": "dlal*******",
+    "photos": [
+     "collected/50002788-fixtures/images/13650985373/fairwardgolf-review-image-64ef5ddbebbd5465.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 17
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13650985373/fairwardgolf-13650985373-001-c30ec1b36f38198a.webp",
+    "sha256": "c30ec1b36f38198a479a337f2be8a0d5b50e9f96710a88522c5fdc429fc5097e",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 10000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 10,000원",
+   "lead_time": {
+    "seller_average_days": 1.6923077,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 86,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주 3,000원 / 도서산간 10,000원"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260703_159/1783057087091nYxnS_PNG/01.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_103/1783057087182ryiEV_PNG/02.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_114/1783057086923E0xgO_PNG/03.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_40/1783057087069zI0no_PNG/04.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_139/1783057086915klEd9_GIF/05.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260703_237/17830570866999zyz9_PNG/06.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_271/1783057087348hyeRn_GIF/07.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260703_81/1783057086788PiuYK_PNG/08.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_71/1783057087379u3Xuf_GIF/09.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260703_100/1783057086507yQjJr_PNG/10.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_22/17830570874565OBM5_GIF/11.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260703_131/1783057086840LIfel_GIF/12.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260703_30/1783057086630bzpYX_PNG/13.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_40/1783057086443UwvQP_PNG/14.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_44/1783057086466tfjfG_PNG/15.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_254/1783057086599vH7SE_PNG/16.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_276/1783057086586t47Ra_PNG/17.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_188/17830570864431n2gh_PNG/18.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_213/1783057086419OkmV0_PNG/19.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_239/1783057086404oltew_PNG/20.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260703_187/1783057093771zwYqI_JPEG/page_bot.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "마이캐디 MH4 거리측정기 음성인식"
+    },
+    {
+     "where": "description_image",
+     "text": "3.7V/520mAh,li-ion"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:3918977b3fc74f03",
+   "kind": "title",
+   "ko": "마이캐디 MH4 거리측정기 음성인식"
+  },
+  {
+   "id": "brand:d1411ca83b455541",
+   "kind": "brand",
+   "ko": "마이캐디"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:d1411ca83b455541",
+   "kind": "spec_value",
+   "ko": "마이캐디"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:e034f764e536afec",
+   "kind": "spec_value",
+   "ko": "GPS거리측정기, 레이저형"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "review:4b411ea3b4924067",
+   "kind": "review",
+   "ko": "너무 작고 한손에 꼭 집어지고\n디자인도 너무 이뻐요"
+  },
+  {
+   "id": "review:173816f7761a4e2b",
+   "kind": "review",
+   "ko": "너무너무 좋아요. 최고에요"
+  }
+ ]
+}

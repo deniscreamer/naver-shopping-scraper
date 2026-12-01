@@ -1,0 +1,1982 @@
+{
+ "key": "fairwardgolf:naver:100568453:13095895709",
+ "listing": {
+  "product_id": "13095895709",
+  "nv_mid": "90640406801",
+  "link": "https://smartstore.naver.com/thegolf9015/products/13095895709",
+  "name": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년",
+  "store": {
+   "name": "더골프샵",
+   "slug": "thegolf9015",
+   "link": "https://smartstore.naver.com/thegolf9015",
+   "channel_no": "100568453",
+   "grade": "PREMIUM",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 279000,
+   "discounted_price": 279000,
+   "discount_ratio": 0,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 43,
+   "average_score": 4.74
+  },
+  "stock_quantity": 797,
+  "image": "https://shopping-phinf.pstatic.net/main_9064040/90640406801.7.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 2,
+  "seen_at": "2026-11-30T11:13:58+00:00",
+  "key": "fairwardgolf:naver:100568453:13095895709"
+ },
+ "details": {
+  "id": "13095895709",
+  "origin_product_id": "13037838727",
+  "name": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년",
+  "link": "https://smartstore.naver.com/thegolf9015/products/13095895709",
+  "catalog_id": "90640406801",
+  "catalog_link": "https://search.shopping.naver.com/catalog/90640406801",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 279000,
+   "discounted_price": 279000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 2790,
+    "text_review": 50,
+    "photo_video_review": 250,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 797,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20260529_153/1780038707769moF2W_JPEG/102848418434673822_1556331769.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": "보이스캐디",
+  "brand_id": "185478",
+  "manufacturer": "보이스캐디",
+  "model_name": null,
+  "tags": null,
+  "page_title": null,
+  "reviews": {
+   "count": 43,
+   "average_score": 4.74,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 9,
+    "5": 33
+   },
+   "text_count": 20,
+   "photo_count": 23,
+   "video_count": 0,
+   "after_use_count": 9,
+   "best_count": 0,
+   "recent": {
+    "count": 26,
+    "average_score": 4.81
+   },
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "5109738887",
+     "score": 5,
+     "text": "배송 빠르고 가성비가 짱이에요 ㅎㅎ",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20261119_14/1795049460780xm3kQ_JPEG/6553.jpg"
+    },
+    {
+     "id": "5058021499",
+     "score": 5,
+     "text": "제가 써보기전에 신랑이 먼저 테스트 해본다고 라운딩때 가지고 갔는데 캐디가 말한거리와 같이 온 지안꺼의 측정기 거리와 거의 맞는다고하네요 야간이었는데도 잘보인대요~ 저도 빨리 써보고 싶네요~ 진짜 작아요~ 손안에 쏙이에요~^^",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260905_89/17885792095572gtJ2_JPEG/4ee1c594-4ac9-4319-8a78-dda52b7381d0-1_all_26705.jpg"
+    },
+    {
+     "id": "5080746193",
+     "score": 5,
+     "text": "제가 쓰려고 샀는데 신랑이 더 잘 쓰네요~ 거리 잘 맞는데요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20261010_109/1791598555446d3nx0_JPEG/37860.jpg"
+    },
+    {
+     "id": "5034767663",
+     "score": 5,
+     "text": "형에게 선물할거라 구매하였습니다. 아직 선물을 못했지만 포장은 꼼꼼하게 잘 되어 있네요. 잘 되기를 바라겠습니다.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260803_10/1785713599628vUMiE_JPEG/1000099998.jpg"
+    },
+    {
+     "id": "5064208038",
+     "score": 5,
+     "text": "잘찍히고 가볍고 예뻐요\n너무 마음에 드네요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260914_294/1789350199054vKDxi_JPEG/1000053896.jpg"
+    },
+    {
+     "id": "5053214882",
+     "score": 5,
+     "text": "정말로 깜찍하고 실용성있게 편리합니다.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260829_232/1787988458080JPGoc_JPEG/1000045448.jpg"
+    },
+    {
+     "id": "5051030571",
+     "score": 5,
+     "text": "배송빠르고 잘포장되서왔어요. 언박싱은 선물주인이 하는걸로^",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260826_30/1787727108792U9v6F_JPEG/4208.jpg"
+    },
+    {
+     "id": "5107329844",
+     "score": 5,
+     "text": "포장도 깔끔하고 선물했는데 맘에 꼭들었습니다",
+     "image": null
+    },
+    {
+     "id": "5099927470",
+     "score": 5,
+     "text": "흔들림 적고 누르면 바로 측정되어 여자들이 쓰기에 가볍고 편해 추천합니다.",
+     "image": null
+    },
+    {
+     "id": "5096440131",
+     "score": 5,
+     "text": "아주 잘 사용하고 있습니다. 진즉 구매할걸 후회했습니다.",
+     "image": null
+    },
+    {
+     "id": "5099865304",
+     "score": 5,
+     "text": "아주 좋음 ~~~~~~",
+     "image": null
+    },
+    {
+     "id": "5074205232",
+     "score": 5,
+     "text": "작고 가볍고 거리 빠르게 잘 찍히고 너무 좋네요",
+     "image": null
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY",
+    "VISIT_RECEIPT"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": null,
+   "company": "로젠택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": true,
+  "is_today_delivery": true,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": [
+   {
+    "id": "11343329145",
+    "name": "칼라 선택",
+    "type": "COMBINATION"
+   },
+   {
+    "id": "11743032985",
+    "name": "사은품 ( 전용파우치 칼라 선택 )",
+    "type": "COMBINATION"
+   },
+   {
+    "id": "11343329146",
+    "name": "포장 선택",
+    "type": "COMBINATION"
+   }
+  ],
+  "variants": [
+   {
+    "id": "58624465819",
+    "name": "프로스트 블루 / 블루 / 선물 포장O",
+    "options": [
+     "프로스트 블루",
+     "블루",
+     "선물 포장O"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 100,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2026-05-26"
+   },
+   {
+    "id": "58624465820",
+    "name": "프로스트 블루 / 블루 / 선물 포장X",
+    "options": [
+     "프로스트 블루",
+     "블루",
+     "선물 포장X"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 99,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2026-05-26"
+   },
+   {
+    "id": "60527667038",
+    "name": "프로스트 블루 / 화이트 / 선물 포장O",
+    "options": [
+     "프로스트 블루",
+     "화이트",
+     "선물 포장O"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 100,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2026-10-27"
+   },
+   {
+    "id": "60527667039",
+    "name": "프로스트 블루 / 화이트 / 선물 포장X",
+    "options": [
+     "프로스트 블루",
+     "화이트",
+     "선물 포장X"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 100,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2026-10-27"
+   },
+   {
+    "id": "58624465823",
+    "name": "미스트 그레이 / 블루 / 선물 포장O",
+    "options": [
+     "미스트 그레이",
+     "블루",
+     "선물 포장O"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 100,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2026-05-26"
+   },
+   {
+    "id": "58624465824",
+    "name": "미스트 그레이 / 블루 / 선물 포장X",
+    "options": [
+     "미스트 그레이",
+     "블루",
+     "선물 포장X"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 100,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2026-05-26"
+   },
+   {
+    "id": "60527667040",
+    "name": "미스트 그레이 / 화이트 / 선물 포장O",
+    "options": [
+     "미스트 그레이",
+     "화이트",
+     "선물 포장O"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 98,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2026-10-27"
+   },
+   {
+    "id": "60527667041",
+    "name": "미스트 그레이 / 화이트 / 선물 포장X",
+    "options": [
+     "미스트 그레이",
+     "화이트",
+     "선물 포장X"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 100,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2026-10-27"
+   }
+  ],
+  "supplements": [],
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-e2b0ac80-2dff-481e-962d-6275008a8195\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-e2b0ac80-2dff-481e-962d-6275008a8195&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20240922_118/17270087579166oa3F_JPEG/30434463209514390_345786175.jpg&quot;,&quot;originalWidth&quot;:&quot;2467&quot;,&quot;originalHeight&quot;:&quot;783&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;509022&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20240922_118/17270087579166oa3F_JPEG/30434463209514390_345786175.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-e2b0ac80-2dff-481e-962d-6275008a8195&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;509022&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-dced2b17-9047-4865-a8c8-554b8da59c70\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-dced2b17-9047-4865-a8c8-554b8da59c70&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20251206_229/1765009782890groGW_JPEG/2._%EB%B3%B4%EC%9D%B4%EC%8A%A4_%EC%BA%90%EB%94%94.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;1207&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;352152&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20251206_229/1765009782890groGW_JPEG/2._%EB%B3%B4%EC%9D%B4%EC%8A%A4_%EC%BA%90%EB%94%94.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-dced2b17-9047-4865-a8c8-554b8da59c70&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;352152&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a8c2f1cf-a0fa-4659-8425-808179fb2af2\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-681e1594-9e2e-4cb9-920a-0a50bd46f33b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c3991220-ff43-4eb6-a982-f4cd09ca5235\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-17306ec1-c67f-47b2-b927-7e24ab6032c5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-64668252-0d14-4881-b8ce-4f4ca026e1c0\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-79dfe923-85c7-46b2-ba62-edd98a7851e9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f05609ea-9c4a-48bf-8327-e3353a3a4c0a\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-a8c2f1cf-a0fa-4659-8425-808179fb2af2&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-a8fe8b90-0568-4c05-a105-f092656efb50\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-a8fe8b90-0568-4c05-a105-f092656efb50&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260411_91/1775885108087WCJgy_JPEG/%EB%A0%88%EC%9D%B4%EC%A0%80%ED%95%8F3_%EA%B5%AC%EC%84%B1%ED%91%9C.jpg&quot;,&quot;originalWidth&quot;:&quot;890&quot;,&quot;originalHeight&quot;:&quot;365&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;38869&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260411_91/1775885108087WCJgy_JPEG/%EB%A0%88%EC%9D%B4%EC%A0%80%ED%95%8F3_%EA%B5%AC%EC%84%B1%ED%91%9C.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-a8fe8b90-0568-4c05-a105-f092656efb50&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;38869&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-99a13183-e98a-46b5-9340-5e04c05000cc\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-99a13183-e98a-46b5-9340-5e04c05000cc&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260529_9/1780038862851vYETd_JPEG/0000000000000000000000000000000.jpg&quot;,&quot;originalWidth&quot;:&quot;637&quot;,&quot;originalHeight&quot;:&quot;597&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;69220&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260529_9/1780038862851vYETd_JPEG/0000000000000000000000000000000.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-99a13183-e98a-46b5-9340-5e04c05000cc&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;69220&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-8f9f69d2-971a-4961-9555-896df2d51428\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-8f9f69d2-971a-4961-9555-896df2d51428&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260212_260/17708801769038x5tI_JPEG/%EC%83%81%EC%84%B8.jpg&quot;,&quot;originalWidth&quot;:&quot;1920&quot;,&quot;originalHeight&quot;:&quot;40585&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;6793511&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260212_260/17708801769038x5tI_JPEG/%EC%83%81%EC%84%B8.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-8f9f69d2-971a-4961-9555-896df2d51428&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;6793511&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-d22200e7-66da-4a33-8746-4acd4ccb0722\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-2ba1f09d-5656-499d-b9f8-5fbf4ac4e21e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b8e3b86c-2a1e-4ea1-8f6b-5156d5ab5a11\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5e641b57-c86c-48e8-a07d-fde5e584e064\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a1baefb0-8757-4b23-a591-7c5c6bb27c1a\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-bbac5410-5334-4ee1-bba5-d646df6fc229\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b1be86fd-4eb5-4ade-ac89-1a8b4f0a8763\">                                                                                      </span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-d22200e7-66da-4a33-8746-4acd4ccb0722&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-9eeb3aee-32c4-4e79-8acf-6dc86d8de04f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-9eeb3aee-32c4-4e79-8acf-6dc86d8de04f&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20240922_83/1727008766923YnXaf_JPEG/60948062508870618_280838627.jpg&quot;,&quot;originalWidth&quot;:&quot;890&quot;,&quot;originalHeight&quot;:&quot;238&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;44893&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20240922_83/1727008766923YnXaf_JPEG/60948062508870618_280838627.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-9eeb3aee-32c4-4e79-8acf-6dc86d8de04f&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;44893&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-23da2569-d913-42ee-8583-9ad7d16f9c90\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-23da2569-d913-42ee-8583-9ad7d16f9c90&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20240922_242/1727008766811lM9I7_JPEG/60948062316366678_1397231647.jpg&quot;,&quot;originalWidth&quot;:&quot;890&quot;,&quot;originalHeight&quot;:&quot;741&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;296850&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20240922_242/1727008766811lM9I7_JPEG/60948062316366678_1397231647.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-23da2569-d913-42ee-8583-9ad7d16f9c90&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;296850&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ff662187-05fc-45d5-8740-a949da92cc83\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e0739d29-e4f0-4964-8f00-e726733e3222\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a38efd6f-8a6c-4be5-b842-95ddd78fe2bd\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-ff662187-05fc-45d5-8740-a949da92cc83&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": null,
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20240922_118/17270087579166oa3F_JPEG/30434463209514390_345786175.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20251206_229/1765009782890groGW_JPEG/2._%EB%B3%B4%EC%9D%B4%EC%8A%A4_%EC%BA%90%EB%94%94.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260411_91/1775885108087WCJgy_JPEG/%EB%A0%88%EC%9D%B4%EC%A0%80%ED%95%8F3_%EA%B5%AC%EC%84%B1%ED%91%9C.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260529_9/1780038862851vYETd_JPEG/0000000000000000000000000000000.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260212_260/17708801769038x5tI_JPEG/%EC%83%81%EC%84%B8.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20240922_83/1727008766923YnXaf_JPEG/60948062508870618_280838627.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20240922_242/1727008766811lM9I7_JPEG/60948062316366678_1397231647.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "SPORTS_EQUIPMENT",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "[선물포장] 보이스캐디 레이저 핏2 거리측정기 2026년 / [선물포장] 보이스캐디 레이저 핏2 거리측정기 2026년",
+     "is_see_description": false
+    },
+    {
+     "label": "KC 인증정보",
+     "value": ".",
+     "is_see_description": false
+    },
+    {
+     "label": "크기",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "중량",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "색상",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재질",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품구성",
+     "value": "본품",
+     "is_see_description": false
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "2026",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "브이씨",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(브이씨)",
+     "is_see_description": false
+    },
+    {
+     "label": "상품별 세부사양",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "품질보증기준",
+     "value": "(주)브이씨 정품으로 구입후 1년 무상 A/S 및 품질보증 가능합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배등",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 5000원 (최초 배송비 무료인 경우 10000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "보이스캐디",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "보이스캐디",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "중국산(브이씨)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100568453",
+   "uid": "2sWDyPslvjMOKFulUBTIr",
+   "name": "더골프샵",
+   "slug": "thegolf9015",
+   "link": "https://smartstore.naver.com/thegolf9015",
+   "type": "smart_store",
+   "grade": "FIRST",
+   "sale_count": 640,
+   "merchant_id": "510528784",
+   "business": {
+    "legal_name": "더골프샵(메이필드)",
+    "representative": "반효숙",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "13095895709",
+  "name": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년",
+  "link": "https://smartstore.naver.com/thegolf9015/products/13095895709",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "13095895709"
+   },
+   {
+    "label": "제조사",
+    "value": "보이스캐디"
+   },
+   {
+    "label": "브랜드",
+    "value": "보이스캐디"
+   },
+   {
+    "label": "이벤트",
+    "value": "레이저핏2 전용케이스 증정"
+   },
+   {
+    "label": "사은품",
+    "value": "보이스캐디 공식 대리점 더골프샵(메이필드)에서 믿고 구매하세요"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(브이씨)"
+   },
+   {
+    "label": "출시",
+    "value": "2026년형"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "보이스캐디",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "보이스캐디",
+    "source": "specs:제조사"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "중국산(브이씨)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 797,
+   "option_groups": [
+    {
+     "id": "11343329145",
+     "name": "칼라 선택",
+     "type": "COMBINATION"
+    },
+    {
+     "id": "11743032985",
+     "name": "사은품 ( 전용파우치 칼라 선택 )",
+     "type": "COMBINATION"
+    },
+    {
+     "id": "11343329146",
+     "name": "포장 선택",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "58624465819",
+     "name": "프로스트 블루 / 블루 / 선물 포장O",
+     "options": [
+      "프로스트 블루",
+      "블루",
+      "선물 포장O"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 100,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2026-05-26"
+    },
+    {
+     "id": "58624465820",
+     "name": "프로스트 블루 / 블루 / 선물 포장X",
+     "options": [
+      "프로스트 블루",
+      "블루",
+      "선물 포장X"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 99,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2026-05-26"
+    },
+    {
+     "id": "60527667038",
+     "name": "프로스트 블루 / 화이트 / 선물 포장O",
+     "options": [
+      "프로스트 블루",
+      "화이트",
+      "선물 포장O"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 100,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2026-10-27"
+    },
+    {
+     "id": "60527667039",
+     "name": "프로스트 블루 / 화이트 / 선물 포장X",
+     "options": [
+      "프로스트 블루",
+      "화이트",
+      "선물 포장X"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 100,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2026-10-27"
+    },
+    {
+     "id": "58624465823",
+     "name": "미스트 그레이 / 블루 / 선물 포장O",
+     "options": [
+      "미스트 그레이",
+      "블루",
+      "선물 포장O"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 100,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2026-05-26"
+    },
+    {
+     "id": "58624465824",
+     "name": "미스트 그레이 / 블루 / 선물 포장X",
+     "options": [
+      "미스트 그레이",
+      "블루",
+      "선물 포장X"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 100,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2026-05-26"
+    },
+    {
+     "id": "60527667040",
+     "name": "미스트 그레이 / 화이트 / 선물 포장O",
+     "options": [
+      "미스트 그레이",
+      "화이트",
+      "선물 포장O"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 98,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2026-10-27"
+    },
+    {
+     "id": "60527667041",
+     "name": "미스트 그레이 / 화이트 / 선물 포장X",
+     "options": [
+      "미스트 그레이",
+      "화이트",
+      "선물 포장X"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 100,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2026-10-27"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY",
+    "VISIT_RECEIPT"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": true,
+   "company": "로젠택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.4358975,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [
+    {
+     "quote": "크기: 상품상세참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "measure": "size",
+     "reason": "description_reference"
+    },
+    {
+     "quote": "중량: 상품상세참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "measure": "weight",
+     "reason": "description_reference"
+    }
+   ],
+   "review": []
+  },
+  "read_at": "2026-11-30T12:00:06Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 279000,
+  "variants": [
+   {
+    "id": "58624465819",
+    "name": "프로스트 블루 / 블루 / 선물 포장O",
+    "options": [
+     "프로스트 블루",
+     "블루",
+     "선물 포장O"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 100,
+    "is_available": true
+   },
+   {
+    "id": "58624465820",
+    "name": "프로스트 블루 / 블루 / 선물 포장X",
+    "options": [
+     "프로스트 블루",
+     "블루",
+     "선물 포장X"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 99,
+    "is_available": true
+   },
+   {
+    "id": "60527667038",
+    "name": "프로스트 블루 / 화이트 / 선물 포장O",
+    "options": [
+     "프로스트 블루",
+     "화이트",
+     "선물 포장O"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 100,
+    "is_available": true
+   },
+   {
+    "id": "60527667039",
+    "name": "프로스트 블루 / 화이트 / 선물 포장X",
+    "options": [
+     "프로스트 블루",
+     "화이트",
+     "선물 포장X"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 100,
+    "is_available": true
+   },
+   {
+    "id": "58624465823",
+    "name": "미스트 그레이 / 블루 / 선물 포장O",
+    "options": [
+     "미스트 그레이",
+     "블루",
+     "선물 포장O"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 100,
+    "is_available": true
+   },
+   {
+    "id": "58624465824",
+    "name": "미스트 그레이 / 블루 / 선물 포장X",
+    "options": [
+     "미스트 그레이",
+     "블루",
+     "선물 포장X"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 100,
+    "is_available": true
+   },
+   {
+    "id": "60527667040",
+    "name": "미스트 그레이 / 화이트 / 선물 포장O",
+    "options": [
+     "미스트 그레이",
+     "화이트",
+     "선물 포장O"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 98,
+    "is_available": true
+   },
+   {
+    "id": "60527667041",
+    "name": "미스트 그레이 / 화이트 / 선물 포장X",
+    "options": [
+     "미스트 그레이",
+     "화이트",
+     "선물 포장X"
+    ],
+    "extra_price": 0,
+    "price": 279000,
+    "price_in_name": null,
+    "stock_quantity": 100,
+    "is_available": true
+   }
+  ],
+  "available": 8,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "58624465819",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "58624465820",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "60527667038",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "60527667039",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "58624465823",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "58624465824",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "60527667040",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "60527667041",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "13095895709",
+   "name": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년",
+   "link": "https://smartstore.naver.com/thegolf9015/products/13095895709"
+  },
+  "summary": {
+   "count": 43,
+   "average_score": 4.74,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 9,
+    "5": 33
+   },
+   "text_count": 20,
+   "photo_count": 23,
+   "video_count": 0,
+   "after_use_count": 9,
+   "best_count": 0,
+   "recent": {
+    "count": 26,
+    "average_score": 4.81
+   },
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "5109738887",
+     "score": 5,
+     "text": "배송 빠르고 가성비가 짱이에요 ㅎㅎ",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20261119_14/1795049460780xm3kQ_JPEG/6553.jpg"
+    },
+    {
+     "id": "5058021499",
+     "score": 5,
+     "text": "제가 써보기전에 신랑이 먼저 테스트 해본다고 라운딩때 가지고 갔는데 캐디가 말한거리와 같이 온 지안꺼의 측정기 거리와 거의 맞는다고하네요 야간이었는데도 잘보인대요~ 저도 빨리 써보고 싶네요~ 진짜 작아요~ 손안에 쏙이에요~^^",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260905_89/17885792095572gtJ2_JPEG/4ee1c594-4ac9-4319-8a78-dda52b7381d0-1_all_26705.jpg"
+    },
+    {
+     "id": "5080746193",
+     "score": 5,
+     "text": "제가 쓰려고 샀는데 신랑이 더 잘 쓰네요~ 거리 잘 맞는데요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20261010_109/1791598555446d3nx0_JPEG/37860.jpg"
+    },
+    {
+     "id": "5034767663",
+     "score": 5,
+     "text": "형에게 선물할거라 구매하였습니다. 아직 선물을 못했지만 포장은 꼼꼼하게 잘 되어 있네요. 잘 되기를 바라겠습니다.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260803_10/1785713599628vUMiE_JPEG/1000099998.jpg"
+    },
+    {
+     "id": "5064208038",
+     "score": 5,
+     "text": "잘찍히고 가볍고 예뻐요\n너무 마음에 드네요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260914_294/1789350199054vKDxi_JPEG/1000053896.jpg"
+    },
+    {
+     "id": "5053214882",
+     "score": 5,
+     "text": "정말로 깜찍하고 실용성있게 편리합니다.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260829_232/1787988458080JPGoc_JPEG/1000045448.jpg"
+    },
+    {
+     "id": "5051030571",
+     "score": 5,
+     "text": "배송빠르고 잘포장되서왔어요. 언박싱은 선물주인이 하는걸로^",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260826_30/1787727108792U9v6F_JPEG/4208.jpg"
+    },
+    {
+     "id": "5107329844",
+     "score": 5,
+     "text": "포장도 깔끔하고 선물했는데 맘에 꼭들었습니다",
+     "image": null
+    },
+    {
+     "id": "5099927470",
+     "score": 5,
+     "text": "흔들림 적고 누르면 바로 측정되어 여자들이 쓰기에 가볍고 편해 추천합니다.",
+     "image": null
+    },
+    {
+     "id": "5096440131",
+     "score": 5,
+     "text": "아주 잘 사용하고 있습니다. 진즉 구매할걸 후회했습니다.",
+     "image": null
+    },
+    {
+     "id": "5099865304",
+     "score": 5,
+     "text": "아주 좋음 ~~~~~~",
+     "image": null
+    },
+    {
+     "id": "5074205232",
+     "score": 5,
+     "text": "작고 가볍고 거리 빠르게 잘 찍히고 너무 좋네요",
+     "image": null
+    }
+   ]
+  },
+  "mode": "quality",
+  "count": 4,
+  "scanned": 43,
+  "passes": [
+   {
+    "media": "photo_video",
+    "pages": 2,
+    "total_count": 23,
+    "is_exhausted": true
+   },
+   {
+    "media": "text",
+    "pages": 1,
+    "total_count": 20,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "4984313745",
+    "score": 4,
+    "text": "포장이 필요없다고 했었는데 포장되서 온 ㅎㅎ 적당이 작아서 손에 딱 감겨서 좋습니다. 레드포인트로 하면 렌즈안 표시들이 쫌 번지는 느낌이네요.",
+    "created_at": "2026-05-26T01:07:26Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "칼라 선택: 미스트 그레이 / 포장 선택: 선물 포장X",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "cagt*****",
+     "profile_image": "https://phinf.pstatic.net/contact/20200625_260/1593055433641AdrJB_JPEG/pis_%286%29.jpg"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260526_218/1779757555910RX8Sb_JPEG/1000020998.jpg",
+      "width": 3000,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260526_105/1779757578951OTomB_JPEG/1000020997.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "13095895709",
+     "origin_product_id": "13037838727",
+     "name": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년"
+    },
+    "likes": null,
+    "tier": "primary"
+   },
+   {
+    "id": "4974696936",
+    "score": 4,
+    "text": "포장 깔끔하고 배송도 빠릅니다. Gift로 제공되는 파우치는 색감과 질감 괜찮습니다.\n기능상으로 아쉬운 점은 초점을 별도로 맞춰야하고 디스플레이로 표시되는 붉은색 글씨가 약간의 번짐이 있어 보입니다. 낮에 다시 세팅해보고 비교해 봐야 할 것 같습니다.",
+    "created_at": "2026-05-12T11:32:06Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "칼라 선택: 프로스트 블루 / 포장 선택: 선물 포장O",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "arch****",
+     "profile_image": "https://phinf.pstatic.net/contact/20220217_63/1645052576299ffKMK_PNG/avatar_profile.png"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260512_120/1778585164308spl28_JPEG/1000019762.jpg",
+      "width": 4000,
+      "height": 2252
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260512_248/1778585164628y7NqW_JPEG/1000019763.jpg",
+      "width": 4000,
+      "height": 2252
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260512_225/1778585165501OIkY8_JPEG/1000019767.jpg",
+      "width": 2252,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260512_275/1778585171877mq9VX_JPEG/1000019772.jpg",
+      "width": 2252,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260512_168/1778585171963ks6yW_JPEG/1000019770.jpg",
+      "width": 2252,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260512_223/177858517378178Dg2_JPEG/1000019766.jpg",
+      "width": 2252,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260512_39/1778585176116t9iL6_JPEG/1000019773.jpg",
+      "width": 2252,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260512_30/1778585176247gM5zx_JPEG/1000019768.jpg",
+      "width": 2252,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "13095895709",
+     "origin_product_id": "13037838727",
+     "name": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년"
+    },
+    "likes": null,
+    "tier": "primary"
+   },
+   {
+    "id": "5058021499",
+    "score": 5,
+    "text": "제가 써보기전에 신랑이 먼저 테스트 해본다고 라운딩때 가지고 갔는데 캐디가 말한거리와 같이 온 지안꺼의 측정기 거리와 거의 맞는다고하네요 야간이었는데도 잘보인대요~ 저도 빨리 써보고 싶네요~ 진짜 작아요~ 손안에 쏙이에요~^^",
+    "created_at": "2026-09-05T03:33:35Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "칼라 선택: 미스트 그레이 / 사은품 ( 전용파우치 칼라 선택 ): 화이트 / 포장 선택: 선물 포장X",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "ces_****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260905_89/17885792095572gtJ2_JPEG/4ee1c594-4ac9-4319-8a78-dda52b7381d0-1_all_26705.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "13095895709",
+     "origin_product_id": "13037838727",
+     "name": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년"
+    },
+    "likes": 1,
+    "tier": "photo"
+   },
+   {
+    "id": "4978344847",
+    "score": 5,
+    "text": "즉정이 빨라서 좋고, 특히 ball  to  pin \n기능이 제일 사용하는데 만족감을 높이는 것입니다.. 디자인도 좋고.. 단지 플라스틱 외부 마감이라서.. 떨어뜨렸을 때..  내구성이 우려되는 부분이 있지만.. 주로 필드에서 사용하는 것이라..떨어뜨려도 잔듸에 떨어뜨릴 것이라.. 그것도 문제 없을 듯  합니다..",
+    "created_at": "2026-05-17T07:40:12Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "칼라 선택: 미스트 그레이 / 포장 선택: 선물 포장O",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "sjun*******",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "13095895709",
+     "origin_product_id": "13037838727",
+     "name": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년"
+    },
+    "likes": null,
+    "tier": "text"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 1,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260529_153/1780038707769moF2W_JPEG/102848418434673822_1556331769.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260529_153/1780038707769moF2W_JPEG/102848418434673822_1556331769.jpg",
+    "source_sha256": "1c81f66570717301035d8aa2a28a95ff9a7d009cffbe96e00b409385410726fb",
+    "source_bytes": 263808,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-13095895709-001-a8cd4d9700b479d5.webp",
+    "sha256": "a8cd4d9700b479d58bce5aaf90f821c4da96cbe2470bd4ff915b9eae038293f4",
+    "bytes": 81734,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 1
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "4984313745",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260526_218/1779757555910RX8Sb_JPEG/1000020998.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260526_218/1779757555910RX8Sb_JPEG/1000020998.jpg",
+    "source_sha256": "988647bf910c5d638c6946f7cd871f3b186801300c799b5528123adcaab79589",
+    "source_bytes": 3885301,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-4a9643caddc8f029.webp",
+    "sha256": "4a9643caddc8f029fcd82a323dc23dbf8cfb3670170a96455fd7e2fc071890ad",
+    "bytes": 56910,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4984313745",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260526_105/1779757578951OTomB_JPEG/1000020997.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260526_105/1779757578951OTomB_JPEG/1000020997.jpg",
+    "source_sha256": "4c3f85658798ae12a6bbe5762e4f33c47fe80f292e19b812ef08b6064b40a114",
+    "source_bytes": 3394003,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-35588fe21f95164d.webp",
+    "sha256": "35588fe21f95164d55052dfa177f95f3991b00020c80e857954688a5199fa630",
+    "bytes": 100292,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4984313745",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20200625_260/1593055433641AdrJB_JPEG/pis_%286%29.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20200625_260/1593055433641AdrJB_JPEG/pis_%286%29.jpg",
+    "source_sha256": "a999f23dc0323763593a490e334487d8fbebf13eefb56c5a9acfc004a85b0ccc",
+    "source_bytes": 2440614,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-avatar-b06de91bb8960836.webp",
+    "sha256": "b06de91bb896083699378df24f63b5d8ac02a5247c45f73692e14ce1c70be227",
+    "bytes": 113080,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260512_120/1778585164308spl28_JPEG/1000019762.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260512_120/1778585164308spl28_JPEG/1000019762.jpg",
+    "source_sha256": "b28223958fa10d4250ac2a07552785ef06ea930ac24590cea6be448fb9aeaef5",
+    "source_bytes": 2304203,
+    "source_format": "MPO",
+    "source_width": 4000,
+    "source_height": 2252,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-eb75a481526460af.webp",
+    "sha256": "eb75a481526460af7707e4288f87a963fc5820a97d00c4ba769bf70a069e9d86",
+    "bytes": 47258,
+    "width": 1024,
+    "height": 577,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260512_248/1778585164628y7NqW_JPEG/1000019763.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260512_248/1778585164628y7NqW_JPEG/1000019763.jpg",
+    "source_sha256": "a0ea0ef4948e0dc522334c38d85372176daf28e6c84a9e36abc425ceec0ac657",
+    "source_bytes": 2313744,
+    "source_format": "MPO",
+    "source_width": 4000,
+    "source_height": 2252,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-3db51ff1a2714522.webp",
+    "sha256": "3db51ff1a2714522d9a808744a6f61d069b7a591c7a4480c42151148dca94de7",
+    "bytes": 37998,
+    "width": 1024,
+    "height": 577,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260512_225/1778585165501OIkY8_JPEG/1000019767.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260512_225/1778585165501OIkY8_JPEG/1000019767.jpg",
+    "source_sha256": "6d64fd0efb33b59bf4bb4f6aded5f29cadfe090cf62584c26113e368c8226c8a",
+    "source_bytes": 3365134,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-34b0fea113781391.webp",
+    "sha256": "34b0fea113781391abf55c435a3b2ff4ae446fe0e9cab306522165edb944d1b9",
+    "bytes": 70012,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260512_275/1778585171877mq9VX_JPEG/1000019772.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260512_275/1778585171877mq9VX_JPEG/1000019772.jpg",
+    "source_sha256": "44108b6adae0c50696a711db5317ecb75c5461c3adc920568e3a6ce80f3956e6",
+    "source_bytes": 2404033,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-ffea2bf409877d7f.webp",
+    "sha256": "ffea2bf409877d7fc409f708de1f618394cc030df21f0142f16b459aa92ae7b9",
+    "bytes": 33060,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260512_168/1778585171963ks6yW_JPEG/1000019770.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260512_168/1778585171963ks6yW_JPEG/1000019770.jpg",
+    "source_sha256": "42bf371bbf8bb4c0f0b58fa2006e6702a2d1a82afd891515c81486d9294e1668",
+    "source_bytes": 2768083,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-6779aced51f4d5fc.webp",
+    "sha256": "6779aced51f4d5fc78381f4ac53893fb9d804871f29838ddfdbf20d42adb0701",
+    "bytes": 22210,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260512_223/177858517378178Dg2_JPEG/1000019766.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260512_223/177858517378178Dg2_JPEG/1000019766.jpg",
+    "source_sha256": "35b79595bdb31a5a5acbc0b4ff515962682791cfe1c6c9604d98e4fce474ede3",
+    "source_bytes": 2949702,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-f65b89bccb9e6cab.webp",
+    "sha256": "f65b89bccb9e6cab543f10dccac178876e17862d7d94a98c236eb252b9315d2a",
+    "bytes": 49432,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260512_39/1778585176116t9iL6_JPEG/1000019773.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260512_39/1778585176116t9iL6_JPEG/1000019773.jpg",
+    "source_sha256": "4e2e0877e89297c53db5468036ba43f1a03a82f38869fcd7a53be94340a167be",
+    "source_bytes": 2328201,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-cfb53242dc945145.webp",
+    "sha256": "cfb53242dc945145c283fdb9b54ee228f03176b4e9acdcdbba6dc95bab3bcb39",
+    "bytes": 27612,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260512_30/1778585176247gM5zx_JPEG/1000019768.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260512_30/1778585176247gM5zx_JPEG/1000019768.jpg",
+    "source_sha256": "afd1a3d94805fc931531063576d42510811ab00e41de2aaba2af51be9c315bb3",
+    "source_bytes": 2554263,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-a9965555d2720297.webp",
+    "sha256": "a9965555d27202971ecdf266fb3e5902859c0bba9d5b99d7904b56039f2dbc1c",
+    "bytes": 26172,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4974696936",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20220217_63/1645052576299ffKMK_PNG/avatar_profile.png",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20220217_63/1645052576299ffKMK_PNG/avatar_profile.png",
+    "source_sha256": "32e44b0d1931afa911ad0aa08a61b9f23d0bcbdeb8fdc4d45d832516a32c7475",
+    "source_bytes": 35743,
+    "source_format": "PNG",
+    "source_width": 300,
+    "source_height": 300,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-avatar-40457fea82a0b537.webp",
+    "sha256": "40457fea82a0b537a71f3388ccad37db6d6fbca7ebdeff44328338427fc85598",
+    "bytes": 10026,
+    "width": 300,
+    "height": 300,
+    "quality": 85
+   },
+   {
+    "review_id": "5058021499",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260905_89/17885792095572gtJ2_JPEG/4ee1c594-4ac9-4319-8a78-dda52b7381d0-1_all_26705.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260905_89/17885792095572gtJ2_JPEG/4ee1c594-4ac9-4319-8a78-dda52b7381d0-1_all_26705.jpg",
+    "source_sha256": "c77f6a0f718afaf74a733f23b9be292fbd7e6b37f6bc455fac65464c31f5e503",
+    "source_bytes": 1757394,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/13095895709/fairwardgolf-review-image-f6d64a89f100d5b9.webp",
+    "sha256": "f6d64a89f100d5b942387f92c2d76566bfddd6f41cba7ddbf595637a2809e44a",
+    "bytes": 68034,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

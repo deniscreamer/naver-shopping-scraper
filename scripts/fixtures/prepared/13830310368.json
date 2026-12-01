@@ -1,0 +1,140 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:1100167681:13830310368",
+ "shop": "fairwardgolf",
+ "status": "held",
+ "held": [
+  {
+   "code": "single_only",
+   "detail": "the title sells one piece (1개, 1pc)"
+  }
+ ],
+ "notes": [
+  {
+   "code": "simple_options_left_out",
+   "detail": "색상"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "EXCLUDED"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/gwglb025/products/13830310368",
+  "channel_no": "1100167681",
+  "product_id": "13830310368",
+  "category_id": "50002783"
+ },
+ "product": {
+  "title_ko": "FINCHLEY 남녀공용 단조 골프 웨지 세트 52 56 60도 밀드 페이스 오른손 브론즈 1개",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {
+   "gender": {
+    "value": "unisex",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "title",
+      "value": "unisex",
+      "text": "FINCHLEY 남녀공용 단조 골프 웨지 세트 52 56 60도 밀드 페이스 오른손 브론즈 1개"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "골프 웨지 세트"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [],
+  "facts": [],
+  "variants": [],
+  "pricing": {
+   "base_krw": 220300,
+   "original_krw": 244780,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [],
+  "personalization": [],
+  "addons": [],
+  "rating": null,
+  "reviews": [],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13830310368/fairwardgolf-13830310368-001-000708a4469716ef.webp",
+    "sha256": "000708a4469716efee5f40cdeae8660ec2721b9239749b44b500bab18d0b317f",
+    "width": 1200,
+    "height": 1200
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13830310368/fairwardgolf-13830310368-002-d69e0531a16beed5.webp",
+    "sha256": "d69e0531a16beed588038c14a6b38127b4e48b89e102c9d02b8444a6d45ca129",
+    "width": 1200,
+    "height": 1200
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13830310368/fairwardgolf-13830310368-003-1ac398da635a3283.webp",
+    "sha256": "1ac398da635a32839e14c84c1aef376da281f08696fce64c8e3fbb3b3438f5bc",
+    "width": 1200,
+    "height": 1200
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/13830310368/fairwardgolf-13830310368-004-121f95fbf850740c.webp",
+    "sha256": "121f95fbf850740c4b3d23c2c903a1e36eac0d3780c36388dbeed8d7d1340979",
+    "width": 1200,
+    "height": 1200
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/13830310368/fairwardgolf-13830310368-005-d9e3c7f1073c88be.webp",
+    "sha256": "d9e3c7f1073c88be92d1bae609220decbee0da33e66702033b9f85f936639104",
+    "width": 1200,
+    "height": 1200
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": true,
+   "customs_tax_type": "EXCLUDED",
+   "extra_fee_area2": 7000,
+   "extra_fee_area3": 6000,
+   "policy_text": "제주 추가 7,000원, 제주 외 도서지역 추가 6,000원",
+   "lead_time": {
+    "seller_average_days": null,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "옵션 안내\n브론즈 | 블랙.\n골프 클럽 플렉스 | 일반\n손 방향 | 오른쪽\n골프 클럽 로프트 | 52 도\n그립 유형 | 고무\n헤드 유형 | Blade\n골프 클럽 권장 핸디캡 레벨 | 중급 핸디캡 (10-19)\n재료 | 스테인리스 스틸\n샤프트 소재 | 스테인리스강\n그립 소재 | 합성 고무\n색상 | 브론즈",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261024_136/1792839543988s48Er_JPEG/p-13768963032-s-1-A-0.jpg"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:70b26fcad7184ec4",
+   "kind": "title",
+   "ko": "FINCHLEY 남녀공용 단조 골프 웨지 세트 52 56 60도 밀드 페이스 오른손 브론즈 1개"
+  }
+ ]
+}

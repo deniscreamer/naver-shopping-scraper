@@ -1,0 +1,371 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102380353:10470206426",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (rating_only 2); 0 trimmed"
+  },
+  {
+   "code": "title_names_one_variant",
+   "detail": "터치스크린, 800B"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "Li-ion Polymer Battery"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/startbridge/products/10470206426",
+  "channel_no": "102380353",
+  "product_id": "10470206426",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "골프 레이저 측정기 터치스크린 골프거리 측정 스마트캐디 고정밀 LCD SW800B",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "모델명",
+    "values_ko": [
+     "A.스탠다드(3-600미터)",
+     "B.터치스크린(3-800미터)"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"A.스탠다드(3-600미터)\"]",
+    "naver_variant_id": "42120608937",
+    "options_ko": [
+     "A.스탠다드(3-600미터)"
+    ],
+    "price_krw": 132200,
+    "price_usd": "132.20",
+    "sku": "FW-713fea3d9c35a941281fc85c",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"B.터치스크린(3-800미터)\"]",
+    "naver_variant_id": "42120608938",
+    "options_ko": [
+     "B.터치스크린(3-800미터)"
+    ],
+    "price_krw": 215500,
+    "price_usd": "215.50",
+    "sku": "FW-808197865059477b7b42a55d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 132200,
+   "original_krw": 254200,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "기타"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "4998992905",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2026-06-15T04:50:43Z",
+    "writer": "ishe****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/10470206426/fairwardgolf-review-avatar-d3f6ce49022028fe.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 0,
+    "text_original_ko": "빠른배송 감사합니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4958064604",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2026-04-20T05:48:24Z",
+    "writer": "ishe****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/10470206426/fairwardgolf-review-avatar-d3f6ce49022028fe.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 0,
+    "text_original_ko": "빠른 배송 감사합니다.",
+    "text_cut": [
+     "shipping"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/10470206426/fairwardgolf-10470206426-001-e9ca6e8ed5abf648.webp",
+    "sha256": "e9ca6e8ed5abf648ed55fa698f201c753ac84ccc2af495038fc2322408fd6afa",
+    "width": 800,
+    "height": 800
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": 5000,
+   "policy_text": "제주 추가 5,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": null,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "옵 션\n\nA.스탠다드(3-600미터) | B.터치스크린(3-800미터)",
+  "description_images": [
+   "https://file.percenty.co.kr/public/6657e75ee4dde47241a6b9ad/profile/d9d31a07-f565-42ad-a8b4-43cc37ca3634.jpg",
+   "https://file.percenty.co.kr/public/6657e75ee4dde47241a6b9ad/products/666d04f464c3b31072f00f06/1c0f5d7a-d996-4145-a118-6898a03a8b5a.jpg",
+   "https://file.percenty.co.kr/public/6657e75ee4dde47241a6b9ad/products/666d04f464c3b31072f00f06/5161cad0-4f32-49df-bb6f-b96f6601a4f0.jpg",
+   "https://file.percenty.co.kr/public/6657e75ee4dde47241a6b9ad/products/666d04f464c3b31072f00f06/c0a2c5d6-42aa-492a-b298-472892987cf6.jpg",
+   "https://file.percenty.co.kr/public/6657e75ee4dde47241a6b9ad/products/666d04f464c3b31072f00f06/3fb90775-760f-47e2-beca-d5a20da0669f.jpg",
+   "https://img.alicdn.com/imgextra/i4/1119457294/O1CN01HqtzKG23khk1xmLH3_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i3/1119457294/O1CN01dZAvrJ23khk4kegyd_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i4/1119457294/O1CN01EVwUIR23khk9unGkG_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i1/1119457294/O1CN018Wt0BH23khk6T8lXV_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i2/1119457294/O1CN01EctnUN23khjw1T7MX_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i3/1119457294/O1CN01E4mNPq23khk6T5ob2_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i4/1119457294/O1CN01RJmeeq23khk6A2Vmp_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i1/1119457294/O1CN01qGDHzv23khjw1VfOM_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i3/1119457294/O1CN017wwGQp23khk4kcHHl_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i3/1119457294/O1CN01CBOgKe23khk6A2qaP_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i1/1119457294/O1CN01Pi6OE823khk6A0Iaz_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i2/1119457294/O1CN013awKi923khkARRm91_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i1/1119457294/O1CN01PehQFm23khpUsvzFz_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i4/1119457294/O1CN01z5Fida23khpYGABWz_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i4/1119457294/O1CN01qZ3XYf23khpWrgtNx_!!1119457294.jpg_Q75.jpg",
+   "https://img.alicdn.com/imgextra/i2/1119457294/O1CN01buoREJ23khpVMJgP6_!!1119457294.jpg_Q75.jpg",
+   "https://file.percenty.co.kr/public/6657e75ee4dde47241a6b9ad/products/666d04f464c3b31072f00f06/ae19c241-f131-482c-a188-00a69dba5b73.jpg",
+   "https://file.percenty.co.kr/public/6657e75ee4dde47241a6b9ad/profile/17dd8090-df48-460d-a0c4-36853eb0e02d.jpg"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://p.tcdn.co.kr/wejrljelwkrw/ss/666d04f464c3b31072f00f06"
+   }
+  ],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "골프 레이저 측정기 터치스크린 골프거리 측정 스마트캐디 고정밀 LCD SW800B"
+    },
+    {
+     "where": "description_image",
+     "text": "Li-ion Polymer Battery"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:441de66c61258cb5",
+   "kind": "title",
+   "ko": "골프 레이저 측정기 터치스크린 골프거리 측정 스마트캐디 고정밀 LCD SW800B"
+  },
+  {
+   "id": "option_name:45ecef3c70c3d0be",
+   "kind": "option_name",
+   "ko": "모델명"
+  },
+  {
+   "id": "option_value:d71632e75b1ce999",
+   "kind": "option_value",
+   "ko": "A.스탠다드(3-600미터)"
+  },
+  {
+   "id": "option_value:dc5d957e762a65c8",
+   "kind": "option_value",
+   "ko": "B.터치스크린(3-800미터)"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:2991f61ced07a61e",
+   "kind": "spec_value",
+   "ko": "기타"
+  }
+ ]
+}

@@ -1,0 +1,519 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100204753:5826453998",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 4, short 4); 4 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "UNIT_QUANTITY_PAID 28000 KRW"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/johson/products/5826453998",
+  "channel_no": "100204753",
+  "product_id": "5826453998",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "샤오미 차쉬넬 MiLESEEY 골프거리 레이저 측정기 PF260 망원경",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "5826453998",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 73500,
+    "price_usd": "73.50",
+    "sku": "FW-7d6cd6bfc4b99c19e931fb61",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 192.0,
+       "max": 192.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 192g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 7
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 73500,
+   "original_krw": 85500,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "모델명",
+    "value_ko": "PF260"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "GPS거리측정기, 레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "충전식, USB충전식, 캐스팅기능, 졸트(진동)기능"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "C배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2021년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "192g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.91,
+   "count": 11
+  },
+  "reviews": [
+   {
+    "id": "5004873317",
+    "score": 5,
+    "text_ko": "편리하고 컴팩트해서 좋아요. 잘 사용하고 있어요.",
+    "created_at": "2026-06-23T05:09:34Z",
+    "writer": "jael*****",
+    "photos": [
+     "collected/50002788-fixtures/images/5826453998/fairwardgolf-review-image-d642d99bb8e82b07.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 20
+   },
+   {
+    "id": "4983219827",
+    "score": 5,
+    "text_ko": "비싼 부쉬넬 대비 화면의 선명도나 거리 측정에서 친구도 부쉬넬 대비 더 선명하다고 놀람. 차쉬넬이라 꺼걱정 했었는데, 대만족입니다.",
+    "created_at": "2026-05-24T00:52:35Z",
+    "writer": "s201*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 73,
+    "text_original_ko": "비싼 부쉬넬 대비 화면의 선명도나 거리 측정에서 가성비 짱입니다. 친구도 부쉬넬 대비 더 선명하다고 놀람. 차쉬넬이라 꺼걱정 했었는데, 대만족입니다.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4976551345",
+    "score": 5,
+    "text_ko": "컴팩트하고 좋아요. 잘쓸것같아요.",
+    "created_at": "2026-05-14T18:50:59Z",
+    "writer": "jael*****",
+    "photos": [
+     "collected/50002788-fixtures/images/5826453998/fairwardgolf-review-image-17a7dfb24ca2384d.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 18
+   },
+   {
+    "id": "4953287517",
+    "score": 5,
+    "text_ko": "차쉬넬 중국 제품이라 우습게 보았는데 써 보니 정말 부쉬넬 보다 화면의 선명도가 더 좋습니다. 거리측정기 고민이신 분들에게 강력 추천 합니다.",
+    "created_at": "2026-04-14T02:29:31Z",
+    "writer": "s201*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 74,
+    "text_original_ko": "차쉬넬 중국 제품이라 우습게 보았는데 써 보니 정말 가성비 짱입니다. 부쉬넬 보다 화면의 선명도가 더 좋습니다. 가격도 싸고. 거리측정기 고민이신 분들에게 강력 추천 합니다.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4946713616",
+    "score": 5,
+    "text_ko": "너무좋습니다. 진짜 좋아요",
+    "created_at": "2026-04-05T08:08:08Z",
+    "writer": "ci****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2,
+    "text_original_ko": "너무좋습니다. 가격대비 진짜 좋아요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4923585440",
+    "score": 5,
+    "text_ko": "너무 너무 좋인요. ×시넬 사용하다 분실해서 주변에서 괜찬다고 샀는데. 가격대기 너무 좋습니다. 비싼 ×시넬 구매할 필요가 없습니다. 정말 좋아요",
+    "created_at": "2026-03-06T12:05:36Z",
+    "writer": "ci****",
+    "photos": [
+     "collected/50002788-fixtures/images/5826453998/fairwardgolf-review-image-98fb1ebe70b0bdf6.webp",
+     "collected/50002788-fixtures/images/5826453998/fairwardgolf-review-image-d5e3bc46e4b085ef.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 29,
+    "text_original_ko": "너무 너무 좋인요. ×시넬 사용하다 분실해서 주변에서 괜찬다고 샀는데... 가격대기 너무 좋습니다. 비싼 ×시넬 구매할 필요가 없습니다. 정말 가격대비 좋아요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "3300379776",
+    "score": 5,
+    "text_ko": "싸지만 성능이 우수하네요\n측정값이 잘 측정되어 좋아요",
+    "created_at": "2021-11-11T00:19:42Z",
+    "writer": "huni****",
+    "photos": [
+     "collected/50002788-fixtures/images/5826453998/fairwardgolf-review-image-78236be8bfb7d97a.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5826453998/fairwardgolf-review-avatar-c8bd338ec526e058.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 60
+   },
+   {
+    "id": "3292853062",
+    "score": 4,
+    "text_ko": "가볍고 기능도 다양해서 사용상 장점이 많네요",
+    "created_at": "2021-10-31T00:52:50Z",
+    "writer": "ksp0***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/5826453998/fairwardgolf-review-avatar-b969410d2ba79770.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 24
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/5826453998/fairwardgolf-5826453998-001-8cdf5a9ef1644bcc.webp",
+    "sha256": "8cdf5a9ef1644bcc6d81d25afd945356da2005dbe2c2b9ccf5383342dc23f0ed",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/5826453998/fairwardgolf-5826453998-002-b23a4edd1fb70b92.webp",
+    "sha256": "b23a4edd1fb70b924b802dd4872178128fa62d0f6bfd292685cacddac5b9943b",
+    "width": 1080,
+    "height": 1080
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/5826453998/fairwardgolf-5826453998-003-7caa4013126d66b7.webp",
+    "sha256": "7caa4013126d66b7cad40ec1c7dd30058a965c838c6d9807ac7c951068884e27",
+    "width": 1080,
+    "height": 1080
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/5826453998/fairwardgolf-5826453998-004-2bb86b744213f264.webp",
+    "sha256": "2bb86b744213f26435d8caa71ff3c0e1ec00b35adbf64bbe4a358cc57bc154bd",
+    "width": 1080,
+    "height": 1080
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/5826453998/fairwardgolf-5826453998-005-eb8c152c2aa024bc.webp",
+    "sha256": "eb8c152c2aa024bc7843e697aaca10d3dc1d2d80f3b72f2a7789cb3eccf68982",
+    "width": 1080,
+    "height": 1080
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/5826453998/fairwardgolf-5826453998-006-c03a766dfa9828a6.webp",
+    "sha256": "c03a766dfa9828a646005c5229eea4fdeb8617ae6116a5cfa6285d43eb580bb2",
+    "width": 1080,
+    "height": 1080
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/5826453998/fairwardgolf-5826453998-007-a42cba6f2dfdba12.webp",
+    "sha256": "a42cba6f2dfdba1202289bcf4e899b61d577d618e0afc6912937d4aa5f7bb750",
+    "width": 1080,
+    "height": 1080
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 28000,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "1개마다 부과",
+   "lead_time": {
+    "seller_average_days": 9.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "해외직구상품 더보기는 직GO",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20210830_114/1630308083297g4hme_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_267/1630308083266vCzgl_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_02.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_275/1630308083313pLnzR_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_03.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_99/1630308083330X0B3s_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_04.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_51/16303080833243ORvy_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_05.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_175/1630308083325XIOfN_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_06.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_216/16303080834718ikNb_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_07.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_81/1630308083482stTE2_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_08.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_199/1630308083484Nwlr4_JPEG/%EB%B2%B4%E5%88%80%E5%9C%88%ED%97%99_09.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210830_33/1630308112525jruMt_JPEG/%EA%B5%AC%EB%A7%A4%EA%B0%80%EC%9D%B4%EB%93%9C.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "contact",
+    "text": "※기타 문의사항 상품문의글&톡톡 남겨주시면 빠른 답변 드리겠습니다.전화문의는 느릴수 있습니다^^"
+   }
+  ],
+  "power": {
+   "batteries": "rechargeable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "부가기능:충전식, USB충전식, 캐스팅기능, 졸트(진동)기능"
+    },
+    {
+     "where": "title",
+     "text": "미 차쉬넬 MiLESEEY 골프거리 레이저 측정기 PF260 망원경"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:df12e1e751691ca4",
+   "kind": "title",
+   "ko": "샤오미 차쉬넬 MiLESEEY 골프거리 레이저 측정기 PF260 망원경"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:53b83d7d0129bd50",
+   "kind": "spec_value",
+   "ko": "PF260"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:e034f764e536afec",
+   "kind": "spec_value",
+   "ko": "GPS거리측정기, 레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:17c5e6a84703d92c",
+   "kind": "spec_value",
+   "ko": "충전식, USB충전식, 캐스팅기능, 졸트(진동)기능"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:bce2a287c84c6384",
+   "kind": "spec_value",
+   "ko": "C배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:6d2d10e4d5df41e6",
+   "kind": "spec_value",
+   "ko": "2021년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:2d321c57282d13e3",
+   "kind": "spec_value",
+   "ko": "192g"
+  },
+  {
+   "id": "review:ccfec719f0c4cfc5",
+   "kind": "review",
+   "ko": "편리하고 컴팩트해서 좋아요. 잘 사용하고 있어요."
+  },
+  {
+   "id": "review:050ed21549ae539e",
+   "kind": "review",
+   "ko": "비싼 부쉬넬 대비 화면의 선명도나 거리 측정에서 친구도 부쉬넬 대비 더 선명하다고 놀람. 차쉬넬이라 꺼걱정 했었는데, 대만족입니다."
+  },
+  {
+   "id": "review:8d03fa9bb1ccc301",
+   "kind": "review",
+   "ko": "컴팩트하고 좋아요. 잘쓸것같아요."
+  },
+  {
+   "id": "review:e2e92ce1fdb9e1ad",
+   "kind": "review",
+   "ko": "차쉬넬 중국 제품이라 우습게 보았는데 써 보니 정말 부쉬넬 보다 화면의 선명도가 더 좋습니다. 거리측정기 고민이신 분들에게 강력 추천 합니다."
+  },
+  {
+   "id": "review:8691a8eff353e01f",
+   "kind": "review",
+   "ko": "너무좋습니다. 진짜 좋아요"
+  },
+  {
+   "id": "review:53fc17b17009214a",
+   "kind": "review",
+   "ko": "너무 너무 좋인요. ×시넬 사용하다 분실해서 주변에서 괜찬다고 샀는데. 가격대기 너무 좋습니다. 비싼 ×시넬 구매할 필요가 없습니다. 정말 좋아요"
+  },
+  {
+   "id": "review:abe4540c931b93c0",
+   "kind": "review",
+   "ko": "싸지만 성능이 우수하네요\n측정값이 잘 측정되어 좋아요"
+  },
+  {
+   "id": "review:1af2996199ff3305",
+   "kind": "review",
+   "ko": "가볍고 기능도 다양해서 사용상 장점이 많네요"
+  }
+ ]
+}

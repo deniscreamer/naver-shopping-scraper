@@ -1,0 +1,829 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102503508:11803151529",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 5 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 3/3"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/eenour/products/11803151529",
+  "channel_no": "102503508",
+  "product_id": "11803151529",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "이누어 SILLAID 레이저 골프 거리측정기 미니 VM1 삼각측정 1000m 0.02s측정",
+  "brand_ko": "EENOUR",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "모델명",
+    "values_ko": [
+     "VM1 (3점 측정 없음)",
+     "VM1 업그레이드형 (3점 측정)"
+    ]
+   },
+   {
+    "name_ko": "컬러",
+    "values_ko": [
+     "브라운",
+     "블랙"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"VM1 (3점 측정 없음)\",\"브라운\"]",
+    "naver_variant_id": "60547380266",
+    "options_ko": [
+     "VM1 (3점 측정 없음)",
+     "브라운"
+    ],
+    "price_krw": 138000,
+    "price_usd": "138.00",
+    "sku": "FW-9c26859de4e88a910a5790ab",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 128,
+       "max": 128
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 128g / 129g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"VM1 업그레이드형 (3점 측정)\",\"브라운\"]",
+    "naver_variant_id": "57720086147",
+    "options_ko": [
+     "VM1 업그레이드형 (3점 측정)",
+     "브라운"
+    ],
+    "price_krw": 168000,
+    "price_usd": "168.00",
+    "sku": "FW-1ad29189fe8a5042c5cd423b",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 128,
+       "max": 128
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 128g / 129g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"VM1 업그레이드형 (3점 측정)\",\"블랙\"]",
+    "naver_variant_id": "57720086145",
+    "options_ko": [
+     "VM1 업그레이드형 (3점 측정)",
+     "블랙"
+    ],
+    "price_krw": 168000,
+    "price_usd": "168.00",
+    "sku": "FW-8b99c786b97d7d993e29c776",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 128,
+       "max": 128
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 128g / 129g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 168000,
+   "original_krw": 218000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "이누어코리아 유한회사"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "EENOUR"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "SILLAID 골프 거리측정기"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "1000m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "6.5배율"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "레이저사용, 방수, 측정단위변환기능(m/yb), 거리보정기능, USB충전식, 배터리잔량표시, 연속스캔, 졸트(진동)기능, 핀시커(근거리우선), 비거리측정, 손떨림보정, 충전식"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "128g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.9,
+   "count": 50
+  },
+  "reviews": [
+   {
+    "id": "4777478661",
+    "score": 5,
+    "text_ko": "편하게 쓰기 좋아요\n거리측정하는거 어려웠는데 아이템 하나로\n이제 넘 간편하게 하기 좋네요\n사이즈도 컴팩트하고 사용하는 방법도 직관적이라서\n넘 사용하기 간편해요\n내구성도 우수합니다",
+    "created_at": "2025-08-05T01:13:13Z",
+    "writer": "skgu*****",
+    "photos": [
+     "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-image-7ee836d026de230b.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-avatar-1d0397549ad56475.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 94,
+    "text_original_ko": "편하게 쓰기 좋아요\n거리측정하는거 어려웠는데 아이템 하나로\n이제 넘 간편하게 하기 좋네요\n사이즈도 컴팩트하고 사용하는 방법도 직관적이라서\n넘 사용하기 간편해요\n가격도 적당하고 내구성도 우수합니다",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4777218727",
+    "score": 5,
+    "text_ko": "일단 사이즈가 작아서 보관이랑 휴대성이 좋아서 만족스럽네요. 원래 쓰던거 있는데 커서 휴대성이 불편하니깐 세상 불편해서 잘 안썼는데 이 제품은 한손에 쏙 들어오고 가벼우니깐 넘 좋아요.\n거기다가 정확도도 뛰어나고 측정속도도 빨라서 잘 쓰고 있습니다. 전체적으로 만족스러운 제품 입니다.\n굿",
+    "created_at": "2025-08-04T09:36:00Z",
+    "writer": "isll********",
+    "photos": [
+     "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-image-fdf46e86b0023e9d.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-avatar-b29fd0a1d45f9545.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "일단 사이즈가 작아서 보관이랑 휴대성이 좋아서 만족스럽네요. 원래 쓰던거 있는데 커서 휴대성이 불편하니깐 세상 불편해서 잘 안썼는데 이 제품은 한손에 쏙 들어오고 가벼우니깐 넘 좋아요.\n거기다가 정확도도 뛰어나고 측정속도도 빨라서 잘 쓰고 있습니다. 전체적으로 만족스러운 제품 입니다.\n굿~배송도 빨랐어요^^",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4772895069",
+    "score": 5,
+    "text_ko": "평소 라운딩 갈 때마다 거리 계산이 어려웠는데\n레이저 골프거리 측정기 사용하고 나서 정말 편해졌어요\n버튼 한 번 누르면 정확한 거리 측정이 가능해서\n클럽 선택도 훨씬 수월해졌고 타수도 자연스럽게 줄었어요\n무게도 가볍고 그립감도 좋아서 휴대성이 좋고\n디자인도 심플해서 골프백에 쏙 들어가는 점도 마음에 들어요\n특히 측정 속도가 빨라서 플레이 흐름을 끊지 않아 더 만족스럽습니다\n이제는 필드에서 없어선 안 될 필수템이에요",
+    "created_at": "2025-07-28T10:17:44Z",
+    "writer": "kkii*****",
+    "photos": [
+     "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-image-43cff58fd293d8a8.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-avatar-a0f6e8dacb59f4f5.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "평소 라운딩 갈 때마다 거리 계산이 어려웠는데\n레이저 골프거리 측정기 사용하고 나서 정말 편해졌어요\n\n버튼 한 번 누르면 정확한 거리 측정이 가능해서\n클럽 선택도 훨씬 수월해졌고 타수도 자연스럽게 줄었어요\n\n무게도 가볍고 그립감도 좋아서 휴대성이 좋고\n디자인도 심플해서 골프백에 쏙 들어가는 점도 마음에 들어요\n\n특히 측정 속도가 빨라서 플레이 흐름을 끊지 않아 더 만족스럽습니다\n이제는 필드에서 없어선 안 될 필수템이에요"
+   },
+   {
+    "id": "4772813663",
+    "score": 5,
+    "text_ko": "궁금해서 구매해봤는데, 손 작은 편인데도 손에 딱 그립감 좋게 잡히는 크기라서 우선 만족\n실물이 생각보다 더 고급스럽고 깔끔해서 좋네요.\n사용하기 어려울까봐 걱정했는데, 엄청 간단하구 잘 잡아주네요!",
+    "created_at": "2025-07-28T07:20:20Z",
+    "writer": "o3****",
+    "photos": [
+     "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-image-d602d8f0557a32d1.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-avatar-f6767a80b5a00de0.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 95,
+    "text_original_ko": "궁금해서 구매해봤는데, 손 작은 편인데도 손에 딱 그립감 좋게 잡히는 크기라서 우선 만족\n실물이 생각보다 더 고급스럽고 깔끔해서 좋네요 :)\n사용하기 어려울까봐 걱정했는데, 엄청 간단하구 잘 잡아주네요!\n잘 쓸게요!",
+    "text_cut": [
+     "filler"
+    ]
+   },
+   {
+    "id": "4768506098",
+    "score": 5,
+    "text_ko": "손에 쏙 들어오는 초소형 사이즈라 휴대성 최고예요\n측정 정확도도 뛰어나고 슬로프 기능 있어서 거리 감잡는 데 큰 도움이 돼요\n디자인도 깔끔하고 버튼 조작도 간편해서 매우 만족합니다",
+    "created_at": "2025-07-21T13:23:47Z",
+    "writer": "seju******",
+    "photos": [
+     "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-image-0b6fb5db412dd5fb.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-avatar-868b271a1aa5ee17.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 93
+   },
+   {
+    "id": "4959782516",
+    "score": 5,
+    "text_ko": "만족했습니다. 하루 만에 받아볼 수 있었어요.\n처음 제품을 받았을 때 흰색 박스로 있어서 제품 박스가 아닌 줄 알고 잠깐 의문이 들었습니다. 그래서\n알고 보니 배송 중 제품 보호를 위해 흰색 외부 박스로 한 번 더 그 안에 본래의 검은색 제품 박스가 들어 있었습니다. 괜히 혼자 오해해서 조금 민망했네요.\n빠르고 감사드리고, 덕분에 기분 좋게 선물할 수 있을 것 같습니다.",
+    "created_at": "2026-04-22T08:06:38Z",
+    "writer": "dbtj*****",
+    "photos": [
+     "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-image-53e33bda20b01520.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "배송이 정말 빨라서 만족했습니다. 하루 만에 받아볼 수 있었어요.\n처음 제품을 받았을 때 흰색 박스로 포장되어 있어서 제품 박스가 아닌 줄 알고 잠깐 의문이 들었습니다. 그래서 네이버 톡톡으로 문의를 드렸는데, 정말 빠르게 답변을 주셔서 놀랐습니다.\n알고 보니 배송 중 제품 보호를 위해 흰색 외부 박스로 한 번 더 포장된 이중 포장이었고, 그 안에 본래의 검은색 제품 박스가 들어 있었습니다. 괜히 혼자 오해해서 조금 민망했네요.\n빠르고 친절하게 응대해 주셔서 감사드리고, 덕분에 기분 좋게 선물할 수 있을 것 같습니다. 감사합니다!",
+    "text_cut": [
+     "filler",
+     "packing",
+     "platform",
+     "seller",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4775573712",
+    "score": 5,
+    "text_ko": "작고 가벼워 휴대하기 정말 편리해요\n레이저 거리 측정이 정확해서 그린 공략에 큰 도움이 됩니다\n슬로프 모드 덕분에 경사까지 감안한 거리 계산이 가능해 실전에서 유용해요\n졸트 기능이 있어 목표물을 정확히 잡았을 때 진동으로 알려줘 더욱 편리합니다\n초미니 사이즈지만 성능은 뛰어나서 골프 필드에서 필수 아이템이 되었어요\n기능과 품질 모두 만족스러운 제품이라 추천합니다",
+    "created_at": "2025-08-01T11:16:17Z",
+    "writer": "kgg5***",
+    "photos": [
+     "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-image-24cd5bda092d5bc3.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "작고 가벼워 휴대하기 정말 편리해요\n레이저 거리 측정이 정확해서 그린 공략에 큰 도움이 됩니다\n\n슬로프 모드 덕분에 경사까지 감안한 거리 계산이 가능해 실전에서 유용해요\n졸트 기능이 있어 목표물을 정확히 잡았을 때 진동으로 알려줘 더욱 편리합니다\n\n초미니 사이즈지만 성능은 뛰어나서 골프 필드에서 필수 아이템이 되었어요\n가격 대비 기능과 품질 모두 만족스러운 제품이라 추천합니다",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4771898188",
+    "score": 5,
+    "text_ko": "골프 라운딩 자주 다니는 편인데, 이 거리측정기 하나로 훨씬 수월해졌어요\n크기가 초미니라서 주머니에 쏙 들어가고 무게도 가벼워서 들고 다니기 부담 없어요\n핀시커 기능으로 깃발만 잘 잡아줘서 초보자인 저도 쉽게 사용할 수 있었고\n슬로프 모드와 졸트 기능이 함께 있어서 실전 같은 느낌을 줍니다\n브라운 컬러도 고급스러워서 디자인적으로도 정말 만족하고 있어요",
+    "created_at": "2025-07-26T12:58:02Z",
+    "writer": "himn****",
+    "photos": [
+     "collected/50002788-fixtures/images/11803151529/fairwardgolf-review-image-dface7563fbbabb1.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "골프 라운딩 자주 다니는 편인데, 이 거리측정기 하나로 훨씬 수월해졌어요\n크기가 초미니라서 주머니에 쏙 들어가고 무게도 가벼워서 들고 다니기 부담 없어요\n핀시커 기능으로 깃발만 잘 잡아줘서 초보자인 저도 쉽게 사용할 수 있었고\n슬로프 모드와 졸트 기능이 함께 있어서 실전 같은 느낌을 줍니다\n브라운 컬러도 고급스러워서 디자인적으로도 정말 만족하고 있어요 🏌️‍♂️"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-001-31e26ffa9ec38b9a.webp",
+    "sha256": "31e26ffa9ec38b9ab4fb9e1fd9e7ecd424acd485108600e582fa3e4e70b975f6",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-002-c28c90a7cb47fe1f.webp",
+    "sha256": "c28c90a7cb47fe1f5b399894620d69f6e84376211ca22e2bc31673365b6304d9",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-003-ff37982f3635d00f.webp",
+    "sha256": "ff37982f3635d00f3490b85a2aa309672d6d27604d41e4856b59a37a06d2e4e3",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-004-b94ec3f6334becfa.webp",
+    "sha256": "b94ec3f6334becfada48f04ea900dae9779634fa821e74d15f92b7498d4beef7",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-005-c07b3fb50c3c4353.webp",
+    "sha256": "c07b3fb50c3c4353e344ccade84ce2f0d9ba99881aea8da8770016225bc7fcbc",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-006-0337a1cbb56822c3.webp",
+    "sha256": "0337a1cbb56822c3734caf1392d88fda74881377f5de6ead3a3c5da5edabe2d2",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-007-df52cf9111edf8e8.webp",
+    "sha256": "df52cf9111edf8e8a92d2b11a61bb77ec77771482f34540b03f9bd4e3322e126",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-008-47bc51f8b9c6fe25.webp",
+    "sha256": "47bc51f8b9c6fe2543fa7ba5c5f65a5f8828e85f5ec8078b7961544f50bf7b0b",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-009-189862bc12a5728c.webp",
+    "sha256": "189862bc12a5728c3a0f53eb8c6bef46429db18a10806aca4d603ec6b0f58488",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/11803151529/fairwardgolf-11803151529-010-eb94b585ba1300f5.webp",
+    "sha256": "eb94b585ba1300f54e3df1f51a35351d44c50d3dcb71c2e0b378c86d82320ead",
+    "width": 1500,
+    "height": 1500
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.75,
+    "product_average_days": 2.0,
+    "today_cutoff": "11:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": 91,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260424_126/1777000103823Yl1kQ_JPEG/%E7%94%BB%E6%9D%BF_8(3).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260623_20/1782206190464z2zvr_GIF/VM1-860-04-02.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260604_44/1780563733622FtJHy_JPEG/%E7%94%BB%E6%9D%BF_4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260214_105/1771038989180j21Jn_JPEG/13-8a705d839d960e2f93b80691b441fcda52f1d79a96e74641737555a3380d.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260416_63/1776324779060DvwT7_JPEG/1-2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260416_2/1776324810624xWJgA_JPEG/2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260416_216/1776324827332JlJXm_JPEG/10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260602_115/1780391013125z8UVd_JPEG/(1).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260609_234/1780988087735l5Q7n_GIF/VM1-860-06-03.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260602_9/1780390980555CQX5F_JPEG/(2).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260609_166/1780988106456Bywj9_GIF/VM1-860-05-03.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260424_213/1777000053278mBbNv_GIF/U1%E9%9F%A9%E5%9B%BDGIF%E6%AC%BE860-02.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260416_161/1776324912547JSFrh_JPEG/5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260416_139/1776324946179j8zYe_JPEG/%E7%94%BB%E6%9D%BF_2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260416_38/177632494619859t37_JPEG/%E7%94%BB%E6%9D%BF_4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250425_39/1745571623130No0BA_JPEG/6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250425_112/17455716237758LTBp_JPEG/7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260623_243/1782206443719ITwKX_GIF/VM1-860-03.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20250425_87/1745571623768rk5YX_JPEG/8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260623_225/1782207593978uzWUw_GIF/VM1-860-02-03-ezgif.com-optimize.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20250425_126/17455716240528pLlD_JPEG/9.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260609_65/1780988179032JBreA_GIF/VM1-860-07-02.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20250425_17/1745571624541CIq4P_JPEG/11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260416_163/1776325001671wop8d_PNG/%E7%94%BB%E6%9D%BF_1_%E6%8B%B7%E8%B4%9D.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250425_201/17455716253862HNjL_JPEG/12.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260214_233/17710390368907CM4s_JPEG/3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260214_207/1771039037386gV3g1_JPEG/4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250425_44/1745571624504LJrOz_JPEG/13.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260214_56/1771038893684nrpmx_JPEG/%E7%94%BB%E6%9D%BF_2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260416_297/1776325060313BM7y4_JPEG/14.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260416_229/1776325060346rHJpU_JPEG/15.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250425_48/1745571625255jdGgQ_JPEG/16.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260214_261/1771038938905VlFm4_JPEG/2.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20260928_282/1790558209495SWgHP_JPEG/%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%B4%AD%E4%B9%B0%E5%85%B3%E6%B3%A8%E4%BC%98%E6%83%A0%E5%8D%B7-%E6%89%8B%E6%9C%BA.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20260319_148/1773889432343ASK15_PNG/naver%E7%95%99%E8%AF%84%E8%AF%A6%E6%83%85%E9%A1%B5-3.png?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20260319_138/1773889004926Ufy7g_JPEG/%E9%85%8D%E9%80%81%E6%97%B6%E6%95%88-%E8%AF%A6%E6%83%85%E9%A1%B5.jpg?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "이누어 SILLAID 레이저 골프 거리측정기 미니 VM1 삼각측정 1000m 0.02s측정"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:5e58e60115a1c5e0",
+   "kind": "title",
+   "ko": "이누어 SILLAID 레이저 골프 거리측정기 미니 VM1 삼각측정 1000m 0.02s측정"
+  },
+  {
+   "id": "brand:b90ff7e7a984ecc1",
+   "kind": "brand",
+   "ko": "EENOUR"
+  },
+  {
+   "id": "option_name:45ecef3c70c3d0be",
+   "kind": "option_name",
+   "ko": "모델명"
+  },
+  {
+   "id": "option_value:1caae4c6486d0490",
+   "kind": "option_value",
+   "ko": "VM1 (3점 측정 없음)"
+  },
+  {
+   "id": "option_value:e943f6eb072f18eb",
+   "kind": "option_value",
+   "ko": "VM1 업그레이드형 (3점 측정)"
+  },
+  {
+   "id": "option_name:5a2fdefe4a62f26a",
+   "kind": "option_name",
+   "ko": "컬러"
+  },
+  {
+   "id": "option_value:72c2303159d9b3d0",
+   "kind": "option_value",
+   "ko": "브라운"
+  },
+  {
+   "id": "option_value:91f171f68356ec23",
+   "kind": "option_value",
+   "ko": "블랙"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:ad82593096d14e52",
+   "kind": "spec_value",
+   "ko": "이누어코리아 유한회사"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:b90ff7e7a984ecc1",
+   "kind": "spec_value",
+   "ko": "EENOUR"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:ef690c30f835a12a",
+   "kind": "spec_value",
+   "ko": "SILLAID 골프 거리측정기"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:767a929dc20d7bce",
+   "kind": "spec_value",
+   "ko": "1000m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:faf55836ed162c51",
+   "kind": "spec_value",
+   "ko": "6.5배율"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:6b1aedd121ffd6e8",
+   "kind": "spec_value",
+   "ko": "레이저사용, 방수, 측정단위변환기능(m/yb), 거리보정기능, USB충전식, 배터리잔량표시, 연속스캔, 졸트(진동)기능, 핀시커(근거리우선), 비거리측정, 손떨림보정, 충전식"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:c5685831a02da553",
+   "kind": "spec_value",
+   "ko": "128g"
+  },
+  {
+   "id": "review:e82a6606156148b0",
+   "kind": "review",
+   "ko": "편하게 쓰기 좋아요\n거리측정하는거 어려웠는데 아이템 하나로\n이제 넘 간편하게 하기 좋네요\n사이즈도 컴팩트하고 사용하는 방법도 직관적이라서\n넘 사용하기 간편해요\n내구성도 우수합니다"
+  },
+  {
+   "id": "review:6d521c25244a8eb0",
+   "kind": "review",
+   "ko": "일단 사이즈가 작아서 보관이랑 휴대성이 좋아서 만족스럽네요. 원래 쓰던거 있는데 커서 휴대성이 불편하니깐 세상 불편해서 잘 안썼는데 이 제품은 한손에 쏙 들어오고 가벼우니깐 넘 좋아요.\n거기다가 정확도도 뛰어나고 측정속도도 빨라서 잘 쓰고 있습니다. 전체적으로 만족스러운 제품 입니다.\n굿"
+  },
+  {
+   "id": "review:61c305f03f9d9e2d",
+   "kind": "review",
+   "ko": "평소 라운딩 갈 때마다 거리 계산이 어려웠는데\n레이저 골프거리 측정기 사용하고 나서 정말 편해졌어요\n버튼 한 번 누르면 정확한 거리 측정이 가능해서\n클럽 선택도 훨씬 수월해졌고 타수도 자연스럽게 줄었어요\n무게도 가볍고 그립감도 좋아서 휴대성이 좋고\n디자인도 심플해서 골프백에 쏙 들어가는 점도 마음에 들어요\n특히 측정 속도가 빨라서 플레이 흐름을 끊지 않아 더 만족스럽습니다\n이제는 필드에서 없어선 안 될 필수템이에요"
+  },
+  {
+   "id": "review:bc860a6335a164a0",
+   "kind": "review",
+   "ko": "궁금해서 구매해봤는데, 손 작은 편인데도 손에 딱 그립감 좋게 잡히는 크기라서 우선 만족\n실물이 생각보다 더 고급스럽고 깔끔해서 좋네요.\n사용하기 어려울까봐 걱정했는데, 엄청 간단하구 잘 잡아주네요!"
+  },
+  {
+   "id": "review:50d9fb4297a08133",
+   "kind": "review",
+   "ko": "손에 쏙 들어오는 초소형 사이즈라 휴대성 최고예요\n측정 정확도도 뛰어나고 슬로프 기능 있어서 거리 감잡는 데 큰 도움이 돼요\n디자인도 깔끔하고 버튼 조작도 간편해서 매우 만족합니다"
+  },
+  {
+   "id": "review:ef5aa8ed2947f9b2",
+   "kind": "review",
+   "ko": "만족했습니다. 하루 만에 받아볼 수 있었어요.\n처음 제품을 받았을 때 흰색 박스로 있어서 제품 박스가 아닌 줄 알고 잠깐 의문이 들었습니다. 그래서\n알고 보니 배송 중 제품 보호를 위해 흰색 외부 박스로 한 번 더 그 안에 본래의 검은색 제품 박스가 들어 있었습니다. 괜히 혼자 오해해서 조금 민망했네요.\n빠르고 감사드리고, 덕분에 기분 좋게 선물할 수 있을 것 같습니다."
+  },
+  {
+   "id": "review:01c563e9e120a439",
+   "kind": "review",
+   "ko": "작고 가벼워 휴대하기 정말 편리해요\n레이저 거리 측정이 정확해서 그린 공략에 큰 도움이 됩니다\n슬로프 모드 덕분에 경사까지 감안한 거리 계산이 가능해 실전에서 유용해요\n졸트 기능이 있어 목표물을 정확히 잡았을 때 진동으로 알려줘 더욱 편리합니다\n초미니 사이즈지만 성능은 뛰어나서 골프 필드에서 필수 아이템이 되었어요\n기능과 품질 모두 만족스러운 제품이라 추천합니다"
+  },
+  {
+   "id": "review:b47f441032d67728",
+   "kind": "review",
+   "ko": "골프 라운딩 자주 다니는 편인데, 이 거리측정기 하나로 훨씬 수월해졌어요\n크기가 초미니라서 주머니에 쏙 들어가고 무게도 가벼워서 들고 다니기 부담 없어요\n핀시커 기능으로 깃발만 잘 잡아줘서 초보자인 저도 쉽게 사용할 수 있었고\n슬로프 모드와 졸트 기능이 함께 있어서 실전 같은 느낌을 줍니다\n브라운 컬러도 고급스러워서 디자인적으로도 정말 만족하고 있어요"
+  }
+ ]
+}

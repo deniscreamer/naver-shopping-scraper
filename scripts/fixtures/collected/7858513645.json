@@ -1,0 +1,1050 @@
+{
+ "key": "fairwardgolf:naver:101764337:7858513645",
+ "listing": {
+  "product_id": "7858513645",
+  "nv_mid": "85403013968",
+  "link": "https://smartstore.naver.com/allyouwant303/products/7858513645",
+  "name": "샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기",
+  "store": {
+   "name": "올유원allyouwant",
+   "slug": "allyouwant303",
+   "link": "https://smartstore.naver.com/allyouwant303",
+   "channel_no": "101764337",
+   "grade": "SEED",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 74100,
+   "discounted_price": 72500,
+   "discount_ratio": 2,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 2,
+   "average_score": 4
+  },
+  "stock_quantity": 183,
+  "image": "https://shopping-phinf.pstatic.net/main_8540301/85403013968.2.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 4,
+  "seen_at": "2026-11-30T17:05:36+00:00",
+  "key": "fairwardgolf:naver:101764337:7858513645"
+ },
+ "details": {
+  "id": "7858513645",
+  "origin_product_id": "7820841571",
+  "name": "샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기",
+  "link": "https://smartstore.naver.com/allyouwant303/products/7858513645",
+  "catalog_id": "85403013968",
+  "catalog_link": "https://search.shopping.naver.com/catalog/85403013968",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 74100,
+   "discounted_price": 72500,
+   "discount_ratio": 2,
+   "seller_discount": 1600,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 725,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 183,
+  "has_options": true,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20241203_63/1733234501844yU7fF_JPEG/533783982448063_991437458.jpg",
+   "https://shop-phinf.pstatic.net/20230103_84/167274724845213IvO_JPEG/73883144174335544_2019310280.jpg",
+   "https://shop-phinf.pstatic.net/20230103_273/16727472486908shL8_JPEG/73883144401414171_2108638973.jpg",
+   "https://shop-phinf.pstatic.net/20230103_3/1672747248962eTE6k_JPEG/73883144679518386_1939515925.jpg",
+   "https://shop-phinf.pstatic.net/20230103_245/1672747249210Jf7kI_JPEG/73883144933682648_1172699555.jpg",
+   "https://shop-phinf.pstatic.net/20230103_132/1672747249420WI6Re_JPEG/73883145138412222_201231863.jpg",
+   "https://shop-phinf.pstatic.net/20230103_116/1672747249666lJlzY_JPEG/73883145374136388_1859807556.jpg",
+   "https://shop-phinf.pstatic.net/20230103_125/1672747249875hqCk6_JPEG/73883145579682932_1072667287.jpg",
+   "https://shop-phinf.pstatic.net/20230103_225/1672747250136YgXNI_JPEG/73883145852116054_956048677.jpg",
+   "https://shop-phinf.pstatic.net/20230103_256/1672747250333zLr79_JPEG/73883146043178366_79422378.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": "샤오미",
+  "brand_id": "155026",
+  "manufacturer": "샤오미",
+  "model_name": "PF210",
+  "tags": [
+   "골프거리측정",
+   "골프거리측정기",
+   "골프비거리측정기",
+   "골프연습",
+   "필드용품세트",
+   "골프필드선물세트",
+   "골프용품",
+   "스윙거리측정"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 2,
+   "average_score": 4.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 0
+   },
+   "text_count": 2,
+   "photo_count": 0,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": null
+  },
+  "delivery": {
+   "fee_type": "PAID",
+   "base_fee": 25000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": 10000,
+   "extra_fee_area3": 5000,
+   "extra_fee_text": "제주/도서산간지역은 추가배송비가 발생할 수 있습니다."
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": [
+   {
+    "id": "7391916240",
+    "name": "모델",
+    "type": "COMBINATION"
+   }
+  ],
+  "variants": [
+   {
+    "id": "28546811085",
+    "name": "PF210(블루)",
+    "options": [
+     "PF210(블루)"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 91,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2023-01-13"
+   },
+   {
+    "id": "28546811086",
+    "name": "PF2E(화이트)",
+    "options": [
+     "PF2E(화이트)"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 92,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2023-01-13"
+   }
+  ],
+  "supplements": [
+   {
+    "id": "3084077709",
+    "group": "추가옵션",
+    "name": "전용 케이스",
+    "price": 12000,
+    "stock_quantity": 0,
+    "status": "OUTOFSTOCK"
+   }
+  ],
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-64f63f53-05bd-4ae0-b9b2-9e66d430b995\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-6f5ae012-e168-4917-8f0f-548d72838f70\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-cf178535-7396-4dcb-903a-5e684b399ac2\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.3333333333333333;\" id=\"SE-e8109e11-2cca-4816-b42a-8ca24cbbe0ec\"><span style=\"color:#333333;background-color:#f8f8f8;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-de09f357-c0ea-4a60-a45c-cb508ff4cdd2\"><u><b>샤오미 차쉬넬 MILESEEY 골프거리 레이저 측정기(배터리 포함, 케이스 별매)</b></u></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.3333333333333333;\" id=\"SE-894f088b-57bf-4e64-8350-7d83d302e14f\"><span style=\"color:#333333;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-029e9c7f-4cbb-4371-a4f1-f188f1339f1c\"><u><b>​</b></u></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.3333333333333333;\" id=\"SE-11eca3b5-a78e-4765-ac1f-a6efaac8907c\"><span style=\"color:#333333;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-afef97be-3da0-47b6-83f6-9fb23ad5f9f3\"><u><b>​</b></u></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.3333333333333333;\" id=\"SE-45c56e12-4495-44e0-96a8-74a3d48ad66c\"><span style=\"color:#333333;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-c4e19cf2-2fc7-44da-8d78-0d2c8564a896\"><u><b>​</b></u></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.3333333333333333;\" id=\"SE-0d93976e-3fb7-4ee1-a79e-fe78c376ffca\"><span style=\"color:#333333;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-267390d9-56f8-4288-bcba-d797a24fdd9d\"><u><b>​</b></u></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-e826952d-9177-46d8-a4e3-b9ace2450e12\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-e826952d-9177-46d8-a4e3-b9ace2450e12&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230103_28/1672747309401ztDrO_JPEG/61gykKRpurL._AC_SL1000_.jpg&quot;,&quot;originalWidth&quot;:&quot;885&quot;,&quot;originalHeight&quot;:&quot;842&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230103_28/1672747309401ztDrO_JPEG/61gykKRpurL._AC_SL1000_.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            <div class=\"se-module se-module-text se-caption\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-bb9af863-7397-4c76-8d58-82f1cb4d2350\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-74fb5b90-21f9-4a0b-b68c-314326bbf48c\"><b>PF210</b></span></p></div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-e3a0b3d2-9917-478e-8020-ac969a9c7b33\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.3333333333333333;\" id=\"SE-19d93062-66ff-4172-b277-120568e2043b\"><span style=\"color:#333333;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-094f07b1-14e8-4748-ab38-bea90588e906\"><u><b>​</b></u></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-31f24883-e53a-4289-a7c3-9d33c2a22d4f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-31f24883-e53a-4289-a7c3-9d33c2a22d4f&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230113_43/16736158923569UDdY_JPEG/1731907995.g_600-w-st_g.jpg&quot;,&quot;originalWidth&quot;:&quot;600&quot;,&quot;originalHeight&quot;:&quot;600&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230113_43/16736158923569UDdY_JPEG/1731907995.g_600-w-st_g.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            <div class=\"se-module se-module-text se-caption\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f11ede5c-40ba-45c8-8100-7585ca9e10ab\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-415ffad4-5fac-49c7-9631-45f6df678e48\"><b>PF2E</b></span></p></div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-b7c8294e-ead2-435d-967f-066d369d014e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ddfa0d7b-50ec-4720-ac85-66c0ec63bf7c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-63d04ab9-ea15-467f-bc87-92cec5009750\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-7c6a9935-b081-431e-b539-ef02f73032be\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ffb9f2ad-bd7d-45fe-a76f-5647cc0800e9\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c2a0570a-2f86-4840-bf6c-fb74036fda0d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e2369877-c904-4790-8880-17f4b92eae82\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-3ad692c9-0765-48a3-b541-41d2854234ff\"><span style=\"color:#0f1111;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-fb2a50d4-df14-485c-b80b-1b30a2d9a85a\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-db18e9ea-710c-4023-ad90-6e5a6a23ad86\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-db18e9ea-710c-4023-ad90-6e5a6a23ad86&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230113_300/1673615584043K5Up0_JPEG/157233700729857087a5.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;2000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230113_300/1673615584043K5Up0_JPEG/157233700729857087a5.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-imageStrip se-imageStrip2 se-l-default\" id=\"SE-d2df7a31-1cfa-46ba-a815-35ae8275e2c2\">\n                    <div class=\"se-component-content se-component-content-extend\">\n                        <div class=\"se-section se-section-imageStrip se-l-default\">\n                            <div class=\"se-imageStrip-container se-imageStrip-col-2\">\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-2d21a96f-2028-47dc-a8e5-0bdf1d874a98&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230113_271/16736155869315dF8t_JPEG/157233700731448be5db.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;2000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230113_271/16736155869315dF8t_JPEG/157233700731448be5db.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-479845b9-3d84-47c2-ba7f-4be4d862e70a&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230113_235/1673615585705Lb5Vx_JPEG/1572337007314bb7cf51.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;2000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230113_235/1673615585705Lb5Vx_JPEG/1572337007314bb7cf51.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-bf04121f-44af-422b-8bae-211383f28aa3\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e53fdf85-de16-45fa-835e-15ec4bbcfa58\"><span style=\"color:#0f1111;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-76fb3767-09e8-4f59-89a6-9b7821e39855\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-f1847915-452a-402f-882e-02ea44dd6a13\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-f1847915-452a-402f-882e-02ea44dd6a13&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230113_70/1673615588179gb6eJ_JPEG/15723370073140b0cd20.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;2000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230113_70/1673615588179gb6eJ_JPEG/15723370073140b0cd20.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-3fc51e31-d95d-4747-8454-587a4d4e9719\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-3fc51e31-d95d-4747-8454-587a4d4e9719&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230113_195/1673615590074rRFuI_JPEG/1572337007314fb97b47.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;2000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230113_195/1673615590074rRFuI_JPEG/1572337007314fb97b47.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-1e70fbe8-7ac7-450b-ba06-9475512f1ddd\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-1e70fbe8-7ac7-450b-ba06-9475512f1ddd&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230113_1/16736155914450gsl2_JPEG/157233700731482f9658.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;2000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230113_1/16736155914450gsl2_JPEG/157233700731482f9658.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-5f5e1432-8c07-4b00-85a3-e48ddd2dfc9a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-5f5e1432-8c07-4b00-85a3-e48ddd2dfc9a&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230113_47/1673615597808HowMd_JPEG/15723370073148bb3fa7.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;2000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230113_47/1673615597808HowMd_JPEG/15723370073148bb3fa7.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-17d730c8-848d-4082-b990-aa2621b3ad8c\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-83bf8357-fa91-4620-8f5e-85030fe518b0\"><span style=\"color:#0f1111;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-4b87a6b4-bb37-4f28-8483-ae776a013c6b\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5a27f554-294a-4338-a500-d072d2278b66\"><span style=\"color:#0f1111;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-cf4e620c-63f1-4545-8bbb-707390c93b51\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-77dd353e-764f-4cf8-8620-4f209c02e9a1\"><span style=\"color:#0f1111;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-50dc5810-356a-4654-95a0-476ef1a0fe24\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-b47782f3-ee48-4ab6-8762-f0044064a718\"><span style=\"color:#0f1111;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-fa50b10e-a143-4a6a-9950-41ce0d214833\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-857c3218-102e-4192-ba15-94baada0c1b7\"><span style=\"color:#0f1111;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-c979a501-2198-4ff1-9652-b54a38dd3a6d\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-6c249530-310b-46b5-9787-89c132e7be09\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-6c249530-310b-46b5-9787-89c132e7be09&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230103_154/1672747366307dL5FF_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_.jpg&quot;,&quot;originalWidth&quot;:&quot;1080&quot;,&quot;originalHeight&quot;:&quot;5400&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230103_154/1672747366307dL5FF_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-e9d75476-e811-495e-8928-48891e70e9db\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-12b9ff98-c164-415e-ab56-10c63d3a5109\"><span style=\"color:#0f1111;\" class=\"se-fs-fs19 se-ff-system  se-style-unset \" id=\"SE-c468f582-f2c1-493e-8e10-60bcd8f3a68c\"><b>​</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+   "text": "샤오미 차쉬넬 MILESEEY 골프거리 레이저 측정기(배터리 포함, 케이스 별매)\n\nPF210\n\nPF2E",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20230103_28/1672747309401ztDrO_JPEG/61gykKRpurL._AC_SL1000_.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230113_43/16736158923569UDdY_JPEG/1731907995.g_600-w-st_g.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230113_300/1673615584043K5Up0_JPEG/157233700729857087a5.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230113_271/16736155869315dF8t_JPEG/157233700731448be5db.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230113_235/1673615585705Lb5Vx_JPEG/1572337007314bb7cf51.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230113_70/1673615588179gb6eJ_JPEG/15723370073140b0cd20.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230113_195/1673615590074rRFuI_JPEG/1572337007314fb97b47.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230113_1/16736155914450gsl2_JPEG/157233700731482f9658.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230113_47/1673615597808HowMd_JPEG/15723370073148bb3fa7.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230103_154/1672747366307dL5FF_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "SPORTS_EQUIPMENT",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "상품상세참조 / 상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "크기",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "중량",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "색상",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재질",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품구성",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제조자(사)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제조국",
+     "value": "상세설명에 표시",
+     "is_see_description": true
+    },
+    {
+     "label": "상품별 세부사양",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "품질보증기준",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 60000원 (최초 배송비 무료인 경우 120000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "샤오미",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "샤오미",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "PF210",
+    "source": "search_info.modelName"
+   },
+   "origin": null
+  },
+  "store": {
+   "id": "101764337",
+   "uid": "2sWE1tQoA0ngyRwDCjSFO",
+   "name": "올유원allyouwant",
+   "slug": "allyouwant303",
+   "link": "https://smartstore.naver.com/allyouwant303",
+   "type": "smart_store",
+   "grade": "FIFTH",
+   "sale_count": 59,
+   "merchant_id": "511678624",
+   "business": {
+    "legal_name": "올유원(allyouwant)",
+    "representative": "오경원",
+    "type": "SIMPLE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "7858513645",
+  "name": "샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기",
+  "link": "https://smartstore.naver.com/allyouwant303/products/7858513645",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "7858513645"
+   },
+   {
+    "label": "제조사",
+    "value": "샤오미"
+   },
+   {
+    "label": "브랜드",
+    "value": "샤오미"
+   },
+   {
+    "label": "모델명",
+    "value": "PF210"
+   },
+   {
+    "label": "원산지",
+    "value": "상세설명에 표시"
+   },
+   {
+    "label": "종류",
+    "value": "레이저형"
+   },
+   {
+    "label": "부가기능",
+    "value": "USB충전식, 레이저사용, 손떨림보정, LCD화면, 배터리잔량표시"
+   },
+   {
+    "label": "배터리",
+    "value": "내장배터리"
+   },
+   {
+    "label": "무게",
+    "value": "164g"
+   },
+   {
+    "label": "인증정보",
+    "value": "이 제품은 구매대행을 통하여 유통되는 제품이며 '전기용품 및 생활용품 안전관리법'에 따른 안전관리대상 제품입니다.판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "샤오미",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "샤오미",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "PF210",
+    "source": "specs:모델명"
+   },
+   "origin": null
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 183,
+   "option_groups": [
+    {
+     "id": "7391916240",
+     "name": "모델",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "28546811085",
+     "name": "PF210(블루)",
+     "options": [
+      "PF210(블루)"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 91,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2023-01-13"
+    },
+    {
+     "id": "28546811086",
+     "name": "PF2E(화이트)",
+     "options": [
+      "PF2E(화이트)"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 92,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2023-01-13"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "3084077709",
+     "group": "추가옵션",
+     "name": "전용 케이스",
+     "price": 12000,
+     "stock_quantity": 0,
+     "status": "OUTOFSTOCK"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "PAID",
+   "base_fee": 25000,
+   "is_free": false,
+   "policy_text": "제주 추가 10,000원, 제주 외 도서지역 추가 5,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 10000,
+   "extra_fee_area3": 5000,
+   "extra_fee_text": "제주/도서산간지역은 추가배송비가 발생할 수 있습니다.",
+   "is_overseas": true,
+   "scope": "international",
+   "customs_tax_type": "NOT_APPLICABLE",
+   "lead_time": {
+    "seller_average_days": 3.6666667,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [
+    {
+     "value": {
+      "min": 164.0,
+      "max": 164.0
+     },
+     "unit": "g",
+     "matched": "164g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "무게: 164g",
+     "source": "specs",
+     "locator": {
+      "block": "상품정보",
+      "row": 8
+     },
+     "binding": {
+      "scope": "context",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [],
+   "references": [
+    {
+     "quote": "크기: 상품상세참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "measure": "size",
+     "reason": "description_reference"
+    },
+    {
+     "quote": "중량: 상품상세참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "measure": "weight",
+     "reason": "description_reference"
+    }
+   ],
+   "review": []
+  },
+  "read_at": "2026-11-30T17:44:06Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 72500,
+  "variants": [
+   {
+    "id": "28546811085",
+    "name": "PF210(블루)",
+    "options": [
+     "PF210(블루)"
+    ],
+    "extra_price": 0,
+    "price": 72500,
+    "price_in_name": null,
+    "stock_quantity": 91,
+    "is_available": true
+   },
+   {
+    "id": "28546811086",
+    "name": "PF2E(화이트)",
+    "options": [
+     "PF2E(화이트)"
+    ],
+    "extra_price": 0,
+    "price": 72500,
+    "price_in_name": null,
+    "stock_quantity": 92,
+    "is_available": true
+   }
+  ],
+  "available": 2,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "3084077709",
+    "group": "추가옵션",
+    "name": "전용 케이스",
+    "price": 12000,
+    "stock_quantity": 0,
+    "status": "OUTOFSTOCK"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": "28546811085",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "28546811086",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "7858513645",
+   "name": "샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기",
+   "link": "https://smartstore.naver.com/allyouwant303/products/7858513645"
+  },
+  "summary": {
+   "count": 2,
+   "average_score": 4.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 0
+   },
+   "text_count": 2,
+   "photo_count": 0,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": null
+  },
+  "mode": "small_source",
+  "count": 2,
+  "scanned": 2,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 2,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "4528638367",
+    "score": 4,
+    "text": "제품은 가성비가 좋습니다 배송은 빠르지 않습니다",
+    "created_at": "2024-08-01T00:37:19Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "모델: PF2E(화이트)",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "psji*****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "7858513645",
+     "origin_product_id": "7820841571",
+     "name": "무료배송 샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4201128970",
+    "score": 4,
+    "text": "가성비가 우수합니다.",
+    "created_at": "2023-03-02T07:42:45Z",
+    "type": "AFTER_USE",
+    "content_type": "TEXT",
+    "option": "PF210: 블루",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "ks****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "7858513645",
+     "origin_product_id": "7820841571",
+     "name": "[무료배송] 샤오미 차쉬넬 MiLESEEY 골프 레이저 측정기 망원경 PF210"
+    },
+    "likes": null,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 10,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241203_63/1733234501844yU7fF_JPEG/533783982448063_991437458.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241203_63/1733234501844yU7fF_JPEG/533783982448063_991437458.jpg",
+    "source_sha256": "e61347352d3f83e3b4585bcaa76844d3e035c47f604402bb97a16dbb58967504",
+    "source_bytes": 16738,
+    "source_format": "JPEG",
+    "source_width": 280,
+    "source_height": 280,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-001-b13eea3d881bcbab.webp",
+    "sha256": "b13eea3d881bcbab8b6d3066433a96aec4f0f83aba42c4956659c040400eab61",
+    "bytes": 9826,
+    "width": 280,
+    "height": 280,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_84/167274724845213IvO_JPEG/73883144174335544_2019310280.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_84/167274724845213IvO_JPEG/73883144174335544_2019310280.jpg",
+    "source_sha256": "8b89172e551792e108a601c15756a280231a825d5d599f36b93bc38c3bc0e906",
+    "source_bytes": 135794,
+    "source_format": "JPEG",
+    "source_width": 1381,
+    "source_height": 986,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-002-bef64002301b2f37.webp",
+    "sha256": "bef64002301b2f3741dd71092061759fd9d8c424336a992c1655c684a411a07e",
+    "bytes": 123622,
+    "width": 1381,
+    "height": 986,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_273/16727472486908shL8_JPEG/73883144401414171_2108638973.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_273/16727472486908shL8_JPEG/73883144401414171_2108638973.jpg",
+    "source_sha256": "e0a45da02b0588200bc22a0c9f0c9c60a8fc0b0b6569dfd1d21c19dae9c6e8da",
+    "source_bytes": 212324,
+    "source_format": "JPEG",
+    "source_width": 1500,
+    "source_height": 1500,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-003-32f8c4ec8cc41d1f.webp",
+    "sha256": "32f8c4ec8cc41d1fa4b8b4964304a17fdd9e7c08b6e092e44e15fbf6d5b1853d",
+    "bytes": 210600,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_3/1672747248962eTE6k_JPEG/73883144679518386_1939515925.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_3/1672747248962eTE6k_JPEG/73883144679518386_1939515925.jpg",
+    "source_sha256": "7a96fa97462ee9406f45ef0f6b9c72aaf7e714a443f86335a8c76d1084e6e62e",
+    "source_bytes": 136681,
+    "source_format": "JPEG",
+    "source_width": 1500,
+    "source_height": 1456,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-004-4d4417ed0730899f.webp",
+    "sha256": "4d4417ed0730899fcdf442f33b2f4f5eb90964e7c45d720c3a38c335ed270fa1",
+    "bytes": 111284,
+    "width": 1500,
+    "height": 1456,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_245/1672747249210Jf7kI_JPEG/73883144933682648_1172699555.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_245/1672747249210Jf7kI_JPEG/73883144933682648_1172699555.jpg",
+    "source_sha256": "4b3d46bed7d1c8e337d18b2f475c176c42811708edcadde1edc37839715e06de",
+    "source_bytes": 114188,
+    "source_format": "JPEG",
+    "source_width": 1429,
+    "source_height": 1115,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-005-690da098e6ef2f92.webp",
+    "sha256": "690da098e6ef2f92d212bd7f4d0305a23c7be043c815c355386ac1fd7fa9331a",
+    "bytes": 91994,
+    "width": 1429,
+    "height": 1115,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_132/1672747249420WI6Re_JPEG/73883145138412222_201231863.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_132/1672747249420WI6Re_JPEG/73883145138412222_201231863.jpg",
+    "source_sha256": "c2073d0c9487bb4809089f796d82b2b54ad70e2a52161ab2f79bf91f5111f578",
+    "source_bytes": 202909,
+    "source_format": "JPEG",
+    "source_width": 1500,
+    "source_height": 1500,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-006-f6449f155fd256c4.webp",
+    "sha256": "f6449f155fd256c4187b6ebcba9f06872e048f46198579b1bfaf90730a460503",
+    "bytes": 197134,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_116/1672747249666lJlzY_JPEG/73883145374136388_1859807556.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_116/1672747249666lJlzY_JPEG/73883145374136388_1859807556.jpg",
+    "source_sha256": "52060e477500c8b9e96b6b12653b47437a64aa68727b395746a027ce904ffaac",
+    "source_bytes": 191710,
+    "source_format": "JPEG",
+    "source_width": 1398,
+    "source_height": 1500,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-007-21d443a9b3d6fa54.webp",
+    "sha256": "21d443a9b3d6fa5459a6db3143a40d936e08b1c69a21a41ccd2c3ad6e790e244",
+    "bytes": 184610,
+    "width": 1398,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_125/1672747249875hqCk6_JPEG/73883145579682932_1072667287.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_125/1672747249875hqCk6_JPEG/73883145579682932_1072667287.jpg",
+    "source_sha256": "06117d61713093b50b4f0b35207326959a18f9f78de5453de4785f719bdca2bf",
+    "source_bytes": 288941,
+    "source_format": "JPEG",
+    "source_width": 1480,
+    "source_height": 1500,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-008-05166216ae253712.webp",
+    "sha256": "05166216ae253712a77e0d9c66392ed365c6b8173012af3ce60d07342a6fb560",
+    "bytes": 285762,
+    "width": 1480,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 8,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_225/1672747250136YgXNI_JPEG/73883145852116054_956048677.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_225/1672747250136YgXNI_JPEG/73883145852116054_956048677.jpg",
+    "source_sha256": "1d4e44d6a2a9838a31f418641493826644afc955df2cd65e2fde4fd071cb5300",
+    "source_bytes": 147878,
+    "source_format": "JPEG",
+    "source_width": 970,
+    "source_height": 600,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-009-2b382a9dcf32f989.webp",
+    "sha256": "2b382a9dcf32f9899af4c83887d4c78ef22d0335b03ff0a5ddfd2fe002822e1e",
+    "bytes": 163028,
+    "width": 970,
+    "height": 600,
+    "quality": 85
+   },
+   {
+    "position": 9,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230103_256/1672747250333zLr79_JPEG/73883146043178366_79422378.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230103_256/1672747250333zLr79_JPEG/73883146043178366_79422378.jpg",
+    "source_sha256": "7d54123001a6df043b25f8c37b865482ebc4fb325f424e9932bb6a440e529f84",
+    "source_bytes": 255465,
+    "source_format": "JPEG",
+    "source_width": 1500,
+    "source_height": 1500,
+    "first_frame_of": null,
+    "file": "images/7858513645/fairwardgolf-7858513645-010-6e2551c4e1fae12f.webp",
+    "sha256": "6e2551c4e1fae12f132604331b45e276e330c4c335003a27c982464392d0171e",
+    "bytes": 266610,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 10
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

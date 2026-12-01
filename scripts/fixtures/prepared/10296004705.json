@@ -1,0 +1,659 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101448887:10296004705",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "7 of 7 kept (full 7); 1 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 2/2"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/jjglobally/products/10296004705",
+  "channel_no": "101448887",
+  "product_id": "10296004705",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "골프거리측정기 미니 거리측정기 캐디 초소형 보이스 핀더뷰미니",
+  "brand_ko": "핀더뷰",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "골드블랙",
+     "블루블랙"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"1.골드블랙\"]",
+    "naver_variant_id": "41066630808",
+    "options_ko": [
+     "골드블랙"
+    ],
+    "price_krw": 198000,
+    "price_usd": "198.00",
+    "sku": "FW-bac7ccd18b8de36717052fc7",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 128,
+       "max": 128
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 128g / 배터리 포함",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"2.블루블랙\"]",
+    "naver_variant_id": "41066630810",
+    "options_ko": [
+     "블루블랙"
+    ],
+    "price_krw": 198000,
+    "price_usd": "198.00",
+    "sku": "FW-f98ba2f877a0b01846d4bf6c",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 128,
+       "max": 128
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 128g / 배터리 포함",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 198000,
+   "original_krw": 398000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "제이제이글로벌"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "핀더뷰"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "USP-BL8, USP-WL8"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "1000m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "7배율"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "LCD화면, 연속스캔, 졸트(진동)기능, 거리보정기능, 손떨림보정, 방수, 레이저사용, USB충전식, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선), 비거리측정, 거리우선모드"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2025년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "128g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.86,
+   "count": 7
+  },
+  "reviews": [
+   {
+    "id": "4897545962",
+    "score": 4,
+    "text_ko": "사이즈가 작아 맘에 들어요",
+    "created_at": "2026-01-30T06:19:33Z",
+    "writer": "kimk***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 42
+   },
+   {
+    "id": "4618134566",
+    "score": 5,
+    "text_ko": "기격이 저렴하고 제가 작은손인데도 한손에 쏙들어오고 사용하기도 편해요.\n예뻐서 좋아요",
+    "created_at": "2024-12-10T04:26:33Z",
+    "writer": "jhr9***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-avatar-bc91367e6414f72e.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 49,
+    "text_original_ko": "기격이 저렴하고 제가 작은손인데도 한손에 쏙들어오고 사용하기도 편해요..\n예뻐서 좋아요♡"
+   },
+   {
+    "id": "4562554264",
+    "score": 5,
+    "text_ko": "한손에 쏘옥들어오고 그립감도좋아요. 특히 세련된디자인에 만족합니다.",
+    "created_at": "2024-09-22T23:55:12Z",
+    "writer": "jhr9***",
+    "photos": [
+     "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-image-fe91ca7c2fcbe439.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-avatar-bc91367e6414f72e.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 42
+   },
+   {
+    "id": "4523203300",
+    "score": 5,
+    "text_ko": "주머니에 속 들어가고 화면도 깨끗하고 좋아요",
+    "created_at": "2024-07-22T23:26:37Z",
+    "writer": "heeh****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 44
+   },
+   {
+    "id": "4502080187",
+    "score": 5,
+    "text_ko": "각도/핀거리/각도계산하여 실제거리까지 잘나오고\n사용하기 편하고 좋숩니다.",
+    "created_at": "2024-06-18T23:07:51Z",
+    "writer": "heeh****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 28,
+    "text_original_ko": "각도/핀거리/각도계산하여 실제거리까지 잘나오고 \n사용하기 편하고 좋숩니다."
+   },
+   {
+    "id": "4485490809",
+    "score": 5,
+    "text_ko": "블루블랙 주문했는데, 알루미늄 재질의 블루칼라 멋있어요.\n한글설명서 찬찬히 읽어보니 사용법도 매우 쉽네요.\n그냥 M1모드에 놓고 누르기만 하면 되니 저같은 기계치에는 딱입니다.\n사이즈와 디자인 완죤 만족합니다.\n아, 그리고 케이스는 베이지 캔버스백에 담겨져 있어 선물용으로 딱일것같아요.\n필드에서 사용하고",
+    "created_at": "2024-05-23T03:14:44Z",
+    "writer": "ji****",
+    "photos": [
+     "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-image-669cccb92bd6e795.webp",
+     "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-image-e8a4f89fd50cace7.webp",
+     "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-image-5657b34855c2bd1d.webp",
+     "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-image-8c946f9a13552fa5.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-avatar-da57e662f2bb8aa5.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "블루블랙 주문했는데, 알루미늄 재질의 블루칼라 멋있어요. \n한글설명서 찬찬히 읽어보니 사용법도 매우 쉽네요.\n그냥 M1모드에 놓고 누르기만 하면 되니 저같은 기계치에는 딱입니다.\n사이즈와 디자인 완죤 만족합니다.\n아, 그리고 케이스는 베이지 캔버스백에 담겨져 있어 선물용으로 딱일것같아요.\n\n필드에서 사용하고 또 후기 남길께요~",
+    "text_cut": [
+     "platform"
+    ]
+   },
+   {
+    "id": "4485487840",
+    "score": 5,
+    "text_ko": "한손에 쏙 들어오는 사이즈에 확대배율 7배로\n마음에 쏙 듭니다.\n아파트 창에서 멀리 보이는 다른 동 찍어보고 핀시크 기능, 손떨림방지 기능, 각도 보정 등 확인해 보고 요 조그만 크기에 모든 기능 다 들어있어 매우 만족합니다.",
+    "created_at": "2024-05-23T03:09:24Z",
+    "writer": "paul***",
+    "photos": [
+     "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-image-e4c05004251b7021.webp",
+     "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-image-49e48c6037777b4d.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/10296004705/fairwardgolf-review-avatar-ece73c55a49ad71f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 97,
+    "text_original_ko": "한손에 쏙 들어오는 사이즈에 확대배율 7배로, \n마음에 쏙 듭니다.\n아파트 창에서 멀리 보이는 다른 동 찍어보고 핀시크 기능, 손떨림방지 기능, 각도 보정 등 확인해 보고 요 조그만 크기에 모든 기능 다 들어있어 매우 만족합니다."
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-001-39775292c315419d.webp",
+    "sha256": "39775292c315419d662280ed489a29998ef3c9ddd0b15822bd9c562b53be6993",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-002-895a605180ec6a6d.webp",
+    "sha256": "895a605180ec6a6d467792ec6f860c34295a2e044ca74844a1138a8e5095f47f",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-003-3527a1c34e214266.webp",
+    "sha256": "3527a1c34e2142669e03453a4f64ffcfc205480c9c093ade9812fef9e1e4adeb",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-004-2f32a4449b7f85ef.webp",
+    "sha256": "2f32a4449b7f85ef5f48aefec0b4f021fa91b96632030c132a8952c54fde7f9b",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-005-72a66f97595f3cbe.webp",
+    "sha256": "72a66f97595f3cbe3e06dbf0f20ff218bbc01f823cfb2f4fc99e98cb8e24b85a",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-006-3b94cb642a005b40.webp",
+    "sha256": "3b94cb642a005b406508d0624a3059be31e644bfcf15d319777d2e9c8800d7c8",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-007-85dee96b98eb2384.webp",
+    "sha256": "85dee96b98eb238412e97d6224d0c9a75abf684e3d8007395e34525e4ba09672",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-008-f61391f2bac636df.webp",
+    "sha256": "f61391f2bac636dfa21e2335cf9e730b80e16a5c2b2d017304c78312deabc245",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-009-e4a3c608b2361712.webp",
+    "sha256": "e4a3c608b2361712138a67d75489e2842cf706995b4fa87bf8212df1c86713bd",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/10296004705/fairwardgolf-10296004705-010-7fb2acbf8e0ea8e5.webp",
+    "sha256": "7fb2acbf8e0ea8e5c0c70a97d9c1c6fc16c4c5c4531e268127c5d368edfde529",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": 8000,
+   "policy_text": "제주 추가 5,000원, 제주 외 도서지역 추가 8,000원",
+   "lead_time": {
+    "seller_average_days": 1.0,
+    "product_average_days": null,
+    "today_cutoff": "16:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/a002.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/a003.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/a004.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/001.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/002.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/003.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/004.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/005.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/006.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/007.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/008.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/009.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/010.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/011.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/012.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/013.png",
+   "https://gi.esmplus.com/jjjmyshop/03mini-250426/014.png"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "골프거리측정기 미니 거리측정기 캐디 초소형 보이스 핀더뷰미니"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:378f70265012fdae",
+   "kind": "title",
+   "ko": "골프거리측정기 미니 거리측정기 캐디 초소형 보이스 핀더뷰미니"
+  },
+  {
+   "id": "brand:a0fdf5733d1d41d5",
+   "kind": "brand",
+   "ko": "핀더뷰"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:de2474d2805d152c",
+   "kind": "option_value",
+   "ko": "골드블랙"
+  },
+  {
+   "id": "option_value:1f3f403a6f5f80e3",
+   "kind": "option_value",
+   "ko": "블루블랙"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:09a444e092e59dc3",
+   "kind": "spec_value",
+   "ko": "제이제이글로벌"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:a0fdf5733d1d41d5",
+   "kind": "spec_value",
+   "ko": "핀더뷰"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:302b417d8dd7d7f8",
+   "kind": "spec_value",
+   "ko": "USP-BL8, USP-WL8"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:767a929dc20d7bce",
+   "kind": "spec_value",
+   "ko": "1000m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:17df488683f94661",
+   "kind": "spec_value",
+   "ko": "7배율"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:5068edf068b5bc59",
+   "kind": "spec_value",
+   "ko": "LCD화면, 연속스캔, 졸트(진동)기능, 거리보정기능, 손떨림보정, 방수, 레이저사용, USB충전식, 배터리잔량표시, 충전식, 측정단위변환기능(m/yb), 핀시커(근거리우선), 비거리측정, 거리우선모드"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:6aea4c4b3fb65e70",
+   "kind": "spec_value",
+   "ko": "2025년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:c5685831a02da553",
+   "kind": "spec_value",
+   "ko": "128g"
+  },
+  {
+   "id": "review:5305b3aaa87bba84",
+   "kind": "review",
+   "ko": "사이즈가 작아 맘에 들어요"
+  },
+  {
+   "id": "review:ca50373236452ed5",
+   "kind": "review",
+   "ko": "기격이 저렴하고 제가 작은손인데도 한손에 쏙들어오고 사용하기도 편해요.\n예뻐서 좋아요"
+  },
+  {
+   "id": "review:8fe58a372b1c73a3",
+   "kind": "review",
+   "ko": "한손에 쏘옥들어오고 그립감도좋아요. 특히 세련된디자인에 만족합니다."
+  },
+  {
+   "id": "review:7faf5803606753b5",
+   "kind": "review",
+   "ko": "주머니에 속 들어가고 화면도 깨끗하고 좋아요"
+  },
+  {
+   "id": "review:8263a0765aa706d6",
+   "kind": "review",
+   "ko": "각도/핀거리/각도계산하여 실제거리까지 잘나오고\n사용하기 편하고 좋숩니다."
+  },
+  {
+   "id": "review:7b5c6aca7ffc289c",
+   "kind": "review",
+   "ko": "블루블랙 주문했는데, 알루미늄 재질의 블루칼라 멋있어요.\n한글설명서 찬찬히 읽어보니 사용법도 매우 쉽네요.\n그냥 M1모드에 놓고 누르기만 하면 되니 저같은 기계치에는 딱입니다.\n사이즈와 디자인 완죤 만족합니다.\n아, 그리고 케이스는 베이지 캔버스백에 담겨져 있어 선물용으로 딱일것같아요.\n필드에서 사용하고"
+  },
+  {
+   "id": "review:b4a3e7a9d9178e07",
+   "kind": "review",
+   "ko": "한손에 쏙 들어오는 사이즈에 확대배율 7배로\n마음에 쏙 듭니다.\n아파트 창에서 멀리 보이는 다른 동 찍어보고 핀시크 기능, 손떨림방지 기능, 각도 보정 등 확인해 보고 요 조그만 크기에 모든 기능 다 들어있어 매우 만족합니다."
+  }
+ ]
+}

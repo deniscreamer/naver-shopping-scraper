@@ -1,0 +1,769 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 27042,
+   "height": 494,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241220_42/1734703502799jg1RA_PNG/image.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.84,
+       "text": "|| / ||",
+       "y": 111
+      },
+      {
+       "conf": 0.996,
+       "text": "# / 샨SH",
+       "y": 115
+      },
+      {
+       "conf": 0.973,
+       "text": "프리미엄 정품 골프 브랜드 스토어 # 샨SH 는",
+       "y": 283
+      },
+      {
+       "conf": 0.996,
+       "text": "PXG 공식 판매처 정품만 취급합니다.",
+       "y": 359
+      }
+     ],
+     "y0": 0,
+     "y1": 494
+    }
+   ],
+   "status": "read",
+   "width": 1134
+  },
+  {
+   "bytes": 426775,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240122_155/1705878634359CEENl_PNG/image.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "PXG 가품 관련 주의 사항",
+       "y": 94
+      },
+      {
+       "conf": 0.968,
+       "text": "최근 골프의 인기가 높아지면서",
+       "y": 231
+      },
+      {
+       "conf": 0.959,
+       "text": "제공 루트가 불분명한 가품 판매처가 급증했습니다.",
+       "y": 292
+      },
+      {
+       "conf": 0.941,
+       "text": "의도치 않은 가품의 구입은 고객님께 경제적인 손해를 끼칠 뿐 아니라",
+       "y": 353
+      },
+      {
+       "conf": 0.992,
+       "text": "불의의 사고,만족스럽지 못한 라운딩 등을 겪을 수 있습니다.",
+       "y": 415
+      },
+      {
+       "conf": 0.988,
+       "text": "확실한 정품 제공을 위해",
+       "y": 501
+      },
+      {
+       "conf": 0.995,
+       "text": "PXG 공식 온·오프라인 매장의 제품만을 취급,",
+       "y": 561
+      },
+      {
+       "conf": 0.947,
+       "text": "구입처 영수증 인증 서비스를 제공해드립니다.",
+       "y": 622
+      },
+      {
+       "conf": 0.962,
+       "text": "믿을 수 있는 판매처를 통한 정품 구입으로",
+       "y": 716
+      },
+      {
+       "conf": 0.969,
+       "text": "안전하고 즐거운 골프 라이프를 만드세요!",
+       "y": 777
+      },
+      {
+       "conf": 0.679,
+       "text": "PX9",
+       "y": 932
+      },
+      {
+       "conf": 0.946,
+       "text": "PARSONS XTREME GOLF",
+       "y": 1014
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1005
+  },
+  {
+   "bytes": 4375873,
+   "height": 2971,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241231_18/17356525199120oYBc_PNG/image.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.937,
+       "text": "X / X",
+       "y": 393
+      },
+      {
+       "conf": 0.966,
+       "text": "FOR YOUR SPECIAL ONES",
+       "y": 988
+      },
+      {
+       "conf": 0.981,
+       "text": "HOLIDAY GIFT",
+       "y": 1048
+      },
+      {
+       "conf": 0.961,
+       "text": "PXG와 함께 소중한 사람에게 따뜻한 마음을 전해보세요.",
+       "y": 1182
+      },
+      {
+       "conf": 1.0,
+       "text": "선물포장",
+       "y": 1445
+      },
+      {
+       "conf": 0.55,
+       "text": "7Xq",
+       "y": 1563
+      },
+      {
+       "conf": 0.729,
+       "text": "X4 / Xq",
+       "y": 1682
+      },
+      {
+       "conf": 0.6,
+       "text": "7Xq",
+       "y": 1832
+      },
+      {
+       "conf": 0.948,
+       "text": "유의사항 / ·부피가 큰 일부 상품은 선물박스 포장이 불가합니다.",
+       "y": 2033
+      },
+      {
+       "conf": 0.971,
+       "text": "·선물포장은 주문페이지 내'포장선택'에서'선물포장'클릭 시 적용됩니다.",
+       "y": 2072
+      }
+     ],
+     "y0": 0,
+     "y1": 2118
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.573,
+       "text": "PXG",
+       "y": 267
+      },
+      {
+       "conf": 0.852,
+       "text": "X",
+       "y": 437
+      },
+      {
+       "conf": 0.831,
+       "text": "X",
+       "y": 454
+      },
+      {
+       "conf": 0.645,
+       "text": "X",
+       "y": 471
+      },
+      {
+       "conf": 0.803,
+       "text": "X / pX",
+       "y": 598
+      },
+      {
+       "conf": 0.52,
+       "text": "DX",
+       "y": 746
+      }
+     ],
+     "y0": 2118,
+     "y1": 2971
+    }
+   ],
+   "status": "read",
+   "width": 1260
+  },
+  {
+   "bytes": 78809,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250107_268/173617591310426Apk_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.83,
+       "text": "7X",
+       "y": 15
+      },
+      {
+       "conf": 0.768,
+       "text": "PXG",
+       "y": 169
+      },
+      {
+       "conf": 0.747,
+       "text": "PXq",
+       "y": 290
+      },
+      {
+       "conf": 0.555,
+       "text": "DX",
+       "y": 453
+      },
+      {
+       "conf": 0.728,
+       "text": "PXq",
+       "y": 565
+      },
+      {
+       "conf": 0.975,
+       "text": "COMFYI / B / AG",
+       "y": 598
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 640
+  },
+  {
+   "bytes": 175327,
+   "height": 996,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250104_27/1735918421594PmhHa_JPEG/7.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.974,
+       "text": "Best Review Pick!",
+       "y": 52
+      },
+      {
+       "conf": 0.999,
+       "text": "제품리뷰",
+       "y": 152
+      },
+      {
+       "conf": 0.998,
+       "text": "5.0",
+       "y": 140
+      },
+      {
+       "conf": 0.825,
+       "text": "37667**",
+       "y": 260
+      },
+      {
+       "conf": 0.994,
+       "text": "구매정보:BK/WH",
+       "y": 298
+      },
+      {
+       "conf": 0.911,
+       "text": "소재도 이쁘고컬러도예뻐요.큰사이즈하나더사야겠어요",
+       "y": 329
+      },
+      {
+       "conf": 0.683,
+       "text": "37978*** / PX /  tnsg**",
+       "y": 344
+      },
+      {
+       "conf": 0.975,
+       "text": "구매정보: BLACK",
+       "y": 382
+      },
+      {
+       "conf": 0.962,
+       "text": "구매정보: BLACK",
+       "y": 393
+      },
+      {
+       "conf": 0.884,
+       "text": "엄마가제 가방 보시곤 비슷한걸사고싶다고하여(멋년전pxg) / 넉넉하고 많이 들어가서 좋아요",
+       "y": 411
+      },
+      {
+       "conf": 0.92,
+       "text": "크리스마스선물로가법게 드시라고선물보내드렸더니너무 좋아하시더라고요~가성비있기 나와 더욱 만족합니다^A",
+       "y": 441
+      },
+      {
+       "conf": 0.61,
+       "text": " 3739*** / 3864* /  feim*",
+       "y": 472
+      },
+      {
+       "conf": 0.965,
+       "text": "구매정보: BLACK / 구매정보: BLACK / 구매정보: BLACK",
+       "y": 509
+      },
+      {
+       "conf": 0.877,
+       "text": "정말 맘에드는 제품입니다… / 선물했는데매우만족합니다역시pxg살까말까고민하다가구입했습니다",
+       "y": 538
+      },
+      {
+       "conf": 0.889,
+       "text": "사이즈넉넉해서 많이들어가네요",
+       "y": 568
+      },
+      {
+       "conf": 0.902,
+       "text": " yoeu**",
+       "y": 578
+      },
+      {
+       "conf": 0.809,
+       "text": "28603* / 구매정보:BLACK / tige**",
+       "y": 605
+      },
+      {
+       "conf": 0.958,
+       "text": "구매정보: BLACK / 생각대로 짱짱하니이쁘네요 / 구매정보: BLACK",
+       "y": 644
+      },
+      {
+       "conf": 0.896,
+       "text": "다양하게 연출가능한가방입니다.수납도 넉녁해서자주들거같습니다 / 와이프가 너무 좋아합니다.재입고에 감사드립니다ㅅA",
+       "y": 670
+      },
+      {
+       "conf": 0.866,
+       "text": "이쁘네요^A",
+       "y": 696
+      },
+      {
+       "conf": 0.66,
+       "text": "388* /  im0***",
+       "y": 730
+      },
+      {
+       "conf": 0.956,
+       "text": "구매정보: BLACK / 구매정보: BLACK",
+       "y": 768
+      },
+      {
+       "conf": 0.952,
+       "text": "디자인도이쁘고사이즈도 적당하고 좋네요적당한 사이즈에너무 좋네요",
+       "y": 796
+      },
+      {
+       "conf": 0.685,
+       "text": " aoen** /  cje**",
+       "y": 833
+      },
+      {
+       "conf": 0.872,
+       "text": "nob!",
+       "y": 854
+      },
+      {
+       "conf": 0.945,
+       "text": "구매정보: BLACK / 구매정보: BK/WH",
+       "y": 872
+      },
+      {
+       "conf": 0.967,
+       "text": "구매정보: BLACK / 고급스러우면서세련된디자인으로시크한무드를연출합니다",
+       "y": 894
+      },
+      {
+       "conf": 0.903,
+       "text": "생각보다 크고튼튼해요 가벼워서다행",
+       "y": 908
+      },
+      {
+       "conf": 0.94,
+       "text": "사이즈 알차요 / 회사에도들고다니려구요",
+       "y": 923
+      },
+      {
+       "conf": 0.905,
+       "text": "살짝.깊어서더 좋아요 / 가을겨울엔카트에외투도행겨야해서좀큰가방이필요할거같아사봤어요",
+       "y": 947
+      }
+     ],
+     "y0": 0,
+     "y1": 996
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 34212,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250107_121/17361759592837VPfx_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 33652,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250107_178/1736175959266szJWX_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "X",
+       "y": 271
+      },
+      {
+       "conf": 0.633,
+       "text": "PXT",
+       "y": 315
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 30659,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250107_102/1736175959266Jv8KG_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.842,
+       "text": "X",
+       "y": 402
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 81149,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250107_35/1736175959283jBb3X_JPEG/4.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 71643,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250107_95/1736175959284cYTqC_JPEG/5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.501,
+       "text": "USA",
+       "y": 612
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 66743,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250107_11/1736175959280zMKxJ_JPEG/6.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.732,
+       "text": "WSH",
+       "y": 615
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 49141,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250104_105/1735918495165aiiXt_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "PX",
+       "y": 327
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 43589,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250104_30/1735918495165IY8ge_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.796,
+       "text": "PX",
+       "y": 315
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 47759,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250104_192/1735918495165NPQyo_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.725,
+       "text": "PXq",
+       "y": 402
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 136383,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250104_164/1735918495170HnSk6_JPEG/4.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 88201,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250104_234/17359184951695nAfe_JPEG/5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.809,
+       "text": "VSH",
+       "y": 615
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 85930,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250104_16/1735918495170sulFu_JPEG/6.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.542,
+       "text": "WSH.",
+       "y": 614
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 427
+  },
+  {
+   "bytes": 179546,
+   "height": 739,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241031_249/1730377600288sfm6y_JPEG/%EC%83%81%ED%92%88%EA%B2%80%EC%88%98.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "검수/정품 확인 전 과정 녹화",
+       "y": 26
+      },
+      {
+       "conf": 0.957,
+       "text": "저희#싶H업체에서는말로만하는검수가아닌",
+       "y": 71
+      },
+      {
+       "conf": 0.91,
+       "text": "비용과 시간을 추가하여 전 검수 과정을 녹화진행하며,",
+       "y": 101
+      },
+      {
+       "conf": 0.942,
+       "text": "사람이 직접제품하나하나 철저하고끔끔하게검수합니다.",
+       "y": 128
+      },
+      {
+       "conf": 0.908,
+       "text": "특히, 고가제품이 많은 골프용품의 경우",
+       "y": 155
+      },
+      {
+       "conf": 0.901,
+       "text": "더욱더 세심하고미세한 검수가 이뤄지고 있으니",
+       "y": 183
+      },
+      {
+       "conf": 0.931,
+       "text": "믿고 구매하셔도 좋습니다",
+       "y": 211
+      },
+      {
+       "conf": 0.996,
+       "text": "alo",
+       "y": 563
+      }
+     ],
+     "y0": 0,
+     "y1": 739
+    }
+   ],
+   "status": "read",
+   "width": 784
+  }
+ ],
+ "key": "fairwardgolf:naver:100944141:11327161910",
+ "links_sha256": "39644cd2af654e6defcb3a074cd175b0c3ed902ef1294b459765b323b3ed076c",
+ "product_id": "11327161910",
+ "seconds": 18.1,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20230919_95/1695076997310Qczea_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B0.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20230919_156/16950770513741sxNB_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B0.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20230919_219/1695077061768NpA9S_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B0.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20230919_138/1695077012558nH543_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B01.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20230919_123/1695077035176CghNr_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B0.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20240118_45/1705556019517XrmbG_JPEG/%ED%95%9C%EB%B2%88%EC%97%901.jpg?type=w848",
+   "rule": "link_banner"
+  }
+ ]
+}

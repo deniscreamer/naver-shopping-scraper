@@ -1,0 +1,335 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102692817:12529198305",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (short 2); 1 trimmed"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "Type-C 5V/2A900mAH"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/aksanfdmlahemsrjt/products/12529198305",
+  "channel_no": "102692817",
+  "product_id": "12529198305",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "골프 거리 측정기 2000pro 레이저 가벼운 경량 미니 캐디 거리보정 1500m",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "유형",
+    "values_ko": [
+     "진주흰색",
+     "무광블랙"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"진주흰색\"]",
+    "naver_variant_id": "52627512681",
+    "options_ko": [
+     "진주흰색"
+    ],
+    "price_krw": 273080,
+    "price_usd": "273.08",
+    "sku": "FW-493e2f0de3dd92c857abefcc",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"무광블랙\"]",
+    "naver_variant_id": "52627512682",
+    "options_ko": [
+     "무광블랙"
+    ],
+    "price_krw": 273080,
+    "price_usd": "273.08",
+    "sku": "FW-489cf119ea45cf875148678a",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 273080,
+   "original_krw": 333000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "5079548219",
+    "score": 5,
+    "text_ko": "너무 잘쓰고있어요 튼틐합키다",
+    "created_at": "2026-10-08T04:43:12Z",
+    "writer": "soon****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 3
+   },
+   {
+    "id": "5051823576",
+    "score": 5,
+    "text_ko": "좋네요 호",
+    "created_at": "2026-08-27T07:45:24Z",
+    "writer": "soon****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 1,
+    "text_original_ko": "좋네요 잘쓸게요 호",
+    "text_cut": [
+     "filler"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/12529198305/fairwardgolf-12529198305-001-0d10ee76abac9186.webp",
+    "sha256": "0d10ee76abac918662dba1dc1f126368b0eb7e66ed4ffb866cc197b922ab09df",
+    "width": 826,
+    "height": 805
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/12529198305/fairwardgolf-12529198305-002-daec95ce7b33ad73.webp",
+    "sha256": "daec95ce7b33ad734466b4fabf3921a76c3fbf92f507ad4fdee6d4977078967e",
+    "width": 845,
+    "height": 873
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 2.1,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 3,
+    "arrival_date_text": null,
+    "arrival_probability": 94,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/385f/193bb265de318a9264cb87c2966d9dbf30aa282eecb85407d227e0a056cc.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/b1ef/aa685622690d651a39af7f25e7d67ad13346f5e1623c32ee33d76f71530e.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/462e/ea444164f8392e4d0a96d116e18c2930c70c48b19fba0897ef0381486bfa.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/8714/393fee795a5320fbdcdcce4a46e0c722559c11fc8fb74239f4d670f81fa2.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/3fba/b7845f84cde9be2ace2a7c82a0de9511c42cd40b0997318cffbde0bc64da.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/1b93/a00209b57ae94b588e69a45656e018d6dade0fb53a9075912b3473b158b9.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/5c06/65bce692cb9a888e43cd02ecb60e5d7b6229fa4d7505cecb304398bd2fff.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/48aa/de121b7f184063ab22c98833826413e47e2a6f049a548442eec991ac8673.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/4b50/48959ccc5b7304e6fadc7f59d2a7aa6f20e1c5a6cec70cf2925f348ed9f3.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/bbf4/3c37d5e612a799a9a9ad92674452a2dfdbc589adfd4947cde0d039877f38.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/3982/542c305a12c946f262ad72d3f696b2b971e78f624939ee4b1c6001f2f151.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/80f9/dfc8019a58e05c0e513f9050e4f32043c2168c1d32ca5ab9093bdd31fdb2.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/a99d/0f0ab7c34dd704a475db6c49fa88b6ecd44bfe3aed3bf3afbb551a715133.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/01fa/59c863e0469148c70e509f533b9978ea673e526942b5d4a0a91adefbb751.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/ced9/80440fa995e6d089e32bf84b2ffe79d5ce5e2204dfc0bcf29d5a15ff7697.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/d680/9b33b24a8eb4bb67047f42fef1dedf1172d50fd5c24cab2663ed113dea44.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/a21c/487c16e3845adc3b6db6ee5400608a77d0f7983a4bc4a8fcc19459ee1fb2.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/7a39/96276b5c950829c18dbcab9d621a2fe27d76f6a9d3734c67741423f37163.jpg",
+   "https://thumbnail.coupangcdn.com/thumbnails/remote/q89/image/vendor_inventory/f119/69339de3ceb82e25aa53672fa16bb5e73e67aaabe72b32068c35f72d7665.jpg",
+   "https://shop-phinf.pstatic.net/20251012_252/1760238707689nfvmR_PNG/IMG_4921.png?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "골프 거리 측정기 2000pro 레이저 가벼운 경량 미니 캐디 거리보정 1500m"
+    },
+    {
+     "where": "description_image",
+     "text": "Type-C 5V/2A900mAH"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:4aa0a7452339e82c",
+   "kind": "title",
+   "ko": "골프 거리 측정기 2000pro 레이저 가벼운 경량 미니 캐디 거리보정 1500m"
+  },
+  {
+   "id": "option_name:5cf2792b3fab3578",
+   "kind": "option_name",
+   "ko": "유형"
+  },
+  {
+   "id": "option_value:ad1f06d589ae6e98",
+   "kind": "option_value",
+   "ko": "진주흰색"
+  },
+  {
+   "id": "option_value:54ed88f58784acd1",
+   "kind": "option_value",
+   "ko": "무광블랙"
+  },
+  {
+   "id": "review:ef26e0ddd9ba1eec",
+   "kind": "review",
+   "ko": "너무 잘쓰고있어요 튼틐합키다"
+  },
+  {
+   "id": "review:d6b3945b9077d99e",
+   "kind": "review",
+   "ko": "좋네요 호"
+  }
+ ]
+}

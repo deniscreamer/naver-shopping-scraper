@@ -1,0 +1,689 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101563583:10164278170",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 3, short 5); 5 trimmed"
+  },
+  {
+   "code": "gift_axis_dropped",
+   "detail": "선물포장 선택: gift wrapping (선물포장 (세레니티 네이비), 선물포장 (세레니티 와인), 선물포장 (에센셜 화이트), 선물포장 안함), not a version; 8 -> 2 rows"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 2/2"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "옵션선택"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:CR배터리; title: 보이스캐디 골프 거리측정기 L6 레이저 거리측정 용품 선물)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/lebenplace/products/10164278170",
+  "channel_no": "101563583",
+  "product_id": "10164278170",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "보이스캐디 골프 거리측정기 L6 레이저 거리측정 용품 선물",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "옵션선택",
+    "values_ko": [
+     "L6 (블랙)",
+     "L6 PLUS (베이지)"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label_ko": "상품선택",
+    "value_ko": "보이스캐디 골프 거리측정기"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"보이스캐디 골프 거리측정기\",\"L6 (블랙)\",\"선물포장 안함\"]",
+    "naver_variant_id": "47958729150",
+    "options_ko": [
+     "L6 (블랙)"
+    ],
+    "price_krw": 229800,
+    "price_usd": "229.80",
+    "sku": "FW-095071e3299bbc897aca426e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 160,
+       "max": 160
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / 가로41.8mm×세로71.5×길이 109.3mm/159.8g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"보이스캐디 골프 거리측정기\",\"L6 PLUS (베이지)\",\"선물포장 안함\"]",
+    "naver_variant_id": "47958729151",
+    "options_ko": [
+     "L6 PLUS (베이지)"
+    ],
+    "price_krw": 229800,
+    "price_usd": "229.80",
+    "sku": "FW-80419ffb6f5c967083225754",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 160,
+       "max": 160
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / 가로41.8mm×세로71.5×길이 109.3mm/159.8g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 229800,
+   "original_krw": 425000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "LB10312404"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "910m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "6배율"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "레이저사용, 손떨림보정, 거리보정기능, 핀시커(근거리우선)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "CR배터리"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "159.8g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.78,
+   "count": 9
+  },
+  "reviews": [
+   {
+    "id": "4952181483",
+    "score": 5,
+    "text_ko": "비상용으로 사용",
+    "created_at": "2026-04-12T08:45:51Z",
+    "writer": "orob*****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-avatar-3644ad5cc1adaf80.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 1,
+    "text_original_ko": "비상용으로 사용 가격이 좋아요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4812224341",
+    "score": 5,
+    "text_ko": "아빠 생일 선물로 샀는데 포장도 너무 이쁘고 안 망가지게 너무 잘 보내주셨네요 아빠가 되게 마음에 들어하세요. 제가 사진을 못 찍어서 죄송합니다",
+    "created_at": "2025-09-27T11:00:36Z",
+    "writer": "wodn****",
+    "photos": [
+     "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-image-70e66a1e80d7cc73.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 49,
+    "text_original_ko": "아빠 생일 선물로 샀는데 포장도 너무 이쁘고 안 망가지게 너무 잘 보내주셨네요 감사합니다 아빠가 되게 마음에 들어하세요 ㅎㅎ 제가 사진을 못 찍어서 죄송합니다 ㅠ",
+    "text_cut": [
+     "filler"
+    ]
+   },
+   {
+    "id": "4803810063",
+    "score": 5,
+    "text_ko": "꼼꼼한하고\n내용물은 선물용이라. 이상없겠지요",
+    "created_at": "2025-09-15T01:05:01Z",
+    "writer": "ksmi***",
+    "photos": [
+     "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-image-33950f24ce464c28.webp",
+     "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-image-732fa8918513f36e.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 20,
+    "text_original_ko": "꼼꼼한하고 너무 이쁜 포장에 사은품까지\n너무 맘에 듭니다.\n내용물은 선물용이라..이상없겠지요",
+    "text_cut": [
+     "gift"
+    ]
+   },
+   {
+    "id": "4690525318",
+    "score": 5,
+    "text_ko": "보이스캐디 L5 쓰다가 기변했습니다. 아주 안족합니다. 더가벼워진거같아요",
+    "created_at": "2025-03-27T09:00:46Z",
+    "writer": "luck****",
+    "photos": [
+     "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-image-3b2679810e4e48b7.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 42
+   },
+   {
+    "id": "4544203802",
+    "score": 5,
+    "text_ko": "제품 잘 사용하고 잇습니다.",
+    "created_at": "2024-08-26T00:48:07Z",
+    "writer": "leed*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2
+   },
+   {
+    "id": "4531113867",
+    "score": 5,
+    "text_ko": "선물 드렸는데 브랜드가 맘에 든다고 하셨습니다.\n선물하기 인거 같습니다.",
+    "created_at": "2024-08-05T08:22:29Z",
+    "writer": "lkm0***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 7,
+    "text_original_ko": "선물 드렸는데 브랜드가 맘에 든다고 하셨습니다.\n선물하기 좋은 가격인거 같습니다.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4486200733",
+    "score": 5,
+    "text_ko": "보이스캐디l6 사용후 후기도 남겨놓을게요\n외관상 일단 대만족입니다\n굿",
+    "created_at": "2024-05-24T03:51:15Z",
+    "writer": "le****",
+    "photos": [
+     "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-image-90803416c939a531.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-avatar-37079e38adcb78fd.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 42,
+    "text_original_ko": "보내주신 사은품 골프공 티 캔디 잘받았습니다\n보이스캐디l6 사용후 후기도 남겨놓을게요\n외관상 일단 대만족입니다\n빠른배송굿",
+    "text_cut": [
+     "gift",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4481909577",
+    "score": 4,
+    "text_ko": "골린이라 보는 방법을 잘모르겠어요.\n그래도 상품은 좋은듯",
+    "created_at": "2024-05-17T09:46:40Z",
+    "writer": "swan****",
+    "photos": [
+     "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-image-bf9edda6e59eb08c.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/10164278170/fairwardgolf-review-avatar-76088461d1a3a508.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 21,
+    "text_original_ko": "골린이라 보는 방법을 잘모르겠어요ㅠ\n그래도 상품은 좋은듯"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/10164278170/fairwardgolf-10164278170-001-4852491004f9af18.webp",
+    "sha256": "4852491004f9af1871efc19310091e3e7e2c1f3ed1465ea649cfb716d3daa33b",
+    "width": 1280,
+    "height": 1280
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/10164278170/fairwardgolf-10164278170-002-3c5baf9bcf2fa8f7.webp",
+    "sha256": "3c5baf9bcf2fa8f798df372a57aaaa2da31f738f9d2cf4715ee10056b3746bb7",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 6000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 6,000원",
+   "lead_time": {
+    "seller_average_days": 1.5714285,
+    "product_average_days": null,
+    "today_cutoff": "14:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "골프용품은\n골프용품 전문 스토어에서.\n프리미엄 브랜드 골프용품 스토어\n- LEBEN PLACE -\n\n실제로 주문하신\n고객님들께서\n자발적으로 남겨주신\n100% 구매 후기입니다.\n.\n.\n.\n\n보이스캐디\n보이스캐디 정품입니다.\n\nVOICE CADDIE\n보이스캐디 L6\n레이저 거리측정기\n옵션 선택\n1️⃣\nL6 블랙\n2️⃣\nL6 plus 베이지\n\n📌\n[ L6 ] 모델과 [ L6 plus ]\n각각 어떤 차이가 있나요?\n👉 두 모델의\n스펙, 구성품은\n모두 동일합니다.\n👉 다만, 기존의 L6에서\nL6 Plus로 출시되면서\nOLED 가시성 개선 등\n편의성 기능이\n소폭 업그레이드되었습니다.\n\nSIZE\n41.8 * 71.5 * 109.3mm\n159.8g\n주요 기능\n6배율 줌\n측정범위 5~1,000야드\n1 color OLED\n핀 트레이서\nV-알고리즘\n슬로프 / 논 슬로프\n구성\n본품\n+ 휴대용 파우치\n+ 건전지\n+ 매뉴얼\n+ 클리너\n+정품쇼핑백\n정품\nKC인증\n&\n보이스캐디 정품입니다.\n\n📌\n당사 스토어에서 판매하는\n본 상품은 100% 새상품입니다.\n✔️\n중고, 리퍼브 상품은\n취급하지 않습니다.\n\n사진과 동일하게 포장되어 배송됩니다.\n(추가비용 없음.)\n\n선물포장 선택\n✔️ 선물포장 (네이비)\n✔️ 선물포장 (와인)\n✔️ 선물포장 (화이트)\n선물포장 가격\n20,000 원\n👉 0 원\n\n선물포장 명칭\n세레니티 네이비\n세레니티 와인\n\n선물포장 명칭\n에센셜 화이트\n\n📌\n백화점, 선물숍의\n단순 기본 포장만 해도\n최소 2~5만원.\n그보다 월등히 정성스러운\n감성 포장을 추가비용 없이\n정성껏 준비해드립니다.\n📌\n\n상품 설명 페이지\n\n📌\n보이스캐디\n국내 A/S 센터에서\n서비스 적용이 가능한\n모델입니다.\n\nFAQ\n\nQ. 정품인가요?\nA. 100% 정품입니다. 해당 상품을 비롯한 당사의 모든 상품은 정품이며, 가품일 경우 100% 환불보상 합니다. 당사는 창사 이래로 현재까지 가품 관련 이슈 발생 0건을 유지하고 있습니다.\n\nQ. 리퍼 or 중고 상품인가요?\nA. 아닙니다. 새 상품입니다.\n\nQ. 교환/반품은 가능한가요?\nA. 구매일로부터 14일 이내 언제든 교환, 반품 가능합니다. (단, 브랜드 제품의 특성상 라벨, 포장 등이 훼손되거나 현저한 사용 흔적이 확인될 경우 상품 가치의 감소로 교환, 반품 불가합니다.)\n\nQ. 국내배송 상품 맞나요?\nA. 네. 주문 시점에 국내에서 발송되며, 주문 당일 배송이 시작됩니다.\n당사는 빈번한 파손, 한 달 이상의 배송기간, 교환/반품이 불가능한 해외구매대행 상품은 취급하지 않습니다.\n해외구매대행 상품처럼 관세, 부가세, 물류비용 등 어떠한 추가 비용도 고객님께 청구하지 않습니다.\n\nQ. 품절된 옵션은 재입고 되나요?\nA. 품절된 옵션의 재입고는 예정되어 있지 않습니다. (꼭 필요한 상품일 경우, 별도 문의 남겨주시면 차후 재입고 시 별도 안내 드립니다.)",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20210823_132/1629717040982TnDCg_JPEG/g3469176fb5527e0fc7f9e8e3079310c6b24d608badd3c000bb3bc69d1683d33418964856efe1116.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220622_65/1655902858440XJaJm_JPEG/%EC%A0%95%ED%92%88%EC%96%B4%ED%95%84%EB%A1%9C%EA%B3%A0%EB%AA%A8%EC%9D%8C.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240809_30/1723200006028tDcKP_PNG/77333305410374925_495254997.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250926_190/1758873563235NxYg9_JPEG/%EB%B3%B4%EC%9D%B4%EC%8A%A4%EC%BA%90%EB%94%94_L6_250926-LB.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240214_53/1707877501136ooB2k_JPEG/103699349949066115_419627119.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250327_131/1743037397888LHBm9_PNG/kff23_kjh_A_group_of_happy_men_laughing_and_celebrating_on_a_go_268f0c01-88e4-45.png?type=w848",
+   "https://shop-phinf.pstatic.net/20241101_297/1730425544766CfvCD_PNG/20241101_104450_6.png?type=w848",
+   "https://shop-phinf.pstatic.net/20241101_132/1730425544737MQnMb_PNG/20241101_104450_1.png?type=w848",
+   "https://shop-phinf.pstatic.net/20241101_150/17304255447383eKLM_PNG/20241101_104450_2.png?type=w848",
+   "https://shop-phinf.pstatic.net/20241101_181/1730425544768MxVMD_PNG/20241101_104450_5.png?type=w848",
+   "https://shop-phinf.pstatic.net/20241101_286/1730425544767tDwJU_PNG/20241101_104450_4.png?type=w848",
+   "https://shop-phinf.pstatic.net/20241101_90/1730425544740bKF1E_PNG/20241101_104450_3.png?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_31/1712197296389gub91_JPEG/register_detail_07.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_201/1742954874044nsDJ9_JPEG/7871_detail_032.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250926_44/1758861815281p5039_JPEG/SE-dc612a86-dad6-4bf5-902f-f1204894d369.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250926_4/1758861258847Ay4tu_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250926_157/1758861454311L3c0B_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250926_177/1758861919265hBhjM_PNG/SE-045f05e8-ac0b-4715-8481-a51585d375e7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250926_193/1758861275102S5hQg_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250926_187/17588612933127oxBK_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_39/1712197725991fJbh8_JPEG/register_detail_07.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_147/1742954924056xgu6S_JPEG/SE-7bc20aba-efc1-498c-a4bf-04f812db19ae.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_123/17429549234940bCvt_JPEG/SE-2f536265-a4b4-4fcf-a7d3-2fec392bbfc0.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_116/1742954994682pMCLV_JPEG/SE-7896dda8-3185-48f7-b4d2-c5385df4bf9a.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_202/1742954933946zn3wP_JPEG/1-23.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_96/174295494657534S8p_JPEG/SE-cbf4065a-ed41-41dd-b8ac-b3719c209bdc.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_155/1712197816954zz08C_JPEG/2-6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_37/1712197703122zovjp_JPEG/2-7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_286/1742955046477dM5rI_JPEG/SE-3c29a2be-9233-45ab-8b11-7aee69b874ed.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_265/1742955057359xX8wu_JPEG/SE-3dc9e9d5-59ee-4085-88d1-c3cd81b9dd7d.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_22/1742955069489110gU_JPEG/SE-d7d7423d-8bdb-483a-bbc2-00c8517c3400.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_180/171219777339041kjF_JPEG/1-2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_173/1712197773393rPUb5_JPEG/1-3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_245/1712197773391BYG3l_JPEG/1-4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_31/1712197773391OX695_JPEG/1-5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_226/1712197773392zGASz_JPEG/1-6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_52/1742955089193kwnlJ_JPEG/1-8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_89/1742955789939xevlm_JPEG/SE-6e9925ac-132e-4281-ad5c-1cd039f9492e.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_242/1742955786873etmMs_JPEG/SE-c101477d-8379-4dc6-b8a1-9d353b099fd3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_256/1712197773556zK4SL_JPEG/1-9.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_250/1712197773568P2PHn_JPEG/1-10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_300/1712197773591tYW9g_JPEG/1-11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_35/1712197773601JOPvY_JPEG/2-1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_160/17429551289382C2Dt_JPEG/1-14.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_30/1742955128934T9vu8_JPEG/1-15.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_76/1712197773714rgUCH_JPEG/2-2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_257/1712197773723lfIS7_JPEG/2-3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_296/1712197773784TDVwa_JPEG/2-4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_174/1712197773789Q3QMg_JPEG/2-5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_195/1742955214543u3nou_JPEG/SE-f5a5ee36-d7e5-4eb9-bc7f-8fac11286332.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20231214_154/1702563463176yQ8jf_JPEG/103699349949066115_419627119.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20231214_248/1702563463220eyyUI_JPEG/103699349787642244_2103885002.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240404_230/17121979811446HtAo_JPEG/2-10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250326_268/1742955825825T42ux_JPEG/1-25.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "contact",
+    "text": "직영 고객센터에서\nA/S 가능한"
+   },
+   {
+    "rule": "contact",
+    "text": "국내 직영 고객센터 A/S 가능한"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20240404_64/1712203787912H3oMS_JPEG/106345568326012438_1538876734.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20240214_158/1707877521057WAKCW_JPEG/106345568326012438_1538876734.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20250326_56/1742955221530IgIvw_JPEG/106345568326012438_1538876734.jpg?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:CR배터리"
+    },
+    {
+     "where": "title",
+     "text": "보이스캐디 골프 거리측정기 L6 레이저 거리측정 용품 선물"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:2dfbaeec123c569c",
+   "kind": "title",
+   "ko": "보이스캐디 골프 거리측정기 L6 레이저 거리측정 용품 선물"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "option_name:48e09911813ec409",
+   "kind": "option_name",
+   "ko": "옵션선택"
+  },
+  {
+   "id": "option_value:cc9ec8f832349a25",
+   "kind": "option_value",
+   "ko": "L6 (블랙)"
+  },
+  {
+   "id": "option_value:405ea5f2fdffb2f2",
+   "kind": "option_value",
+   "ko": "L6 PLUS (베이지)"
+  },
+  {
+   "id": "fact_label:1764328ce66786d5",
+   "kind": "fact_label",
+   "ko": "상품선택"
+  },
+  {
+   "id": "fact_value:39aea9c22ab1c25f",
+   "kind": "fact_value",
+   "ko": "보이스캐디 골프 거리측정기"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:b9b55215bfe01579",
+   "kind": "spec_value",
+   "ko": "LB10312404"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:b4e9ac0ddfa46c69",
+   "kind": "spec_value",
+   "ko": "910m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:57e89e395a45412f",
+   "kind": "spec_value",
+   "ko": "6배율"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:9030e4639620cffe",
+   "kind": "spec_value",
+   "ko": "레이저사용, 손떨림보정, 거리보정기능, 핀시커(근거리우선)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:d1ab32a2f5f51aad",
+   "kind": "spec_value",
+   "ko": "CR배터리"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:59aa19ed7a9e4230",
+   "kind": "spec_value",
+   "ko": "159.8g"
+  },
+  {
+   "id": "review:db2045144eb47ea9",
+   "kind": "review",
+   "ko": "비상용으로 사용"
+  },
+  {
+   "id": "review:e1764583b3f9ab9d",
+   "kind": "review",
+   "ko": "아빠 생일 선물로 샀는데 포장도 너무 이쁘고 안 망가지게 너무 잘 보내주셨네요 아빠가 되게 마음에 들어하세요. 제가 사진을 못 찍어서 죄송합니다"
+  },
+  {
+   "id": "review:03bf2ded8a2ae82c",
+   "kind": "review",
+   "ko": "꼼꼼한하고\n내용물은 선물용이라. 이상없겠지요"
+  },
+  {
+   "id": "review:efe104ba078c25ac",
+   "kind": "review",
+   "ko": "보이스캐디 L5 쓰다가 기변했습니다. 아주 안족합니다. 더가벼워진거같아요"
+  },
+  {
+   "id": "review:a02acc6ab19a085e",
+   "kind": "review",
+   "ko": "제품 잘 사용하고 잇습니다."
+  },
+  {
+   "id": "review:58efd583a10c9d5a",
+   "kind": "review",
+   "ko": "선물 드렸는데 브랜드가 맘에 든다고 하셨습니다.\n선물하기 인거 같습니다."
+  },
+  {
+   "id": "review:9f740db23e1da01e",
+   "kind": "review",
+   "ko": "보이스캐디l6 사용후 후기도 남겨놓을게요\n외관상 일단 대만족입니다\n굿"
+  },
+  {
+   "id": "review:e4c5142ab7231afc",
+   "kind": "review",
+   "ko": "골린이라 보는 방법을 잘모르겠어요.\n그래도 상품은 좋은듯"
+  }
+ ]
+}

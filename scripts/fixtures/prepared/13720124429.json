@@ -1,0 +1,444 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100568453:13720124429",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 1 trimmed"
+  },
+  {
+   "code": "gift_axis_dropped",
+   "detail": "선물 포장: gift wrapping (선물 포장 O, 선물 포장 X), not a version; 2 -> 1 rows"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 1/1"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "Rechargable Internal Battery"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/thegolf9015/products/13720124429",
+  "channel_no": "100568453",
+  "product_id": "13720124429",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[선물포장] 2026 부쉬넬 A1 슬로프 블루 거리측정기",
+  "brand_ko": "부쉬넬",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "칼라 선택",
+    "value_ko": "블루 (2026년)"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"블루 (2026년)\",\"선물 포장 X\"]",
+    "naver_variant_id": "59622016077",
+    "options_ko": [],
+    "price_krw": 345000,
+    "price_usd": "345.00",
+    "sku": "FW-473c69b8b8c7b971455f19e1",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 145,
+       "max": 145
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게 / 145g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 345000,
+   "original_krw": 440000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "부쉬넬"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "부쉬넬"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "선물포장 2026 부쉬넬 A1 슬로프 블루 거리측정기 [ 마그네틱 자석 커버 증정 ]"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.88,
+   "count": 17
+  },
+  "reviews": [
+   {
+    "id": "5115314559",
+    "score": 5,
+    "text_ko": "가벼워서 골프장에서 잘 사용하고 있습니다",
+    "created_at": "2026-11-26T12:29:59Z",
+    "writer": "jk****",
+    "photos": [
+     "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-image-42ba05ce883f86ed.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-avatar-c4e06732c1f36d9f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 39,
+    "text_original_ko": "가벼워서 골프장에서 잘 사용하고 있습니다^^"
+   },
+   {
+    "id": "5114124035",
+    "score": 5,
+    "text_ko": "작은 미니멀 사이즈, 슬로프기능 까지 만족합니다.\n가볍게잘사용할것 같아요",
+    "created_at": "2026-11-25T04:49:47Z",
+    "writer": "cyh3***",
+    "photos": [
+     "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-image-78d0fbce27a13381.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 82
+   },
+   {
+    "id": "5104817313",
+    "score": 5,
+    "text_ko": "가볍고 좋아요 편해요",
+    "created_at": "2026-11-12T07:15:53Z",
+    "writer": "cris*****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-avatar-a2253e3273684675.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 22
+   },
+   {
+    "id": "5100331345",
+    "score": 5,
+    "text_ko": "가볍고 휴대하기 편리합니다",
+    "created_at": "2026-11-06T10:11:01Z",
+    "writer": "csji*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 43,
+    "text_original_ko": "가볍고 휴대하기 편리합니다 ~~"
+   },
+   {
+    "id": "5092005372",
+    "score": 5,
+    "text_ko": "부모님 선물로 좋아요\n전에 쓰시던거보다 가볍다고 하시네요",
+    "created_at": "2026-10-27T00:44:28Z",
+    "writer": "isan****",
+    "photos": [
+     "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-image-61dbb3f0e78daad5.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 41,
+    "text_original_ko": "부모님  선물로 좋아요\n전에 쓰시던거보다 가볍다고 하시네요"
+   },
+   {
+    "id": "5089355706",
+    "score": 5,
+    "text_ko": "잘 작동하고, 가볍고 좋네요.\n근데. 정품 등록이 안되는데.",
+    "created_at": "2026-10-22T11:32:26Z",
+    "writer": "jk****",
+    "photos": [
+     "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-image-8670cd3cb8e03129.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-avatar-c4e06732c1f36d9f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 60,
+    "text_original_ko": "잘 작동하고, 가볍고 좋네요~\n근데..정품 등록이 안되는데..\n전화하면 되는건가요?",
+    "text_cut": [
+     "seller"
+    ]
+   },
+   {
+    "id": "5082933743",
+    "score": 5,
+    "text_ko": "안써봣으나 좋다고 하니 기대해봅니당! 우선 포장선물이 너무 예쁘게왓고 안에 디자인이며 다다 예뻐요기능은 뭐 써봐야아는거니까! 튼 잘 쓸게요",
+    "created_at": "2026-10-13T11:19:29Z",
+    "writer": "tomy****",
+    "photos": [
+     "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-image-11342ed8a29a7b4d.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 89,
+    "text_original_ko": "안써봣으나 좋다고 하니 기대해봅니당!!!우선 포장선물이 너무 예쁘게왓고 안에 디자인이며 다다 예뻐요ㅎㅎ기능은 뭐 써봐야아는거니까!!튼 잘 쓸게요"
+   },
+   {
+    "id": "5071651017",
+    "score": 5,
+    "text_ko": "초고의 거리측정기!",
+    "created_at": "2026-09-25T06:48:04Z",
+    "writer": "fu****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13720124429/fairwardgolf-review-avatar-18035afc786c1b7f.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 22,
+    "text_original_ko": "초고의 거리측정기!!"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13720124429/fairwardgolf-13720124429-001-b3fee67363ea8e01.webp",
+    "sha256": "b3fee67363ea8e01a6e1ea8b52cb3613f852f9705cf84bfca31c20ca93c6f0c6",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.7671233,
+    "product_average_days": 1.2,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260813_201/1786614112302iqckd_JPEG/30434463209514390_345786175.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260813_156/1786614098421696Le_JPEG/24896788369212444_173037336.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260813_92/1786614139832da9pC_JPEG/%EB%B6%80%EC%89%AC%EB%84%AC_%EA%B2%BD%EA%B3%A0.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261002_147/1790931457439B9kQY_JPEG/1%EA%B8%B0%EB%B3%B8_%EA%B5%AC%EC%84%B1_-_%EB%B3%B5%EC%82%AC%EB%B3%B8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260813_191/1786614147932YimC1_JPEG/%EB%B6%80%EC%89%AC%EB%84%AC_%ED%8F%AC%EC%9E%A5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260827_174/1787826104975ixKqf_JPEG/%EB%B8%94%EB%A3%A8_%ED%97%88%EB%B8%8C.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260813_221/1786614186642njx9u_JPEG/%EC%B9%B4%EB%84%A4_%EC%A0%95%ED%92%88_%EC%8A%A4%ED%8B%B0%EC%BB%A4_%EC%82%AC%EC%9E%94.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260813_45/1786614205335NqitR_JPEG/60948062508870618_280838627.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260813_169/1786614205347c6S4f_JPEG/22313003105171778_1094441035.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "2026 부쉬넬 A1 슬로프 블루 거리측정기"
+    },
+    {
+     "where": "description_image",
+     "text": "Rechargable Internal Battery"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:632409e78864639d",
+   "kind": "title",
+   "ko": "[선물포장] 2026 부쉬넬 A1 슬로프 블루 거리측정기"
+  },
+  {
+   "id": "brand:071b1397140454f7",
+   "kind": "brand",
+   "ko": "부쉬넬"
+  },
+  {
+   "id": "fact_label:49a8ec57e71103e4",
+   "kind": "fact_label",
+   "ko": "칼라 선택"
+  },
+  {
+   "id": "fact_value:71f8d82ab9e4ef0b",
+   "kind": "fact_value",
+   "ko": "블루 (2026년)"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:071b1397140454f7",
+   "kind": "spec_value",
+   "ko": "부쉬넬"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:f311107ec1ca3a52",
+   "kind": "spec_value",
+   "ko": "선물포장 2026 부쉬넬 A1 슬로프 블루 거리측정기 [ 마그네틱 자석 커버 증정 ]"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "review:95a0d554cf80c609",
+   "kind": "review",
+   "ko": "가벼워서 골프장에서 잘 사용하고 있습니다"
+  },
+  {
+   "id": "review:97db7dd86e21b266",
+   "kind": "review",
+   "ko": "작은 미니멀 사이즈, 슬로프기능 까지 만족합니다.\n가볍게잘사용할것 같아요"
+  },
+  {
+   "id": "review:8fbe9a9684cd6b44",
+   "kind": "review",
+   "ko": "가볍고 좋아요 편해요"
+  },
+  {
+   "id": "review:704749cc1bafb0b8",
+   "kind": "review",
+   "ko": "가볍고 휴대하기 편리합니다"
+  },
+  {
+   "id": "review:bad54f1ac2af8df6",
+   "kind": "review",
+   "ko": "부모님 선물로 좋아요\n전에 쓰시던거보다 가볍다고 하시네요"
+  },
+  {
+   "id": "review:29e3aef3fb0700a3",
+   "kind": "review",
+   "ko": "잘 작동하고, 가볍고 좋네요.\n근데. 정품 등록이 안되는데."
+  },
+  {
+   "id": "review:4327fe0c1bc4a5f6",
+   "kind": "review",
+   "ko": "안써봣으나 좋다고 하니 기대해봅니당! 우선 포장선물이 너무 예쁘게왓고 안에 디자인이며 다다 예뻐요기능은 뭐 써봐야아는거니까! 튼 잘 쓸게요"
+  },
+  {
+   "id": "review:098d8d5eb01f5fc1",
+   "kind": "review",
+   "ko": "초고의 거리측정기!"
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100568453:13095895709",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "4 of 4 kept (full 4); 2 trimmed"
+  },
+  {
+   "code": "gift_axis_dropped",
+   "detail": "포장 선택: gift wrapping (선물 포장O, 선물 포장X), not a version; 8 -> 4 rows; 사은품 ( 전용파우치 칼라 선택 ) (2 values): a free gift, not a version; 4 -> 2 rows"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 2/2"
+  },
+  {
+   "code": "gift_hidden",
+   "detail": "보이스캐디 공식 대리점 더골프샵(메이필드)에서 믿고 구매하세요"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "리륨이온USB-C충전식배터리"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/thegolf9015/products/13095895709",
+  "channel_no": "100568453",
+  "product_id": "13095895709",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "칼라 선택",
+    "values_ko": [
+     "프로스트 블루",
+     "미스트 그레이"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"프로스트 블루\",\"블루\",\"선물 포장X\"]",
+    "naver_variant_id": "58624465820",
+    "options_ko": [
+     "프로스트 블루"
+    ],
+    "price_krw": 279000,
+    "price_usd": "279.00",
+    "sku": "FW-e23262827b3437195b511b38",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 130,
+       "max": 130
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / 가로39mm ×세로57mm x 88mm/130g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"미스트 그레이\",\"블루\",\"선물 포장X\"]",
+    "naver_variant_id": "58624465824",
+    "options_ko": [
+     "미스트 그레이"
+    ],
+    "price_krw": 279000,
+    "price_usd": "279.00",
+    "sku": "FW-574fa17e5379f2ead7cad39a",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 130,
+       "max": 130
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / 가로39mm ×세로57mm x 88mm/130g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 279000,
+   "original_krw": 279000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.74,
+   "count": 43
+  },
+  "reviews": [
+   {
+    "id": "4984313745",
+    "score": 4,
+    "text_ko": "했었는데 온 적당이 작아서 손에 딱 감겨서 좋습니다. 레드포인트로 하면 렌즈안 표시들이 쫌 번지는 느낌이네요.",
+    "created_at": "2026-05-26T01:07:26Z",
+    "writer": "cagt*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-4a9643caddc8f029.webp",
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-35588fe21f95164d.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-avatar-b06de91bb8960836.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 46,
+    "text_original_ko": "포장이 필요없다고 했었는데 포장되서 온 ㅎㅎ 적당이 작아서 손에 딱 감겨서 좋습니다. 레드포인트로 하면 렌즈안 표시들이 쫌 번지는 느낌이네요.",
+    "text_cut": [
+     "packing"
+    ]
+   },
+   {
+    "id": "4974696936",
+    "score": 4,
+    "text_ko": "Gift로 제공되는 파우치는 색감과 질감 괜찮습니다.\n기능상으로 아쉬운 점은 초점을 별도로 맞춰야하고 디스플레이로 표시되는 붉은색 글씨가 약간의 번짐이 있어 보입니다. 낮에 다시 세팅해보고 비교해 봐야 할 것 같습니다.",
+    "created_at": "2026-05-12T11:32:06Z",
+    "writer": "arch****",
+    "photos": [
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-eb75a481526460af.webp",
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-3db51ff1a2714522.webp",
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-34b0fea113781391.webp",
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-ffea2bf409877d7f.webp",
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-6779aced51f4d5fc.webp",
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-f65b89bccb9e6cab.webp",
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-cfb53242dc945145.webp",
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-a9965555d2720297.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-avatar-40457fea82a0b537.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 97,
+    "text_original_ko": "포장 깔끔하고 배송도 빠릅니다. Gift로 제공되는 파우치는 색감과 질감 괜찮습니다.\n기능상으로 아쉬운 점은 초점을 별도로 맞춰야하고 디스플레이로 표시되는 붉은색 글씨가 약간의 번짐이 있어 보입니다. 낮에 다시 세팅해보고 비교해 봐야 할 것 같습니다.",
+    "text_cut": [
+     "packing",
+     "shipping"
+    ]
+   },
+   {
+    "id": "5058021499",
+    "score": 5,
+    "text_ko": "제가 써보기전에 신랑이 먼저 테스트 해본다고 라운딩때 가지고 갔는데 캐디가 말한거리와 같이 온 지안꺼의 측정기 거리와 거의 맞는다고하네요 야간이었는데도 잘보인대요. 저도 빨리 써보고 싶네요. 진짜 작아요. 손안에 쏙이에요",
+    "created_at": "2026-09-05T03:33:35Z",
+    "writer": "ces_****",
+    "photos": [
+     "collected/50002788-fixtures/images/13095895709/fairwardgolf-review-image-f6d64a89f100d5b9.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 78,
+    "text_original_ko": "제가 써보기전에 신랑이 먼저 테스트 해본다고 라운딩때 가지고 갔는데 캐디가 말한거리와 같이 온 지안꺼의 측정기 거리와 거의 맞는다고하네요 야간이었는데도 잘보인대요~ 저도 빨리 써보고 싶네요~ 진짜 작아요~ 손안에 쏙이에요~^^"
+   },
+   {
+    "id": "4978344847",
+    "score": 5,
+    "text_ko": "즉정이 빨라서 좋고, 특히 ball to pin\n기능이 제일 사용하는데 만족감을 높이는 것입니다. 디자인도 좋고. 단지 플라스틱 외부 마감이라서. 떨어뜨렸을 때. 내구성이 우려되는 부분이 있지만. 주로 필드에서 사용하는 것이라. 떨어뜨려도 잔듸에 떨어뜨릴 것이라. 그것도 문제 없을 듯 합니다.",
+    "created_at": "2026-05-17T07:40:12Z",
+    "writer": "sjun*******",
+    "photos": [],
+    "avatar": null,
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 85,
+    "text_original_ko": "즉정이 빨라서 좋고, 특히 ball  to  pin \n기능이 제일 사용하는데 만족감을 높이는 것입니다.. 디자인도 좋고.. 단지 플라스틱 외부 마감이라서.. 떨어뜨렸을 때..  내구성이 우려되는 부분이 있지만.. 주로 필드에서 사용하는 것이라..떨어뜨려도 잔듸에 떨어뜨릴 것이라.. 그것도 문제 없을 듯  합니다.."
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13095895709/fairwardgolf-13095895709-001-a8cd4d9700b479d5.webp",
+    "sha256": "a8cd4d9700b479d58bce5aaf90f821c4da96cbe2470bd4ff915b9eae038293f4",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.4358975,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20240922_118/17270087579166oa3F_JPEG/30434463209514390_345786175.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251206_229/1765009782890groGW_JPEG/2._%EB%B3%B4%EC%9D%B4%EC%8A%A4_%EC%BA%90%EB%94%94.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260411_91/1775885108087WCJgy_JPEG/%EB%A0%88%EC%9D%B4%EC%A0%80%ED%95%8F3_%EA%B5%AC%EC%84%B1%ED%91%9C.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260529_9/1780038862851vYETd_JPEG/0000000000000000000000000000000.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260212_260/17708801769038x5tI_JPEG/%EC%83%81%EC%84%B8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240922_83/1727008766923YnXaf_JPEG/60948062508870618_280838627.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240922_242/1727008766811lM9I7_JPEG/60948062316366678_1397231647.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년"
+    },
+    {
+     "where": "description_image",
+     "text": "리륨이온USB-C충전식배터리"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:88b8d4405a16b0bd",
+   "kind": "title",
+   "ko": "[선물포장] 보이스캐디 레이저핏2 거리측정기 2026년"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "option_name:49a8ec57e71103e4",
+   "kind": "option_name",
+   "ko": "칼라 선택"
+  },
+  {
+   "id": "option_value:841061b20d17ed21",
+   "kind": "option_value",
+   "ko": "프로스트 블루"
+  },
+  {
+   "id": "option_value:8c1a9580cb06cc77",
+   "kind": "option_value",
+   "ko": "미스트 그레이"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "review:2c92c988858d77e9",
+   "kind": "review",
+   "ko": "했었는데 온 적당이 작아서 손에 딱 감겨서 좋습니다. 레드포인트로 하면 렌즈안 표시들이 쫌 번지는 느낌이네요."
+  },
+  {
+   "id": "review:0e68e0480a9c80da",
+   "kind": "review",
+   "ko": "Gift로 제공되는 파우치는 색감과 질감 괜찮습니다.\n기능상으로 아쉬운 점은 초점을 별도로 맞춰야하고 디스플레이로 표시되는 붉은색 글씨가 약간의 번짐이 있어 보입니다. 낮에 다시 세팅해보고 비교해 봐야 할 것 같습니다."
+  },
+  {
+   "id": "review:d7240aacb5a7ba2d",
+   "kind": "review",
+   "ko": "제가 써보기전에 신랑이 먼저 테스트 해본다고 라운딩때 가지고 갔는데 캐디가 말한거리와 같이 온 지안꺼의 측정기 거리와 거의 맞는다고하네요 야간이었는데도 잘보인대요. 저도 빨리 써보고 싶네요. 진짜 작아요. 손안에 쏙이에요"
+  },
+  {
+   "id": "review:1e201a997c8c8ec3",
+   "kind": "review",
+   "ko": "즉정이 빨라서 좋고, 특히 ball to pin\n기능이 제일 사용하는데 만족감을 높이는 것입니다. 디자인도 좋고. 단지 플라스틱 외부 마감이라서. 떨어뜨렸을 때. 내구성이 우려되는 부분이 있지만. 주로 필드에서 사용하는 것이라. 떨어뜨려도 잔듸에 떨어뜨릴 것이라. 그것도 문제 없을 듯 합니다."
+  }
+ ]
+}

@@ -591,6 +591,69 @@ def title_gift(item: dict[str, Any], category: str) -> None:
             _say(item, f"{g} is a free gift beside the device: leave it out of the title")
 
 
+# A store's own tag at the end of its titles, never the product's (the review of the 92 published rangefinders,
+# 2026-11-30): 셀포유골프 (channel 500042006) ends every title with "SF" ("보이스캐디 레이저핏 2  동반자측정가능   SF"
+# 10824468028 went out "Voice Caddie 2 SF Golf Rangefinder ...", 12459501112 "Bushnell A1 Slope Golf Rangefinder SF";
+# 10120308328 "... 동반자측정가능  sf"). 5 titles of the shop, all this store's, none of another store ends so. The
+# tag leaves the source the model is given and the answer.
+STORE_TITLE_TAGS: dict[str, re.Pattern[str]] = {"500042006": re.compile(r"\s+(?i:SF)\s*$")}
+
+
+def title_store_tag(item: dict[str, Any], key: str) -> None:
+    """A title item without its store's tag (STORE_TITLE_TAGS, by the key's channel)."""
+    parts = key.split(":")
+    tag = STORE_TITLE_TAGS.get(parts[2]) if len(parts) > 3 else None
+    if tag is not None and tag.search(item["source"]):
+        item["source"] = tag.sub("", item["source"]).strip()
+        item["strip"] = [*(item.get("strip") or []), r"SF"]
+
+
+# Another brand's name as a search word in a title (the same review): 7214192075 (Nohawk) "차쉬넬 거리측정기 골프거리측정
+# LCD터치스크린 보이스캐디 800m" went out "Nohawk Voice Caddie Golf Rangefinder 800m ...", a real brand as its model;
+# 10296004705 (핀더뷰) "골프거리측정기 미니 거리측정기 캐디 초소형 보이스 핀더뷰미니" went out "... with Voice": 캐디 and 보이스
+# are the Voice Caddie brand's search words there, no feature. Unless the product is Voice Caddie's (its brand_ko, or
+# the title's own brand word 보이스캐디 / 브이씨 as with 10824468028), the model is told, and "Voice Caddie" and a "with
+# Voice" are taken out of the answer. 3 titles of 50002814 (7214192075, 10296004705, 8262396351), none of Voice Caddie's
+# 22 titles (they keep their brand); a 캐디 without 보이스 (11946231197 Dormie "... 경량 캐디 필드용품") is not asked.
+TITLE_OTHER_BRAND_WORDS: dict[str, tuple[re.Pattern[str], re.Pattern[str], str, list[str]]] = {
+    "50002814": (re.compile(r"보이스"), re.compile(r"보이스\s*캐디|브이씨|voice\s*caddie", re.I),
+                 "보이스캐디 / 보이스 / 캐디 here are search words for the Voice Caddie brand, not this product's model "
+                 "or a feature: leave them out of the title, never 'Voice Caddie' or 'with Voice'",
+                 [r"Voice[\s-]+Caddie", r"with\s+Voice(?:\s+(?:Guidance|Function|Feature|Alerts?))?"]),
+}
+
+
+def title_other_brand(item: dict[str, Any], category: str, brand_ko: str) -> None:
+    """A title item whose words name another brand (TITLE_OTHER_BRAND_WORDS): told to the model, cut from the answer."""
+    rule = TITLE_OTHER_BRAND_WORDS.get(str(category))
+    if rule is None:
+        return
+    words, brand, say, strip = rule
+    if words.search(item["source"]) and not brand.search(brand_ko or ""):
+        _say(item, say)
+        item["strip"] = [*(item.get("strip") or []), *strip]
+
+
+# A pack of two models where one name holds the other (the same review): 12057643689 "캐디톡 미니온 미니온플러스 거리측정기
+# 듀오팩 1+1세트" (one Minion and one Minion Plus) went out "CaddyTalk Minion Plus Golf Rangefinder 2-Pack", read as two
+# Minion Plus. A multi-pack (product.pack) whose title has a word right before a longer one that starts with it
+# (미니온 미니온플러스) is told to name both joined by " + ", and the answer without a "+" fails. The only pack of the
+# shop with such a pair (the other 21 pairs of the shop's titles, 골프 골프채, 치마 치마바지, are no pack).
+_MODEL_PAIR_WORD = re.compile(r"[가-힣A-Za-z][가-힣A-Za-z0-9]+")
+
+
+def pack_models(item: dict[str, Any], pack: dict[str, Any]) -> None:
+    """A pack title naming two models, the second the first's longer name (미니온 미니온플러스): both, joined by "+"."""
+    words = item["source"].split()
+    pair = next(((a, b) for a, b in zip(words, words[1:])
+                 if _MODEL_PAIR_WORD.fullmatch(a) and b.startswith(a) and len(b) > len(a)), None)
+    if pair is None:
+        return
+    _say(item, f"the {pack['count']} pieces are different models, one {pair[0]} and one {pair[1]}: name both joined by "
+               f"' + ' (as 'Minion + Minion Plus'), never as {pack['count']} of one")
+    item["models"] = list(pair)
+
+
 def garment_title(item: dict[str, Any], category: str, product: dict[str, Any], seasons: list[str]) -> None:
     """A garment title's words the English must not keep (the golf pants pilot review, 2026-11-24): each is told to
     the model (context), freed from the number / code check (drop) and taken out of the answer (strip, verify), as
@@ -793,7 +856,9 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
         if kind == "title" and str(category) not in TITLE_KEEPS_YEAR:
             title_year(item)                        # every category but the clubs (the owner 2026-11-28)
         if kind == "title":
+            title_store_tag(item, key)              # a store's tag at the end ("SF", 2026-11-30), before the gift
             title_gift(item, str(category))         # a gift after "+" (50002814, 2026-11-30)
+            title_other_brand(item, str(category), product.get("brand_ko") or "")   # 보이스캐디 as a search word
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])
             if sizes:
@@ -830,6 +895,7 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
             garment_title(item, str(category), product, season_codes)
         if kind == "title" and product.get("pack"):
             pack_title(item, product["pack"])
+            pack_models(item, product["pack"])     # one Minion and one Minion Plus (2026-11-30)
         if kind == "title" and again and context:
             item["context"] = "; ".join([*([item["context"]] if item.get("context") else []), context])
         if kind == "option_name" and ko in placeholders:
@@ -984,6 +1050,9 @@ def verify(items: list[dict[str, Any]], text: str) -> tuple[dict[str, str], list
             problems.append("a choice of styles (N종 택1) is no pack: leave it out of the title, no pcs / Choose")
         if item.get("pack") and not re.search(rf"(?i)(?<![\w-]){re.escape(item['pack'])}(?![\w-])", out):
             problems.append(f"the pack count: write '{item['pack']}' once")
+        if item.get("models") and "+" not in out:
+            problems.append(f"two models in the pack: name both, '{item['models'][0]} + {item['models'][1]}' in "
+                            "English")
         if item.get("pack") and PACK_PROMO_EN.search(out):
             problems.append(f"a pack is no Buy 1 Get 1: write '{item['pack']}', never 1+1 / Buy 1 Get 1 / BOGO")
         lost_codes = sorted(c for c in codes(checked) if c not in out.upper() and c not in (item.get("free_codes") or ()))

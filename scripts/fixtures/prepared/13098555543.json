@@ -1,0 +1,535 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500186740:13098555543",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 6, short 2); 2 trimmed"
+  },
+  {
+   "code": "description_tiles_include_banners",
+   "detail": "260429_RESELLER_NOTICE.jpg"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "충전케이블"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/golfzonmarket/products/13098555543",
+  "channel_no": "500186740",
+  "product_id": "13098555543",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[그랜드런칭] 2026 보이스캐디 LASER FIT 2 (레이저핏) 골프거리측정기 (Npay 1.5만)",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "그레이",
+     "블루"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"그레이\"]",
+    "naver_variant_id": "56002450632",
+    "options_ko": [
+     "그레이"
+    ],
+    "price_krw": 279000,
+    "price_usd": "279.00",
+    "sku": "FW-fc53e1c90d51cc160f28012d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"블루\"]",
+    "naver_variant_id": "59049662798",
+    "options_ko": [
+     "블루"
+    ],
+    "price_krw": 279000,
+    "price_usd": "279.00",
+    "sku": "FW-3455f5fe59f1f5a43a4cdb15",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 279000,
+   "original_krw": 320000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "VC 거리측정기 Laser FIT 2"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "국산"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.9,
+   "count": 10
+  },
+  "reviews": [
+   {
+    "id": "5108233914",
+    "score": 4,
+    "text_ko": "신속한 배달, 상품의 우수성",
+    "created_at": "2026-11-17T05:06:53Z",
+    "writer": "gt50***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2
+   },
+   {
+    "id": "5100388780",
+    "score": 5,
+    "text_ko": "배송문의 주문한 거리측정기는 다만, 작성일|2026.11.05\n안녕하세요 고객님 부득이하게 증정이 종료된 점 양해 부탁드립니다. 사은품 행사는 준비수량 및 운영 상황에 따라 조기 종료될 수 있 으며, 별도의 사전 감사합니다.\n너그러운 양해같은 소리하고있네.\n이럴꺼면 보이스캐디 스토어에서 사는게 더 저렴했는데 앞으로 골프존에서 안살듯. 책임을 안짐.\n제품은 좋습니다.",
+    "created_at": "2026-11-06T11:24:19Z",
+    "writer": "guit********",
+    "photos": [
+     "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-image-f094e4e13c4d290d.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 80,
+    "text_original_ko": "배송문의 주문한 거리측정기는 배송잘 왔습니다. 다만, 사은품인 골프공 한더즌은 같이 오지 않았습니다 작성일|2026.11.05\n\n안녕하세요 고객님 문의주신 사은품은 준비된 수량이 조기에 소진되어 부득이하게 증정이 종료된 점 양해 부탁드립니다. 사은품 행사는 준비수량 및 운영 상황에 따라 조기 종료될 수 있 으며, 별도의 사전 안내 없이 변경될 수 있는 점 너그러운 양해부탁드립니다. 감사합니다. \n\n너그러운 양해같은 소리하고있네.\n이럴꺼면 보이스캐디 스토어에서 사는게 더 저렴했는데 앞으로 골프존에서 안살듯. 책임을 안짐.\n제품은 좋습니다.",
+    "text_cut": [
+     "gift",
+     "seller",
+     "shipping"
+    ]
+   },
+   {
+    "id": "5098450754",
+    "score": 5,
+    "text_ko": "골프대회 연말 시상용으로 우승자에게 지급하기에 볼투핀 기능이 있는 거리 측정기를 구입했어요",
+    "created_at": "2026-11-04T07:50:42Z",
+    "writer": "kb****",
+    "photos": [
+     "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-image-76baaaf905c881bd.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 65
+   },
+   {
+    "id": "5098449657",
+    "score": 5,
+    "text_ko": "볼투핀 기능이 있어서 구입했어요. 필드에서 캔디들이 자주 쓰는 모델이 모델이라고 해서 다음 라운드가 기대가 됩니다.",
+    "created_at": "2026-11-04T07:49:30Z",
+    "writer": "kb****",
+    "photos": [
+     "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-image-35620d61d26ab4d0.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 47
+   },
+   {
+    "id": "5092817994",
+    "score": 5,
+    "text_ko": "이번 일요일 사용 예정입니다\n기존 쓰던 제품이 크고 무거워서 바꿨는데\n확실히 가볍고 좋습니다\n색상도 생각보다 무난 하네요",
+    "created_at": "2026-10-27T23:15:48Z",
+    "writer": "ac****",
+    "photos": [
+     "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-image-18026d7528d50e9c.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 87,
+    "text_original_ko": "이번 일요일 사용 예정입니다\n기존 쓰던 제품이 크고 무거워서 바꿨는데\n확실히 가볍고 좋습니다\n\n색상도 생각보다 무난 하네요"
+   },
+   {
+    "id": "5089520895",
+    "score": 5,
+    "text_ko": "디자인 좋아서 만족합니다",
+    "created_at": "2026-10-22T21:36:06Z",
+    "writer": "golf****",
+    "photos": [
+     "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-image-0c4f152650ba079e.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-avatar-895180e93689a8ab.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 37,
+    "text_original_ko": "배송도 빠르고 디자인 좋아서 만족합니다",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "5085958217",
+    "score": 5,
+    "text_ko": "너무 마음에 들어하는 선물이라고 칭찬 받았어요",
+    "created_at": "2026-10-17T11:45:04Z",
+    "writer": "ppos***",
+    "photos": [
+     "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-image-8ac5ca6f184696b0.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-avatar-9198b85c245a46d2.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 20,
+    "text_original_ko": "너무 마음에 들어하는 선물이라고 칭찬 받았어요~"
+   },
+   {
+    "id": "5059282811",
+    "score": 5,
+    "text_ko": "선물로 구매했는데 너무 이쁘대요",
+    "created_at": "2026-09-07T03:26:29Z",
+    "writer": "ppos***",
+    "photos": [
+     "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-image-775969484c3201e9.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13098555543/fairwardgolf-review-avatar-9198b85c245a46d2.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 38,
+    "text_original_ko": "선물로 구매했는데 너무 이쁘대요~"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13098555543/fairwardgolf-13098555543-001-5a8243b661ea7c12.webp",
+    "sha256": "5a8243b661ea7c1206099095412c15bf134f1fc412814aab88c0186ab9a11265",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13098555543/fairwardgolf-13098555543-002-c8aa35a497b35cc1.webp",
+    "sha256": "c8aa35a497b35cc12495dafc74965f7a5ea2d9ec10ff35268df9ee62043762f0",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13098555543/fairwardgolf-13098555543-003-b90e76bd228c74f0.webp",
+    "sha256": "b90e76bd228c74f025d2a742fc332eeeb68adc0b5d2f22dff6e7f03a9e549f65",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 3000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 1.2486945,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260804_27/1785829322592gmimv_JPEG/p-13040494595-s-5-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20260804_12/1785829322591BfKYz_JPEG/p-13040494595-s-5-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20260804_127/1785829322585nr9wh_JPEG/p-13040494595-s-5-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20260804_121/1785829322591HPWyC_JPEG/p-13040494595-s-5-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20260804_187/1785829322589FC6Vy_JPEG/p-13040494595-s-5-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20260804_218/1785829322590ktOwf_JPEG/p-13040494595-s-5-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20260804_51/1785829322593ytuqb_JPEG/p-13040494595-s-5-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20260804_279/1785829322590aR0oh_JPEG/p-13040494595-s-5-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20260804_227/1785829322589hApjn_JPEG/p-13040494595-s-5-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20260804_286/1785829322694k0WQc_JPEG/p-13040494595-s-5-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20260804_124/1785829322594njjdO_JPEG/p-13040494595-s-5-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20260804_69/1785829322686KMILQ_JPEG/p-13040494595-s-5-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20260804_296/1785829322696MqmKd_JPEG/p-13040494595-s-5-A-12.jpg",
+   "https://shop-phinf.pstatic.net/20260804_185/1785829322690AvawX_JPEG/p-13040494595-s-5-A-13.jpg",
+   "https://shop-phinf.pstatic.net/20260804_204/1785829322689MPHl1_JPEG/p-13040494595-s-5-A-14.jpg",
+   "https://shop-phinf.pstatic.net/20260804_118/1785829322688rBNFn_JPEG/p-13040494595-s-5-A-15.jpg",
+   "https://shop-phinf.pstatic.net/20260804_101/1785829322696EMe7w_JPEG/p-13040494595-s-5-A-16.jpg",
+   "https://shop-phinf.pstatic.net/20260804_248/1785829322702hzItl_JPEG/p-13040494595-s-5-A-17.jpg",
+   "https://shop-phinf.pstatic.net/20260804_267/17858293227048YFbc_JPEG/p-13040494595-s-5-A-18.jpg",
+   "https://shop-phinf.pstatic.net/20260804_226/1785829322712mgvvP_JPEG/p-13040494595-s-5-A-19.jpg",
+   "https://shop-phinf.pstatic.net/20260804_189/1785829322772YVvRB_JPEG/p-13040494595-s-5-A-20.jpg"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "ASER FIT 2 (레이저핏) 골프거리측정기 (Npay 1.5만)"
+    },
+    {
+     "where": "description_image",
+     "text": "충전케이블"
+    }
+   ],
+   "batteries": "rechargeable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:db2baa68b66a4a7d",
+   "kind": "title",
+   "ko": "[그랜드런칭] 2026 보이스캐디 LASER FIT 2 (레이저핏) 골프거리측정기 (Npay 1.5만)"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:bd53a7367d81c004",
+   "kind": "option_value",
+   "ko": "그레이"
+  },
+  {
+   "id": "option_value:a3e6a09feea96ddf",
+   "kind": "option_value",
+   "ko": "블루"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:c9644db3f29d891f",
+   "kind": "spec_value",
+   "ko": "VC 거리측정기 Laser FIT 2"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:2c9897140d6cbb96",
+   "kind": "spec_value",
+   "ko": "국산"
+  },
+  {
+   "id": "review:619ba5b7842ab8dc",
+   "kind": "review",
+   "ko": "신속한 배달, 상품의 우수성"
+  },
+  {
+   "id": "review:58af57b8ac2ea53f",
+   "kind": "review",
+   "ko": "배송문의 주문한 거리측정기는 다만, 작성일|2026.11.05\n안녕하세요 고객님 부득이하게 증정이 종료된 점 양해 부탁드립니다. 사은품 행사는 준비수량 및 운영 상황에 따라 조기 종료될 수 있 으며, 별도의 사전 감사합니다.\n너그러운 양해같은 소리하고있네.\n이럴꺼면 보이스캐디 스토어에서 사는게 더 저렴했는데 앞으로 골프존에서 안살듯. 책임을 안짐.\n제품은 좋습니다."
+  },
+  {
+   "id": "review:1438e096ae8c669e",
+   "kind": "review",
+   "ko": "골프대회 연말 시상용으로 우승자에게 지급하기에 볼투핀 기능이 있는 거리 측정기를 구입했어요"
+  },
+  {
+   "id": "review:afdcd04fd21a9ac1",
+   "kind": "review",
+   "ko": "볼투핀 기능이 있어서 구입했어요. 필드에서 캔디들이 자주 쓰는 모델이 모델이라고 해서 다음 라운드가 기대가 됩니다."
+  },
+  {
+   "id": "review:587d5fc1437121b9",
+   "kind": "review",
+   "ko": "이번 일요일 사용 예정입니다\n기존 쓰던 제품이 크고 무거워서 바꿨는데\n확실히 가볍고 좋습니다\n색상도 생각보다 무난 하네요"
+  },
+  {
+   "id": "review:dc85ef578fab2581",
+   "kind": "review",
+   "ko": "디자인 좋아서 만족합니다"
+  },
+  {
+   "id": "review:632ee4d237e76484",
+   "kind": "review",
+   "ko": "너무 마음에 들어하는 선물이라고 칭찬 받았어요"
+  },
+  {
+   "id": "review:4f7cf2e0fbfef0d7",
+   "kind": "review",
+   "ko": "선물로 구매했는데 너무 이쁘대요"
+  }
+ ]
+}

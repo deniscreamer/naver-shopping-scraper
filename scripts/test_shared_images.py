@@ -30,7 +30,8 @@ def store_fixtures():
     for name in sorted(os.listdir(FX)):
         with open(os.path.join(FX, name), encoding="utf-8") as f:
             p = json.load(f)
-        if p["source"]["channel_no"] == "100568453":
+        # the same store's rangefinder fixtures of 2026-11-30 (13095895709, 13720124429) are not of this club pattern
+        if p["source"]["channel_no"] == "100568453" and p["source"]["product_id"] not in ("13095895709", "13720124429"):
             out.append(p)
     return out
 

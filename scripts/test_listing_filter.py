@@ -709,3 +709,65 @@ def test_golf_boston_bags_need_a_boston_and_a_shoe_word_and_leave_out_wheels(tit
 def test_laser_rangefinders_keep_the_lasers_and_leave_out_gps_accessories_and_batteries(title, code):
     assert Screen("50002814", namespace="fairwardgolf").check(
         {"name": title, "category_id": "50002814", "product_id": "1", "store": {"channel_no": "2"}}) == code
+
+
+@pytest.mark.parametrize("title, code", [
+    # 50002814, the review of the 92 published by fairwardgolf-50002814-20261130T102942Z (2026-11-30): real titles
+    ("[보쉬] 레이저 거리 측정기 GLM-40", "title:not_golf_laser"),                          # 4975293319, Bosch
+    ("머레이 레이저 거리측정기 L-40 휴대용 방수 방진 길이 부피 높이 면적 거리 측정 USB충전",
+     "title:not_golf_laser"),                                                             # 5604850183, Murray
+    ("레이저 거리측정기 BOSCH GLM 50 C", "title:not_golf_laser"),                          # latin spelling
+    ("TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스", "title:accessory"),   # 5941843503
+    ("Bushnell Tour V2 V3 V4 V5 Pro X2 Pro XE 용 골프 레이저 거리계 거리 측정기 호환용 하드쉘 운반 케이스 거리계 커버",
+     "title:accessory"),                                                                  # 5697589841, JAWEGOLF
+    ("[보상판매] 보이스캐디 LASERPRO (레이저프로) 손떨림캔슬링 레이저 골프거리측정기", "title:trade_in"),  # 13869072690
+    # must not match: rangefinders sold with their case, a pack, the words' neighbours (all real titles)
+    ("캐논 파워샷 PowerShot 골프 거리측정기+하드쉘케이스+프리미엄 자석 케이스", None),        # 12291358609
+    ("[제핏] 비시크 골프거리측정기 + 하드케이스포함", None),                                  # 7073215624
+    ("[카네정품]부쉬넬 투어 V7 SHIFT 레이저 거리측정기 (전용 케이스 포함)+투어스테이지 골프공 3구", None),
+    ("볼빅 V2 디즈니 레인지파인더 골프 거리측정기 가죽케이스 포함", None),
+    ("캐디톡 미니온 99g 초경량 레이저 골프 거리측정기 듀오팩 1+1세트", None),
+    ("웰센스 골프거리측정기 블랙이글 제로 WS801 슬로프 삼각 측정 핀사커 졸트 미터 야드", None),
+    ("적외선 레이저 거리측정기 휴대용 골프거리측정기", None),   # 5449895381 Murray BD-40: no title word (known gap)
+    ("보이스캐디 레이저 골프거리측정기 + 실리콘커버 증정", None),                              # a gift cover
+])
+def test_laser_rangefinders_leave_out_builders_meters_covers_and_trade_ins(title, code):
+    assert Screen("50002814", namespace="fairwardgolf").check(
+        {"name": title, "category_id": "50002814", "product_id": "1", "store": {"channel_no": "2"}}) == code
+
+
+def _collected(pid):
+    with open(os.path.join(FX, "collected", f"{pid}.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def test_the_page_title_is_screened_like_the_listing_row():
+    """2026-11-30, 13086232982 (fixtures/collected): '[중고]' only in the page's name: the row passes, the page not."""
+    screen = Screen("50002814", namespace="fairwardgolf")
+    line = _collected("13086232982")
+    assert screen.check({**line["listing"], "key": line["key"]}) in (None, "already_published")
+    assert screen.page_title_hit(line) == ("title:used", "[중고] 당일출고 [카네] 2026 부쉬넬 투어 V7 쉬프트 거리측정기")
+    assert not screen.counts                                       # the job counts it as its not_taken event
+
+
+@pytest.mark.parametrize("pid, code", [
+    ("4975293319", "title:not_golf_laser"), ("5941843503", "title:accessory"), ("5697589841", "title:accessory"),
+    ("13869072690", "title:trade_in"),
+    ("12291358609", None), ("7073215624", None), ("12057643689", None), ("13098555543", None), ("10849485365", None),
+])
+def test_the_reviews_real_pages_through_the_page_title_screen(pid, code):
+    hit = Screen("50002814", namespace="fairwardgolf").page_title_hit(_collected(pid))
+    assert (hit and hit[0]) == code
+
+
+def test_the_page_title_screen_keeps_the_listings_store_and_stop_word_behaviour():
+    line = {"listing": {"category_id": "1", "store": {"slug": "makerstore"}},
+            "details": {"name": "드라이버 렌탈", "page_title": "중고 골프 : 중고샵"}, "specs": {"name": "드라이버"}}
+    rule = [{"code": "no_golf", "requires": [["골프"]], "tokens": [], "unless_stores": ["makerstore"]}]
+    screen = Screen("1", namespace="x", category_rules=rule, exclusions=load_exclusions())
+    assert screen.page_title_hit(line) == ("rental", "드라이버 렌탈")                  # the stop word, as a row's
+    line["details"]["name"] = "드라이버"
+    assert screen.page_title_hit(line) is None            # the maker's own store: as check(); page_title not read
+    line["listing"]["store"]["slug"] = "other"
+    assert screen.page_title_hit(line) == ("title:no_golf", "드라이버")
+    assert screen.check({"name": "드라이버", "category_id": "1", "store": {"slug": "other"}}) == "title:no_golf"

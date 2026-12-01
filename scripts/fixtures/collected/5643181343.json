@@ -1,0 +1,1344 @@
+{
+ "key": "fairwardgolf:naver:500010406:5643181343",
+ "listing": {
+  "product_id": "5643181343",
+  "nv_mid": "83187678491",
+  "link": "https://smartstore.naver.com/golfmax/products/5643181343",
+  "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션",
+  "store": {
+   "name": "골프맥스",
+   "slug": "golfmax",
+   "link": "https://smartstore.naver.com/golfmax",
+   "channel_no": "500010406",
+   "grade": "PREMIUM",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 340000,
+   "discounted_price": 199000,
+   "discount_ratio": 41,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 7,
+   "average_score": 5
+  },
+  "stock_quantity": 976,
+  "image": "https://shopping-phinf.pstatic.net/main_8318767/83187678491.1.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 3,
+  "seen_at": "2026-11-30T14:51:39+00:00",
+  "key": "fairwardgolf:naver:500010406:5643181343"
+ },
+ "details": {
+  "id": "5643181343",
+  "origin_product_id": "5618477306",
+  "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션",
+  "link": "https://smartstore.naver.com/golfmax/products/5643181343",
+  "catalog_id": "83187678491",
+  "catalog_link": "https://search.shopping.naver.com/catalog/83187678491",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 340000,
+   "discounted_price": 199000,
+   "discount_ratio": 41,
+   "seller_discount": 141000,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 21890,
+    "text_review": 500,
+    "photo_video_review": 1000,
+    "after_use_text_review": 500,
+    "after_use_photo_video_review": 1000,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 976,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20241129_140/17328477483188Akc3_JPEG/14920529368462519_1698282511.jpg",
+   "https://shop-phinf.pstatic.net/20210611_155/1623375084596QhGqa_JPEG/104757_15.jpg",
+   "https://shop-phinf.pstatic.net/20210611_159/1623375084751XI6il_JPEG/104757_16.jpg",
+   "https://shop-phinf.pstatic.net/20210611_109/16233750849400RHl2_JPEG/104757_17.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": "마이캐디",
+  "brand_id": null,
+  "manufacturer": "마이캐디",
+  "model_name": "ms2-bk",
+  "tags": [
+   "레이저거리측정기",
+   "골프거리측정기",
+   "골프라운딩",
+   "스크린골프",
+   "골프용품",
+   "골프선물",
+   "골프선물세트"
+  ],
+  "page_title": "마이캐디 스코프 MS2 레이저 거리측정기 (슬로프,졸트,생할방수 기능) 블랙 에디션",
+  "reviews": {
+   "count": 7,
+   "average_score": 5.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 7
+   },
+   "text_count": 1,
+   "photo_count": 6,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4971106891",
+     "score": 5,
+     "text": "매번 골프장 갈때 마다 잘 쓰고 있습니다.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260508_124/1778201142023MA26n_JPEG/1000022440.jpg"
+    },
+    {
+     "id": "4942432738",
+     "score": 5,
+     "text": "사용하는데 문제 없으며, 제품은 좀더 사용해봐야 알것같습니다.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260331_37/1774918951891bx18A_JPEG/KakaoTalk_20260331_100103701.jpg"
+    },
+    {
+     "id": "4492945941",
+     "score": 5,
+     "text": "빠른배송+생각치 않았던 파우치!!\n감동적인 진동 ㅎㅎㅎ\n대만족입니다!!",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240604_175/17174901561758g4eF_JPEG/KakaoTalk_20240604_173424653.jpg"
+    },
+    {
+     "id": "4493723283",
+     "score": 5,
+     "text": "작은사이즈.정확한거리 좋아요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240605_151/1717580277161xa0VX_JPEG/17175802334703040349771715525825.jpg"
+    },
+    {
+     "id": "4461722469",
+     "score": 5,
+     "text": "필드에서 두번 사용\n정확히 잘 작동합니다.\n가격도 저렴하고 만족합니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240414_139/1713103423628qyTDj_JPEG/1713103415785.jpg"
+    },
+    {
+     "id": "4456466158",
+     "score": 5,
+     "text": "아주마음어들어요~~~",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240405_38/1712280877684y2RKq_JPEG/1000009321.jpg"
+    },
+    {
+     "id": "4358315645",
+     "score": 5,
+     "text": "작은 크기에 가성비 좋습니다.",
+     "image": null
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": true,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<p align=\"center\">\n<img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/Z29sZm1heDEuZ29kb2hvc3RpbmcuY29tL2ltZy94bmVsbHMvbXMyLWJrXzAxLmpwZw==?token=445bc3645707469d5bf13e31d06f4cec\"  /><br />\n<img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/Z29sZm1heDEuZ29kb2hvc3RpbmcuY29tL2ltZy94bmVsbHMvbXMyLWJrXzAyLmpwZw==?token=37df3f250a908b6bf996ccbf96c3c2c0\"  />\n</p>",
+   "text": null,
+   "editor_type": "NONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20210611_259/1623375092216v9lL9_JPEG/p-5618477306-s-1-A-0.jpg",
+    "https://shop-phinf.pstatic.net/20210611_97/1623375092269ETFSv_JPEG/p-5618477306-s-1-A-1.jpg",
+    "https://shop-phinf.pstatic.net/20210611_270/1623375092265NiMGz_JPEG/p-5618477306-s-1-A-2.jpg",
+    "https://shop-phinf.pstatic.net/20210611_267/1623375092210jajpc_JPEG/p-5618477306-s-1-A-3.jpg",
+    "https://shop-phinf.pstatic.net/20210611_78/1623375092258BWrxN_JPEG/p-5618477306-s-1-A-4.jpg",
+    "https://shop-phinf.pstatic.net/20210611_195/1623375092216rX6j8_JPEG/p-5618477306-s-1-A-5.jpg",
+    "https://shop-phinf.pstatic.net/20210611_222/1623375092248C3ddf_JPEG/p-5618477306-s-1-A-6.jpg",
+    "https://shop-phinf.pstatic.net/20210611_189/1623375092208uClEz_JPEG/p-5618477306-s-1-A-7.jpg",
+    "https://shop-phinf.pstatic.net/20210611_199/1623375092255fR3yj_JPEG/p-5618477306-s-1-A-8.jpg",
+    "https://shop-phinf.pstatic.net/20210611_130/1623375092215NRBhC_JPEG/p-5618477306-s-1-A-9.jpg",
+    "https://shop-phinf.pstatic.net/20210611_179/1623375092219UMh9N_JPEG/p-5618477306-s-1-A-10.jpg",
+    "https://shop-phinf.pstatic.net/20210611_231/1623375092215ecVlc_JPEG/p-5618477306-s-1-A-11.jpg",
+    "https://shop-phinf.pstatic.net/20210611_22/1623375092210h96ms_JPEG/p-5618477306-s-1-A-12.jpg",
+    "https://shop-phinf.pstatic.net/20210611_227/1623375092209iLmWl_JPEG/p-5618477306-s-1-A-13.jpg",
+    "https://shop-phinf.pstatic.net/20210611_226/16233750922104YNuP_JPEG/p-5618477306-s-1-A-14.jpg"
+   ]
+  },
+  "notice": {
+   "type": "FASHION_ITEMS",
+   "items": [
+    {
+     "label": "종류",
+     "value": "거리측정기",
+     "is_see_description": false
+    },
+    {
+     "label": "소재",
+     "value": "플라스틱 외",
+     "is_see_description": false
+    },
+    {
+     "label": "치수",
+     "value": "95X68X37 mm",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "마이캐디",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국",
+     "is_see_description": false
+    },
+    {
+     "label": "취급시 주의사항",
+     "value": "사람을 향해 조사하지 마십시오",
+     "is_see_description": false
+    },
+    {
+     "label": "품질보증기준",
+     "value": "관련법 및 소비자 분쟁해결 기준에 따름",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3500원 (최초 배송비 무료인 경우 7000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "마이캐디",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "마이캐디",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "ms2-bk",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "중국",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "500010406",
+   "uid": "2sWDvP3DCX141Lj2CQSXl",
+   "name": "골프맥스",
+   "slug": "golfmax",
+   "link": "https://smartstore.naver.com/golfmax",
+   "type": "smart_store",
+   "grade": "FIRST",
+   "sale_count": 2429,
+   "merchant_id": "500010406",
+   "business": {
+    "legal_name": "(주)골프맥스",
+    "representative": "박동준",
+    "type": "CORPORATION",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "5643181343",
+  "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션",
+  "link": "https://smartstore.naver.com/golfmax/products/5643181343",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "5643181343"
+   },
+   {
+    "label": "제조사",
+    "value": "마이캐디"
+   },
+   {
+    "label": "브랜드",
+    "value": "마이캐디"
+   },
+   {
+    "label": "모델명",
+    "value": "ms2-bk"
+   },
+   {
+    "label": "원산지",
+    "value": "중국"
+   },
+   {
+    "label": "제조일자",
+    "value": "2021.05.27."
+   },
+   {
+    "label": "종류",
+    "value": "레이저형"
+   },
+   {
+    "label": "부가기능",
+    "value": "방수, 레이저사용, 비거리측정, 배터리잔량표시, 충전식, 졸트(진동)기능, 거리보정기능, 핀시커(근거리우선), 연속스캔"
+   },
+   {
+    "label": "배터리",
+    "value": "CR배터리"
+   },
+   {
+    "label": "출시",
+    "value": "2021년형"
+   },
+   {
+    "label": "무게",
+    "value": "141g"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "마이캐디",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "마이캐디",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "ms2-bk",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "중국",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 976,
+   "option_groups": [
+    {
+     "id": "5201803387",
+     "name": "색상",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "18240648170",
+     "name": "블랙",
+     "options": [
+      "블랙"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 976,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2021-06-11"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": "제주 추가 4,000원, 제주 외 도서지역 추가 4,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": 4000,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.1560847,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.3.(목)",
+    "arrival_probability": 91,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": "60917278172",
+   "nsin": "N000032845340"
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [
+    {
+     "value": {
+      "min": 141.0,
+      "max": 141.0
+     },
+     "unit": "g",
+     "matched": "141g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "무게: 141g",
+     "source": "specs",
+     "locator": {
+      "block": "상품정보",
+      "row": 10
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "18240648170"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [
+    {
+     "values": [
+      95.0,
+      68.0,
+      37.0
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "95X68X37 mm",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "치수: 95X68X37 mm",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "18240648170"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-11-30T15:41:01Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 199000,
+  "variants": [
+   {
+    "id": "18240648170",
+    "name": "블랙",
+    "options": [
+     "블랙"
+    ],
+    "extra_price": 0,
+    "price": 199000,
+    "price_in_name": null,
+    "stock_quantity": 976,
+    "is_available": true
+   }
+  ],
+  "available": 1,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "18240648170",
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 141.0,
+      "max": 141.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "무게: 141g",
+     "from": "specs",
+     "locator": {
+      "block": "상품정보",
+      "row": 10
+     },
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "flags": [],
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "18240648170"
+      ]
+     },
+     "also": 0
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": [
+    {
+     "values": [
+      95.0,
+      68.0,
+      37.0
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "95X68X37 mm",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "치수: 95X68X37 mm",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "18240648170"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ]
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "5643181343",
+   "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션",
+   "link": "https://smartstore.naver.com/golfmax/products/5643181343"
+  },
+  "summary": {
+   "count": 7,
+   "average_score": 5.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 7
+   },
+   "text_count": 1,
+   "photo_count": 6,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4971106891",
+     "score": 5,
+     "text": "매번 골프장 갈때 마다 잘 쓰고 있습니다.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260508_124/1778201142023MA26n_JPEG/1000022440.jpg"
+    },
+    {
+     "id": "4942432738",
+     "score": 5,
+     "text": "사용하는데 문제 없으며, 제품은 좀더 사용해봐야 알것같습니다.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260331_37/1774918951891bx18A_JPEG/KakaoTalk_20260331_100103701.jpg"
+    },
+    {
+     "id": "4492945941",
+     "score": 5,
+     "text": "빠른배송+생각치 않았던 파우치!!\n감동적인 진동 ㅎㅎㅎ\n대만족입니다!!",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240604_175/17174901561758g4eF_JPEG/KakaoTalk_20240604_173424653.jpg"
+    },
+    {
+     "id": "4493723283",
+     "score": 5,
+     "text": "작은사이즈.정확한거리 좋아요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240605_151/1717580277161xa0VX_JPEG/17175802334703040349771715525825.jpg"
+    },
+    {
+     "id": "4461722469",
+     "score": 5,
+     "text": "필드에서 두번 사용\n정확히 잘 작동합니다.\n가격도 저렴하고 만족합니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240414_139/1713103423628qyTDj_JPEG/1713103415785.jpg"
+    },
+    {
+     "id": "4456466158",
+     "score": 5,
+     "text": "아주마음어들어요~~~",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240405_38/1712280877684y2RKq_JPEG/1000009321.jpg"
+    },
+    {
+     "id": "4358315645",
+     "score": 5,
+     "text": "작은 크기에 가성비 좋습니다.",
+     "image": null
+    }
+   ]
+  },
+  "mode": "small_source",
+  "count": 7,
+  "scanned": 7,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 7,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "4971106891",
+    "score": 5,
+    "text": "매번 골프장 갈때 마다 잘 쓰고 있습니다.",
+    "created_at": "2026-05-08T00:45:59Z",
+    "type": "AFTER_USE",
+    "content_type": "PHOTO",
+    "option": "색상: 블랙",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "jeld***",
+     "profile_image": "https://phinf.pstatic.net/contact/20210610_14/16232844989377Sry1_JPEG/KakaoTalk_20210312_164503905.jpg"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260508_124/1778201142023MA26n_JPEG/1000022440.jpg",
+      "width": 3000,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260508_116/1778201150240ygCG5_JPEG/1000022442.jpg",
+      "width": 3000,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260508_153/1778201152072E5a1Q_JPEG/1000022441.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5643181343",
+     "origin_product_id": "5618477306",
+     "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4942432738",
+    "score": 5,
+    "text": "사용하는데 문제 없으며, 제품은 좀더 사용해봐야 알것같습니다.",
+    "created_at": "2026-03-31T01:02:40Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: 블랙",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "jeld***",
+     "profile_image": "https://phinf.pstatic.net/contact/20210610_14/16232844989377Sry1_JPEG/KakaoTalk_20210312_164503905.jpg"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260331_37/1774918951891bx18A_JPEG/KakaoTalk_20260331_100103701.jpg",
+      "width": 3000,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260331_264/1774918951670bU9oL_JPEG/KakaoTalk_20260331_100103701_02.jpg",
+      "width": 3000,
+      "height": 4000
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260331_76/1774918951815FERki_JPEG/KakaoTalk_20260331_100103701_01.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5643181343",
+     "origin_product_id": "5618477306",
+     "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4493723283",
+    "score": 5,
+    "text": "작은사이즈.정확한거리 좋아요",
+    "created_at": "2024-06-05T09:38:05Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: 블랙",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "bit7***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240605_151/1717580277161xa0VX_JPEG/17175802334703040349771715525825.jpg",
+      "width": 4000,
+      "height": 3000
+     }
+    ],
+    "product": {
+     "id": "5643181343",
+     "origin_product_id": "5618477306",
+     "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4492945941",
+    "score": 5,
+    "text": "빠른배송+생각치 않았던 파우치!!\n감동적인 진동 ㅎㅎㅎ\n대만족입니다!!",
+    "created_at": "2024-06-04T08:36:07Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: 블랙",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "ruda*****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240604_175/17174901561758g4eF_JPEG/KakaoTalk_20240604_173424653.jpg",
+      "width": 2252,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5643181343",
+     "origin_product_id": "5618477306",
+     "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4461722469",
+    "score": 5,
+    "text": "필드에서 두번 사용\n정확히 잘 작동합니다.\n가격도 저렴하고 만족합니다",
+    "created_at": "2024-04-14T14:04:29Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: 블랙",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "cywg***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240414_139/1713103423628qyTDj_JPEG/1713103415785.jpg",
+      "width": 2252,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5643181343",
+     "origin_product_id": "5618477306",
+     "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4456466158",
+    "score": 5,
+    "text": "아주마음어들어요~~~",
+    "created_at": "2024-04-05T01:34:44Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "색상: 블랙",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "jwk1***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240405_38/1712280877684y2RKq_JPEG/1000009321.jpg",
+      "width": 2252,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5643181343",
+     "origin_product_id": "5618477306",
+     "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4358315645",
+    "score": 5,
+    "text": "작은 크기에 가성비 좋습니다.",
+    "created_at": "2023-10-27T06:38:15Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "색상: 블랙",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "feel****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "5643181343",
+     "origin_product_id": "5618477306",
+     "name": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+    },
+    "likes": null,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 4,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241129_140/17328477483188Akc3_JPEG/14920529368462519_1698282511.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241129_140/17328477483188Akc3_JPEG/14920529368462519_1698282511.jpg",
+    "source_sha256": "2ee0730debb860ec708ed0f17861d1d3b7bb62ddb6398ed88b409abaf72234ae",
+    "source_bytes": 96369,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-5643181343-001-451433f9cae98f5e.webp",
+    "sha256": "451433f9cae98f5ea6624b973c1e78db1a2036186eb02ecfbc51e1ba1e137c11",
+    "bytes": 24636,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20210611_155/1623375084596QhGqa_JPEG/104757_15.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20210611_155/1623375084596QhGqa_JPEG/104757_15.jpg",
+    "source_sha256": "c3eb5eae94b75877efb9b8191949c4ea635218495d17df060dd12b06c4a59479",
+    "source_bytes": 42379,
+    "source_format": "JPEG",
+    "source_width": 500,
+    "source_height": 500,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-5643181343-002-55f3460e959da4ee.webp",
+    "sha256": "55f3460e959da4ee6feba688f15ff4bc3987639b121e689670f776b7e6d3c166",
+    "bytes": 13526,
+    "width": 500,
+    "height": 500,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20210611_159/1623375084751XI6il_JPEG/104757_16.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20210611_159/1623375084751XI6il_JPEG/104757_16.jpg",
+    "source_sha256": "e74f9fcf0bad15675feb9f052989a7dc6751a74a0e32deed3fd809185fc5c41a",
+    "source_bytes": 32523,
+    "source_format": "JPEG",
+    "source_width": 640,
+    "source_height": 320,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-5643181343-003-d8c06e1c369d0ca0.webp",
+    "sha256": "d8c06e1c369d0ca0e830eb4e03c62855a077a245c665973b4114e447cb8447ca",
+    "bytes": 10980,
+    "width": 640,
+    "height": 320,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20210611_109/16233750849400RHl2_JPEG/104757_17.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20210611_109/16233750849400RHl2_JPEG/104757_17.jpg",
+    "source_sha256": "bed88b4c3802f6da69418643e3226c7b7469fb1679421cbde9f4481cf8f5649a",
+    "source_bytes": 38119,
+    "source_format": "JPEG",
+    "source_width": 720,
+    "source_height": 360,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-5643181343-004-abd5a5a84b5087f5.webp",
+    "sha256": "abd5a5a84b5087f5633bfa8212353a071b19a0852454ca005c6f90a6dfa6d9c4",
+    "bytes": 12220,
+    "width": 720,
+    "height": 360,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 4
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "4971106891",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260508_124/1778201142023MA26n_JPEG/1000022440.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260508_124/1778201142023MA26n_JPEG/1000022440.jpg",
+    "source_sha256": "267d0e379b6532fe5a2f8b1dd1bc24e1974e812f5acad232e6b902b7a976363c",
+    "source_bytes": 2898938,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-f4fbf95a3dd826db.webp",
+    "sha256": "f4fbf95a3dd826db815bc08bc90b9d3fae1d4cd0ed7cd2fd307ea04e660b0eef",
+    "bytes": 74464,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4971106891",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260508_116/1778201150240ygCG5_JPEG/1000022442.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260508_116/1778201150240ygCG5_JPEG/1000022442.jpg",
+    "source_sha256": "f5b679919742cc8c609ccdd9a02d08c4d054fc7ca748875683a1677f7aee51eb",
+    "source_bytes": 2702094,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-3142f3e167a13982.webp",
+    "sha256": "3142f3e167a1398237fc71184d85b69bbcf02074ec4742b80a7d87ffe4116de9",
+    "bytes": 31172,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4971106891",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260508_153/1778201152072E5a1Q_JPEG/1000022441.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260508_153/1778201152072E5a1Q_JPEG/1000022441.jpg",
+    "source_sha256": "019646007fb94082f6a715e51f56bf2e872e3df49e16b34796e502a4c9374945",
+    "source_bytes": 2959708,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-514a062d44261df3.webp",
+    "sha256": "514a062d44261df3341dd3d16e1611a3a8b04aae8ede01e99c6e03c52cc163be",
+    "bytes": 35724,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4971106891",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20210610_14/16232844989377Sry1_JPEG/KakaoTalk_20210312_164503905.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20210610_14/16232844989377Sry1_JPEG/KakaoTalk_20210312_164503905.jpg",
+    "source_sha256": "dc6bfa28d35e10a2d8ac102d2faf533162769f46e8e5235fa9d15fb7be2d394b",
+    "source_bytes": 1046163,
+    "source_format": "JPEG",
+    "source_width": 1812,
+    "source_height": 1250,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-avatar-aeb97d0ab48b12f0.webp",
+    "sha256": "aeb97d0ab48b12f003dccf61ef478ab989190e4057356f5f04fd775bc31db31d",
+    "bytes": 71274,
+    "width": 1024,
+    "height": 706,
+    "quality": 85
+   },
+   {
+    "review_id": "4942432738",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260331_37/1774918951891bx18A_JPEG/KakaoTalk_20260331_100103701.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260331_37/1774918951891bx18A_JPEG/KakaoTalk_20260331_100103701.jpg",
+    "source_sha256": "267d0e379b6532fe5a2f8b1dd1bc24e1974e812f5acad232e6b902b7a976363c",
+    "source_bytes": 2898938,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-f4fbf95a3dd826db.webp",
+    "sha256": "f4fbf95a3dd826db815bc08bc90b9d3fae1d4cd0ed7cd2fd307ea04e660b0eef",
+    "bytes": 74464,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4942432738",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260331_264/1774918951670bU9oL_JPEG/KakaoTalk_20260331_100103701_02.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260331_264/1774918951670bU9oL_JPEG/KakaoTalk_20260331_100103701_02.jpg",
+    "source_sha256": "f5b679919742cc8c609ccdd9a02d08c4d054fc7ca748875683a1677f7aee51eb",
+    "source_bytes": 2702094,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-3142f3e167a13982.webp",
+    "sha256": "3142f3e167a1398237fc71184d85b69bbcf02074ec4742b80a7d87ffe4116de9",
+    "bytes": 31172,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4942432738",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260331_76/1774918951815FERki_JPEG/KakaoTalk_20260331_100103701_01.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260331_76/1774918951815FERki_JPEG/KakaoTalk_20260331_100103701_01.jpg",
+    "source_sha256": "019646007fb94082f6a715e51f56bf2e872e3df49e16b34796e502a4c9374945",
+    "source_bytes": 2959708,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-514a062d44261df3.webp",
+    "sha256": "514a062d44261df3341dd3d16e1611a3a8b04aae8ede01e99c6e03c52cc163be",
+    "bytes": 35724,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "url": "https://phinf.pstatic.net/contact/20210610_14/16232844989377Sry1_JPEG/KakaoTalk_20210312_164503905.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20210610_14/16232844989377Sry1_JPEG/KakaoTalk_20210312_164503905.jpg",
+    "source_sha256": "dc6bfa28d35e10a2d8ac102d2faf533162769f46e8e5235fa9d15fb7be2d394b",
+    "source_bytes": 1046163,
+    "source_format": "JPEG",
+    "source_width": 1812,
+    "source_height": 1250,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-avatar-aeb97d0ab48b12f0.webp",
+    "sha256": "aeb97d0ab48b12f003dccf61ef478ab989190e4057356f5f04fd775bc31db31d",
+    "bytes": 71274,
+    "width": 1024,
+    "height": 706,
+    "quality": 85,
+    "review_id": "4942432738",
+    "kind": "review-avatar",
+    "from_video": false
+   },
+   {
+    "review_id": "4493723283",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240605_151/1717580277161xa0VX_JPEG/17175802334703040349771715525825.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240605_151/1717580277161xa0VX_JPEG/17175802334703040349771715525825.jpg",
+    "source_sha256": "01e46ecfe31e4d44bd87905bb2ae272e4549d9b02d2c991987b30e86d1ffe924",
+    "source_bytes": 3122783,
+    "source_format": "JPEG",
+    "source_width": 4000,
+    "source_height": 3000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-1478f451318e366e.webp",
+    "sha256": "1478f451318e366e1efd86cebe1f88ddf4913a0be84afe838876bcf7109cee47",
+    "bytes": 59962,
+    "width": 1024,
+    "height": 768,
+    "quality": 85
+   },
+   {
+    "review_id": "4492945941",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240604_175/17174901561758g4eF_JPEG/KakaoTalk_20240604_173424653.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240604_175/17174901561758g4eF_JPEG/KakaoTalk_20240604_173424653.jpg",
+    "source_sha256": "38d83178fbe6a32d76abeb75ad3a4ed11ecaf1127d076493b3b97fb607cd0590",
+    "source_bytes": 2480240,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-49ed216982367f08.webp",
+    "sha256": "49ed216982367f08970efaf80c1af857ed0de6278c09e9d442bc11de063e0277",
+    "bytes": 93912,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4461722469",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240414_139/1713103423628qyTDj_JPEG/1713103415785.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240414_139/1713103423628qyTDj_JPEG/1713103415785.jpg",
+    "source_sha256": "89e03ccd73360bd4a3622acaa975885650ac321652ae6c3abb49f005da76a07a",
+    "source_bytes": 3203268,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-ddcc63fd2de42193.webp",
+    "sha256": "ddcc63fd2de4219393d9ae2a12742d1cc5b9b15e645852c8ff5e9daa09e6e144",
+    "bytes": 60796,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4456466158",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240405_38/1712280877684y2RKq_JPEG/1000009321.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240405_38/1712280877684y2RKq_JPEG/1000009321.jpg",
+    "source_sha256": "217c485631e7572c567151b12cd6f86a3671b709cc657c608d988287d8673258",
+    "source_bytes": 3752524,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5643181343/fairwardgolf-review-image-c8d0bb7e0dfb5d8d.webp",
+    "sha256": "c8d0bb7e0dfb5d8df7e6e07bc25906bf51d465ed4c3a93d6a5d99820b1117deb",
+    "bytes": 132772,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

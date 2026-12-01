@@ -1,0 +1,508 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101764337:7858513645",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (rating_only 1, short 1); 0 trimmed"
+  },
+  {
+   "code": "title_names_one_variant",
+   "detail": "210"
+  },
+  {
+   "code": "specs_name_one_variant",
+   "detail": "모델명 PF210: 210"
+  },
+  {
+   "code": "paid_addons_left_out",
+   "detail": "1 paid add-ons"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 25000 KRW"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  },
+  {
+   "code": "battery_picklist_overruled",
+   "detail": "removable: spec 배터리:내장배터리 vs 3V,CR2 x 1"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (description_image: 3V,CR2 x 1; spec_overruled: 배터리:내장배터리; title: 샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/allyouwant303/products/7858513645",
+  "channel_no": "101764337",
+  "product_id": "7858513645",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기",
+  "brand_ko": "샤오미",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "모델",
+    "values_ko": [
+     "PF210(블루)",
+     "PF2E(화이트)"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"PF210(블루)\"]",
+    "naver_variant_id": "28546811085",
+    "options_ko": [
+     "PF210(블루)"
+    ],
+    "price_krw": 72500,
+    "price_usd": "72.50",
+    "sku": "FW-a7609b9f52e3493be3330a7e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"PF2E(화이트)\"]",
+    "naver_variant_id": "28546811086",
+    "options_ko": [
+     "PF2E(화이트)"
+    ],
+    "price_krw": 72500,
+    "price_usd": "72.50",
+    "sku": "FW-82ddec71b8a873ff2774e1af",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 72500,
+   "original_krw": 74100,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "샤오미"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "샤오미"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "PF210"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "USB충전식, 레이저사용, 손떨림보정, LCD화면, 배터리잔량표시"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "164g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.0,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "4528638367",
+    "score": 4,
+    "text_ko": "",
+    "created_at": "2024-08-01T00:37:19Z",
+    "writer": "psji*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 0,
+    "text_original_ko": "제품은 가성비가 좋습니다 배송은 빠르지 않습니다",
+    "text_cut": [
+     "price",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4201128970",
+    "score": 4,
+    "text_ko": "가성비가 우수합니다.",
+    "created_at": "2023-03-02T07:42:45Z",
+    "writer": "ks****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-001-b13eea3d881bcbab.webp",
+    "sha256": "b13eea3d881bcbab8b6d3066433a96aec4f0f83aba42c4956659c040400eab61",
+    "width": 280,
+    "height": 280
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-002-bef64002301b2f37.webp",
+    "sha256": "bef64002301b2f3741dd71092061759fd9d8c424336a992c1655c684a411a07e",
+    "width": 1381,
+    "height": 986
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-003-32f8c4ec8cc41d1f.webp",
+    "sha256": "32f8c4ec8cc41d1fa4b8b4964304a17fdd9e7c08b6e092e44e15fbf6d5b1853d",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-004-4d4417ed0730899f.webp",
+    "sha256": "4d4417ed0730899fcdf442f33b2f4f5eb90964e7c45d720c3a38c335ed270fa1",
+    "width": 1500,
+    "height": 1456
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-005-690da098e6ef2f92.webp",
+    "sha256": "690da098e6ef2f92d212bd7f4d0305a23c7be043c815c355386ac1fd7fa9331a",
+    "width": 1429,
+    "height": 1115
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-006-f6449f155fd256c4.webp",
+    "sha256": "f6449f155fd256c4187b6ebcba9f06872e048f46198579b1bfaf90730a460503",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-007-21d443a9b3d6fa54.webp",
+    "sha256": "21d443a9b3d6fa5459a6db3143a40d936e08b1c69a21a41ccd2c3ad6e790e244",
+    "width": 1398,
+    "height": 1500
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-008-05166216ae253712.webp",
+    "sha256": "05166216ae253712a77e0d9c66392ed365c6b8173012af3ce60d07342a6fb560",
+    "width": 1480,
+    "height": 1500
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-009-2b382a9dcf32f989.webp",
+    "sha256": "2b382a9dcf32f9899af4c83887d4c78ef22d0335b03ff0a5ddfd2fe002822e1e",
+    "width": 970,
+    "height": 600
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/7858513645/fairwardgolf-7858513645-010-6e2551c4e1fae12f.webp",
+    "sha256": "6e2551c4e1fae12f132604331b45e276e330c4c335003a27c982464392d0171e",
+    "width": 1500,
+    "height": 1500
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "PAID",
+   "base_fee": 25000,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": 10000,
+   "extra_fee_area3": 5000,
+   "policy_text": "제주 추가 10,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 3.6666667,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주/도서산간지역은 추가배송비가 발생할 수 있습니다."
+  },
+  "description_ko": "샤오미 차쉬넬 MILESEEY 골프거리 레이저 측정기(배터리 포함, 케이스 별매)\n\nPF210\n\nPF2E",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20230103_28/1672747309401ztDrO_JPEG/61gykKRpurL._AC_SL1000_.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230113_43/16736158923569UDdY_JPEG/1731907995.g_600-w-st_g.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230113_300/1673615584043K5Up0_JPEG/157233700729857087a5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230113_271/16736155869315dF8t_JPEG/157233700731448be5db.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230113_235/1673615585705Lb5Vx_JPEG/1572337007314bb7cf51.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230113_70/1673615588179gb6eJ_JPEG/15723370073140b0cd20.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230113_195/1673615590074rRFuI_JPEG/1572337007314fb97b47.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230113_1/16736155914450gsl2_JPEG/157233700731482f9658.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230113_47/1673615597808HowMd_JPEG/15723370073148bb3fa7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230103_154/1672747366307dL5FF_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "description_image",
+     "text": "3V,CR2 x 1"
+    },
+    {
+     "where": "spec_overruled",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:dcdcaccc6fa044c0",
+   "kind": "title",
+   "ko": "샤오미 차쉬넬 PF210 골프 레이저 측정기 망원경 골프 초소형거리측정기"
+  },
+  {
+   "id": "brand:7c884bc2f113564c",
+   "kind": "brand",
+   "ko": "샤오미"
+  },
+  {
+   "id": "option_name:f9f4d4113aa12904",
+   "kind": "option_name",
+   "ko": "모델"
+  },
+  {
+   "id": "option_value:2d6220821b8c3a3e",
+   "kind": "option_value",
+   "ko": "PF210(블루)"
+  },
+  {
+   "id": "option_value:a66249ebc778a885",
+   "kind": "option_value",
+   "ko": "PF2E(화이트)"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:7c884bc2f113564c",
+   "kind": "spec_value",
+   "ko": "샤오미"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:140c606c04631c52",
+   "kind": "spec_value",
+   "ko": "PF210"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:c7e1981a84a26416",
+   "kind": "spec_value",
+   "ko": "USB충전식, 레이저사용, 손떨림보정, LCD화면, 배터리잔량표시"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:02cc36c5d2264f31",
+   "kind": "spec_value",
+   "ko": "164g"
+  },
+  {
+   "id": "review:afc94f3502204c32",
+   "kind": "review",
+   "ko": "가성비가 우수합니다."
+  }
+ ]
+}

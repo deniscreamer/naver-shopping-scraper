@@ -349,3 +349,35 @@ def test_a_review_asking_about_the_sellers_promotion_and_next_day_delivery():
     # a won amount beside a gift is no promotion question by itself (a golf set's review in the corpus names the clubs)
     assert "골프채세트" in R.clean("골프채세트만 159만원에 파는것 살까 하다가 사은품으로 주다기에 샀는데 구성이 좀 그렇네요",
                                     False, GOLF).text
+
+
+def _collected_review(product_id, review_id):
+    """A buyer's review text as collected (fixtures/collected/<id>.json, the 92 published rangefinders, 2026-11-30)."""
+    with open(os.path.join(HERE, "fixtures", "collected", f"{product_id}.json"), encoding="utf-8") as f:
+        results = json.load(f)["reviews"]["results"]
+    return next(r["text"] for r in results if str(r["id"]) == review_id)
+
+
+def test_the_published_rangefinders_review_findings_on_the_collected_reviews():
+    # 11785036199's review 4782547530: the missing freebie, then asking the seller to send the massager along
+    v = R.clean(_collected_review("11785036199", "4782547530"), False, RANGEFINDERS)
+    assert v.text == "거리측정도 편하고 정확합니다" and "gift" in v.cut
+    # 12291358609's review 4938120627: "a 32GB memory card and even a cap!" goes, the camera's own words stay
+    v = R.clean(_collected_review("12291358609", "4938120627"), False, RANGEFINDERS)
+    assert v.text == "작은사이즈, 충전식 2배 디지털 줌, 손떨방 부쉬넬 쓰다가 넘어왔습니다." and v.cut == ["gift"]
+    # 13636083289's review 5067894747: "예상했던" goes with the delivery it qualified (it was left alone on its line)
+    v = R.clean(_collected_review("13636083289", "5067894747"), False, RANGEFINDERS)
+    assert v.text.startswith("MATE X 거리측정기와 파우치") and "예상" not in v.text
+
+
+def test_a_request_or_an_exclamation_about_the_product_stays():
+    # a request without 같이 / 함께 is a complaint or a wish about the product (6728924905's missing clubs, the rain
+    # suit's vents of 6679598683), and a request naming the product stays
+    assert R.clean("아이언8개와 우드만 왔어요. 3개 더 보내주세요", False, GOLF).text.endswith("3개 더 보내주세요")
+    assert R.clean("트임을 상하의 몇군데 넣어주세요", False, "50002816").text == "트임을 상하의 몇군데 넣어주세요"
+    assert "보내주세요" in R.clean("불량 제품이라 교환해서 같이 보내주세요", False, RANGEFINDERS).text
+    # "X에 Y까지!" of the product's features or a quality stays (10285353068's review, a long-sleeve top)
+    assert R.clean("거리측정에 슬로프까지! 만족해요", False, RANGEFINDERS).text == "거리측정에 슬로프까지! 만족해요"
+    assert R.clean("적당한 길이에 편안하기까지!", False, "50002796").text == "적당한 길이에 편안하기까지!"
+    # what the buyer expected of the product stays
+    assert R.clean("생각했던 디자인이에요. 측정 정확해요", False, RANGEFINDERS).text == "생각했던 디자인이에요. 측정 정확해요"

@@ -1,0 +1,387 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500014455:6202633616",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "4 of 4 kept (full 4); 2 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  },
+  {
+   "code": "description_tiles_include_banners",
+   "detail": "sbgolf_holiday_20251003.jpg"
+  },
+  {
+   "code": "battery_from_images",
+   "detail": "리튬CR2(3V)"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (title: 보이스캐디/L5 레이저 거리측정기 스타워즈; description_image: 리튬CR2(3V))"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/sbgolf/products/6202633616",
+  "channel_no": "500014455",
+  "product_id": "6202633616",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "보이스캐디/L5 레이저 거리측정기 스타워즈",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"(L5)\"]",
+    "naver_variant_id": "34877731522",
+    "options_ko": [],
+    "price_krw": 159000,
+    "price_usd": "159.00",
+    "sku": "FW-d61aa656915485543f7ea004",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 156.0,
+       "max": 156.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "크기: 가로×세로×두께:약39.2×72×107.9(mm)/ 중량:약156(g)",
+      "from": "notice",
+      "locator": {
+       "block": "items",
+       "row": 2
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": true,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": [
+        "34877731522"
+       ]
+      },
+      "also": 0,
+      "compared": {
+       "value": 156,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 159000,
+   "original_krw": 159000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "L5레이저거리측정기"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.7,
+   "count": 30
+  },
+  "reviews": [
+   {
+    "id": "4953678142",
+    "score": 5,
+    "text_ko": "이번주 금욜에 란딩 잡혔는데, 이제는 거리측정기가 있어야겠다 싶었어요. 검색중에 지금 딱 이벤트로 행사를 하고 있어서 스타워즈 매니아로써 이거다 싶었죠.\n역시 받아보니 잘 구매했네요.\n본체도 케이스도 너무 이뽀요",
+    "created_at": "2026-04-14T09:40:00Z",
+    "writer": "kuma*****",
+    "photos": [
+     "collected/50002788-fixtures/images/6202633616/fairwardgolf-review-image-0e79d074d4b5e333.webp",
+     "collected/50002788-fixtures/images/6202633616/fairwardgolf-review-image-60137b4eec13b7e9.webp",
+     "collected/50002788-fixtures/images/6202633616/fairwardgolf-review-image-3313f5c7300b475a.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 57,
+    "text_original_ko": "이번주 금욜에 란딩 잡혔는데, 이제는 거리측정기가 있어야겠다 싶었어요. 검색중에 지금 딱 이벤트로 행사를 하고 있어서 스타워즈 매니아로써 이거다 싶었죠~~\n역시 받아보니 잘 구매했네요~\n본체도 케이스도 너무 이뽀요 ㅎㅎ"
+   },
+   {
+    "id": "4404538241",
+    "score": 5,
+    "text_ko": "내돈내산 리뷰입니다\n현재 캐디로 일하고 있습니다.\n전에 사용했던 L5로 재구매를 하고 싶었는데 한정판이 있어 구매하였습니다\n물론 더 좋은 신상품이 있겠지만 전에 사용했을 때 너무 좋았던 장점과, 확신이 있어 구매를 했습니다\nL5는 손떨림 보정은 물론, 진동을 통해 거리 측정이 되었는지 확인이 가능하며 슬로프 기능을 통해 더욱 정확한 거리를 파악하여 손님들께 정확한 정보를 드릴 수 있었습니다\n스타워즈를 좋아하지는 않지만 보다시피 색감과 디자인이 너무 예뻐서 이 거리측정기를 보자마자 골프장 인싸가 될 수 있을거라고 생각합니다\n거리측정기를 구매하실 생각이 있으신 분들은 이 제품을 추천드립니다\n예쁘고 귀여운 디자인의 한정판 거리측정기 너무 추천합니다\n정말 정말 찐 후기 입니다!",
+    "created_at": "2024-01-10T04:31:39Z",
+    "writer": "engy***",
+    "photos": [
+     "collected/50002788-fixtures/images/6202633616/fairwardgolf-review-image-f039cd7ad3841155.webp",
+     "collected/50002788-fixtures/images/6202633616/fairwardgolf-review-image-76712e8862a68e45.webp",
+     "collected/50002788-fixtures/images/6202633616/fairwardgolf-review-image-abaaa19ac75ac2aa.webp",
+     "collected/50002788-fixtures/images/6202633616/fairwardgolf-review-image-47d2965dc9d8336e.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "내돈내산 리뷰입니다\n현재 캐디로 일하고 있습니다.\n전에 사용했던 L5로 재구매를 하고 싶었는데 한정판이 있어 구매하였습니다\n물론 더 좋은 신상품이 있겠지만 전에 사용했을 때 너무 좋았던 장점과, 확신이 있어 구매를 했습니다\nL5는 손떨림 보정은 물론, 진동을 통해 거리 측정이 되었는지 확인이 가능하며 슬로프 기능을 통해 더욱 정확한 거리를 파악하여 손님들께 정확한 정보를 드릴 수 있었습니다\n스타워즈를 좋아하지는 않지만 보다시피 색감과 디자인이 너무 예뻐서 이 거리측정기를 보자마자 골프장 인싸가 될 수 있을거라고 생각합니다\n거리측정기를 구매하실 생각이 있으신 분들은 이 제품을 추천드립니다\n합리적인 가격으로 예쁘고 귀여운 디자인의 한정판 거리측정기 너무 추천합니다\n(센스있는 사장님의 배터리까지 포함되어 있네요^^)\n정말 정말 찐 후기 입니다!!",
+    "text_cut": [
+     "price",
+     "battery_in_box"
+    ]
+   },
+   {
+    "id": "4363239063",
+    "score": 5,
+    "text_ko": "보이스캐디 스타워즈 디자인이 취향저격이라\nl6가 나왔음에도 l5를 구매했습니다\n성능은 조금 떨어지더라도 이뻐야 더 가지고 나갈것 같기도하고요 보이스캐디 기본성능을 믿고\n재미있게 노캐디 골프 즐기겠습니다",
+    "created_at": "2023-11-04T11:15:52Z",
+    "writer": "kdh3***",
+    "photos": [
+     "collected/50002788-fixtures/images/6202633616/fairwardgolf-review-image-43b30bddcf4bac31.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 96
+   },
+   {
+    "id": "4452285347",
+    "score": 5,
+    "text_ko": "거리도 잘찍히고 가볍고\n일단 외관이 예쁜데 거기다가\n사용하는데도 완벽하니 5점줍니다.\n아주 활용도짱! 입니다",
+    "created_at": "2024-03-29T01:23:13Z",
+    "writer": "lhy8***",
+    "photos": [],
+    "avatar": null,
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 71,
+    "text_original_ko": "거리도 잘찍히고 가볍고 \n일단 외관이 예쁜데 거기다가 \n사용하는데도 완벽하니 5점줍니다~~\n아주 가성비 짱!!활용도짱!!!입니다",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/6202633616/fairwardgolf-6202633616-001-de94ceb93c578e9d.webp",
+    "sha256": "de94ceb93c578e9d1fb5405bc4cf7c5caa344efb0d6ca3869da7ab4b3894d56f",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "100,000원 이상 구매 시 무료",
+   "lead_time": {
+    "seller_average_days": 1.4738562,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261019_141/1792396478251yOBld_JPEG/p-6173233889-s-13-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20261019_258/1792396478247mSUIo_JPEG/p-6173233889-s-13-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20261019_178/179239647825081hjH_JPEG/p-6173233889-s-13-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20261019_227/17923964782485YKvj_JPEG/p-6173233889-s-13-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20261019_52/17923964782528RQqz_JPEG/p-6173233889-s-13-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20261019_10/1792396478243E8PmT_JPEG/p-6173233889-s-13-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20261019_40/1792396478252Cjars_JPEG/p-6173233889-s-13-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20261019_88/1792396478250AcB1N_JPEG/p-6173233889-s-13-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20261019_60/1792396478252XIGmt_JPEG/p-6173233889-s-13-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20261019_33/17923964782496OuRK_JPEG/p-6173233889-s-13-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20261019_113/1792396478341YTqfr_JPEG/p-6173233889-s-13-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20261019_84/1792396478342XFbhc_JPEG/p-6173233889-s-13-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20261019_76/1792396478341npI9m_JPEG/p-6173233889-s-13-A-12.jpg",
+   "https://shop-phinf.pstatic.net/20261019_30/1792396478345JjsAs_JPEG/p-6173233889-s-13-A-13.jpg",
+   "https://shop-phinf.pstatic.net/20261019_66/1792396478354us110_JPEG/p-6173233889-s-13-A-14.jpg",
+   "https://shop-phinf.pstatic.net/20261019_194/17923964783510u0Py_JPEG/p-6173233889-s-13-A-15.jpg",
+   "https://shop-phinf.pstatic.net/20261019_205/17923964783515VFnq_JPEG/p-6173233889-s-13-A-16.jpg",
+   "https://shop-phinf.pstatic.net/20261019_269/1792396478385R0xiy_JPEG/p-6173233889-s-13-A-17.jpg",
+   "https://shop-phinf.pstatic.net/20261019_264/179239647845736rdr_JPEG/p-6173233889-s-13-A-18.jpg",
+   "https://shop-phinf.pstatic.net/20261019_93/1792396478441tPOhl_JPEG/p-6173233889-s-13-A-19.jpg",
+   "https://shop-phinf.pstatic.net/20261019_116/1792396478352SxOgv_JPEG/p-6173233889-s-13-A-20.jpg",
+   "https://shop-phinf.pstatic.net/20261019_176/1792396478437BwFaR_JPEG/p-6173233889-s-13-A-21.jpg",
+   "https://shop-phinf.pstatic.net/20261019_45/1792396478450k1AjM_JPEG/p-6173233889-s-13-A-22.jpg",
+   "https://shop-phinf.pstatic.net/20261019_67/1792396478454D6k0U_JPEG/p-6173233889-s-13-A-23.jpg",
+   "https://shop-phinf.pstatic.net/20261019_170/1792396478457dgmvb_JPEG/p-6173233889-s-13-A-24.jpg",
+   "https://shop-phinf.pstatic.net/20261019_265/1792396478460w78V6_JPEG/p-6173233889-s-13-A-25.jpg",
+   "https://shop-phinf.pstatic.net/20261019_229/1792396478495vYMSe_JPEG/p-6173233889-s-13-A-26.jpg",
+   "https://shop-phinf.pstatic.net/20261019_246/1792396478460OKeAz_JPEG/p-6173233889-s-13-A-27.jpg",
+   "https://shop-phinf.pstatic.net/20261019_60/179239647835674D37_JPEG/p-6173233889-s-13-A-28.jpg",
+   "https://shop-phinf.pstatic.net/20261019_196/1792396478472KqKuD_JPEG/p-6173233889-s-13-A-29.jpg",
+   "https://shop-phinf.pstatic.net/20261019_110/1792396478530uNip3_JPEG/p-6173233889-s-13-A-30.jpg"
+  ],
+  "description_dropped": [],
+  "power": {
+   "laser": true,
+   "evidence": [
+    {
+     "where": "title",
+     "text": "보이스캐디/L5 레이저 거리측정기 스타워즈"
+    },
+    {
+     "where": "description_image",
+     "text": "리튬CR2(3V)"
+    }
+   ],
+   "batteries": "removable"
+  }
+ },
+ "texts": [
+  {
+   "id": "title:4eda8f38fb87ab71",
+   "kind": "title",
+   "ko": "보이스캐디/L5 레이저 거리측정기 스타워즈"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:f075f63ee0b40cf1",
+   "kind": "spec_value",
+   "ko": "L5레이저거리측정기"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "review:a33fa030d98375c6",
+   "kind": "review",
+   "ko": "이번주 금욜에 란딩 잡혔는데, 이제는 거리측정기가 있어야겠다 싶었어요. 검색중에 지금 딱 이벤트로 행사를 하고 있어서 스타워즈 매니아로써 이거다 싶었죠.\n역시 받아보니 잘 구매했네요.\n본체도 케이스도 너무 이뽀요"
+  },
+  {
+   "id": "review:3db1ef917324888b",
+   "kind": "review",
+   "ko": "내돈내산 리뷰입니다\n현재 캐디로 일하고 있습니다.\n전에 사용했던 L5로 재구매를 하고 싶었는데 한정판이 있어 구매하였습니다\n물론 더 좋은 신상품이 있겠지만 전에 사용했을 때 너무 좋았던 장점과, 확신이 있어 구매를 했습니다\nL5는 손떨림 보정은 물론, 진동을 통해 거리 측정이 되었는지 확인이 가능하며 슬로프 기능을 통해 더욱 정확한 거리를 파악하여 손님들께 정확한 정보를 드릴 수 있었습니다\n스타워즈를 좋아하지는 않지만 보다시피 색감과 디자인이 너무 예뻐서 이 거리측정기를 보자마자 골프장 인싸가 될 수 있을거라고 생각합니다\n거리측정기를 구매하실 생각이 있으신 분들은 이 제품을 추천드립니다\n예쁘고 귀여운 디자인의 한정판 거리측정기 너무 추천합니다\n정말 정말 찐 후기 입니다!"
+  },
+  {
+   "id": "review:18ebc9325867997e",
+   "kind": "review",
+   "ko": "보이스캐디 스타워즈 디자인이 취향저격이라\nl6가 나왔음에도 l5를 구매했습니다\n성능은 조금 떨어지더라도 이뻐야 더 가지고 나갈것 같기도하고요 보이스캐디 기본성능을 믿고\n재미있게 노캐디 골프 즐기겠습니다"
+  },
+  {
+   "id": "review:5e2834b0a7837a28",
+   "kind": "review",
+   "ko": "거리도 잘찍히고 가볍고\n일단 외관이 예쁜데 거기다가\n사용하는데도 완벽하니 5점줍니다.\n아주 활용도짱! 입니다"
+  }
+ ]
+}

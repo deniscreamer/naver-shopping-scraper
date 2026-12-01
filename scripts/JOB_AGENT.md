@@ -183,6 +183,11 @@ macOS notification. Nothing for a refusal (2), Ctrl+C (130) or a run cut by `--i
 
 ### A product's done line
 
+- **Page title** (2026-11-30): right after collect the page's own name goes through the listing screen's words
+  (stop words, `listing_title_rules.json`, the same store-slug exemptions); a hit prints `not taken: title:<code>
+  (page title)` and is `not_taken` with that reason (the event's `where` `page_title`, `title` the page name; the
+  line is not kept, nothing prepared); `report` counts it as `not_taken title:<code>`. The case:
+  13086232982, '[중고]' only on the page, a used rangefinder published as new. Nothing to tell the owner per product.
 - **Prepare** (2026-11-16): the transform still prepares the whole shop after each product, through the prepare
   cache (TRANSFORM.md, The prepare cache): about 5 s at 2,444 products; the `prepared` event carries `cache_miss`, 1 a
   product. The whole shop once (about 30 s) after any edit of `scripts/*.py` or the rules: expected. `cache_miss`

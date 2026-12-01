@@ -77,7 +77,7 @@ writes `status: held`, no codes of its own), not placed, not published. Where to
 | `not_wedge_set` | transform | a `wedge_sets` category's listing (50002783, 2026-11-16) that sells an iron set or a full set: an iron run in the title or a variant ("4-PW", "5-9", "3456789", "5 6 7 8 9"), a count of 6 to 16 clubs ("7피스", "12 Piece", "12개 세트"), a full set, a wood set or a junior set ("드라이버", "우드", "페어웨이", "460cc", "하이브리드", "유틸", "컴플리트" / "풀세트" / "완비" / "이그제큐티브" / "클럽 세트" with no wedge lofts, a putter or a bag with another club family or "클럽 세트", a bag with no wedge lofts ("카트백 골프 세트"), "주니어" / a child's age span ("Ages 6 to 8", "3-5세") with no "웨지 세트"; never a cover, a grip, a gift, a case or a wedge kind: "드라이버 우드 커버", "퍼터 증정", "무료 캐디백", "캐디백 수납", "하이브리드 웨지", "유틸리티 샌드 웨지", "우드티", "골프 백스핀", "컴플리트 웨지 세트", "풀세트 웨지 3종", a loft span "52-56 세트"), a practice set, a plastic toy or one adjustable club ("연습 세트", "연습용 폼 볼", "조절식", "플라스틱"), no wedge named at all (no 웨지 / wedge / AW-type letter / loft in degrees: stone splitters, golf pants, "Qi10"), one club (no set word and no two lofts in the title: "미라이 MW-25 ... 48도", "아이언 단품"; or one loft and one wedge letter with no set word: "아이언 AW 로프트 49도", 2026-11-17), a set of shafts with no wedge named after the agency's "골프 웨지" and no two lofts ("샤프트 플렉스 선택 - 3개 세트", "샤프트 세트 3개"; not "웨지 전용 샤프트 3개 세트", nor a wedge set or a set word written before the shaft set: "골프 웨지 세트 3종 (샤프트 세트 포함)", "... 3피스 세트 KBS 샤프트 세트") or a pack of tees of a material with no wedge set in the title and not a gift ("대나무 티 ... 1000개 세트"; not "+ 대나무 티 50개 증정"), 2026-11-17, every variant one club with three numbered irons or more ("8번 아이언", "7 Iron": MAZEL WM-X), or "아이언 세트" / "아이언 5개 세트" in the title without "웨지 세트" (unless each variant is one club); the detail says which | right as it is: Naver files them under wedges. A wedge set held: the words in `transform.py` (`_iron_run`, `_CLUB_COUNT_RE`, `_WEDGE_SET_RE`), a case in `scripts/test_wedge_sets.py`. One already in the store: withdrawing it is the owner's word ([OWNER_RULES.md](OWNER_RULES.md)) |
 | `choice_in_text_only` | transform | a `wedge_sets` listing (50002783) with no option group at all whose text offers two loft sets as alternatives, read after `not_wedge_set`: the title writes two different bracketed loft groups or two loft runs joined by "or" / "또는" / "혹은" ("(48도 52도 56도) (50도 54도 58도)", "48°/52°/56° or 50°/54°/58°"), or a description line with a choice word ("선택가능", "택1", "중 택", "골라") has two such sets within it and the two lines before (Mirai 10504295292, 2026-11-18); not a loft range "(46도~52도)", one loft "(47도)" or one group with a stray copy of another; the detail names the sets in first-seen order | right as it is: the set sold is the buyer's message to the seller, which we cannot send. A real set held: the words in `transform.py` (`_choice_in_text`, `_LOFT_GROUP_RE`), a case in `scripts/test_wedge_sets.py`. One already in the store: withdrawing it is the owner's word ([OWNER_RULES.md](OWNER_RULES.md)). A held product leaves the job's dedupe index ([DEDUPE.md](DEDUPE.md) "The index"): a copy is still caught against the live store product, not once that is withdrawn |
 | `heads_only` | transform | a group of paid add-ons offers "헤드만 / head only" for free (2026-11-17, Miura's "웨지 샤프트": "◈ 헤드만 구매 ◈", the shafts paid): the price is the heads', a shaft costs extra, and the category's `paid_addons` is off, so the heads alone would be sold as the set (with `paid_addons` on: a note of the same code) | right as it is; to sell it, the owner turns `paid_addons` on for the category (`transform_shops.py`) |
-| `random_design` | transform | every category (the owner 2026-11-28): a random design or colour sent, the buyer cannot choose: the title or an option name says it (랜덤, 랜덤발송, 색상랜덤, random: `transform._RANDOM_RE`), or every variant's value does; a random variant beside named ones is left out instead (note `random_variants_left_out`: Honma 5543663553 "캐디백 색상 랜덤", Tinkerbellu 9330242845 "...(건백 색상랜덤)"); a gift's random colour (증정, 사은품, 서비스, 덤 as a word, in the same bracket, in the clause between , / + | outside its brackets, or just before the random bracket: "골프공 증정(색상랜덤)") and the description are never read; a bracket is a clause of its own ("[사은품증정] 골프 장갑 색상랜덤" holds), 덤 inside a word (스타덤, 덤플링, 프리덤, 킹덤) is no gift (review 2026-11-28) | nothing: the shop sells what the buyer chooses |
+| `random_design` | transform | every category (the owner 2026-11-28): a random design or colour sent, the buyer cannot choose: the title or an option name says it (랜덤, 랜덤발송, 색상랜덤, random: `transform._RANDOM_RE`), or every variant's value does; a random variant beside named ones is left out instead (note `random_variants_left_out`: Honma 5543663553 "캐디백 색상 랜덤", Tinkerbellu 9330242845 "...(건백 색상랜덤)"); a gift's random colour (증정, 사은품, 서비스, 덤 as a word, in the same bracket, in the clause between , / + | outside its brackets, or just before the random bracket: "골프공 증정(색상랜덤)") and the description are never read; a bracket is a clause of its own ("[사은품증정] 골프 장갑 색상랜덤" holds), 덤 inside a word (스타덤, 덤플링, 프리덤, 킹덤) is no gift (review 2026-11-28); nor the packaging's random colour (쇼핑백, 포장지, 선물포장, 봉투 in the same context: 13076632750 "색상 (쇼핑백 랜덤 출고)", 2026-11-30) | nothing: the shop sells what the buyer chooses |
 | `knock_off` | transform (also run-level, `run_transform.py`) | every category (the owner 2026-11-28): a knock-off's word in the title or a variant value (패러디, 레플리카, 미러급, 정품아님, 이미테이션, 짝퉁, replica: `transform._KNOCKOFF_RE`; never 가품 alone, a refund promise), or, run-level, a dictionary or shop brand followed by 스타일 / 느낌 or a glued st ("말본 스타일", "타이틀리스트st": `transform.knock_off_after_brand`; a longer brand at the same place wins, 윈윈스타일; never "로그ST", "ST-MAX", "블레이드 스타일", "탁월한 느낌") | nothing; a real brand's product read so: the words in `transform.py`, with a case in `scripts/test_transform.py` |
 | `made_to_order` | transform | every category (the owner 2026-11-28): engraving or printing to order in the title or in every variant, a word of personalisation needed (이름 / 성함 / 문구 / 네임 / 사진 각인 or 새김, 원하는 / 주문 / 개인 / 커스텀 / 맞춤 각인, 이니셜 각인 / 새김 / 입력 / 자수, 각인 서비스 / 가능 / 추가 / 문의 / 있음 / O / (+N원), 사진 인쇄, 레이저 마킹: `transform._MADE_TO_ORDER_RE`; a value read with its option's name, "각인": "추가"); a bare 이니셜 / 각인 / 새김 is a stock letter or logo ("이니셜 A", "로고 각인"), and the no-engraving values are plain (무각인 / 미각인, 각인(없음), 각인 선택 안함, 각인 필요없음 / 불필요, 각인 X, 각인없이: `transform._NO_ENGRAVING_RE`, review 2026-11-28); an engraved variant beside plain ones is left out instead (note `made_to_order_left_out`), also when the title offers it ("각인가능"); never the bare 커스텀 / 주문제작 / 커스텀오더 (a club built to order: PING Prodi G 11235349742, Zestaim 11325739744), a 자수 / 레터링 design, or the text fields (a free name sticker: `personalization`) | nothing: the shop sells no personalised goods |
 | `laser_device` | transform | every category (2026-11-28, `power.py`): a laser device, FDA (레이저 거리측정기 / 포인터 / 레벨 / 모듈 / 등급, 거리측정기, class 2 laser, laser rangefinder); never a bare 레이저 (welding 12769666975, PGM's bag 6502624011), a case or pocket for a rangefinder (거리측정기 포켓 / 파우치 / 케이스, a feature word between them skipped: 마그네틱 케이스, 정품 케이스), a gift in its own bracket or clause (사은품 rows, "거리측정기(추첨)": 13472156356, "+ 거리측정기 증정"); a feature word alone is the device's (거리측정기 마그네틱 / 자석 부착형 / 클립형 / 케이스 포함), a promo word of the device's own title too ("... 거리측정기 사은품증정", "... 정품 이벤트") | nothing; a rangefinder category: `power_ok` on the owner's word |
@@ -182,13 +182,26 @@ published, SKUs and prices equal on 201 of 201 variants):
   differ. Left-out paid variants: note `paid_variants_left_out`.
 - **Options**: the option groups but CUSTOM / SIMPLE, the observed rows only, sold-out rows kept (`available: false`);
   an axis
-  with one value becomes a fact; one row -> one default variant; an axis about writing a review / a coupon
+  with one value becomes a fact, unless it is a colour axis whose one value is the model's code ("(L5)" under 색상,
+  Voice Caddie L5 6202633616, 2026-11-30: no "Color: L5"; `transform._model_code_value`); an axis named 모델 / 모델명
+  whose every value is only colour words is named 컬러 ("1.White" / "2.Grey", 8262396351; never "PF210(블루)" nor
+  "블랙옵스+크롬 ..."); a bracket about the packaging leaves an axis name ("색상 (쇼핑백 랜덤 출고)" -> 색상, 13076632750);
+  one row -> one default variant; an axis about writing a review / a coupon
   (리뷰, 후기, 쿠폰, 적립) is dropped with its discounted rows. Where the category says so (`gift_axis_out`: chippers,
   2026-11-18) an axis that is the buyer's free gift (사은품 / 증정 in its name and no 옵션 / 구성, or every value starting
   with the gift word) is dropped too, one row per remaining tuple: its first row, in stock or not (its source_id, SKU
   and variant id do not move when one gift size sells out), available when any row of the tuple is, note
   `gift_axis_dropped`; a gift priced apart stays a choice (Missile 10421264752: 7 variants that were the free
-  glove's sizes, now one). Where the category says so (`no_choice_out`: knit cardigans 50002797, the owner
+  glove's sizes, now one). Under the same `gift_axis_out` (2026-11-30, the review of the 92 published rangefinders):
+  gift wrapping is never an axis (`transform._drop_wrap_axes`): every value wraps (선물포장, 쇼핑백, "포장 O", a bare
+  O under a wrapping name) or is the plain one (포장 X / 안함, 미포장, 일반배송, 단품), one wraps at least; the axis goes
+  with the plain value's rows kept (else the cheapest of each remaining tuple), note `gift_axis_dropped` "...: gift
+  wrapping (...)" (Voice Caddie L6 10164278170: 8 variants -> 2; A1 Slope 13720124429, Laser FIT 2 13095895709 /
+  13076632750 "포장 O / X"; Dormie 11206677153 "고급 쇼핑백+리본" at +1,000 KRW; a PXG Boston bag 11327161910 "일반배송 /
+  쇼핑백"); a value that is neither (a case, a 선물박스 set, a colour) keeps the axis. A free gift crossed with the
+  colours in one value ("미스티그레이_세인트나인볼", Laser FIT 2 13094821390, "+사은품" in the title; every colour with
+  every gift, one price per colour, the gift in Hangul and no colour, size or hand) is cut to the colour
+  (`transform._split_gift_values`, the raw tuple kept for the SKU, the same note). Where the category says so (`no_choice_out`: knit cardigans 50002797, the owner
   2026-11-19) a value that says "no choice" (선택안함, 선택 안함, 없음, 필요없음, 선택없음, 미선택, the whole value) is no
   version: the rows that carry it go, and an axis whose every value says so goes whole (one row per remaining tuple),
   note `no_choice_dropped`; off for the clubs (their golden products unchanged). An axis whose "no choice" value is
@@ -396,7 +409,12 @@ published, SKUs and prices equal on 201 of 201 variants):
   it names the other gender. 백포함 / 백세트포함 / 캐디백포함 are the same thing. A value that is one Hangul word of four
   syllables or more matches the title with spaces between them ("캡틴 아메리카" is "캡틴아메리카": VOLVIK 10655682668,
   2026-11-28; `spec_variants._joined_hangul`); a word inside a longer value never joins two title words. A part-list value counts as its club count, so
-  "(클럽10개)" names "드라이버 유틸 7아이언 퍼터".
+  "(클럽10개)" names "드라이버 유틸 7아이언 퍼터". 2026-11-30 (the rangefinders' review): a lowercase letter glued to a
+  model number is the model's when the values without it sell the same number bare (Nikon 5535728774 "Coolshot 20i" /
+  "Coolshot 20": no note "i", which had made the title "Coolshot 20"; `spec_variants._model_suffix`, also for
+  `specs_name_one_variant`); a colour word inside a Hangul word of three syllables or more of the 모델명 row that no
+  value is, is no colour (Welsense 13430456197 "블랙이글": no note "블랙"; also 13719864286, 11158564401, 5846656547
+  "그린록", 12990707957 "뉴그레이트빅토리"; a 모델명 that repeats the title hides nothing).
   An import title's end that is one variant's option values in Latin, the page's first option the import tool appends
   ("... 골프 클럽 58 Degree Silver RH", 13468791008), is one span of the note too (`spec_variants.title_variant_tail`;
   2026-11-16) when that variant is not sold or is one of several sold; the words of the note inside it are not repeated.
@@ -539,9 +557,28 @@ link. The report says how many were dropped. The step is pure: same products in,
   spelling changes and translate asks the model for the title again; 2026-11-17, C31: when every Brand row names no
   firm, "Brand | Generic", the Manufacturer row as written, "Alpha Golf" on 13382512411, not a factory or a trader
   "Shenzhen … Technology Co., Ltd."),
-  the importer in
-  원산지's brackets (`origin`; never an address or a bare country there: "국산(서울특별시 동대문구)" made 8212382236's
-  vendor "Dongdaemun-gu, Seoul", 2026-11-20), the shop's brand most read in the images (`images_text`), a Latin brand phrase the
+  the images' 브랜드 row (the OCR cell after 브랜드 / 브랜드명 / Brand) when the title names the same firm as a word
+  (`images_row`, `brand_fallback.images_row`: "브랜드 / 티맥스" and "[이벤트] 티맥스 레이저캐디 ..." made 7085629829
+  티맥스, not the maker (주)매트로 of "중국산(매트로)"; 2026-11-30, the rangefinders' review), a Latin brand in capitals
+  leading the title before its Korean words (`title_lead`, `brand_fallback.latin_lead`: 3-12 capitals, no digit, not a
+  spec / sales / size / colour word nor a tour, PGA / KPGA / LPGA; "SNDWAY 골프 터치스크린 ..." 4977429739 had been the
+  importer kongpupanda, "CNJ 레이저 골프 거리측정기 ..." 7851370145 노브랜드 and the house vendor in its title; not when
+  the product's own texts give another name and its images do not read the lead (`contradicted_lead`: its images'
+  브랜드 row, "브랜드명 / GYMAX"; a line of its description or images that puts another Latin word before the title's next
+  three words, "GYMAX 주니어 골프클럽 세트 4종"; a brand of the dictionary in its images, Challenger and Inparo on "WOOAH
+  주니어 풀세트" 11723634037; a Latin phrase its images repeat MIN_LATIN times that starts with a word a lead could be,
+  "PGM GOLF" 26 times on "PMG 아동용 ..." 7151166811): only its own texts and the dictionary decide, never the other
+  products of the run (2026-11-30: the guard had read the shop's brands, so "UTIMATE 주니어 ..." 11674983361 went out as
+  UTIMATE in a run without the product stating GYMAX, and stays GYMAX in the shop's run); nor when
+  it starts a longer brand of the shop or the dictionary, a stem too short for `title_stem` (AGX beside AGXGOLF); measured
+  2026-11-30 on the shop's 1 474 products without a brand of their own: 5 change, 4 of them the review's and FINCHLEY
+  13830310368, a wedge set, from 노브랜드; of the 164 rangefinder titles 5 lead with a Latin brand, the other 3 their
+  own 브랜드 row), then the importer in
+  원산지's brackets (`origin`, after every word of the title: an importer, never the maker's brand; never an address or a bare country there: "국산(서울특별시 동대문구)" made 8212382236's
+  vendor "Dongdaemun-gu, Seoul", 2026-11-20), the shop's brand most read in the images (`images_text`; the Latin leads
+  of the shop's products with no brand of their own count there too: SNDWAY 4 times in 10470206426's images, 2026-11-30;
+  a hyphen next to a single letter is no glue, the shop brand UNI-T is not read in "unit M/Y", a unit selector, which
+  had made that SNDWAY UNI-T), a Latin brand phrase the
   images repeat 5+ times (`images_text_latin`: BEN SAYERS on 13425122164) unless, just before it and only in a
   category with `CategoryRules.own_brand_wordmark` (knit cardigans; off for the clubs: 56 club resellers' banners,
   URLs and mails repeat their slugs while they sell Mizuno or Yamaha), the shop shows its own brand: its Latin address (slug) read 3 times in its texts as a word (not in www.x.com, x@mail, x16), or its name right
@@ -621,8 +658,11 @@ product in `prepare()`:
 
 - **Where a word counts**: the title, the option values kept, the spec rows (not Naver's 사은품 / 이벤트 rows: a set's
   gift rangefinder, 젝시오14 13472156356) and the notice rows (strong); the description's "label | value" or "label :
-  value" rows whose label is about power (배터리…, 건전지, 전원…, 사용 전원, 충전 방식, 정격 전압, Power Source,
-  Battery…, Voltage). Never the description's prose nor the images' OCR (one exception: a `battery_required`
+  value" rows whose label is about power (배터리…, 건전지, 전원…, 사용 전원, 충전 방식, 정격 전압, Power, Power Source /
+  Supply, Battery…, Voltage; the bare "Power | 3.7V Li-ion battery 1500mAh" of UNI-T LM800 8425170916's own spec
+  table since 2026-11-30). The option values a section left out (`off_section_variants_left_out`) count for one thing
+  only, a spare battery sold (`screen(..., left_out_options)`, below; `prepare` passes the left-out rows' values,
+  `options_and_variants`' `left_out_values`, since 2026-11-30; the note's text is as it was). Never the description's prose nor the images' OCR (one exception: a `battery_required`
   category's battery, below): there a rangefinder is a pocket ("거리측정기
   포켓", PING 4808380519, 8865393860; "거리측정기, 핸드폰 ... 다 넣", 9169546352), a laser is the club's welding.
   A word inside a gift's own bracket or clause does not count ("[거리측정기 증정]", "거리측정기(추첨)", "(사은품:
@@ -636,7 +676,9 @@ product in `prepare()`:
   was: no resend). `batteries`: `removable` (a dry cell: 건전지, 알카라인, 코인전지, AA / AAA / CR2032 / LR44 cells,
   alkaline, dry cell; a rangefinder's CR cells since 2026-11-29: Naver's value "CR배터리", "CR2 3V", "CR-2", a power
   row's "전원: CR2"; or a loose battery packed with the product: 보조배터리, 여분 / 예비 / 스페어 배터리, power bank,
-  spare battery; first, so a remote's AAA beside a rechargeable device is `removable`), else `built_in` (내장 / 일체형
+  spare battery; a spare battery sold as an option, 배터리 / 건전지 추가, kept or left out off-section (`left_out_options`): Nikon Coolshot 20i GII
+  5535728774's "Coolshot 20i 배터리추가" (+30000) beside Naver's "배터리:내장배터리", a CR2 device, 2026-11-30, the
+  only such option of the shop's 5,377; first, so a remote's AAA beside a rechargeable device is `removable`), else `built_in` (내장 / 일체형
   배터리, 배터리 내장, 충전식 내장, 배터리 분리 불가, built-in battery, non-removable, also split across a row's label
   and value: {배터리: 내장형}, "Battery \| Built-in"), else `rechargeable` (a bare 배터리 / battery, 리튬 이온, 충전식,
   USB 충전, mAh, Lithium-ion, 교체형 / 분리형 배터리, 18650: the pump 13548176584, "Battery Type | Lithium-ion").
@@ -648,6 +690,16 @@ product in `prepare()`:
   `rechargeable`), that row wins; the evidence keeps both (the picklist row as `where: spec_overruled`) and the note
   `battery_picklist_overruled` ("rechargeable: spec 배터리:AAA배터리 vs <the row>") names the conflict. A dry cell
   named anywhere else (title, option, another row, a description row) keeps `removable`: both ship, the cells come out.
+  A bare "충전식" ticked in Naver's 부가기능 list never overrules (MyCaddie Scope MS2 Black Edition 5643181343,
+  2026-11-30: "..., 배터리잔량표시, 충전식, ..." beside "배터리:CR배터리", its images "배터리 / CR23V 건전지"; read
+  `rechargeable` and published without the note); "USB충전식" (13199738963) still does.
+- **Naver's picklist accumulator rebutted by the images, `battery_required` only** (the review of the 92 published,
+  2026-11-30): when `power.screen` read `built_in` / `rechargeable` from the picklist row itself ("배터리:내장배터리"
+  its first evidence) and `power.image_battery` names a dry cell and nothing else, `power.picklist_rebutted` makes it
+  `removable`, the images' cell first in the evidence and the picklist row as `spec_overruled` (note
+  `battery_picklist_overruled`). Mileseey PF210 7858513645: "배터리:내장배터리", 부가기능 "USB충전식", its images'
+  table "Battery type / 3V,CR2 x 1", "배터리함 / CR2-3V": a CR2. Among the shop's 164 rangefinders it changes this
+  one; every other picklist accumulator the images name agrees with them.
 - **The images' battery cell, `battery_required` only** (the pilot of 30 of 50002814, 2026-11-30: Tour V7 SHIFT
   8468274357 and SL MINI 13278770181 held `battery_unknown`, their battery stated only in the images): when
   `power.screen` found no battery, `power.image_battery` reads the description images' OCR (the current sidecar's
@@ -663,6 +715,18 @@ product in `prepare()`:
   products read right (CR2 removable, Li-ion rechargeable); where a strong text also states the battery the images
   agree, except 9984706070 (fixed by the picklist rule) and 5959799571 (title 충전식, the images CR2 and Li-ion: the
   fallback does not run, it stays `rechargeable`; the owner decides it). On the shop's 5,064: these 4 products change.
+  More labels (the review of the 92 published, 2026-11-30): 전원공급 ('2000pro' 12529198305 "전원공급:Type-C
+  5V/2A900mAH"), 전력공급 (MyCaddie MH4 13650985373), 전원및배터리 / 전원 및 배터리 (Voice Caddie SL3 10849485365),
+  배터리용량 (UNI-T LM800 8425170916), Battery type (PF210 7858513645). With no labelled value, two unlabelled
+  readings give `rechargeable`, only when no cell anywhere names a dry cell (건전지, 알카라인, CR…, AA / AAA, LR…: a CR2
+  is lithium too, "리튬CR2(3V)" 6202633616): a lithium accumulator in a cell of its own ("Li-ion Polymer Battery",
+  "750mAh리튬") with a capacity in mAh somewhere in the images (SNDWAY SW800B 10470206426, 4977429739), or a charging
+  cable or charger as a cell or box-list item of its own ("충전케이블", "C타입 충전기": Voice Caddie LASER FIT 2
+  13098555543's "LASER FIT 2 / 클리너 / 충전케이블 / 사용설명서"); a "USB케이블" never counts (a data cable too), nor a
+  bare "리튬" cell, nor prose ("간편 충전": its copy 13099453814, whose images have no box list, stays
+  `battery_unknown`). Measured on the 164 rangefinders' sidecars: the images now read 32 more, and every one agrees
+  with the product's text where a text states the battery (PF210 7858513645 aside, rebutted above); 7 products held `battery_unknown` are read (the six above
+  and 8425170916, now by its Power row), and Sincon SRF-1000 10861906460 (nothing anywhere) stays held.
 - **Removable**: sold; note `batteries_removed` ("<batteries> (<evidence>)"); the payload appends
   `shopify_payload.BATTERY_NOTE` to the description and writes `fairwardgolf.power` for the warehouse
   ([PUBLISH.md](PUBLISH.md)); describe.py's hint says never to call them included ([DESCRIBE.md](DESCRIBE.md)). A review line saying the batteries
@@ -693,7 +757,9 @@ The owner (2026-11-28): "в корее очень часто предлагаю�
 runs in `prepare()` after the package measures: each variant's count (`package_measures.pack_count`: the variant's
 own, else the title's "1+1" / "2+1" / N개입 / N팩 ...; a club row reads only "1+1") gives the variant `pack`
 {count, from: "title 1+1" | "variant 2개입"} and the note `multi_pack` ("2 (title 1+1)", " xN" when only N variants
-are); never a hold. A piece row's package becomes n pieces' (`pack_of`: a walled default box keeps one set of
+are); never a hold. A title's count word after a gift '+' (one without a digit on both sides) counts the gift
+(`transform._after_a_gift`, 2026-11-30: Voice Caddie EL2 11498808771 "... 거리측정기+12구골프공+파우치 + 나이키
+골프모자+임팩트스티커 5매" was sold as a 5-pack); "1+1" stays a deal (12057643689, 7085629829). A piece row's package becomes n pieces' (`pack_of`: a walled default box keeps one set of
 walls), a set row's variant gets `boxes: n` (n boxes priced, shop_pricing.quote); above 10 the package stays one piece's, note `multi_pack_large`. The product's
 `pack` (`product_pack`): every variant one count, which the title then states ("2-Pack", TRANSLATION.md); the
 describe packet says "Pieces per order"; the payload keeps a pack's repeated options (PUBLISH.md); dedupe never

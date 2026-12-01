@@ -1,0 +1,1056 @@
+{
+ "key": "fairwardgolf:naver:500064697:5941843503",
+ "listing": {
+  "product_id": "5941843503",
+  "nv_mid": "83486342991",
+  "link": "https://smartstore.naver.com/dillymall1/products/5941843503",
+  "name": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스",
+  "store": {
+   "name": "DILLYMALL",
+   "slug": "dillymall1",
+   "link": "https://smartstore.naver.com/dillymall1",
+   "channel_no": "500064697",
+   "grade": "BIG_POWER",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 24500,
+   "discounted_price": 24500,
+   "discount_ratio": 0,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 4,
+   "average_score": 4.5
+  },
+  "stock_quantity": 1986,
+  "image": "https://shopping-phinf.pstatic.net/main_8348634/83486342991.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 3,
+  "seen_at": "2026-11-30T14:51:39+00:00",
+  "key": "fairwardgolf:naver:500064697:5941843503"
+ },
+ "details": {
+  "id": "5941843503",
+  "origin_product_id": "5914247821",
+  "name": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스",
+  "link": "https://smartstore.naver.com/dillymall1/products/5941843503",
+  "catalog_id": "83486342991",
+  "catalog_link": "https://search.shopping.naver.com/catalog/83486342991",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 24500,
+   "discounted_price": 24500,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 245,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 1986,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20211019_248/1634627138150QY63D_JPEG/42091770260173964_1613070930.jpg",
+   "https://shop-phinf.pstatic.net/20211019_96/1634627138375ARfRh_JPEG/42091770469249448_648413790.jpg",
+   "https://shop-phinf.pstatic.net/20211019_41/1634627138720Vk3Kf_JPEG/42091770813680469_1783792112.jpg",
+   "https://shop-phinf.pstatic.net/20211019_38/1634627138894cBKFE_JPEG/42091770993550941_110131413.jpg",
+   "https://shop-phinf.pstatic.net/20211019_168/16346271392087MjNG_JPEG/42091771297773055_420514536.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": "TUSITA",
+  "brand_id": null,
+  "manufacturer": "TUSITA",
+  "model_name": null,
+  "tags": [
+   "액티브한",
+   "나만갖고싶은",
+   "활동성을챙긴",
+   "간편한운동용품",
+   "즐거움",
+   "간편한운동",
+   "편리한"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 4,
+   "average_score": 4.5,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 2
+   },
+   "text_count": 0,
+   "photo_count": 4,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4876282487",
+     "score": 4,
+     "text": "그럭저럭 만족하며 쓰고 있습니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260103_5/17674195272280pXVv_JPEG/1000044084.jpg"
+    },
+    {
+     "id": "4837909719",
+     "score": 4,
+     "text": "오래된 거리측정기라 딱 맞지는 않는데 만족합니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20251109_162/1762650986266vGoEc_JPEG/tmp_6350952324376577654.jpg"
+    },
+    {
+     "id": "4730231945",
+     "score": 5,
+     "text": "기대보다 훨씬 좋네요  만족합니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20250525_99/17481572839787SNfr_JPEG/17481572639488071362211188568655.jpg"
+    },
+    {
+     "id": "4616390408",
+     "score": 5,
+     "text": "딱 맞고 좋습니다. 가격도 싸고 좋네요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20241207_189/1733566144287rkoqY_JPEG/1733566130300.jpg"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 7900,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": [
+   {
+    "id": "5683984684",
+    "name": "선택",
+    "type": "COMBINATION"
+   }
+  ],
+  "variants": [
+   {
+    "id": "19963665422",
+    "name": "01.Red",
+    "options": [
+     "01.Red"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 993,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2021-10-19"
+   },
+   {
+    "id": "19963665423",
+    "name": "02.Black",
+    "options": [
+     "02.Black"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 993,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2021-10-19"
+   }
+  ],
+  "supplements": [],
+  "description": {
+   "html": "<br />   <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZGlsbHltYWxsLmdvZG9ob3N0aW5nLmNvbS9jb250ZW50cy9kaWxseW1hbGwtdXAxLmpwZw==?token=44939a30d72cdd99fa793dd409eba44f\"  /> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZGlsbHltYWxsLmdvZG9ob3N0aW5nLmNvbS9jb250ZW50cy9kaWxseW1hbGwtdXAyLmpwZw==?token=06e8481010e2bc412a329259e0e09b4d\"  /> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZGlsbHltYWxsLmdvZG9ob3N0aW5nLmNvbS9jb250ZW50cy9kaWxseW1hbGwtdXAzLmpwZw==?token=6796ca4510cef42f8e39086e892ff9bc\"  /> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://proxy-smartstore.naver.net/img/ZGlsbHltYWxsLmdvZG9ob3N0aW5nLmNvbS8vVFVTSVRBL1RVU0lUQV9SZXBsYWNlbWVudENhc2VfQnVzaG5lbGxfVG91clY1X1Nsb3BlX1NoaWZ0JTIwY29weS5qcGc=?token=b0247b10e50447fb3712ed665e61fe9f\"  />",
+   "text": null,
+   "editor_type": "NONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20240828_192/172477669871285A1O_JPEG/p-5914247821-s-4-A-0.jpg",
+    "https://shop-phinf.pstatic.net/20240828_233/172477669871196hGJ_JPEG/p-5914247821-s-4-A-1.jpg",
+    "https://shop-phinf.pstatic.net/20240828_36/1724776698709KDNeG_JPEG/p-5914247821-s-4-A-2.jpg"
+   ]
+  },
+  "notice": {
+   "type": "ETC",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "상품 상세설명 참조 / 상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "법에 의한 인증, 허가 등을 받았음을 확인할 수 있는 경우 그에 대한 사항",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제조자(사)",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제조국",
+     "value": "상세페이지내용참조",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 100000원 (최초 배송비 무료인 경우 200000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "TUSITA",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "TUSITA",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "상세페이지내용참조",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "500064697",
+   "uid": "2sWDvZzBc6LpEt6dwhrDw",
+   "name": "DILLYMALL",
+   "slug": "dillymall1",
+   "link": "https://smartstore.naver.com/dillymall1",
+   "type": "smart_store",
+   "grade": "SECOND",
+   "sale_count": 173,
+   "merchant_id": "500064697",
+   "business": {
+    "legal_name": "딜리몰",
+    "representative": "유명한,엄정은,엄세훈",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "5941843503",
+  "name": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스",
+  "link": "https://smartstore.naver.com/dillymall1/products/5941843503",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "5941843503"
+   },
+   {
+    "label": "제조사",
+    "value": "TUSITA"
+   },
+   {
+    "label": "브랜드",
+    "value": "TUSITA"
+   },
+   {
+    "label": "원산지",
+    "value": "상세페이지내용참조"
+   },
+   {
+    "label": "인증정보",
+    "value": "이 제품은 구매대행을 통하여 유통되는 제품이며 '전기용품 및 생활용품 안전관리법'에 따른 안전관리대상 제품입니다.판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "TUSITA",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "TUSITA",
+    "source": "specs:제조사"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "상세페이지내용참조",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 1986,
+   "option_groups": [
+    {
+     "id": "5683984684",
+     "name": "선택",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "19963665422",
+     "name": "01.Red",
+     "options": [
+      "01.Red"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 993,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2021-10-19"
+    },
+    {
+     "id": "19963665423",
+     "name": "02.Black",
+     "options": [
+      "02.Black"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 993,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2021-10-19"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 7900,
+   "is_free": false,
+   "policy_text": "1개마다 부과",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": true,
+   "scope": "international",
+   "customs_tax_type": "NOT_APPLICABLE",
+   "lead_time": {
+    "seller_average_days": 6.7391305,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": "59448223405",
+   "nsin": "N000027204729"
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-11-30T16:51:06Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 24500,
+  "variants": [
+   {
+    "id": "19963665422",
+    "name": "01.Red",
+    "options": [
+     "01.Red"
+    ],
+    "extra_price": 0,
+    "price": 24500,
+    "price_in_name": null,
+    "stock_quantity": 993,
+    "is_available": true
+   },
+   {
+    "id": "19963665423",
+    "name": "02.Black",
+    "options": [
+     "02.Black"
+    ],
+    "extra_price": 0,
+    "price": 24500,
+    "price_in_name": null,
+    "stock_quantity": 993,
+    "is_available": true
+   }
+  ],
+  "available": 2,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "19963665422",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "19963665423",
+   "fields": {
+    "product_weight_g": {
+     "low": 70,
+     "central": 170,
+     "high": 400,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "5941843503",
+   "name": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스",
+   "link": "https://smartstore.naver.com/dillymall1/products/5941843503"
+  },
+  "summary": {
+   "count": 4,
+   "average_score": 4.5,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 2
+   },
+   "text_count": 0,
+   "photo_count": 4,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4876282487",
+     "score": 4,
+     "text": "그럭저럭 만족하며 쓰고 있습니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260103_5/17674195272280pXVv_JPEG/1000044084.jpg"
+    },
+    {
+     "id": "4837909719",
+     "score": 4,
+     "text": "오래된 거리측정기라 딱 맞지는 않는데 만족합니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20251109_162/1762650986266vGoEc_JPEG/tmp_6350952324376577654.jpg"
+    },
+    {
+     "id": "4730231945",
+     "score": 5,
+     "text": "기대보다 훨씬 좋네요  만족합니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20250525_99/17481572839787SNfr_JPEG/17481572639488071362211188568655.jpg"
+    },
+    {
+     "id": "4616390408",
+     "score": 5,
+     "text": "딱 맞고 좋습니다. 가격도 싸고 좋네요",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20241207_189/1733566144287rkoqY_JPEG/1733566130300.jpg"
+    }
+   ]
+  },
+  "mode": "small_source",
+  "count": 4,
+  "scanned": 4,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 4,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "4876282487",
+    "score": 4,
+    "text": "그럭저럭 만족하며 쓰고 있습니다",
+    "created_at": "2026-01-03T05:52:12Z",
+    "type": "AFTER_USE",
+    "content_type": "PHOTO",
+    "option": "선택: 01.Red",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "sshs***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260103_5/17674195272280pXVv_JPEG/1000044084.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5941843503",
+     "origin_product_id": "5914247821",
+     "name": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4837909719",
+    "score": 4,
+    "text": "오래된 거리측정기라 딱 맞지는 않는데 만족합니다",
+    "created_at": "2025-11-09T01:16:44Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "선택: 01.Red",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "sshs***",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20251109_162/1762650986266vGoEc_JPEG/tmp_6350952324376577654.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5941843503",
+     "origin_product_id": "5914247821",
+     "name": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4730231945",
+    "score": 5,
+    "text": "기대보다 훨씬 좋네요  만족합니다",
+    "created_at": "2025-05-25T07:14:49Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "선택: 02.Black",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "rudn*****",
+     "profile_image": "https://phinf.pstatic.net/contact/20200223_283/1582444034786Oj1KF_PNG/avatar_profile.png"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20250525_99/17481572839787SNfr_JPEG/17481572639488071362211188568655.jpg",
+      "width": 2252,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5941843503",
+     "origin_product_id": "5914247821",
+     "name": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4616390408",
+    "score": 5,
+    "text": "딱 맞고 좋습니다. 가격도 싸고 좋네요",
+    "created_at": "2024-12-07T10:09:16Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "선택: 01.Red",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "gun0***",
+     "profile_image": "https://phinf.pstatic.net/contact/20170327_73/1490605453551YVXXg_JPEG/image.jpg"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20241207_189/1733566144287rkoqY_JPEG/1733566130300.jpg",
+      "width": 2252,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5941843503",
+     "origin_product_id": "5914247821",
+     "name": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스"
+    },
+    "likes": null,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 5,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20211019_248/1634627138150QY63D_JPEG/42091770260173964_1613070930.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20211019_248/1634627138150QY63D_JPEG/42091770260173964_1613070930.jpg",
+    "source_sha256": "82d6ef9d798dc1ddb7d8079ddbeac73b963e668d5b8e67d5ca70b441762f3f85",
+    "source_bytes": 91859,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-5941843503-001-a3bbefd6a1095604.webp",
+    "sha256": "a3bbefd6a1095604c24a6acc5ac997cfb57e91d4100d65a42e646ad1b2e479c5",
+    "bytes": 34898,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20211019_96/1634627138375ARfRh_JPEG/42091770469249448_648413790.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20211019_96/1634627138375ARfRh_JPEG/42091770469249448_648413790.jpg",
+    "source_sha256": "19ab4316df85b360f7cbd57f17d6e1ee195320964caf707d96196d771bed3d5c",
+    "source_bytes": 369655,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-5941843503-002-b59f59da9ffa6899.webp",
+    "sha256": "b59f59da9ffa689997cee69a2bb1d809dd8dcd90b7d7c9de524dd92497b1f61b",
+    "bytes": 67816,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20211019_41/1634627138720Vk3Kf_JPEG/42091770813680469_1783792112.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20211019_41/1634627138720Vk3Kf_JPEG/42091770813680469_1783792112.jpg",
+    "source_sha256": "c89b0c40d94392ceb39997a75ca6b4e784ec2c9171d717cfc508e80d492f69cf",
+    "source_bytes": 338346,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-5941843503-003-5f2e4f4baaf7238d.webp",
+    "sha256": "5f2e4f4baaf7238d0ddc20ca7d0c695647f358216fe1417643f7031be2c50988",
+    "bytes": 67226,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20211019_38/1634627138894cBKFE_JPEG/42091770993550941_110131413.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20211019_38/1634627138894cBKFE_JPEG/42091770993550941_110131413.jpg",
+    "source_sha256": "b4836b1a706e428dc60acfc13a827a0e83d81fa00fe0e5bb3476c98f3ad2ed1a",
+    "source_bytes": 362015,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-5941843503-004-2046e9bd72eb941d.webp",
+    "sha256": "2046e9bd72eb941d081ba7450c1ab630bea60e27702d3007837d61824ae466a0",
+    "bytes": 53946,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20211019_168/16346271392087MjNG_JPEG/42091771297773055_420514536.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20211019_168/16346271392087MjNG_JPEG/42091771297773055_420514536.jpg",
+    "source_sha256": "a2f1b4e5c0628f4f48d81e6bde0aa332a252c4f4ff21ff1523bf50f26540a73d",
+    "source_bytes": 374039,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-5941843503-005-4f169ef42abff6ea.webp",
+    "sha256": "4f169ef42abff6ea482a79ae7c2beac4ef45dc436a5ceac384e71da7e525897f",
+    "bytes": 65210,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 5
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "4876282487",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260103_5/17674195272280pXVv_JPEG/1000044084.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260103_5/17674195272280pXVv_JPEG/1000044084.jpg",
+    "source_sha256": "754e2221a29bd514ecacd6b3d674111911d48cc144222833257146aa43614cc2",
+    "source_bytes": 4032386,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-review-image-e8415f823864b4f1.webp",
+    "sha256": "e8415f823864b4f1217d52d6baf4ca49da7e7ad5d98eb0cfde2f2fb1e92f55a0",
+    "bytes": 91326,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4837909719",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20251109_162/1762650986266vGoEc_JPEG/tmp_6350952324376577654.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20251109_162/1762650986266vGoEc_JPEG/tmp_6350952324376577654.jpg",
+    "source_sha256": "ef014e11c4118d5ed4c2d4c7c566c198c2951ee82de5780f22761b6b72bd2798",
+    "source_bytes": 5144321,
+    "source_format": "JPEG",
+    "source_width": 3000,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-review-image-dd5cb56a3ad2be63.webp",
+    "sha256": "dd5cb56a3ad2be6309dd0f26c853c3ec02f012d90a9abdc444a0d4d7cb23169b",
+    "bytes": 104116,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4730231945",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20250525_99/17481572839787SNfr_JPEG/17481572639488071362211188568655.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20250525_99/17481572839787SNfr_JPEG/17481572639488071362211188568655.jpg",
+    "source_sha256": "ad7dae272acaf00b4bf5b538c47673ecb5a8cf4412821b6b5ad38dcbecb59502",
+    "source_bytes": 2661755,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-review-image-d50d8311863751ac.webp",
+    "sha256": "d50d8311863751ac3758417a5727712e43741e51664049c193a27d3d397098cc",
+    "bytes": 57324,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4730231945",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20200223_283/1582444034786Oj1KF_PNG/avatar_profile.png",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20200223_283/1582444034786Oj1KF_PNG/avatar_profile.png",
+    "source_sha256": "0ecd8f1c18ab711241677a13f8525794311da689b5551d1edb530b62c9189abe",
+    "source_bytes": 76646,
+    "source_format": "PNG",
+    "source_width": 300,
+    "source_height": 300,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-review-avatar-c455f9ee86916827.webp",
+    "sha256": "c455f9ee86916827d9d804ae9ffa92ac1766e1477cc4e40dc1f5411d44474145",
+    "bytes": 16432,
+    "width": 300,
+    "height": 300,
+    "quality": 85
+   },
+   {
+    "review_id": "4616390408",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20241207_189/1733566144287rkoqY_JPEG/1733566130300.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20241207_189/1733566144287rkoqY_JPEG/1733566130300.jpg",
+    "source_sha256": "0a242cabf9ea81390e86526e99f31136dec2e69e6579b572442d5c62831408ce",
+    "source_bytes": 2328302,
+    "source_format": "JPEG",
+    "source_width": 2252,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-review-image-81e07caba361da84.webp",
+    "sha256": "81e07caba361da845b6bc7dc534e914f9ed9fa985f7483510f8615682705211b",
+    "bytes": 28682,
+    "width": 577,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4616390408",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20170327_73/1490605453551YVXXg_JPEG/image.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20170327_73/1490605453551YVXXg_JPEG/image.jpg",
+    "source_sha256": "f06b7b5db04e0420963c27829e633330f406b6db1acc98b871446ff3038a943c",
+    "source_bytes": 285959,
+    "source_format": "JPEG",
+    "source_width": 1278,
+    "source_height": 1024,
+    "first_frame_of": null,
+    "file": "images/5941843503/fairwardgolf-review-avatar-35711e75a5d64155.webp",
+    "sha256": "35711e75a5d64155e68bb2a7fc94dbe72537d0737dfbbccde9853c2ec4b1318b",
+    "bytes": 216672,
+    "width": 1024,
+    "height": 820,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

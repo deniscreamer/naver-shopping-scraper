@@ -1,0 +1,281 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100673891:5449895381",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (full 1, short 1); 1 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3000 KRW"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/swood1/products/5449895381",
+  "channel_no": "100673891",
+  "product_id": "5449895381",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "적외선 레이저 거리측정기 휴대용 골프거리측정기",
+  "brand_ko": "머레이",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "5449895381",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 49900,
+    "price_usd": "49.90",
+    "sku": "FW-3e998ae0875dd8e2ffc50e94",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 49900,
+   "original_krw": 49900,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "머레이코리아"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "머레이"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "레이저사용, USB충전식, 배터리잔량표시"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.5,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "4717375145",
+    "score": 4,
+    "text_ko": "잘사용하고있습니다.",
+    "created_at": "2025-05-06T23:43:45Z",
+    "writer": "1qas***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2,
+    "text_original_ko": "잘사용하고있습니다.\n번창하세요",
+    "text_cut": [
+     "seller"
+    ]
+   },
+   {
+    "id": "4708905931",
+    "score": 5,
+    "text_ko": "잘작동하고 잘사용하고있습니다.",
+    "created_at": "2025-04-23T06:35:50Z",
+    "writer": "1qas***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 23
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/5449895381/fairwardgolf-5449895381-001-d76be96f0e0a3859.webp",
+    "sha256": "d76be96f0e0a3859e316937ed6b52bc40eca64fec8fccde9e9f013d158f64bd8",
+    "width": 500,
+    "height": 500
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 2.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주/도서산간 지역 3000원"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20210312_139/16155128904357MmSe_JPEG/16.jpg?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "rechargeable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "부가기능:레이저사용, USB충전식, 배터리잔량표시"
+    },
+    {
+     "where": "title",
+     "text": "적외선 레이저 거리측정기 휴대용 골프거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:d1a2f1e5d6600090",
+   "kind": "title",
+   "ko": "적외선 레이저 거리측정기 휴대용 골프거리측정기"
+  },
+  {
+   "id": "brand:1059c84ccb9a7ab7",
+   "kind": "brand",
+   "ko": "머레이"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:ece14184bd907276",
+   "kind": "spec_value",
+   "ko": "머레이코리아"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:1059c84ccb9a7ab7",
+   "kind": "spec_value",
+   "ko": "머레이"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:16e1c108cd2df303",
+   "kind": "spec_value",
+   "ko": "레이저사용, USB충전식, 배터리잔량표시"
+  },
+  {
+   "id": "review:16a9643b804ff158",
+   "kind": "review",
+   "ko": "잘사용하고있습니다."
+  },
+  {
+   "id": "review:5d8ea6ba5581f97f",
+   "kind": "review",
+   "ko": "잘작동하고 잘사용하고있습니다."
+  }
+ ]
+}

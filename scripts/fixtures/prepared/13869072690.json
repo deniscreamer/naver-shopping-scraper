@@ -1,0 +1,447 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100112628:13869072690",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "5 of 5 kept (full 1, rating_only 1, short 3); 3 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 1/1"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/vcm/products/13869072690",
+  "channel_no": "100112628",
+  "product_id": "13869072690",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "[보상판매] 보이스캐디 LASERPRO (레이저프로) 손떨림캔슬링 레이저 골프거리측정기",
+  "brand_ko": "보이스캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "색상 선택",
+    "value_ko": "실버"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"실버\"]",
+    "naver_variant_id": "60713633816",
+    "options_ko": [],
+    "price_krw": 299000,
+    "price_usd": "299.00",
+    "sku": "FW-ef70d327ce6e6b63c1d719b9",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 207,
+       "max": 207
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "사이즈/무게 / 가로104.1mm X 세로 43mm x 72.5mm/207g",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 299000,
+   "original_krw": 549000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "(주)브이씨"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "보이스캐디"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "보이스캐디 LASER PRO"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "스코어관리, 거리우선모드, USB충전식, 백라이트, 측정단위변환기능(m/yb), 배터리잔량표시, LCD화면, 비거리측정, 졸트(진동)기능, 거리보정기능, 연속스캔, 충전식, 핀시커(근거리우선), 레이저사용"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2024년형"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 5
+  },
+  "reviews": [
+   {
+    "id": "5116983870",
+    "score": 5,
+    "text_ko": "좋은제품잘받았습니다",
+    "created_at": "2026-11-29T01:12:49Z",
+    "writer": "sun6***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-avatar-1ba47359751ad66c.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2,
+    "text_original_ko": "좋은제품잘받았습니다 잘사용할께요",
+    "text_cut": [
+     "filler"
+    ]
+   },
+   {
+    "id": "5115881091",
+    "score": 5,
+    "text_ko": "",
+    "created_at": "2026-11-27T07:09:22Z",
+    "writer": "keun****",
+    "photos": [
+     "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-image-ab4079aad6272794.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "rating_only",
+    "text_quality": 15,
+    "text_original_ko": "잘 받았습니다  \n잘 사용할게요",
+    "text_cut": [
+     "filler",
+     "shipping"
+    ]
+   },
+   {
+    "id": "5115412153",
+    "score": 5,
+    "text_ko": "아버지 생신 선물로 구매했습니다. 손떨방 기능을 원하셔서 이기기로 결정했는데 마침 좋은 이벤트가 있어 구매했습니다",
+    "created_at": "2026-11-26T14:49:35Z",
+    "writer": "argo********",
+    "photos": [
+     "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-image-c214e4b7d9d0839b.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 27,
+    "text_original_ko": "아버지 생신 선물로 구매했습니다. 손떨방 기능을 원하셔서 이기기로 결정했는데 마침 좋은 이벤트가 있어 좋은 가격에 구매했습니다",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "5114387567",
+    "score": 5,
+    "text_ko": "손떨림 방지, 볼투핀 기능",
+    "created_at": "2026-11-25T10:18:53Z",
+    "writer": "jsny*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-image-705b73a067096b90.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 57
+   },
+   {
+    "id": "5113641549",
+    "score": 5,
+    "text_ko": "니콘 10년전에 구매한것도 보상판매해주어서 감사합니다. 보이스캐디 레이저프로 너무 샀어요. 빨리 서둘러요. 몇일 안남았어요",
+    "created_at": "2026-11-24T11:46:53Z",
+    "writer": "sein***",
+    "photos": [
+     "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-image-f5cbb53f1ba63566.webp",
+     "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-image-63c0e702b70710ed.webp",
+     "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-image-5e860bb5a9711670.webp",
+     "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-image-c9be6edc64643235.webp",
+     "collected/50002788-fixtures/images/13869072690/fairwardgolf-review-image-39ad8dfe5ea4d740.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 27,
+    "text_original_ko": "니콘 10년전에 구매한것도 보상판매해주어서 감사합니다. 보이스캐디 레이저프로 너무 싸게 샀어요. 빨리 서둘러요. 몇일 안남았어요^^",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13869072690/fairwardgolf-13869072690-001-74ad35eed9227f1b.webp",
+    "sha256": "74ad35eed9227f1b5d3fc0b3fa2d880b8c3b37e25e9e09dc4bb0193f31b0dfaf",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13869072690/fairwardgolf-13869072690-002-b087e6632e832607.webp",
+    "sha256": "b087e6632e832607d6466bb362e6afac6fc9f463f182208cb05e6990c6888acc",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13869072690/fairwardgolf-13869072690-003-0be9dfe2b65e7177.webp",
+    "sha256": "0be9dfe2b65e717753a309a551f6339a8f908f48108114a88d747f38afcb4c11",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/13869072690/fairwardgolf-13869072690-004-3cc7c9d0d851046e.webp",
+    "sha256": "3cc7c9d0d851046e393dbd6d205a704680d7ec7b163fa02b2b2a38032d808688",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.1507937,
+    "product_average_days": 2.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261117_10/1794896314048zGcd8_JPEG/261123-%EB%B3%B4%EC%9D%B4%EC%8A%A4%EC%BA%90%EB%94%94-%EB%B3%B4%EC%83%81%ED%8C%90%EB%A7%A4-%EB%84%A4%EC%9D%B4%EB%B2%84.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260222_272/1771730439336oiCSc_PNG/34703266780951547_446055311.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250218_260/1739864748902tQg72_JPEG/LASERPRO_01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240514_225/17156708942274PuvE_GIF/LASERPRO_01-2.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20240528_206/1716872654342HFDIx_JPEG/LASERPRO_02.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240426_43/1714102244776PCME1_JPEG/LASERPRO_03.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240528_152/1716872667713g0aiK_JPEG/LASERPRO_05.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240426_247/1714102248460cV09w_JPEG/LASERPRO_06.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240510_104/17153006106919QYaI_JPEG/LASERPRO_07.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240528_109/1716872684335k9EzI_JPEG/LASERPRO_08.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240510_108/1715300619060il1gW_JPEG/LASERPRO_09.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240426_275/1714102255420ywXCV_JPEG/LASERPRO_10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240510_2/1715300630673jTbzD_GIF/LASERPRO_11.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20240426_106/1714102257673eXQll_JPEG/LASERPRO_12.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240528_114/1716872703225oW8IY_JPEG/LASERPRO_14.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240426_267/1714102261158WFjSG_JPEG/LASERPRO_15.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240426_23/1714102263128pEfj5_JPEG/LASERPRO_16.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250401_64/1743485384093c0NPm_JPEG/LASERPRO_99.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250218_135/1739864765528Lcvug_JPEG/LASERPRO_17.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20241107_213/1730959886950f8WjJ_JPEG/LASERPRO_100.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20260724_203/1784877526234JMP1l_JPEG/notice_1.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20260622_185/17821120771772BeKz_JPEG/AS.jpg?type=w848"
+   }
+  ],
+  "power": {
+   "batteries": "rechargeable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "부가기능:스코어관리, 거리우선모드, USB충전식, 백라이트, 측정단위변환기능(m/yb), 배터리잔량표시, LCD화면,"
+    },
+    {
+     "where": "title",
+     "text": "레이저프로) 손떨림캔슬링 레이저 골프거리측정기"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:9a877954625bb97c",
+   "kind": "title",
+   "ko": "[보상판매] 보이스캐디 LASERPRO (레이저프로) 손떨림캔슬링 레이저 골프거리측정기"
+  },
+  {
+   "id": "brand:06de45cfec600c20",
+   "kind": "brand",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "fact_label:9f5639f096dc766f",
+   "kind": "fact_label",
+   "ko": "색상 선택"
+  },
+  {
+   "id": "fact_value:420c136a43ed9ce9",
+   "kind": "fact_value",
+   "ko": "실버"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:84f4bec1212c6cf2",
+   "kind": "spec_value",
+   "ko": "(주)브이씨"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:06de45cfec600c20",
+   "kind": "spec_value",
+   "ko": "보이스캐디"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:3809e994dc49fe66",
+   "kind": "spec_value",
+   "ko": "보이스캐디 LASER PRO"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:a4c6175007481b5a",
+   "kind": "spec_value",
+   "ko": "스코어관리, 거리우선모드, USB충전식, 백라이트, 측정단위변환기능(m/yb), 배터리잔량표시, LCD화면, 비거리측정, 졸트(진동)기능, 거리보정기능, 연속스캔, 충전식, 핀시커(근거리우선), 레이저사용"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:8040f01b1433a292",
+   "kind": "spec_value",
+   "ko": "2024년형"
+  },
+  {
+   "id": "review:4941db90aab23c09",
+   "kind": "review",
+   "ko": "좋은제품잘받았습니다"
+  },
+  {
+   "id": "review:6edcaaa661329360",
+   "kind": "review",
+   "ko": "아버지 생신 선물로 구매했습니다. 손떨방 기능을 원하셔서 이기기로 결정했는데 마침 좋은 이벤트가 있어 구매했습니다"
+  },
+  {
+   "id": "review:d7aea5e4c94897f3",
+   "kind": "review",
+   "ko": "손떨림 방지, 볼투핀 기능"
+  },
+  {
+   "id": "review:d8edb2cb43b745f5",
+   "kind": "review",
+   "ko": "니콘 10년전에 구매한것도 보상판매해주어서 감사합니다. 보이스캐디 레이저프로 너무 샀어요. 빨리 서둘러요. 몇일 안남았어요"
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500064697:5941843503",
+ "shop": "fairwardgolf",
+ "status": "held",
+ "held": [
+  {
+   "code": "battery_unknown",
+   "detail": "no text states the battery (no power words)"
+  }
+ ],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "4 of 4 kept (full 1, short 3); 1 trimmed"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "선택"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "UNIT_QUANTITY_PAID 7900 KRW"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/dillymall1/products/5941843503",
+  "channel_no": "500064697",
+  "product_id": "5941843503",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스",
+  "brand_ko": "TUSITA",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "선택",
+    "values_ko": [
+     "Red",
+     "Black"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"01.Red\"]",
+    "naver_variant_id": "19963665422",
+    "options_ko": [
+     "Red"
+    ],
+    "price_krw": 24500,
+    "price_usd": "24.50",
+    "sku": "FW-e958966ab5079124f136c0cc",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"02.Black\"]",
+    "naver_variant_id": "19963665423",
+    "options_ko": [
+     "Black"
+    ],
+    "price_krw": 24500,
+    "price_usd": "24.50",
+    "sku": "FW-0f876ffe9f1e469356abb16e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 70,
+      "central": 170,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 24500,
+   "original_krw": 24500,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "TUSITA"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "TUSITA"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "상세페이지내용참조"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.5,
+   "count": 4
+  },
+  "reviews": [
+   {
+    "id": "4876282487",
+    "score": 4,
+    "text_ko": "그럭저럭 만족하며 쓰고 있습니다",
+    "created_at": "2026-01-03T05:52:12Z",
+    "writer": "sshs***",
+    "photos": [
+     "collected/50002788-fixtures/images/5941843503/fairwardgolf-review-image-e8415f823864b4f1.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 18
+   },
+   {
+    "id": "4837909719",
+    "score": 4,
+    "text_ko": "오래된 거리측정기라 딱 맞지는 않는데 만족합니다",
+    "created_at": "2025-11-09T01:16:44Z",
+    "writer": "sshs***",
+    "photos": [
+     "collected/50002788-fixtures/images/5941843503/fairwardgolf-review-image-dd5cb56a3ad2be63.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 40
+   },
+   {
+    "id": "4730231945",
+    "score": 5,
+    "text_ko": "기대보다 훨씬 좋네요 만족합니다",
+    "created_at": "2025-05-25T07:14:49Z",
+    "writer": "rudn*****",
+    "photos": [
+     "collected/50002788-fixtures/images/5941843503/fairwardgolf-review-image-d50d8311863751ac.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5941843503/fairwardgolf-review-avatar-c455f9ee86916827.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 18,
+    "text_original_ko": "기대보다 훨씬 좋네요  만족합니다"
+   },
+   {
+    "id": "4616390408",
+    "score": 5,
+    "text_ko": "딱 맞고 좋습니다. 좋네요",
+    "created_at": "2024-12-07T10:09:16Z",
+    "writer": "gun0***",
+    "photos": [
+     "collected/50002788-fixtures/images/5941843503/fairwardgolf-review-image-81e07caba361da84.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5941843503/fairwardgolf-review-avatar-35711e75a5d64155.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 17,
+    "text_original_ko": "딱 맞고 좋습니다. 가격도 싸고 좋네요",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/5941843503/fairwardgolf-5941843503-001-a3bbefd6a1095604.webp",
+    "sha256": "a3bbefd6a1095604c24a6acc5ac997cfb57e91d4100d65a42e646ad1b2e479c5",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/5941843503/fairwardgolf-5941843503-002-b59f59da9ffa6899.webp",
+    "sha256": "b59f59da9ffa689997cee69a2bb1d809dd8dcd90b7d7c9de524dd92497b1f61b",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/5941843503/fairwardgolf-5941843503-003-5f2e4f4baaf7238d.webp",
+    "sha256": "5f2e4f4baaf7238d0ddc20ca7d0c695647f358216fe1417643f7031be2c50988",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/5941843503/fairwardgolf-5941843503-004-2046e9bd72eb941d.webp",
+    "sha256": "2046e9bd72eb941d081ba7450c1ab630bea60e27702d3007837d61824ae466a0",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/5941843503/fairwardgolf-5941843503-005-4f169ef42abff6ea.webp",
+    "sha256": "4f169ef42abff6ea482a79ae7c2beac4ef45dc436a5ceac384e71da7e525897f",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 7900,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "1개마다 부과",
+   "lead_time": {
+    "seller_average_days": 6.7391305,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20240828_192/172477669871285A1O_JPEG/p-5914247821-s-4-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20240828_233/172477669871196hGJ_JPEG/p-5914247821-s-4-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20240828_36/1724776698709KDNeG_JPEG/p-5914247821-s-4-A-2.jpg"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:821239c79d958625",
+   "kind": "title",
+   "ko": "TUSITA 부쉬넬 투어 V5 슬로프 쉬프트 골프 거리 측정기 커버 케이스"
+  },
+  {
+   "id": "brand:abccdffafa3f7b43",
+   "kind": "brand",
+   "ko": "TUSITA"
+  },
+  {
+   "id": "option_name:8d1a750c9351d1b8",
+   "kind": "option_name",
+   "ko": "선택"
+  },
+  {
+   "id": "option_value:ba19e9c3d5f49882",
+   "kind": "option_value",
+   "ko": "Red"
+  },
+  {
+   "id": "option_value:c6cfe6e4f129a346",
+   "kind": "option_value",
+   "ko": "Black"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:abccdffafa3f7b43",
+   "kind": "spec_value",
+   "ko": "TUSITA"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:61a6208874d946f1",
+   "kind": "spec_value",
+   "ko": "상세페이지내용참조"
+  },
+  {
+   "id": "review:8bbd56f08d3f5737",
+   "kind": "review",
+   "ko": "그럭저럭 만족하며 쓰고 있습니다"
+  },
+  {
+   "id": "review:a16b743fa84107bd",
+   "kind": "review",
+   "ko": "오래된 거리측정기라 딱 맞지는 않는데 만족합니다"
+  },
+  {
+   "id": "review:8c95c331858781fe",
+   "kind": "review",
+   "ko": "기대보다 훨씬 좋네요 만족합니다"
+  },
+  {
+   "id": "review:e2fb44ccf4317c79",
+   "kind": "review",
+   "ko": "딱 맞고 좋습니다. 좋네요"
+  }
+ ]
+}

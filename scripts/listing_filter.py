@@ -20,6 +20,11 @@ this order:
   already_published  the source key is in the shop's catalog snapshot (shopify_catalog), any product status
   deferred           the source key is deferred in the shop's journal (deferred_log) and no retry is allowed
 
+The same words screen the collected page title too (page_title_hit, job.py one(), 2026-11-30): a seller may write on
+the page what the listing row does not say (13086232982: the row '당일출고 [카네] 2026 부쉬넬 투어 V7 쉬프트
+거리측정기', the page '[중고] 당일출고 [카네] ...': a used unit published as new), so a product whose page name hits
+a word is closed right after collect as not_taken with the same reason (title:<code>, or the stop word's code).
+
 Catalog (가격비교) cards and external malls never reach here: the server keeps Naver store products only.
 The screen matches products by the source key, never by name; the same product sold by another store (the same
 title, another key) is dedupe.py's, after collect (job.py --dedupe, the owner 2026-11-15).
@@ -158,6 +163,25 @@ def stop_word(name: str | None, rules: Iterable[dict[str, Any]]) -> str | None:
     return None
 
 
+def title_hit(name: str | None, stop_rules: Iterable[dict[str, Any]], category_rules: Iterable[dict[str, Any]],
+              store: str | None = None) -> str | None:
+    """The screen's word check of one title: a stop word (listing_exclusions.json) or the category's title rule
+    (with its store-slug exemption), or None. Shared by the listing row (Screen.check) and the collected page title
+    (Screen.page_title_hit, 2026-11-30), so both screen a title the same way."""
+    return stop_word(name, stop_rules) or title_rule(name, category_rules, store)
+
+
+def page_titles(line: dict[str, Any]) -> list[str]:
+    """The names a collected line's page gives the product (details.name, then the specs read's name), distinct and
+    not empty. Not details.page_title: the HTML title, which may end with the store's own name."""
+    out: list[str] = []
+    for part in ("details", "specs"):
+        name = ((line.get(part) or {}).get("name") or "").strip()
+        if name and name not in out:
+            out.append(name)
+    return out
+
+
 def source_key(row: Any, namespace: str) -> str | None:
     """`<namespace>:naver:<channelNo>:<productId>`: the key a shop product carries for its Naver offer
     (the harvester's format), or None when the row lacks either number."""
@@ -201,8 +225,8 @@ class Screen:
         if not name:
             return "title_unavailable"
         category = str(row.get("category_id") or "")
-        word = stop_word(name, self.rules) or title_rule(name, self.rules_of.get(category, self.category_rules),
-                                                         ((row.get("store") or {}).get("slug")))
+        word = title_hit(name, self.rules, self.rules_of.get(category, self.category_rules),
+                         (row.get("store") or {}).get("slug"))
         if word:
             return word
         if category != self.category_id and category not in self.also:
@@ -213,6 +237,19 @@ class Screen:
         if key in self.published:
             return "already_published"
         return "deferred" if key in self.deferred else None
+
+    def page_title_hit(self, line: dict[str, Any]) -> tuple[str, str] | None:
+        """(reason, the page name that hit) for a collected line whose page names a word the screen leaves out, or
+        None (2026-11-30, 13086232982: '[중고]' only on the page -> title:used). The listing row's category and store
+        slug, as check() reads them; not counted (the job logs it as a not_taken event)."""
+        listing = line.get("listing") or {}
+        category = str(listing.get("category_id") or ((line.get("details") or {}).get("category") or {}).get("id") or "")
+        rules = self.rules_of.get(category, self.category_rules)
+        for name in page_titles(line):
+            word = title_hit(name, self.rules, rules, (listing.get("store") or {}).get("slug"))
+            if word:
+                return word, name
+        return None
 
     def reason(self, row: Any) -> str | None:
         """check() and count the reason."""

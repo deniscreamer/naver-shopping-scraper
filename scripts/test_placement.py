@@ -119,6 +119,34 @@ EXPECTED = {
     "8468274357": ("laser-rangefinders",), "13278770181": ("laser-rangefinders",),
     "11863876681": ("laser-rangefinders",), "8702320235": ("laser-rangefinders",),
     "13636083289": ("laser-rangefinders",),
+    # the review of job fairwardgolf-50002814-20261130T102942Z (2026-11-30): its findings' products, placed as the
+    # rules of today place them; () where the transform still holds it (battery_unknown: two cases sold alone, the
+    # SINCON SRF-1000); the battery read from the images or the LM800's Power row (8425170916, 10849485365,
+    # 13650985373, 12529198305, 10470206426, 4977429739, 13098555543) and the shopping-bag random word that is no
+    # random design (13076632750) now let them through
+    "13086232982": ("laser-rangefinders",), "4975293319": ("laser-rangefinders",),
+    "5449895381": ("laser-rangefinders",), "5941843503": (), "5697589841": (),
+    "13869072690": ("laser-rangefinders",), "5535728774": ("laser-rangefinders",),
+    "7858513645": ("laser-rangefinders",), "5643181343": ("laser-rangefinders",),
+    "5826453998": ("laser-rangefinders",), "8425170916": ("laser-rangefinders",),
+    "10849485365": ("laser-rangefinders",), "13650985373": ("laser-rangefinders",),
+    "12529198305": ("laser-rangefinders",), "10470206426": ("laser-rangefinders",),
+    "4977429739": ("laser-rangefinders",), "13098555543": ("laser-rangefinders",), "10861906460": (),
+    "10164278170": ("laser-rangefinders",), "13076632750": ("laser-rangefinders",),
+    "13094821390": ("laser-rangefinders",),
+    # the variants' fixtures of the same review, each with a gift-wrapping axis dropped: Laser FIT 2 (13095895709) and
+    # a PXG Boston bag (11327161910, 50002790)
+    "13095895709": ("laser-rangefinders",), "11327161910": ("boston-shoe-compartment-bags",),
+    "11498808771": ("laser-rangefinders",), "6202633616": ("laser-rangefinders",),
+    "8262396351": ("laser-rangefinders",), "7085629829": ("laser-rangefinders",),
+    "7851370145": ("laser-rangefinders",), "7073215624": ("laser-rangefinders",),
+    "11785036199": ("laser-rangefinders",), "10296004705": ("laser-rangefinders",),
+    "7214192075": ("laser-rangefinders",), "12057643689": ("laser-rangefinders",),
+    "11803151529": ("laser-rangefinders",), "13430456197": ("laser-rangefinders",),
+    "12291358609": ("laser-rangefinders",), "13720124429": ("laser-rangefinders",),
+    "11206677153": ("laser-rangefinders",),
+    # the brand guard's fixtures (2026-11-30, brand_fallback.contradicted_lead): WOOAH junior set and FINCHLEY wedges
+    "11723634037": ("junior-clubs-sets",), "13830310368": (),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
 BAGS = {"lightweight-stand-bags", "travel-covers", "boston-shoe-compartment-bags"}   # the first bag fixture (6502624011,

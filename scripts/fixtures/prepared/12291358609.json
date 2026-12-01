@@ -1,0 +1,572 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102516687:12291358609",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 6, short 2); 2 trimmed"
+  },
+  {
+   "code": "measures_from_images",
+   "detail": "product_weight_g 2/2"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/best_company/products/12291358609",
+  "channel_no": "102516687",
+  "product_id": "12291358609",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "캐논 파워샷 PowerShot 골프 거리측정기+하드쉘케이스+프리미엄 자석 케이스",
+  "brand_ko": "캐논",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "프리미엄 자석 케이스",
+    "values_ko": [
+     "블랙",
+     "화이트"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"블랙\"]",
+    "naver_variant_id": "60440328939",
+    "options_ko": [
+     "블랙"
+    ],
+    "price_krw": 298900,
+    "price_usd": "298.90",
+    "sku": "FW-ebdb6cbd8787c150726ab913",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 151,
+       "max": 151
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게: 약151g(카드포함)",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"화이트\"]",
+    "naver_variant_id": "60440328940",
+    "options_ko": [
+     "화이트"
+    ],
+    "price_krw": 298900,
+    "price_usd": "298.90",
+    "sku": "FW-41c32295f6fc983432f126bc",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 151,
+       "max": 151
+      },
+      "source": "description_image",
+      "confidence": 4,
+      "how": "stated weight",
+      "quote": "무게: 약151g(카드포함)",
+      "compared": {
+       "value": 170,
+       "source": "category_default",
+       "confidence": 1
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 298900,
+   "original_krw": 311000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "캐논"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "캐논"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "732m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "9배율이상"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2024년형"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "151g"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, USB충전식, 레이저사용, 방수, 손떨림보정, 졸트(진동)기능, 연속스캔"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.92,
+   "count": 13
+  },
+  "reviews": [
+   {
+    "id": "5045650782",
+    "score": 5,
+    "text_ko": "거리측정도 정확합니다",
+    "created_at": "2026-08-19T02:43:20Z",
+    "writer": "10co***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/12291358609/fairwardgolf-review-avatar-054edcc11505298e.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 42,
+    "text_original_ko": "배송도 좋고 거리측정도 정확합니다",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4938120627",
+    "score": 5,
+    "text_ko": "작은사이즈, 충전식 2배 디지털 줌, 손떨방 부쉬넬 쓰다가 넘어왔습니다.",
+    "created_at": "2026-03-25T02:34:56Z",
+    "writer": "pms8***",
+    "photos": [
+     "collected/50002788-fixtures/images/12291358609/fairwardgolf-review-image-1b9db7c3d124aa60.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 82,
+    "text_original_ko": "작은사이즈, 충전식 2배 디지털 줌, 손떨방 부쉬넬 쓰다가 넘어왔습니다. 32GB 메모리에 모자까지!",
+    "text_cut": [
+     "gift"
+    ]
+   },
+   {
+    "id": "4931028625",
+    "score": 4,
+    "text_ko": "기본적인 거리측정 및 확대해서는 잘 보입니다.\n다만 동반자들의 스윙사진을 찍어주거나 동영상을 찍는건 오토포커스 때문인지 너무 가까이 보여 힘듭니다.",
+    "created_at": "2026-03-16T00:30:57Z",
+    "writer": "myna****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/12291358609/fairwardgolf-review-avatar-76d09af8c044da03.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 35,
+    "text_original_ko": "기본적인 거리측정 및 확대해서는 잘 보입니다. \n다만 동반자들의 스윙사진을 찍어주거나 동영상을 찍는건 오토포커스 때문인지 너무 가까이 보여 힘듭니다."
+   },
+   {
+    "id": "4925179527",
+    "score": 5,
+    "text_ko": "선명하거 거리정확함니다",
+    "created_at": "2026-03-08T13:01:25Z",
+    "writer": "wjsw******",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 42
+   },
+   {
+    "id": "4881813078",
+    "score": 5,
+    "text_ko": "지금껏 사용한것중에 최고입니다.",
+    "created_at": "2026-01-10T04:36:53Z",
+    "writer": "suno******",
+    "photos": [
+     "collected/50002788-fixtures/images/12291358609/fairwardgolf-review-image-ac8e6d5e957b8a31.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/12291358609/fairwardgolf-review-avatar-4f0ca58ad6e06a18.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 18
+   },
+   {
+    "id": "4845009173",
+    "score": 5,
+    "text_ko": "분실해서 재구매했어요. 니콘 뷔실넬 다싸봄. 이게최고임.",
+    "created_at": "2025-11-19T07:35:44Z",
+    "writer": "suno******",
+    "photos": [
+     "collected/50002788-fixtures/images/12291358609/fairwardgolf-review-image-cffc80df35eb7214.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/12291358609/fairwardgolf-review-avatar-4f0ca58ad6e06a18.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 20,
+    "text_original_ko": "분실해서 재구매했어요 ㅠㅠ 니콘 뷔실넬 다싸봄. 이게최고임."
+   },
+   {
+    "id": "4825556071",
+    "score": 5,
+    "text_ko": "가볍고 손떨림 방지 확실하고 좋아요",
+    "created_at": "2025-10-21T10:39:55Z",
+    "writer": "sj****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 2,
+    "text_grade": "full",
+    "text_quality": 43
+   },
+   {
+    "id": "4820542744",
+    "score": 5,
+    "text_ko": "거리측정 정확하고 빠르게되네요 시야도 엄청 잘보여요",
+    "created_at": "2025-10-14T05:42:41Z",
+    "writer": "vayc****",
+    "photos": [
+     "collected/50002788-fixtures/images/12291358609/fairwardgolf-review-image-98152cebffce4b08.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 80
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/12291358609/fairwardgolf-12291358609-001-e31a1d0267a08a26.webp",
+    "sha256": "e31a1d0267a08a26e7da8edb2faa7814fba3261ad4c36ed5de39feb08ea48669",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": 5000,
+   "policy_text": "제주 추가 5,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.641791,
+    "product_average_days": null,
+    "today_cutoff": "13:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": 92,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "5000"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20250823_298/1755939106691jxWXa_PNG/81552653717864607_2075935944.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250823_218/1755939106795QEFqi_PNG/7322660058940436_1982349800.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250823_71/1755939106771Wew4P_PNG/62702093625752036_1919767696.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250823_9/1755939113241eFqhW_PNG/%EC%BA%90%EB%85%BC_%ED%8C%8C%EC%9B%8C%EC%83%B7_1.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261015_208/1792039734771qSGyV_PNG/%EC%BA%90%EB%85%BC_2_%EC%88%98%EC%A0%95.png?type=w848",
+   "https://shop-phinf.pstatic.net/20261019_2/1792374423954EXvH4_JPEG/SE-d9ed954b-978b-4bd7-8bbd-21ccc9c8422b.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250823_119/1755939124207Ac3wC_PNG/%EC%BA%90%EB%85%BC_%ED%8C%8C%EC%9B%8C%EC%83%B7_3.png?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "캐논 파워샷 PowerShot 골프 거리측정기+하드쉘케이스+프리미엄 자석 케이스"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:f13ee9fae2aea1d1",
+   "kind": "title",
+   "ko": "캐논 파워샷 PowerShot 골프 거리측정기+하드쉘케이스+프리미엄 자석 케이스"
+  },
+  {
+   "id": "brand:28e5b7bfab8b0be2",
+   "kind": "brand",
+   "ko": "캐논"
+  },
+  {
+   "id": "option_name:f9091ab1c4002d95",
+   "kind": "option_name",
+   "ko": "프리미엄 자석 케이스"
+  },
+  {
+   "id": "option_value:91f171f68356ec23",
+   "kind": "option_value",
+   "ko": "블랙"
+  },
+  {
+   "id": "option_value:4b6304d7eb9d5185",
+   "kind": "option_value",
+   "ko": "화이트"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:28e5b7bfab8b0be2",
+   "kind": "spec_value",
+   "ko": "캐논"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:9090b3a3d42737df",
+   "kind": "spec_value",
+   "ko": "732m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:a7ef86209dc5a1a3",
+   "kind": "spec_value",
+   "ko": "9배율이상"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:8040f01b1433a292",
+   "kind": "spec_value",
+   "ko": "2024년형"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:c767bebafd8707d6",
+   "kind": "spec_value",
+   "ko": "151g"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:eb085f6e332a2df9",
+   "kind": "spec_value",
+   "ko": "비거리측정, USB충전식, 레이저사용, 방수, 손떨림보정, 졸트(진동)기능, 연속스캔"
+  },
+  {
+   "id": "review:f2d06a142fbd55d6",
+   "kind": "review",
+   "ko": "거리측정도 정확합니다"
+  },
+  {
+   "id": "review:8caeba5e2e5a306b",
+   "kind": "review",
+   "ko": "작은사이즈, 충전식 2배 디지털 줌, 손떨방 부쉬넬 쓰다가 넘어왔습니다."
+  },
+  {
+   "id": "review:bfdc043fcccb7275",
+   "kind": "review",
+   "ko": "기본적인 거리측정 및 확대해서는 잘 보입니다.\n다만 동반자들의 스윙사진을 찍어주거나 동영상을 찍는건 오토포커스 때문인지 너무 가까이 보여 힘듭니다."
+  },
+  {
+   "id": "review:626c98ae0c58a9ae",
+   "kind": "review",
+   "ko": "선명하거 거리정확함니다"
+  },
+  {
+   "id": "review:66a964d0ebb4cf33",
+   "kind": "review",
+   "ko": "지금껏 사용한것중에 최고입니다."
+  },
+  {
+   "id": "review:1f09e8fcdd6926f4",
+   "kind": "review",
+   "ko": "분실해서 재구매했어요. 니콘 뷔실넬 다싸봄. 이게최고임."
+  },
+  {
+   "id": "review:124c7eca9c04ad2a",
+   "kind": "review",
+   "ko": "가볍고 손떨림 방지 확실하고 좋아요"
+  },
+  {
+   "id": "review:e44e27cc90929487",
+   "kind": "review",
+   "ko": "거리측정 정확하고 빠르게되네요 시야도 엄청 잘보여요"
+  }
+ ]
+}

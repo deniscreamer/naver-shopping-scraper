@@ -1,0 +1,1128 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 263734,
+   "height": 430,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vRVZFTlQvQ29vbGluZy5wbmc=?token=ca316d55d483fbd7d6e5f31fba52f2d5",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "모든 구매고객 사은품 증정",
+       "y": 4
+      },
+      {
+       "conf": 0.988,
+       "text": "COOLING",
+       "y": 122
+      },
+      {
+       "conf": 0.998,
+       "text": "메이클린 쿨링블라스트",
+       "y": 133
+      },
+      {
+       "conf": 0.999,
+       "text": "BLAST",
+       "y": 146
+      },
+      {
+       "conf": 0.973,
+       "text": "Wanna Cool Yourself?",
+       "y": 202
+      },
+      {
+       "conf": 0.869,
+       "text": "냉찜질 / + 피로도 / 감소+사전부상예방 / Wherevor you aro",
+       "y": 202
+      },
+      {
+       "conf": 0.963,
+       "text": "Whatever you do,",
+       "y": 220
+      },
+      {
+       "conf": 1.0,
+       "text": "인체에 / 무해한 / 저자극인증",
+       "y": 234
+      },
+      {
+       "conf": 0.957,
+       "text": "2EA / 5EA",
+       "y": 262
+      },
+      {
+       "conf": 0.828,
+       "text": "좋은 컨디션으로 / 마지막리 / 라운딩까지지",
+       "y": 271
+      },
+      {
+       "conf": 0.978,
+       "text": "Black",
+       "y": 287
+      },
+      {
+       "conf": 0.674,
+       "text": "Wkt calol",
+       "y": 294
+      }
+     ],
+     "y0": 0,
+     "y1": 430
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 256615,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250509_196/1746787102492HHQdY_JPEG/72418633986322017_3266065.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.983,
+       "text": "일본판매실적1위",
+       "y": 26
+      },
+      {
+       "conf": 0.939,
+       "text": "시리즈누계",
+       "y": 37
+      },
+      {
+       "conf": 0.999,
+       "text": "150",
+       "y": 53
+      },
+      {
+       "conf": 0.99,
+       "text": "만대",
+       "y": 100
+      },
+      {
+       "conf": 0.755,
+       "text": "•R",
+       "y": 138
+      },
+      {
+       "conf": 0.92,
+       "text": "Shot Navi",
+       "y": 135
+      },
+      {
+       "conf": 0.999,
+       "text": "일본 / 프로골프협회",
+       "y": 221
+      },
+      {
+       "conf": 0.998,
+       "text": "공식 / 추천 브랜드",
+       "y": 301
+      },
+      {
+       "conf": 0.97,
+       "text": "일본 시장 점유 1위 브랜드",
+       "y": 404
+      },
+      {
+       "conf": 0.975,
+       "text": "Made in Japan",
+       "y": 486
+      },
+      {
+       "conf": 0.993,
+       "text": "NEW / NEW",
+       "y": 671
+      },
+      {
+       "conf": 0.998,
+       "text": "399",
+       "y": 741
+      },
+      {
+       "conf": 0.937,
+       "text": "RAYS GR / Wild Eye / Evolve PRO",
+       "y": 832
+      },
+      {
+       "conf": 0.955,
+       "text": "Laser Sniper / Laser Sniper@ / Laser Sniper",
+       "y": 1116
+      },
+      {
+       "conf": 0.958,
+       "text": "X1 Fit2 1000 / NANO / Red Leo",
+       "y": 1146
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 226825,
+   "height": 859,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wMV9CbGFjay5qcGc=?token=1da3320dd4e12fa0785467b6076852d8",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.962,
+       "text": "Shet NaviNexia / WILEYE",
+       "y": 145
+      },
+      {
+       "conf": 1.0,
+       "text": "골프는",
+       "y": 222
+      },
+      {
+       "conf": 0.998,
+       "text": "서바이벌이다!",
+       "y": 308
+      },
+      {
+       "conf": 0.998,
+       "text": "WILEYE",
+       "y": 433
+      },
+      {
+       "conf": 0.978,
+       "text": "Laser Rangefinder for Golf",
+       "y": 501
+      }
+     ],
+     "y0": 0,
+     "y1": 859
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 361131,
+   "height": 1051,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wMl9CbGFjay5qcGc=?token=164e408d4fcf12e9e3f53d979a06f297",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "Military",
+       "y": 160
+      },
+      {
+       "conf": 0.991,
+       "text": "camouflage",
+       "y": 200
+      },
+      {
+       "conf": 0.925,
+       "text": "Shet NaviNexia / WILBEYE",
+       "y": 233
+      },
+      {
+       "conf": 0.997,
+       "text": "Luxury",
+       "y": 614
+      },
+      {
+       "conf": 0.992,
+       "text": "Golf Fashion",
+       "y": 651
+      },
+      {
+       "conf": 0.997,
+       "text": "3가지",
+       "y": 821
+      },
+      {
+       "conf": 0.994,
+       "text": "3점간거리 / 측정방법 / 보정거리 / 고저차 / 경기모드",
+       "y": 832
+      },
+      {
+       "conf": 0.961,
+       "text": "USBType C",
+       "y": 903
+      },
+      {
+       "conf": 0.958,
+       "text": "초고속측정 / 본체충전 / 방수기능 / 광시야",
+       "y": 950
+      }
+     ],
+     "y0": 0,
+     "y1": 1051
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 200811,
+   "height": 603,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wM19TdG9yeV9CbGFjay5qcGc=?token=77da24f38be56493db701b47cc7a30ba",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.912,
+       "text": "Shet Navi' Nexia",
+       "y": 35
+      },
+      {
+       "conf": 0.998,
+       "text": "필요한 기능만,심플하게.",
+       "y": 138
+      },
+      {
+       "conf": 0.998,
+       "text": "Shot Navi Nexia시리즈는",
+       "y": 202
+      },
+      {
+       "conf": 0.945,
+       "text": "[고품질의 골프내비게이션을,보다 간편하게",
+       "y": 230
+      },
+      {
+       "conf": 0.927,
+       "text": "라는 생각에서 탄생했습니다.",
+       "y": 265
+      },
+      {
+       "conf": 0.88,
+       "text": "거리 측정이나스코어 관리 등 기본 성능에 특화한 / otNaviNexia",
+       "y": 294
+      },
+      {
+       "conf": 0.937,
+       "text": "초보자와 단순성을요구하는골퍼에게 최적의 모델을",
+       "y": 326
+      },
+      {
+       "conf": 0.998,
+       "text": "제공합니다",
+       "y": 357
+      },
+      {
+       "conf": 0.907,
+       "text": "Shot Navi의 확실한 기술과 신뢰성을 계승하면서,",
+       "y": 387
+      },
+      {
+       "conf": 0.899,
+       "text": "저렴한 가격으로 손에잡기 쉬운라인업을 실현.",
+       "y": 420
+      },
+      {
+       "conf": 0.941,
+       "text": "심플한 조작성과 미니멀한 디자인으로,",
+       "y": 451
+      },
+      {
+       "conf": 0.89,
+       "text": "골프를 더욱 즐길 수 있는 새로운 옵션을 꼭 경험해 보세요.",
+       "y": 483
+      }
+     ],
+     "y0": 0,
+     "y1": 603
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 598858,
+   "height": 1556,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNF8zRC5qcGc=?token=a35385351163cc6d7e28df13d659af8d",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "3차원 멀티측정기능 탑재",
+       "y": 19
+      },
+      {
+       "conf": 0.932,
+       "text": "보통의 3점간 계측은,먼저 기점(볼위치)이 되는 곳을 측정하고,",
+       "y": 124
+      },
+      {
+       "conf": 0.934,
+       "text": "거기에서 핀 플래그까지를 측정합니다.",
+       "y": 160
+      },
+      {
+       "conf": 0.916,
+       "text": "그러나 WILDEYE는 먼저 핀 플래그를 측정합니다.",
+       "y": 192
+      },
+      {
+       "conf": 0.908,
+       "text": "일단 핀 플래그를 측정하면 후에는 자유롭게,",
+       "y": 227
+      },
+      {
+       "conf": 0.881,
+       "text": "동반자의 공이나 벙커 크릭 같은",
+       "y": 261
+      },
+      {
+       "conf": 0.946,
+       "text": "임의의 장소를 몇 번이라도 측정이 가능합니다.",
+       "y": 296
+      },
+      {
+       "conf": 0.839,
+       "text": "151y",
+       "y": 554
+      },
+      {
+       "conf": 1.0,
+       "text": "B",
+       "y": 629
+      },
+      {
+       "conf": 1.0,
+       "text": "B",
+       "y": 651
+      },
+      {
+       "conf": 0.972,
+       "text": "24y / 13y",
+       "y": 704
+      },
+      {
+       "conf": 0.946,
+       "text": "공에서 떨어진 곳에 있더라도 자신과 동반자의 공에서",
+       "y": 856
+      },
+      {
+       "conf": 0.919,
+       "text": "핀 플래그나 목표물까지의 거리를 한 번에 계측할 수 있습니다.",
+       "y": 890
+      },
+      {
+       "conf": 0.915,
+       "text": "예1)카트에서 거리를 미리 확인해,사전에클럽 선택이 원활하게.",
+       "y": 958
+      },
+      {
+       "conf": 0.918,
+       "text": "예2)동반자의 칠 거리를대신 측정",
+       "y": 990
+      },
+      {
+       "conf": 0.903,
+       "text": "예3) 대회시 갤러리 위치에서측정",
+       "y": 1024
+      },
+      {
+       "conf": 0.875,
+       "text": "162YN",
+       "y": 1147
+      },
+      {
+       "conf": 0.881,
+       "text": "A : 목표물",
+       "y": 1175
+      },
+      {
+       "conf": 0.993,
+       "text": "B:볼",
+       "y": 1212
+      },
+      {
+       "conf": 0.999,
+       "text": "187Y",
+       "y": 1286
+      },
+      {
+       "conf": 0.998,
+       "text": "54Y",
+       "y": 1335
+      }
+     ],
+     "y0": 0,
+     "y1": 1556
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 399950,
+   "height": 1906,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNV9PcmlnaW5hbGl0eS5qcGc=?token=0e801c652e134093c5df4f8b79bead38",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "ORIGINALITY",
+       "y": 51
+      },
+      {
+       "conf": 0.978,
+       "text": "\"포인트 측정\"\"핀 시크 측정\"\"스캔 측정\"",
+       "y": 166
+      },
+      {
+       "conf": 0.907,
+       "text": "3가지 측정 방법으로상황에 따라 측정이 가능합니다.",
+       "y": 200
+      },
+      {
+       "conf": 0.603,
+       "text": "C.",
+       "y": 341
+      },
+      {
+       "conf": 0.774,
+       "text": "i58",
+       "y": 457
+      },
+      {
+       "conf": 0.564,
+       "text": "∠1",
+       "y": 473
+      },
+      {
+       "conf": 0.999,
+       "text": "1.포인트측정",
+       "y": 614
+      },
+      {
+       "conf": 0.958,
+       "text": "목표물(포인트)까지 거리를 측정",
+       "y": 658
+      },
+      {
+       "conf": 0.96,
+       "text": "뷰파인더의 중심에 조준된 목표물까지 거리를 측정합니다.",
+       "y": 688
+      },
+      {
+       "conf": 0.931,
+       "text": "203 / 172",
+       "y": 898
+      },
+      {
+       "conf": 0.992,
+       "text": "VD",
+       "y": 985
+      },
+      {
+       "conf": 0.678,
+       "text": "2:8 / 178",
+       "y": 1000
+      },
+      {
+       "conf": 0.61,
+       "text": "L / 3",
+       "y": 1023
+      },
+      {
+       "conf": 0.981,
+       "text": "2.핀시크측정(핀찾기 보조기능)",
+       "y": 1138
+      },
+      {
+       "conf": 0.948,
+       "text": "우선적으로핀을찾아 측정하고,진동과함께거리를표시",
+       "y": 1185
+      },
+      {
+       "conf": 0.912,
+       "text": "처음에 측정된 대상물보다 앞에있는 목표물(핀)을찾고,",
+       "y": 1213
+      },
+      {
+       "conf": 0.896,
+       "text": "측정이 완료되면 진동과 함께 거리가 표시 됩니다.",
+       "y": 1246
+      },
+      {
+       "conf": 0.592,
+       "text": "C",
+       "y": 1359
+      },
+      {
+       "conf": 0.619,
+       "text": "893 / 7",
+       "y": 1379
+      },
+      {
+       "conf": 0.806,
+       "text": "VD",
+       "y": 1448
+      },
+      {
+       "conf": 0.723,
+       "text": "184 / 159",
+       "y": 1459
+      },
+      {
+       "conf": 0.997,
+       "text": "8",
+       "y": 1481
+      },
+      {
+       "conf": 0.842,
+       "text": "823",
+       "y": 1515
+      },
+      {
+       "conf": 0.97,
+       "text": "VD",
+       "y": 1535
+      },
+      {
+       "conf": 0.704,
+       "text": "847",
+       "y": 1549
+      },
+      {
+       "conf": 0.74,
+       "text": "2-12",
+       "y": 1566
+      },
+      {
+       "conf": 0.935,
+       "text": "VD",
+       "y": 1593
+      },
+      {
+       "conf": 0.759,
+       "text": "883",
+       "y": 1605
+      },
+      {
+       "conf": 0.699,
+       "text": "29",
+       "y": 1624
+      },
+      {
+       "conf": 1.0,
+       "text": "3.스캔측정",
+       "y": 1693
+      },
+      {
+       "conf": 0.927,
+       "text": "벙커나크리크,나무등다양한타켓까지의거리를",
+       "y": 1740
+      },
+      {
+       "conf": 0.924,
+       "text": "한번에 알고싶을때 유용한기능",
+       "y": 1771
+      },
+      {
+       "conf": 0.936,
+       "text": "10초간 연속 측정합니다",
+       "y": 1802
+      }
+     ],
+     "y0": 0,
+     "y1": 1906
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 310791,
+   "height": 1558,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wNl9TbG9wZV9CbGFjay5qcGc=?token=e3740e5be67a18c19c09b7108bbf7d78",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "SLOPE",
+       "y": 37
+      },
+      {
+       "conf": 0.982,
+       "text": "보정거리 표시",
+       "y": 136
+      },
+      {
+       "conf": 0.943,
+       "text": "Shot Navi독자 알고리즘으로 계산된 보정거리를 표시",
+       "y": 205
+      },
+      {
+       "conf": 0.554,
+       "text": "1&T",
+       "y": 338
+      },
+      {
+       "conf": 0.995,
+       "text": "오르막코스",
+       "y": 394
+      },
+      {
+       "conf": 0.873,
+       "text": "iSS",
+       "y": 434
+      },
+      {
+       "conf": 0.784,
+       "text": "i2",
+       "y": 460
+      },
+      {
+       "conf": 0.952,
+       "text": "직선거리:155Yd",
+       "y": 551
+      },
+      {
+       "conf": 0.998,
+       "text": "보정거리:167Yd",
+       "y": 657
+      },
+      {
+       "conf": 0.998,
+       "text": "고저차가 있는 곳에서의 샷일경우,측정된 직선거리에 더해,",
+       "y": 759
+      },
+      {
+       "conf": 0.996,
+       "text": "오르막,내리막 코스의 경우,고저차 정보를 감안한 실제로",
+       "y": 794
+      },
+      {
+       "conf": 0.985,
+       "text": "쳐야할 보정거리를 자동으로 계산하여 표시함니다.",
+       "y": 828
+      },
+      {
+       "conf": 0.945,
+       "text": "경기모드 탑재",
+       "y": 993
+      },
+      {
+       "conf": 0.941,
+       "text": "MODE버튼을 길게 눌러서 고저차(보정거리)정보가 꺼지고,",
+       "y": 1052
+      },
+      {
+       "conf": 0.971,
+       "text": "본체에있는LED가 녹색으로 점등합니다.",
+       "y": 1087
+      },
+      {
+       "conf": 0.959,
+       "text": "[SLOPE기능 OFF]",
+       "y": 1183
+      },
+      {
+       "conf": 0.509,
+       "text": "1리크",
+       "y": 1263
+      },
+      {
+       "conf": 0.849,
+       "text": "\\ShetNaviNexia / WILDEYE",
+       "y": 1315
+      },
+      {
+       "conf": 0.831,
+       "text": "GFF",
+       "y": 1365
+      },
+      {
+       "conf": 0.996,
+       "text": "LED점등(녹색)",
+       "y": 1479
+      }
+     ],
+     "y0": 0,
+     "y1": 1558
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 709214,
+   "height": 3306,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wN19UZWNobm9sb2d5X0JsYWNrLmpwZw==?token=2d602448070a4c08a65c6d229add6033",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "TECHNOLOGY",
+       "y": 38
+      },
+      {
+       "conf": 0.972,
+       "text": "약0.05초 측정 Speed",
+       "y": 144
+      },
+      {
+       "conf": 0.944,
+       "text": "버튼을 누르는 순간 측정거리를 표시 합니다.",
+       "y": 209
+      },
+      {
+       "conf": 0.908,
+       "text": "0.05seG. / ShetNaviNexia",
+       "y": 494
+      },
+      {
+       "conf": 0.972,
+       "text": "WILEYE",
+       "y": 526
+      },
+      {
+       "conf": 0.953,
+       "text": "더욱넓어진6배율의광시야각OLED파인더탑재로",
+       "y": 974
+      },
+      {
+       "conf": 0.906,
+       "text": "목표에 초점을 맞추기 쉽고 측정이 쉬워졌습니다.",
+       "y": 1005
+      },
+      {
+       "conf": 0.999,
+       "text": "VD",
+       "y": 1328
+      },
+      {
+       "conf": 0.998,
+       "text": "VD",
+       "y": 1338
+      },
+      {
+       "conf": 0.846,
+       "text": "158",
+       "y": 1344
+      },
+      {
+       "conf": 0.912,
+       "text": "858",
+       "y": 1358
+      },
+      {
+       "conf": 0.694,
+       "text": "∠8",
+       "y": 1390
+      },
+      {
+       "conf": 0.99,
+       "text": "일반OLED / 광시야OLED",
+       "y": 1483
+      }
+     ],
+     "y0": 0,
+     "y1": 1744
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.968,
+       "text": "라운드 중에도 안심하고 사용할 수 있는 생활 방수 성능이기 때문에",
+       "y": 10
+      },
+      {
+       "conf": 0.95,
+       "text": "물방울이나 빗방울에도 안심하고 사용할 수 있습니다.",
+       "y": 44
+      },
+      {
+       "conf": 0.95,
+       "text": "Shet NaviNexia / WILDEYE",
+       "y": 255
+      },
+      {
+       "conf": 0.938,
+       "text": "USB Type-C 단자에서 한 번의 충전으로",
+       "y": 782
+      },
+      {
+       "conf": 0.927,
+       "text": "약30,000회의 측정을 할 수 있습니다.",
+       "y": 819
+      },
+      {
+       "conf": 1.0,
+       "text": "배터리용량",
+       "y": 994
+      },
+      {
+       "conf": 0.996,
+       "text": "300mAh",
+       "y": 1035
+      },
+      {
+       "conf": 0.987,
+       "text": "완충시 사용회수",
+       "y": 1093
+      },
+      {
+       "conf": 0.999,
+       "text": "약30,000회",
+       "y": 1130
+      },
+      {
+       "conf": 0.781,
+       "text": "10S 자동OFF / ShotNariNeri / WILDEYE",
+       "y": 1177
+      },
+      {
+       "conf": 0.998,
+       "text": "15%에서",
+       "y": 1264
+      },
+      {
+       "conf": 0.968,
+       "text": "배터리 마크가 자동으로나옴",
+       "y": 1301
+      }
+     ],
+     "y0": 1744,
+     "y1": 3306
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 165662,
+   "height": 728,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wOF9QYXJ0c19CbGFjay5qcGc=?token=8957b46e18f3aa22a758a4645a2ddc43",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "PARTS",
+       "y": 47
+      },
+      {
+       "conf": 0.93,
+       "text": "모드전환 버튼(미터·야드)",
+       "y": 143
+      },
+      {
+       "conf": 0.979,
+       "text": "전원·측정버튼",
+       "y": 232
+      },
+      {
+       "conf": 0.993,
+       "text": "망원랜즈 / 파인더랜즈",
+       "y": 317
+      },
+      {
+       "conf": 1.0,
+       "text": "초점조절",
+       "y": 420
+      },
+      {
+       "conf": 0.991,
+       "text": "ShetNaviNexia",
+       "y": 463
+      },
+      {
+       "conf": 0.999,
+       "text": "WILEYE",
+       "y": 487
+      },
+      {
+       "conf": 0.974,
+       "text": "레이저수신부 / 전원커버 / 슬로프LED",
+       "y": 596
+      },
+      {
+       "conf": 0.912,
+       "text": "슬로프ON 소등",
+       "y": 624
+      },
+      {
+       "conf": 0.936,
+       "text": "슬로프OFF 점등(녹색)",
+       "y": 645
+      }
+     ],
+     "y0": 0,
+     "y1": 728
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 258352,
+   "height": 1679,
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/ZHdraW0uc3BlZWRnYWJpYS5jb20vMjBfV2lsZF9FeWUvV0lMREVZRV8wOV9TcGVjaWZpY2F0aW9uLmpwZw==?token=3ed92193a0dd4620ce169b182a44cfca",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "SPECIFICATIONS",
+       "y": 48
+      },
+      {
+       "conf": 0.925,
+       "text": "크기 / 93.2× 56.5 × 32.6mm",
+       "y": 192
+      },
+      {
+       "conf": 0.996,
+       "text": "무게 / 116g",
+       "y": 253
+      },
+      {
+       "conf": 0.938,
+       "text": "배터리 / 리튬폴리머 배터리(충전식)",
+       "y": 324
+      },
+      {
+       "conf": 0.955,
+       "text": "충전단자 / USB Type-C",
+       "y": 387
+      },
+      {
+       "conf": 0.998,
+       "text": "충전시간 / 약3.5시간",
+       "y": 452
+      },
+      {
+       "conf": 0.952,
+       "text": "완충전후사용회수 / 포인트 측정시 약30,000회※1",
+       "y": 524
+      },
+      {
+       "conf": 0.991,
+       "text": "측정범위 / 5-874yd (4.5-800m)",
+       "y": 588
+      },
+      {
+       "conf": 0.941,
+       "text": "측정오차 / ±1m",
+       "y": 651
+      },
+      {
+       "conf": 0.964,
+       "text": "배율 / 6배",
+       "y": 719
+      },
+      {
+       "conf": 0.983,
+       "text": "레이저파장 / 905nm",
+       "y": 786
+      },
+      {
+       "conf": 0.973,
+       "text": "레이저규격 / IEC 60825-1 Class 1M Laser Product",
+       "y": 855
+      },
+      {
+       "conf": 0.998,
+       "text": "렌즈지름/유효지름 / 20mm/19.8",
+       "y": 920
+      },
+      {
+       "conf": 0.975,
+       "text": "동작온도 / 0~50°C",
+       "y": 984
+      },
+      {
+       "conf": 0.961,
+       "text": "보관온도 / -20~60°C",
+       "y": 1049
+      },
+      {
+       "conf": 0.99,
+       "text": "방수 / IPX4레벨(생활방수정도)",
+       "y": 1118
+      },
+      {
+       "conf": 0.938,
+       "text": "KC 인증",
+       "y": 1183
+      },
+      {
+       "conf": 0.944,
+       "text": "구성품 / Wild Eye본체,케이스,캐러비너,렌즈클리너",
+       "y": 1248
+      },
+      {
+       "conf": 0.964,
+       "text": "USB케이블Type-C,퀵가이드/보증서",
+       "y": 1316
+      },
+      {
+       "conf": 0.943,
+       "text": "※1: 사용년수(열화)나 사용빈도에 따라사용회수는감소합니다.",
+       "y": 1479
+      },
+      {
+       "conf": 0.956,
+       "text": "태양광이나밝은빛을절대로보지말아주십시오.실명의원인이 될수있습니다.",
+       "y": 1531
+      },
+      {
+       "conf": 0.928,
+       "text": "직사광선이 닿는곳에두지말아 주십시오.화재의원인이 될수있습니다.",
+       "y": 1567
+      },
+      {
+       "conf": 0.941,
+       "text": "안전한 사용을위하여사용전반드시 사용설명서를읽어 주십시오",
+       "y": 1608
+      }
+     ],
+     "y0": 0,
+     "y1": 1679
+    }
+   ],
+   "status": "read",
+   "width": 860
+  }
+ ],
+ "key": "fairwardgolf:naver:100278655:11785036199",
+ "links_sha256": "fab919a3db81c3bc18e264dc951c56d68973d92744e4fe13b46494da0410ef80",
+ "product_id": "11785036199",
+ "seconds": 15.5,
+ "skipped": []
+}

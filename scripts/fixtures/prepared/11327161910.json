@@ -1,0 +1,597 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100944141:11327161910",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "4 of 4 kept (full 3, short 1); 2 trimmed"
+  },
+  {
+   "code": "gift_axis_dropped",
+   "detail": "포장: gift wrapping (일반배송, 쇼핑백), not a version; 4 -> 2 rows"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 5000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/sh_shop_/products/11327161910",
+  "channel_no": "100944141",
+  "product_id": "11327161910",
+  "category_id": "50002790"
+ },
+ "product": {
+  "title_ko": "PXG 골프 보스턴백 토트백 컴피 백 대용량 의류 신발 경량 여행 남자 여성 보스톤 가방",
+  "brand_ko": "PXG",
+  "brand_source": "specs:브랜드",
+  "attributes": {
+   "gender": {
+    "value": "unisex",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "row:성별",
+      "value": "unisex",
+      "text": "남녀공용"
+     },
+     {
+      "source": "title",
+      "value": "unisex",
+      "text": "PXG 골프 보스턴백 토트백 컴피 백 대용량 의류 신발 경량 여행 남자 여성 보스톤 가방"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "골프 보스턴백 신발수납"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "BLACK",
+     "BK/WH COMBINATION"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"BLACK\",\"일반배송\"]",
+    "naver_variant_id": "46259609815",
+    "options_ko": [
+     "BLACK"
+    ],
+    "price_krw": 186900,
+    "price_usd": "186.90",
+    "sku": "FW-d3945728588e3b5330e81531",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 700,
+      "central": 1200,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 1100,
+      "central": 1700,
+      "high": 2600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 470,
+      "central": 520,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 290,
+      "central": 320,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 250,
+      "central": 270,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"BK/WH COMBINATION\",\"일반배송\"]",
+    "naver_variant_id": "46259609817",
+    "options_ko": [
+     "BK/WH COMBINATION"
+    ],
+    "price_krw": 186900,
+    "price_usd": "186.90",
+    "sku": "FW-84efb1acfec550667ac58e5d",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 700,
+      "central": 1200,
+      "high": 2000,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_weight_g": {
+      "low": 1100,
+      "central": 1700,
+      "high": 2600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 470,
+      "central": 520,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 290,
+      "central": 320,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 250,
+      "central": 270,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 32,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 186900,
+   "original_krw": 206000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "PXG"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "PXG"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "PXG 골프가방 뉴 컴피 백 보스턴백 대용량 의류 신발 경량 여행용 기내 보스톤 남자 여성 토트백"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "원산지: 중국"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "골프화수납공간, 골프공수납공간, 상단손잡이, 경량, 다용도수납"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "합성피혁, 인조가죽, 폴리에스테르, 면"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2024년형"
+   },
+   {
+    "label_ko": "성별",
+    "value_ko": "남녀공용"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 4
+  },
+  "reviews": [
+   {
+    "id": "5092509429",
+    "score": 5,
+    "text_ko": "보부상인 저에게 딱이예요!\n왠만한건 다 들어가요",
+    "created_at": "2026-10-27T10:49:37Z",
+    "writer": "mica*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 25,
+    "text_original_ko": "보부상인 저에게 딱이예요! \n왠만한건 다 들어가요 ㅎㅎㅎ"
+   },
+   {
+    "id": "5062314195",
+    "score": 5,
+    "text_ko": "란딩갈때 간단하게 짐 챙기고 싶어 신랑 선물해줬는데 좋아하네요 튼튼하고 란딩뿐아니라 여행용으로 간단하게 잘 쓸 수 있을것 같아요",
+    "created_at": "2026-09-11T03:12:28Z",
+    "writer": "says*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 33
+   },
+   {
+    "id": "5056059385",
+    "score": 5,
+    "text_ko": "가방 소개로 샀는데 크기랑 너무 마음에 드네요.\n데일리로 델고 다녀도 너무 좋겠어요",
+    "created_at": "2026-09-02T10:49:26Z",
+    "writer": "cute****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 28,
+    "text_original_ko": "가방 소개로 샀는데 크기랑 너무 마음에 드네요~\n데일리로 델고 다녀도 너무 좋겠어요 ㅎㅎ\n사은품도 챙겨주시고 너무 감사합니다~^^",
+    "text_cut": [
+     "filler",
+     "gift"
+    ]
+   },
+   {
+    "id": "4846853676",
+    "score": 5,
+    "text_ko": "그냥 좋아하는 믿고 구입하는 브랜드\n더 좋겠어요",
+    "created_at": "2025-11-21T23:46:28Z",
+    "writer": "cup0***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 5,
+    "text_original_ko": "그냥 좋아하는 믿고 구입하는 브랜드\n가격이 좀 저렴했음 더 좋겠어요",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11327161910/fairwardgolf-11327161910-001-81fabfe6c3b7b912.webp",
+    "sha256": "81fabfe6c3b7b912255c6b212cc7175ccc8340f92083b92bc2f1326f5a929aa5",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11327161910/fairwardgolf-11327161910-002-6a9f0d2ce2cb19eb.webp",
+    "sha256": "6a9f0d2ce2cb19eb975a2d9d8ad0685245573c365fb288806842c016515dff42",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11327161910/fairwardgolf-11327161910-003-9bd4b90fae57978d.webp",
+    "sha256": "9bd4b90fae57978daf7173ea09fa15f93a6ac43965e6848ee367c5d050b378f1",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11327161910/fairwardgolf-11327161910-004-3573d25fda68f171.webp",
+    "sha256": "3573d25fda68f17170d63b0a0afc097cf7c8bc811b9b0e4d49696662da3b9407",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/11327161910/fairwardgolf-11327161910-005-4d62a13296d6a430.webp",
+    "sha256": "4d62a13296d6a4309096566d0d441ab1d45766bb2ed2f7aae515e1da46570e0e",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/11327161910/fairwardgolf-11327161910-006-4bdf03dac9f6b40a.webp",
+    "sha256": "4bdf03dac9f6b40acf2b1be5822dc6e4813eb20a2ac4a9ce7566af35cb4c6ec0",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/11327161910/fairwardgolf-11327161910-007-648933d7b2b4f5b6.webp",
+    "sha256": "648933d7b2b4f5b64df81d3c579368cf7ac5bd0f5a3a355342a9fd880b829ca7",
+    "width": 640,
+    "height": 640
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 5000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 7000,
+   "extra_fee_area3": 10000,
+   "policy_text": "제주 추가 7,000원, 제주 외 도서지역 추가 10,000원",
+   "lead_time": {
+    "seller_average_days": 1.75,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.2.(수)",
+    "arrival_probability": 93,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "소식 알림받고 2000원♥\n추가로 더 할인받아\n알뜰쇼핑 하세요:D\n\nPXG 골프가방\n\n*공식 판매처에서 구매하는 100% 정품 제품입니다.\n\nPXG 골프가방 뉴 컴피 백 토트백\nNEW COMFY BAG\nPXG 스테디셀러 COMFY BAG.\nEASY 오픈 방식의 마그넷 스냅으로 활용성을 높인 아이템.\n블랙 또는 투톤 느낌의 고급스러운 외관으로,\n일상생활에서도 사용하기 좋은 활용도가 높은 아이템!\n생각보다 크고 깊게 출시되어,\n넉넉하게 수납 가능합니다^^\n\nBLACK\n\nPIFPU841721\n\n가로 38(13.5) x 세로 29cm\n\nBK/WH COMBINATION\n\nPIFPU841994\n\n가로 40.5(12.5) x 세로 30cm\n\n♥♥♥♥♥\n동일 PXG 골프가방 자이언트 대용량 컴피 백 도 있어요♥\n\n♥♥♥♥♥\nPXG 골프가방 모음♥\nhttps://smartstore.naver.com/sh_shop_/category/9033b986b09e46f28196139db1dc77e9\n\n100% 정품입니다!!!",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20241220_42/1734703502799jg1RA_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20240122_155/1705878634359CEENl_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20241231_18/17356525199120oYBc_PNG/image.png?type=w848",
+   "https://shop-phinf.pstatic.net/20250107_268/173617591310426Apk_JPEG/1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250104_27/1735918421594PmhHa_JPEG/7.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250107_121/17361759592837VPfx_JPEG/1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250107_178/1736175959266szJWX_JPEG/2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250107_102/1736175959266Jv8KG_JPEG/3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250107_35/1736175959283jBb3X_JPEG/4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250107_95/1736175959284cYTqC_JPEG/5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250107_11/1736175959280zMKxJ_JPEG/6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250104_105/1735918495165aiiXt_JPEG/1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250104_30/1735918495165IY8ge_JPEG/2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250104_192/1735918495165NPQyo_JPEG/3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250104_164/1735918495170HnSk6_JPEG/4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250104_234/17359184951695nAfe_JPEG/5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250104_16/1735918495170sulFu_JPEG/6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20241031_249/1730377600288sfm6y_JPEG/%EC%83%81%ED%92%88%EA%B2%80%EC%88%98.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "store_name",
+    "text": "다 퍼주는# \"샾SH\""
+   },
+   {
+    "rule": "store_name",
+    "text": "▼ # 샾SH 골프 브랜드 한 번에 둘러보기 ▼"
+   },
+   {
+    "rule": "store_claim",
+    "text": "# 샾SH 는 100% 정품만 판매합니다."
+   },
+   {
+    "rule": "lead_time",
+    "text": "*정식 국내배송으로 배송완료까지 2~3일 소요됩니다.(주말/공휴일 제외)"
+   },
+   {
+    "rule": "store_name",
+    "text": "\"샾SH\" 를 찾아주셔서 감사합니다♥"
+   },
+   {
+    "rule": "contact",
+    "text": "궁금한 점 있으시면 언제든지 \"톡톡\"남겨주세요."
+   },
+   {
+    "rule": "contact",
+    "text": "스토어찜 하시고 톡톡친구 신청하시면 새로운 상품들을 먼저 만나보실수 있습니다."
+   },
+   {
+    "rule": "store_name",
+    "text": "\"샾SH\" 에서 소개해 드리는 제품들은\n공식 매장에서 직배송해드리는 제품입니다."
+   },
+   {
+    "rule": "store_claim",
+    "text": "정품여부에 대한 의심은 안하셔도 됩니다^^"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20230919_95/1695076997310Qczea_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B0.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20230919_156/16950770513741sxNB_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B0.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20230919_219/1695077061768NpA9S_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B0.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20230919_138/1695077012558nH543_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B01.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20230919_123/1695077035176CghNr_JPEG/%ED%95%9C%EB%B2%88%EC%97%90%EB%B3%B4%EA%B8%B0.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20240118_45/1705556019517XrmbG_JPEG/%ED%95%9C%EB%B2%88%EC%97%901.jpg?type=w848"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "title:6ad0dc7428a34e20",
+   "kind": "title",
+   "ko": "PXG 골프 보스턴백 토트백 컴피 백 대용량 의류 신발 경량 여행 남자 여성 보스톤 가방"
+  },
+  {
+   "id": "brand:382249df0558fe44",
+   "kind": "brand",
+   "ko": "PXG"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:5d1d1c000f66504a",
+   "kind": "option_value",
+   "ko": "BLACK"
+  },
+  {
+   "id": "option_value:569e9c03e0dd4dab",
+   "kind": "option_value",
+   "ko": "BK/WH COMBINATION"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:382249df0558fe44",
+   "kind": "spec_value",
+   "ko": "PXG"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:cfb6365ae9049f33",
+   "kind": "spec_value",
+   "ko": "PXG 골프가방 뉴 컴피 백 보스턴백 대용량 의류 신발 경량 여행용 기내 보스톤 남자 여성 토트백"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:bc74c88a628f6ccb",
+   "kind": "spec_value",
+   "ko": "원산지: 중국"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:720af258899bdafc",
+   "kind": "spec_value",
+   "ko": "골프화수납공간, 골프공수납공간, 상단손잡이, 경량, 다용도수납"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:5e16a4862fd36886",
+   "kind": "spec_value",
+   "ko": "합성피혁, 인조가죽, 폴리에스테르, 면"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:8040f01b1433a292",
+   "kind": "spec_value",
+   "ko": "2024년형"
+  },
+  {
+   "id": "spec_label:b6eec4943f7543e8",
+   "kind": "spec_label",
+   "ko": "성별"
+  },
+  {
+   "id": "spec_value:e012efbcc2aa417e",
+   "kind": "spec_value",
+   "ko": "남녀공용"
+  },
+  {
+   "id": "review:d1138239d72beb76",
+   "kind": "review",
+   "ko": "보부상인 저에게 딱이예요!\n왠만한건 다 들어가요"
+  },
+  {
+   "id": "review:e4f08d31d8ed5543",
+   "kind": "review",
+   "ko": "란딩갈때 간단하게 짐 챙기고 싶어 신랑 선물해줬는데 좋아하네요 튼튼하고 란딩뿐아니라 여행용으로 간단하게 잘 쓸 수 있을것 같아요"
+  },
+  {
+   "id": "review:f5609114bc73d45b",
+   "kind": "review",
+   "ko": "가방 소개로 샀는데 크기랑 너무 마음에 드네요.\n데일리로 델고 다녀도 너무 좋겠어요"
+  },
+  {
+   "id": "review:687803fd55b251dd",
+   "kind": "review",
+   "ko": "그냥 좋아하는 믿고 구입하는 브랜드\n더 좋겠어요"
+  }
+ ]
+}

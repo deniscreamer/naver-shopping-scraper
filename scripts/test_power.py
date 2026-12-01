@@ -4,9 +4,13 @@ the battery itself held).
 
     .venv/bin/python -m pytest scripts/test_power.py -q
 """
+import json
+import os
+
 import pytest
 
 import power
+from description_images import image_rows
 
 KC = {"label": "KC 인증정보", "value": "전기용품 및 생활용품 안전관리법에 따른 안전인증·안전확인·공급자적합성확인대상 제품에 한함"}
 AGENCY_KC = {"label": "인증정보", "value": "이 제품은 구매대행을 통하여 유통되는 제품이며 '전기용품 및 생활용품 안전관리법'에 따른 "
@@ -324,3 +328,155 @@ def test_with_battery_keeps_the_rest_of_the_answer():
     assert got["laser"] is True and got["batteries"] == "rechargeable"
     assert got["evidence"][-1] == {"where": "description_image", "text": "리튬 이온 USB-C 충전식배터리"}
     assert "batteries" not in laser                                  # not changed in place
+
+
+# ---- the review of the 92 published rangefinders (50002814, 2026-11-30), on their fixtures ----
+
+FIXTURES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
+
+
+def _line(pid: str) -> dict:
+    with open(os.path.join(FIXTURES, "collected", pid + ".json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _ocr(pid: str) -> list[list[str]]:
+    """The fixture's OCR rows, [] with no sidecar (5015011468, 9834121913), as transform.prepare reads None."""
+    path = os.path.join(FIXTURES, "description_images", pid + ".json")
+    if not os.path.isfile(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        return image_rows(json.load(f))
+
+
+def _screen_line(pid: str, keep=lambda v: True) -> tuple[dict | None, list[str]]:
+    """power.screen on the fixture's line: (the answer, the option values `keep` left out)."""
+    line = _line(pid)
+    d, sp = line["details"], line["specs"]
+    values = [o for v in (sp.get("options") or {}).get("variants") or [] for o in v.get("options") or []]
+    return (power.screen(d["name"], [v for v in values if keep(v)], sp.get("specs") or [],
+                         (d.get("notice") or {}).get("items") or [], d["description"]["text"],
+                         [v for v in values if not keep(v)]), [v for v in values if not keep(v)])
+
+
+def test_a_spare_battery_option_left_out_says_the_cell_comes_out():
+    # Nikon Coolshot 20i GII 5535728774: Naver's "배터리:내장배터리", the variants "Coolshot 20i 배터리추가" (+30000)
+    # and "Coolshot 20 배터리추가" left out (off_section_variants_left_out); it takes a CR2
+    got, left = _screen_line("5535728774", keep=lambda v: "배터리추가" not in v)
+    assert sorted(left) == ["Coolshot 20 배터리추가", "Coolshot 20i 배터리추가"]
+    assert got["batteries"] == "removable" and power.batteries_removed(got) and power.overruled(got) is None
+    assert got["evidence"][0]["where"] == "option" and "배터리추가" in got["evidence"][0]["text"]
+    assert _screen_line("5535728774")[0]["batteries"] == "removable"            # kept as an option: the same
+    # must not: without the spare the picklist stands; a left-out case or radio word is read for nothing
+    assert _screen("니콘 쿨샷 20i", specs=({"label": "배터리", "value": "내장배터리"},))["batteries"] == "built_in"
+    case, _ = _screen_line("5535728774", keep=lambda v: "케이스추가" not in v)
+    assert case["batteries"] == "removable"                                    # its kept 배터리추가 options
+    radio = power.screen("니콘 쿨샷 20i", [], [{"label": "배터리", "value": "내장배터리"}], [], "",
+                         ["Coolshot 20i 케이스추가", "블루투스 스피커 세트"])
+    assert radio["batteries"] == "built_in" and "radio" not in radio
+
+
+def test_a_bare_charging_tick_does_not_overrule_the_cr_picklist():
+    # MyCaddie Scope MS2 Black Edition 5643181343: "배터리:CR배터리" was overruled by 부가기능 "..., 충전식, ..." and
+    # read rechargeable; its images say "배터리 / CR23V 건전지": a CR2, taken out
+    got, _ = _screen_line("5643181343")
+    assert got["batteries"] == "removable" and power.overruled(got) is None
+    assert got["evidence"][0] == {"where": "spec", "text": "배터리:CR배터리"}
+    assert power.image_battery(_ocr("5643181343"))[0] == "removable"
+    # must not: "USB충전식" (AOFAR GX6 13199738963) and the notice's "USB-C타입 충전" (9984706070) still overrule
+    for pid in ("13199738963", "9984706070"):
+        got, _ = _screen_line(pid)
+        assert got["batteries"] == "rechargeable" and power.overruled(got) == "배터리:AAA배터리", pid
+
+
+@pytest.mark.parametrize("pid, batteries, text", [
+    ("12529198305", "rechargeable", "Type-C 5V/2A900mAH"),                      # 전원공급:Type-C 5V/2A900mAH
+    ("13650985373", "rechargeable", "3.7V/520mAh,li-ion"),                      # 충전 / 전력공급 / 3.7V/520mAh,li-ion
+    ("10849485365", "rechargeable", "5V/1A 이상, 3.7V Lithium-polymer 1,00omAh"),  # 전원및배터리 / ...
+    ("8425170916", "rechargeable", "1500mAh리튬이온배터리"),                      # 배터리용량 / 1500mAh리튬이온배터리
+    ("7858513645", "removable", "3V,CR2 x 1"),                                  # Battery type / 3V,CR2 x 1
+])
+def test_the_images_new_battery_labels(pid, batteries, text):
+    got = power.image_battery(_ocr(pid))
+    assert got is not None and got[0] == batteries and got[1][0] == {"where": "description_image", "text": text}
+    assert got[2] is False
+
+
+def test_the_lm800s_own_power_row_is_read():
+    # UNI-T LM800 8425170916: its description's spec table "Power | 3.7V Li-ion battery 1500mAh" (a bare Power label)
+    got, _ = _screen_line("8425170916")
+    assert got["batteries"] == "rechargeable" and power.battery_ships(got)
+    assert {"where": "description_row", "text": "Power | 3.7V Li-ion battery 1500mAh"} in got["evidence"]
+    assert power.rows("Silent operation | Auto power off system\nPower | 3.7V") == ["Power | 3.7V"]
+    assert _screen("드라이버", description="Power | High launch") is None             # must not: a club's power
+
+
+@pytest.mark.parametrize("pid, text", [
+    ("10470206426", "Li-ion Polymer Battery"),       # SNDWAY SW800B: + "Rating: 3.7V—750mAh", no label
+    ("4977429739", "750mAh리튬"),                    # SNDWAY SW800B: "+ / 750mAh리튬 / 배터리"
+    ("13098555543", "충전케이블"),                    # Voice Caddie LASER FIT 2: "LASER FIT 2 / 클리너 / 충전케이블 / ..."
+])
+def test_the_images_unlabelled_accumulator(pid, text):
+    assert power.image_battery(_ocr(pid)) == ("rechargeable", [{"where": "description_image", "text": text}], False)
+
+
+@pytest.mark.parametrize("rows", [
+    [["Li-ion Polymer Battery"]],                                 # no capacity anywhere
+    [["750mAh리튬"], ["CR2 3V"]],                                 # a dry cell named elsewhere: CR2 is lithium too
+    [["리튬CR2(3V)"], ["1000mAh"]],
+    [["구성품"], ["본체 / 파우치 / USB케이블 / 사용설명서"]],      # a USB cable may be a data cable
+    [["구성품"], ["본체 / 충전케이블 / CR2 건전지"]],               # the charger of a CR2 device's cells
+    [["리튬 / 배터리"], ["750 / mAh"]],                            # a bare 리튬 cell
+    [["간편 충전"], ["하면 돼서 배터리 걱정 없어요"]],               # LASER FIT 2 13099453814's prose
+])
+def test_the_images_unlabelled_readings_need_both_and_no_dry_cell(rows):
+    assert power.image_battery(rows) is None
+
+
+def test_a_picklist_accumulator_loses_to_the_images_dry_cell():
+    # Mileseey PF210 7858513645: "배터리:내장배터리" and 부가기능 "USB충전식" ticked; its images' spec table says
+    # "Battery type / 3V,CR2 x 1" ("배터리함 / CR2-3V"): a CR2, taken out
+    got, _ = _screen_line("7858513645")
+    assert got["batteries"] == "built_in"
+    rebutted = power.picklist_rebutted(got, power.image_battery(_ocr("7858513645")))
+    assert rebutted["batteries"] == "removable" and power.batteries_removed(rebutted) and rebutted["laser"] is True
+    assert rebutted["evidence"][:2] == [{"where": "description_image", "text": "3V,CR2 x 1"},
+                                        {"where": "spec_overruled", "text": "배터리:내장배터리"}]
+    assert power.overruled(rebutted) == "배터리:내장배터리" and got["batteries"] == "built_in"
+
+
+# the battery each rangefinder fixture reads, in transform.prepare's order (screen, picklist_rebutted, then the
+# images when no text states it): the regression table of the review of 2026-11-30. Changed by it: 10470206426,
+# 10849485365, 12529198305, 13098555543, 13650985373, 4977429739 (None: battery_unknown before), 8425170916 (None),
+# 5535728774 and 7858513645 (built_in), 5643181343 (rechargeable); every other row read the same before
+TABLE = {
+    "10164278170": "removable", "10296004705": "built_in", "10470206426": "rechargeable",
+    "10849485365": "rechargeable", "10861906460": None, "11206677153": "removable",
+    "11498808771": "rechargeable", "11785036199": "built_in", "11803151529": "built_in",
+    "11863876681": "built_in", "12057643689": "built_in", "12291358609": "built_in",
+    "12529198305": "rechargeable", "13076632750": "built_in", "13086232982": "removable",
+    "13094821390": "rechargeable", "13098555543": "rechargeable", "13199738963": "rechargeable",
+    "13278770181": "rechargeable", "13430456197": "built_in", "13636083289": "built_in",
+    "13650985373": "rechargeable", "13720124429": "rechargeable", "13869072690": "rechargeable",
+    "4975293319": "removable", "4977429739": "rechargeable", "5015011468": "removable",
+    "5449895381": "rechargeable", "5535728774": "removable", "5643181343": "removable",
+    "5697589841": None, "5826453998": "rechargeable", "5941843503": None, "6202633616": "removable",
+    "7073215624": "built_in", "7085629829": "removable", "7214192075": "built_in", "7851370145": "removable",
+    "7858513645": "removable", "8262396351": "built_in", "8425170916": "rechargeable",
+    "8468274357": "removable", "8702320235": "removable", "9834121913": "built_in", "9984706070": "rechargeable",
+}
+
+
+@pytest.mark.parametrize("pid", sorted(TABLE))
+def test_every_rangefinder_fixture_reads_its_battery(pid):
+    got, _ = _screen_line(pid)
+    images = power.image_battery(_ocr(pid))
+    got = power.picklist_rebutted(got, images) or got
+    batteries = (got or {}).get("batteries") or (images and images[0])
+    assert batteries == TABLE[pid] and not (images and images[2])
+
+
+def test_the_sincon_srf_1000_stays_unknown():
+    # Sincon SRF-1000 10861906460: no title, row, description or image cell states its battery: battery_unknown
+    got, _ = _screen_line("10861906460")
+    assert "batteries" not in (got or {}) and power.image_battery(_ocr("10861906460")) is None

@@ -102,7 +102,17 @@ the answer needs the sources compared and the clubs added up ("Which model" belo
   "Batteries not included", "without batteries", "batteries sold separately", "runs on two AAA batteries",
   "battery-free" pass; one battery item hides the whole included list; a product with the note `batteries_removed`
   also gets the hint "The batteries are taken out before shipping: never say they are included."; the payload adds
-  the battery note itself, PUBLISH.md), every number is one the model was given or a club inside
+  the battery note itself, PUBLISH.md), never a battery against the product's own power (`power.batteries`;
+  `describe.battery_contradiction`, the review of the 92 published rangefinders, 2026-11-30: 5826453998 Mileseey
+  PF260 is rechargeable but said "Takes one CR2 3V battery (not included)", read from a comparison table's other
+  column, '전원 | CVR2충전 배터리 | CR2'): a built-in or rechargeable one names no dry cell (CR2, CR2032, LR44, AA,
+  AAA, alkaline; CVR2 is none) and no battery left out ("not included", "sold separately", "without batteries"); a
+  removable one is never "rechargeable", "built-in battery", "USB charging", "charging cable"; no power: not checked.
+  Measured on the shop's 5335 description rows: 2 hits, 5826453998 and 5643181343 (MGCADDY Scope MS2, whose power
+  says rechargeable from Naver's 충전식 picklist while its images say 'CR23V건전지': the power is what to fix there, the
+  line comes back once it is removable). `rangefinder`'s brief reads a comparison table by this model's column only,
+  and never says every model comes in every colour (11803151529 EENOUR VM1: the base VM1 is Brown only; the packet
+  lists the options, not the combinations, so that stays a prompt line), every number is one the model was given or a club inside
   a range it was given (a tripwire, not a proof: a wrong number that stands elsewhere in the packet passes); in
   `wedge_set` (2026-11-17, C65) also the set's count, but only inside a count phrase ("set of 3", "3-piece",
   "3 wedges"): "a set of 3 wedges" was cut on about 25 wedge sets; a count added to the given numbers let a made-up

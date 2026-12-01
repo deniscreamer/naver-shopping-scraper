@@ -1,0 +1,155 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 271371,
+   "height": 1197,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240627_141/17194688291217oNsn_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%83%81%EB%8B%A8_%EA%B3%B5%EC%8B%9D%EC%9D%B8%EC%A6%9D%EC%A7%80%EC%A0%90%EC%9D%B4%EB%AF%B8%EC%A7%80.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.978,
+       "text": "SINCON",
+       "y": 110
+      },
+      {
+       "conf": 0.689,
+       "text": "'공식 / [인증지점",
+       "y": 210
+      },
+      {
+       "conf": 1.0,
+       "text": "레벨기 / A/S(택배/방문)",
+       "y": 511
+      },
+      {
+       "conf": 0.984,
+       "text": "측량기 / 성적서 발행",
+       "y": 573
+      },
+      {
+       "conf": 0.963,
+       "text": "오토레벨 / 본사 협력 / 서비스",
+       "y": 636
+      },
+      {
+       "conf": 1.0,
+       "text": "삼각대",
+       "y": 698
+      },
+      {
+       "conf": 0.999,
+       "text": "기타 / 악세사리",
+       "y": 767
+      }
+     ],
+     "y0": 0,
+     "y1": 1197
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDEuanBn?token=56796c110dc62c0ced5f0bdcc2e6ddf3",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDIuanBn?token=df65c9d04fcb94402c34ba0c90070ae5",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDMuanBn?token=936a8a5ed9536f1e556228c517aaaca4",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDQuanBn?token=b061dff4bf861a2a07979302be32d748",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDUuanBn?token=be96caaca63eff3614aaf38eba659523",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzFfMDYuanBn?token=cf70304972657b1aa33d65c48e22af17",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzJfMDEuanBn?token=5259d95df2c4a1839393333829f6e197",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzJfMDIuanBn?token=4871a5ca4e1d69bb7829a20ed8e7ce69",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzJfMDMuanBn?token=71a12c247388c1909c7e86078dafe593",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzJfMDQuanBn?token=02cd6318679594618c124df0f8972b86",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzNfMDEuanBn?token=68466088aa3d9526557866966fc0e7d6",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzNfMDIuanBn?token=9fed4f3720c1e74b7a156dd9ff057b8d",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzNfMDMuanBn?token=f8fc9bcf90162d29030d3d9f8c57ad67",
+   "status": "gone"
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/d3d3LnN5LXN1cnZleS5jb20vTkVXLU1vZGVsL1NSRi0xMDAwL1NSRi0xMDAwXzNfMDQuanBn?token=9dc4a47521480c071792792158c17bc9",
+   "status": "gone"
+  }
+ ],
+ "key": "fairwardgolf:naver:102279178:10861906460",
+ "links_sha256": "91eba418aa32846a04c1dc20a67d70cf46054586851eaba2def110ab9f7bc456",
+ "product_id": "10861906460",
+ "seconds": 16.9,
+ "skipped": []
+}

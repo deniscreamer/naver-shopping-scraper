@@ -1,0 +1,378 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 204935,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240328_234/1711615062791jSSWv_JPEG/Silver-01-01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.985,
+       "text": "PROCERTIFIED",
+       "y": 369
+      },
+      {
+       "conf": 0.998,
+       "text": "LASER",
+       "y": 683
+      },
+      {
+       "conf": 0.962,
+       "text": "RANGEFINDER",
+       "y": 731
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 243449,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240328_100/1711615091679sg62w_JPEG/Silver-01-02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "Elastic belt+Hanging buckle",
+       "y": 362
+      },
+      {
+       "conf": 0.952,
+       "text": "PROCERTIFIED",
+       "y": 416
+      },
+      {
+       "conf": 0.997,
+       "text": "LASER / High quality Oxford cloth+EVA",
+       "y": 693
+      },
+      {
+       "conf": 0.955,
+       "text": "RANGEFINDER",
+       "y": 752
+      },
+      {
+       "conf": 0.992,
+       "text": "YKK double zipper",
+       "y": 1025
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 255631,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240328_203/1711615091694U4XJb_JPEG/Silver-01-03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Removable carabiner",
+       "y": 335
+      },
+      {
+       "conf": 0.998,
+       "text": "Double suture",
+       "y": 665
+      },
+      {
+       "conf": 0.968,
+       "text": "2.1\" belt can be inserted",
+       "y": 997
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 161835,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240328_161/1711615091647dOmGj_JPEG/Silver-01-04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.515,
+       "text": "R",
+       "y": 501
+      },
+      {
+       "conf": 0.882,
+       "text": "LASLR",
+       "y": 731
+      },
+      {
+       "conf": 0.864,
+       "text": "RANGEFINDR",
+       "y": 741
+      },
+      {
+       "conf": 0.793,
+       "text": "LASLR",
+       "y": 862
+      },
+      {
+       "conf": 0.944,
+       "text": "RANGEFINDER",
+       "y": 869
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 214719,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240328_281/17116150917081q9LT_JPEG/Silver-01-06.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.964,
+       "text": "External Size",
+       "y": 54
+      },
+      {
+       "conf": 0.975,
+       "text": "(5.31*3.93*2.16 inch )",
+       "y": 110
+      },
+      {
+       "conf": 0.896,
+       "text": "5.31 inch / 3.93 inch",
+       "y": 484
+      },
+      {
+       "conf": 0.996,
+       "text": "Internal Size",
+       "y": 698
+      },
+      {
+       "conf": 0.977,
+       "text": "(4.65*3.42*1.89 inch )",
+       "y": 749
+      },
+      {
+       "conf": 0.969,
+       "text": "3.42 inch / 4.65 inch",
+       "y": 982
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 123145,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240328_161/1711615091681CcdlD_JPEG/Silver-01-07.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "JAWEGOLF",
+       "y": 379
+      },
+      {
+       "conf": 0.972,
+       "text": "Rangefinder Case",
+       "y": 426
+      },
+      {
+       "conf": 0.973,
+       "text": "PROCERTIFIED",
+       "y": 513
+      },
+      {
+       "conf": 0.92,
+       "text": "PROCERTIFIEO",
+       "y": 588
+      },
+      {
+       "conf": 0.994,
+       "text": "LASER / LASER",
+       "y": 674
+      },
+      {
+       "conf": 0.928,
+       "text": "RANGEFINDER / RANGEFINDER",
+       "y": 698
+      },
+      {
+       "conf": 0.949,
+       "text": "GuangZhou JuWei Photoelectric Technology Co.,Ltd.",
+       "y": 860
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 173322,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240328_59/1711615091911AUcqh_JPEG/Silver-01-08.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.867,
+       "text": "JAWEGDLF③",
+       "y": 784
+      },
+      {
+       "conf": 0.881,
+       "text": "JAWEGDLF⑧",
+       "y": 830
+      },
+      {
+       "conf": 1.0,
+       "text": "Trademark",
+       "y": 964
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 734998,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200819_51/1597841655387Am1iM_JPEG/%EC%A4%91%EA%B5%AD_%EC%99%84%EB%A3%8C.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "구매 전꼭읽어주세요!",
+       "y": 59
+      },
+      {
+       "conf": 0.991,
+       "text": "본 상품은 해외배송 상품 입니다.",
+       "y": 201
+      },
+      {
+       "conf": 0.992,
+       "text": "1.모든 상품은 해외에서 배송됩니다.",
+       "y": 302
+      },
+      {
+       "conf": 0.969,
+       "text": "2.[배송기간] 해외직배송 상품은 주문 후 7일~15일 [영업일 기준] 소요됩니다.",
+       "y": 386
+      },
+      {
+       "conf": 0.981,
+       "text": "3.[개인통관번호] 해외배송 상품은 세관 통관시 개인식별용으로 구매자의 개인",
+       "y": 467
+      },
+      {
+       "conf": 0.982,
+       "text": "통관번호를 요청합니다.개인통관번호 미입력시 배송이 지연될 수 있습니다.빠",
+       "y": 510
+      },
+      {
+       "conf": 0.965,
+       "text": "른 배송을 위해 개인용 통관번호를 반드시 입력해주세요.",
+       "y": 551
+      },
+      {
+       "conf": 0.988,
+       "text": "4.[교환/반품/취소] 해외배송 특성상 주문완료 후 취소나 변경이 불가능합니",
+       "y": 634
+      },
+      {
+       "conf": 0.969,
+       "text": "다.주문 당일에 해외 주문이 들어가게 되므로 고객님께서 상품 수령 전 교환/반",
+       "y": 674
+      },
+      {
+       "conf": 0.983,
+       "text": "품/취소를 하셔도 동일하게 국제운송료를 부담하셔야 합니다.",
+       "y": 717
+      },
+      {
+       "conf": 0.985,
+       "text": "초기불량,파손,오배송 제품의 경우에는 수취일로 부터 7일 이내에 연락주셔야",
+       "y": 802
+      },
+      {
+       "conf": 0.968,
+       "text": "합니다.제품에 문제가 있을 경우에는 수령 즉시 사진 및 동영상을 촬영하여 전",
+       "y": 843
+      },
+      {
+       "conf": 0.978,
+       "text": "송해주세요.사전 협의 없이 반품 시에는 교환 및 환불이 불가합니다.",
+       "y": 885
+      },
+      {
+       "conf": 0.968,
+       "text": "해외 구매대행 상품은 AS가 불가능합니다.",
+       "y": 968
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  }
+ ],
+ "key": "fairwardgolf:naver:100819820:5697589841",
+ "links_sha256": "f366a7b87729974de09bad9d8f2c617defc32397e244d7b45ca92eef3e4c88cc",
+ "product_id": "5697589841",
+ "seconds": 11.3,
+ "skipped": []
+}

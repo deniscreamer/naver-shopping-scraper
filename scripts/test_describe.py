@@ -1209,3 +1209,37 @@ def test_the_r2g_display_made_in_japan_gives_no_origin_on_the_real_packet():
     assert p["origin"] is None and p["origin_note"] == "origin not stated (hedged)"
     assert "Origin: do not state" in p["message"] and "Japan" not in p["message"]
     assert D.origin(None, [b["text"] for b in fx["blocks"]]) == (None, None)
+
+
+def test_the_mileseey_pf260_battery_line_against_its_power_on_the_real_packet():
+    """5826453998 (Mileseey PF260, fixtures/describe, the review of the 92 published rangefinders, 2026-11-30): the
+    device is rechargeable (부가기능 충전식, USB충전식; '4.CVR2 배터리' in the box), but the model read the CR2 from the
+    comparison table's other column ('모델 | PF260 | PF230', '전원 | CVR2충전 배터리 | CR2'). The model's real answer
+    (the shop's description row) loses that highlight; the charging cable and the other points stay."""
+    fx = load("5826453998")
+    assert fx["prepared"]["product"]["power"]["batteries"] == "rechargeable"
+    assert any("CVR2충전 배터리 | CR2" in b["text"] for b in fx["blocks"])
+    p = packet("5826453998")
+    assert p["batteries"] == "rechargeable" and p["battery_ships"]
+    answer = {"intro": "The Mileseey PF260 is a golf laser rangefinder with a magnetic mount. It has slope and "
+                       "non-slope modes.",
+              "included": ["Laser rangefinder", "Carrying pouch", "Charging cable", "User manual"],
+              "highlights": ["Range 600 m", "6X magnification", "Flag lock with vibration alert",
+                             "Takes one CR2 3V battery (not included)"]}
+    done = D.settle(answer, D.PROFILES["rangefinder"], p)
+    assert done["fields"]["highlights"] == ["Range 600 m", "6X magnification", "Flag lock with vibration alert"]
+    assert done["fields"]["included"] == answer["included"] and done["status"] == "trimmed"
+    assert done["dropped"] == [{"where": "highlights", "text": "Takes one CR2 3V battery (not included)",
+                                "why": ["battery against the product's power (rechargeable): CR2"]}]
+    # a CR2 rangefinder (removable) keeps the line as written (8468274357 Tour V7 SHIFT, 5015011468: the shop's rows)
+    for line in ("Takes one CR2 3V lithium battery (not included)", "Takes a CR2 3V lithium battery (not included)"):
+        assert D.battery_contradiction(line, "removable") is None
+    # a built-in battery is said for a built-in one (11803151529 EENOUR VM1's row); never for a removable one
+    line = "128g, with a built-in rechargeable battery and Type-C charging."
+    assert D.battery_contradiction(line, "built_in") is None
+    assert D.battery_contradiction(line, "removable") == "built-in rechargeable battery"
+    # CVR2 is a rechargeable cell of the CR2 size, no dry cell; a battery left out of a built-in device is wrong
+    assert D.battery_contradiction("Rechargeable CVR2 battery", "rechargeable") is None
+    assert D.battery_contradiction("Battery sold separately", "built_in") == "Battery sold separately"
+    # no power known: nothing is checked
+    assert D.battery_contradiction("Takes one CR2 3V battery (not included)", None) is None

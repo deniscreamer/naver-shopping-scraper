@@ -517,6 +517,7 @@ def packet(prepared: dict[str, Any], translated: dict[str, Any], blocks: list[di
     return {"message": "\n".join(lines), "title": title, "brand": brand, "origin": country,
             "origin_note": origin_note, "dropped": dropped,
             "battery_ships": power.battery_ships(prepared["product"].get("power")),
+            "batteries": (prepared["product"].get("power") or {}).get("batteries"),
             "parts": {k: "\n".join(v) for k, v in parts.items() if v}}
 
 
@@ -568,6 +569,31 @@ _NO_BATTERIES_RE = re.compile(
     r"|\b(?:not|never)\s+(?:includ\w*|come\s+with|supplied\s+with|ship\s+with)\b|n't\s+(?:includ\w*|come\s+with)\b",
     re.I)
 _CLAUSE_RE = re.compile(r"[.;!?]+\s*")
+# the battery said against the product's own power (power.py's "batteries", the review of the 92 published
+# rangefinders, 2026-11-30): 5826453998 Mileseey PF260 is rechargeable (부가기능 충전식, USB충전식; '4.CVR2 배터리' in the
+# box) but its description said "Takes one CR2 3V battery (not included)", read from the comparison table's other
+# column ('모델 | PF260 | PF230', '전원 | CVR2충전 배터리 | CR2'). A device whose accumulator ships (built_in,
+# rechargeable) names no dry cell and no battery left out; one whose dry cells come out (removable) is not
+# rechargeable. CVR2 (a rechargeable cell of the CR2 size) is no dry cell.
+_DRY_CELL_RE = re.compile(r"(?<![\w-])(?:CR-?\d{1,4}[A-Z]?|LR\d{2}|SR\d{2,3}|AAA?)(?![\w-])"
+                          r"|\b(?:dry[- ]cells?|alkaline|coin[- ]cells?|button[- ]cells?)\b", re.I)
+_BATTERY_LEFT_OUT_RE = re.compile(
+    _BATTERY + r"[^.;!?]{0,40}?\b(?:not\s+included|not\s+supplied|sold\s+separately|purchased\s+separately|"
+    r"bought\s+separately|excluded|removed|taken\s+out)\b"
+    r"|\b(?:without|excluding|excludes?)\s+(?:(?:the|a|its|any)\s+)?(?:[\w-]+\s+){0,2}batter", re.I)
+_RECHARGEABLE_RE = re.compile(r"\brecharge\w*|\bbuilt[- ]in\s+(?:[\w-]+\s+){0,2}batter\w*|\bUSB(?:-C)?\s+charg\w*"
+                              r"|\bcharg(?:ing|er)\s+(?:cable|port)\b", re.I)
+
+
+def battery_contradiction(text: str, batteries: str | None) -> str | None:
+    """What in this sentence or list item says another power than the product's (power.py's "batteries"), or None."""
+    if batteries in ("built_in", "rechargeable"):
+        m = _DRY_CELL_RE.search(text) or _BATTERY_LEFT_OUT_RE.search(text)
+    elif batteries == "removable":
+        m = _RECHARGEABLE_RE.search(text)
+    else:
+        m = None
+    return m.group(0) if m else None
 _MADE_RE = re.compile(r"\b(?i:made|manufactured|produced|built|assembled|crafted)\s+(?i:in)\s+(?i:the\s+)?"
                       r"([A-Z][A-Za-z.]*(?:\s[A-Z][a-z]+)?)")
 _ORIGIN_NAMES = {"USA": ("usa", "u.s", "u.s.a", "us", "united states", "america")}
@@ -723,11 +749,13 @@ def batteries_included(text: str, in_box: bool = False) -> str | None:
     return None
 
 
-def packet_free_problems(text: str, in_box: bool = False, battery_ships: bool = False) -> list[str]:
+def packet_free_problems(text: str, in_box: bool = False, battery_ships: bool = False,
+                         batteries: str | None = None) -> list[str]:
     """The part of problems() that needs nothing the model was given: not English, a link / phone / price / markup
     shape, shop talk, talk about the listing (sweep.py runs it on stored descriptions, 2026-11-19). `in_box`: an item
     of the "What's included" list (batteries_included). `battery_ships`: the product's accumulator ships inside it
-    (power.battery_ships), so a sentence saying the battery is included is true."""
+    (power.battery_ships), so a sentence saying the battery is included is true. `batteries`: the product's power
+    ("removable" | "built_in" | "rechargeable", power.py; None: not checked), battery_contradiction."""
     out = []
     if HANGUL_RE.search(text) or _CJK_RE.search(text):
         out.append("not English")
@@ -740,15 +768,18 @@ def packet_free_problems(text: str, in_box: bool = False, battery_ships: bool = 
         out.append(f"about the listing: {meta.group(0)}")
     if not battery_ships and (said := batteries_included(text, in_box)):
         out.append(f"batteries included: {said}")      # dry cells never ship (2026-11-28)
+    if said := battery_contradiction(text, batteries):
+        out.append(f"battery against the product's power ({batteries}): {said}")      # 5826453998 (2026-11-30)
     return out
 
 
 def problems(text: str, numbers: set[str], country: str | None, counts: set[str] | None = None,
-             names: list[str] | None = None, in_box: bool = False, battery_ships: bool = False) -> list[str]:
+             names: list[str] | None = None, in_box: bool = False, battery_ships: bool = False,
+             batteries: str | None = None) -> list[str]:
     """Why this sentence or list item cannot be shown ([]: it can). `counts` (set_counts): a set's piece count,
     given only inside a count phrase. `names` (title_names): the title's names that hold a country word. `in_box`:
-    an item of the "What's included" list. `battery_ships`: packet_free_problems."""
-    out = packet_free_problems(text, in_box, battery_ships)
+    an item of the "What's included" list. `battery_ships`, `batteries`: packet_free_problems."""
+    out = packet_free_problems(text, in_box, battery_ships, batteries)
     counted = text
     for n in counts or ():
         counted = _count_phrase(n).sub(" ", counted)
@@ -784,7 +815,7 @@ def settle(answer: Any, profile: dict[str, Any], pkt: dict[str, Any]) -> dict[st
         if profile.get("imported") and not country and text.strip().rstrip(".").lower() == "imported":
             return False                            # the origin line of a garment whose country is not decided
         why = problems(text, numbers, country, counts, names, in_box=where == "included",
-                       battery_ships=bool(pkt.get("battery_ships"))) or (
+                       battery_ships=bool(pkt.get("battery_ships")), batteries=pkt.get("batteries")) or (
             ["too long"] if len(text) > (INTRO_MAX if where == "intro" else ITEM_MAX) else [])
         if not why and profile.get("no_measures") and (m := _MEASURE_RE.search(text)):
             why = [f"a size or a measurement: {m.group(0)}"]

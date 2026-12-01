@@ -1,0 +1,1039 @@
+{
+ "key": "fairwardgolf:naver:500007709:7085629829",
+ "listing": {
+  "product_id": "7085629829",
+  "nv_mid": "84630130151",
+  "link": "https://smartstore.naver.com/tmax/products/7085629829",
+  "name": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1",
+  "store": {
+   "name": "티맥스",
+   "slug": "tmax",
+   "link": "https://smartstore.naver.com/tmax",
+   "channel_no": "500007709",
+   "grade": "BIG_POWER",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 148000,
+   "discounted_price": 148000,
+   "discount_ratio": 0,
+   "currency": "KRW"
+  },
+  "category_id": "50002814",
+  "reviews": {
+   "count": 3,
+   "average_score": 5
+  },
+  "stock_quantity": 294,
+  "image": "https://shopping-phinf.pstatic.net/main_8463013/84630130151.6.jpg",
+  "is_ad": false,
+  "query": "레이저 골프 거리측정기",
+  "batch": 3,
+  "seen_at": "2026-11-30T14:51:39+00:00",
+  "key": "fairwardgolf:naver:500007709:7085629829"
+ },
+ "details": {
+  "id": "7085629829",
+  "origin_product_id": "7051977056",
+  "name": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1",
+  "link": "https://smartstore.naver.com/tmax/products/7085629829",
+  "catalog_id": "84630130151",
+  "catalog_link": "https://search.shopping.naver.com/catalog/84630130151",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 148000,
+   "discounted_price": 148000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 1480,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 294,
+  "has_options": true,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20251031_91/1761879682960HXX0Q_JPEG/581454757131979_1464320263.jpg",
+   "https://shop-phinf.pstatic.net/20240110_154/1704872487766zJ8Dl_JPEG/106008315590496663_996370885.jpg",
+   "https://shop-phinf.pstatic.net/20240110_17/1704872491299UgnP1_JPEG/106008319123080990_1155659803.jpg"
+  ],
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "brand": null,
+  "brand_id": null,
+  "manufacturer": null,
+  "model_name": null,
+  "tags": [
+   "래이저캐디"
+  ],
+  "page_title": "티맥스 레이저캐디",
+  "reviews": {
+   "count": 3,
+   "average_score": 5.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3
+   },
+   "text_count": 0,
+   "photo_count": 3,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 2,
+   "recent": {
+    "count": 1,
+    "average_score": 5.0
+   },
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "5108609575",
+     "score": 5,
+     "text": "잘 쓸게요 감사합니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20261117_106/1794915701858XlC1D_JPEG/IMG_3367.jpeg"
+    },
+    {
+     "id": "4958921432",
+     "score": 5,
+     "text": "기능은 많으나 조작버튼이 단순해서 사용하기 좋네요~ 디자인도 좋고 화질도 아주 깨끗합니다~~",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260421_172/17767614984604Bdiz_JPEG/KakaoTalk_20260421_132114998.jpg"
+    },
+    {
+     "id": "4984310031",
+     "score": 5,
+     "text": "화질 좋고 측정 잘 되고 작아서 좋아요.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260526_282/1779757316870RIXlY_JPEG/20260421_132038.jpg"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "로젠택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": "제주 및 도서산간 추가 배송비용 발생"
+  },
+  "is_free_delivery": true,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": [
+   {
+    "id": "8016709238",
+    "name": "선택",
+    "type": "COMBINATION"
+   }
+  ],
+  "variants": [
+   {
+    "id": "39670707207",
+    "name": "티맥스 레이저캐디 S22",
+    "options": [
+     "티맥스 레이저캐디 S22"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 294,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2024-03-15"
+   }
+  ],
+  "supplements": [
+   {
+    "id": "1973338266",
+    "group": "추가구매",
+    "name": "CR2 건전지",
+    "price": 1500,
+    "stock_quantity": 994,
+    "status": "SALE"
+   }
+  ],
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-da8b9251-639a-4cc8-88be-39d3a168a2d0\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-da8b9251-639a-4cc8-88be-39d3a168a2d0&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20251119_242/1763531805746fvdgb_JPEG/b_TLCS22.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;850&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;220123&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20251119_242/1763531805746fvdgb_JPEG/b_TLCS22.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-da8b9251-639a-4cc8-88be-39d3a168a2d0&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;220123&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a1cb1cc4-5dcc-4440-9515-32fe735fd243\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-a1cb1cc4-5dcc-4440-9515-32fe735fd243&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230619_102/16871416201843YQhO_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01.jpg&quot;,&quot;originalWidth&quot;:&quot;1080&quot;,&quot;originalHeight&quot;:&quot;9426&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;827464&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230619_102/16871416201843YQhO_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-a1cb1cc4-5dcc-4440-9515-32fe735fd243&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;827464&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-7113da5c-f05d-42c3-9641-f72c488c8e9c\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-7113da5c-f05d-42c3-9641-f72c488c8e9c&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230619_283/1687141628326ehKzj_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02.jpg&quot;,&quot;originalWidth&quot;:&quot;1080&quot;,&quot;originalHeight&quot;:&quot;15568&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1028444&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230619_283/1687141628326ehKzj_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-7113da5c-f05d-42c3-9641-f72c488c8e9c&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1028444&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-df2cf381-9346-48e5-8890-21accdcd1ce0\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-df2cf381-9346-48e5-8890-21accdcd1ce0&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230619_131/1687141636575N7Snd_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_03.jpg&quot;,&quot;originalWidth&quot;:&quot;1080&quot;,&quot;originalHeight&quot;:&quot;4103&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;175038&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230619_131/1687141636575N7Snd_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_03.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-df2cf381-9346-48e5-8890-21accdcd1ce0&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;175038&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-d9426ba6-7e59-4aeb-bd93-79b645d51ea0\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-d9952a25-0ffd-42fa-9976-990889081a17\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-aebbc6f2-a8be-488c-9027-bbf5d8bc6cd1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-d9426ba6-7e59-4aeb-bd93-79b645d51ea0&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": null,
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20251119_242/1763531805746fvdgb_JPEG/b_TLCS22.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230619_102/16871416201843YQhO_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230619_283/1687141628326ehKzj_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230619_131/1687141636575N7Snd_JPEG/221012_%EB%A0%88%EC%9D%B4%EC%A0%80%EC%BA%90%EB%94%94_S22_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_03.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "SPORTS_EQUIPMENT",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "티맥스 레이저캐디 TLC-S22 / TLC-S22",
+     "is_see_description": false
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "크기",
+     "value": "104 x 78 x 43 (mm)",
+     "is_see_description": false
+    },
+    {
+     "label": "중량",
+     "value": "166g (배터리포함)",
+     "is_see_description": false
+    },
+    {
+     "label": "색상",
+     "value": "네이비&화이트",
+     "is_see_description": false
+    },
+    {
+     "label": "재질",
+     "value": "PP(플라스틱)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품구성",
+     "value": "본체, 하드파우치, 사용자 매뉴얼, 클리닝 융, CR2건전지",
+     "is_see_description": false
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "2022.08",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "중국",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(매트로)",
+     "is_see_description": false
+    },
+    {
+     "label": "상품별 세부사양",
+     "value": "상세페이지안내",
+     "is_see_description": false
+    },
+    {
+     "label": "품질보증기준",
+     "value": "제품 수령 후 14일이내 제품 하자시 교환 및 반품 가능 합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": null,
+   "manufacturer": {
+    "value": "중국",
+    "source": "notice:제조자(사)"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "중국산(매트로)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "500007709",
+   "uid": "2sWDvNLjwnINIkdzWhXJV",
+   "name": "티맥스",
+   "slug": "tmax",
+   "link": "https://smartstore.naver.com/tmax",
+   "type": "smart_store",
+   "grade": "SECOND",
+   "sale_count": 187,
+   "merchant_id": "500007709",
+   "business": {
+    "legal_name": "(주)매트로",
+    "representative": "진재삼",
+    "type": "CORPORATION",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "7085629829",
+  "name": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1",
+  "link": "https://smartstore.naver.com/tmax/products/7085629829",
+  "query": "레이저 골프 거리측정기",
+  "category": {
+   "id": "50002814",
+   "name": "거리측정기",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "거리측정기"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002814"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "7085629829"
+   },
+   {
+    "label": "이벤트",
+    "value": "레이저 골프거리측정기/졸트/슬로프/핀찾기"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(매트로)"
+   },
+   {
+    "label": "종류",
+    "value": "레이저형"
+   },
+   {
+    "label": "부가기능",
+    "value": "레이저사용, 방수, 거리보정기능, 핀시커(근거리우선)"
+   },
+   {
+    "label": "배터리",
+    "value": "CR배터리"
+   },
+   {
+    "label": "무게",
+    "value": "166g"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": null,
+   "manufacturer": {
+    "value": "중국",
+    "source": "notice:제조자(사)"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "중국산(매트로)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 294,
+   "option_groups": [
+    {
+     "id": "8016709238",
+     "name": "선택",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "39670707207",
+     "name": "티맥스 레이저캐디 S22",
+     "options": [
+      "티맥스 레이저캐디 S22"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 294,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2024-03-15"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "1973338266",
+     "group": "추가구매",
+     "name": "CR2 건전지",
+     "price": 1500,
+     "stock_quantity": 994,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_free": true,
+   "policy_text": "제주,도서지역 추가 5,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "로젠택배",
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": null,
+   "extra_fee_text": "제주 및 도서산간 추가 배송비용 발생",
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.1891892,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [
+    {
+     "value": {
+      "min": 166.0,
+      "max": 166.0
+     },
+     "unit": "g",
+     "matched": "166g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "무게: 166g",
+     "source": "specs",
+     "locator": {
+      "block": "상품정보",
+      "row": 6
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "39670707207"
+      ]
+     },
+     "origin": "source_stated"
+    },
+    {
+     "value": {
+      "min": 166.0,
+      "max": 166.0
+     },
+     "unit": "g",
+     "matched": "166g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "중량: 166g (배터리포함)",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "39670707207"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [
+    {
+     "values": [
+      104.0,
+      78.0,
+      43.0
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "104 x 78 x 43 (mm)",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "크기: 104 x 78 x 43 (mm)",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "39670707207"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-11-30T16:59:51Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 148000,
+  "variants": [
+   {
+    "id": "39670707207",
+    "name": "티맥스 레이저캐디 S22",
+    "options": [
+     "티맥스 레이저캐디 S22"
+    ],
+    "extra_price": 0,
+    "price": 148000,
+    "price_in_name": null,
+    "stock_quantity": 294,
+    "is_available": true
+   }
+  ],
+  "available": 1,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "1973338266",
+    "group": "추가구매",
+    "name": "CR2 건전지",
+    "price": 1500,
+    "stock_quantity": 994,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": "39670707207",
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 166.0,
+      "max": 166.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "무게: 166g",
+     "from": "specs",
+     "locator": {
+      "block": "상품정보",
+      "row": 6
+     },
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "flags": [],
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "39670707207"
+      ]
+     },
+     "also": 1
+    },
+    "package_weight_g": {
+     "low": 250,
+     "central": 450,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_length_mm": {
+     "low": 140,
+     "central": 180,
+     "high": 240,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 33,
+     "approved_by": "agent",
+     "approved_at": "2026-11-29"
+    }
+   },
+   "product_size": [
+    {
+     "values": [
+      104.0,
+      78.0,
+      43.0
+     ],
+     "axes": null,
+     "unit": "mm",
+     "matched": "104 x 78 x 43 (mm)",
+     "kind": "unknown",
+     "state": null,
+     "flags": [
+      "axis_order_unresolved",
+      "not_confirmed_packed"
+     ],
+     "quote": "크기: 104 x 78 x 43 (mm)",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": [
+       "39670707207"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ]
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "7085629829",
+   "name": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1",
+   "link": "https://smartstore.naver.com/tmax/products/7085629829"
+  },
+  "summary": {
+   "count": 3,
+   "average_score": 5.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3
+   },
+   "text_count": 0,
+   "photo_count": 3,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 2,
+   "recent": {
+    "count": 1,
+    "average_score": 5.0
+   },
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "5108609575",
+     "score": 5,
+     "text": "잘 쓸게요 감사합니다",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20261117_106/1794915701858XlC1D_JPEG/IMG_3367.jpeg"
+    },
+    {
+     "id": "4958921432",
+     "score": 5,
+     "text": "기능은 많으나 조작버튼이 단순해서 사용하기 좋네요~ 디자인도 좋고 화질도 아주 깨끗합니다~~",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260421_172/17767614984604Bdiz_JPEG/KakaoTalk_20260421_132114998.jpg"
+    },
+    {
+     "id": "4984310031",
+     "score": 5,
+     "text": "화질 좋고 측정 잘 되고 작아서 좋아요.",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20260526_282/1779757316870RIXlY_JPEG/20260421_132038.jpg"
+    }
+   ]
+  },
+  "mode": "small_source",
+  "count": 3,
+  "scanned": 3,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 3,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "5108609575",
+    "score": 5,
+    "text": "잘 쓸게요 감사합니다",
+    "created_at": "2026-11-17T11:41:46Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "선택: 티맥스 레이저캐디 S22",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "su****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20261117_106/1794915701858XlC1D_JPEG/IMG_3367.jpeg",
+      "width": 4032,
+      "height": 3024
+     }
+    ],
+    "product": {
+     "id": "7085629829",
+     "origin_product_id": "7051977056",
+     "name": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4984310031",
+    "score": 5,
+    "text": "화질 좋고 측정 잘 되고 작아서 좋아요.",
+    "created_at": "2026-05-26T01:02:04Z",
+    "type": "AFTER_USE",
+    "content_type": "PHOTO",
+    "option": "선택: 티맥스 레이저캐디 S22",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "om****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260526_282/1779757316870RIXlY_JPEG/20260421_132038.jpg",
+      "width": 3024,
+      "height": 4032
+     }
+    ],
+    "product": {
+     "id": "7085629829",
+     "origin_product_id": "7051977056",
+     "name": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4958921432",
+    "score": 5,
+    "text": "기능은 많으나 조작버튼이 단순해서 사용하기 좋네요~ 디자인도 좋고 화질도 아주 깨끗합니다~~",
+    "created_at": "2026-04-21T08:51:57Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "선택: 티맥스 레이저캐디 S22",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "om****",
+     "profile_image": null
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260421_172/17767614984604Bdiz_JPEG/KakaoTalk_20260421_132114998.jpg",
+      "width": 1058,
+      "height": 1411
+     },
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20260421_295/17767615107050O71P_JPEG/KakaoTalk_20260421_132114998_01.jpg",
+      "width": 1058,
+      "height": 1411
+     }
+    ],
+    "product": {
+     "id": "7085629829",
+     "origin_product_id": "7051977056",
+     "name": "[이벤트] 티맥스 레이저캐디 TLC-S22 골프 레이저 거리측정기 1+1"
+    },
+    "likes": 1,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 3,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20251031_91/1761879682960HXX0Q_JPEG/581454757131979_1464320263.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20251031_91/1761879682960HXX0Q_JPEG/581454757131979_1464320263.jpg",
+    "source_sha256": "07279121ff7018a6b0d2a986c14012e74fcd6193a76d968e37c728bc91f34dff",
+    "source_bytes": 218353,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/7085629829/fairwardgolf-7085629829-001-2086768a1d92fa2b.webp",
+    "sha256": "2086768a1d92fa2bd4acaff02f19088fda307889556e3fbb96974edbb9ecab3e",
+    "bytes": 29182,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20240110_154/1704872487766zJ8Dl_JPEG/106008315590496663_996370885.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20240110_154/1704872487766zJ8Dl_JPEG/106008315590496663_996370885.jpg",
+    "source_sha256": "4a51903dae5af3d5f1606616e4d0cdc8fcf51a56e956f0a1d22ec0e71c089181",
+    "source_bytes": 81092,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/7085629829/fairwardgolf-7085629829-002-1efab0b00f04937e.webp",
+    "sha256": "1efab0b00f04937ee35717824d11314ddcfe923ec04e1ab5cc445b5723bc0aab",
+    "bytes": 18464,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20240110_17/1704872491299UgnP1_JPEG/106008319123080990_1155659803.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20240110_17/1704872491299UgnP1_JPEG/106008319123080990_1155659803.jpg",
+    "source_sha256": "beeffd53494edd4460cec1591a8b06e683f722d1fbf63f472a712cfb89481ded",
+    "source_bytes": 57390,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/7085629829/fairwardgolf-7085629829-003-1ae9b1e9451702ac.webp",
+    "sha256": "1ae9b1e9451702ac485c45104d49fec8460ef392d8d47cd894836c1fcba0efe9",
+    "bytes": 11440,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 3
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "5108609575",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20261117_106/1794915701858XlC1D_JPEG/IMG_3367.jpeg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20261117_106/1794915701858XlC1D_JPEG/IMG_3367.jpeg",
+    "source_sha256": "a674af18ee603ca309eaf8b266ed8ec1f8cb3abda6ef6e2d328426f09b848633",
+    "source_bytes": 2391916,
+    "source_format": "JPEG",
+    "source_width": 4032,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "images/7085629829/fairwardgolf-review-image-97427b9fc60e1ee8.webp",
+    "sha256": "97427b9fc60e1ee888df8e3a0e85f94ccc4d17c0d4dedf9ff49bd3463f9c19cd",
+    "bytes": 125202,
+    "width": 1024,
+    "height": 768,
+    "quality": 85
+   },
+   {
+    "review_id": "4984310031",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260526_282/1779757316870RIXlY_JPEG/20260421_132038.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260526_282/1779757316870RIXlY_JPEG/20260421_132038.jpg",
+    "source_sha256": "c44200719117d849ca8f2fb5798b4614ac2df4e4967d7736d5f62f1aaaf73b14",
+    "source_bytes": 3222773,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 4032,
+    "first_frame_of": null,
+    "file": "images/7085629829/fairwardgolf-review-image-9741807529968b32.webp",
+    "sha256": "9741807529968b32cdd6218fbb9bf2f4edddc3bef0ade2ff541f0be03b416474",
+    "bytes": 49578,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4958921432",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260421_172/17767614984604Bdiz_JPEG/KakaoTalk_20260421_132114998.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260421_172/17767614984604Bdiz_JPEG/KakaoTalk_20260421_132114998.jpg",
+    "source_sha256": "f8e18c8816cb2a9a3d0e38a7c711d42224e43ee7ca6a6f801bfb991762a971ed",
+    "source_bytes": 319975,
+    "source_format": "JPEG",
+    "source_width": 1058,
+    "source_height": 1411,
+    "first_frame_of": null,
+    "file": "images/7085629829/fairwardgolf-review-image-bb407d66bd1ef234.webp",
+    "sha256": "bb407d66bd1ef2348f3f19c9f6412ea138ff79ec6fedfbb01d6c7b8ff2542c21",
+    "bytes": 45506,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4958921432",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20260421_295/17767615107050O71P_JPEG/KakaoTalk_20260421_132114998_01.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20260421_295/17767615107050O71P_JPEG/KakaoTalk_20260421_132114998_01.jpg",
+    "source_sha256": "994998724fc7a664d76fc3006cb4f3a600390b47f45640124421f4e34bdce24b",
+    "source_bytes": 361879,
+    "source_format": "JPEG",
+    "source_width": 1058,
+    "source_height": 1411,
+    "first_frame_of": null,
+    "file": "images/7085629829/fairwardgolf-review-image-b1f68691601270a5.webp",
+    "sha256": "b1f68691601270a5632b3b86643c5e851100fd7be366fce7ca38e6034b83a434",
+    "bytes": 46244,
+    "width": 768,
+    "height": 1024,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

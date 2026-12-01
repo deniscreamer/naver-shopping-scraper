@@ -1,0 +1,919 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500257542:13430456197",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 0 trimmed"
+  },
+  {
+   "code": "description_all_boilerplate",
+   "detail": "1 dropped"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/threeh/products/13430456197",
+  "channel_no": "500257542",
+  "product_id": "13430456197",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "웰센스 블랙이글 메탈 미니 레이저 골프 거리측정기 WS-903 슬로프 삼각 측정 7배율",
+  "brand_ko": "웰센스",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "페어웨이 블루",
+     "드라이브 블랙",
+     "플래그 화이트",
+     "블러쉬 핑크"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"페어웨이 블루\"]",
+    "naver_variant_id": "57831386309",
+    "options_ko": [
+     "페어웨이 블루"
+    ],
+    "price_krw": 249000,
+    "price_usd": "249.00",
+    "sku": "FW-d953abb5a8213c66af7eb946",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 187.0,
+       "max": 187.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 187g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 14
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0,
+      "compared": {
+       "value": 163,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"드라이브 블랙\"]",
+    "naver_variant_id": "57831386310",
+    "options_ko": [
+     "드라이브 블랙"
+    ],
+    "price_krw": 249000,
+    "price_usd": "249.00",
+    "sku": "FW-bd0938edb02af3de0a00358d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 187.0,
+       "max": 187.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 187g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 14
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0,
+      "compared": {
+       "value": 163,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"플래그 화이트\"]",
+    "naver_variant_id": "57831386311",
+    "options_ko": [
+     "플래그 화이트"
+    ],
+    "price_krw": 249000,
+    "price_usd": "249.00",
+    "sku": "FW-579e04d9b681e5d61ebec481",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 187.0,
+       "max": 187.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 187g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 14
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0,
+      "compared": {
+       "value": 163,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"블러쉬 핑크\"]",
+    "naver_variant_id": "57831386312",
+    "options_ko": [
+     "블러쉬 핑크"
+    ],
+    "price_krw": 249000,
+    "price_usd": "249.00",
+    "sku": "FW-beed2484715016e207b89ab1",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 187.0,
+       "max": 187.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 187g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 14
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0,
+      "compared": {
+       "value": 163,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 249000,
+   "original_krw": 300000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "쓰리에이치"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "웰센스"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "블랙이글 메탈 미니"
+   },
+   {
+    "label_ko": "품번",
+    "value_ko": "WS-903"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국위탁생산"
+   },
+   {
+    "label_ko": "측정거리",
+    "value_ko": "1000m"
+   },
+   {
+    "label_ko": "배율",
+    "value_ko": "7배율"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, 무료업데이트, 졸트(진동)기능, 연속스캔, 거리우선모드, USB충전식, 충전식, 배터리잔량표시, 손떨림보정, 거리보정기능, 방수, 레이저사용, 백라이트, 핀시커(근거리우선), 클립, 측정단위변환기능(m/yb)"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "내장배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2026년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "187g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 15
+  },
+  "reviews": [
+   {
+    "id": "5106887563",
+    "score": 5,
+    "text_ko": "친구 선물 해줬는데 너무 좋아하네요! 사이즈도 작고 색상도 아주 맘에 듭니다! 테스트 해봤는데 성눙도 좋아요!",
+    "created_at": "2026-11-15T04:30:34Z",
+    "writer": "1wls******",
+    "photos": [
+     "collected/50002788-fixtures/images/13430456197/fairwardgolf-review-image-b9c14f1cc8ca5ed4.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 86,
+    "text_original_ko": "친구 선물 해줬는데 너무 좋아하네요! 사이즈도 작고 색상도 아주 맘에 듭니다! 테스트 해봤는데 성눙도 좋아요!!!"
+   },
+   {
+    "id": "5106664201",
+    "score": 5,
+    "text_ko": "일단 사이즈가 작아서 좋습니다.\n거리 측정도 잘되고, 삼각 거리재기도 편리합니다.",
+    "created_at": "2026-11-14T16:23:37Z",
+    "writer": "spik***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 68
+   },
+   {
+    "id": "5060008695",
+    "score": 5,
+    "text_ko": "특히 여성이 사용하기 좋은 작은 사이즈입니다.\n쓸데없는 기능 많이 들어있는 고가의 상품보다 가성비 있어서 좋습니다.\n필드에서 아직 써보진 않았지만\n집에서 다른 측정기와 같이 거리를 재보니 훨씬 정확합니다.",
+    "created_at": "2026-09-08T05:11:33Z",
+    "writer": "dki0***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/13430456197/fairwardgolf-review-avatar-a1399d941a9b752b.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 81
+   },
+   {
+    "id": "5021128405",
+    "score": 5,
+    "text_ko": "처음 거리측정기 써보는거라 비교는 못하지만 거리 잘 나오구요\n카트에서도 공이랑 홀컵거리도 측정 할 수있어 좋았습니다",
+    "created_at": "2026-07-14T07:25:26Z",
+    "writer": "sile*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13430456197/fairwardgolf-review-image-4cf31d086c4883eb.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 67,
+    "text_original_ko": "처음 거리측정기 써보는거라 비교는 못하지만 거리 잘 나오구요 \n카트에서도 공이랑 홀컵거리도 측정 할 수있어 좋았습니다"
+   },
+   {
+    "id": "5009470487",
+    "score": 5,
+    "text_ko": "무게도 가볍고 측정속도 빠르고 정확합니다. 그립감이 좋아서그런지 확실히 자주 쓰게 됩니다. 일행들도 한번씩 써보곤 작아서 좋아하더군요. 조이현 골프 프로도 이거 쓰더라고요. 그만큼 좋은거겠죠?",
+    "created_at": "2026-06-29T04:06:48Z",
+    "writer": "hyom****",
+    "photos": [
+     "collected/50002788-fixtures/images/13430456197/fairwardgolf-review-image-6e9d0020386255de.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 95
+   },
+   {
+    "id": "4995763013",
+    "score": 5,
+    "text_ko": "강유정프로님 라운딩 영상에서 보고 샀어요\n아직 필드에서 써보진 못했지만 기대가 됩니다\n카트에서 공이랑 홀컵 거리도 측정 할 수 있을거같아서 편해보여요",
+    "created_at": "2026-06-10T13:45:30Z",
+    "writer": "sile*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13430456197/fairwardgolf-review-image-4cf31d086c4883eb.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 71
+   },
+   {
+    "id": "4986642226",
+    "score": 5,
+    "text_ko": "선물로 구매했는데, 측정 잘 된다고 좋아하네요.\n크기가 작고 그립감도 좋아서 여성분도 쓰기 좋을 듯",
+    "created_at": "2026-05-29T00:09:46Z",
+    "writer": "hyom****",
+    "photos": [
+     "collected/50002788-fixtures/images/13430456197/fairwardgolf-review-image-0e0bf864de0c647c.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 85
+   },
+   {
+    "id": "4971495541",
+    "score": 5,
+    "text_ko": "집에서 테스트 해보고 필드가서는 못해봤지만 무게도 좋고 그립감도 좋네요!\n블루색상 주문하려고했는대 실수로 블랙 했어요",
+    "created_at": "2026-05-08T08:16:53Z",
+    "writer": "love*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13430456197/fairwardgolf-review-image-ea2eb72a81fb6a64.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13430456197/fairwardgolf-review-avatar-8df693ad8b1a1cbd.webp",
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 87,
+    "text_original_ko": "집에서 테스트 해보고 필드가서는 못해봤지만 무게도 좋고 그립감도 좋네요!\n블루색상 주문하려고했는대 실수로 블랙 했어요 ㅠㅠ"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-001-e058b63cbba2beec.webp",
+    "sha256": "e058b63cbba2beec2f2ecc8101c014af57bf33bb1b324eba8ec140f8f0eccdeb",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-002-7bc08730d63f2907.webp",
+    "sha256": "7bc08730d63f2907e935ffb902da8822a70276443505a606d4e794ce9c1d19e9",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-003-d5d81256909c6d21.webp",
+    "sha256": "d5d81256909c6d2115c6819074f8fa09bfcb3aae5040cd06abeb292e8a064861",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-004-81f70d7b4048d01d.webp",
+    "sha256": "81f70d7b4048d01d3e3de5040c4e4a392e68f7b2de44c31360c51ebfea99b573",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-005-72ca736f89633b8e.webp",
+    "sha256": "72ca736f89633b8ed636c4b52997715f9a38b63940c822522bb919613ad93778",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-006-1241cdb4c106d844.webp",
+    "sha256": "1241cdb4c106d844910cf626cfcd3567e00d24184be03420485bb09dd5927296",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-007-ae077fb7760f0aa7.webp",
+    "sha256": "ae077fb7760f0aa7497694d4491cee6b51216b74e57c48f900ce4ebaff566a5b",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-008-30ecbd8a74516433.webp",
+    "sha256": "30ecbd8a7451643325af39495004655b3e44bae17c728bc87a1655474eff8e37",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-009-9a7a785f1e790b7b.webp",
+    "sha256": "9a7a785f1e790b7b7d65654811834f8d6aecaadc315f124b82ff52e8b6b444ef",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/13430456197/fairwardgolf-13430456197-010-ef2f202a8892c5cb.webp",
+    "sha256": "ef2f202a8892c5cb12a9b214fdafe2745574d5faf906fa9a6d2ea7175841760f",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 0.93333334,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.1.(화)",
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20250320_144/1742437294657u34u0_GIF/%EC%9B%B0%EC%84%BC%EC%8A%A4_%EA%B3%B5%EC%8B%9D_%EC%87%BC%ED%95%91%EB%AA%B0_%EB%B0%B0%EB%84%88.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260901_146/1788242402178QPokl_JPEG/%EC%A0%9C%EB%A1%9C.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260901_153/17882424021859HWyq_PNG/%ED%94%84%EB%A1%9C.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260901_199/1788242402170tVQk3_JPEG/%EB%A9%94%ED%83%88_%EC%88%98%EC%A0%9501.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260901_179/1788242402176EwSFv_JPEG/%EB%A9%94%ED%83%88%EB%AF%B8%EB%8B%882.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261116_36/1794800261898FM77k_JPEG/%EB%B8%94%ED%94%84_2611_901%EB%AF%B8%EB%8B%88.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261117_102/17948935784543z9cb_JPEG/%EB%A6%AC%EB%B7%B0%EC%A0%81%EB%A6%BD_261117.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261002_108/1790915652036v4BEd_PNG/SE-1a68477f-ad5c-45c3-a12d-f1bf6abea237.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_251/1776733856089pm3Qc_JPEG/1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260422_238/1776837984413QLufq_JPEG/1-1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_78/1776757024162WiV7c_JPEG/2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_60/1776733856490OPCvN_JPEG/5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_248/1776752877925peAbf_JPEG/5-1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_230/1776752878761hOAmL_GIF/5-2.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260421_69/1776733856911tNKaJ_GIF/6.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260421_251/1776733857132TAPnS_GIF/7.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260421_239/1776734088777UXkU2_JPEG/0.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_9/1776733856770Tluof_JPEG/8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_67/1776733856536td0Mj_JPEG/9.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_19/17767338560945CKxE_JPEG/10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_281/1776733856089K6dyH_JPEG/11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_297/17767338560890g2ri_JPEG/12.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251204_13/1764828233015ubwsM_JPEG/%EC%9B%B0%EC%84%BC%EC%8A%A4-%EC%86%8C%EA%B0%9C.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260421_225/1776733856427KKTMv_JPEG/13.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20261006_239/1791262087117XLamV_JPEG/%EC%B7%A8%EA%B8%89-%EC%8B%9C-%EC%A3%BC%EC%9D%98-%EC%82%AC%ED%95%AD.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250926_112/1758867506981hV49w_GIF/%EB%B2%A0%EC%86%A1-%EA%B4%80%EB%A0%A8-%EC%95%88%EB%82%B4-%EC%B5%9C%EC%8B%A0-%EB%B2%84%EC%A0%84.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20260518_191/1779093177683ojfR6_PNG/Gemini_Generated_Image_rlknu8rlknu8rlkn.png?type=w848",
+   "https://shop-phinf.pstatic.net/20251218_267/1766041639348QKpth_PNG/38991638789420984_401805783.png?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "contact",
+    "text": "자주 묻는 질문 (FAQ); Q1. 거리측정기 사용이 처음인데, 어렵지 않나요?; A. 전혀 어렵지 않습니다!; 전원 버튼과 모드 버튼 단 두 개로 모든 기능을 제어할 수 있으며,; 디스플레이에 각종 아이콘과 거리 정보가 직관적으로 표시됩니다.; 설명서를 참고하시면 누구나 바로 사용할 수 있습니다.; Q2. 어느 정도 정확한가요?; A. ±0.5m 이내 정밀도를 자랑합니다.; 이는 수백만 원대 고급 거리측정기와 비교해도 손색없는 성능이며,; 기상 조건이나 지형에 따라 측정 안정성 또한 우수합니다.; Q3. 충전 방식은 어떻게 되나요?; A. USB-C 타입의 충전 케이블이 제공되며,; 완충 시 최대 약 1,000회까지 측정이 가능합니다.; 배터리 부족 시 디스플레이에 잔량이 표시됩니다.; Q4. 방수 기능이 있나요?; A. 생활방수(IPX4) 기능이 있어, 비 오는 날에도 사용 가능합니다.; 다만 완전 침수는 피해주세요.; Q5. 슬로프 측정이 불법 대회에서도 사용 가능한가요?; A. 슬로프 모드는 모드 전환 버튼으로 간단히 OFF 가능하며,; 규정이 있는 대회에서는 투어모드(직선 거리 측정)로 사용하시면 됩니다.; Q6. 퍼팅모드는 어떤 원리로 작동하나요?; A. 녹색광 고시인성 레이저를 통해,; 그린의 수직·수평 경사를 감지하고 직선 거리까지 함께 안내합니다.; 퍼팅 라인을 읽는 데 큰 도움을 줍니다.; Q7. A/S는 어떻게 이루어지나요?; A. 모든 펀딩 제품은 1년 무상 A/S가 제공됩니다.; 국내 고객센터를 통해 빠르게 대응해 드리며,; 추가 부품이나 고장 발생 시도 신속히 처리됩니다."
+   }
+  ],
+  "power": {
+   "batteries": "built_in",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:내장배터리"
+    },
+    {
+     "where": "title",
+     "text": "스 블랙이글 메탈 미니 레이저 골프 거리측정기 WS-903 슬로프 삼각 측정 7배율"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:eb04963beca63702",
+   "kind": "title",
+   "ko": "웰센스 블랙이글 메탈 미니 레이저 골프 거리측정기 WS-903 슬로프 삼각 측정 7배율"
+  },
+  {
+   "id": "brand:6c04a0797336279a",
+   "kind": "brand",
+   "ko": "웰센스"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:86760c8a759084aa",
+   "kind": "option_value",
+   "ko": "페어웨이 블루"
+  },
+  {
+   "id": "option_value:5b64a088e585d364",
+   "kind": "option_value",
+   "ko": "드라이브 블랙"
+  },
+  {
+   "id": "option_value:8989cfcc879e818e",
+   "kind": "option_value",
+   "ko": "플래그 화이트"
+  },
+  {
+   "id": "option_value:2d2ec395720a55f1",
+   "kind": "option_value",
+   "ko": "블러쉬 핑크"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:96229e76324cd109",
+   "kind": "spec_value",
+   "ko": "쓰리에이치"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:6c04a0797336279a",
+   "kind": "spec_value",
+   "ko": "웰센스"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:e7b4bf9f7557d069",
+   "kind": "spec_value",
+   "ko": "블랙이글 메탈 미니"
+  },
+  {
+   "id": "spec_label:7dbbfd2926fa3a6f",
+   "kind": "spec_label",
+   "ko": "품번"
+  },
+  {
+   "id": "spec_value:93ffc3ccbb9eb885",
+   "kind": "spec_value",
+   "ko": "WS-903"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:5b02742bbe09a5f1",
+   "kind": "spec_value",
+   "ko": "중국위탁생산"
+  },
+  {
+   "id": "spec_label:80d324eb7737361d",
+   "kind": "spec_label",
+   "ko": "측정거리"
+  },
+  {
+   "id": "spec_value:767a929dc20d7bce",
+   "kind": "spec_value",
+   "ko": "1000m"
+  },
+  {
+   "id": "spec_label:56e6e1bc38323f62",
+   "kind": "spec_label",
+   "ko": "배율"
+  },
+  {
+   "id": "spec_value:17df488683f94661",
+   "kind": "spec_value",
+   "ko": "7배율"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:8049e58aab0096c3",
+   "kind": "spec_value",
+   "ko": "비거리측정, 무료업데이트, 졸트(진동)기능, 연속스캔, 거리우선모드, USB충전식, 충전식, 배터리잔량표시, 손떨림보정, 거리보정기능, 방수, 레이저사용, 백라이트, 핀시커(근거리우선), 클립, 측정단위변환기능(m/yb)"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:a7e9e25eb89a5db9",
+   "kind": "spec_value",
+   "ko": "내장배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:f36c488b8e796503",
+   "kind": "spec_value",
+   "ko": "2026년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:7648370f524d9fb1",
+   "kind": "spec_value",
+   "ko": "187g"
+  },
+  {
+   "id": "review:ef204c4080ad293b",
+   "kind": "review",
+   "ko": "친구 선물 해줬는데 너무 좋아하네요! 사이즈도 작고 색상도 아주 맘에 듭니다! 테스트 해봤는데 성눙도 좋아요!"
+  },
+  {
+   "id": "review:c6a38b7220c2b8bf",
+   "kind": "review",
+   "ko": "일단 사이즈가 작아서 좋습니다.\n거리 측정도 잘되고, 삼각 거리재기도 편리합니다."
+  },
+  {
+   "id": "review:16ecdb3b77076491",
+   "kind": "review",
+   "ko": "특히 여성이 사용하기 좋은 작은 사이즈입니다.\n쓸데없는 기능 많이 들어있는 고가의 상품보다 가성비 있어서 좋습니다.\n필드에서 아직 써보진 않았지만\n집에서 다른 측정기와 같이 거리를 재보니 훨씬 정확합니다."
+  },
+  {
+   "id": "review:8480e2776647f7a5",
+   "kind": "review",
+   "ko": "처음 거리측정기 써보는거라 비교는 못하지만 거리 잘 나오구요\n카트에서도 공이랑 홀컵거리도 측정 할 수있어 좋았습니다"
+  },
+  {
+   "id": "review:a14f509b4edfd14d",
+   "kind": "review",
+   "ko": "무게도 가볍고 측정속도 빠르고 정확합니다. 그립감이 좋아서그런지 확실히 자주 쓰게 됩니다. 일행들도 한번씩 써보곤 작아서 좋아하더군요. 조이현 골프 프로도 이거 쓰더라고요. 그만큼 좋은거겠죠?"
+  },
+  {
+   "id": "review:a38ddb419b71c2e0",
+   "kind": "review",
+   "ko": "강유정프로님 라운딩 영상에서 보고 샀어요\n아직 필드에서 써보진 못했지만 기대가 됩니다\n카트에서 공이랑 홀컵 거리도 측정 할 수 있을거같아서 편해보여요"
+  },
+  {
+   "id": "review:3bdc0d19e47ee55a",
+   "kind": "review",
+   "ko": "선물로 구매했는데, 측정 잘 된다고 좋아하네요.\n크기가 작고 그립감도 좋아서 여성분도 쓰기 좋을 듯"
+  },
+  {
+   "id": "review:964967a54d87dc2c",
+   "kind": "review",
+   "ko": "집에서 테스트 해보고 필드가서는 못해봤지만 무게도 좋고 그립감도 좋네요!\n블루색상 주문하려고했는대 실수로 블랙 했어요"
+  }
+ ]
+}

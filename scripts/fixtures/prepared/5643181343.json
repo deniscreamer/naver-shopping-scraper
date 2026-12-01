@@ -1,0 +1,525 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500010406:5643181343",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "7 of 7 kept (full 4, short 3); 2 trimmed"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:CR배터리; title: 마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/golfmax/products/5643181343",
+  "channel_no": "500010406",
+  "product_id": "5643181343",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션",
+  "brand_ko": "마이캐디",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "색상",
+    "value_ko": "블랙"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"블랙\"]",
+    "naver_variant_id": "18240648170",
+    "options_ko": [],
+    "price_krw": 199000,
+    "price_usd": "199.00",
+    "sku": "FW-624273cf5d8eff95abc7feec",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 141.0,
+       "max": 141.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 141g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 10
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": [
+        "18240648170"
+       ]
+      },
+      "also": 0,
+      "compared": {
+       "value": 141,
+       "source": "description_image",
+       "confidence": 4,
+       "how": "stated weight"
+      }
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 199000,
+   "original_krw": 340000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "마이캐디"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "마이캐디"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "ms2-bk"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "방수, 레이저사용, 비거리측정, 배터리잔량표시, 충전식, 졸트(진동)기능, 거리보정기능, 핀시커(근거리우선), 연속스캔"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "CR배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2021년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "141g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 7
+  },
+  "reviews": [
+   {
+    "id": "4971106891",
+    "score": 5,
+    "text_ko": "매번 골프장 갈때 마다 잘 쓰고 있습니다.",
+    "created_at": "2026-05-08T00:45:59Z",
+    "writer": "jeld***",
+    "photos": [
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-f4fbf95a3dd826db.webp",
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-3142f3e167a13982.webp",
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-514a062d44261df3.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-avatar-aeb97d0ab48b12f0.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 19
+   },
+   {
+    "id": "4942432738",
+    "score": 5,
+    "text_ko": "사용하는데 문제 없으며, 제품은 좀더 사용해봐야 알것같습니다.",
+    "created_at": "2026-03-31T01:02:40Z",
+    "writer": "jeld***",
+    "photos": [
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-f4fbf95a3dd826db.webp",
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-3142f3e167a13982.webp",
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-514a062d44261df3.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-avatar-aeb97d0ab48b12f0.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 21
+   },
+   {
+    "id": "4493723283",
+    "score": 5,
+    "text_ko": "작은사이즈. 정확한거리 좋아요",
+    "created_at": "2024-06-05T09:38:05Z",
+    "writer": "bit7***",
+    "photos": [
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-1478f451318e366e.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 78,
+    "text_original_ko": "작은사이즈.정확한거리 좋아요"
+   },
+   {
+    "id": "4492945941",
+    "score": 5,
+    "text_ko": "빠른배송+생각치 않았던 파우치!\n감동적인 진동\n대만족입니다!",
+    "created_at": "2024-06-04T08:36:07Z",
+    "writer": "ruda*****",
+    "photos": [
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-49ed216982367f08.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 41,
+    "text_original_ko": "빠른배송+생각치 않았던 파우치!!\n감동적인 진동 ㅎㅎㅎ\n대만족입니다!!"
+   },
+   {
+    "id": "4461722469",
+    "score": 5,
+    "text_ko": "필드에서 두번 사용\n정확히 잘 작동합니다.\n만족합니다",
+    "created_at": "2024-04-14T14:04:29Z",
+    "writer": "cywg***",
+    "photos": [
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-ddcc63fd2de42193.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 60,
+    "text_original_ko": "필드에서 두번 사용\n정확히 잘 작동합니다.\n가격도 저렴하고 만족합니다",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4456466158",
+    "score": 5,
+    "text_ko": "아주마음어들어요",
+    "created_at": "2024-04-05T01:34:44Z",
+    "writer": "jwk1***",
+    "photos": [
+     "collected/50002788-fixtures/images/5643181343/fairwardgolf-review-image-c8d0bb7e0dfb5d8d.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 17,
+    "text_original_ko": "아주마음어들어요~~~"
+   },
+   {
+    "id": "4358315645",
+    "score": 5,
+    "text_ko": "작은 크기에",
+    "created_at": "2023-10-27T06:38:15Z",
+    "writer": "feel****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 41,
+    "text_original_ko": "작은 크기에 가성비 좋습니다.",
+    "text_cut": [
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/5643181343/fairwardgolf-5643181343-001-451433f9cae98f5e.webp",
+    "sha256": "451433f9cae98f5ea6624b973c1e78db1a2036186eb02ecfbc51e1ba1e137c11",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/5643181343/fairwardgolf-5643181343-002-55f3460e959da4ee.webp",
+    "sha256": "55f3460e959da4ee6feba688f15ff4bc3987639b121e689670f776b7e6d3c166",
+    "width": 500,
+    "height": 500
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/5643181343/fairwardgolf-5643181343-003-d8c06e1c369d0ca0.webp",
+    "sha256": "d8c06e1c369d0ca0e830eb4e03c62855a077a245c665973b4114e447cb8447ca",
+    "width": 640,
+    "height": 320
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/5643181343/fairwardgolf-5643181343-004-abd5a5a84b5087f5.webp",
+    "sha256": "abd5a5a84b5087f5633bfa8212353a071b19a0852454ca005c6f90a6dfa6d9c4",
+    "width": 720,
+    "height": 360
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": 4000,
+   "policy_text": "제주 추가 4,000원, 제주 외 도서지역 추가 4,000원",
+   "lead_time": {
+    "seller_average_days": 1.1560847,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.3.(목)",
+    "arrival_probability": 91,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20210611_259/1623375092216v9lL9_JPEG/p-5618477306-s-1-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20210611_97/1623375092269ETFSv_JPEG/p-5618477306-s-1-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20210611_270/1623375092265NiMGz_JPEG/p-5618477306-s-1-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20210611_267/1623375092210jajpc_JPEG/p-5618477306-s-1-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20210611_78/1623375092258BWrxN_JPEG/p-5618477306-s-1-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20210611_195/1623375092216rX6j8_JPEG/p-5618477306-s-1-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20210611_222/1623375092248C3ddf_JPEG/p-5618477306-s-1-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20210611_189/1623375092208uClEz_JPEG/p-5618477306-s-1-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20210611_199/1623375092255fR3yj_JPEG/p-5618477306-s-1-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20210611_130/1623375092215NRBhC_JPEG/p-5618477306-s-1-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20210611_179/1623375092219UMh9N_JPEG/p-5618477306-s-1-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20210611_231/1623375092215ecVlc_JPEG/p-5618477306-s-1-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20210611_22/1623375092210h96ms_JPEG/p-5618477306-s-1-A-12.jpg",
+   "https://shop-phinf.pstatic.net/20210611_227/1623375092209iLmWl_JPEG/p-5618477306-s-1-A-13.jpg",
+   "https://shop-phinf.pstatic.net/20210611_226/16233750922104YNuP_JPEG/p-5618477306-s-1-A-14.jpg"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:CR배터리"
+    },
+    {
+     "where": "title",
+     "text": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:7c7edbc444d0c77c",
+   "kind": "title",
+   "ko": "마이캐디 스코프 골프 거리측정기 MS2 레이저 블랙 에디션"
+  },
+  {
+   "id": "brand:d1411ca83b455541",
+   "kind": "brand",
+   "ko": "마이캐디"
+  },
+  {
+   "id": "fact_label:d1b87acb2d2239e7",
+   "kind": "fact_label",
+   "ko": "색상"
+  },
+  {
+   "id": "fact_value:91f171f68356ec23",
+   "kind": "fact_value",
+   "ko": "블랙"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:d1411ca83b455541",
+   "kind": "spec_value",
+   "ko": "마이캐디"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:2fcb5f81256618f0",
+   "kind": "spec_value",
+   "ko": "ms2-bk"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:3b31f8d5a1176ab7",
+   "kind": "spec_value",
+   "ko": "중국"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:a8eafecd8188cd20",
+   "kind": "spec_value",
+   "ko": "방수, 레이저사용, 비거리측정, 배터리잔량표시, 충전식, 졸트(진동)기능, 거리보정기능, 핀시커(근거리우선), 연속스캔"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:d1ab32a2f5f51aad",
+   "kind": "spec_value",
+   "ko": "CR배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:6d2d10e4d5df41e6",
+   "kind": "spec_value",
+   "ko": "2021년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:5861fc44db2266cb",
+   "kind": "spec_value",
+   "ko": "141g"
+  },
+  {
+   "id": "review:4b7666e632b6efd1",
+   "kind": "review",
+   "ko": "매번 골프장 갈때 마다 잘 쓰고 있습니다."
+  },
+  {
+   "id": "review:3e4b0a9d9f9aad59",
+   "kind": "review",
+   "ko": "사용하는데 문제 없으며, 제품은 좀더 사용해봐야 알것같습니다."
+  },
+  {
+   "id": "review:456c1e1396c47120",
+   "kind": "review",
+   "ko": "작은사이즈. 정확한거리 좋아요"
+  },
+  {
+   "id": "review:cd8929d6b425ac41",
+   "kind": "review",
+   "ko": "빠른배송+생각치 않았던 파우치!\n감동적인 진동\n대만족입니다!"
+  },
+  {
+   "id": "review:8d802bc298dace7a",
+   "kind": "review",
+   "ko": "필드에서 두번 사용\n정확히 잘 작동합니다.\n만족합니다"
+  },
+  {
+   "id": "review:43871856e965486c",
+   "kind": "review",
+   "ko": "아주마음어들어요"
+  },
+  {
+   "id": "review:88b0588afd640729",
+   "kind": "review",
+   "ko": "작은 크기에"
+  }
+ ]
+}

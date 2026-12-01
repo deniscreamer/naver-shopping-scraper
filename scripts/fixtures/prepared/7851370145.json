@@ -1,0 +1,462 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100559101:7851370145",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "7 of 7 kept (full 3, short 4); 3 trimmed"
+  },
+  {
+   "code": "batteries_removed",
+   "detail": "removable (spec: 배터리:AAA배터리; title: CNJ 레이저 골프 거리측정기 핏 실속형 포켓 캐디 미니 초소형 비거리)"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/wannabecnj/products/7851370145",
+  "channel_no": "100559101",
+  "product_id": "7851370145",
+  "category_id": "50002814"
+ },
+ "product": {
+  "title_ko": "CNJ 레이저 골프 거리측정기 핏 실속형 포켓 캐디 미니 초소형 비거리",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "7851370145",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 99000,
+    "price_usd": "99.00",
+    "sku": "FW-3c5b3e9b8bcb67640d60c686",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 139.0,
+       "max": 139.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "무게: 139g",
+      "from": "specs",
+      "locator": {
+       "block": "상품정보",
+       "row": 8
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_length_mm": {
+      "low": 140,
+      "central": 180,
+      "high": 240,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 130,
+      "high": 170,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 80,
+      "high": 110,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 33,
+      "approved_by": "agent",
+      "approved_at": "2026-11-29"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 99000,
+   "original_krw": 200000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "모델명",
+    "value_ko": "CLR-F800M"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "종류",
+    "value_ko": "레이저형"
+   },
+   {
+    "label_ko": "부가기능",
+    "value_ko": "비거리측정, 졸트(진동)기능, 연속스캔, 측정단위변환기능(m/yb), 거리보정기능, 방수, 손떨림보정, 레이저사용"
+   },
+   {
+    "label_ko": "배터리",
+    "value_ko": "AAA배터리"
+   },
+   {
+    "label_ko": "출시",
+    "value_ko": "2022년형"
+   },
+   {
+    "label_ko": "무게",
+    "value_ko": "139g"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 3.86,
+   "count": 7
+  },
+  "reviews": [
+   {
+    "id": "4625699451",
+    "score": 1,
+    "text_ko": "생각보다별로에여",
+    "created_at": "2024-12-20T02:52:09Z",
+    "writer": "hayo********",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2,
+    "text_original_ko": "ㅠㅠ 생각보다별로에여"
+   },
+   {
+    "id": "4620184380",
+    "score": 1,
+    "text_ko": "자주 글자가 깨져요. 역시 싼건\n밧데리를 몇번을 바깠는지",
+    "created_at": "2024-12-12T12:37:52Z",
+    "writer": "ppk7***",
+    "photos": [
+     "collected/50002788-fixtures/images/7851370145/fairwardgolf-review-image-0e3e586a137d91cf.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 20,
+    "text_original_ko": "자주 글자가 깨져요~~~역시  싼건\n밧데리를 몇번을 바깠는지"
+   },
+   {
+    "id": "4579605043",
+    "score": 5,
+    "text_ko": "필드사용은 아직 못했지만 한손에 잡히는게 딱이네요\n집안에서 대충 거리측정해보니 개안을듯요\n남편도 개안은듯하다고요",
+    "created_at": "2024-10-17T13:06:33Z",
+    "writer": "7lee*****",
+    "photos": [
+     "collected/50002788-fixtures/images/7851370145/fairwardgolf-review-image-fc8d7bf92f82636a.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/7851370145/fairwardgolf-review-avatar-bd8f93e363510671.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 47,
+    "text_original_ko": "필드사용은 아직 못했지만 한손에 잡히는게 딱이네요\n집안에서 대충 거리측정해보니 개안을듯요\n가성비 갑입니다\n남편도 개안은듯하다고요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4573103573",
+    "score": 5,
+    "text_ko": "좋아요, 잘되서",
+    "created_at": "2024-10-08T11:06:53Z",
+    "writer": "gunh****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 1,
+    "text_original_ko": "배송이 빨라서 좋아요, 잘되서 가성비가 좋네툐",
+    "text_cut": [
+     "price",
+     "shipping"
+    ]
+   },
+   {
+    "id": "4569998362",
+    "score": 5,
+    "text_ko": "성능 끝내줍니다",
+    "created_at": "2024-10-04T04:20:07Z",
+    "writer": "cyli***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 21,
+    "text_original_ko": "가격대비 성능 끝내줍니다",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4548332828",
+    "score": 5,
+    "text_ko": "가성비,가심비 모두 만족하는 제품이네요",
+    "created_at": "2024-08-31T04:02:38Z",
+    "writer": "cyli***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 4
+   },
+   {
+    "id": "4163600711",
+    "score": 5,
+    "text_ko": "대박입니다. 이정도가격에 이런성능을 가진 거리측정기는 찾기힘들듯싶습니다. 모레 라운딩가는데 들고갈생각을 하니 벌써 흥분되네요.",
+    "created_at": "2023-01-06T12:18:09Z",
+    "writer": "marx****",
+    "photos": [
+     "collected/50002788-fixtures/images/7851370145/fairwardgolf-review-image-b821fdf7777eb0f5.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 69
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/7851370145/fairwardgolf-7851370145-001-540f1bf1dfc548e5.webp",
+    "sha256": "540f1bf1dfc548e59fb52726c3c64e15f6d716e714b65383d3753e9b9e05f704",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/7851370145/fairwardgolf-7851370145-002-d8b253a89d7d9289.webp",
+    "sha256": "d8b253a89d7d92892d4f59a7b5b14306e3b348da026ac2dcdd09f6c5b4009ba5",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/7851370145/fairwardgolf-7851370145-003-9891efa7cd21d6db.webp",
+    "sha256": "9891efa7cd21d6dba92c2a81edd8be4691e7d9ba8ff6eab2917c2d1b30b88f69",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/7851370145/fairwardgolf-7851370145-004-2602adf67252cb6b.webp",
+    "sha256": "2602adf67252cb6b8283fb357bab5d2af0bfc091e97d94676c77ecebece79b23",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/7851370145/fairwardgolf-7851370145-005-9e0d57c75e8a53b1.webp",
+    "sha256": "9e0d57c75e8a53b19ba9a1fc13c5f6ffe41339b6899e3da023c38fc8a6591a74",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": null,
+    "product_average_days": null,
+    "today_cutoff": "13:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주/도서산간 제외"
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20241107_59/17309443969457j3Sm_PNG/%ED%95%A0%EC%9D%B8%ED%96%89%EC%82%AC-002.png?type=w848",
+   "https://shop-phinf.pstatic.net/20241107_142/1730944423461OM9XI_PNG/%EA%B1%B0%EB%A6%AC%EC%B8%A1%EC%A0%95%EA%B8%B0_221229_%EC%B5%9C%EC%A2%85.png?type=w848"
+  ],
+  "description_dropped": [],
+  "power": {
+   "batteries": "removable",
+   "laser": true,
+   "evidence": [
+    {
+     "where": "spec",
+     "text": "배터리:AAA배터리"
+    },
+    {
+     "where": "title",
+     "text": "CNJ 레이저 골프 거리측정기 핏 실속형 포켓 캐디 미니 초소형 비거리"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "id": "title:99e33b1c70236044",
+   "kind": "title",
+   "ko": "CNJ 레이저 골프 거리측정기 핏 실속형 포켓 캐디 미니 초소형 비거리"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:3c37113f0442e838",
+   "kind": "spec_value",
+   "ko": "CLR-F800M"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:2e6adf4ec98d6823",
+   "kind": "spec_label",
+   "ko": "종류"
+  },
+  {
+   "id": "spec_value:794ca096906d5b13",
+   "kind": "spec_value",
+   "ko": "레이저형"
+  },
+  {
+   "id": "spec_label:39e6367e342276f0",
+   "kind": "spec_label",
+   "ko": "부가기능"
+  },
+  {
+   "id": "spec_value:1370e527bbe026eb",
+   "kind": "spec_value",
+   "ko": "비거리측정, 졸트(진동)기능, 연속스캔, 측정단위변환기능(m/yb), 거리보정기능, 방수, 손떨림보정, 레이저사용"
+  },
+  {
+   "id": "spec_label:5e29d5dcb84b4546",
+   "kind": "spec_label",
+   "ko": "배터리"
+  },
+  {
+   "id": "spec_value:0f96620eadcc27e1",
+   "kind": "spec_value",
+   "ko": "AAA배터리"
+  },
+  {
+   "id": "spec_label:84af996296131844",
+   "kind": "spec_label",
+   "ko": "출시"
+  },
+  {
+   "id": "spec_value:1bb71fabcfb2e7d7",
+   "kind": "spec_value",
+   "ko": "2022년형"
+  },
+  {
+   "id": "spec_label:35f5385457736f8b",
+   "kind": "spec_label",
+   "ko": "무게"
+  },
+  {
+   "id": "spec_value:2dff5b0bee0c68d5",
+   "kind": "spec_value",
+   "ko": "139g"
+  },
+  {
+   "id": "review:2d8437bb13d3b3a5",
+   "kind": "review",
+   "ko": "생각보다별로에여"
+  },
+  {
+   "id": "review:a21fc3b646e7b1a4",
+   "kind": "review",
+   "ko": "자주 글자가 깨져요. 역시 싼건\n밧데리를 몇번을 바깠는지"
+  },
+  {
+   "id": "review:c01e164810a3adf9",
+   "kind": "review",
+   "ko": "필드사용은 아직 못했지만 한손에 잡히는게 딱이네요\n집안에서 대충 거리측정해보니 개안을듯요\n남편도 개안은듯하다고요"
+  },
+  {
+   "id": "review:e9f96da57a561567",
+   "kind": "review",
+   "ko": "좋아요, 잘되서"
+  },
+  {
+   "id": "review:aa11b92a0c245d64",
+   "kind": "review",
+   "ko": "성능 끝내줍니다"
+  },
+  {
+   "id": "review:5e7c3460b2fde6ee",
+   "kind": "review",
+   "ko": "가성비,가심비 모두 만족하는 제품이네요"
+  },
+  {
+   "id": "review:515d46e6e6da1432",
+   "kind": "review",
+   "ko": "대박입니다. 이정도가격에 이런성능을 가진 거리측정기는 찾기힘들듯싶습니다. 모레 라운딩가는데 들고갈생각을 하니 벌써 흥분되네요."
+  }
+ ]
+}
