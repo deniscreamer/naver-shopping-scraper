@@ -84,6 +84,7 @@ writes `status: held`, no codes of its own), not placed, not published. Where to
 | `radio_device` | transform | every category (2026-11-28, `power.py`): a radio device, FCC (블루투스, Bluetooth, 와이파이, Wi-Fi, 2.4GHz, 전파인증, KC radio numbers R-R- / R-C- / MSIP- / KCC-, 무선 이어폰 / 스피커 / 충전 / 리모컨 / 마이크 / 연결) | nothing; such a category: `power_ok` on the owner's word |
 | `battery_unknown` | transform | a category of `CategoryRules.battery_required` (the laser rangefinders 50002814, 2026-11-29): no strong text (title, options, spec and notice rows, the description's power rows) states the battery, and since 2026-11-30 no labelled cell of the description images' OCR either ("Power" below: `power.image_battery`), so neither the warehouse (a CR2 out, with the note) nor the description can be told | the agent reads the images' prose and gives the battery: a rule, or the owner's word (`specs_by_owner.json` only replaces an existing row, never adds one) |
 | `battery_mixed` | transform | a `CategoryRules.battery_required` category (2026-11-30): no strong text states the battery and the images' labelled cells name a dry cell and an accumulator (several models in one listing: MyCaddie 5959799571's "배터리 / CR23V 건전지" and "배터리 / 리튬폴리머"); `batteries` is `removable` | the owner decides: leave out the dry-cell models' variants (`variants_by_owner.json`), or sell with the note |
+| `character_license_unknown` | transform | a `CategoryRules.character_ip` category (Character & Novelty Headcovers 50002819, 2026-12-01, the agent's IP policy on the owner's delegation): the title, a spec or notice row, every option value, or (when no option value was left out for it) the description or its images' text names a famous third party's character (the words: listing_title_rules.json `character_ip`; Disney, Marvel, Star Wars, Peanuts, Sanrio, Pokemon, Kakao and Line Friends, Pororo ...) and the page shows no license: no 정품 / 라이선스 / 라이센스 / 공식 / 정식 / official in the title, no licensor or licensee in the brand, maker or importer row, no `page_evidence` (라이선스, 정식 수입, 공식 굿즈, 정품 인증 스티커, a hologram sticker, © Disney) in the description, the rows or the images; one option value naming one beside plain ones is left out instead (note `character_ip_variants_left_out`), a license found is note `character_licensed` ("Character IP" below) | the agent looks at the page: a license the words missed is a new `page_evidence` or `licensors` entry with its case in `scripts/test_character_ip.py`; else it stays out (the shop sells no unlicensed character) |
 | `mains_220v` | transform | every category (2026-11-28, `power.py`): 220 V stated (AC 220V, 220V 전용, 정격전압 220V, 220볼트) and no 100-240 V / 110 V / 프리볼트 / USB / 5 V anywhere; a plug or cord word alone (콘센트, 전원 코드 / 케이블) never holds (the review of 2026-11-28: "USB 전원 케이블 (5V)", a net's "전원 코드 정리 밴드") | nothing: a US buyer has 110 V |
 | `battery_only` | transform | every category (2026-11-28, `power.py`): the product is the battery itself, its title ends with the battery's noun, then only a cell size, capacity, count, pack or colour (건전지 4개, 건전지 AA 20개, 에너자이저 건전지 8개입, AAA 건전지 1+1, 보조배터리 10000mAh 2개입, 보조배터리 5000mAh 화이트, 전용 배터리 CR2, 배터리 팩); not a feature before it (내장 / 충전식 / 포함 / 대용량 배터리) nor another item joined before it ("발열조끼 + 보조배터리 세트": sold, the battery taken out) | nothing: taken out, nothing is left to sell |
 | `agency_no_brand` | transform (run-level, `run_transform.py`) | a purchase agency's import (note `purchase_agency`) with no brand after the brand fallback (`brand_source: none`) where the category's `agency_needs_brand` is on; off in fairwardgolf since 2026-11-15 | the owner's brand in `<shop>/brand_by_owner.json` (skill `fix-a-product`), then `run_transform.py` |
@@ -749,6 +750,38 @@ product in `prepare()`:
   The review fixes (2026-11-28: label and value together, gifts by clause, feature words, battery_only's tail and
   sets, 220 V only when explicit, the one-line rows) re-measured on the same 5,064: 0 products' `power`, holds or
   notes change; `rows()` now reads 10036548809's "배터리 포함 : 아니요" (live), still nothing.
+
+### Character IP: licensed characters only (`character_ip.py`)
+
+Character & Novelty Headcovers (50002819, 2026-12-01; the owner: "Главный риск здесь не в шаблонах, а в правах на
+персонажей", the policy delegated to the agent). The section sells (a) officially licensed character goods (the
+licensor or an official licensee named), (b) a golf brand's own mascot or characters, (c) generic novelty, animal,
+food and funny designs. It leaves out a famous third party's character with no license on the page. The words are
+in one place, the category's `character_ip` rule of `listing_title_rules.json` (dated reasons in its `why`):
+
+- `tokens`: the characters and their owners (Disney, Mickey, Pooh, Toy Story, Marvel, Star Wars, Snoopy / Peanuts,
+  Sanrio and Hello Kitty / Kuromi / My Melody / Cinnamoroll / Pompompurin, Pokemon / Pikachu, Super Mario / Nintendo,
+  짱구, 도라에몽, Totoro / Ghibli, 원피스, 슬램덩크, SpongeBob, Minions, Kakao Friends / Ryan / 춘식이, Line Friends / BT21,
+  잔망루피, 뽀로로, 펭수, Pinkfong, 둘리, 케로로, Rilakkuma, Moomin, Miffy ...). Left out or bound because they name other
+  things: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone,
+  마리오 alone, 카카오 alone (카카오페이); 아이언맨 not before 즈, 라이언 not after 브 / 클 / 크 / 그 / 트, 미키 not before 모토.
+- The title screen (`listing_filter`) leaves out a title naming one, `unless` a license word (정품, 라이선스, 라이센스,
+  공식, 정식, license, official) or a licensee golf brand (Titleist / Scotty Cameron, Callaway / Odyssey, TaylorMade,
+  Pearly Gates, Master Bunny, Malbon, Honma) is in it.
+- The transform (`transform.character_ip_rules`, after the shared title rules) reads the title and the option values
+  as the screen reads a title (bare), the spec and notice rows too, the description and the images' text with their
+  spaces and a word starting where the name starts (read bare, "해요 다음" would be 요다), spaces inside a name only
+  from 4 letters ("스타 워즈", not "미니 언더" / "그 루트로"), and a `titleOnly` token (원피스, also a dress) never there
+  (the review of 2026-12-01). A license: a license word in
+  the title (a licensee brand there is not enough: a no-name seller writes it too), a `licensors` name (the licensors,
+  Korea's licensees such as 대원미디어, 아이코닉스, the licensee golf brands) or a character itself in the brand, maker
+  or importer row, or a `page_evidence` match in the rows, the description or the images (라이선스, 정식 수입 / 계약,
+  공식 라이선스 / 굿즈 / 상품, official licensed, 정품 인증 스티커, 홀로그램 스티커, © Disney). A bare 정품 in the description
+  is no license (sellers' boilerplate: 100% 정품). Without a license: held `character_license_unknown` (Held codes), or
+  the option values naming one left out beside plain ones (note `character_ip_variants_left_out`); with one: note
+  `character_licensed` with the evidence, for the pilot's review.
+- Not measured on a probe (Naver's captcha stopped the probe of 2026-12-01): the cases of `scripts/test_character_ip.py`
+  are synthetic lines built from the leaf's saved titles; the pilot of 5's pages become its fixtures.
 
 ### A multi-pack: sold as listed
 

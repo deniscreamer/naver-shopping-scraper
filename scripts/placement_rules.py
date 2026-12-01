@@ -138,6 +138,9 @@ BOSTON_SHOE_BAGS = Leaf("boston-shoe-compartment-bags", "Golf Duffel Bags with S
 LASER_RANGEFINDERS = Leaf("laser-rangefinders", "Laser Rangefinders")   # 2026-11-29, the owner: collection
 # fairwardgolf-laser-rangefinders (tag fairwardgolf:leaf:laser-rangefinders), parent accessories
 # (fairwardgolf-accessories, Golf Accessories & Tech); both existed, empty (read 2026-11-29)
+CHARACTER_HEADCOVERS = Leaf("character-headcovers", "Character & Novelty Headcovers")   # 2026-12-01, the owner:
+# collection fairwardgolf-character-headcovers (tag fairwardgolf:leaf:character-headcovers), parent accessories
+# (fairwardgolf-accessories, Golf Accessories & Tech); both existed, the leaf empty (read 2026-12-01)
 TRAVEL_COVERS = Leaf("travel-covers", "Golf Travel Covers")   # 2026-11-28, the owner: collection
                                                                    # fairwardgolf-travel-covers (tag
                                                                    # fairwardgolf:leaf:travel-covers), parent bags
@@ -190,6 +193,9 @@ PROFILES = {
                                           # the owner): one section, no split
             "50002814": CategoryPlacement(parent="accessories", leaves={None: LASER_RANGEFINDERS}),   # 거리측정기
                                           # (2026-11-29, the owner): one section, no split; GPS devices of the
+                                          # leaf left out by the title screen
+            "50002819": CategoryPlacement(parent="accessories", leaves={None: CHARACTER_HEADCOVERS}),   # 헤드커버
+                                          # (2026-12-01, the owner): one section, no split; plain covers of the
                                           # leaf left out by the title screen
         }),
 }

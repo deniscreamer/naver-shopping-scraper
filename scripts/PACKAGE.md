@@ -207,6 +207,13 @@ pouch, 18 x 13 x 8 cm, 450 g (the device about 170 g: mini units 72-99 g, pro un
 are left out by the title screen). Its own weight is read as an `OWN_ITEM` (40-600 g), its `OTHER_ITEMS` the gifts
 beside it (golf balls, a tote, a GPS watch), never its case, pouch or cell. Table version 33, the row's
 `defaults_version` 33; to review on the pilots of 5 and 30.
+50002819 헤드커버 (character and novelty golf head covers, the agent's on the owner's delegation, 2026-12-01; LOW
+confidence, no page read: a captcha stopped the probe): one plush or knit driver cover in a box trimmed to it, 27 x 18
+x 10 cm, 350 g (the cover about 180 g; 0.97 kg by volume, the 1 kg step: 28 cm would bill 1.5 kg); `unit` set (a
+"10p" / "9개 세트" counts the covers of one set, never packs; a 1+1 ships two boxes); kinds `iron_set` (9-12 iron
+covers, 28 x 20 x 10 cm, 500 g; read first) and `set` (2-4 covers, 3종 / 세트, 35 x 25 x 14 cm, 900 g; a variant naming
+one club and no set keeps one cover). No `OWN_ITEM`: a cover's own weight is rarely stated; to decide on the pilot of
+5's pages. Table version 34, the row's `defaults_version` 34.
 Product sizes (not the package: kind product or unknown) are kept apart, optional.
 
 **`own_box`** (2026-11-27, the stand bags' pilot of 30; `description_measures.own_box`, checked by `check_row`, never

@@ -74,6 +74,7 @@ from typing import Any, Callable, Mapping, Sequence, TypedDict
 import apparel_sizes
 import attributes
 import brand_fallback
+import character_ip
 import listing_filter
 import power
 import shoe_sizes
@@ -2420,6 +2421,52 @@ def _drop_variants(ov: dict[str, Any], rx: "re.Pattern[str] | Callable[[str], An
     return f"{len(off)} variants: {', '.join(gone)}"[:200]
 
 
+def character_ip_rules(ov: dict[str, Any], rule: Mapping[str, Any], details: Mapping[str, Any],
+                       specs: Mapping[str, Any], images_text: dict[str, Any] | None) \
+        -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """A famous third party's character with no license on the page (Character & Novelty Headcovers 50002819,
+    2026-12-01, the agent's IP policy on the owner's delegation; the words: listing_title_rules.json `character_ip`,
+    read by character_ip.py; TRANSFORM.md "Character IP"). A license anywhere (the title's 정품 / 라이선스 / 공식 / 정식,
+    a licensor or licensee in the brand or maker row, the page's 라이선스 / 정식 수입 / 공식 굿즈 / 정품 인증 스티커)
+    sells it (note character_licensed). Without one: the title or a spec row naming a character holds the product;
+    an option value naming one beside values that name none is left out (note character_ip_variants_left_out), every
+    value naming one holds; the description or the images naming one, when no variant was left out for it, hold
+    (the page sells what its title does not say). The variants leave `ov` in place. -> (held, notes)."""
+    facts = specs.get("facts") or {}
+    rows = [f"{r.get('label') or ''} {r.get('value') or ''}" for r in specs.get("specs") or []] + \
+        [f"{r.get('label') or ''} {r.get('value') or ''}" for r in (details.get("notice") or {}).get("items") or []]
+    texts = [str((details.get("description") or {}).get("text") or "")] + ["\n".join(map(str, img))
+                                                                           for img in image_rows(images_text)]
+    makers = [str((facts.get(k) or {}).get("value") or "") for k in ("brand", "manufacturer")] + \
+        [str(r.get("value") or "") for r in [*(specs.get("specs") or []), *((details.get("notice") or {})
+                                                                             .get("items") or [])]
+         if re.search(r"브랜드|제조|수입|brand|manufacturer", str(r.get("label") or ""), re.I)]
+    values = [str(x) for v in ov["variants"] for x in v.get("options_ko") or []]
+    got = character_ip.screen(rule, details.get("name"), values, rows, texts, makers)
+    held: list[dict[str, str]] = []
+    notes: list[dict[str, str]] = []
+    named = got["title"] or got["rows"] or (got["values"] or [None])[0] or got["text"]
+    if not named:
+        return held, notes
+    if got["license"]:
+        notes.append({"code": "character_licensed", "detail": f"{named!r}; {got['license']}"[:200]})
+    elif got["title"] or got["rows"]:
+        where = "the title" if got["title"] else "a spec row"
+        held.append({"code": "character_license_unknown", "detail": f"{where} names {named!r}, no license on the "
+                     "page"[:200]})
+    elif got["values"]:
+        hit = set(got["values"]).__contains__
+        if _every_variant(ov, hit):
+            held.append({"code": "character_license_unknown", "detail": f"every variant names a character "
+                         f"({named!r}), no license on the page"[:200]})
+        elif gone := _drop_variants(ov, hit):
+            notes.append({"code": "character_ip_variants_left_out", "detail": gone})
+    else:
+        held.append({"code": "character_license_unknown", "detail": f"the description or its images name "
+                     f"{named!r}, no license on the page"[:200]})
+    return held, notes
+
+
 def _split_joined_shoes(ov: dict[str, Any]) -> None:
     """A shoe option joining a colour or code and its mm size in every value ("JQ0993 화이트실버 245", "블랙(01001)_250":
     adidas SPW 13103847433, ECCO 9887518096, 2026-11-25, held "two Korean sizes on one US size") split in place: the
@@ -2988,6 +3035,11 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     shared_held, shared_notes = shared_title_rules(ov, details.get("name"))   # every category (2026-11-28)
     held += shared_held
     notes += shared_notes
+    if cat.character_ip and (ip_rule := character_ip.rule_of(category.get("id"))):   # 50002819 (2026-12-01)
+        ip_held, ip_notes = character_ip_rules(ov, ip_rule, details, specs, images_text if current(images_text, line)
+                                               else None)
+        held += ip_held
+        notes += ip_notes
     simple_facts, simple_left = simple_choices(specs)
     ov["facts"] = ov["facts"] + simple_facts
     if simple_left:                                 # chosen at the order, not a variant: the operator decides

@@ -102,6 +102,12 @@ class CategoryRules:
                                          # a product no strong text states the battery of is held battery_unknown
                                          # (power.py's title, options, spec, notice and power rows), the agent reads
                                          # its images and decides; the pilot of 5 read 5 of 5 from Naver's 배터리 row
+    character_ip: bool = False           # a famous third party's character (Disney, Sanrio, Pokemon, Kakao ...) sold
+                                         # only with a license on the page: the category's `character_ip` rule of
+                                         # listing_title_rules.json (the words, the license evidence), read by
+                                         # character_ip.py; else held character_license_unknown, an option value
+                                         # naming one beside plain ones left out (Character & Novelty Headcovers
+                                         # 50002819, 2026-12-01, the agent's policy on the owner's delegation)
     reviewed: bool = False               # publish.py creates its new products ACTIVE; False: DRAFT, until the agent's
                                          # lens review and the owner's activation (2026-11-16: 369 products, 15.7%,
                                          # of those published were withdrawn later; each new category showed buyers
@@ -318,6 +324,20 @@ RULES = {
                 variant_drop=("spare_battery", "used"),
                 power_ok=("laser_device", "radio_device"), battery_required=True,
                 reviewed=True),       # the owner 2026-11-30 after the pilot of 30's review: 35 activated
+            # 2026-12-01, Character & Novelty Headcovers (character-headcovers under accessories, one section, no
+            # split; the owner's section, the rest the agent's on the owner's delegation "принимай решения
+            # самостоятельно"). As the bags and the rangefinders: paid variants sold (a character or a design, a
+            # driver / wood / utility size each its price), paid add-ons not (a name tag, a ball marker), a gift axis
+            # and a "no choice" value out, the images read (the cover's weight and size, the license sticker); the
+            # main risk is a character's rights, not the template: a famous third party's character sold only with
+            # a license on the page (character_ip, TRANSFORM.md "Character IP"); a used cover sold as a variant left
+            # out
+            "50002819": CategoryRules(
+                paid_variants=True, paid_addons=False, description_images=True, gift_axis_out=True,
+                no_choice_out=True, own_brand_wordmark=True,
+                variant_drop=("used",),
+                character_ip=True,
+                reviewed=False),      # a new category: DRAFT until the pilot's review and the owner's word
         }),
 }
 

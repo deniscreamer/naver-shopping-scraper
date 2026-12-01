@@ -1,6 +1,6 @@
 {
  "format": "listing-title-rules/1",
- "about": "Per Naver leaf category, title words that leave a listing row out before its page is read (listing_filter.Screen; the owner, 2026-11-11: what the shop's section does not sell). Matched on the title NFKC-normalized, lower case and without spaces; notFollowedBy / notPrecededBy as in listing_exclusions.json. Studied on the listings of 2026-11-11: 515 titles of 50002787 (46 of 56 that do not fit, none that fits), 351 of 50002788 (3 of 23 beside the rentals the shared file already drops). A rule may list `unless` words: any of them in the title and the rule does not apply. A rule names its code, which is the row's reason (title:<code>). 50002788 since 2026-11-14 is lenient (the owner: never lose a real product): only what is certainly not a set is left out (1,817 past titles: 5 left out, 3 published, the folding one-club products, no set; junior sets are not left out: no other job collects them, review_suspects.py lists them); the doubtful ones are published and listed by review_suspects.py. 50002670 (2026-11-14, women's iron sets): loose heads and shafts, a single iron (단품 with no set word) and a men's set (남성 with no women's word); a set whose gender no word states is left to placement (held).; a used or refurbished set (중고, 리퍼; 2026-11-15). 50002783 (2026-11-15, wedge sets; 670 titles of 골프 웨지 세트): loose heads and a wedge without its shaft, accessories (covers, grips, training aids, sharpeners), chippers, a used set, and a single wedge (웨지 with no set word or count; the owner: sets only). 2026-11-15, the visual lenses on 661 published junior sets (scripts/LENSES.md): toys, adult sets and two not-golf products added to 50002787's words (each measured on all 796 collected rows of the category, no real junior club hit); photo-only misfits stay for the lenses. 50002784 (2026-11-18, chippers; 1,260 titles of 골프 치퍼 and 치퍼 by price slices, 482 out): not-golf goods filed under chippers (garden wood chippers and their blades, air chisels, kitchen choppers, poker chips, bags), clothes and shoes, accessories and training aids, a putter with no chipper word (the owner: a double-sided chipper-putter stays), a wedge with no chipper or chipping word, and other clubs (irons, an agency's putters and hybrids keyworded 치퍼); every word checked on all 1,260 titles, no chipper hit; the review of 2026-11-18 (2,558 distinct titles of 18 queries by price slices) found 13 chipper listings wrongly out (아이언그레이, TUG019 / TUG071 keyword titles, a chipping putter, CH809 38°) and misfits kept: the escapes now take 칩퍼 / 치핑 / the PGM and World Eagle chipper codes / a 25-45° loft, and new rules leave out a club with no chipper word (drivers, woods, hybrids), an agency's hand-치퍼 titles without chipper evidence (agency_club) and a used club (used); every changed row read, no chipper lost. 2026-11-18, the review of the 100-chipper scroll: a loose chipper head or shaft (parts, as 50002670; 950 distinct titles, only the Acer XK head 12409532747 out). A rule may instead list `requires`: groups of words, each group needing one of its words in the title (2026-11-19). 50002797 (2026-11-19, women's golf knit cardigans; the owner): a women's word (여성, 여자, ladies, women) and a knit word (니트, 가디건, 카디건, knit, cardigan), and only cardigans: a title without 가디건 / 카디건 / cardigan is left out (pullovers, vests, sweaters, 2-piece sets, a padded jumper filed under knits); measured on the 96 titles of the listing 여성 골프 니트 가디건 (the scouts' sample, 2026-11-19): 30 kept, 63 not_womens, 3 not_cardigan (2-piece sets, a zip-up with no cardigan word); every kept title a women's cardigan; 우먼 (어뉴 우먼 ... 가디건) is not in the owner's women's words and is left out. 2026-11-20 (knit wave 1 review): jacket_no_knit, a jacket or windbreaker word with no 니트 / knit (a polyester windbreaker passed on 가디건 alone); on the wave's 108 titles it leaves out that one, the 14 knit zip-ups named 자켓 / 바람막이 / 점퍼 stay. 2026-11-30: the same rules (and the stop words) also screen the collected page's own name in a job, right after collect (listing_filter.Screen.page_title_hit, job.py page_title_step): a word only the page names closes the product as not_taken with the same reason (13086232982: '[중고]' only on the page).",
+ "about": "Per Naver leaf category, title words that leave a listing row out before its page is read (listing_filter.Screen; the owner, 2026-11-11: what the shop's section does not sell). Matched on the title NFKC-normalized, lower case and without spaces; notFollowedBy / notPrecededBy as in listing_exclusions.json. Studied on the listings of 2026-11-11: 515 titles of 50002787 (46 of 56 that do not fit, none that fits), 351 of 50002788 (3 of 23 beside the rentals the shared file already drops). A rule may list `unless` words: any of them in the title and the rule does not apply. A rule names its code, which is the row's reason (title:<code>). 50002788 since 2026-11-14 is lenient (the owner: never lose a real product): only what is certainly not a set is left out (1,817 past titles: 5 left out, 3 published, the folding one-club products, no set; junior sets are not left out: no other job collects them, review_suspects.py lists them); the doubtful ones are published and listed by review_suspects.py. 50002670 (2026-11-14, women's iron sets): loose heads and shafts, a single iron (단품 with no set word) and a men's set (남성 with no women's word); a set whose gender no word states is left to placement (held).; a used or refurbished set (중고, 리퍼; 2026-11-15). 50002783 (2026-11-15, wedge sets; 670 titles of 골프 웨지 세트): loose heads and a wedge without its shaft, accessories (covers, grips, training aids, sharpeners), chippers, a used set, and a single wedge (웨지 with no set word or count; the owner: sets only). 2026-11-15, the visual lenses on 661 published junior sets (scripts/LENSES.md): toys, adult sets and two not-golf products added to 50002787's words (each measured on all 796 collected rows of the category, no real junior club hit); photo-only misfits stay for the lenses. 50002784 (2026-11-18, chippers; 1,260 titles of 골프 치퍼 and 치퍼 by price slices, 482 out): not-golf goods filed under chippers (garden wood chippers and their blades, air chisels, kitchen choppers, poker chips, bags), clothes and shoes, accessories and training aids, a putter with no chipper word (the owner: a double-sided chipper-putter stays), a wedge with no chipper or chipping word, and other clubs (irons, an agency's putters and hybrids keyworded 치퍼); every word checked on all 1,260 titles, no chipper hit; the review of 2026-11-18 (2,558 distinct titles of 18 queries by price slices) found 13 chipper listings wrongly out (아이언그레이, TUG019 / TUG071 keyword titles, a chipping putter, CH809 38°) and misfits kept: the escapes now take 칩퍼 / 치핑 / the PGM and World Eagle chipper codes / a 25-45° loft, and new rules leave out a club with no chipper word (drivers, woods, hybrids), an agency's hand-치퍼 titles without chipper evidence (agency_club) and a used club (used); every changed row read, no chipper lost. 2026-11-18, the review of the 100-chipper scroll: a loose chipper head or shaft (parts, as 50002670; 950 distinct titles, only the Acer XK head 12409532747 out). A rule may instead list `requires`: groups of words, each group needing one of its words in the title (2026-11-19). 50002797 (2026-11-19, women's golf knit cardigans; the owner): a women's word (여성, 여자, ladies, women) and a knit word (니트, 가디건, 카디건, knit, cardigan), and only cardigans: a title without 가디건 / 카디건 / cardigan is left out (pullovers, vests, sweaters, 2-piece sets, a padded jumper filed under knits); measured on the 96 titles of the listing 여성 골프 니트 가디건 (the scouts' sample, 2026-11-19): 30 kept, 63 not_womens, 3 not_cardigan (2-piece sets, a zip-up with no cardigan word); every kept title a women's cardigan; 우먼 (어뉴 우먼 ... 가디건) is not in the owner's women's words and is left out. 2026-11-20 (knit wave 1 review): jacket_no_knit, a jacket or windbreaker word with no 니트 / knit (a polyester windbreaker passed on 가디건 alone); on the wave's 108 titles it leaves out that one, the 14 knit zip-ups named 자켓 / 바람막이 / 점퍼 stay. 2026-11-30: the same rules (and the stop words) also screen the collected page's own name in a job, right after collect (listing_filter.Screen.page_title_hit, job.py page_title_step): a word only the page names closes the product as not_taken with the same reason (13086232982: '[중고]' only on the page). 50002819 (2026-12-01, Character & Novelty Headcovers, the agent's on the owner's delegation): a character or novelty word and a cover and a club word required, the famous third-party characters left out unless the title says a license or names a licensee golf brand (`character_ip`; its `page_evidence` and `licensors` are read by transform.py's character_license_unknown hold, never here), keyrings, ball markers and other non-covers, kids' toy sets and used covers out; read on the 99 saved titles of the leaf, not on a probe (a captcha stopped it): to measure before the pilot of 30.",
  "categories": {
   "50002787": [
    {
@@ -5833,6 +5833,1216 @@
       "text": "스크래치",
       "notFollowedBy": [],
       "notPrecededBy": []
+     }
+    ]
+   }
+  ],
+  "50002819": [
+   {
+    "code": "not_character",
+    "why": "The owner 2026-12-01: the title must say 캐릭터 (and 헤드커버). 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14). The agent widened the character word to the novelty and plush words the leaf's character covers write instead (인형, 동물, 애니멀, animal, 봉제, plush, 마스코트, mascot: '고양이 드라이버 클럽 동물 커버', '귀여운 강아지 드라이버 커버 ... 골프 인형', '코지온 ... 플러시 애니멀 드라이버 커버'), and the commonest animal designs and 귀여운 (cute) that the leaf's novelty covers name instead of 동물 ('소렌토로 HE-507 고양이 퍼터 커버', '강아지퍼터커버 귀여운골프채헤드커버', '호랑이 드라이버 클럽 동물 커버'); a plain neoprene, leather or numbered iron cover ('네오프렌 골프 아이언 커버 9개세트', '마그네틱 골프 퍼터 커버 인조 ... 가죽') says none and is left out. 2026-12-01, the agent: narrowed back to the owner's literal word (\"в названии которых есть «캐릭터»\"); the widened animal / plush words left out.",
+    "requires": [
+     [
+      "캐릭터",
+      "character"
+     ]
+    ],
+    "tokens": []
+   },
+   {
+    "code": "not_headcover",
+    "why": "The owner 2026-12-01: the title must say 헤드커버. 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14). The leaf's character covers write a cover word and a club or head word apart more often than 헤드커버 ('캐릭터 드라이버 클럽커버 불리스13', '캐릭터 유틸리티 클럽커버', '동물 캐릭터 클럽 유틸리티커버', '고양이 드라이버 클럽 동물 커버', '골프채덮개'), so the agent requires a cover word (커버, 카바, cover, 덮개) and a club or head word (헤드, 드라이버, 우드, 유틸, 하이브리드, 퍼터, 아이언, 클럽, 골프채, 페어웨이 and the English ones): a sun cap, a kids' golf set or a boxing guard filed under the leaf ('디자인펌프 어린이 썬캡', '시나모롤 골프 홀컵세트', '킥복싱 보호구') says no cover. 2026-12-01, the agent: narrowed back to the owner's literal word «헤드커버» (matched without spaces, so 헤드 커버 counts); the widened cover + club words left out.",
+    "requires": [
+     [
+      "헤드커버",
+      "headcover"
+     ]
+    ],
+    "tokens": []
+   },
+   {
+    "code": "character_ip",
+    "why": "2026-12-01, the agent's IP policy (the owner delegated it; scripts/TRANSFORM.md 'Character IP'): the section sells (a) officially licensed character goods, (b) a golf brand's own mascot, (c) generic novelty, animal, food and funny designs; a famous third party's character with no license word in the title is left out before its page is read (the leaf's own '이웃집 토토로 캐릭터 골프채 헤드 커버 케이스 캐릭터인형' of 50002820, '산리오 캐릭터 골프 항공커버' of 50002793, '포켓몬스터 ... 거리측정기 가죽케이스' of 50002814: unlicensed character goods are common on Naver). `unless`: a license word (정품, 라이선스, 라이센스, 공식, 정식, license, official) or a golf brand that sells licensed character covers (Titleist / Scotty Cameron, Callaway / Odyssey, TaylorMade, Pearly Gates, Master Bunny, Malbon, Honma): such a row is read, and the transform holds it character_license_unknown unless its page shows the license (`page_evidence` in the description, the spec rows or the images' text; a `licensors` name in the brand or maker row). Words that would hit other things are left out or bound: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone, 마리오 alone, 카카오 alone (카카오페이, 카카오톡); 아이언맨 not before 즈 (아이언 맨즈), 라이언 not after 브 / 클 / 크 / 그 / 트 (브라이언, 클라이언트), 미키 not before 모토; 원피스 (also a dress) is `titleOnly`: read in a title, an option or a spec value, never in the description or the images (the review of 2026-12-01). A lion cover written 라이언 is read as Kakao's Ryan (Koreans write 사자 for a lion): held for the review. 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14).",
+    "tokens": [
+     {
+      "text": "디즈니",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "disney",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미키마우스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미키",
+      "notFollowedBy": [
+       "모토"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "mickey",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미니마우스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "minniemouse",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "도널드덕",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "데이지덕",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "곰돌이푸",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "위니더푸",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "푸우",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pooh",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "토이스토리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "toystory",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "겨울왕국",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "frozen",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "픽사",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pixar",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "릴로앤스티치",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "몬스터주식회사",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "주토피아",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "marvel",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "마블코믹스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "마블스튜디오",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "어벤져스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "어벤저스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "avengers",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "아이언맨",
+      "notFollowedBy": [
+       "즈"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스파이더맨",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "spiderman",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캡틴아메리카",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "헐크",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "데드풀",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "deadpool",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "그루트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "배트맨",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "batman",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "슈퍼맨",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "superman",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스타워즈",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "starwars",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "요다",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "yoda",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "다스베이더",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "darthvader",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스톰트루퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "stormtrooper",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "츄바카",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "만달로리안",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "그로구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스누피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "snoopy",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "피너츠",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "찰리브라운",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "우드스탁",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "산리오",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "sanrio",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "헬로키티",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "hellokitty",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "쿠로미",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "kuromi",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "마이멜로디",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "mymelody",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "시나모롤",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "cinnamoroll",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "폼폼푸린",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pompompurin",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "포차코",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pochacco",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "한교동",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "케로케로케로피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "바츠마루",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "포켓몬",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pokemon",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pokémon",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "피카츄",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pikachu",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "잠만보",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "꼬부기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "파이리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "이상해씨",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "고라파덕",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "메타몽",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "슈퍼마리오",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "supermario",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "닌텐도",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "nintendo",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "커비",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "짱구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "크레용신짱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "도라에몽",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "doraemon",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "토토로",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "totoro",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "지브리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "ghibli",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "원피스",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "titleOnly": true
+     },
+     {
+      "text": "쵸파",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "나루토",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "naruto",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "슬램덩크",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "slamdunk",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "귀멸의칼날",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리락쿠마",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "rilakkuma",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "케로로",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "산리오캐릭터즈",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스폰지밥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "spongebob",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미니언",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "minion",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "심슨",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "simpsons",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "톰과제리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "가필드",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "garfield",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "핑크팬더",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pinkpanther",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "루니툰",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "벅스바니",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "세서미",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "쿠키몬스터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "해리포터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "harrypotter",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "무민",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "moomin",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "miffy",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "피터래빗",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "패딩턴",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "paddington",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "카카오프렌즈",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "kakaofriends",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "라이언",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "브",
+       "클",
+       "크",
+       "그",
+       "트"
+      ]
+     },
+     {
+      "text": "춘식이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "어피치",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "니니즈",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "라인프렌즈",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "linefriends",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "bt21",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "브라운앤프렌즈",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "잔망루피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "뽀로로",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pororo",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "펭수",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "핑크퐁",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "pinkfong",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "아기상어",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "둘리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "벨리곰",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "망그러진곰",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "마루는강쥐",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캐치티니핑",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "티니핑",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "신비아파트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "브레드이발소",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ],
+    "unless": [
+     "정품",
+     "라이선스",
+     "라이센스",
+     "공식",
+     "정식",
+     "license",
+     "licence",
+     "official",
+     "타이틀리스트",
+     "titleist",
+     "스카티카메론",
+     "scottycameron",
+     "캘러웨이",
+     "callaway",
+     "테일러메이드",
+     "taylormade",
+     "오디세이",
+     "odyssey",
+     "파리게이츠",
+     "pearlygates",
+     "마스터바니",
+     "masterbunny",
+     "말본",
+     "malbon",
+     "혼마",
+     "honma"
+    ],
+    "page_evidence": [
+     "라이\\s*[선센]\\s*스",
+     "licen[cs]e",
+     "정식\\s*(?:수입|계약|발매|판매|유통|라이)",
+     "공식\\s*(?:라이|수입|판매|유통|인증|굿즈|상품|제품|파트너|콜라보|협업)",
+     "official(?:ly)?\\s*(?:licen|product|goods|merch)",
+     "정품\\s*(?:인증|스티커|홀로그램|라벨|택|tag)",
+     "홀로그램\\s*(?:스티커|라벨|인증|씰|sticker)",
+     "(?:©|ⓒ|\\(c\\))\\s*(?:\\d{4}\\s*)?(?:disney|marvel|lucasfilm|sanrio|peanuts|pok[eé]mon|nintendo|kakao|line\\s*friends|디즈니|산리오|카카오)"
+    ],
+    "licensors": [
+     "디즈니",
+     "disney",
+     "마블",
+     "marvel",
+     "루카스필름",
+     "lucasfilm",
+     "산리오",
+     "sanrio",
+     "피너츠",
+     "peanuts",
+     "포켓몬",
+     "pokemon",
+     "닌텐도",
+     "nintendo",
+     "카카오",
+     "kakao",
+     "라인프렌즈",
+     "linefriends",
+     "지브리",
+     "ghibli",
+     "대원미디어",
+     "아이코닉스",
+     "iconix",
+     "스마트스터디",
+     "더핑크퐁컴퍼니",
+     "타이틀리스트",
+     "titleist",
+     "스카티카메론",
+     "scottycameron",
+     "캘러웨이",
+     "callaway",
+     "테일러메이드",
+     "taylormade",
+     "오디세이",
+     "odyssey",
+     "파리게이츠",
+     "pearlygates",
+     "마스터바니",
+     "masterbunny",
+     "말본",
+     "malbon",
+     "혼마",
+     "honma"
+    ]
+   },
+   {
+    "code": "not_a_headcover",
+    "why": "2026-12-01 (the agent's, to measure on the probe): a character item that is no club cover, sold alone: a keyring or a miniature cover on a ring (키링, 키홀더, 열쇠고리), a ball marker, a ball pouch or a ball case, a tee holder, a rangefinder's case, a travel or rain cover of a bag, a club head's protective film or sticker, a phone or earphone case, an umbrella, a figure; never one given with the cover (증정, 사은품, 포함, 서비스, 무료 after it).",
+    "tokens": [
+     {
+      "text": "키링",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "키홀더",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "열쇠고리",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "볼마커",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "볼파우치",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "볼케이스",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "티꽂이",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "티홀더",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "거리측정기",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "항공커버",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "트래블커버",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "레인커버",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "보호필름",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "필름",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스티커",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "핸드폰",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "휴대폰",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "에어팟",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "버즈케이스",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "우산",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "피규어",
+      "notFollowedBy": [
+       "증정",
+       "사은품",
+       "포함",
+       "서비스",
+       "무료"
+      ],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "kids_toy",
+    "why": "2026-12-01 (the agent's): a child's toy golf set filed under the leaf ('스토어-이유몰 골프채세트 키즈골프 시나모롤 골프', '시나모롤 골프 홀컵세트 어린이운동세트 실내골프용' of the saved listings) is no cover.",
+    "tokens": [
+     {
+      "text": "장난감",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "완구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "키즈골프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "홀컵",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "골프채세트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "실내골프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "used",
+    "why": "A used or refurbished cover (as the shop's other categories, the owner 2026-11-15). 초중고 / 중고급 / 중고생 are no condition. 리퍼 not after 사 and not before 터: '악세사리 퍼터보관' read bare is 악세사리퍼터 ('캐릭터 유틸리티 클럽커버 불리스13 ... 악세사리 퍼터보관', a saved title of the leaf).",
+    "tokens": [
+     {
+      "text": "중고",
+      "notFollowedBy": [
+       "급",
+       "생",
+       "등",
+       "수"
+      ],
+      "notPrecededBy": [
+       "초"
+      ]
+     },
+     {
+      "text": "리퍼",
+      "notFollowedBy": [
+       "터"
+      ],
+      "notPrecededBy": [
+       "그",
+       "사"
+      ]
      }
     ]
    }

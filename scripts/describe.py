@@ -127,6 +127,10 @@ PROFILES: dict[str, dict[str, Any]] = {
     # included 8, not 6 (the pilot of 30 of 50002814, 2026-11-30: 6 of the 30 lost the whole list over the cap of 6,
     # a box of 7-8 real items: 10860179554 "본품, 전용 파우치, 실리콘 케이스, USB-C 충전 케이블, 카라비너 고리, 렌즈
     # 클리너, 사용 설명서"; the device comes first, so no partial list hides it; the brief leaves out the box and stickers)
+    "headcover": {"categories": ("50002819",),           # character and novelty golf head covers (2026-12-01): the
+                  "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),   # material, what
+                  "imported": True},                                          # club it fits, the closure; a character
+                                                                              # named as licensed only as a source says
     "skirt": {"categories": ("50002802",),               # women's golf skirts and culottes (2026-11-22, as the tops)
               "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),
               "no_measures": True,

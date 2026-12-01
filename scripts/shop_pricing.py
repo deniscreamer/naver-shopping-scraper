@@ -516,6 +516,21 @@ FAIRWARDGOLF = Delivered(
             duty_flat=Decimal("0.125"),
             decided={"coefficients": "2026-11-29 (the bags' rule, x1.10; the owner: our rules as before)",
                      "duty": "2026-11-29 flat 12.5 %, HTS 9015.10 (the owner: 'пошлину делай 12,5%')"}),
+        # 2026-12-01, Character & Novelty Headcovers (the agent's on the owner's delegation, "принимай решения
+        # самостоятельно"): the bags' and the rangefinders' x1.10 at every level; a flat 12.5 % as the rangefinders
+        # (the shop's default duty); HTS 6307.90 (other made-up textile articles: knit, plush and neoprene club head
+        # covers, MFN 7 %; a cover is no club part, 9506.39, nor a carrying case, 4202.92; a leather cover 4205.00):
+        # the flat 12.5 % stays above the MFN rate, the conservative side
+        "50002819": CategoryPrice(
+            coefficients={5: Decimal("1.10"), 4: Decimal("1.10"), 3: Decimal("1.10"), 2: Decimal("1.10"),
+                          1: Decimal("1.10")},
+            duty_by_fibre={"wool": Decimal("0.125"), "cotton": Decimal("0.125"), "cashmere": Decimal("0.125"),
+                           "man-made": Decimal("0.125"), "other": Decimal("0.125"), "unknown": Decimal("0.125")},
+            hts="6307.90",
+            duty_flat=Decimal("0.125"),
+            decided={"coefficients": "2026-12-01 (the agent's on the owner's delegation: the bags' rule, x1.10)",
+                     "duty": "2026-12-01 flat 12.5 %, HTS 6307.90 (the agent's on the owner's delegation; the "
+                             "rangefinders' 12.5 %)"}),
     },
     # the leaves priced by the shop's own coefficients and duty on purpose (PRICE.md, the five club categories). The
     # owner 2026-11-28, "да делай" the preflight: a new leaf stops at job.py new / scroll without its own rule above or
