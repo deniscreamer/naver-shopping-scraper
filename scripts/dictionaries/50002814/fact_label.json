@@ -1,12 +1,24 @@
 {
  "format": "dictionary/1",
  "kind": "fact_label",
- "backed_up": "2026-11-30T09:53:30Z",
+ "backed_up": "2026-12-01T07:44:15Z",
  "entries": {
+  "[모델 선택]": "Model Selection",
+  "거리측정기": "Rangefinder",
+  "마이캐디": "MGCADDY",
   "모델멸": "Model Name",
+  "모델명": "Model",
+  "모델명/품번": "Model Name/Number",
   "본체 컬러": "Body Color",
+  "상품선택": "Product Selection",
   "색상": "Color",
+  "색상 선택": "Color",
   "색상선택": "Color",
+  "제품": "Product",
+  "제품선택": "Product Selection",
+  "측정거리": "Range",
+  "칼라 선택": "Color",
+  "컬러": "Color",
   "필수 확인": "Required Confirmation"
  }
 }

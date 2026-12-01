@@ -1,13 +1,25 @@
 {
  "format": "dictionary/1",
  "kind": "fact_value",
- "backed_up": "2026-11-30T09:53:30Z",
+ "backed_up": "2026-12-01T07:44:15Z",
  "entries": {
+  "A1-SLOPE 블루": "A1-SLOPE Blue",
   "GX6 레이저 거리측정기": "GX6 Laser Rangefinder",
+  "MH3 파우치포함": "MH3 with Pouch",
+  "U1 업그레이드형 (삼각 측정)": "U1 Upgraded Model (Triangulation)",
+  "그레이": "Gray",
+  "그린": "Green",
   "다크블랙": "Dark Black",
+  "보이스캐디 골프 거리측정기": "Voice Caddie Golf Rangefinder",
+  "부쉬넬 A1-SLOPE 거리측정기 베이지": "Bushnell A1-SLOPE Laser Rangefinder Beige",
   "블랙": "Black",
+  "블루 (2026년)": "Blue (2026)",
   "상세페이지 내 호환기종 ★확인완료★": "Compatible models on product page confirmed",
+  "실버": "Silver",
+  "옐로우": "Yellow",
   "크림에디션": "Cream Edition",
+  "투어 V6 논슬로프(선수시합용)": "Tour V6 Non-Slope (for Tournament Play)",
+  "티맥스 레이저캐디 S22": "TMAX Laser Caddie S22",
   "화이트": "White"
  }
 }

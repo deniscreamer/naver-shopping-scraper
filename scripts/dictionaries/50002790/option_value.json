@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "option_value",
- "backed_up": "2026-11-30T09:53:30Z",
+ "backed_up": "2026-12-01T07:44:15Z",
  "entries": {
   "01 블랙": "01 Black",
   "02 화이트": "02 White",
@@ -14,6 +14,7 @@
   "B. 파란색": "B. Blue",
   "BG00 베이지": "BG00 Beige",
   "BK 블랙": "BK Black",
+  "BK(블랙)": "BK (Black)",
   "BK00 (블랙)": "BK00 (Black)",
   "BK00 블랙": "BK00 Black",
   "BK00(블랙)": "BK00 (Black)",
@@ -25,6 +26,7 @@
   "LN크로스보드 더블포켓 보스톤백(그레이)": "LN Crossboard Double Pocket Boston Bag (Gray)",
   "LN크로스보드 더블포켓 보스톤백(블랙)": "LN Crossboard Double Pocket Boston Bag (Black)",
   "NA 네이비": "NA Navy",
+  "NA(감색)": "NA (Navy)",
   "NV00 (네이비)": "NV00 (Navy)",
   "NV00(네이비)": "NV00 (Navy)",
   "PK00 핑크": "PK00 Pink",
@@ -59,6 +61,7 @@
   "민트": "Mint",
   "바이올렛": "Violet",
   "발틱": "Baltic",
+  "발틱그린": "Baltic Green",
   "방수포켓보스턴백(민트)": "Waterproof Pocket Boston Bag (Mint)",
   "방수포켓보스턴백(블랙)": "Waterproof Pocket Boston Bag (Black)",
   "방수포켓보스턴백(핑크)": "Waterproof Pocket Boston Bag (Pink)",

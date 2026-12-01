@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-11-30T09:53:30Z",
+ "backed_up": "2026-12-01T07:44:15Z",
  "entries": {
   "LT1보아(2274)": "LT1 BOA (2274) Color",
   "[사이즈 선택]": "Size",
@@ -18,6 +18,7 @@
   "모델명": "Model Name",
   "모델선택": "Model",
   "사이즈": "Size",
+  "사이즈 (mm)": "Size (mm)",
   "사이즈 - 옵션2": "Size - Option 2",
   "사이즈 EU(mm)": "Size EU (mm)",
   "사이즈 선택": "Size",
@@ -32,6 +33,7 @@
   "스파이크 유/무": "Spike Type",
   "스파이크유무": "Spike Type",
   "신발사이즈(mm)": "Shoe Size (mm)",
+  "아디제로 로우 보아 JS1767": "Size",
   "여성 LT1(2763)": "Color LT1 (2763)",
   "옐로우": "Yellow",
   "재고 소진시 자동 취소됩니다/동의함": "Size and Box Condition",
@@ -47,6 +49,7 @@
   "타입": "Type",
   "폭": "Width",
   "품명": "Style",
+  "품명 /색상": "Model / Color",
   "화이트실버": "Size (White Silver)"
  }
 }
