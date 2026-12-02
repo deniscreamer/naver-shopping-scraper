@@ -15,6 +15,7 @@ A job's lines: `scripts/JOB_AGENT.md` "What stops, and who acts". Rules: `script
 | 404 | the product / store is gone; a job: `not_taken not_found` (`card_not_found` for a card the tab did not show) | no | nothing |
 | 409 `the adapter is busy` | a listing job, a held tab or another read holds Chrome | when it is done (a job: 30 s, 12 times) | a dead scroll holds it: JOB_AGENT row `adapter busy` |
 | 410 `listing tab <id>` | the held tab is gone | not that tab: a new one (scroll does it itself, event `reopen`) | only on its `STOP` |
+| a listing batch refused HTTP 418 (scroll: `page 2 refused` / `batch N refused`, the sorted first batch refused) | the end of what Naver serves that tab for the query, not a ban (the owner 2026-12-02) | never the same batch; the scenarios: scripts/JOB_AGENT.md "A refused listing batch (HTTP 418)" | when every query is refused at once (scenario 3) |
 | 503 `wall: ...` (ban page, login gate twice, stall, refused) | Naver walls the owner's Chrome | **no**: a ban risk (R-EXT-3) | yes; run again only on their word |
 | 503 `wall: captcha` / `a captcha was not answered in time` | the owner did not answer in Chrome | read again (a job: up to 6 times) | ask them to answer it; never solve it |
 | a pending captcha (`scripts/captcha_watch.py [--once]`, `GET /captcha`, the server log's `ext-listing: CAPTCHA ...`) | a read waits for the owner, `NAVER_CAPTCHA_WAIT_S` (600 s); nothing in a job's log yet | the read waits by itself | at once: relay the question (server/docs/EXTENSION.md, Effects and limits, Captcha) |

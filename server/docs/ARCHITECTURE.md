@@ -531,6 +531,10 @@ surfaces.
   (캐릭터 골프 헤드커버 three times, 골프장갑 once), and in the page's own order the batch 2 the page fetched by
   itself while loading (cursor 37, no click or scroll of ours); the search page and its embedded first batch loaded.
   -> `ext_listing.DEFAULT` comment (the `sort=default` read, the owner 2026-12-02).
+- 2026-12-02 08:35-09:28Z, three hours after those refusals: the same query in the page's own order read batch 1 (46
+  cards, has_more true) and batch 2 (50). The owner's reading: a 418 batch is the end of what Naver serves that tab
+  for that query, not a ban; the remedy is fewer batches (a wider title screen or query). -> scripts/JOB_AGENT.md "A
+  refused listing batch (HTTP 418)".
 - A category page (`search.shopping.naver.com/ns/category/<display id>`: 10000123 스포츠/레저, 10000404 골프, 10002591 골프클럽;
   display ids, not the 500xxxxx leaves) sends the owner's Chrome without a Naver login to nid.naver.com, by the menu
   path with hovers too (probed 2026-11-14). -> scripts/JOB_AGENT.md "The query".

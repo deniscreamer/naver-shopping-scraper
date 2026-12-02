@@ -231,7 +231,7 @@ macOS notification. Nothing for a refusal (2), Ctrl+C (130) or a run cut by `--i
 | scroll: `the listing tab is gone after batch N (...): a new one in S s` (410: tab closed, login gate, server restart, a card that opened in the listing; or the connection lost during `next`) | waits 30-60 s, opens a new tab from the top, done products skipped; event `reopen` | nothing |
 | scroll: `STOP: the listing tab lost 3 times in 60 min` | stopped (at most 2 reopens an hour) | tell the owner; `scroll --job <id>` once they say so |
 | scroll: `STOP: listing tab: ... wall: ... stalled` (no batch while `has_more` was true) or `refused` | stopped: a stall is not the listing's end | tell the owner; `scroll --job <id>` only after they say so |
-| scroll: `page 2 refused (HTTP 418) after batch 1: the query ... ends here` then `done (page 2 refused ...)` (the owner 2026-11-29; since 2026-11-28 a 50-card first batch, warned as `first batch 50 cards: page 2 likely refused`) | the query ends with the rows taken; it is not read again for 24 h (`STOP: page 2 of '<q>' was refused at ...` on a new job); a second such refusal with no batch 2 read by any job since is a STOP (`<jobs>/_listing_refusals.json`) | nothing; the next query in its own job (a 47-card one); a STOP: tell the owner |
+| scroll: `page 2 refused (HTTP 418) after batch 1: the query ... ends here` then `done (page 2 refused ...)` (the owner 2026-11-29; since 2026-11-28 a 50-card first batch, warned as `first batch 50 cards: page 2 likely refused`) | the query ends with the rows taken; it is not read again for 24 h (`STOP: page 2 of '<q>' was refused at ...` on a new job); a second such refusal with no batch 2 read by any job since is a STOP (`<jobs>/_listing_refusals.json`) | nothing; the next query in its own job (a 47-card one); a STOP: tell the owner; more products: "A refused listing batch (HTTP 418)" |
 | scroll: `done (the listing's end)` with `has_more false` | the last batch read; no scroll after it | nothing; `left` products: the other mode, on the owner's word |
 | `adapter busy ... waiting 30 s` with no other job running, or scroll's `the listing tab <id> was not closed` | waits 30 s, 12 times, then stops: a dead scroll job may hold the adapter (no idle timer; the 409 names `listing tab <id>`, so does that job's `job.json` `tab`) | when no `job.py scroll` runs: `curl -X DELETE localhost:8000/listing-tabs/<id>` (or restart the server) |
 | `failed (unexpected): <Type>: <message> @ <file>:<line>` (a traceback before it) | the product is failed (stage `unexpected`), the next one; tried again at the end, twice failed: closed | report the line and the traceback (a code defect); do not edit code during the job |
@@ -404,6 +404,34 @@ ways to run a job; pick by what the run is for:
   stand; sellers file them under full sets), ~23% left unplaced (gender unknown or in conflict: most of the non-sets,
   and ~13% real sets with no gender: lefty, unisex), 1 non-set published (a club cover). More review after the run.
 - Anything doubtful that was published: `review_suspects.py` lists it (see "After").
+
+### A refused listing batch (HTTP 418): the listing's end, not a ban (the owner, 2026-12-02)
+
+The owner's rule: a listing batch Naver answers HTTP 418 (the page "쇼핑 서비스 접속이 일시적으로 제한되었습니다") is
+how the server ends the list it serves this tab for this query, not a ban of the machine. The job takes it as the
+query's end (the rows read are kept, nothing retried), and the fix is on our side: need fewer batches, or read
+another list. The listing's `total` (4,322 for 캐릭터 골프 헤드커버) is not what Naver will serve: it can end after one
+batch. Twice it was solved by widening, not by waiting:
+- 2026-11-28/29 (Boston bags, 50002790): `골프 보스턴백 신발수납` (766) was refused its batch 2 four times; the wider
+  `골프 보스턴백 슈즈` (1,108) read 3 batches, 98 published.
+- 2026-12-01/02 (character headcovers, 50002819): the sorted first batch refused for every query tried, then in the
+  page's own order (`--unsorted`) its batch 2: a pilot of 5 from one batch (11 of 44 rows passed the owner's literal
+  `캐릭터` + `헤드커버` title rule). The title rule widened to a club's cover (드라이버커버, 우드커버, 퍼터커버 ...; the owner
+  "Да, расширить"), the same query `--unsorted` three hours later: batch 1 46 rows (17 taken), batch 2 50 rows (19
+  taken), 30 drafts from 2 batches.
+
+What to do, in order (a scroll job prints the 418 as `page 2 refused` / `batch N refused`, ARCHITECTURE.md 13.7):
+1. **Batch 2 or later refused** (rows taken, the query ended): the job is done with what it took; nothing to retry.
+   For more products: widen what a batch yields, so fewer batches are needed: the title screen (its `requires` /
+   `tokens` in `listing_title_rules.json`, measured on the job's `screened.jsonl` before and after, skill
+   `seller-pattern-rule`), or a wider query (drop a narrowing word, as 신발수납 -> 슈즈), each in its own job. Then
+   run again; done products are skipped.
+2. **The sorted first batch refused** (리뷰 많은순, nothing read): `--unsorted` (the page's own order; `sort=default`).
+3. **The first batch of the page's own order refused too, or every query refused at once**: the whole network is
+   restricted (server/docs/EXTENSION.md "Without that token"); every new probe keeps it so. Stop reading listings, tell
+   the owner, try one query again after some hours (on 2026-12-02 the same query read on three hours later).
+4. **A ban page, a captcha, a login gate twice**: not this rule: a STOP as before ("What stops, and who acts").
+Never: retry a refused batch, probe many queries in a row to find one that reads, or scroll by hand on Naver.
 
 ## Never
 
