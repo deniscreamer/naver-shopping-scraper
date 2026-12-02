@@ -227,14 +227,16 @@ class NaverApiClient:
     def category_trend(self, category: str, **window) -> T.CategoryTrend:
         return self.get("/categories/trend", category=category, **window)
 
-    def listing(self, query: str, max_batches: int = 0, poll: float = LISTING_POLL) -> T.ListingResult:
+    def listing(self, query: str, max_batches: int = 0, poll: float = LISTING_POLL,
+                sort: str | None = None) -> T.ListingResult:
         """The full search listing for a query (server-side: the owner's Chrome
         through the adapter; this client does not care). Starts a job, waits
         while it runs (a captcha only shows as status "captcha"), then reads
         every row. -> {"job": <final job>, "results": [rows]}; a stopped job
         returns what it got, job["stop"] says why. ApiError 409 = another
-        listing runs (or a /products/specs read: job_id null), 503 = the browser extension is not connected."""
-        job = self.post("/listings", query=query, max_batches=max_batches or None)
+        listing runs (or a /products/specs read: job_id null), 503 = the browser extension is not connected.
+        sort: None / "review" (리뷰 많은순) or "default" (the page's own order, 2026-12-02)."""
+        job = self.post("/listings", query=query, max_batches=max_batches or None, sort=sort)
         last = None
         while job["status"] in ("running", "captcha"):
             if job["status"] != last:
@@ -254,9 +256,10 @@ class NaverApiClient:
     # session); 503 = the extension is not connected, or a wall ("wall: captcha ..." on a product page keeps the
     # session). None of them is retried here (RETRY_STATUSES).
 
-    def listing_tab_open(self, query: str) -> T.ListingTab:
-        """A new listing tab session for `query` (a previous one is closed first) -> its first batch."""
-        return self.post("/listing-tabs", query=query)
+    def listing_tab_open(self, query: str, sort: str | None = None) -> T.ListingTab:
+        """A new listing tab session for `query` (a previous one is closed first) -> its first batch; sort as in
+        listing()."""
+        return self.post("/listing-tabs", query=query, sort=sort)
 
     def listing_tab_next(self, tab_id: str) -> T.ListingTab:
         """The session's next batch (~50 rows); has_more false with no rows after the listing's end."""

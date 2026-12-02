@@ -354,6 +354,10 @@ copy of a live product and `on` would have closed all 20; the owner said yes, `o
   of a product decides, and every other product takes only what costs nothing extra (2026-11-11: a `--paid` job of
   50002787 had turned the paid variants of 101 published full sets on).
 - `--draft`: Draft first above. `--dedupe`: [DEDUPE.md](DEDUPE.md). `--publish`, `--describe`: the done line above.
+- `--unsorted` (`scroll`, the owner 2026-12-02; kept in job.json as `unsorted`, so a resume reads the same order):
+  the listing in the page's own order, no 리뷰 많은순 click (`sort=default`, ENDPOINTS.md "Listing jobs"); for when the
+  sorted batch is refused for every query. `listing_probe.py --unsorted` probes the same order. On 2026-12-02 it did
+  not help: the page's own batch 2 was refused HTTP 418 as well (ARCHITECTURE.md 13.7).
 - Reviews (the server, every job): the server chooses up to 20 (`/products/reviews/selected`); a product with more
   than 8 keeps the 8 that say most of the product (`review_pick`: review_clean's text quality, a full text,
   "helpful" votes, several photos; a purchase story without the product loses; sponsored ones go, a fair low score

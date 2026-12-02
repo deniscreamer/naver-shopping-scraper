@@ -80,6 +80,12 @@ SEARCH_CLEAR = 'button[class*="_searchInput_button_clear"]'
 # stays the UNSORTED one, and every next scroll keeps sort=RECOMMEND_REVIEW. A query typed into the page's own box
 # (search_again) is not re-sorted here: only the listing reads (walk, ext_listing_tab) are.
 SORT = "REVIEW"
+# 2026-12-02 (the owner: "Попробуй без сортировки"): the sorted first batch (cursor=1, sort=RECOMMEND_REVIEW) was
+# refused HTTP 418 for every query read on 2026-12-01/02 (캐릭터 골프 헤드커버 at 08:05, 10:06 and 21:17 UTC, 골프장갑
+# at 21:29), while the page itself loaded (its default order counted 4325 and 126618). DEFAULT reads the page's own
+# order: no sort click, the HTML's embedded first batch, then the page's own next batches. Chosen per call (`sort`).
+DEFAULT = "DEFAULT"
+SORTS = (SORT, DEFAULT)
 SORT_BUTTON = 'button[aria-labelledby="sort_{}"]'
 SORT_PARAM = {"REVIEW": "sort=RECOMMEND_REVIEW"}   # the page's own batch requests under that sort
 SORT_WAIT_S = 20
@@ -145,6 +151,37 @@ def sort_listing(bridge, tab, out_dir, sort=SORT):
     log(f"sorted by {sort}: total {batches[0].get('total')}; first batch {first['cards']} cards, cursor "
         f"{first['cursor']}, {first['url']}")
     return batches, None
+
+
+def default_listing(bridge, tab, html):
+    """The search tab in the page's own order (no sort click) -> ([its first batch, ...], None) or (None, why): the
+    HTML's embedded first batch, then any batch the page fetched while loading (one with the first batch's cursor or
+    an earlier one dropped). A refused answer among them: no listing, as for the sorted one."""
+    first = composite.first_batch(html)
+    if not isinstance(first, dict) or not isinstance(first.get("data"), list):
+        log("STOP: no embedded first batch in the search page")
+        return None, "no first batch in the search page (layout changed?)"
+    batches, got = [first], bridge.call("captures", tabId=tab, pattern=LISTING) or []
+    for capture in got:
+        parsed = composite.batch_from_answer(capture.get("body"))
+        if capture.get("status") != 200 or parsed is None:
+            log(f"default-order batch refused: {json.dumps(refused_detail(capture, got), ensure_ascii=False)}")
+            return None, f"default-order batch refused: HTTP {capture.get('status')}"
+        if _cursor(parsed) > _cursor(batches[-1]):
+            batches.append(parsed)
+    first_note = {"url": "embedded in the search page", "cards": len(first.get("data") or []),
+                  "cursor": first.get("cursor"), "total": first.get("total")}
+    batches[0]["_first"] = first_note
+    log(f"default order: total {first.get('total')}; first batch {first_note['cards']} cards, cursor "
+        f"{first.get('cursor')}; {len(batches) - 1} more fetched while loading")
+    return batches, None
+
+
+def _cursor(batch):
+    try:
+        return int((batch or {}).get("cursor") or 0)
+    except (TypeError, ValueError):
+        return 0
 
 
 class LoginGate(Exception):
@@ -439,13 +476,13 @@ def run(query, out_dir, max_batches, keep_tab):
         return finish(summary, out_dir, 1)
 
 
-def walk(bridge, query, out_dir, max_batches, keep_tab, summary):
+def walk(bridge, query, out_dir, max_batches, keep_tab, summary, sort=SORT):
     tab, why = open_search(bridge, query, out_dir, summary)
     if tab is None:
         summary["stop"] = why
         return finish(summary, out_dir, 1 if why.startswith("no search box") else 3)
     listing = Listing(out_dir, query)
-    summary["sort"] = SORT
+    summary["sort"] = sort
     try:                                          # the page's own filters and its default order's size (2026-11-22:
         html = (bridge.call("page", tabId=tab, headChars=FULL_HTML) or {}).get("html")   # listing_probe.py reads them)
         summary["filters"] = composite.page_filters(html)
@@ -454,7 +491,8 @@ def walk(bridge, query, out_dir, max_batches, keep_tab, summary):
         _close(bridge, tab, keep_tab)
         raise
     try:
-        pending, why = sort_listing(bridge, tab, out_dir)
+        pending, why = (default_listing(bridge, tab, html) if sort == DEFAULT
+                        else sort_listing(bridge, tab, out_dir, sort))
     except ExtError:
         _close(bridge, tab, keep_tab)
         raise
@@ -463,7 +501,7 @@ def walk(bridge, query, out_dir, max_batches, keep_tab, summary):
         summary["stop"] = why
         return finish(summary, out_dir, 3 if "refused" in why else 1)
     summary["first_batch"] = pending[0].pop("_first", None)
-    code = 0                                      # answers the page fetched after the sort click are kept
+    code = 0                                      # answers the page fetched after the sort click (or load) are kept
     try:
         while pending:
             batch = pending.pop(0)

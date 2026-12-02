@@ -1353,7 +1353,8 @@ class Tab:
 
     def open(self) -> dict:
         self.opening = True
-        answer = self._calls(lambda: self.api.listing_tab_open(self.job.meta["queries"][0]))
+        order = {"sort": "default"} if self.job.meta.get("unsorted") else {}    # 2026-12-02: --unsorted
+        answer = self._calls(lambda: self.api.listing_tab_open(self.job.meta["queries"][0], **order))
         self.opening = False
         self.job.meta["total"] = answer["total"]                  # the listing's size (2026-11-14: 53, 122 seen)
         return self._keep(answer)
@@ -1442,6 +1443,8 @@ def new_scroll_job(args: argparse.Namespace, shop: str, shops_root: str, root: s
         meta["leaf"] = args.leaf
     if getattr(args, "dedupe", "off") != "off":
         meta["dedupe"] = args.dedupe
+    if getattr(args, "unsorted", False):                  # 2026-12-02: the page's own order (sorted batch refused 418)
+        meta["unsorted"] = True
     write_atomic(os.path.join(folder, "job.json"), json.dumps(meta, ensure_ascii=False, indent=1))
     write_atomic(os.path.join(folder, "listing.jsonl"), "")
     return Job(folder)
@@ -2173,6 +2176,8 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--count", type=int, default=0, help="stop once N products are at the job's final stage "
                    "(0: to the listing's end)")
     c.add_argument("--job", help="resume this scroll job (its own settings; the other flags are not read)")
+    c.add_argument("--unsorted", action="store_true", help="read the listing in the page's own order, no 리뷰 많은순 "
+                   "click (the owner 2026-12-02: the sorted first batch was refused HTTP 418 for every query)")
     _job_flags(c)
     r = sub.add_parser("run")
     r.add_argument("--job")

@@ -581,11 +581,14 @@ The whole search.shopping.naver.com listing for a query (~50 products per batch,
 through the owner's Chrome (extension transport, [EXTENSION.md](EXTENSION.md)); callers see only these routes.
 Both prefixes. One job at a time. The order is Naver's 리뷰 많은순 (the owner 2026-11-21, both listing jobs and held
 listing tabs): `total` is that sorted listing's size, smaller than the default order's (3724 against 4878 for one
-query); no sort button or no sorted first batch ends the read (`stop` / `503 adapter error:`), never the default order.
+query); no sort button or no sorted first batch ends the read (`stop` / `503 adapter error:`), never the default order
+in its place. Since 2026-12-02 (the owner) the caller may ask for the page's own order instead: `sort=default` (no sort
+click; the HTML's embedded first batch, then the page's own next batches; `sort` in the job answer `DEFAULT`); the
+default `sort=review` is 리뷰 많은순 as before.
 
 | Route | Params | Answer |
 |---|---|---|
-| `POST /listings` | `query` (1-100 chars, required), `max_batches` (0-200, 0 = all) as query params | `202` job; `409 {error, job_id}` another job runs (`job_id` null: a `/products/specs` read holds the adapter, retry shortly, or a held listing tab: the error names it); `503` the browser extension is not connected; `400` bad params |
+| `POST /listings` | `query` (1-100 chars, required), `max_batches` (0-200, 0 = all), `sort` (`review` the default, `default`: the page's own order, 2026-12-02) as query params | `202` job; `409 {error, job_id}` another job runs (`job_id` null: a `/products/specs` read holds the adapter, retry shortly, or a held listing tab: the error names it); `503` the browser extension is not connected; `400` bad params |
 | `GET /listings/<job_id>` | - | job: `{id, query, status, max_batches, batches, kept, ads, total, cursor, has_more, stop, started_at, finished_at, sort, default_total, filters}` (2026-11-22: `sort` the order read, `default_total` the default order's size, `filters` the page's own `{categories: [{id, name, path, depth}], attributes: [{id, group, name}], price: [{start, end, weight}], facets}`: the query's adjacent categories and the sellers' attributes, for `scripts/listing_probe.py`); `404` unknown |
 | `GET /listings/<job_id>/products` | `page` (1-1000) | rows, 50 a page, the usual pagination shape (works while the job runs: rows so far) |
 
@@ -621,7 +624,7 @@ meanwhile, naming it. Stateful, never cached.
 
 | Route | Params | Answer |
 |---|---|---|
-| `POST /listing-tabs` | `query` (1-100 chars, required) as a query param | `200` ListingTab, batch 1 (a previous session is closed first); `409` the adapter is busy (a listing job or a read); `503` not connected / `wall:` / `adapter error:`; `400` bad params |
+| `POST /listing-tabs` | `query` (1-100 chars, required), `sort` (`review` the default, `default`, 2026-12-02) as query params | `200` ListingTab, batch 1 (a previous session is closed first); `409` the adapter is busy (a listing job or a read); `503` not connected / `wall:` / `adapter error:`; `400` bad params |
 | `POST /listing-tabs/<id>/next` | - | `200` ListingTab, the next batch (one already loaded, else a scroll for it); after the last batch `has_more` false and `results` `[]`, no scroll; `409` another call of the tab runs; `410`; `503` `wall:` (a stall, a refused batch, a ban: the session is closed; a refused batch reads `batch <n> refused: HTTP <status> (first batch <cards> cards)` since 2026-11-29, its answer kept in `refused.json` of the tab's folder) |
 | `GET /listing-tabs/<id>/specs` | `product` (product ref, required: a row of a batch) | `200` the `/products/specs` answer, `query` the tab's; `404` no card in the tab (`... has no card in the listing tab ...`) or its card opened another product (`card_opened_other`) or nothing (`card_opened_nothing`) or Naver's error page: the session lives (a card that opened another product in the listing tab itself ends it: the next call is `410`); `409`; `410`; `502` the product's store page login-gated and its page carried no store record (2026-11-24: on such a gate the card is clicked first and the product's details read after the page, from the store record it carries; the tab kept); `503` `wall: captcha ...` (the tab kept), `wall: ...` (a ban: the tab closed), `naver error page:`, `adapter error:` |
 | `DELETE /listing-tabs/<id>` | - | `200 {id, closed: true}`; idempotent (an unknown id too); waits for a running call of the tab |

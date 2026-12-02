@@ -226,6 +226,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--alt-rules", help="a JSON list of rules for the category, compared with today's")
     p.add_argument("--out", default=OUT_ROOT)
     p.add_argument("--no-sheets", action="store_true", help="no contact sheets (no photo is fetched)")
+    p.add_argument("--unsorted", action="store_true", help="the page's own order, no 리뷰 많은순 click (2026-12-02: "
+                   "the sorted first batch refused HTTP 418 for every query)")
     a = p.parse_args(argv)
     if a.leaf and a.leaf not in LF.leaves_of(a.category):
         print(f"stop: --leaf {a.leaf}: no such section of {a.category}")
@@ -239,7 +241,7 @@ def main(argv: list[str] | None = None) -> int:
     rows_of: dict[str, list[dict[str, Any]]] = {}
     for query in a.query:
         try:
-            got = api.listing(query, max_batches=a.batches)
+            got = api.listing(query, max_batches=a.batches, sort="default" if a.unsorted else None)
         except ApiError as e:
             print(f"stop: the server refused the listing for {query!r}: {e.status} {e.error}")
             return 3

@@ -127,7 +127,7 @@ def test_keyword_trend_and_categories():
 
 def test_listing_tab_schemas():
     loaded = schemas.ListingTabOpenSchema().load({"query": " 남성 골프채 풀세트 "})
-    assert loaded == {"query": "남성 골프채 풀세트"}
+    assert loaded == {"query": "남성 골프채 풀세트", "sort": "REVIEW"}
     for params in ({}, {"query": "x" * 101}, {"query": "x", "max_batches": "1"}):
         with pytest.raises(ValidationError):
             schemas.ListingTabOpenSchema().load(params)
@@ -139,3 +139,12 @@ def test_listing_tab_schemas():
     for params in ({}, {"product": "https://example.com/x/products/1"}, {"product": "10352481064", "query": "q"}):
         with pytest.raises(ValidationError):
             schemas.ListingTabSpecsSchema().load(params)
+
+
+def test_listing_sort_choice():
+    """2026-12-02: review (리뷰 많은순, the default) or default (the page's own order, no sort click)."""
+    for schema in (schemas.ListingTabOpenSchema(), schemas.ListingStartSchema()):
+        assert schema.load({"query": "q", "sort": "default"})["sort"] == "DEFAULT"
+        assert schema.load({"query": "q", "sort": "review"})["sort"] == "REVIEW"
+        with pytest.raises(ValidationError):
+            schema.load({"query": "q", "sort": "RECOMMEND"})

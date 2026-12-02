@@ -44,7 +44,7 @@ def jobs(tmp_path, monkeypatch):
     """Fresh job registry in a temp dir; walk blocks until `release` is set."""
     release = threading.Event()
 
-    def fake_walk(bridge, query, out_dir, max_batches, keep_tab, summary):
+    def fake_walk(bridge, query, out_dir, max_batches, keep_tab, summary, sort="REVIEW"):
         with open(os.path.join(out_dir, "listing.jsonl"), "w", encoding="utf-8") as f:
             for i in range(120):
                 f.write(json.dumps({"product_id": str(1000 + i), "query": query}) + "\n")

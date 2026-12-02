@@ -160,7 +160,7 @@ def listings_start():
     if error:
         return json_response(error, 400)
     try:
-        job = listing_jobs.start(data["query"], data["max_batches"])
+        job = listing_jobs.start(data["query"], data["max_batches"], data["sort"])
     except listing_jobs.Busy as e:
         if e.args[0] is None:
             if listing_jobs.holder:

@@ -84,7 +84,7 @@ def test_the_walk_rests_before_each_next_batch(tmp_path, monkeypatch):
 
     def batch(n, more=True):
         return {"total": 1000, "cursor": n, "hasMore": more, "products": []}
-    monkeypatch.setattr(ext_listing, "sort_listing", lambda bridge, tab, out: ([batch(1)], None))
+    monkeypatch.setattr(ext_listing, "sort_listing", lambda bridge, tab, out, sort=None: ([batch(1)], None))
     monkeypatch.setattr(ext_listing.composite, "batch_from_answer", lambda body: body)
     n = iter(range(2, 100))
     monkeypatch.setattr(ext_listing, "next_batches",
@@ -101,3 +101,57 @@ def test_the_walk_rests_before_each_next_batch(tmp_path, monkeypatch):
     assert len(rests) == 22                                                     # one before each next batch
     assert [i + 1 for i, r in enumerate(rests) if r == ext_listing.LONG_REST_S] == [10, 20]
     assert all(r == ext_listing.BATCH_REST_S for i, r in enumerate(rests) if i + 1 not in (10, 20))
+
+
+class Captures:
+    """A bridge whose tab returns the given listing captures once (the page's load), then none."""
+    def __init__(self, captures):
+        self.captures, self.calls = list(captures), []
+
+    def call(self, op, **args):
+        self.calls.append(op)
+        if op == "captures":
+            got, self.captures = self.captures, []
+            return got
+        raise AssertionError(f"unexpected op {op}")
+
+
+def test_default_order_takes_the_embedded_first_batch_and_no_sort_click(monkeypatch):
+    """2026-12-02 (the owner: "Попробуй без сортировки"): the sorted first batch was refused HTTP 418 for every
+    query; the page's own order reads the HTML's embedded batch, then the batches the page fetched while loading
+    (a repeat of the first cursor dropped), and never clicks a sort button."""
+    first = {"cursor": 1, "hasMore": True, "total": 4325, "data": [{"card": {}}] * 3}
+    monkeypatch.setattr(ext_listing.composite, "first_batch", lambda html: first if html == "PAGE" else None)
+    load = [{"status": 200, "body": '{"data": {"cursor": 1, "hasMore": true, "total": 4325, "data": []}}'},
+            {"status": 200, "body": '{"data": {"cursor": 2, "hasMore": true, "total": 4325, "data": []}}'}]
+    bridge = Captures(load)
+    batches, why = ext_listing.default_listing(bridge, 7, "PAGE")
+    assert why is None and [b["cursor"] for b in batches] == [1, 2]
+    assert batches[0]["_first"] == {"url": "embedded in the search page", "cards": 3, "cursor": 1, "total": 4325}
+    assert bridge.calls == ["captures"]                                       # no query / click of a sort button
+
+
+def test_default_order_stops_on_a_refused_load_batch_or_no_embedded_batch(monkeypatch):
+    first = {"cursor": 1, "hasMore": True, "total": 10, "data": []}
+    monkeypatch.setattr(ext_listing.composite, "first_batch", lambda html: first if html == "PAGE" else None)
+    batches, why = ext_listing.default_listing(Captures([{"status": 418, "body": "<html>ban</html>"}]), 7, "PAGE")
+    assert batches is None and why == "default-order batch refused: HTTP 418"
+    batches, why = ext_listing.default_listing(Captures([]), 7, "OTHER")
+    assert batches is None and why.startswith("no first batch")
+
+
+def test_the_walk_reads_the_default_order_when_asked(tmp_path, monkeypatch):
+    monkeypatch.setattr(ext_listing, "pause", lambda a, b: None)
+    monkeypatch.setattr(ext_listing, "open_search", lambda bridge, q, out, summary: (7, None))
+    monkeypatch.setattr(ext_listing, "sort_listing", lambda *a, **k: (_ for _ in ()).throw(AssertionError("sorted")))
+    monkeypatch.setattr(ext_listing, "default_listing",
+                        lambda bridge, tab, html: ([{"total": 5, "cursor": 1, "hasMore": False}], None))
+
+    class Bridge:
+        def call(self, op, **a):
+            return {"html": ""} if op == "page" else None
+    monkeypatch.setattr(ext_listing, "Listing", lambda out, q: type("L", (), {"kept": 0, "ads": 0, "skipped": 0,
+                                                                               "add": lambda self, b, no: 0})())
+    summary = {"batches": 0, "stop": None}
+    assert ext_listing.walk(Bridge(), "q", str(tmp_path), 0, True, summary, ext_listing.DEFAULT) == 0
+    assert summary["sort"] == "DEFAULT" and summary["batches"] == 1 and summary["stop"] == "hasMore=false"

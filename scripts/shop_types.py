@@ -275,6 +275,7 @@ class JobMeta(TypedDict):
     draft: NotRequired[bool]           # --draft: the job's new products DRAFT in any category
     leaf: NotRequired[str]             # --leaf: the shop section of a category that feeds several (2026-11-21)
     dedupe: NotRequired[str]           # log | on; absent: off
+    unsorted: NotRequired[bool]        # scroll --unsorted: the page's own order, no 리뷰 많은순 click (2026-12-02)
     refreshes: NotRequired[list[dict[str, Any]]]     # new: each deeper read (at, batches, added, ...)
     total: NotRequired[int | None]     # scroll: the listing's size (the first batch's)
     tab: NotRequired[str | None]       # scroll: the open listing tab's id, None when closed

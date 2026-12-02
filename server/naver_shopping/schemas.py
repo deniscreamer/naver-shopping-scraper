@@ -34,6 +34,10 @@ REVIEW_SORTS = {
 # reviewContentClassTypes: the review window's 포토/동영상 filter; TEXT = reviews
 # without media (probed 2026-11-01, Honma D1 set: all 202 = PHOTO 91 + TEXT 111).
 REVIEW_MEDIA = {"all": "ALL", "photo_video": "PHOTO,VIDEO", "text": "TEXT"}
+# The listing's order (2026-12-02, the owner: "Попробуй без сортировки"): review = a click on 리뷰 많은순 (the jobs'
+# order since 2026-11-21); default = the page's own order, no click (the sorted first batch was refused HTTP 418 for
+# every query on 2026-12-01/02: 캐릭터 골프 헤드커버 three times, 골프장갑 once). ext_listing.SORTS.
+LISTING_SORTS = {"review": "REVIEW", "default": "DEFAULT"}
 BEST_PERIODS = {"realtime": "REALTIME", "daily": "DAILY", "weekly": "WEEKLY", "monthly": "MONTHLY"}
 DATALAB_PERIODS = {"daily": "date", "weekly": "week", "monthly": "month"}
 DATALAB_DEVICES = {"pc": "pc", "mobile": "mo"}
@@ -211,6 +215,8 @@ class ListingStartSchema(BaseSchema):
     query = QueryField(max_length=100, metadata={"description": "search keywords, as on search.shopping.naver.com"})
     max_batches = fields.Integer(load_default=0, validate=validate.Range(min=0, max=MAX_LISTING_BATCHES), metadata={
         "description": "stop after N batches of ~50 products (0 = the whole listing)"})
+    sort = ChoiceField(LISTING_SORTS, load_default="REVIEW", metadata={
+        "description": "review (리뷰 많은순, the default) or default (the page's own order, no sort click)"})
 
 
 class ListingProductsSchema(BaseSchema):
@@ -221,6 +227,8 @@ class ListingProductsSchema(BaseSchema):
 
 class ListingTabOpenSchema(BaseSchema):
     query = QueryField(max_length=100, metadata={"description": "search keywords, as on search.shopping.naver.com"})
+    sort = ChoiceField(LISTING_SORTS, load_default="REVIEW", metadata={
+        "description": "review (리뷰 많은순, the default) or default (the page's own order, no sort click)"})
 
 
 class ListingTabSchema(BaseSchema):

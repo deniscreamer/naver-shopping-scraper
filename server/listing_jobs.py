@@ -82,10 +82,11 @@ def _out_dir(job_id):
     return os.path.join(OUTPUT_ROOT, job_id)
 
 
-def _run(job_id, summary):
+def _run(job_id, summary, sort="REVIEW"):
     code = 1
     try:
-        code = ext_listing.walk(_bridge, summary["query"], _out_dir(job_id), summary["max_batches"], False, summary)
+        code = ext_listing.walk(_bridge, summary["query"], _out_dir(job_id), summary["max_batches"], False, summary,
+                                sort)
     except Exception as e:                       # ExtError (adapter gone / op timeout) or a bug
         summary["stop"] = f"adapter error: {e}" if isinstance(e, ExtError) else f"job failed: {type(e).__name__}: {e}"
         try:
@@ -97,7 +98,7 @@ def _run(job_id, summary):
         _adapter.release()
 
 
-def start(query, max_batches=0):
+def start(query, max_batches=0, sort="REVIEW"):
     """-> the new job's public view. Busy / NoExtension when it cannot start."""
     with _lock:
         running = [j for j in _jobs.values() if j["status"] in ("running", "captcha")]
@@ -112,7 +113,7 @@ def start(query, max_batches=0):
             os.makedirs(_out_dir(job_id), exist_ok=True)
             summary = _jobs[job_id] = {"id": job_id, "query": query, "status": "running", "max_batches": max_batches,
                                        "batches": 0, "kept": 0, "ads": 0, "stop": None, "started_at": _now()}
-            threading.Thread(target=_run, args=(job_id, summary), daemon=True, name=f"listing-{job_id}").start()
+            threading.Thread(target=_run, args=(job_id, summary, sort), daemon=True, name=f"listing-{job_id}").start()
         except Exception:
             _adapter.release()
             raise

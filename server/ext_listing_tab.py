@@ -152,8 +152,9 @@ def _answer(rows):
 
 # ---- calls --------------------------------------------------------------------------
 
-def open_tab(query):
-    """A new session on the listing for `query` (a previous one is closed first) -> its first batch."""
+def open_tab(query, sort=ext_listing.SORT):
+    """A new session on the listing for `query` (a previous one is closed first) -> its first batch; `sort`
+    ext_listing.SORT (리뷰 많은순) or ext_listing.DEFAULT (the page's own order, 2026-12-02)."""
     with _lock:
         _end("replaced by a new open")
         bridge = _bridge()
@@ -172,13 +173,17 @@ def open_tab(query):
             if tab is None:
                 raise ext_product.PageBlocked(f"wall: {why}")
             _session["tab"] = tab
-            batches, why = ext_listing.sort_listing(bridge, tab, out_dir)    # 리뷰 많은순 (the owner 2026-11-21)
+            if sort == ext_listing.DEFAULT:      # the page's own order (the owner 2026-12-02)
+                html = (bridge.call("page", tabId=tab, headChars=ext_listing.FULL_HTML) or {}).get("html")
+                batches, why = ext_listing.default_listing(bridge, tab, html)
+            else:                                # 리뷰 많은순 (the owner 2026-11-21)
+                batches, why = ext_listing.sort_listing(bridge, tab, out_dir, sort)
             if batches is None:
                 if "refused" in why:
                     raise ext_product.PageBlocked(f"wall: {why}")
                 raise ext_product.AdapterError(f"adapter error: {why}")
             _session.update(total=batches[0].get("total"), pending=batches, first=batches[0].pop("_first", None))
-            ext_listing.log(f"listing tab {sid} open for {query!r}: tab {tab}, sorted by {ext_listing.SORT}, "
+            ext_listing.log(f"listing tab {sid} open for {query!r}: tab {tab}, order {sort}, "
                             f"total {batches[0].get('total')}")
             return _take()
         except Exception as e:                   # the session never stays half-open: tabs, holder, adapter freed

@@ -527,6 +527,10 @@ surfaces.
   2026-11-21). -> `ext_listing.SORT` comment.
 - Since 2026-11-28 a sorted listing whose first batch has 50 cards is refused its batch 2 (HTTP 418, 6 of 6); one of
   47 cards reads on (4 of 4, 2026-11-28/29); before, both read on. -> `ext_listing.BODY_HEAD` comment.
+- On 2026-12-01/02 every listing batch request from the owner's Chrome was refused HTTP 418: the sorted first batch
+  (캐릭터 골프 헤드커버 three times, 골프장갑 once), and in the page's own order the batch 2 the page fetched by
+  itself while loading (cursor 37, no click or scroll of ours); the search page and its embedded first batch loaded.
+  -> `ext_listing.DEFAULT` comment (the `sort=default` read, the owner 2026-12-02).
 - A category page (`search.shopping.naver.com/ns/category/<display id>`: 10000123 스포츠/레저, 10000404 골프, 10002591 골프클럽;
   display ids, not the 500xxxxx leaves) sends the owner's Chrome without a Naver login to nid.naver.com, by the menu
   path with hovers too (probed 2026-11-14). -> scripts/JOB_AGENT.md "The query".
