@@ -169,7 +169,7 @@ The owner's rules (`shopify_payload.py`):
   option and its repeats are as many as the product's `pack` count, each is one piece's choice ("Flex", "Flex 2":
   5684497984's two sets, each with its own flex).
 - **Options**: the translation's, without a leading "Select" and with " / " made "/" (Shopify refuses it in a name),
-  values without a seller's numbering ("01.", "SPEC"); two values with one English get "(2)". A product with one
+  values without a seller's numbering ("01.", "02_", "SPEC") and with its underscore read " / " ("Zip-Up Hoodie_Red" -> "Zip-Up Hoodie / Red", 2026-12-02); two values with one English get "(2)". A product with one
   variant is named by the seller's one remaining choice (a constant option axis the transform keeps as a fact:
   "Set: 12 Pcs + Caddie Bag"), else `Option: Standard` (`FALLBACK_OPTION`); a gift line is not a choice. That
   choice's name loses the seller's numbering ("2. 색상" -> "Color"), and a label that is only 선택사항 / 선택 / 옵션

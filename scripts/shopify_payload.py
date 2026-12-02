@@ -437,8 +437,11 @@ def reviews_seo(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
 # ---- the product -------------------------------------------------------------------------------------------------
 
 _GIFT_RE = re.compile(r"증정|사은품|서비스|이벤트")
-_NUMBERED_RE = re.compile(r"^\s*(?:\d{1,2}[.)](?!\d)\s*|SPEC\s+)", re.I)   # "01. 12 pcs ...", "SPEC 10.5 R"; not
-                                                                             # a decimal ("10.5°": 2026-11-09, "5°")
+_NUMBERED_RE = re.compile(r"^\s*(?:\d{1,2}(?:[.)](?!\d)|_)\s*|SPEC\s+)", re.I)   # "01. 12 pcs ...", "SPEC 10.5 R",
+                                                       # "02_PGM ..."; not a decimal ("10.5°": 2026-11-09, "5°")
+# the seller's underscore between a value's parts ("집업후드_레드" -> "Zip-Up Hoodie_Red", 10272402198; the headcover
+# pilot's review, 2026-12-02; 276 such values in the shop's translations): read as " / "
+_UNDERSCORE_RE = re.compile(r"\s*_+\s*")
 
 
 # apparel option values (2026-11-20, the knit pilot): a seller's colour code before the colour ("C5: Gray", "Z1:
@@ -452,7 +455,7 @@ _COLOUR_NAME_EN_RE = re.compile(r"\b(?:colou?r)\b", re.I)
 
 
 def _value(text: str) -> str:
-    return _NUMBERED_RE.sub("", text or "").strip()
+    return _UNDERSCORE_RE.sub(" / ", _NUMBERED_RE.sub("", text or "").strip().strip("_")).strip()
 
 
 # a one-variant product's label "1. 선택사항" shown as "1. Selection" (Poinworth 12526867458; the stand-bag 100 review,

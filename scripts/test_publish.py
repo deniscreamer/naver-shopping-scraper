@@ -569,6 +569,9 @@ def test_pilot_payload_rules():
     assert sp._text_label("Name to Attach (ex. John Doe)") == "Name to Attach (e.g., John Doe)"
     assert sp._value("01. 12 pcs Black") == "12 pcs Black" and sp._value("SPEC 10.5 R") == "10.5 R"
     assert sp._value("10.5°") == "10.5°" and sp._value("9.5° / R") == "9.5° / R" and sp._value("3) Red") == "Red"
+    # 2026-12-02 (10272402198 "집업후드_레드"): the seller's underscore reads " / ", a "02_" number goes
+    assert sp._value("Zip-Up Hoodie_Red") == "Zip-Up Hoodie / Red" and sp._value("ARMRQ MX_22°_L") == "ARMRQ MX / 22° / L"
+    assert sp._value("02_PGM YB-030") == "PGM YB-030" and sp._value("72_SM W096") == "SM W096"
 
 
 def test_one_variant_named_by_its_remaining_choice_and_required_free_choice():
