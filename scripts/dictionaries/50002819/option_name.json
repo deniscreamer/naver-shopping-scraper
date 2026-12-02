@@ -1,9 +1,14 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-12-02T06:25:10Z",
+ "backed_up": "2026-12-02T10:33:46Z",
  "entries": {
   "색깔": "Color",
-  "색상": "Color"
+  "색상": "Color",
+  "제품 선택": "Design",
+  "컬러": "Color",
+  "컬러 선택": "Color",
+  "클럽 선택": "Club",
+  "타입": "Type"
  }
 }
