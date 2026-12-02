@@ -1,0 +1,507 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101832031:13273705428",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 6, short 2); 4 trimmed"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/todinmall/products/13273705428",
+  "channel_no": "101832031",
+  "product_id": "13273705428",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "콜리스 유틸리티커버 불리스11 캐릭터 헤드커버",
+  "brand_ko": "콜리스골프",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "네이비",
+     "그레이"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"네이비\"]",
+    "naver_variant_id": "56972671212",
+    "options_ko": [
+     "네이비"
+    ],
+    "price_krw": 20900,
+    "price_usd": "20.90",
+    "sku": "FW-43fa7848c3597d4d90ef25fc",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"그레이\"]",
+    "naver_variant_id": "56972671213",
+    "options_ko": [
+     "그레이"
+    ],
+    "price_krw": 20900,
+    "price_usd": "20.90",
+    "sku": "FW-45d5fbfd1935834886066b4a",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 20900,
+   "original_krw": 26130,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "콜리스골프"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "콜리스골프"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "우드용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.8,
+   "count": 10
+  },
+  "reviews": [
+   {
+    "id": "5118696829",
+    "score": 5,
+    "text_ko": "네이비로 했는데 실물이 더깜찍하고 예뻐요\n잘 사용할거 같아요",
+    "created_at": "2026-12-01T09:38:12Z",
+    "writer": "jise*****",
+    "photos": [
+     "collected/50002788-fixtures/images/13273705428/fairwardgolf-review-image-e4d0a3e1424906f4.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 61
+   },
+   {
+    "id": "5105873874",
+    "score": 4,
+    "text_ko": "이쁘긴한데 기럭지가 쫌 짧아서 잘 빠져요.",
+    "created_at": "2026-11-13T12:29:41Z",
+    "writer": "imcs******",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 24
+   },
+   {
+    "id": "5065640222",
+    "score": 5,
+    "text_ko": "너무 귀엽습니다. 사진으로 봤을 때보다 실제로 받아보니 훨씬 더 마음에 드네요.\n강아지 표정도 귀엽고 모자까지 디테일이 있어서 골프백에 꽂아두면 확실히 포인트가 됩니다.\n드라이버부터 우드, 유틸까지 세트로 맞춰놓으니 통일감도 있고 더 예뻐요.\n털도 부드럽고 전체적인 마감도 괜찮아서 만족스럽습니다.\n골프장 가면 한 번씩 쳐다볼 것 같네요.\n귀엽고 흔하지 않은 헤드커버 찾으시는 분께 추천합니다",
+    "created_at": "2026-09-16T00:00:15Z",
+    "writer": "nina******",
+    "photos": [
+     "collected/50002788-fixtures/images/13273705428/fairwardgolf-review-image-1f032c357a77a9a2.webp",
+     "collected/50002788-fixtures/images/13273705428/fairwardgolf-review-image-bfb87439f95c61c9.webp",
+     "collected/50002788-fixtures/images/13273705428/fairwardgolf-review-image-8e77ffd425964707.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "너무 귀엽습니다. 사진으로 봤을 때보다 실제로 받아보니 훨씬 더 마음에 드네요.\n강아지 표정도 귀엽고 모자까지 디테일이 있어서 골프백에 꽂아두면 확실히 포인트가 됩니다.\n드라이버부터 우드, 유틸까지 세트로 맞춰놓으니 통일감도 있고 더 예뻐요.\n털도 부드럽고 전체적인 마감도 괜찮아서 가격 대비 만족스럽습니다.\n골프장 가면 한 번씩 쳐다볼 것 같네요 ㅎㅎ\n귀엽고 흔하지 않은 헤드커버 찾으시는 분께 추천합니다",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "5053351760",
+    "score": 4,
+    "text_ko": "아주 이뻐요. 근대 좀 짧아 보입니다.",
+    "created_at": "2026-08-29T11:27:24Z",
+    "writer": "imcs******",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 23
+   },
+   {
+    "id": "5035983437",
+    "score": 5,
+    "text_ko": "우드카바에 씌우니\n넘 이뻐요",
+    "created_at": "2026-08-04T11:03:42Z",
+    "writer": "ksyo*******",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 43,
+    "text_original_ko": "가격도 저렴하고. 우드카바에 씌우니\n넘 이뻐요",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "5006769392",
+    "score": 5,
+    "text_ko": "물건상태 이미지랑 같아요.",
+    "created_at": "2026-06-25T07:57:16Z",
+    "writer": "book*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2,
+    "text_original_ko": "배송빠르고 물건상태 이미지랑 같아요.",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "5002471043",
+    "score": 5,
+    "text_ko": "볼백안이 환해졌네요",
+    "created_at": "2026-06-19T11:37:06Z",
+    "writer": "lyc1***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 2
+   },
+   {
+    "id": "4978652673",
+    "score": 5,
+    "text_ko": "품질도 좋고 디자인도 장입니다",
+    "created_at": "2026-05-17T23:13:12Z",
+    "writer": "lyc1***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 43,
+    "text_original_ko": "가격도 착하고 품질도 좋고 디자인도 장입니다^^\n감사해요",
+    "text_cut": [
+     "filler",
+     "price"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13273705428/fairwardgolf-13273705428-001-78b222ac9758228a.webp",
+    "sha256": "78b222ac9758228ac06cdd9b2731f29ae78568de9462fa50317082713304c98c",
+    "width": 800,
+    "height": 800
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.5862069,
+    "product_average_days": 2.5,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 91,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260319_284/17738954509747UWMt_JPEG/p-13215180071-s-1-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20260319_134/1773895450976YwELL_JPEG/p-13215180071-s-1-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20260319_46/17738954509726WAS5_JPEG/p-13215180071-s-1-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20260319_200/17738954509701Kh1d_JPEG/p-13215180071-s-1-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20260319_195/17738954509726DXpX_JPEG/p-13215180071-s-1-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20260319_182/177389545097307UtE_JPEG/p-13215180071-s-1-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20260319_300/17738954509731QM8c_JPEG/p-13215180071-s-1-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20260319_201/1773895450973zHu5t_JPEG/p-13215180071-s-1-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20260319_93/1773895450964PMHLM_JPEG/p-13215180071-s-1-A-8.jpg"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:02e2b979d49ff67f",
+   "kind": "title",
+   "ko": "콜리스 유틸리티커버 불리스11 캐릭터 헤드커버"
+  },
+  {
+   "id": "brand:8ca8be3c973bd8f5",
+   "kind": "brand",
+   "ko": "콜리스골프"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:efa51b9f23b93146",
+   "kind": "option_value",
+   "ko": "네이비"
+  },
+  {
+   "id": "option_value:bd53a7367d81c004",
+   "kind": "option_value",
+   "ko": "그레이"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:8ca8be3c973bd8f5",
+   "kind": "spec_value",
+   "ko": "콜리스골프"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:90141ac2a295ab98",
+   "kind": "spec_value",
+   "ko": "우드용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:39971c0370dbe94a",
+   "kind": "review",
+   "ko": "네이비로 했는데 실물이 더깜찍하고 예뻐요\n잘 사용할거 같아요"
+  },
+  {
+   "id": "review:09bbc2d48560bb52",
+   "kind": "review",
+   "ko": "이쁘긴한데 기럭지가 쫌 짧아서 잘 빠져요."
+  },
+  {
+   "id": "review:93d19fa341b0e8a6",
+   "kind": "review",
+   "ko": "너무 귀엽습니다. 사진으로 봤을 때보다 실제로 받아보니 훨씬 더 마음에 드네요.\n강아지 표정도 귀엽고 모자까지 디테일이 있어서 골프백에 꽂아두면 확실히 포인트가 됩니다.\n드라이버부터 우드, 유틸까지 세트로 맞춰놓으니 통일감도 있고 더 예뻐요.\n털도 부드럽고 전체적인 마감도 괜찮아서 만족스럽습니다.\n골프장 가면 한 번씩 쳐다볼 것 같네요.\n귀엽고 흔하지 않은 헤드커버 찾으시는 분께 추천합니다"
+  },
+  {
+   "id": "review:43c46e1089147b43",
+   "kind": "review",
+   "ko": "아주 이뻐요. 근대 좀 짧아 보입니다."
+  },
+  {
+   "id": "review:d8e571ec7889d2ce",
+   "kind": "review",
+   "ko": "우드카바에 씌우니\n넘 이뻐요"
+  },
+  {
+   "id": "review:6f3efd2e6d86c95e",
+   "kind": "review",
+   "ko": "물건상태 이미지랑 같아요."
+  },
+  {
+   "id": "review:cf80528e7d7f11c1",
+   "kind": "review",
+   "ko": "볼백안이 환해졌네요"
+  },
+  {
+   "id": "review:47aa4fb1db1f68b3",
+   "kind": "review",
+   "ko": "품질도 좋고 디자인도 장입니다"
+  }
+ ]
+}

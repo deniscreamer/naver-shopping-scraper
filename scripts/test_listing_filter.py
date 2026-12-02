@@ -792,6 +792,8 @@ def test_the_page_title_screen_keeps_the_listings_store_and_stop_word_behaviour(
     ("산리오 캐릭터 골프 항공커버 스포츠 골프백 트래블 3335020700", "title:not_headcover"),      # 50002793's
     ("이웃집 토토로 캐릭터 골프채 헤드 커버 케이스 캐릭터인형", "title:character_ip"),            # 50002820's
     ("스누피 캐릭터 드라이버 헤드커버 골프 선물", "title:character_ip"),
+    ("스타벅스 골프 드라이버 헤드커버 우드커버 테디베어 캐릭터", "title:character_ip"),          # 2026-12-02, 13703999627
+    ("콜리스 드라이버커버 불리스11 캐릭터 헤드커버", None),                                 # a golf brand's own character
     ("[정품] 스누피 캐릭터 드라이버 헤드커버", None),                                           # read, held unless
     ("타이틀리스트 스타워즈 캐릭터 헤드커버", None),                                             # the page says so
     ("남성 아이언 맨즈 동물 캐릭터 헤드커버", None),

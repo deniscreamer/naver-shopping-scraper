@@ -112,6 +112,16 @@ def test_a_bare_jungpum_in_the_description_is_boilerplate():
     assert p["status"] == "held" and "character_license_unknown" in _codes(p, "held")
 
 
+def test_a_company_trademark_is_held_like_a_character():
+    """2026-12-02 (the pilot of 5's review): 13703999627 of 첫잔마켓, '스타벅스 골프 드라이버 헤드 커버 우드커버 테디베어
+    캐릭터', brand and maker rows 스타벅스, only the seller's own line on genuineness: held, not sold."""
+    p = _prep("스타벅스 골프 드라이버 헤드 커버 우드커버 테디베어 캐릭터", brand="스타벅스",
+              desc="첫잔마켓은 국내 공식 매장에서 판매하는 100% 정품만 판매합니다")
+    assert p["status"] == "held" and "character_license_unknown" in _codes(p, "held")
+    assert character_ip.bare_hit(RULE, "베어리스타 캐릭터 퍼터 커버") == "베어리스타"
+    assert character_ip.bare_hit(RULE, "테디베어 캐릭터 드라이버 헤드커버") is None          # a plain teddy bear sells
+
+
 def test_a_character_option_beside_plain_ones_is_left_out():
     p = _prep("귀여운 동물 캐릭터 드라이버 헤드커버", values=["곰돌이", "피카츄", "토끼"])
     assert "character_license_unknown" not in _codes(p, "held")

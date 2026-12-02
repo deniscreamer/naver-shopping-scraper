@@ -1,0 +1,428 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:1100205639:13703999627",
+ "shop": "fairwardgolf",
+ "status": "held",
+ "held": [
+  {
+   "code": "character_license_unknown",
+   "detail": "the title names '스타벅스', no license on the page"
+  }
+ ],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "3 of 3 kept (full 3); 1 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3200 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/firstcup/products/13703999627",
+  "channel_no": "1100205639",
+  "product_id": "13703999627",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "스타벅스 골프 드라이버 헤드 커버 우드커버 테디베어 캐릭터",
+  "brand_ko": "스타벅스",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색깔",
+    "values_ko": [
+     "블랙",
+     "화이트"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"블랙\"]",
+    "naver_variant_id": "59528617384",
+    "options_ko": [
+     "블랙"
+    ],
+    "price_krw": 34200,
+    "price_usd": "34.20",
+    "sku": "FW-30e775820a2d6978492a6277",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"화이트\"]",
+    "naver_variant_id": "59528617385",
+    "options_ko": [
+     "화이트"
+    ],
+    "price_krw": 34200,
+    "price_usd": "34.20",
+    "sku": "FW-482fd0ab2505c2c32eaa76aa",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 34200,
+   "original_krw": 38000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "스타벅스"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "스타벅스"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "스타벅스 골프 드라이버 커버"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "국산"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "드라이버용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "일반형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 3
+  },
+  "reviews": [
+   {
+    "id": "5109532527",
+    "score": 5,
+    "text_ko": "생각보다 품질, 디자인 좋아요.",
+    "created_at": "2026-11-18T13:13:26Z",
+    "writer": "dj****",
+    "photos": [
+     "collected/50002788-fixtures/images/13703999627/fairwardgolf-review-image-c0aadb9beac414e6.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13703999627/fairwardgolf-review-avatar-e9d12c1293dd15b7.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 58
+   },
+   {
+    "id": "5100066547",
+    "score": 5,
+    "text_ko": "이쁘네요",
+    "created_at": "2026-11-06T04:49:52Z",
+    "writer": "lear****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 21,
+    "text_original_ko": "이쁘네요 잘쓰겠습니다.",
+    "text_cut": [
+     "filler"
+    ]
+   },
+   {
+    "id": "5087493768",
+    "score": 5,
+    "text_ko": "친구생일 선물로 사줬어요\n자유cc에서 실물보고 넘 이뻐서 젓\n첫잔마켓 구매했어요",
+    "created_at": "2026-10-20T03:53:36Z",
+    "writer": "jong***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 48
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13703999627/fairwardgolf-13703999627-001-419ebcda7ec1d475.webp",
+    "sha256": "419ebcda7ec1d47524122d74270c8dd9519e25d466ae35f1a8624bc0e77618b7",
+    "width": 1023,
+    "height": 1537
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13703999627/fairwardgolf-13703999627-002-e1f61848b020ac74.webp",
+    "sha256": "e1f61848b020ac749a1d7ff27842f9ed53de181e9f7c84873d92fcb607071264",
+    "width": 1023,
+    "height": 1537
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3200,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 7000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 7,000원",
+   "lead_time": {
+    "seller_average_days": 1.8695652,
+    "product_average_days": 2.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 92,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260806_288/1786022842828qkUlF_PNG/111762217592228756_1258064941.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260806_300/17860228467616PsR8_PNG/ChatGPT_Image_2026%EB%85%84_8%EC%9B%94_6%EC%9D%BC_%EC%98%A4%ED%9B%84_10_27_03.png?type=w848",
+   "https://shop-phinf.pstatic.net/20260806_288/1786022846767NWfw1_PNG/ChatGPT_Image_2026%EB%85%84_8%EC%9B%94_6%EC%9D%BC_%EC%98%A4%ED%9B%84_10_25_36.png?type=w848"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:19c0e75155440833",
+   "kind": "title",
+   "ko": "스타벅스 골프 드라이버 헤드 커버 우드커버 테디베어 캐릭터"
+  },
+  {
+   "id": "brand:6f80c60267f6bc73",
+   "kind": "brand",
+   "ko": "스타벅스"
+  },
+  {
+   "id": "option_name:3d409d9195a62903",
+   "kind": "option_name",
+   "ko": "색깔"
+  },
+  {
+   "id": "option_value:91f171f68356ec23",
+   "kind": "option_value",
+   "ko": "블랙"
+  },
+  {
+   "id": "option_value:4b6304d7eb9d5185",
+   "kind": "option_value",
+   "ko": "화이트"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:6f80c60267f6bc73",
+   "kind": "spec_value",
+   "ko": "스타벅스"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:d337dcb8b3d9c7be",
+   "kind": "spec_value",
+   "ko": "스타벅스 골프 드라이버 커버"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:2c9897140d6cbb96",
+   "kind": "spec_value",
+   "ko": "국산"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:aa9897b26762c121",
+   "kind": "spec_value",
+   "ko": "드라이버용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:7aa34366f37ae998",
+   "kind": "spec_value",
+   "ko": "일반형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:31a7cde9f8ce4861",
+   "kind": "review",
+   "ko": "생각보다 품질, 디자인 좋아요."
+  },
+  {
+   "id": "review:c9916549a11a817f",
+   "kind": "review",
+   "ko": "이쁘네요"
+  },
+  {
+   "id": "review:f190160afd2b4e99",
+   "kind": "review",
+   "ko": "친구생일 선물로 사줬어요\n자유cc에서 실물보고 넘 이뻐서 젓\n첫잔마켓 구매했어요"
+  }
+ ]
+}

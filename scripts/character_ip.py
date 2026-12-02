@@ -95,12 +95,13 @@ def page_license(rule: Mapping[str, Any], text: str | None) -> str | None:
 
 
 def row_licensor(rule: Mapping[str, Any], value: str | None) -> str | None:
-    """A licensor or licensee named in a brand or maker row, or the row naming a character itself (a licensee's
-    Naver brand: 스누피, 산리오캐릭터즈)."""
+    """A licensor or licensee (`licensors`) named in a brand or maker row. 2026-12-02 (the pilot of 5's review): a row
+    naming the character or trademark itself no longer counts: any reseller fills it (13703999627, brand and maker
+    rows 스타벅스 of a reseller, 첫잔마켓, had passed as licensed)."""
     bare = _bare(value)
     if not bare:
         return None
-    return next((x for x in rule.get("licensors") or () if _bare(x) in bare), None) or bare_hit(rule, value)
+    return next((x for x in rule.get("licensors") or () if _bare(x) in bare), None)
 
 
 def screen(rule: Mapping[str, Any], title: str | None, values: Iterable[str], rows: Iterable[str],

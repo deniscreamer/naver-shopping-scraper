@@ -1,0 +1,407 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 348152,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_138/1773818052814qf8ej_JPEG/p-13210184518-s-1-A-0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.956,
+       "text": "본 상품은온라인 유통업체의 재판매를금지합니다.",
+       "y": 120
+      },
+      {
+       "conf": 0.929,
+       "text": "온라인 판매 업체에서는 이점을 유의해 주세요.",
+       "y": 149
+      },
+      {
+       "conf": 0.982,
+       "text": "당사의 모든 이미지는 지적재산권을 보호받는 자료입니다.",
+       "y": 179
+      },
+      {
+       "conf": 0.902,
+       "text": "이미지 무단 도용 시 법적 처벌을 받게 됩니다.",
+       "y": 205
+      },
+      {
+       "conf": 0.949,
+       "text": "콜리스 골프와 직접 합의된업체만판매 가능합니다",
+       "y": 235
+      },
+      {
+       "conf": 0.988,
+       "text": "COLLYS GOLF",
+       "y": 281
+      },
+      {
+       "conf": 0.963,
+       "text": "온라인 판매 금지상품",
+       "y": 395
+      },
+      {
+       "conf": 0.93,
+       "text": "본 제품은온라인 판매시 상품권자의 계약이있어야 판매할수있는제품입니다",
+       "y": 539
+      },
+      {
+       "conf": 0.898,
+       "text": "온라인 판매를 비롯하여 소셜커머스등무단전재, 복사, 배포등을금지하고있습니다.",
+       "y": 565
+      },
+      {
+       "conf": 0.945,
+       "text": "만약, 이를위반하는경우민·형사상손해 배상청구를할수있습니다",
+       "y": 590
+      },
+      {
+       "conf": 0.993,
+       "text": "COLLYS GOLF",
+       "y": 811
+      }
+     ],
+     "y0": 0,
+     "y1": 1764
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.982,
+       "text": "불리스11 골프 캐릭터 커버",
+       "y": 135
+      },
+      {
+       "conf": 0.966,
+       "text": "COLLYS GOLF",
+       "y": 242
+      },
+      {
+       "conf": 0.968,
+       "text": "불리스11 골프 캐릭터 카바는",
+       "y": 391
+      },
+      {
+       "conf": 0.986,
+       "text": "고급 라셀원단과 소프트벨로아 원단을 사용해",
+       "y": 433
+      },
+      {
+       "conf": 0.991,
+       "text": "아주 부드러운 촉감을 자랑합니다.",
+       "y": 478
+      },
+      {
+       "conf": 0.975,
+       "text": "베이직한 컬러를 사용해 어떤 골프백이든",
+       "y": 524
+      },
+      {
+       "conf": 0.963,
+       "text": "잘 어울리며 스타일리쉬한 포인트가 되어줍니다.",
+       "y": 568
+      },
+      {
+       "conf": 0.995,
+       "text": "MULTI / PROTECT",
+       "y": 817
+      },
+      {
+       "conf": 0.898,
+       "text": "×",
+       "y": 913
+      },
+      {
+       "conf": 0.978,
+       "text": "콜리스골프의 불리스11 캐릭터 카바는 / 부드러운 원단과 푹신한 인형이",
+       "y": 1077
+      },
+      {
+       "conf": 0.944,
+       "text": "모든 브랜드와 호환이 가능합니다 / 외부 충격으로부터 아이언을 보호합니다.",
+       "y": 1108
+      },
+      {
+       "conf": 0.964,
+       "text": "드라이버 커버 단품 입니다*",
+       "y": 1204
+      },
+      {
+       "conf": 0.988,
+       "text": "드라이버",
+       "y": 1482
+      },
+      {
+       "conf": 0.987,
+       "text": "커버",
+       "y": 1504
+      },
+      {
+       "conf": 0.999,
+       "text": "01",
+       "y": 1631
+      },
+      {
+       "conf": 0.994,
+       "text": "COLLYS GOLF",
+       "y": 1677
+      },
+      {
+       "conf": 0.996,
+       "text": "PHOTO",
+       "y": 1688
+      }
+     ],
+     "y0": 1764,
+     "y1": 3584
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.939,
+       "text": "드라이버 커버",
+       "y": 569
+      },
+      {
+       "conf": 0.981,
+       "text": "네이비",
+       "y": 598
+      },
+      {
+       "conf": 0.953,
+       "text": "드라이버 커버",
+       "y": 1229
+      },
+      {
+       "conf": 0.983,
+       "text": "그레이",
+       "y": 1259
+      },
+      {
+       "conf": 0.942,
+       "text": "02/",
+       "y": 1413
+      },
+      {
+       "conf": 0.986,
+       "text": "DETAIL / COLLYS GOLF",
+       "y": 1469
+      }
+     ],
+     "y0": 3584,
+     "y1": 5168
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.512,
+       "text": "-",
+       "y": 186
+      },
+      {
+       "conf": 0.957,
+       "text": "콜리스골프의 새로운 로고가 자수로 들어가",
+       "y": 510
+      },
+      {
+       "conf": 0.987,
+       "text": "카바를 더 고급스럽게 만들어줍니다.",
+       "y": 555
+      },
+      {
+       "conf": 0.755,
+       "text": "COLLTO",
+       "y": 971
+      },
+      {
+       "conf": 0.988,
+       "text": "고급스러운 하운즈투스 포인트 원단과",
+       "y": 1172
+      },
+      {
+       "conf": 0.934,
+       "text": "프린트 디테일이 돋보입니다.",
+       "y": 1216
+      },
+      {
+       "conf": 0.941,
+       "text": "커버 안쪽 깊숙히 고무줄이 있어",
+       "y": 1777
+      },
+      {
+       "conf": 0.974,
+       "text": "고정이 간편하며 쉽게 빠지지 않습니다.",
+       "y": 1823
+      }
+     ],
+     "y0": 5168,
+     "y1": 7124
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.968,
+       "text": "03/",
+       "y": 106
+      },
+      {
+       "conf": 0.988,
+       "text": "PRODUCT / COLLYS GOLF",
+       "y": 156
+      },
+      {
+       "conf": 0.986,
+       "text": "<드라이버> / <우드> / <유틸리티>",
+       "y": 694
+      },
+      {
+       "conf": 0.923,
+       "text": "각각 개별 구성되어 있습니다.",
+       "y": 775
+      },
+      {
+       "conf": 0.936,
+       "text": "04/",
+       "y": 968
+      },
+      {
+       "conf": 0.986,
+       "text": "SIZE / COLLYS GOLF",
+       "y": 1019
+      },
+      {
+       "conf": 0.963,
+       "text": "<드라이버> / <우드> / <유틸리티>",
+       "y": 1403
+      },
+      {
+       "conf": 0.985,
+       "text": "드라이버 / 우드 / 유틸리티",
+       "y": 1500
+      },
+      {
+       "conf": 0.903,
+       "text": "가로 / 15.5 cm / 13 cm / 11.5 cm",
+       "y": 1554
+      },
+      {
+       "conf": 0.898,
+       "text": "세로 / 32 cm / 24cm / 21 cm",
+       "y": 1603
+      },
+      {
+       "conf": 0.938,
+       "text": "0.5~1cm정도 오차가있을 수있습니다.",
+       "y": 1680
+      },
+      {
+       "conf": 0.88,
+       "text": "오염시 빠르게 젖은천으로걸면만 닦아내거나",
+       "y": 1790
+      },
+      {
+       "conf": 0.918,
+       "text": "필요시 단독으로 손세탁 해주십시요",
+       "y": 1824
+      }
+     ],
+     "y0": 7124,
+     "y1": 9190
+    }
+   ],
+   "status": "read",
+   "width": 945
+  },
+  {
+   "bytes": 493971,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_241/1773818052922IMOJ3_JPEG/p-13210184518-s-1-A-1.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 226408,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_201/17738180528117eR3m_JPEG/p-13210184518-s-1-A-2.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 201410,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_283/1773818052813heHEK_JPEG/p-13210184518-s-1-A-3.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 244390,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_237/1773818052812U8uim_JPEG/p-13210184518-s-1-A-4.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 242140,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_84/1773818052949lruLN_JPEG/p-13210184518-s-1-A-5.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 257280,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_123/1773818052904qm26E_JPEG/p-13210184518-s-1-A-6.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 218714,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_103/1773818052887gJtoh_JPEG/p-13210184518-s-1-A-7.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 2547,
+   "height": 118,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_267/17738180528085wcCT_JPEG/p-13210184518-s-1-A-8.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  }
+ ],
+ "key": "fairwardgolf:naver:101832031:13268697570",
+ "links_sha256": "92bb665b2a1d3c54fe8d4c298b88b9e620cbee269b0612da738106cabd30273e",
+ "product_id": "13268697570",
+ "seconds": 11.2,
+ "skipped": []
+}

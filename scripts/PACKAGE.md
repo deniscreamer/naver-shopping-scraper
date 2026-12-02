@@ -213,7 +213,11 @@ x 10 cm, 350 g (the cover about 180 g; 0.97 kg by volume, the 1 kg step: 28 cm w
 "10p" / "9개 세트" counts the covers of one set, never packs; a 1+1 ships two boxes); kinds `iron_set` (9-12 iron
 covers, 28 x 20 x 10 cm, 500 g; read first) and `set` (2-4 covers, 3종 / 세트, 35 x 25 x 14 cm, 900 g; a variant naming
 one club and no set keeps one cover). No `OWN_ITEM`: a cover's own weight is rarely stated; to decide on the pilot of
-5's pages. Table version 34, the row's `defaults_version` 34.
+5's pages. Table version 34, the row's `defaults_version` 34. 2026-12-02 (the pilot of 5's pages): a driver cover is
+32 x 15.5 cm (Collys 13268697570's size table), so the default box is 33 x 16 x 9 cm, 350 g (0.95 kg by volume, still
+the 1 kg step), and kind `small_cover` (a wood, hybrid or putter cover with no driver word: 21 x 11.5, 19 x 12, 24 x 13
+cm stated) 25 x 15 x 9 cm, 250 g; table and row 35. The size tables of the images (가로 / 세로 per club) are not read
+yet.
 Product sizes (not the package: kind product or unknown) are kept apart, optional.
 
 **`own_box`** (2026-11-27, the stand bags' pilot of 30; `description_measures.own_box`, checked by `check_row`, never

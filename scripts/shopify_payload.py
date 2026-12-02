@@ -157,6 +157,10 @@ def _brand_in(title: str, brand: str) -> str:
     return " ".join(out)
 
 
+# words a brand may open with that are a title's own words too ("GOLF BALL" + "Golf Club Complete Set", 13725493044)
+_GENERIC_LEAD = {"golf", "men", "mens", "women", "womens", "unisex", "kids", "junior", "long", "the", "new"}
+
+
 def title_vendor(product: dict[str, Any], en: "English", vendors: dict[str, str] | None = None,
                  tenant: str | None = None) -> tuple[str, str]:
     """(title, vendor): the vendor as the shop spells it, and the title starting with it when the model left the
@@ -171,6 +175,15 @@ def title_vendor(product: dict[str, Any], en: "English", vendors: dict[str, str]
     if brand and brand_key(brand) not in brand_key(title) and len(brand_key(brand)) >= 3 \
             and sorted(brand_key(first[0])) == sorted(brand_key(brand)):
         title = " ".join([brand] + first[1:])  # the seller's letters swapped: "PMG" for PGM (7151166811, 2026-11-11)
+    words, lead = brand.split(), title.split()
+    if brand and brand != tenant and brand_key(brand) not in brand_key(title) and 1 < len(words) <= len(lead) \
+            and len(brand_key(lead[0])) >= 3 and brand_key(lead[0]) not in _GENERIC_LEAD and any(
+                [brand_key(w) for w in lead[:n]] == [brand_key(w) for w in words[:n]] for n in range(1, len(words))):
+        # the title opens with the brand's first word(s) only: they become the whole brand, not a second one in front
+        # (2026-12-02, the headcover pilot: brand 콜리스골프 "Collis Golf", the model's "Collis Bullis 11 Character
+        # Driver Head Cover" had become "Collis Golf Collis Bullis 11 ...", 13268697570)
+        n = max(n for n in range(1, len(words)) if [brand_key(w) for w in lead[:n]] == [brand_key(w) for w in words[:n]])
+        title = " ".join([brand] + lead[n:])
     if brand and brand != tenant and brand_key(brand) not in brand_key(title):
         title = f"{brand} {title}"
     elif brand:                                 # the title spells the brand as the vendor does ("Yonex" -> "YONEX",

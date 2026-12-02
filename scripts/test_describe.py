@@ -174,6 +174,18 @@ def test_long_image_text_is_cut_at_a_block():
     ("일본산", ["원산지 / 미얀마"], None, "sources disagree"),                  # Callaway 11092759396 (2026-11-21)
     ("일본산", ["인도어 연습장용"], "Japan", None),                             # 인도어 (indoor) is no India
     ("한국산", ["터키블루 / 네이비"], "Korea", None),                           # 터키블루 (turquoise) is no Turkey
+    # 2026-12-02 (the headcover pilot of 5 of 50002819): West Style's crochet poodle driver cover 8505137539, row
+    # "터키" and "Made in Turkey" in its text: Turkey. 터키 only as a whole row or 제조국 cell, never a colour or stone
+    ("터키", [], "Turkey", None),
+    ("터키", ["Made in Turkey\nHandmade\nMaterial: acrylic yarn"], "Turkey", None),
+    (None, ["Made in Turkey\n\nMade in Turkey\nHandmade"], "Turkey", None),
+    (None, ["MADE IN TÜRKIYE"], "Turkey", None),
+    (None, ["제조국 : 터키"], "Turkey", None),
+    ("중국산", ["색상: 터키블루 / 핑크"], "China", None),                       # must not match: the colour
+    ("중국산", ["포인트 장식: 터키석 비즈"], "China", None),                     # must not match: the stone
+    ("터키블루", [], None, "hedged"),                                          # a colour in the row is no country
+    (None, ["제조국: 터키석 장식 / 중국"], "China", None),                       # the stone after a label
+    (None, ["Made in Korea. Turkey design pom-pom"], "Korea", None),          # turkey only as the window's first word
 ])
 def test_origin_is_stated_only_when_the_sources_name_one_country(row, texts, country, why):
     got, note = D.origin(row, texts)

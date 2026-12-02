@@ -1,0 +1,15 @@
+{
+ "format": "dictionary/1",
+ "kind": "spec_label",
+ "backed_up": "2026-12-02T06:25:10Z",
+ "entries": {
+  "개수": "Quantity",
+  "모델명": "Model Name",
+  "브랜드": "Brand",
+  "소재": "Material",
+  "용도": "Fits",
+  "원산지": "Country of Origin",
+  "제조사": "Manufacturer",
+  "형태": "Style"
+ }
+}

@@ -1,0 +1,636 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102327338:10272402198",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 2 trimmed"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "선택"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  },
+  {
+   "code": "description_tiles_include_banners",
+   "detail": "notice_1.jpg, notice_2.jpg, notice_3.jpg, notice_4.jpg, 2024_notice_1.jpg, 2024_notice_2.jpg, 2024_event_1.jpg, 2024_event_2.jpg, notice_5.jpg, notice_6.jpg, delivery_1.jpg, delivery_2.jpg"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/pp_golf/products/10272402198",
+  "channel_no": "102327338",
+  "product_id": "10272402198",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "ADOONGA 아둥가 캐릭터 우드/유틸 헤드커버",
+  "brand_ko": "아둥가",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "선택",
+    "values_ko": [
+     "후드집업_레드",
+     "후드집업_핑크",
+     "데블_그린"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"후드집업_레드\"]",
+    "naver_variant_id": "40911418098",
+    "options_ko": [
+     "후드집업_레드"
+    ],
+    "price_krw": 31800,
+    "price_usd": "31.80",
+    "sku": "FW-1de3ce6ac71ec9753ae18e7c",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"후드집업_핑크\"]",
+    "naver_variant_id": "40911418099",
+    "options_ko": [
+     "후드집업_핑크"
+    ],
+    "price_krw": 31800,
+    "price_usd": "31.80",
+    "sku": "FW-8802c6efcdbcafcbc37b9c10",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"데블_그린\"]",
+    "naver_variant_id": "40911418101",
+    "options_ko": [
+     "데블_그린"
+    ],
+    "price_krw": 31800,
+    "price_usd": "31.80",
+    "sku": "FW-880654af5b69f375c7f9e5e1",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 31800,
+   "original_krw": 31800,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "도담스포츠"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "아둥가"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리에스테르"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "우드용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.77,
+   "count": 13
+  },
+  "reviews": [
+   {
+    "id": "5110516647",
+    "score": 5,
+    "text_ko": "너믄 긔여워요. 우드 유틸 다 잘맞아요",
+    "created_at": "2026-11-20T01:52:55Z",
+    "writer": "baby****",
+    "photos": [
+     "collected/50002788-fixtures/images/10272402198/fairwardgolf-review-image-e99e5aaf908f2093.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 78,
+    "text_original_ko": "너믄 긔여워요~~우드 유틸 다 잘맞아요"
+   },
+   {
+    "id": "5110515395",
+    "score": 5,
+    "text_ko": "너무 긔여워요. 우드도 유틸도 잘맞네요",
+    "created_at": "2026-11-20T01:51:36Z",
+    "writer": "baby****",
+    "photos": [
+     "collected/50002788-fixtures/images/10272402198/fairwardgolf-review-image-c004ca56097331a3.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 79,
+    "text_original_ko": "너무 긔여워요~~우드도 유틸도 잘맞네요"
+   },
+   {
+    "id": "4968914856",
+    "score": 5,
+    "text_ko": "드라이버 우드 유틸 다 맞췄네요",
+    "created_at": "2026-05-05T08:20:27Z",
+    "writer": "mi****",
+    "photos": [
+     "collected/50002788-fixtures/images/10272402198/fairwardgolf-review-image-85931f92a489b4a3.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/10272402198/fairwardgolf-review-avatar-94db2446e9e6a0fd.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 78,
+    "text_original_ko": "드라이버 우드 유틸 ㅎㅎ 다 맞췄네요"
+   },
+   {
+    "id": "4941082589",
+    "score": 5,
+    "text_ko": "원하는사이즈와",
+    "created_at": "2026-03-28T23:09:04Z",
+    "writer": "4647****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 21,
+    "text_original_ko": "원하는사이즈와빠른배송",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4851249721",
+    "score": 5,
+    "text_ko": "너무너무 이뻐요. 드라이버 커버도 살꺼예요",
+    "created_at": "2025-11-28T09:40:56Z",
+    "writer": "limo*****",
+    "photos": [
+     "collected/50002788-fixtures/images/10272402198/fairwardgolf-review-image-60a447825921d32a.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 59,
+    "text_original_ko": "너무너무 이뻐요..드라이버 커버도 살꺼예요"
+   },
+   {
+    "id": "4835961085",
+    "score": 5,
+    "text_ko": "생각한 만큼의 고퀄리티 제품 구매해서 너무 좋습니다.",
+    "created_at": "2025-11-06T03:13:05Z",
+    "writer": "ijja****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/10272402198/fairwardgolf-review-avatar-2d3797a98422f0f5.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 25
+   },
+   {
+    "id": "4794616291",
+    "score": 5,
+    "text_ko": "일단은 유틸 커버가 너무 귀엽고 이뻐요 대만족",
+    "created_at": "2025-08-31T13:29:24Z",
+    "writer": "your*****",
+    "photos": [
+     "collected/50002788-fixtures/images/10272402198/fairwardgolf-review-image-ac76f8356338bb10.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 79,
+    "text_original_ko": "배송도 빠르고 일단은 유틸 커버가 너무 귀엽고 이뻐요 대만족ㅋㅋㅋ",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4542456600",
+    "score": 5,
+    "text_ko": "귀여워요 와이프한테 뺏길뻔.",
+    "created_at": "2024-08-23T07:31:39Z",
+    "writer": "flov***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/10272402198/fairwardgolf-review-avatar-3c39953489263cdd.webp",
+    "tier": "small",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 23,
+    "text_original_ko": "귀여워요 와이프한테 뺏길뻔......"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/10272402198/fairwardgolf-10272402198-001-141f22a1174f0e4b.webp",
+    "sha256": "141f22a1174f0e4b67a50088f7038288c5e84dc771f12da2a98094c09a33aacd",
+    "width": 600,
+    "height": 600
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 5000,
+   "policy_text": "100,000원 이상 구매 시 무료 / 제주 추가 3,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20261105_194/17938446700889Nszy_JPEG/p-10222891354-s-4-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20261105_115/1793844670087NdPpS_JPEG/p-10222891354-s-4-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20261105_20/17938446700880QY0E_JPEG/p-10222891354-s-4-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20261105_75/17938446700866PJzK_JPEG/p-10222891354-s-4-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20261105_156/17938446700872IdSm_JPEG/p-10222891354-s-4-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20261105_211/1793844670088kcQGp_JPEG/p-10222891354-s-4-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20261105_193/1793844670086qsAna_JPEG/p-10222891354-s-4-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20261105_281/17938446701319oILv_JPEG/p-10222891354-s-4-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20261105_146/1793844670146xcKhe_JPEG/p-10222891354-s-4-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20261105_80/1793844670160sjaiJ_JPEG/p-10222891354-s-4-A-9.jpg",
+   "https://shop-phinf.pstatic.net/20261105_281/1793844670200zDx8J_JPEG/p-10222891354-s-4-A-10.jpg",
+   "https://shop-phinf.pstatic.net/20261105_245/17938446701965orEQ_JPEG/p-10222891354-s-4-A-11.jpg",
+   "https://shop-phinf.pstatic.net/20261105_107/1793844670197uvECN_JPEG/p-10222891354-s-4-A-12.jpg"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:f3ef7fe6f5e13ed5",
+   "kind": "title",
+   "ko": "ADOONGA 아둥가 캐릭터 우드/유틸 헤드커버"
+  },
+  {
+   "id": "brand:ec11204b7ca4ebda",
+   "kind": "brand",
+   "ko": "아둥가"
+  },
+  {
+   "id": "option_name:8d1a750c9351d1b8",
+   "kind": "option_name",
+   "ko": "선택"
+  },
+  {
+   "id": "option_value:c8f1af686683feed",
+   "kind": "option_value",
+   "ko": "후드집업_레드"
+  },
+  {
+   "id": "option_value:b2c3aa1bbece5716",
+   "kind": "option_value",
+   "ko": "후드집업_핑크"
+  },
+  {
+   "id": "option_value:c53c0449799720c0",
+   "kind": "option_value",
+   "ko": "데블_그린"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:e1b52ddf478e05e7",
+   "kind": "spec_value",
+   "ko": "도담스포츠"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:ec11204b7ca4ebda",
+   "kind": "spec_value",
+   "ko": "아둥가"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:6e2d175cb134fc18",
+   "kind": "spec_value",
+   "ko": "폴리에스테르"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:90141ac2a295ab98",
+   "kind": "spec_value",
+   "ko": "우드용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:a284223371925ed2",
+   "kind": "review",
+   "ko": "너믄 긔여워요. 우드 유틸 다 잘맞아요"
+  },
+  {
+   "id": "review:67ad0031cfdc3ae6",
+   "kind": "review",
+   "ko": "너무 긔여워요. 우드도 유틸도 잘맞네요"
+  },
+  {
+   "id": "review:7c66dd7baf29d561",
+   "kind": "review",
+   "ko": "드라이버 우드 유틸 다 맞췄네요"
+  },
+  {
+   "id": "review:e70009ba616a91cf",
+   "kind": "review",
+   "ko": "원하는사이즈와"
+  },
+  {
+   "id": "review:35c18ade219cf7b2",
+   "kind": "review",
+   "ko": "너무너무 이뻐요. 드라이버 커버도 살꺼예요"
+  },
+  {
+   "id": "review:d3d6340bffc276ef",
+   "kind": "review",
+   "ko": "생각한 만큼의 고퀄리티 제품 구매해서 너무 좋습니다."
+  },
+  {
+   "id": "review:c776af286f80f909",
+   "kind": "review",
+   "ko": "일단은 유틸 커버가 너무 귀엽고 이뻐요 대만족"
+  },
+  {
+   "id": "review:9f33d12dfb29c839",
+   "kind": "review",
+   "ko": "귀여워요 와이프한테 뺏길뻔."
+  }
+ ]
+}

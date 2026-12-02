@@ -1,0 +1,1195 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 226554,
+   "height": 1040,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_300/1763902781154L7ent_JPEG/SAV_251123162426_1.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "POODLE",
+       "y": 103
+      },
+      {
+       "conf": 0.994,
+       "text": "HEAD COVER",
+       "y": 203
+      }
+     ],
+     "y0": 0,
+     "y1": 1040
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 85954,
+   "height": 810,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_229/1763902793194io0Dy_JPEG/SAV_251123162426_2.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.987,
+       "text": "어디에서도 볼수없는!",
+       "y": 167
+      },
+      {
+       "conf": 1.0,
+       "text": "필드위의시선강탈",
+       "y": 225
+      },
+      {
+       "conf": 0.985,
+       "text": "몽실몽실한 푸들이 당신의 클럽을 지켜드립니다.",
+       "y": 380
+      },
+      {
+       "conf": 0.92,
+       "text": "한 번 꽃아두면 누구든",
+       "y": 438
+      },
+      {
+       "conf": 0.925,
+       "text": "“이거 어디서 샀어요?”",
+       "y": 505
+      },
+      {
+       "conf": 0.978,
+       "text": "하고 묻게 되는 포인트 아이템!",
+       "y": 598
+      }
+     ],
+     "y0": 0,
+     "y1": 810
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 349500,
+   "height": 890,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_25/1763902799797qj0Iy_JPEG/SAV_251123162426_3.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "압도적인 / 존재감!",
+       "y": 47
+      },
+      {
+       "conf": 0.999,
+       "text": "Handmade",
+       "y": 77
+      },
+      {
+       "conf": 0.998,
+       "text": "Head Cover",
+       "y": 167
+      }
+     ],
+     "y0": 0,
+     "y1": 890
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 2662981,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260828_172/1787890548759L32sy_JPEG/1+(%EC%A0%9C%ED%92%88+%EC%97%B0%EC%B6%9C).jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2155007,
+   "height": 1496,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251117_1/1763390158572eoRU1_JPEG/SE-da914bbe-54a3-4653-a9a4-bdfdf8be4ac0.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1496
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1389101,
+   "height": 1206,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251117_88/1763390270291NS3K8_JPEG/SE-a4ef91f3-4d83-4866-a46d-f9be7c17bd55.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1206
+    }
+   ],
+   "status": "read",
+   "width": 1045
+  },
+  {
+   "bytes": 592333,
+   "height": 813,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251117_174/1763390117451TYD6d_JPEG/SE-1b18e7e8-eb99-43c6-ab78-022b506d90b6.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 813
+    }
+   ],
+   "status": "read",
+   "width": 675
+  },
+  {
+   "bytes": 323975,
+   "height": 582,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251117_10/17633901399748PF98_JPEG/SE-90a0bec4-ad4d-4159-8f60-b5a5083fb106.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.573,
+       "text": "ct",
+       "y": 503
+      }
+     ],
+     "y0": 0,
+     "y1": 582
+    }
+   ],
+   "status": "read",
+   "width": 490
+  },
+  {
+   "bytes": 407081,
+   "height": 1290,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_71/1763902833284ru04w_JPEG/SAV_251123162426_4.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "Made in / Turkey",
+       "y": 922
+      },
+      {
+       "conf": 0.961,
+       "text": "Materials : Yarn",
+       "y": 1001
+      },
+      {
+       "conf": 0.987,
+       "text": "고급 원사로 촘촘히 커스팀으로 제작된 텍스처!",
+       "y": 1104
+      },
+      {
+       "conf": 0.99,
+       "text": "클럽을 완벽히 감싸는 탄탄한 니트 구조까지~",
+       "y": 1157
+      }
+     ],
+     "y0": 0,
+     "y1": 1290
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 328017,
+   "height": 1460,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_166/1763902911224w5UhR_JPEG/SAV_251123162426_5.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.852,
+       "text": "×××",
+       "y": 61
+      },
+      {
+       "conf": 0.982,
+       "text": "골프백에 꽃아두기만 해도 분위기를 환하게 바꾸는 아이템",
+       "y": 114
+      },
+      {
+       "conf": 0.972,
+       "text": "Crochet Poodlle Club Cover",
+       "y": 179
+      }
+     ],
+     "y0": 0,
+     "y1": 1460
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 391314,
+   "height": 1939,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_101/17639029342786ikXg_JPEG/SAV_251123162426_6.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "해외 고객님들의",
+       "y": 70
+      },
+      {
+       "conf": 0.986,
+       "text": "REAL REVIEW",
+       "y": 151
+      },
+      {
+       "conf": 1.0,
+       "text": "Perfect!",
+       "y": 627
+      },
+      {
+       "conf": 0.987,
+       "text": "I love it so much. Looks / I love it so much!",
+       "y": 692
+      },
+      {
+       "conf": 0.924,
+       "text": "just like my dogs and the / This crochet poodle club",
+       "y": 733
+      },
+      {
+       "conf": 0.957,
+       "text": "quality is perfect! / head cover stays on",
+       "y": 777
+      },
+      {
+       "conf": 0.967,
+       "text": "great and looks eerily like",
+       "y": 843
+      },
+      {
+       "conf": 0.944,
+       "text": "my dog. I love it so",
+       "y": 887
+      },
+      {
+       "conf": 0.998,
+       "text": "much!",
+       "y": 934
+      },
+      {
+       "conf": 0.998,
+       "text": "Love it!",
+       "y": 1329
+      },
+      {
+       "conf": 0.967,
+       "text": "Just opened my birthday / love this so much!",
+       "y": 1391
+      },
+      {
+       "conf": 0.979,
+       "text": "present. Looks exactly / I can't say enough how",
+       "y": 1438
+      },
+      {
+       "conf": 0.949,
+       "text": "like my poodlle. Love it / much I love my crochet",
+       "y": 1482
+      },
+      {
+       "conf": 0.957,
+       "text": "The quality is great and it / golf cover.",
+       "y": 1524
+      },
+      {
+       "conf": 0.97,
+       "text": "fits my club perfectly. / It's a great quality",
+       "y": 1569
+      },
+      {
+       "conf": 0.988,
+       "text": "crochet cover that acts",
+       "y": 1639
+      },
+      {
+       "conf": 0.972,
+       "text": "as a wine cozy when my",
+       "y": 1687
+      },
+      {
+       "conf": 0.976,
+       "text": "husband's not golfing!",
+       "y": 1724
+      }
+     ],
+     "y0": 0,
+     "y1": 1939
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 46170,
+   "height": 545,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_35/1763902949172WvLVp_JPEG/SAV_251123162426_7.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "필드에서 사진 찍히는 확률 200%증가",
+       "y": 212
+      },
+      {
+       "conf": 0.998,
+       "text": "4color",
+       "y": 309
+      },
+      {
+       "conf": 0.979,
+       "text": "Brown , Grey, Black, White",
+       "y": 389
+      }
+     ],
+     "y0": 0,
+     "y1": 545
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 229350,
+   "height": 830,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_121/1763902949241pcvEQ_JPEG/SAV_251123162426_8.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "LOVE POODLE",
+       "y": 689
+      },
+      {
+       "conf": 0.972,
+       "text": "사랑하는 나의 푸들과 함께 라운딩하세요",
+       "y": 755
+      }
+     ],
+     "y0": 0,
+     "y1": 830
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 433492,
+   "height": 568,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230506_125/1683355717866riDsQ_JPEG/SE-217c7bbf-6700-4ec2-897e-6fb2a764a81c.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 568
+    }
+   ],
+   "status": "read",
+   "width": 459
+  },
+  {
+   "bytes": 252558,
+   "height": 399,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230506_92/1683355707532koq6p_JPEG/SE-34c6e48e-fd96-4432-997b-3f2b7fbed948.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 399
+    }
+   ],
+   "status": "read",
+   "width": 321
+  },
+  {
+   "bytes": 156522,
+   "height": 418,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230506_267/1683355382812F44xu_JPEG/SE-bfd1f263-2618-4f67-9519-0b7c0b926d11.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 418
+    }
+   ],
+   "status": "read",
+   "width": 422
+  },
+  {
+   "bytes": 90085,
+   "height": 514,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230506_56/1683355665961sSPK7_JPEG/07.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 514
+    }
+   ],
+   "status": "read",
+   "width": 743
+  },
+  {
+   "bytes": 31371,
+   "height": 480,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_150/1763902949196WGQQd_JPEG/SAV_251123162426_9.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.931,
+       "text": "유틸커버는 / \"하이브리드' / \"페어웨이 우드'",
+       "y": 184
+      },
+      {
+       "conf": 0.999,
+       "text": "모두 호환가능합니다.",
+       "y": 245
+      }
+     ],
+     "y0": 0,
+     "y1": 480
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 201798,
+   "height": 1007,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260115_256/1768450684220VLmQM_JPEG/01_(2).jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1007
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 218414,
+   "height": 1033,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260115_269/1768450684224VJnOR_JPEG/02.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1033
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 147108,
+   "height": 1120,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_77/1763902949237nfLWD_JPEG/SAV_251123162426_10.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "DRIVER & UTILITY",
+       "y": 190
+      },
+      {
+       "conf": 0.964,
+       "text": "보기만 해도 미소가 나오는 ‘행복폭발'",
+       "y": 816
+      },
+      {
+       "conf": 0.985,
+       "text": "몽글몽글한 털과 초롱초롱한 눈망울!",
+       "y": 907
+      },
+      {
+       "conf": 0.985,
+       "text": "라운딩 시작하기 전부터 기분이 좋아지는",
+       "y": 957
+      },
+      {
+       "conf": 0.995,
+       "text": "귀여움 그 자체입니다.",
+       "y": 1011
+      }
+     ],
+     "y0": 0,
+     "y1": 1120
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 2517288,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260828_141/1787890516568hcyP7_JPEG/2+(%EC%A0%9C%ED%92%88+%EC%97%B0%EC%B6%9C).jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1988495,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260828_134/1787890838391YowVO_JPEG/userImage1+(%EC%A0%9C%ED%92%88+%EC%97%B0%EC%B6%9C)+(4).jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.869,
+       "text": "10",
+       "y": 908
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 43600,
+   "height": 469,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241010_254/1728544532507553N7_JPEG/01.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 469
+    }
+   ],
+   "status": "read",
+   "width": 291
+  },
+  {
+   "bytes": 506537,
+   "height": 1026,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250515_183/1747300846988L5Syj_JPEG/SE-f92fb841-bf43-46ea-bcaf-04ad5e32f0cb.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.572,
+       "text": "HXTR",
+       "y": 495
+      },
+      {
+       "conf": 0.926,
+       "text": "if lod",
+       "y": 708
+      },
+      {
+       "conf": 0.547,
+       "text": "ARAW",
+       "y": 849
+      }
+     ],
+     "y0": 0,
+     "y1": 1026
+    }
+   ],
+   "status": "read",
+   "width": 541
+  },
+  {
+   "bytes": 1980644,
+   "height": 1842,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260105_136/1767598637150oVslV_JPEG/SE-7355b32e-de1c-449d-8dd9-21b0658e8bda.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "+",
+       "y": 1240
+      },
+      {
+       "conf": 0.999,
+       "text": "+",
+       "y": 1380
+      }
+     ],
+     "y0": 0,
+     "y1": 1842
+    }
+   ],
+   "status": "read",
+   "width": 1218
+  },
+  {
+   "bytes": 52867,
+   "height": 492,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_125/1763902949238zA5PR_JPEG/SAV_251123162426_12.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.948,
+       "text": "골프백에 잘 들어가요~",
+       "y": 137
+      },
+      {
+       "conf": 0.996,
+       "text": "부피감이작다!",
+       "y": 192
+      },
+      {
+       "conf": 0.98,
+       "text": "일반 / 인형모양의 커버보다 훨~씬 부피감이 작아",
+       "y": 313
+      },
+      {
+       "conf": 0.962,
+       "text": "골프백에 / 무난하게 잘 들어갑니다.",
+       "y": 366
+      }
+     ],
+     "y0": 0,
+     "y1": 492
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 3487757,
+   "height": 1708,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260105_221/1767598295678SY6Qs_JPEG/SE-7ca34e00-3763-4d4d-835a-75efb08d00ec.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.55,
+       "text": "-",
+       "y": 1331
+      }
+     ],
+     "y0": 0,
+     "y1": 1708
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 105435,
+   "height": 366,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230506_130/1683354419783HpXRq_JPEG/05.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 366
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 344330,
+   "height": 1505,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260828_290/1787882447755MupoY_JPEG/01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.904,
+       "text": "01 / 푸들 드란이버커버 / 02 / 푸들 드란이버커버",
+       "y": 431
+      },
+      {
+       "conf": 0.959,
+       "text": "(브라운) / (그레이)",
+       "y": 464
+      },
+      {
+       "conf": 0.958,
+       "text": "© Crochet Driver Cover / © Crochet Driver Cover",
+       "y": 532
+      },
+      {
+       "conf": 0.935,
+       "text": "©Materials : Yarn / ©Materials : Yarn",
+       "y": 563
+      },
+      {
+       "conf": 0.51,
+       "text": "© Custom Handmade / © / Custom Handmade",
+       "y": 594
+      },
+      {
+       "conf": 0.958,
+       "text": "©Made in Turkey / ©Made in Turkey",
+       "y": 623
+      },
+      {
+       "conf": 1.0,
+       "text": "139,000원 / 139,000원",
+       "y": 697
+      },
+      {
+       "conf": 0.915,
+       "text": "03 / 푸들 드라이버커버 / 04 / 푸들 드란이버커버",
+       "y": 1188
+      },
+      {
+       "conf": 0.906,
+       "text": "(블랙) / (화이트)",
+       "y": 1215
+      },
+      {
+       "conf": 0.973,
+       "text": "© Crochet Driver Cover / © Crochet Driver Cover",
+       "y": 1292
+      },
+      {
+       "conf": 0.945,
+       "text": "©Materials:Yarn / ©Materials : Yarn",
+       "y": 1322
+      },
+      {
+       "conf": 0.955,
+       "text": "©Custom Handmade / © Custom Handmade",
+       "y": 1352
+      },
+      {
+       "conf": 0.962,
+       "text": "©Made in Turkey / ©Made in Turkey",
+       "y": 1379
+      },
+      {
+       "conf": 0.999,
+       "text": "139,000원 / 139,000원",
+       "y": 1460
+      }
+     ],
+     "y0": 0,
+     "y1": 1505
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 988868,
+   "height": 4634,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260109_121/1767949175763VeMDW_JPEG/01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "01",
+       "y": 52
+      },
+      {
+       "conf": 0.961,
+       "text": "드라이버커버 (브라운)",
+       "y": 193
+      },
+      {
+       "conf": 0.945,
+       "text": "CROCHET POODLE DOG GOLF CLUB COVER",
+       "y": 289
+      }
+     ],
+     "y0": 0,
+     "y1": 1449
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.83,
+       "text": "Fitleist",
+       "y": 448
+      },
+      {
+       "conf": 0.749,
+       "text": "Fitleist",
+       "y": 513
+      },
+      {
+       "conf": 0.781,
+       "text": "Sitleist",
+       "y": 557
+      },
+      {
+       "conf": 0.787,
+       "text": "PARAY",
+       "y": 1533
+      },
+      {
+       "conf": 0.792,
+       "text": "tH",
+       "y": 1824
+      }
+     ],
+     "y0": 1449,
+     "y1": 3611
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.826,
+       "text": "DX",
+       "y": 453
+      },
+      {
+       "conf": 0.975,
+       "text": "Volvik",
+       "y": 822
+      }
+     ],
+     "y0": 3611,
+     "y1": 4634
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 819813,
+   "height": 4634,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260109_17/1767949175769LWLLA_JPEG/02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "02",
+       "y": 53
+      },
+      {
+       "conf": 0.962,
+       "text": "드라이버커버 (그레이)",
+       "y": 193
+      },
+      {
+       "conf": 0.966,
+       "text": "CROCHET POODLE DOG GOLF CLUB COVER",
+       "y": 288
+      }
+     ],
+     "y0": 0,
+     "y1": 1449
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.546,
+       "text": "K / K",
+       "y": 134
+      },
+      {
+       "conf": 0.997,
+       "text": "orMade",
+       "y": 353
+      },
+      {
+       "conf": 0.549,
+       "text": "TIE",
+       "y": 406
+      },
+      {
+       "conf": 0.873,
+       "text": "Sileist",
+       "y": 572
+      },
+      {
+       "conf": 0.905,
+       "text": "Fitleist",
+       "y": 651
+      },
+      {
+       "conf": 0.886,
+       "text": "jayrorMade",
+       "y": 1666
+      }
+     ],
+     "y0": 1449,
+     "y1": 3611
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.928,
+       "text": "DX",
+       "y": 462
+      }
+     ],
+     "y0": 3611,
+     "y1": 4634
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 820407,
+   "height": 4634,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260109_153/1767949176084dsnes_JPEG/03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "03",
+       "y": 53
+      },
+      {
+       "conf": 1.0,
+       "text": "드라이버커버(블랙)",
+       "y": 190
+      },
+      {
+       "conf": 0.976,
+       "text": "CROCHET POODLE DOG GOLF CLUB COVER",
+       "y": 286
+      }
+     ],
+     "y0": 0,
+     "y1": 1439
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.618,
+       "text": "Siceist",
+       "y": 516
+      },
+      {
+       "conf": 0.755,
+       "text": "Titleist",
+       "y": 596
+      }
+     ],
+     "y0": 1439,
+     "y1": 3606
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.818,
+       "text": "m",
+       "y": 730
+      }
+     ],
+     "y0": 3606,
+     "y1": 4634
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 717123,
+   "height": 4634,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260109_23/1767949176081iXKl9_JPEG/04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "04",
+       "y": 54
+      },
+      {
+       "conf": 0.96,
+       "text": "드라이버커버(화이트)",
+       "y": 195
+      },
+      {
+       "conf": 0.966,
+       "text": "CROCHET POODLE DOG GOLF CLUB COVER",
+       "y": 289
+      }
+     ],
+     "y0": 0,
+     "y1": 1456
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.724,
+       "text": "Ticleist",
+       "y": 427
+      },
+      {
+       "conf": 0.835,
+       "text": "Jicleist",
+       "y": 481
+      },
+      {
+       "conf": 0.671,
+       "text": "tH",
+       "y": 1851
+      }
+     ],
+     "y0": 1456,
+     "y1": 3615
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.826,
+       "text": "DX",
+       "y": 454
+      },
+      {
+       "conf": 0.899,
+       "text": "111",
+       "y": 633
+      }
+     ],
+     "y0": 3615,
+     "y1": 4634
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 84830,
+   "height": 404,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_280/1683621194531JGMXR_PNG/%ED%99%94%EB%A9%B4_%EC%BA%A1%EC%B2%98_2023-05-09_112513.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.968,
+       "text": "WEST",
+       "y": 53
+      },
+      {
+       "conf": 0.904,
+       "text": "STYLE",
+       "y": 61
+      },
+      {
+       "conf": 0.969,
+       "text": "Crochet / poodle",
+       "y": 69
+      },
+      {
+       "conf": 0.979,
+       "text": "Golf / club / Cover",
+       "y": 105
+      },
+      {
+       "conf": 0.889,
+       "text": "This sweet / poodle golf head / covers",
+       "y": 132
+      },
+      {
+       "conf": 0.859,
+       "text": "provides great / protectionf / for your / clubs.",
+       "y": 147
+      },
+      {
+       "conf": 0.955,
+       "text": "WESTSIYLE.CO.KR",
+       "y": 173
+      },
+      {
+       "conf": 0.722,
+       "text": "@f",
+       "y": 189
+      }
+     ],
+     "y0": 0,
+     "y1": 404
+    }
+   ],
+   "status": "read",
+   "width": 247
+  }
+ ],
+ "key": "fairwardgolf:naver:500029125:8505137539",
+ "links_sha256": "5b99b25cbdbf3086ea8707de6ef85e2fa956c9a779f22d4d0540e36a6867d282",
+ "product_id": "8505137539",
+ "seconds": 52.0,
+ "skipped": []
+}

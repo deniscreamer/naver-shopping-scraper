@@ -762,7 +762,8 @@ in one place, the category's `character_ip` rule of `listing_title_rules.json` (
 - `tokens`: the characters and their owners (Disney, Mickey, Pooh, Toy Story, Marvel, Star Wars, Snoopy / Peanuts,
   Sanrio and Hello Kitty / Kuromi / My Melody / Cinnamoroll / Pompompurin, Pokemon / Pikachu, Super Mario / Nintendo,
   짱구, 도라에몽, Totoro / Ghibli, 원피스, 슬램덩크, SpongeBob, Minions, Kakao Friends / Ryan / 춘식이, Line Friends / BT21,
-  잔망루피, 뽀로로, 펭수, Pinkfong, 둘리, 케로로, Rilakkuma, Moomin, Miffy ...). Left out or bound because they name other
+  잔망루피, 뽀로로, 펭수, Pinkfong, 둘리, 케로로, Rilakkuma, Moomin, Miffy ...), and a famous company's trademark on novelty
+  goods (스타벅스 / Starbucks, 베어리스타, 2026-12-02: 13703999627 of a reseller). Left out or bound because they name other
   things: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone,
   마리오 alone, 카카오 alone (카카오페이); 아이언맨 not before 즈, 라이언 not after 브 / 클 / 크 / 그 / 트, 미키 not before 모토.
 - The title screen (`listing_filter`) leaves out a title naming one, `unless` a license word (정품, 라이선스, 라이센스,
@@ -774,8 +775,8 @@ in one place, the category's `character_ip` rule of `listing_title_rules.json` (
   from 4 letters ("스타 워즈", not "미니 언더" / "그 루트로"), and a `titleOnly` token (원피스, also a dress) never there
   (the review of 2026-12-01). A license: a license word in
   the title (a licensee brand there is not enough: a no-name seller writes it too), a `licensors` name (the licensors,
-  Korea's licensees such as 대원미디어, 아이코닉스, the licensee golf brands) or a character itself in the brand, maker
-  or importer row, or a `page_evidence` match in the rows, the description or the images (라이선스, 정식 수입 / 계약,
+  Korea's licensees such as 대원미디어, 아이코닉스, the licensee golf brands) in the brand, maker or importer row (the row
+  naming the character or trademark itself is no license since 2026-12-02: any reseller fills it), or a `page_evidence` match in the rows, the description or the images (라이선스, 정식 수입 / 계약,
   공식 라이선스 / 굿즈 / 상품, official licensed, 정품 인증 스티커, 홀로그램 스티커, © Disney). A bare 정품 in the description
   is no license (sellers' boilerplate: 100% 정품). Without a license: held `character_license_unknown` (Held codes), or
   the option values naming one left out beside plain ones (note `character_ip_variants_left_out`); with one: note

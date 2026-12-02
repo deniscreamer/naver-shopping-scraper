@@ -152,7 +152,7 @@ The owner's rules (`shopify_payload.py`):
   2026-11-17: "whichever came first stays"): the store's oldest product's spelling, else the brand dictionary's
   (the dictionary keeps a brand's first spelling too: `translation_dicts.brand_spelling`; PING stays PING, Yonex
   stays Yonex, 2026-11-09), else the model's (a run remembers each new vendor for its next products); the
-  title spells the brand as the vendor; a title without its brand gets it in front (not the tenant's name). Handle from the title (ASCII, the brand in front; a taken handle
+  title spells the brand as the vendor; a title without its brand gets it in front (not the tenant's name); a title opening with only the brand's first word(s) has them replaced by the whole brand ("Collis Bullis 11 ..." with brand "Collis Golf", 2026-12-02; not a generic word such as Golf, Men's). Handle from the title (ASCII, the brand in front; a taken handle
   gets `-2`, `-3`; an update keeps the shop's handle, `--rehandle` sets the new one with a redirect).
 - **Price**: per variant from `shop_pricing.Policy.quote` (see PRICE.md, The price). In a shop with the delivery
   rule (fairwardgolf, the owner 2026-11-11) the price holds the purchase, the duty, the delivery and the margin,

@@ -147,6 +147,9 @@ EXPECTED = {
     "11206677153": ("laser-rangefinders",),
     # the brand guard's fixtures (2026-11-30, brand_fallback.contradicted_lead): WOOAH junior set and FINCHLEY wedges
     "11723634037": ("junior-clubs-sets",), "13830310368": (),
+    # 50002819 character head covers, the pilot of 5 (2026-12-02): the Starbucks cover held (character_license_unknown)
+    "13268697570": ("character-headcovers",), "13273705428": ("character-headcovers",),
+    "8505137539": ("character-headcovers",), "10272402198": ("character-headcovers",), "13703999627": (),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
 BAGS = {"lightweight-stand-bags", "travel-covers", "boston-shoe-compartment-bags"}   # the first bag fixture (6502624011,
@@ -189,7 +192,7 @@ def test_fixture_sets_go_to_their_sections(name):
     assert got["tags"] == list(dict.fromkeys(t for x in got["leaves"] for t in x["tags"]))   # one product, all tags
     for leaf in got["leaves"]:
         parent = "apparel" if leaf["leaf"] in APPAREL else "bags" if leaf["leaf"] in BAGS \
-            else "accessories" if leaf["leaf"] == "laser-rangefinders" else "clubs"
+            else "accessories" if leaf["leaf"] in ("laser-rangefinders", "character-headcovers") else "clubs"
         assert leaf["tags"] == [f"fairwardgolf:leaf:{leaf['leaf']}", f"fairwardgolf:parent:{parent}", "fairwardgolf:showcase"]
 
 

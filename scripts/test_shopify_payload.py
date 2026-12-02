@@ -32,3 +32,22 @@ def test_a_title_made_under_the_shops_name_takes_the_brand_found_later():
     en = sp.English({"en": {sp.text_id("title", "t"): "Fairward Golf Men's Complete Golf Club Set",
                             sp.text_id("brand", "b"): "Fairward Golf"}})
     assert sp.title_vendor(product, en, tenant="Fairward Golf")[0] == "Fairward Golf Men's Complete Golf Club Set"
+
+
+def test_a_title_opening_with_the_brands_first_word_takes_the_whole_brand():
+    """2026-12-02 (the headcover pilot, 13268697570): brand "Collis Golf", the model's title "Collis Bullis 11 ..."
+    became "Collis Golf Collis Bullis 11 ..."; a one-word brand or a title opening with another word is untouched."""
+    import shopify_payload as sp
+
+    def tv(title, brand):
+        en = sp.English({"en": {sp.text_id("title", "t"): title, sp.text_id("brand", "b"): brand}})
+        return sp.title_vendor({"title_ko": "t", "brand_ko": "b"}, en)[0]
+    assert tv("Collis Bullis 11 Character Driver Head Cover", "Collis Golf") == \
+        "Collis Golf Bullis 11 Character Driver Head Cover"
+    assert tv("Bullis 11 Character Driver Head Cover", "Collis Golf") == \
+        "Collis Golf Bullis 11 Character Driver Head Cover"
+    assert tv("Col Bullis Driver Cover", "Collis Golf") == "Collis Golf Col Bullis Driver Cover"     # no word match
+    assert tv("Honma Golf Beres Driver", "Honma Golf") == "Honma Golf Beres Driver"
+    assert tv("FILA SN Women's Golf Complete Set", "FILA Golf") == "FILA Golf SN Women's Golf Complete Set"
+    assert tv("Golf Club Complete Set for Outdoor Activities", "GOLF BALL") == \
+        "GOLF BALL Golf Club Complete Set for Outdoor Activities"                        # a generic word stays

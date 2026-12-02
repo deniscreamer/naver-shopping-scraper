@@ -195,7 +195,7 @@ COUNTRIES = {"일본": "Japan", "중국": "China", "미국": "USA", "베트남":
              "파키스탄": "Pakistan", "필리핀": "Philippines", "튀르키예": "Turkey",
              "myanmar": "Myanmar", "bangladesh": "Bangladesh", "cambodia": "Cambodia", "sri lanka": "Sri Lanka",
              "pakistan": "Pakistan", "philippines": "Philippines"}
-# not 인도 (인도어, indoor) nor 터키 (터키블루, turquoise): words of golf texts
+# not 인도 (인도어, indoor) nor 터키 (터키블루, turquoise): words of golf texts (터키 as a whole row: _TURKEY_ROW_RE)
 # "국산" / "국내산" / "국내생산" / "국내제조" (made in this country: Korea) only as a word's start, and never of a material
 # ("국산원단 수입완제품": Korean fabric, an imported garment): 중국산, 외국산 and 수입국산 are not (the owner, 2026-11-19:
 # 106 products with a 국산 origin row, 52 of them published, had lost "Made in Korea")
@@ -205,6 +205,13 @@ _COUNTRY_RE = re.compile("(?<![가-힣])(?:" + "|".join(map(re.escape, DOMESTIC)
                          + "|".join(
     sorted(map(re.escape, set(COUNTRIES) - set(DOMESTIC)), key=len, reverse=True)), re.I)
 _ORIGIN_RE = re.compile(r"제조국|원산지|원산국|생산국|made\s+in", re.I)
+# Turkey, 2026-12-02 (the headcover pilot of 5 of 50002819: West Style's crochet poodle driver cover 8505137539, 원산지
+# row "터키" and "Made in Turkey" in its text, said "origin not stated (hedged)"). 터키 is no word of COUNTRIES
+# (터키블루, 터키색, 터키그린: turquoise; 터키석: the stone): read as Turkey only as the WHOLE value of a 원산지 / 제조국
+# row ("터키", "터키산"), and the English "turkey" / "türkiye" only as the first word of a made-in / 제조국 window
+_TURKEY_ROW_RE = re.compile(r"\s*터키\s*(?:산)?\s*")
+_TURKEY_CELL_RE = re.compile(r"^[\s:：|/\-]*터키\s*(?:산)?(?![가-힣A-Za-z])")
+_TURKEY_EN_RE = re.compile(r"^[\s:：|/\-]*(?:turkey|t[üu]rkiye)\b", re.I)     # the window's first word
 _FOREIGN_RE = "|".join(sorted(map(re.escape, (k for k in COUNTRIES if HANGUL_RE.search(k) and k not in DOMESTIC)),
                               key=len, reverse=True))
 _UNSURE_RE = re.compile(r"아닌|아님|아닙|변동|변경|상이|다를|기타|제\s*3\s*국|조립|등|외\s*\d+\s*(?:개\s*)?국|외\s*제"
@@ -302,7 +309,7 @@ def origin(row: str | None, texts: list[str], agency: bool = False) -> tuple[str
     if other_row:
         row = None
     if row:
-        found["row"] = _countries(row)
+        found["row"] = _countries(row) or ({"Turkey"} if _TURKEY_ROW_RE.fullmatch(row) else set())   # 8505137539
         unsure = bool(_UNSURE_RE.search(row)) or not found["row"]         # a country this table does not know
     for text in texts:
         for m in _ORIGIN_RE.finditer(text or ""):
@@ -310,6 +317,8 @@ def origin(row: str | None, texts: list[str], agency: bool = False) -> tuple[str
                 continue
             window = text[m.end():m.end() + ORIGIN_WINDOW].split("\n\n")[0]
             got = _countries(window.split("(")[0]) or _countries(window)    # "중국 (일본 정식 유통제품)": China
+            if _TURKEY_EN_RE.match(window) or (_ORIGIN_CELL_RE.match(m.group(0)) and _TURKEY_CELL_RE.match(window)):
+                got = got | {"Turkey"}                                      # "Made in Turkey" (8505137539)
             if got:
                 found.setdefault("text", set()).update(got)
             if got or re.search("변경|변동|상이", window):                  # "제조국: 변동될 수 있음": nobody knows

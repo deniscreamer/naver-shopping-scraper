@@ -1,0 +1,765 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500029125:8505137539",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 1 trimmed"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "선택"
+  },
+  {
+   "code": "paid_addons_left_out",
+   "detail": "4 paid add-ons"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/weststyle/products/8505137539",
+  "channel_no": "500029125",
+  "product_id": "8505137539",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "웨스트스타일 푸들 골프 드라이버 커버 유틸리티 우드 클럽 캐릭터 강아지 인형 헤드커버",
+  "brand_ko": "웨스트스타일",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "선택",
+    "values_ko": [
+     "푸들 드라이버커버(브라운)",
+     "푸들 드라이버커버(그레이)",
+     "푸들 드라이버커버(블랙)",
+     "푸들 드라이버커버(화이트)"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"01.푸들 드라이버커버(브라운)\"]",
+    "naver_variant_id": "48911991642",
+    "options_ko": [
+     "푸들 드라이버커버(브라운)"
+    ],
+    "price_krw": 139000,
+    "price_usd": "139.00",
+    "sku": "FW-aca1a082d25f2806b34c9ad2",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"02.푸들 드라이버커버(그레이)\"]",
+    "naver_variant_id": "48911991644",
+    "options_ko": [
+     "푸들 드라이버커버(그레이)"
+    ],
+    "price_krw": 139000,
+    "price_usd": "139.00",
+    "sku": "FW-067a4dc8b063973e8bec324e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"03.푸들 드라이버커버(블랙)\"]",
+    "naver_variant_id": "48911991645",
+    "options_ko": [
+     "푸들 드라이버커버(블랙)"
+    ],
+    "price_krw": 139000,
+    "price_usd": "139.00",
+    "sku": "FW-a1c6a68bf9d14a4c92eaf7b4",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"04.푸들 드라이버커버(화이트)\"]",
+    "naver_variant_id": "48911991647",
+    "options_ko": [
+     "푸들 드라이버커버(화이트)"
+    ],
+    "price_krw": 139000,
+    "price_usd": "139.00",
+    "sku": "FW-a62fc498acf9f04ff8372dd6",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 35,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 139000,
+   "original_krw": 139000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "웨스트스타일"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "웨스트스타일"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "터키"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "기타, 니트"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "드라이버용, 우드용, 세트"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.87,
+   "count": 38
+  },
+  "reviews": [
+   {
+    "id": "4552593329",
+    "score": 5,
+    "text_ko": "집에 갈색흑색 푸들두분이 있어 같은색으로 구입하려 했는데 품절이라 고민하다 샀더니 너무너무 예쁘네요 갈색도 사고싶어요. 기존있던 드라이버 개버가 너무커서 닫기 힘든데 이건 사이즈도 좋고 정말이뻐요 세트로나옴 좋겠어요",
+    "created_at": "2024-09-06T01:33:54Z",
+    "writer": "ralr*****",
+    "photos": [
+     "collected/50002788-fixtures/images/8505137539/fairwardgolf-review-image-b8181e5451b2a660.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 98,
+    "text_original_ko": "집에 갈색흑색 푸들두분이 있어 같은색으로 구입하려 했는데 품절이라 고민하다 샀더니 너무너무 예쁘네요 갈색도 사고싶어요~~기존있던 드라이버 개버가 너무커서 닫기 힘든데 이건 사이즈도 좋고 정말이뻐요 세트로나옴 좋겠어요"
+   },
+   {
+    "id": "4260029200",
+    "score": 5,
+    "text_ko": "깜찍하고 앙증맞은 인형이 너무 이쁘네요\n보는 친구들마다 칭찬하고 부러워해요.\n눈에 띄니 찾기도 쉽고 커버면에서도 굿이예요\n예쁘고 실용성 좋아요 잘산것같습니다",
+    "created_at": "2023-05-25T16:08:03Z",
+    "writer": "ekdu*****",
+    "photos": [
+     "collected/50002788-fixtures/images/8505137539/fairwardgolf-review-image-993815625dc417a2.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 92,
+    "text_original_ko": "깜찍하고 앙증맞은 인형이 너무 이쁘네요\n보는 친구들마다 칭찬하고 부러워해요^^\n눈에 띄니 찾기도 쉽고 커버면에서도 굿이예요\n예쁘고 실용성 좋아요 잘산것같습니다"
+   },
+   {
+    "id": "5109675059",
+    "score": 5,
+    "text_ko": "저희집 강아지랑 똑같이 생겨서 볼 때마다 웃음이 나고\n진짜 시선 강탈이라 보는 사람 누구나 한마디씩 하네요.\n넘 귀엽고 나만의 포인트가 되는 드라이버 커버에요.\n잘 쓰고 있어요",
+    "created_at": "2026-11-18T23:08:26Z",
+    "writer": "m3****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/8505137539/fairwardgolf-review-avatar-3de5dca39ab8205f.webp",
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 77,
+    "text_original_ko": "저희집 강아지랑 똑같이 생겨서 볼 때마다 웃음이 나고\n진짜 시선 강탈이라 보는 사람 누구나 한마디씩 하네요ㅋㅋ\n넘 귀엽고 나만의 포인트가 되는 드라이버 커버에요~\n잘 쓰고 있어요ㅎㅎ"
+   },
+   {
+    "id": "5109657600",
+    "score": 5,
+    "text_ko": "이거 진짜 너무 귀엽더라구여\n다들 처음엔 신기하게봤는데 계속 보더니 볼매라면서 구매하더라구여\n저도 만족하면서 쓰고있어요",
+    "created_at": "2026-11-18T22:07:36Z",
+    "writer": "hyg3***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/8505137539/fairwardgolf-review-avatar-536041659cd2a976.webp",
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 33,
+    "text_original_ko": "이거 진짜 너무 귀엽더라구여ㅋㅋ\n다들 처음엔 신기하게봤는데 계속 보더니 볼매라면서 구매하더라구여ㅋㅋ\n저도 만족하면서 쓰고있어요ㅎㅎ"
+   },
+   {
+    "id": "5109567367",
+    "score": 5,
+    "text_ko": "복슬복슬한 털 디테일이 살아 있어서 멀리서 보면 진짜 흰색 푸들이 가방 안에서 얼굴을 빼꼼 내밀고 있는 것처럼 보일 정도로 귀여워요. 니트 넥 부분이 길고 쫀쫀하게 감싸줘서 이동할 때 헤드가 흔들리거나 흠집 날 걱정도 없어서 만족요!",
+    "created_at": "2026-11-18T13:59:11Z",
+    "writer": "o3oa***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/8505137539/fairwardgolf-review-avatar-c1fdb7ed882b0e2e.webp",
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 83,
+    "text_original_ko": "​복슬복슬한 털 디테일이 살아 있어서 멀리서 보면 진짜 흰색 푸들이 가방 안에서 얼굴을 빼꼼 내밀고 있는 것처럼 보일 정도로 귀여워요ㅎㅎ 니트 넥 부분이 길고 쫀쫀하게 감싸줘서 이동할 때 헤드가 흔들리거나 흠집 날 걱정도 없어서 만족요!"
+   },
+   {
+    "id": "5108537874",
+    "score": 5,
+    "text_ko": "너무너무 잘쓰고있어요\n댕댕이 커버라서 완전 귀엽고 딱 맞게 잘들어가서\n벗겨질 일도 없고 멀리서봐도 내 골프채인게 바로 찾을 수 있어서 좋더라구요. 잘 쓰고 있어요!",
+    "created_at": "2026-11-17T10:34:18Z",
+    "writer": "jc****",
+    "photos": [],
+    "avatar": null,
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 76,
+    "text_original_ko": "너무너무 잘쓰고있어요 \n댕댕이 커버라서 완전 귀엽고 딱 맞게 잘들어가서 \n벗겨질 일도 없고 멀리서봐도 내 골프채인게 바로 찾을 수 있어서 좋더라구요 ~ 잘 쓰고 있어요 !"
+   },
+   {
+    "id": "5108503996",
+    "score": 5,
+    "text_ko": "정말좋네여\n디자인깔끔하고 가격댜비 구성\n아주좋아여 다음에도\n생각한것보다 고퀄이라서 놀람\n너무 귀여워서 완전 제스탈이영",
+    "created_at": "2026-11-17T10:01:05Z",
+    "writer": "xogl****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/8505137539/fairwardgolf-review-avatar-0431d772361d3b64.webp",
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 53,
+    "text_original_ko": "정말좋네여\n디자인깔끔하고 가격댜비 가성비 구성\n아주좋아여 다음에도 여기서 사려구요\n생각한것보다 고퀄이라서 놀람 ㅋㅋ\n너무 귀여워서 완전 제스탈이영 ㅎㅎ",
+    "text_cut": [
+     "seller",
+     "shipping"
+    ]
+   },
+   {
+    "id": "5065442826",
+    "score": 5,
+    "text_ko": "라운딩 나갈 때 끼우고 갔더니\n다들 귀엽다고 난리네요.\n완전 인기만점 ><\n부드러운 재질이라 자꾸 만지고 싶은 느낌!\n딱딱한 골프백에 귀여움 한스푼 넣어서\n더 좋은 것 같아요 가을 겨울 찬바람 불때는\n날씨에 맞게 요런 털 아이템 장착하면 좋은 거 같아요",
+    "created_at": "2026-09-15T13:03:00Z",
+    "writer": "east********",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/8505137539/fairwardgolf-review-avatar-c2f7a9f7fd528b88.webp",
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 84,
+    "text_original_ko": "라운딩 나갈 때 끼우고 갔더니 \n다들 귀엽다고 난리네요 ㅎㅎ \n완전 인기만점 ><\n부드러운 재질이라 자꾸 만지고 싶은 느낌!\n딱딱한 골프백에 귀여움 한스푼 넣어서\n더 좋은 것 같아요 가을 겨울 찬바람 불때는\n날씨에 맞게 요런 털 아이템 장착하면 좋은 거 같아요"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-001-13dfadbdd494c22f.webp",
+    "sha256": "13dfadbdd494c22fa81af704a753a6ea78650c7340b25f1e2df21f3c0c8707fa",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-002-f6771d6bb306f353.webp",
+    "sha256": "f6771d6bb306f35351d8ad677bce60a46b986c18f48b693cc5198f9b40c31bfc",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-003-57d2ed75ca6ec85a.webp",
+    "sha256": "57d2ed75ca6ec85a0400fc20284a45a514974d18a4402ea3dbcdb180520c6ea1",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-004-b92ddd752bce7348.webp",
+    "sha256": "b92ddd752bce73486201db95b12416d08a13bb1c1c67c37ed5018bab4c68d941",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-005-f649c00cb4e342fb.webp",
+    "sha256": "f649c00cb4e342fb12d566d7f0fc5efb74fdf2a5330f2659a7389f81bc90be05",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-006-0fd44391bd60632d.webp",
+    "sha256": "0fd44391bd60632d192c10d6730607dc014d6dac45c76a9ea6423ea5e24437b5",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-007-9783b76e0084a1b1.webp",
+    "sha256": "9783b76e0084a1b19b0e5d6bc1db7f121998d1075d99fcc44bae7d576bcf0f8f",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-008-19135c1780a75739.webp",
+    "sha256": "19135c1780a75739f303d927c304bef1680c84d9fd8b9bb72a2a855355472fdf",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-009-361acacde2fc76ed.webp",
+    "sha256": "361acacde2fc76edeeaa2ddbedd6f071d3b47cb63915014f20f1155af73a019a",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/8505137539/fairwardgolf-8505137539-010-4fcd7ad7cab35bda.webp",
+    "sha256": "4fcd7ad7cab35bda2535660595f49722289e37fe96ae76f1531f0c0f1974bf42",
+    "width": 640,
+    "height": 640
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.6052631,
+    "product_average_days": 1.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.4.(금)",
+    "arrival_probability": 94,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "✅ 사랑스런 푸들을 모티브로 커스텀 수작업으로 제작되었으며\n어디에서도 볼수없는 남들과 다른 나만의 커버로 손색이 없는 아이템입니다.\nThis sweet poodle golf head covers\nprovides great protection for your clubs.\n\n● 유틸커버는 추가상품에서 구매가능합니다.\n\nCustom Handmade\n흔하지않은 아이템으로 선물용으로도 완벽합니다.\nGreat gift for Mother's Day, Father's Day, graduation,\nor any gift giving occasion.\nMade in Turkey\n\nMade in Turkey\nHandmade\nMaterials: Yarn",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20251123_300/1763902781154L7ent_JPEG/SAV_251123162426_1.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_229/1763902793194io0Dy_JPEG/SAV_251123162426_2.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_25/1763902799797qj0Iy_JPEG/SAV_251123162426_3.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20260828_172/1787890548759L32sy_JPEG/1+(%EC%A0%9C%ED%92%88+%EC%97%B0%EC%B6%9C).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251117_1/1763390158572eoRU1_JPEG/SE-da914bbe-54a3-4653-a9a4-bdfdf8be4ac0.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251117_88/1763390270291NS3K8_JPEG/SE-a4ef91f3-4d83-4866-a46d-f9be7c17bd55.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251117_174/1763390117451TYD6d_JPEG/SE-1b18e7e8-eb99-43c6-ab78-022b506d90b6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251117_10/17633901399748PF98_JPEG/SE-90a0bec4-ad4d-4159-8f60-b5a5083fb106.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_71/1763902833284ru04w_JPEG/SAV_251123162426_4.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_166/1763902911224w5UhR_JPEG/SAV_251123162426_5.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_101/17639029342786ikXg_JPEG/SAV_251123162426_6.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_35/1763902949172WvLVp_JPEG/SAV_251123162426_7.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_121/1763902949241pcvEQ_JPEG/SAV_251123162426_8.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20230506_125/1683355717866riDsQ_JPEG/SE-217c7bbf-6700-4ec2-897e-6fb2a764a81c.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230506_92/1683355707532koq6p_JPEG/SE-34c6e48e-fd96-4432-997b-3f2b7fbed948.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230506_267/1683355382812F44xu_JPEG/SE-bfd1f263-2618-4f67-9519-0b7c0b926d11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230506_56/1683355665961sSPK7_JPEG/07.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_150/1763902949196WGQQd_JPEG/SAV_251123162426_9.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20260115_256/1768450684220VLmQM_JPEG/01_(2).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260115_269/1768450684224VJnOR_JPEG/02.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_77/1763902949237nfLWD_JPEG/SAV_251123162426_10.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20260828_141/1787890516568hcyP7_JPEG/2+(%EC%A0%9C%ED%92%88+%EC%97%B0%EC%B6%9C).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260828_134/1787890838391YowVO_JPEG/userImage1+(%EC%A0%9C%ED%92%88+%EC%97%B0%EC%B6%9C)+(4).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20241010_254/1728544532507553N7_JPEG/01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20250515_183/1747300846988L5Syj_JPEG/SE-f92fb841-bf43-46ea-bcaf-04ad5e32f0cb.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260105_136/1767598637150oVslV_JPEG/SE-7355b32e-de1c-449d-8dd9-21b0658e8bda.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20251123_125/1763902949238zA5PR_JPEG/SAV_251123162426_12.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20260105_221/1767598295678SY6Qs_JPEG/SE-7ca34e00-3763-4d4d-835a-75efb08d00ec.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230506_130/1683354419783HpXRq_JPEG/05.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260828_290/1787882447755MupoY_JPEG/01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260109_121/1767949175763VeMDW_JPEG/01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260109_17/1767949175769LWLLA_JPEG/02.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260109_153/1767949176084dsnes_JPEG/03.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260109_23/1767949176081iXKl9_JPEG/04.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230509_280/1683621194531JGMXR_PNG/%ED%99%94%EB%A9%B4_%EC%BA%A1%EC%B2%98_2023-05-09_112513.png?type=w848"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:398b2ea609759365",
+   "kind": "title",
+   "ko": "웨스트스타일 푸들 골프 드라이버 커버 유틸리티 우드 클럽 캐릭터 강아지 인형 헤드커버"
+  },
+  {
+   "id": "brand:edb38aa1fb96e988",
+   "kind": "brand",
+   "ko": "웨스트스타일"
+  },
+  {
+   "id": "option_name:8d1a750c9351d1b8",
+   "kind": "option_name",
+   "ko": "선택"
+  },
+  {
+   "id": "option_value:cabf2c9a6f35e7c5",
+   "kind": "option_value",
+   "ko": "푸들 드라이버커버(브라운)"
+  },
+  {
+   "id": "option_value:32c70dd5992c55a6",
+   "kind": "option_value",
+   "ko": "푸들 드라이버커버(그레이)"
+  },
+  {
+   "id": "option_value:2f6a5a8dab266132",
+   "kind": "option_value",
+   "ko": "푸들 드라이버커버(블랙)"
+  },
+  {
+   "id": "option_value:72a66fbc58d18b53",
+   "kind": "option_value",
+   "ko": "푸들 드라이버커버(화이트)"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:edb38aa1fb96e988",
+   "kind": "spec_value",
+   "ko": "웨스트스타일"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:3e35df70de927ae2",
+   "kind": "spec_value",
+   "ko": "터키"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:06d077879571d3d6",
+   "kind": "spec_value",
+   "ko": "기타, 니트"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:192cddc08ffa2fb0",
+   "kind": "spec_value",
+   "ko": "드라이버용, 우드용, 세트"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:75d2623cbf747a9e",
+   "kind": "review",
+   "ko": "집에 갈색흑색 푸들두분이 있어 같은색으로 구입하려 했는데 품절이라 고민하다 샀더니 너무너무 예쁘네요 갈색도 사고싶어요. 기존있던 드라이버 개버가 너무커서 닫기 힘든데 이건 사이즈도 좋고 정말이뻐요 세트로나옴 좋겠어요"
+  },
+  {
+   "id": "review:4095f660cb06b27f",
+   "kind": "review",
+   "ko": "깜찍하고 앙증맞은 인형이 너무 이쁘네요\n보는 친구들마다 칭찬하고 부러워해요.\n눈에 띄니 찾기도 쉽고 커버면에서도 굿이예요\n예쁘고 실용성 좋아요 잘산것같습니다"
+  },
+  {
+   "id": "review:99a52ec18d3a3262",
+   "kind": "review",
+   "ko": "저희집 강아지랑 똑같이 생겨서 볼 때마다 웃음이 나고\n진짜 시선 강탈이라 보는 사람 누구나 한마디씩 하네요.\n넘 귀엽고 나만의 포인트가 되는 드라이버 커버에요.\n잘 쓰고 있어요"
+  },
+  {
+   "id": "review:3deef1ed793e1907",
+   "kind": "review",
+   "ko": "이거 진짜 너무 귀엽더라구여\n다들 처음엔 신기하게봤는데 계속 보더니 볼매라면서 구매하더라구여\n저도 만족하면서 쓰고있어요"
+  },
+  {
+   "id": "review:c3d5c7f3b4c9c030",
+   "kind": "review",
+   "ko": "복슬복슬한 털 디테일이 살아 있어서 멀리서 보면 진짜 흰색 푸들이 가방 안에서 얼굴을 빼꼼 내밀고 있는 것처럼 보일 정도로 귀여워요. 니트 넥 부분이 길고 쫀쫀하게 감싸줘서 이동할 때 헤드가 흔들리거나 흠집 날 걱정도 없어서 만족요!"
+  },
+  {
+   "id": "review:dd71b76a79fe2c81",
+   "kind": "review",
+   "ko": "너무너무 잘쓰고있어요\n댕댕이 커버라서 완전 귀엽고 딱 맞게 잘들어가서\n벗겨질 일도 없고 멀리서봐도 내 골프채인게 바로 찾을 수 있어서 좋더라구요. 잘 쓰고 있어요!"
+  },
+  {
+   "id": "review:71894cf4708c925b",
+   "kind": "review",
+   "ko": "정말좋네여\n디자인깔끔하고 가격댜비 구성\n아주좋아여 다음에도\n생각한것보다 고퀄이라서 놀람\n너무 귀여워서 완전 제스탈이영"
+  },
+  {
+   "id": "review:05fe3892c773ded3",
+   "kind": "review",
+   "ko": "라운딩 나갈 때 끼우고 갔더니\n다들 귀엽다고 난리네요.\n완전 인기만점 ><\n부드러운 재질이라 자꾸 만지고 싶은 느낌!\n딱딱한 골프백에 귀여움 한스푼 넣어서\n더 좋은 것 같아요 가을 겨울 찬바람 불때는\n날씨에 맞게 요런 털 아이템 장착하면 좋은 거 같아요"
+  }
+ ]
+}

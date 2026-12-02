@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 34 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 35 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -329,13 +329,14 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     2026-11-29: the row of 50002790 (golf Boston bags with a shoe compartment) to 31, its own defaults_version 31;
     its pilot of 5: the default box from the stated bodies and an own_box block, to 32. 2026-11-29: the row of
     50002814 (laser rangefinders) to 33, its own defaults_version 33. 2026-12-01: the row of 50002819 (character
-    head covers) to 34, its own defaults_version 34."""
+    head covers) to 34, its own defaults_version 34; 2026-12-02 its pilot of 5: the driver box and kind small_cover,
+    to 35."""
     table = load_table()
-    assert table["version"] == 34 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 35 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 34}
+        "50002814": 33, "50002819": 35}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -1111,13 +1112,22 @@ def test_the_character_headcovers_row_and_its_set_kinds():
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
     assert got == {"product_weight_g": (60, 180, 400), "package_weight_g": (150, 350, 700),
-                   "package_length_mm": (180, 270, 380), "package_width_mm": (120, 180, 280),
-                   "package_height_mm": (60, 100, 180)}
+                   "package_length_mm": (180, 330, 380), "package_width_mm": (120, 160, 280),
+                   "package_height_mm": (60, 90, 180)}
     assert (row["approved_by"], row["approved_at"], row["defaults_version"], row["unit"]) == \
-        ("agent", "2026-12-01", 34, "set")
+        ("agent", "2026-12-02", 35, "set")
     set_title = "캐릭터 헤드커버 드라이버 우드 유틸 3종 세트"
     assert (default_kind(row, set_title, "3종 세트") or {}).get("kind") == "set"
     assert (default_kind(row, set_title, "블랙") or {}).get("kind") == "set"
     assert default_kind(row, set_title, "드라이버 커버") is None            # one club of the set: one cover
     assert (default_kind(row, "동물 캐릭터 아이언 커버 9개 세트", None) or {}).get("kind") == "iron_set"
     assert default_kind(row, "고양이 드라이버 클럽 동물 커버 여성 선물용 기념품", None) is None
+    # 2026-12-02, the pilot of 5's pages: a driver cover is 32 cm long (Collys 13268697570): 33 x 16 x 9 cm; a wood,
+    # hybrid or putter cover alone a smaller box; a driver word anywhere keeps the driver's
+    small = "ADOONGA 아둥가 캐릭터 우드/유틸 헤드커버"
+    assert (default_kind(row, small, "지퍼후드_레드") or {}).get("kind") == "small_cover"
+    assert (default_kind(row, "콜리스 유틸리티커버 불리스11 캐릭터 헤드커버", "네이비") or {}).get("kind") == "small_cover"
+    assert default_kind(row, "콜리스 드라이버커버 불리스11 캐릭터 헤드커버", "네이비") is None
+    assert default_kind(row, "웨스트스타일 푸들 골프 드라이버 커버 유틸리티 우드 클럽 캐릭터 강아지 인형 헤드커버",
+                        "푸들 드라이버커버(브라운)") is None
+    assert (default_kind(row, "캐릭터 헤드커버 드라이버 우드 유틸 3종 세트", None) or {}).get("kind") == "set"
