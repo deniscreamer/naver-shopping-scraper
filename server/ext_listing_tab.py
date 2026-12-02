@@ -183,6 +183,9 @@ def open_tab(query, sort=ext_listing.SORT):
                     raise ext_product.PageBlocked(f"wall: {why}")
                 raise ext_product.AdapterError(f"adapter error: {why}")
             _session.update(total=batches[0].get("total"), pending=batches, first=batches[0].pop("_first", None))
+            if batches[0].get("_refused"):       # the default order ends at the page's own refused batch (2026-12-02)
+                ext_listing.log(f"listing tab {sid}: {batches[0].pop('_refused')}: the listing ends at batch "
+                                f"{len(batches)}")
             ext_listing.log(f"listing tab {sid} open for {query!r}: tab {tab}, order {sort}, "
                             f"total {batches[0].get('total')}")
             return _take()

@@ -131,11 +131,13 @@ def test_default_order_takes_the_embedded_first_batch_and_no_sort_click(monkeypa
     assert bridge.calls == ["captures"]                                       # no query / click of a sort button
 
 
-def test_default_order_stops_on_a_refused_load_batch_or_no_embedded_batch(monkeypatch):
+def test_default_order_ends_at_a_refused_load_batch_and_stops_with_no_embedded_batch(monkeypatch):
+    """2026-12-02: the page's own batch 2 refused HTTP 418 while loading: the listing is the first batch only."""
     first = {"cursor": 1, "hasMore": True, "total": 10, "data": []}
     monkeypatch.setattr(ext_listing.composite, "first_batch", lambda html: first if html == "PAGE" else None)
     batches, why = ext_listing.default_listing(Captures([{"status": 418, "body": "<html>ban</html>"}]), 7, "PAGE")
-    assert batches is None and why == "default-order batch refused: HTTP 418"
+    assert why is None and len(batches) == 1 and batches[0]["hasMore"] is False         # ends at the first batch
+    assert batches[0]["_refused"] == "batch 2 refused: HTTP 418"
     batches, why = ext_listing.default_listing(Captures([]), 7, "OTHER")
     assert batches is None and why.startswith("no first batch")
 

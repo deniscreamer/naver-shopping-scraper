@@ -156,7 +156,8 @@ def sort_listing(bridge, tab, out_dir, sort=SORT):
 def default_listing(bridge, tab, html):
     """The search tab in the page's own order (no sort click) -> ([its first batch, ...], None) or (None, why): the
     HTML's embedded first batch, then any batch the page fetched while loading (one with the first batch's cursor or
-    an earlier one dropped). A refused answer among them: no listing, as for the sorted one."""
+    an earlier one dropped). A refused answer among them ends the listing at the batches before it (hasMore false,
+    `_refused` on the first batch)."""
     first = composite.first_batch(html)
     if not isinstance(first, dict) or not isinstance(first.get("data"), list):
         log("STOP: no embedded first batch in the search page")
@@ -165,8 +166,13 @@ def default_listing(bridge, tab, html):
     for capture in got:
         parsed = composite.batch_from_answer(capture.get("body"))
         if capture.get("status") != 200 or parsed is None:
-            log(f"default-order batch refused: {json.dumps(refused_detail(capture, got), ensure_ascii=False)}")
-            return None, f"default-order batch refused: HTTP {capture.get('status')}"
+            # 2026-12-02 (the owner: a pilot of 5 from the first batch): a batch the page fetched by itself while
+            # loading refused ends the listing at the batches read so far, never a retry
+            log(f"default-order batch refused, the listing ends at batch {len(batches)}: "
+                f"{json.dumps(refused_detail(capture, got), ensure_ascii=False)}")
+            batches[-1]["hasMore"] = False
+            batches[0]["_refused"] = f"batch {len(batches) + 1} refused: HTTP {capture.get('status')}"
+            break
         if _cursor(parsed) > _cursor(batches[-1]):
             batches.append(parsed)
     first_note = {"url": "embedded in the search page", "cards": len(first.get("data") or []),
@@ -501,6 +507,8 @@ def walk(bridge, query, out_dir, max_batches, keep_tab, summary, sort=SORT):
         summary["stop"] = why
         return finish(summary, out_dir, 3 if "refused" in why else 1)
     summary["first_batch"] = pending[0].pop("_first", None)
+    if pending[0].get("_refused"):                # the default order: the page's own next batch refused (2026-12-02)
+        summary["refused"] = pending[0].pop("_refused")
     code = 0                                      # answers the page fetched after the sort click (or load) are kept
     try:
         while pending:
