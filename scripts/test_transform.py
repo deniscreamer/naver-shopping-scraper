@@ -2096,3 +2096,13 @@ def test_a_used_variant_left_out_keeps_the_picklist_battery():
     assert any(n["code"] == "off_section_variants_left_out" and "중고" in n["detail"] for n in p["notes"])
     assert p["product"]["power"]["batteries"] == "built_in"
     assert "batteries_removed" not in {n["code"] for n in p["notes"]}
+
+
+def test_a_head_brand_row_counts_only_when_the_title_names_head():
+    """2026-12-02, the character headcovers' 30: 4golf's 브랜드 row 헤드 on covers whose titles say 헤드 only in 헤드커버 /
+    헤드 카바 (13675255720, 13655732752): no brand; a title naming HEAD keeps it."""
+    from transform import _HEAD_NAMED, _HEAD_ROW
+    assert _HEAD_ROW.match("헤드(자체제작 상품)") and _HEAD_ROW.match(" HEAD ") and not _HEAD_ROW.match("헤드라인")
+    assert not _HEAD_NAMED.search("골프용품 캐릭터 헤드 카바 선물용 골프 드라이버 커버 할리퀸")
+    assert not _HEAD_NAMED.search("핑크 몬스터 드라이버 헤드커버") and not _HEAD_NAMED.search("헤드스피드 드라이버")
+    assert _HEAD_NAMED.search("헤드 골프백 캐디백") and _HEAD_NAMED.search("HEAD 스피드 골프 드라이버")

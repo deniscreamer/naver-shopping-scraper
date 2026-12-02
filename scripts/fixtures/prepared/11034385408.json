@@ -1,0 +1,307 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500049455:11034385408",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "1 of 1 kept (short 1); 0 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/oncogolf/products/11034385408",
+  "channel_no": "500049455",
+  "product_id": "11034385408",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "골프잇 일본정식수입 츄츄캣 드라이버커버 인형 캐릭터 골프 헤드커버 H353",
+  "brand_ko": "골프잇",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "11034385408",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 97020,
+    "price_usd": "97.02",
+    "sku": "FW-771062d6c040b4cc8d2d3809",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 100,
+      "central": 220,
+      "high": 450,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 300,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 180,
+      "central": 220,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 220,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 97020,
+   "original_krw": 98000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "골프잇"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "골프잇"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "H353"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "일본"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리에스테르"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "드라이버용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "일반형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 1
+  },
+  "reviews": [
+   {
+    "id": "4688275323",
+    "score": 5,
+    "text_ko": "구입 후 너무 만족하는 제품 입니다!\n적극 추천 드려요",
+    "created_at": "2025-03-24T09:43:02Z",
+    "writer": "cjw5***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/11034385408/fairwardgolf-review-avatar-70c9c9600462d963.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 5,
+    "text_original_ko": "구입 후 너무 만족하는 제품 입니다!^^\n\n적극 추천 드려요 ㅎ"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11034385408/fairwardgolf-11034385408-001-3d5d4ad86c4de8a9.webp",
+    "sha256": "3d5d4ad86c4de8a985c8d5c42ad59e4ecab08e9e540a5f3314bade390fa4638b",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 6000,
+   "policy_text": "100,000원 이상 구매 시 무료 / 제주 추가 3,000원, 제주 외 도서지역 추가 6,000원",
+   "lead_time": {
+    "seller_average_days": 1.6956521,
+    "product_average_days": 2.0,
+    "today_cutoff": "12:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.5.(토)",
+    "arrival_probability": 94,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20241023_186/1729644208146qvBv5_JPEG/p-10982266432-s-1-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20241023_13/17296442081474onPW_JPEG/p-10982266432-s-1-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20241023_169/1729644208162vjGGC_JPEG/p-10982266432-s-1-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20241023_267/1729644208150fiYwN_JPEG/p-10982266432-s-1-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20241023_94/1729644208153aJuBv_JPEG/p-10982266432-s-1-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20241023_216/1729644208149HsWes_JPEG/p-10982266432-s-1-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20241023_182/17296442081479RfsE_JPEG/p-10982266432-s-1-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20241023_300/1729644208144jtUJ4_JPEG/p-10982266432-s-1-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20241023_190/1729644208142NEckq_JPEG/p-10982266432-s-1-A-8.jpg",
+   "https://shop-phinf.pstatic.net/20241023_81/1729644208142to9Oy_JPEG/p-10982266432-s-1-A-9.jpg"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:8448452f07b626bf",
+   "kind": "title",
+   "ko": "골프잇 일본정식수입 츄츄캣 드라이버커버 인형 캐릭터 골프 헤드커버 H353"
+  },
+  {
+   "id": "brand:a8c5606c4a6598fb",
+   "kind": "brand",
+   "ko": "골프잇"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:a8c5606c4a6598fb",
+   "kind": "spec_value",
+   "ko": "골프잇"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:0ad27709648fc879",
+   "kind": "spec_value",
+   "ko": "H353"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:da6b9174cdf15e47",
+   "kind": "spec_value",
+   "ko": "일본"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:6e2d175cb134fc18",
+   "kind": "spec_value",
+   "ko": "폴리에스테르"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:aa9897b26762c121",
+   "kind": "spec_value",
+   "ko": "드라이버용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:7aa34366f37ae998",
+   "kind": "spec_value",
+   "ko": "일반형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:5ef1d4bb044803d6",
+   "kind": "review",
+   "ko": "구입 후 너무 만족하는 제품 입니다!\n적극 추천 드려요"
+  }
+ ]
+}

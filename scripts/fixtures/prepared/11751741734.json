@@ -1,0 +1,485 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101661791:11751741734",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (full 2); 0 trimmed"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "옵션"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3000 KRW"
+  },
+  {
+   "code": "gift_hidden",
+   "detail": "무저항 실리콘 롱티"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/gmlsqkwlrjawjdclak/products/11751741734",
+  "channel_no": "101661791",
+  "product_id": "11751741734",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "인형우드커버 유틸 인형드라이버커버 캐릭터 곰돌이 곰인형",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "옵션",
+    "values_ko": [
+     "유틸커버 (단품)",
+     "드라이버커버 (단품)"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"유틸커버 (단품)\"]",
+    "naver_variant_id": "48475604225",
+    "options_ko": [
+     "유틸커버 (단품)"
+    ],
+    "price_krw": 21350,
+    "price_usd": "21.35",
+    "sku": "FW-b13c1bcead98fd9976cf1794",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"드라이버커버 (단품)\"]",
+    "naver_variant_id": "48475604227",
+    "options_ko": [
+     "드라이버커버 (단품)"
+    ],
+    "price_krw": 31350,
+    "price_usd": "31.35",
+    "sku": "FW-393b4dc411fb80faa83a2adf",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 100,
+      "central": 220,
+      "high": 450,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 300,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 180,
+      "central": 220,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 220,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 21350,
+   "original_krw": 35000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "바론티 협력업체"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "바론티"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "국산"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "드라이버용, 우드용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "니트, 기타"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.48,
+   "count": 44
+  },
+  "reviews": [
+   {
+    "id": "4779893541",
+    "score": 2,
+    "text_ko": "아쉬운점이 많아요\n먼저헤드가 들어가질 않아요(반만들어감)\n그래서 솜을 다꺼내버리고 넣었더니 이번엔 인형 목바느질에걸려서\n실밥몇개 뜯었더니 간신히 들어감(걸림여전)",
+    "created_at": "2025-08-08T05:04:34Z",
+    "writer": "jyiy****",
+    "photos": [
+     "collected/50002788-fixtures/images/11751741734/fairwardgolf-review-image-090ae89f17f12f0e.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 92,
+    "text_original_ko": "아쉬운점이 많아요\n먼저헤드가 들어가질 않아요(반만들어감)\n그래서 솜을 다꺼내버리고 넣었더니 이번엔  인형 목바느질에걸려서 ~~ㅠㅠ\n실밥몇개 뜯었더니 간신히 들어감(걸림여전)"
+   },
+   {
+    "id": "4708479633",
+    "score": 5,
+    "text_ko": "곰돌이 완죤 귀염탱이예요. 굿굿!\n다들 너무 귀엽구 어디서득템 했냐궁 난리네요.\n곰돌이 바탕으루 저희 멤버들 이뿐사진 많이 남겼어요. 더 추억있구 의미있는 라운딩 되었어요. 이런 인싸템 많이 올려주세요",
+    "created_at": "2025-04-22T13:46:18Z",
+    "writer": "nok2***",
+    "photos": [
+     "collected/50002788-fixtures/images/11751741734/fairwardgolf-review-image-1176ae759ca856ec.webp",
+     "collected/50002788-fixtures/images/11751741734/fairwardgolf-review-image-893e2c71a33afae1.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 2,
+    "text_grade": "full",
+    "text_quality": 55,
+    "text_original_ko": "곰돌이~완죤 귀염탱이예요~♡굿굿!!\n다들 너무 귀엽구 어디서득템 했냐궁~난리네요^^\n곰돌이 바탕으루 저희 멤버들 이뿐사진 많이 남겼어요~ 더 추억있구 의미있는 라운딩 되었어요^^ 이런 인싸템 많이 올려주세요♡"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-001-0265ae01f78a1e60.webp",
+    "sha256": "0265ae01f78a1e6019f3d0cf95649636afcfe4f529f2de1b116dfc1fe51d3cde",
+    "width": 1024,
+    "height": 1024
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-002-c0ca3f1ccaedffda.webp",
+    "sha256": "c0ca3f1ccaedffda272997721878f568a78fd826557a7e13c54925de246f5848",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-003-069f78b1b428aeec.webp",
+    "sha256": "069f78b1b428aeec0c1240e7b20809523d1df2984b8233ae832b4910e51e5c16",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-004-f021a5134f4bf93a.webp",
+    "sha256": "f021a5134f4bf93a59a53ebf06b6c7c0bed98c8642adf16bf26e4205903d1264",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-005-ee22bed2009f969d.webp",
+    "sha256": "ee22bed2009f969d6571e0902e080f3d082fa2809183b4e0100822ce5b2e42f7",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-006-20e01b8db591e30b.webp",
+    "sha256": "20e01b8db591e30bb6ae571cd144b2977e7c7d01b0c3b14b2c870429974baa77",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-007-6649cd9e84cbf492.webp",
+    "sha256": "6649cd9e84cbf492a7b675f2b7cb5d5138afca1f98bc85a5ac1d4fc27bc05dea",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-008-36ff19bbff156643.webp",
+    "sha256": "36ff19bbff156643e42011da811e0fe6ce2a6a1ce60d56f82212cae273694d08",
+    "width": 1500,
+    "height": 1500
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/11751741734/fairwardgolf-11751741734-009-d8c33cd62a74d15c.webp",
+    "sha256": "d8c33cd62a74d15cb7eb3b838b5e73d1c715d9de0a93087e26bb357089e715b7",
+    "width": 1500,
+    "height": 1500
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 3000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 1.3703704,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.4.(금)",
+    "arrival_probability": 90,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "인형 우드커버 유틸 드라이버 곰인형\n\n드라이버 커버\n카트 타고 흔들려도 단단 고정 ! 💪",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20250926_273/1758817657206YUgBP_GIF/%EA%B3%B0%EC%9D%B8%ED%98%95_GIF.gif?type=wg848",
+   "https://shop-phinf.pstatic.net/20250422_140/1745323147485hNu72_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_1.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_223/1745323155875Eaa0V_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_2.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_118/1745323159761Pij0o_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_3.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_35/1745323162783BM5UF_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_4.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_82/1745323165414fBz6s_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_5.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_246/17453231702770Vude_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_6.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_214/1745323172817pJfOp_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_7.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_49/1745323179768ecxS9_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_8.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_244/1745323182788uW3KW_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_9.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_298/1745323190401llXdX_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_10.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_236/1745323197337GGD7a_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_11.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_17/1745323204749aoWYk_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_12.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_81/1745323210328RXLm7_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_13.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20250422_164/1745323210387DxRfs_JPEG/%EA%B3%B0%EC%9D%B8%ED%98%95_%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84_%EC%BB%A4%EB%B2%84_14.jpeg?type=w848"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:0acb538e5b1164cd",
+   "kind": "title",
+   "ko": "인형우드커버 유틸 인형드라이버커버 캐릭터 곰돌이 곰인형"
+  },
+  {
+   "id": "option_name:cb076d9796f531e2",
+   "kind": "option_name",
+   "ko": "옵션"
+  },
+  {
+   "id": "option_value:f611b538858d5f48",
+   "kind": "option_value",
+   "ko": "유틸커버 (단품)"
+  },
+  {
+   "id": "option_value:9367bf6288ab66c0",
+   "kind": "option_value",
+   "ko": "드라이버커버 (단품)"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:dd37eb17346d2511",
+   "kind": "spec_value",
+   "ko": "바론티 협력업체"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:fb79beb05c4aa890",
+   "kind": "spec_value",
+   "ko": "바론티"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:2c9897140d6cbb96",
+   "kind": "spec_value",
+   "ko": "국산"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:c813a50d9bec606e",
+   "kind": "spec_value",
+   "ko": "드라이버용, 우드용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:809e29bfe8f9b3fb",
+   "kind": "spec_value",
+   "ko": "니트, 기타"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:5a82cc722332b26e",
+   "kind": "review",
+   "ko": "아쉬운점이 많아요\n먼저헤드가 들어가질 않아요(반만들어감)\n그래서 솜을 다꺼내버리고 넣었더니 이번엔 인형 목바느질에걸려서\n실밥몇개 뜯었더니 간신히 들어감(걸림여전)"
+  },
+  {
+   "id": "review:07da66522380bafd",
+   "kind": "review",
+   "ko": "곰돌이 완죤 귀염탱이예요. 굿굿!\n다들 너무 귀엽구 어디서득템 했냐궁 난리네요.\n곰돌이 바탕으루 저희 멤버들 이뿐사진 많이 남겼어요. 더 추억있구 의미있는 라운딩 되었어요. 이런 인싸템 많이 올려주세요"
+  }
+ ]
+}

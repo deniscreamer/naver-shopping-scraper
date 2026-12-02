@@ -165,8 +165,8 @@ def title_vendor(product: dict[str, Any], en: "English", vendors: dict[str, str]
                  tenant: str | None = None) -> tuple[str, str]:
     """(title, vendor): the vendor as the shop spells it, and the title starting with it when the model left the
     brand out (a maker's name; not the tenant's own name for 노브랜드)."""
-    title = clean_title(en("title", product["title_ko"]))
     brand = vendor_name(en("brand", product.get("brand_ko")).strip(), vendors)
+    title = clean_title(en("title", product["title_ko"]), brand)
     if tenant and brand and brand != tenant and title.lower().startswith(tenant.lower() + " "):
         # a title translated while the product had no brand starts with the shop's name (2026-11-15: 24 products
         # got their brand from the description later: "PGM Fairward Golf Men's ..."): the brand takes its place
@@ -234,16 +234,20 @@ def fit_title(title: str, limit: int = TITLE_MAX) -> str:
         out = shorter
 
 
-def clean_title(title: str) -> str:
+def clean_title(title: str, brand: str | None = None) -> str:
     """The translated title without what the prompt sometimes lets through (2026-11-09 pilot): "(Parallel Import)",
-    a word written twice in a row ("Tour Edge Edge"), a code written twice ("BG-100 BG100", "D1 ... D1")."""
+    a word written twice in a row ("Tour Edge Edge"), a code written twice ("BG-100 BG100", "D1 ... D1").
+    A short name the Korean doubles stays (2026-12-02, the headcover pilot of 30: 츄츄 "Choo Choo Cat", 11034385408,
+    went out "Choo Cat"): a word of four letters or fewer, written the same twice, not a word of the brand (given)."""
     title = _IMPORT_RE.sub("", title or "")
+    brand_words = {re.sub(r"[^a-z0-9]", "", w.lower()) for w in (brand or "").split()}
     out: list[str] = []
     seen: set[str] = set()
     for word in title.split():
         key = re.sub(r"[^a-z0-9]", "", word.lower())
         coded = bool(re.search(r"\d", key)) and len(key) >= 2
-        if out and key and key == re.sub(r"[^a-z0-9]", "", out[-1].lower()):
+        if out and key and key == re.sub(r"[^a-z0-9]", "", out[-1].lower()) and not (
+                brand is not None and word == out[-1] and word.isalpha() and len(key) <= 4 and key not in brand_words):
             continue                                       # the same word twice in a row
         if coded and key in seen:
             continue                                       # a model code met before

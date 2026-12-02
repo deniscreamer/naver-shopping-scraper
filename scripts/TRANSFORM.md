@@ -540,6 +540,13 @@ link. The report says how many were dropped. The step is pure: same products in,
 
 ### A brand for every product
 
+- **Words no brand is found by** (2026-12-02, the character headcovers' 30): 폴로 / polo (a garment, 2026-11-29) and
+  헤드 / HEAD (a club's head, 헤드커버) are a brand only by the product's own 브랜드 row, never found in a title or the
+  images; a 브랜드 row 헤드 (also "헤드(자체제작 상품)") counts only when the title names HEAD itself, not 헤드 of 헤드커버 /
+  헤드 카바 (`transform._HEAD_ROW`, `_HEAD_NAMED`: 4golf's covers 13675255720 / 13655732752, the maker row then). A
+  product held `character_license_unknown` gives the shop no brand (`brand_fallback.shop_brands`: 13703999627's
+  스타벅스 had made a raincoat Starbucks by a coffee coupon in its images, 8607316363). Before these, 헤드 was the brand
+  of seven covers by their titles and of ~120 junior and other clubs by "드라이버 헤드" in their images (none resent).
 - **A brand for every product** (the owner, 2026-11-08: the Shopify vendor is never empty; no brand, at least the
   manufacturer). A seller who links no Naver brand leaves no 브랜드 row and no brandName, and Naver then knows none
   anywhere (6 of 143 sets: not in the product answer, the page's answer, the search cards, the notice, the page's
@@ -763,7 +770,9 @@ in one place, the category's `character_ip` rule of `listing_title_rules.json` (
   Sanrio and Hello Kitty / Kuromi / My Melody / Cinnamoroll / Pompompurin, Pokemon / Pikachu, Super Mario / Nintendo,
   짱구, 도라에몽, Totoro / Ghibli, 원피스, 슬램덩크, SpongeBob, Minions, Kakao Friends / Ryan / 춘식이, Line Friends / BT21,
   잔망루피, 뽀로로, 펭수, Pinkfong, 둘리, 케로로, Rilakkuma, Moomin, Miffy ...), and a famous company's trademark on novelty
-  goods (스타벅스 / Starbucks, 베어리스타, 2026-12-02: 13703999627 of a reseller). Left out or bound because they name other
+  goods (스타벅스 / Starbucks, 베어리스타, 2026-12-02: 13703999627 of a reseller); the pilot of 30's review (2026-12-02):
+  Ted (테드, not after 스 / 로 / 포; no Latin "ted": bare it is inside fitted), Harley Quinn (할리퀸), Care Bears
+  (케어베어), Popeye (뽀빠이), Ralph Lauren's Polo Bear (폴로베어; 13052945924 shows it only on its photos: held by hand). Left out or bound because they name other
   things: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone,
   마리오 alone, 카카오 alone (카카오페이); 아이언맨 not before 즈, 라이언 not after 브 / 클 / 크 / 그 / 트, 미키 not before 모토.
 - The title screen (`listing_filter`) leaves out a title naming one, `unless` a license word (정품, 라이선스, 라이센스,

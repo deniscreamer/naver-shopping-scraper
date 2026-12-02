@@ -1,0 +1,398 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:1100184255:13675255720",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "1 of 1 kept (full 1); 0 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/4golf/products/13675255720",
+  "channel_no": "1100184255",
+  "product_id": "13675255720",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "골프선물 캐릭터 인형 헤드카바 선물용 남성여성 골프채 골프 드라이버 커버 핑크 몬스터",
+  "brand_ko": "피앤피코리아",
+  "brand_source": "manufacturer:specs:제조사",
+  "attributes": {
+   "gender": {
+    "value": "unisex",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "title",
+      "value": "unisex",
+      "text": "골프선물 캐릭터 인형 헤드카바 선물용 남성여성 골프채 골프 드라이버 커버 핑크 몬스터"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "캐릭터 골프 헤드커버"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "13675255720",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 149000,
+    "price_usd": "149.00",
+    "sku": "FW-e1fa16f17d35b100beca3c8e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 100,
+      "central": 220,
+      "high": 450,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 300,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 180,
+      "central": 220,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 220,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 149000,
+   "original_krw": 149000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "피앤피코리아"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "헤드"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "골프선물 캐릭터 인형 헤드카바 선물용 남성여성 골프채 골프 드라이버 핑크 몬스터"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "국산"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "기타"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "드라이버용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 1
+  },
+  "reviews": [
+   {
+    "id": "5057933200",
+    "score": 5,
+    "text_ko": "핑크로 주문했는데 품절로 오렌지로 바꿨어요\n근데 잘한 거 같아요.\n오렌지 색이 너무 예쁘네요",
+    "created_at": "2026-09-05T01:33:13Z",
+    "writer": "hele****",
+    "photos": [
+     "collected/50002788-fixtures/images/13675255720/fairwardgolf-review-image-619ea9e23ac08109.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/13675255720/fairwardgolf-review-avatar-3b835cce0f2b3363.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 44,
+    "text_original_ko": "핑크로 주문했는데 품절로 오렌지로 바꿨어요\n근데 잘한 거 같아요~ \n오렌지 색이 너무 예쁘네요"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-001-dc9114ec4bc31c06.webp",
+    "sha256": "dc9114ec4bc31c0637497605e72d347307d57926b2eeef7c24d3539fa17c2b4d",
+    "width": 1500,
+    "height": 2009
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-002-a8d4edc3cda99f15.webp",
+    "sha256": "a8d4edc3cda99f154428d83bf585a8b5e86a74abd787c43d5503b5dc734d8b40",
+    "width": 1500,
+    "height": 2000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-003-bd7185b2904b5c0a.webp",
+    "sha256": "bd7185b2904b5c0a09c55e6ff48ddd6fdc60a9091b86d79670b491cb23719023",
+    "width": 1500,
+    "height": 2000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-004-4a8a13ffcbacca45.webp",
+    "sha256": "4a8a13ffcbacca45dd1cf25ee930f265f91a057384db737ff00f8cbce3156162",
+    "width": 1500,
+    "height": 2000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-005-e71140c2e5cdb8a3.webp",
+    "sha256": "e71140c2e5cdb8a3c670c40aa090515cfb925836a5eb0fb1062b2b33596e4e04",
+    "width": 1500,
+    "height": 2000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-006-324a63a2f602db1f.webp",
+    "sha256": "324a63a2f602db1f93c76a8c9b7ffa6d51200b4121f07fde61a2e312d14d71ee",
+    "width": 1500,
+    "height": 2000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-007-83c689a1825b61e3.webp",
+    "sha256": "83c689a1825b61e3ba87de6c3c8043ba81322f286612eb9d147c15076ece07ff",
+    "width": 1500,
+    "height": 2000
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-008-aa3e3c4acec8ddb6.webp",
+    "sha256": "aa3e3c4acec8ddb6266b20460026bb2444dc81038e32bbbfc5e4b9c6e7ce6eda",
+    "width": 1500,
+    "height": 2000
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/13675255720/fairwardgolf-13675255720-009-fd0d27300b0e3103.webp",
+    "sha256": "fd0d27300b0e31037108c30f9d305607da584f3d229c83a6c202b554db35c160",
+    "width": 1500,
+    "height": 2000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": "70,000원 이상 구매 시 무료",
+   "lead_time": {
+    "seller_average_days": 3.0,
+    "product_average_days": null,
+    "today_cutoff": "15:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "제주/도서산간은 3천원 추가 됩니다 !"
+  },
+  "description_ko": "✨ 핑크 몬스터 드라이버 커버 ✨\n\n🎁 이런 분들께 추천드려요 🎁\n- 개성있는 골프 드라이버 커버를 찾으시는 분\n- 골프용품을 선물하고자 하는 분\n- 화려한 디자인을 선호하시는 분\n\n귀여움과 동시에 실용적인 아이템\n\n귀여운 인형 캐릭터로 제작되어 귀엽고 화려한 분위기를 연출해 줍니다. 밋밋했던 골프채에 포인트를 줄 수 있는 커버를 찾으시는 분에게 추천해 드립니다.\n\n선물용으로 좋은 골프용품\n\n독특하고 개성 넘치는 디자인으로 어디서나 눈에 띄어 존재감을 뽐냅니다. 독특한 헤드 커버를 좋아하는 골퍼에게 선물하기 좋은 아이템입니다.\n\n소중한 골프채를 보호해주는 골프채 커버\n\n드라이버용으로 제작되어 다른 클럽에는 맞지 않을 수 있으니 참고하시길 바랍니다. 골프채 헤드 부분을 보호해주는 커버로 소중한 골프채를 지켜보세요.",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20260721_150/1784624666049TQDlQ_JPEG/IMG_3712_(%EC%A0%9C%ED%92%88_%EC%97%B0%EC%B6%9C)-Photoroom.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260721_120/1784624666030UH3SD_JPEG/IMG_3704.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260721_94/1784624666121AgMqQ_JPEG/IMG_3712-Photoroom.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260721_151/1784624664479zew3b_JPEG/IMG_3716.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260721_21/1784624664850VW7ME_JPEG/IMG_3718.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260721_41/1784624664487ArUFv_JPEG/IMG_3712.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260721_114/1784624664098OfCNq_JPEG/IMG_3713_2.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260721_79/1784624664562iuYyc_JPEG/IMG_3714.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260721_43/1784624664506G3vPh_JPEG/IMG_3715.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260702_277/1782961330142jFlBm_JPEG/IMG_3013.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260702_27/1782961330076THCnz_JPEG/IMG_3014.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260702_28/1782961330001Vv8oo_JPEG/IMG_3015.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260702_262/17829613287632VFxH_JPEG/IMG_3016.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260702_49/1782961329271gP7Wt_JPEG/IMG_3017.JPG?type=w848",
+   "https://shop-phinf.pstatic.net/20260702_274/1782961329495cI5UA_JPEG/IMG_3018.JPG?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "policy",
+    "text": "📦 배송 안내\n배송 택배 : 로젠택배\n배송 비용 : 기본 배송비, 예: 3,000원 (산간벽지나 도서지방은 별도의 추가금액이 발생할 수 있습니다.)\n배송 기간 : 결제 완료 후 영업일 기준 예: 1일~7일 정도 소요됩니다.\n유의 사항 : 재입고 상품은 한달정도 잡아주셔야합니다\n🔄 교환 및 반품 안내\n신청 기간 : 상품을 수령하신 날로부터 7일 이내에 신청해 주셔야 합니다.\n배송 비용 :\n단순 변심으로 인한 교환 및 반품 배송비는 왕복 6,000원입니다.\n상품 불량 및 오배송의 경우 배송비는 쇼핑몰에서 전액 부담합니다.\n접수 방법 : [네이버 페이>결제>교환하기]을 통해 사전 접수 후 상품을 보내주셔야 처리 가능합니다.\n🎁 재입고 안내\n품절이 된 상품은 1주~한달까지 소요기간이 필요할 수 있습니다\n원하시는 상품 중 품절이 된 상품이면 톡톡&카톡&문자로 연락주시면 재입고 신청이 가능합니다\n💬 빠른 문의 안내\n상담 번호: 010-3289-6448\n전화를 받지 못할 경우, [성함/주문번호/문의내용]을 문자로 남겨주세요! 확인하는 대로 가장 빠르게 연락드리겠습니다.\n🚫 교환 및 환불이 불가능한 경우\n고객님의 책임 있는 사유로 상품 등이 멸실 또는 훼손된 경우\n포장을 개봉하였거나 포장이 훼손되어 상품가치가 상실된 경우\n고객님의 사용 또는 일부 소비에 의하여 상품의 가치가 현저히 감소한 경우\n시간의 경과에 의하여 재판매가 곤란할 정도로 상품의 가치가 현저히 감소한 경우"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "title:23cdfbd43f4a587d",
+   "kind": "title",
+   "ko": "골프선물 캐릭터 인형 헤드카바 선물용 남성여성 골프채 골프 드라이버 커버 핑크 몬스터"
+  },
+  {
+   "id": "brand:69306b790a265d89",
+   "kind": "brand",
+   "ko": "피앤피코리아"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:69306b790a265d89",
+   "kind": "spec_value",
+   "ko": "피앤피코리아"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:95aa4e6d71de807a",
+   "kind": "spec_value",
+   "ko": "헤드"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:d9e8d107bc1a39e5",
+   "kind": "spec_value",
+   "ko": "골프선물 캐릭터 인형 헤드카바 선물용 남성여성 골프채 골프 드라이버 핑크 몬스터"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:2c9897140d6cbb96",
+   "kind": "spec_value",
+   "ko": "국산"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:2991f61ced07a61e",
+   "kind": "spec_value",
+   "ko": "기타"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:aa9897b26762c121",
+   "kind": "spec_value",
+   "ko": "드라이버용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:4acdf6143d1d7cb0",
+   "kind": "review",
+   "ko": "핑크로 주문했는데 품절로 오렌지로 바꿨어요\n근데 잘한 거 같아요.\n오렌지 색이 너무 예쁘네요"
+  }
+ ]
+}

@@ -1,0 +1,1963 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101406153:6550551504",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (full 2); 1 trimmed"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "선택"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/kro/products/6550551504",
+  "channel_no": "101406153",
+  "product_id": "6550551504",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "케이로 동물 드라이버 우드 유틸리티 헤드 커버 다양한 애니멀 캐릭터",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "선택",
+    "values_ko": [
+     "1번",
+     "2번",
+     "3번",
+     "4번",
+     "5번",
+     "6번",
+     "7번",
+     "8번",
+     "9번",
+     "10번",
+     "11번",
+     "12번",
+     "13번",
+     "14번",
+     "15번",
+     "16번",
+     "17번",
+     "18번",
+     "19번",
+     "20번",
+     "21번",
+     "22번"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"1번\"]",
+    "naver_variant_id": "22675319279",
+    "options_ko": [
+     "1번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-151fe5c2601a7fc322afc962",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"2번\"]",
+    "naver_variant_id": "22675319280",
+    "options_ko": [
+     "2번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-1ea25b43f69d6ec31c7be1a6",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"3번\"]",
+    "naver_variant_id": "22675319281",
+    "options_ko": [
+     "3번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-e827f3ebf324daad62057294",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"4번\"]",
+    "naver_variant_id": "22675319282",
+    "options_ko": [
+     "4번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-da21f9f5c466c631aab91c5d",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"5번\"]",
+    "naver_variant_id": "22675319283",
+    "options_ko": [
+     "5번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-b70a06f4d52d616fac984975",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"6번\"]",
+    "naver_variant_id": "22675319284",
+    "options_ko": [
+     "6번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-ebf12250e7381a6b9e064aa0",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"7번\"]",
+    "naver_variant_id": "22675319285",
+    "options_ko": [
+     "7번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-0c635e7e3970502558824237",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"8번\"]",
+    "naver_variant_id": "22675319286",
+    "options_ko": [
+     "8번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-0f582e90ed2ec3f60f1c0f93",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"9번\"]",
+    "naver_variant_id": "22675319287",
+    "options_ko": [
+     "9번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-c12809aa001622379552063d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"10번\"]",
+    "naver_variant_id": "22675319288",
+    "options_ko": [
+     "10번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-b881f29431f8bc1e8c7c7cfb",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"11번\"]",
+    "naver_variant_id": "22675319289",
+    "options_ko": [
+     "11번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-0e39397e4df0049f6ce37878",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"12번\"]",
+    "naver_variant_id": "22675319290",
+    "options_ko": [
+     "12번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-861bb7493b8d872fd8b404b2",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"13번\"]",
+    "naver_variant_id": "22675319291",
+    "options_ko": [
+     "13번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-f1290f9a7025ad60cdd835e6",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"14번\"]",
+    "naver_variant_id": "22675319292",
+    "options_ko": [
+     "14번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-174c19d5ecbfbdd8d37dd1d7",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"15번\"]",
+    "naver_variant_id": "22675319293",
+    "options_ko": [
+     "15번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-fcbc925bbc984ad97ab8ed11",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"16번\"]",
+    "naver_variant_id": "22675319294",
+    "options_ko": [
+     "16번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-f45a6c6c5ec6f24eeff34086",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"17번\"]",
+    "naver_variant_id": "22675319295",
+    "options_ko": [
+     "17번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-e5eb28407beb98227df5c405",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"18번\"]",
+    "naver_variant_id": "22675319296",
+    "options_ko": [
+     "18번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-2e5bece3e0ce5d2c92c70b78",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"19번\"]",
+    "naver_variant_id": "22675319297",
+    "options_ko": [
+     "19번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-647ff29eba6964c64205d198",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"20번\"]",
+    "naver_variant_id": "22675319298",
+    "options_ko": [
+     "20번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-510ce34ba8fa1d6d6eb0e728",
+    "available": false,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"21번\"]",
+    "naver_variant_id": "22675319299",
+    "options_ko": [
+     "21번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-c788771265037c883669271d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"22번\"]",
+    "naver_variant_id": "22675319300",
+    "options_ko": [
+     "22번"
+    ],
+    "price_krw": 16800,
+    "price_usd": "16.80",
+    "sku": "FW-f34344c8cc7e3fa7d982514e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 16800,
+   "original_krw": 16800,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "기타"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "드라이버용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.6,
+   "count": 48
+  },
+  "reviews": [
+   {
+    "id": "4678103018",
+    "score": 5,
+    "text_ko": "우드커버로 구매했는데 딱 좋아요\n골프백에 넣어두니 귀여워서 공을 더 잘쳤으면 좋겠다싶어요 다음에도 재구매하고싶습니다",
+    "created_at": "2025-03-10T00:28:14Z",
+    "writer": "wink****",
+    "photos": [
+     "collected/50002788-fixtures/images/6550551504/fairwardgolf-review-image-4c834297e42c1771.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 68,
+    "text_original_ko": "우드커버로 구매했는데 딱 좋아요 \n골프백에 넣어두니 귀여워서 공을 더 잘쳤으면 좋겠다싶어요 다음에도 재구매하고싶습니다"
+   },
+   {
+    "id": "5027682712",
+    "score": 1,
+    "text_ko": "드라이버 커버랑 우드커버를 명확히 구분해놔야지. 드라이버에 사용할려고 햇는데 안밎아요. 우드 사용도 안하는데.\n그냥 둬 놧어요. 좀 낭비한 느낌.",
+    "created_at": "2026-07-23T10:06:47Z",
+    "writer": "toxi*****",
+    "photos": [],
+    "avatar": null,
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 54,
+    "text_original_ko": "드라이버  커버랑 우드커버를 명확히 구분해놔야지...드라이버에 사용할려고 햇는데  안밎아요.우드 사용도 안하는데...\n포장뜯어서  그냥  둬 놧어요. 좀  낭비한 느낌.",
+    "text_cut": [
+     "packing"
+    ]
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-001-e640aef113f7f9c3.webp",
+    "sha256": "e640aef113f7f9c3dfbc8696f927cd7f35caea448629fdbd2c0adde068106da3",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-002-6b7223f0b1bab251.webp",
+    "sha256": "6b7223f0b1bab2519f1519edd1ff397712446b5d20faad4a01fd5e8b0296cb67",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-003-9e5fc092d56d6b4c.webp",
+    "sha256": "9e5fc092d56d6b4c5a9d6a567db1a9dd73864f1d586daa2442fac4235b9627ac",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-004-41f4e2b4caf8c9bb.webp",
+    "sha256": "41f4e2b4caf8c9bbad2d45a04a425f77b220db2ee4efd645a0c76a9b168ec2c0",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-005-8eb1e132e50265e9.webp",
+    "sha256": "8eb1e132e50265e9962303835d53af94737e5fa7578824a3131d25f48da4f624",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-006-f2433ae65b9ed248.webp",
+    "sha256": "f2433ae65b9ed2488226986f65e3a04f4a21e38df7be99efcc6dd5d146e54db7",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-007-8f6575e0b1c9ae25.webp",
+    "sha256": "8f6575e0b1c9ae258a2f5373b112182cb991a11ef2dda037d0565db45941096c",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-008-e08227ec3689a15f.webp",
+    "sha256": "e08227ec3689a15fa289964278b1d01ba1fcd59f10954a77c83661ed328320a4",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-009-ed409c49638173d0.webp",
+    "sha256": "ed409c49638173d0c6625a10bd64afafc3da9a6fcef000bf52b74a4caac03131",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/6550551504/fairwardgolf-6550551504-010-d7023f2f2b215134.webp",
+    "sha256": "d7023f2f2b21513414a75597e7bc65a7557695b189c1a18247d4920f5af2cc0b",
+    "width": 800,
+    "height": 800
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "policy_text": "제주,도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 1.3646724,
+    "product_average_days": 1.0,
+    "today_cutoff": "16:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.5.(토)",
+    "arrival_probability": 95,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20230519_229/1684474008685dNg32_JPEG/gx071_1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230519_106/1684474008691KhG4M_JPEG/gx071_2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230131_129/1675130137063bgJfF_JPEG/kro_info.jpg?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220426_94/1650947319482GrcIS_JPEG/moreproduct_1.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220426_253/1650947324499kD5ag_JPEG/moreproduct_2.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220426_118/1650947329146EmxNE_JPEG/moreproduct_3.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220426_156/1650947336142Mb9e7_JPEG/moreproduct_4.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220426_180/1650947340700Uw3cP_JPEG/moreproduct_5.jpg?type=w848"
+   },
+   {
+    "rule": "banner_image",
+    "text": "https://shop-phinf.pstatic.net/20220426_200/1650947344696jPjsu_JPEG/moreproduct_6.jpg?type=w848"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "title:941a458fb2562975",
+   "kind": "title",
+   "ko": "케이로 동물 드라이버 우드 유틸리티 헤드 커버 다양한 애니멀 캐릭터"
+  },
+  {
+   "id": "option_name:8d1a750c9351d1b8",
+   "kind": "option_name",
+   "ko": "선택"
+  },
+  {
+   "id": "option_value:77e4ea494434d189",
+   "kind": "option_value",
+   "ko": "1번"
+  },
+  {
+   "id": "option_value:16c02be401e544fc",
+   "kind": "option_value",
+   "ko": "2번"
+  },
+  {
+   "id": "option_value:c9fcdbb031daa526",
+   "kind": "option_value",
+   "ko": "3번"
+  },
+  {
+   "id": "option_value:20798da1671e561d",
+   "kind": "option_value",
+   "ko": "4번"
+  },
+  {
+   "id": "option_value:1aea4b7bba4eb86f",
+   "kind": "option_value",
+   "ko": "5번"
+  },
+  {
+   "id": "option_value:8e57465f0348cc8f",
+   "kind": "option_value",
+   "ko": "6번"
+  },
+  {
+   "id": "option_value:b6474db7cc6d0a42",
+   "kind": "option_value",
+   "ko": "7번"
+  },
+  {
+   "id": "option_value:c6ea36c3d11ffaae",
+   "kind": "option_value",
+   "ko": "8번"
+  },
+  {
+   "id": "option_value:46106d25d2b0714d",
+   "kind": "option_value",
+   "ko": "9번"
+  },
+  {
+   "id": "option_value:d0011c9ba28f5e8e",
+   "kind": "option_value",
+   "ko": "10번"
+  },
+  {
+   "id": "option_value:da8ec07a659e5c1d",
+   "kind": "option_value",
+   "ko": "11번"
+  },
+  {
+   "id": "option_value:0b965bee3118b70d",
+   "kind": "option_value",
+   "ko": "12번"
+  },
+  {
+   "id": "option_value:c94cfbc3d1d7e19f",
+   "kind": "option_value",
+   "ko": "13번"
+  },
+  {
+   "id": "option_value:7e51762dcb8d0cce",
+   "kind": "option_value",
+   "ko": "14번"
+  },
+  {
+   "id": "option_value:3314feec5c824045",
+   "kind": "option_value",
+   "ko": "15번"
+  },
+  {
+   "id": "option_value:7bde33029da8d264",
+   "kind": "option_value",
+   "ko": "16번"
+  },
+  {
+   "id": "option_value:366e650bef29ba06",
+   "kind": "option_value",
+   "ko": "17번"
+  },
+  {
+   "id": "option_value:a6f450293be39836",
+   "kind": "option_value",
+   "ko": "18번"
+  },
+  {
+   "id": "option_value:93a24b9fd4bad154",
+   "kind": "option_value",
+   "ko": "19번"
+  },
+  {
+   "id": "option_value:5150b43c8acb781b",
+   "kind": "option_value",
+   "ko": "20번"
+  },
+  {
+   "id": "option_value:7a94f62693c9ca0c",
+   "kind": "option_value",
+   "ko": "21번"
+  },
+  {
+   "id": "option_value:996b55cb4d65f5e4",
+   "kind": "option_value",
+   "ko": "22번"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:2991f61ced07a61e",
+   "kind": "spec_value",
+   "ko": "기타"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:aa9897b26762c121",
+   "kind": "spec_value",
+   "ko": "드라이버용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:214ab0165ec5252c",
+   "kind": "review",
+   "ko": "우드커버로 구매했는데 딱 좋아요\n골프백에 넣어두니 귀여워서 공을 더 잘쳤으면 좋겠다싶어요 다음에도 재구매하고싶습니다"
+  },
+  {
+   "id": "review:5dec5f84224f0cc0",
+   "kind": "review",
+   "ko": "드라이버 커버랑 우드커버를 명확히 구분해놔야지. 드라이버에 사용할려고 햇는데 안밎아요. 우드 사용도 안하는데.\n그냥 둬 놧어요. 좀 낭비한 느낌."
+  }
+ ]
+}

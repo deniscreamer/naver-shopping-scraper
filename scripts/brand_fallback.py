@@ -285,9 +285,13 @@ def _norm(text: str | None) -> str:
 
 def shop_brands(prepared: list[Any]) -> list[str]:
     """The brands the shop's products state (step 1), longest first (혼마 must not hide 무쯔미혼마)."""
+    # a product held for a character's or trademark's missing license states no brand of ours: its row names the
+    # licensor (2026-12-02: 13703999627's 브랜드 스타벅스 made Starbucks the brand of a raincoat, 8607316363, whose images
+    # show a review event's Starbucks coffee coupon)
     found = {p["product"]["brand_ko"] for p in prepared
              if p["product"].get("brand_ko") and str(p["product"].get("brand_source") or "").startswith(
-                 ("specs:", "search_info."))}
+                 ("specs:", "search_info."))
+             and not any(h.get("code") == "character_license_unknown" for h in p.get("held") or ())}
     found = {b for b in found if clean(b)}          # a record prepared before a word joined _NO_FIRM ("골프")
     return sorted(found, key=lambda b: (-len(_norm(b)), b))
 
@@ -295,7 +299,11 @@ def shop_brands(prepared: list[Any]) -> list[str]:
 # a brand that is also a garment word: never found in a title, only taken from its own brand row (2026-11-29, the
 # Boston bags' 100: 폴로 of 8457094157's 브랜드 row became a shop brand, then the brand of two polo shirts whose titles
 # say 폴로 / 폴로티, 13744106823 and 10981297126, vendor "Polo")
-_GARMENT_WORDS = frozenset({"폴로", "polo"})
+# ... and a word every golf page uses for a part: 헤드 / HEAD (a club's head, 헤드커버) is taken only from its own brand
+# row, never found in a title or the images (2026-12-02, the character headcovers' 30: two covers' 브랜드 row 헤드 made
+# it a shop brand, then 헤드 of "... 헤드커버" made seven covers HEAD by the title, 6550551504 K-Ro, and "드라이버 헤드"
+# in the images some 120 junior and other clubs' brand, none resent)
+_GARMENT_WORDS = frozenset({"폴로", "polo", "헤드", "head"})
 
 
 def in_title(title: str | None, brands: list[str]) -> list[str]:
@@ -426,7 +434,7 @@ _WARRANTY = re.compile(r"(?i)(?<![가-힣a-z])(?:월드|world|글로벌|global|�
 def _counts(rows: list[str], brands: list[str]) -> dict[str, int]:
     spaced = _WARRANTY.sub(" ", _ADDRESS.sub(" ", " ".join(rows))).casefold()
     text = _norm(spaced)
-    return {b: _count(text, spaced, b) for b in brands if _norm(b)}
+    return {b: _count(text, spaced, b) for b in brands if _norm(b) and _norm(b) not in _GARMENT_WORDS}
 
 
 # a Latin brand read once, inside a Latin phrase of three or more words, is a slogan: 2026-11-15, "PRECISE AIMING
@@ -465,7 +473,8 @@ def leading(title: str | None, known: list[str]) -> str | None:
     """A brand the shop's brand dictionary knows that starts the title ("프랭클린 스포츠 조절 가능한 유소년 골프 세트":
     13324651260, 2026-11-12, an import with no brand row, maker or importer), the longest; two letters at least."""
     t = _norm(title)
-    found = [b for b in known if len(_norm(b)) >= 2 and t.startswith(_norm(b)) and clean(b)]   # 골프 is in it
+    found = [b for b in known if len(_norm(b)) >= 2 and t.startswith(_norm(b)) and clean(b)   # 골프 is in it
+             and _norm(b) not in _GARMENT_WORDS]
     return max(found, key=lambda b: len(_norm(b))) if found else None
 
 

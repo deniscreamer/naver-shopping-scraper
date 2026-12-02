@@ -1,0 +1,212 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102747077:12484125096",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "1 of 1 kept (full 1); 0 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/disneygolfnamyangju/products/12484125096",
+  "channel_no": "102747077",
+  "product_id": "12484125096",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "[스팍스]남성 캐릭터 파크골프 헤드커버 SO3MAV001",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {
+   "gender": {
+    "value": "mens",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "title",
+      "value": "mens",
+      "text": "[스팍스]남성 캐릭터 파크골프 헤드커버 SO3MAV001"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "캐릭터 골프 헤드커버"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "컬러",
+    "value_ko": "네이비"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"네이비\"]",
+    "naver_variant_id": "52355758043",
+    "options_ko": [],
+    "price_krw": 28800,
+    "price_usd": "28.80",
+    "sku": "FW-be60515afb739674be62d8b5",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 28800,
+   "original_krw": 36000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 1
+  },
+  "reviews": [
+   {
+    "id": "4860113260",
+    "score": 5,
+    "text_ko": "부모님 선물로 드렸어요 귀엽고 좋습니다",
+    "created_at": "2025-12-11T03:40:37Z",
+    "writer": "kbbo****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 24
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/12484125096/fairwardgolf-12484125096-001-b19ede9800e0768a.webp",
+    "sha256": "b19ede9800e0768ac872f1ae8853c805048ef59881fba91b23caa90858444d1c",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.5,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://tmdcf5716.cafe24.com/image/sparks/SO3MAV001.jpg"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:2f129b622e5b1eef",
+   "kind": "title",
+   "ko": "[스팍스]남성 캐릭터 파크골프 헤드커버 SO3MAV001"
+  },
+  {
+   "id": "fact_label:5a2fdefe4a62f26a",
+   "kind": "fact_label",
+   "ko": "컬러"
+  },
+  {
+   "id": "fact_value:efa51b9f23b93146",
+   "kind": "fact_value",
+   "ko": "네이비"
+  },
+  {
+   "id": "review:652b6a5e5ec33c31",
+   "kind": "review",
+   "ko": "부모님 선물로 드렸어요 귀엽고 좋습니다"
+  }
+ ]
+}

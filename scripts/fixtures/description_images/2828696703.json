@@ -1,0 +1,86 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 46847,
+   "height": 500,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20180501_25/100860144_1525167701209s3BaO_JPEG/119.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 500
+    }
+   ],
+   "status": "read",
+   "width": 373
+  },
+  {
+   "bytes": 121351,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210630_75/1625022127212vndlQ_JPEG/71n9XQuTMPL._AC_SL1500_.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 156172,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210630_227/16250221331499g8GI_JPEG/71g0S5HrxvL._AC_SL1500_.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 152233,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210630_75/1625022133188mQodo_JPEG/91VKv9hrvdL._AC_SL1500_.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.586,
+       "text": "er",
+       "y": 363
+      }
+     ],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  }
+ ],
+ "key": "fairwardgolf:naver:100020225:2828696703",
+ "links_sha256": "20b7add5ed11339611f43b9066962b43064034248c04ab98fed1586299a49ea0",
+ "product_id": "2828696703",
+ "seconds": 5.9,
+ "skipped": []
+}

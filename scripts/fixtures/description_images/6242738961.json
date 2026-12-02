@@ -1,0 +1,293 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 174962,
+   "height": 780,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220129_100/1643455989319wWvSo_JPEG/hampro1.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 780
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 368592,
+   "height": 1023,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220412_110/1649735674317xhoEQ_JPEG/KakaoTalk_20220412_125020504_02.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1023
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 1094095,
+   "height": 6756,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240412_88/1712902677584sUKTW_JPEG/%ED%96%84%ED%94%84%EB%A1%9C%EC%83%81%EC%84%B8_new.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.931,
+       "text": "귀여운 햄프로드라이버 커버입니다.",
+       "y": 576
+      },
+      {
+       "conf": 0.985,
+       "text": "인형느낌을 최대한 살려 보들보들하게 제작되었어요~",
+       "y": 613
+      },
+      {
+       "conf": 0.951,
+       "text": "두 손에 골프공을 꼭 쥐고있는게 매력이랍니다!!",
+       "y": 1230
+      }
+     ],
+     "y0": 0,
+     "y1": 2188
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "같이 라운딩 하시는 분들께 도선물해보세요!!",
+       "y": 127
+      },
+      {
+       "conf": 0.929,
+       "text": "골프장에서 인기만점이랍니다^",
+       "y": 160
+      },
+      {
+       "conf": 0.566,
+       "text": "BCC",
+       "y": 1026
+      },
+      {
+       "conf": 0.77,
+       "text": "김경호",
+       "y": 1038
+      },
+      {
+       "conf": 0.979,
+       "text": "옹기종기 너무 귀엽죠?",
+       "y": 1445
+      }
+     ],
+     "y0": 2188,
+     "y1": 3699
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "보드라운 햄프로가 드라이버 클럽을 안전하게 보호해줍니다.",
+       "y": 649
+      }
+     ],
+     "y0": 3699,
+     "y1": 5220
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "손에 골프공을 꼭 쥐고 있는 모습이 너무 골프에 진심이죠?",
+       "y": 678
+      },
+      {
+       "conf": 0.924,
+       "text": "햄프로의귀여움에 골프치는내내기분좋으실거에요ㅅA",
+       "y": 1440
+      }
+     ],
+     "y0": 5220,
+     "y1": 6756
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 760386,
+   "height": 3827,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260821_98/17872980734798bzCv_JPEG/%ED%96%84%ED%94%84%EB%A1%9C%EC%83%81%EC%84%B82.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.934,
+       "text": "치명적인 뒷태~~",
+       "y": 1123
+      }
+     ],
+     "y0": 0,
+     "y1": 1452
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "약26cm",
+       "y": 273
+      },
+      {
+       "conf": 0.984,
+       "text": "약20cm",
+       "y": 347
+      },
+      {
+       "conf": 0.989,
+       "text": "약20cm",
+       "y": 550
+      }
+     ],
+     "y0": 1452,
+     "y1": 3351
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "품명:햄프로드라이버커버",
+       "y": 18
+      },
+      {
+       "conf": 0.961,
+       "text": "제조사: QINGDAO CHENCHAO INDUSTRY AND TRADE CO.LTD",
+       "y": 56
+      },
+      {
+       "conf": 0.95,
+       "text": "판매자:아임펄",
+       "y": 87
+      },
+      {
+       "conf": 0.982,
+       "text": "주소:경기도수원시장안구 / 영화로72번길17,201호",
+       "y": 123
+      },
+      {
+       "conf": 0.997,
+       "text": "전화번호:070-4320-9363",
+       "y": 158
+      },
+      {
+       "conf": 0.997,
+       "text": "제조국:중국",
+       "y": 191
+      },
+      {
+       "conf": 0.987,
+       "text": "사용연령:15세이상",
+       "y": 222
+      },
+      {
+       "conf": 0.995,
+       "text": "손질및보관방법",
+       "y": 254
+      },
+      {
+       "conf": 0.893,
+       "text": "-화기근처에는제품의 보 / 변화가 있을 수 있으니 주의하세요",
+       "y": 293
+      },
+      {
+       "conf": 0.932,
+       "text": "-표면오염시 중성세제를 묻힌 거즈로 부드럽게 닦아주세요.",
+       "y": 325
+      },
+      {
+       "conf": 0.925,
+       "text": "-표백제나표백성분이 있는세제를사용하지마세요",
+       "y": 355
+      },
+      {
+       "conf": 0.97,
+       "text": "-세탁기사용을금합니다.",
+       "y": 393
+      }
+     ],
+     "y0": 3351,
+     "y1": 3827
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 205367,
+   "height": 691,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220412_59/1649735691912SxE3v_JPEG/KakaoTalk_20220412_125020504_01.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 691
+    }
+   ],
+   "status": "read",
+   "width": 780
+  },
+  {
+   "bytes": 2456,
+   "height": 64,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20171017_149/editorteam_1508229982894P6WJe_PNG/b4.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.871,
+       "text": "-",
+       "y": 8
+      },
+      {
+       "conf": 0.68,
+       "text": "-",
+       "y": 41
+      }
+     ],
+     "y0": 0,
+     "y1": 64
+    }
+   ],
+   "status": "read",
+   "width": 450
+  }
+ ],
+ "key": "fairwardgolf:naver:500116423:6242738961",
+ "links_sha256": "8805314b5118be9390996ea4bbcfc9f134a05f088303d436100a9a1cb4580e5c",
+ "product_id": "6242738961",
+ "seconds": 15.2,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20171017_216/editorteam_1508229981002CG8Bf_PNG/b3.png",
+   "rule": "tiny"
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 410389,
+   "height": 5000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230519_229/1684474008685dNg32_JPEG/gx071_1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.925,
+       "text": "K·RO",
+       "y": 74
+      },
+      {
+       "conf": 0.974,
+       "text": "동물 드라이버 우드 귀버",
+       "y": 169
+      },
+      {
+       "conf": 0.94,
+       "text": "22종",
+       "y": 395
+      },
+      {
+       "conf": 0.995,
+       "text": "Animal Golf Club Wood Cover",
+       "y": 495
+      },
+      {
+       "conf": 0.994,
+       "text": "총 22종의 다양한 동물 캐릭터 중",
+       "y": 590
+      },
+      {
+       "conf": 0.971,
+       "text": "취향에 따라 선택해 주세요",
+       "y": 641
+      },
+      {
+       "conf": 0.95,
+       "text": "option / option",
+       "y": 1387
+      },
+      {
+       "conf": 0.998,
+       "text": "01 / 02",
+       "y": 1410
+      }
+     ],
+     "y0": 0,
+     "y1": 1573
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.925,
+       "text": "option / option",
+       "y": 663
+      },
+      {
+       "conf": 0.999,
+       "text": "03 / 04",
+       "y": 688
+      },
+      {
+       "conf": 0.999,
+       "text": "option / option",
+       "y": 1513
+      },
+      {
+       "conf": 0.999,
+       "text": "05 / 06",
+       "y": 1538
+      }
+     ],
+     "y0": 1573,
+     "y1": 3297
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.92,
+       "text": "option / option",
+       "y": 639
+      },
+      {
+       "conf": 0.999,
+       "text": "07 / 08",
+       "y": 665
+      },
+      {
+       "conf": 0.929,
+       "text": "option / option",
+       "y": 1490
+      },
+      {
+       "conf": 0.942,
+       "text": "09 / 10",
+       "y": 1513
+      }
+     ],
+     "y0": 3297,
+     "y1": 5000
+    }
+   ],
+   "status": "read",
+   "width": 790
+  },
+  {
+   "bytes": 411119,
+   "height": 5000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230519_106/1684474008691KhG4M_JPEG/gx071_2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "option / option",
+       "y": 635
+      },
+      {
+       "conf": 0.998,
+       "text": "11 / 12",
+       "y": 661
+      },
+      {
+       "conf": 0.938,
+       "text": "option / option",
+       "y": 1487
+      },
+      {
+       "conf": 0.998,
+       "text": "13 / 14",
+       "y": 1510
+      }
+     ],
+     "y0": 0,
+     "y1": 1695
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.918,
+       "text": "option / option",
+       "y": 640
+      },
+      {
+       "conf": 0.981,
+       "text": "15 / 16",
+       "y": 661
+      },
+      {
+       "conf": 0.999,
+       "text": "option / option",
+       "y": 1491
+      },
+      {
+       "conf": 0.51,
+       "text": "17 / 18 / -",
+       "y": 1531
+      }
+     ],
+     "y0": 1695,
+     "y1": 3390
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "option / option",
+       "y": 648
+      },
+      {
+       "conf": 0.999,
+       "text": "19 / 20",
+       "y": 671
+      },
+      {
+       "conf": 0.999,
+       "text": "option / option",
+       "y": 1498
+      },
+      {
+       "conf": 1.0,
+       "text": "21 / 22",
+       "y": 1520
+      }
+     ],
+     "y0": 3390,
+     "y1": 5000
+    }
+   ],
+   "status": "read",
+   "width": 790
+  },
+  {
+   "bytes": 98414,
+   "height": 700,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230131_129/1675130137063bgJfF_JPEG/kro_info.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "배송안내",
+       "y": 75
+      },
+      {
+       "conf": 0.97,
+       "text": "평일 오후 4시까지 결제완료 된 주문건은 당일 출고됩니다.",
+       "y": 122
+      },
+      {
+       "conf": 0.959,
+       "text": "단,재고보유 상황에 따라 조금 더 소요될 수 있으며",
+       "y": 148
+      },
+      {
+       "conf": 0.986,
+       "text": "명절과 같은 특정시즌에는 택배사의 사정으로 배송이 지연될 수 있습니다.",
+       "y": 178
+      },
+      {
+       "conf": 0.973,
+       "text": "교환 및 반품",
+       "y": 243
+      },
+      {
+       "conf": 0.91,
+       "text": "단순변심으로인한 교환 및반품은 받으신 날로부터 7일이내,",
+       "y": 288
+      },
+      {
+       "conf": 0.984,
+       "text": "미사용일 때 가능하며 반품비를 결제하시거나 환불금에서 차감으로",
+       "y": 318
+      },
+      {
+       "conf": 0.992,
+       "text": "선택하시고 반품접수하시면 자동으로 반품택배 예약됩니다.",
+       "y": 344
+      },
+      {
+       "conf": 0.984,
+       "text": "오배송 및 상품하자로 인한 교환 및 반품은 판매자가 부담하며",
+       "y": 390
+      },
+      {
+       "conf": 0.975,
+       "text": "사용 흔적 및 고의 웨손이 된 경우 교환 및 반품이 불가능합니다.",
+       "y": 420
+      },
+      {
+       "conf": 0.979,
+       "text": "교환 및 반품은 반드시 CJ대한통운(1588-1255)을 이용하여야 하며,",
+       "y": 464
+      },
+      {
+       "conf": 0.984,
+       "text": "타 택배사 이용시 발생되는 초과운임은 고객님 부담입니다.",
+       "y": 492
+      },
+      {
+       "conf": 0.974,
+       "text": "부득이한 이유로 타 택배사를 이용하실 경우 선불로 보내주시기 바랍니다.",
+       "y": 519
+      },
+      {
+       "conf": 0.95,
+       "text": "010.2563.7025 / 상담시간 평일 09:00~16:00",
+       "y": 580
+      },
+      {
+       "conf": 0.978,
+       "text": "점심시간 12:00~13:00 토요일,일요일,공휴일 휴무",
+       "y": 615
+      }
+     ],
+     "y0": 0,
+     "y1": 700
+    }
+   ],
+   "status": "read",
+   "width": 750
+  }
+ ],
+ "key": "fairwardgolf:naver:101406153:6550551504",
+ "links_sha256": "179c06303587a224601781a3336ad4d341c82c770447624655317b938f2b692d",
+ "product_id": "6550551504",
+ "seconds": 5.2,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20220426_94/1650947319482GrcIS_JPEG/moreproduct_1.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20220426_253/1650947324499kD5ag_JPEG/moreproduct_2.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20220426_118/1650947329146EmxNE_JPEG/moreproduct_3.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20220426_156/1650947336142Mb9e7_JPEG/moreproduct_4.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20220426_180/1650947340700Uw3cP_JPEG/moreproduct_5.jpg?type=w848",
+   "rule": "link_banner"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20220426_200/1650947344696jPjsu_JPEG/moreproduct_6.jpg?type=w848",
+   "rule": "link_banner"
+  }
+ ]
+}

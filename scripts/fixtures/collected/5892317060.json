@@ -1,0 +1,1330 @@
+{
+ "key": "fairwardgolf:naver:500027515:5892317060",
+ "listing": {
+  "product_id": "5892317060",
+  "nv_mid": "83436816474",
+  "link": "https://smartstore.naver.com/danawagolf/products/5892317060",
+  "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버",
+  "store": {
+   "name": "다나와골프",
+   "slug": "danawagolf",
+   "link": "https://smartstore.naver.com/danawagolf",
+   "channel_no": "500027515",
+   "grade": "POWER",
+   "is_brand_store": false
+  },
+  "pricing": {
+   "sale_price": 3500,
+   "discounted_price": 3500,
+   "discount_ratio": 0,
+   "currency": "KRW"
+  },
+  "category_id": "50002819",
+  "reviews": {
+   "count": 6,
+   "average_score": 4.67
+  },
+  "stock_quantity": 39983,
+  "image": "https://shopping-phinf.pstatic.net/main_8343681/83436816474.jpg",
+  "is_ad": false,
+  "query": "캐릭터 골프 헤드커버",
+  "batch": 2,
+  "seen_at": "2026-12-02T09:28:08+00:00",
+  "key": "fairwardgolf:naver:500027515:5892317060"
+ },
+ "details": {
+  "id": "5892317060",
+  "origin_product_id": "5865154892",
+  "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버",
+  "link": "https://smartstore.naver.com/danawagolf/products/5892317060",
+  "catalog_id": "83436816474",
+  "catalog_link": "https://search.shopping.naver.com/catalog/83436816474",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 3500,
+   "discounted_price": 3500,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 35,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 39983,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20210929_114/1632888163071hLf3O_JPEG/34023990892604444_1511038830.jpg",
+   "https://shop-phinf.pstatic.net/20210929_174/1632888171782hkAbm_JPEG/34023999386864594_110320093.jpg",
+   "https://shop-phinf.pstatic.net/20210929_241/1632888177754caVQv_JPEG/34024005583009289_107240545.jpg",
+   "https://shop-phinf.pstatic.net/20210929_290/1632888183896UbWVL_JPEG/34024011725098165_1703693358.jpg",
+   "https://shop-phinf.pstatic.net/20210929_129/1632888197426T7Pyf_JPEG/34024025053260335_1116204968.jpg"
+  ],
+  "category": {
+   "id": "50002819",
+   "name": "헤드커버",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "헤드커버"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002819"
+   ]
+  },
+  "brand": null,
+  "brand_id": null,
+  "manufacturer": null,
+  "model_name": null,
+  "tags": null,
+  "page_title": null,
+  "reviews": {
+   "count": 6,
+   "average_score": 4.67,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 4
+   },
+   "text_count": 4,
+   "photo_count": 2,
+   "video_count": 0,
+   "after_use_count": 0,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4458937537",
+     "score": 5,
+     "text": "가성비 좋습니다\n귿귿귿",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240409_108/1712659537480MxihX_JPEG/1000015114.jpg"
+    },
+    {
+     "id": "4458937332",
+     "score": 5,
+     "text": "가성비 좋습니다\n귿귿귿",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240409_200/17126595202515oJbl_JPEG/1000015114.jpg"
+    },
+    {
+     "id": "4796797793",
+     "score": 5,
+     "text": "사진과 똑같아요~ 웨지 커버로 통일해서 사용하니 편리하네요~^^",
+     "image": null
+    },
+    {
+     "id": "4796798481",
+     "score": 4,
+     "text": "잘 사용할게요~  고양이 귀업습니다.",
+     "image": null
+    },
+    {
+     "id": "4796798144",
+     "score": 4,
+     "text": "사진과 같아요~  잘쓰겠습니다.",
+     "image": null
+    },
+    {
+     "id": "4796798719",
+     "score": 5,
+     "text": "4마리 고양이 너무 귀엽습니다.",
+     "image": null
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": null,
+   "company": "로젠택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": true,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": [
+   {
+    "id": "5608481630",
+    "name": "선택",
+    "type": "COMBINATION"
+   }
+  ],
+  "variants": [
+   {
+    "id": "19686566720",
+    "name": "캣-화이트",
+    "options": [
+     "캣-화이트"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 9995,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2021-09-29"
+   },
+   {
+    "id": "19686566721",
+    "name": "캣-그레이",
+    "options": [
+     "캣-그레이"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 9996,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2021-09-29"
+   },
+   {
+    "id": "19686566722",
+    "name": "캣-브라운",
+    "options": [
+     "캣-브라운"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 9997,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2021-09-29"
+   },
+   {
+    "id": "19686566723",
+    "name": "캣-오렌지",
+    "options": [
+     "캣-오렌지"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 9995,
+    "is_available": true,
+    "is_today_dispatch": true,
+    "registered_at": "2021-09-29"
+   }
+  ],
+  "supplements": [],
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-617bb003-e329-4c17-86f6-36391c1980fd\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-617bb003-e329-4c17-86f6-36391c1980fd&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20210929_54/1632888211488SGa5Q_JPEG/winner_cat_ircv-bk-ea1.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;1833&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20210929_54/1632888211488SGa5Q_JPEG/winner_cat_ircv-bk-ea1.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a2ff3a8c-a390-46c8-8f0f-964246790913\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-a2ff3a8c-a390-46c8-8f0f-964246790913&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20210929_148/1632888221821L0VcI_JPEG/winner_cat_ircv-bk-ea2.jpg&quot;,&quot;originalWidth&quot;:&quot;860&quot;,&quot;originalHeight&quot;:&quot;2580&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20210929_148/1632888221821L0VcI_JPEG/winner_cat_ircv-bk-ea2.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a78e97c4-5bd5-475e-a653-ab658a2355da\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-65262ed3-d546-44fd-9a52-2272c3fdd4b5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-47d2934f-ab20-46b3-babe-531baaa5a9b9\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+   "text": null,
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20210929_54/1632888211488SGa5Q_JPEG/winner_cat_ircv-bk-ea1.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20210929_148/1632888221821L0VcI_JPEG/winner_cat_ircv-bk-ea2.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "SPORTS_EQUIPMENT",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "블랙캣 웨지/아이언커버(낱개/1개) / 블랙캣 웨지/아이언커버(낱개/1개)",
+     "is_see_description": false
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "미입력",
+     "is_see_description": false
+    },
+    {
+     "label": "크기",
+     "value": "상세설명참고",
+     "is_see_description": true
+    },
+    {
+     "label": "중량",
+     "value": "상세설명참고",
+     "is_see_description": true
+    },
+    {
+     "label": "색상",
+     "value": "상세설명참고",
+     "is_see_description": true
+    },
+    {
+     "label": "재질",
+     "value": "상세설명참고",
+     "is_see_description": true
+    },
+    {
+     "label": "제품구성",
+     "value": "상세설명참고",
+     "is_see_description": true
+    },
+    {
+     "label": "동일 모델의 출시연월",
+     "value": "2021년",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "다나와골프",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(다나와골프)",
+     "is_see_description": false
+    },
+    {
+     "label": "상품별 세부사양",
+     "value": "상세설명참고",
+     "is_see_description": true
+    },
+    {
+     "label": "품질보증기준",
+     "value": "초기불량시 1:1교환",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": null,
+   "manufacturer": {
+    "value": "다나와골프",
+    "source": "notice:제조자(사)"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "중국산(다나와골프)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "500027515",
+   "uid": "2sWDvSUbAUTJMlwWOjZg5",
+   "name": "다나와골프",
+   "slug": "danawagolf",
+   "link": "https://smartstore.naver.com/danawagolf",
+   "type": "smart_store",
+   "grade": "THIRD",
+   "sale_count": 115,
+   "merchant_id": "500027515",
+   "business": {
+    "legal_name": "다나와골프",
+    "representative": "김진희",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "5892317060",
+  "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버",
+  "link": "https://smartstore.naver.com/danawagolf/products/5892317060",
+  "query": "캐릭터 골프 헤드커버",
+  "category": {
+   "id": "50002819",
+   "name": "헤드커버",
+   "path": [
+    "스포츠/레저",
+    "골프",
+    "골프필드용품",
+    "헤드커버"
+   ],
+   "path_ids": [
+    "50000007",
+    "50000029",
+    "50001107",
+    "50002819"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "5892317060"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(다나와골프)"
+   },
+   {
+    "label": "용도",
+    "value": "아이언용, 웨지용"
+   },
+   {
+    "label": "개수",
+    "value": "1개"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": null,
+   "manufacturer": {
+    "value": "다나와골프",
+    "source": "notice:제조자(사)"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "중국산(다나와골프)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 39983,
+   "option_groups": [
+    {
+     "id": "5608481630",
+     "name": "선택",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "19686566720",
+     "name": "캣-화이트",
+     "options": [
+      "캣-화이트"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 9995,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2021-09-29"
+    },
+    {
+     "id": "19686566721",
+     "name": "캣-그레이",
+     "options": [
+      "캣-그레이"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 9996,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2021-09-29"
+    },
+    {
+     "id": "19686566722",
+     "name": "캣-브라운",
+     "options": [
+      "캣-브라운"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 9997,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2021-09-29"
+    },
+    {
+     "id": "19686566723",
+     "name": "캣-오렌지",
+     "options": [
+      "캣-오렌지"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 9995,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2021-09-29"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "제주,도서지역 추가 3,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": true,
+   "company": "로젠택배",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.25,
+    "product_average_days": null,
+    "today_cutoff": "16:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.5.(토)",
+    "arrival_probability": 95,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": "29064720880",
+   "nsin": "N000025911109"
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [
+    {
+     "quote": "크기: 상세설명참고",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 2
+     },
+     "measure": "size",
+     "reason": "description_reference"
+    },
+    {
+     "quote": "중량: 상세설명참고",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 3
+     },
+     "measure": "weight",
+     "reason": "description_reference"
+    }
+   ],
+   "review": []
+  },
+  "read_at": "2026-12-02T09:34:53Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 3500,
+  "variants": [
+   {
+    "id": "19686566720",
+    "name": "캣-화이트",
+    "options": [
+     "캣-화이트"
+    ],
+    "extra_price": 0,
+    "price": 3500,
+    "price_in_name": null,
+    "stock_quantity": 9995,
+    "is_available": true
+   },
+   {
+    "id": "19686566721",
+    "name": "캣-그레이",
+    "options": [
+     "캣-그레이"
+    ],
+    "extra_price": 0,
+    "price": 3500,
+    "price_in_name": null,
+    "stock_quantity": 9996,
+    "is_available": true
+   },
+   {
+    "id": "19686566722",
+    "name": "캣-브라운",
+    "options": [
+     "캣-브라운"
+    ],
+    "extra_price": 0,
+    "price": 3500,
+    "price_in_name": null,
+    "stock_quantity": 9997,
+    "is_available": true
+   },
+   {
+    "id": "19686566723",
+    "name": "캣-오렌지",
+    "options": [
+     "캣-오렌지"
+    ],
+    "extra_price": 0,
+    "price": 3500,
+    "price_in_name": null,
+    "stock_quantity": 9995,
+    "is_available": true
+   }
+  ],
+  "available": 4,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "19686566720",
+   "fields": {
+    "product_weight_g": {
+     "low": 50,
+     "central": 150,
+     "high": 350,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 250,
+     "high": 600,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_length_mm": {
+     "low": 160,
+     "central": 250,
+     "high": 330,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 150,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 90,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "19686566721",
+   "fields": {
+    "product_weight_g": {
+     "low": 50,
+     "central": 150,
+     "high": 350,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 250,
+     "high": 600,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_length_mm": {
+     "low": 160,
+     "central": 250,
+     "high": 330,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 150,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 90,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "19686566722",
+   "fields": {
+    "product_weight_g": {
+     "low": 50,
+     "central": 150,
+     "high": 350,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 250,
+     "high": 600,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_length_mm": {
+     "low": 160,
+     "central": 250,
+     "high": 330,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 150,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 90,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "19686566723",
+   "fields": {
+    "product_weight_g": {
+     "low": 50,
+     "central": 150,
+     "high": 350,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 250,
+     "high": 600,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_length_mm": {
+     "low": 160,
+     "central": 250,
+     "high": 330,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 150,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 90,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "small_cover",
+     "reliability": "estimated_average",
+     "table_version": 36,
+     "approved_by": "agent",
+     "approved_at": "2026-12-02"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "5892317060",
+   "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버",
+   "link": "https://smartstore.naver.com/danawagolf/products/5892317060"
+  },
+  "summary": {
+   "count": 6,
+   "average_score": 4.67,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 4
+   },
+   "text_count": 4,
+   "photo_count": 2,
+   "video_count": 0,
+   "after_use_count": 0,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": [
+    {
+     "id": "4458937537",
+     "score": 5,
+     "text": "가성비 좋습니다\n귿귿귿",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240409_108/1712659537480MxihX_JPEG/1000015114.jpg"
+    },
+    {
+     "id": "4458937332",
+     "score": 5,
+     "text": "가성비 좋습니다\n귿귿귿",
+     "image": "https://phinf.pstatic.net/checkout.phinf/20240409_200/17126595202515oJbl_JPEG/1000015114.jpg"
+    },
+    {
+     "id": "4796797793",
+     "score": 5,
+     "text": "사진과 똑같아요~ 웨지 커버로 통일해서 사용하니 편리하네요~^^",
+     "image": null
+    },
+    {
+     "id": "4796798481",
+     "score": 4,
+     "text": "잘 사용할게요~  고양이 귀업습니다.",
+     "image": null
+    },
+    {
+     "id": "4796798144",
+     "score": 4,
+     "text": "사진과 같아요~  잘쓰겠습니다.",
+     "image": null
+    },
+    {
+     "id": "4796798719",
+     "score": 5,
+     "text": "4마리 고양이 너무 귀엽습니다.",
+     "image": null
+    }
+   ]
+  },
+  "mode": "small_source",
+  "count": 6,
+  "scanned": 6,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": 6,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": [
+   {
+    "id": "4796798719",
+    "score": 5,
+    "text": "4마리 고양이 너무 귀엽습니다.",
+    "created_at": "2025-09-03T23:45:44Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "선택: 캣-그레이",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "uisu*****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "5892317060",
+     "origin_product_id": "5865154892",
+     "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4796798481",
+    "score": 4,
+    "text": "잘 사용할게요~  고양이 귀업습니다.",
+    "created_at": "2025-09-03T23:45:19Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "선택: 캣-오렌지",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "uisu*****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "5892317060",
+     "origin_product_id": "5865154892",
+     "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4796798144",
+    "score": 4,
+    "text": "사진과 같아요~  잘쓰겠습니다.",
+    "created_at": "2025-09-03T23:44:42Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "선택: 캣-브라운",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "uisu*****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "5892317060",
+     "origin_product_id": "5865154892",
+     "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4796797793",
+    "score": 5,
+    "text": "사진과 똑같아요~ 웨지 커버로 통일해서 사용하니 편리하네요~^^",
+    "created_at": "2025-09-03T23:44:06Z",
+    "type": "NORMAL",
+    "content_type": "TEXT",
+    "option": "선택: 캣-화이트",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "uisu*****",
+     "profile_image": null
+    },
+    "attachments": [],
+    "product": {
+     "id": "5892317060",
+     "origin_product_id": "5865154892",
+     "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4458937537",
+    "score": 5,
+    "text": "가성비 좋습니다\n귿귿귿",
+    "created_at": "2024-04-09T10:45:41Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "선택: 캣-오렌지",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "mf_s******",
+     "profile_image": "https://phinf.pstatic.net/contact/20170519_43/1495158467306GVEOm_GIF/image.gif"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240409_108/1712659537480MxihX_JPEG/1000015114.jpg",
+      "width": 1868,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5892317060",
+     "origin_product_id": "5865154892",
+     "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버"
+    },
+    "likes": null,
+    "tier": "small"
+   },
+   {
+    "id": "4458937332",
+    "score": 5,
+    "text": "가성비 좋습니다\n귿귿귿",
+    "created_at": "2024-04-09T10:45:24Z",
+    "type": "NORMAL",
+    "content_type": "PHOTO",
+    "option": "선택: 캣-브라운",
+    "is_repurchase": false,
+    "is_free_trial": false,
+    "event_title": null,
+    "writer": {
+     "masked_id": "mf_s******",
+     "profile_image": "https://phinf.pstatic.net/contact/20170519_43/1495158467306GVEOm_GIF/image.gif"
+    },
+    "attachments": [
+     {
+      "type": "image",
+      "link": "https://phinf.pstatic.net/checkout.phinf/20240409_200/17126595202515oJbl_JPEG/1000015114.jpg",
+      "width": 1868,
+      "height": 4000
+     }
+    ],
+    "product": {
+     "id": "5892317060",
+     "origin_product_id": "5865154892",
+     "name": "위너 블랙 캣 캐릭터 웨지/아이언커버(낱개-1개)헤드커버"
+    },
+    "likes": null,
+    "tier": "small"
+   }
+  ]
+ },
+ "photos": {
+  "store": "fairwardgolf",
+  "total": 5,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20210929_114/1632888163071hLf3O_JPEG/34023990892604444_1511038830.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20210929_114/1632888163071hLf3O_JPEG/34023990892604444_1511038830.jpg",
+    "source_sha256": "9f2cc828c00760c27f6ac7120ed9ddb3592832463ed87d24510975d7a931ab6d",
+    "source_bytes": 133880,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5892317060/fairwardgolf-5892317060-001-4120591b50dca3c8.webp",
+    "sha256": "4120591b50dca3c8e59087236941bcb1551c5f4e77c064b426009e0924a8d1b5",
+    "bytes": 80838,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20210929_174/1632888171782hkAbm_JPEG/34023999386864594_110320093.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20210929_174/1632888171782hkAbm_JPEG/34023999386864594_110320093.jpg",
+    "source_sha256": "7df701a027fc2623c5a413b5fcb5bc0782e474d7c7fe627d921eccb53129efb1",
+    "source_bytes": 122638,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5892317060/fairwardgolf-5892317060-002-d645da02c9a1a7e7.webp",
+    "sha256": "d645da02c9a1a7e731bfb9c279bf1b3187661e526f51991afc5103e401f3c58d",
+    "bytes": 82890,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20210929_241/1632888177754caVQv_JPEG/34024005583009289_107240545.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20210929_241/1632888177754caVQv_JPEG/34024005583009289_107240545.jpg",
+    "source_sha256": "04c0044a356a4269d682ad6c2415dd2417b5ebfbe450c1c7520f9d4c83f65392",
+    "source_bytes": 117192,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5892317060/fairwardgolf-5892317060-003-c733a54295522bfc.webp",
+    "sha256": "c733a54295522bfc30df6445a16a9d87d300d4506d860c12e9e5c2dc0964575d",
+    "bytes": 77290,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20210929_290/1632888183896UbWVL_JPEG/34024011725098165_1703693358.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20210929_290/1632888183896UbWVL_JPEG/34024011725098165_1703693358.jpg",
+    "source_sha256": "2064962435a65d43d054ae12d40a71280f85f3fcdfece10ce2a85a6bb415441e",
+    "source_bytes": 136342,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5892317060/fairwardgolf-5892317060-004-e22c3f9d11d350b7.webp",
+    "sha256": "e22c3f9d11d350b7bb734499102e5a5fc10257ddead9445bc6f87b1f16076643",
+    "bytes": 98076,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20210929_129/1632888197426T7Pyf_JPEG/34024025053260335_1116204968.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20210929_129/1632888197426T7Pyf_JPEG/34024025053260335_1116204968.jpg",
+    "source_sha256": "abcf861941775ae66f17e4634f91ba2a63352c199723643bdd2c8bad5d56bd9b",
+    "source_bytes": 113660,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "images/5892317060/fairwardgolf-5892317060-005-c07147d5ab6c3d5b.webp",
+    "sha256": "c07147d5ab6c3d5be076266e35fa98ec02cedc629b6ddf152e18261c38c22b42",
+    "bytes": 74008,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 5
+ },
+ "review_media": {
+  "store": "fairwardgolf",
+  "files": [
+   {
+    "review_id": "4458937537",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240409_108/1712659537480MxihX_JPEG/1000015114.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240409_108/1712659537480MxihX_JPEG/1000015114.jpg",
+    "source_sha256": "c7961addce07390d7e538084fc5f55a65a55615ea92b186c0ffa4f162198714e",
+    "source_bytes": 3856052,
+    "source_format": "JPEG",
+    "source_width": 1868,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5892317060/fairwardgolf-review-image-4d1e1f520276aafc.webp",
+    "sha256": "4d1e1f520276aafc62883247f753da399b79e41192e86ed210c674628556730c",
+    "bytes": 144502,
+    "width": 478,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "review_id": "4458937537",
+    "kind": "review-avatar",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/contact/20170519_43/1495158467306GVEOm_GIF/image.gif",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20170519_43/1495158467306GVEOm_GIF/image.gif",
+    "source_sha256": "d6a22d1bf2cdfa07a3bf72d4439628fed70c031c4c27b46ad3488f5e185a9b20",
+    "source_bytes": 487445,
+    "source_format": "GIF",
+    "source_width": 480,
+    "source_height": 480,
+    "first_frame_of": 13,
+    "file": "images/5892317060/fairwardgolf-review-avatar-33cd211272311cd6.webp",
+    "sha256": "33cd211272311cd6eb27463fd5f9809c36ad9d7376e879b7ebedb324228765da",
+    "bytes": 13634,
+    "width": 480,
+    "height": 480,
+    "quality": 85
+   },
+   {
+    "review_id": "4458937332",
+    "kind": "review-image",
+    "from_video": false,
+    "url": "https://phinf.pstatic.net/checkout.phinf/20240409_200/17126595202515oJbl_JPEG/1000015114.jpg",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/checkout.phinf/20240409_200/17126595202515oJbl_JPEG/1000015114.jpg",
+    "source_sha256": "c7961addce07390d7e538084fc5f55a65a55615ea92b186c0ffa4f162198714e",
+    "source_bytes": 3856052,
+    "source_format": "JPEG",
+    "source_width": 1868,
+    "source_height": 4000,
+    "first_frame_of": null,
+    "file": "images/5892317060/fairwardgolf-review-image-4d1e1f520276aafc.webp",
+    "sha256": "4d1e1f520276aafc62883247f753da399b79e41192e86ed210c674628556730c",
+    "bytes": 144502,
+    "width": 478,
+    "height": 1024,
+    "quality": 85
+   },
+   {
+    "url": "https://phinf.pstatic.net/contact/20170519_43/1495158467306GVEOm_GIF/image.gif",
+    "rendition": "as_given",
+    "source": "https://phinf.pstatic.net/contact/20170519_43/1495158467306GVEOm_GIF/image.gif",
+    "source_sha256": "d6a22d1bf2cdfa07a3bf72d4439628fed70c031c4c27b46ad3488f5e185a9b20",
+    "source_bytes": 487445,
+    "source_format": "GIF",
+    "source_width": 480,
+    "source_height": 480,
+    "first_frame_of": 13,
+    "file": "images/5892317060/fairwardgolf-review-avatar-33cd211272311cd6.webp",
+    "sha256": "33cd211272311cd6eb27463fd5f9809c36ad9d7376e879b7ebedb324228765da",
+    "bytes": 13634,
+    "width": 480,
+    "height": 480,
+    "quality": 85,
+    "review_id": "4458937332",
+    "kind": "review-avatar",
+    "from_video": false
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

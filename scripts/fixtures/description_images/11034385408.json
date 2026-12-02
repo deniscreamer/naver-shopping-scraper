@@ -1,0 +1,256 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 395983,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_186/1729644208146qvBv5_JPEG/p-10982266432-s-1-A-0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.932,
+       "text": "GolFit!.",
+       "y": 136
+      },
+      {
+       "conf": 0.966,
+       "text": "골프잇(Gof it)은 1954년 창립한 일본 라이트사의 일본 No.1 종합 골프용품 브랜드입니다.",
+       "y": 271
+      },
+      {
+       "conf": 0.956,
+       "text": "기능성 골프티,클럽 튜닝용품 등 독자적 골프용품과 캐릭터 헤드커버 등",
+       "y": 305
+      },
+      {
+       "conf": 0.92,
+       "text": "다양한 아이템을 만나보실 수있습니다.",
+       "y": 334
+      },
+      {
+       "conf": 0.925,
+       "text": "Grip",
+       "y": 583
+      },
+      {
+       "conf": 0.881,
+       "text": "Tac",
+       "y": 597
+      },
+      {
+       "conf": 0.961,
+       "text": "Golfit!",
+       "y": 985
+      },
+      {
+       "conf": 0.96,
+       "text": "®",
+       "y": 1056
+      },
+      {
+       "conf": 0.697,
+       "text": "H353 / 휴츄켓",
+       "y": 1177
+      },
+      {
+       "conf": 0.995,
+       "text": "드라이버 / 헤드커버",
+       "y": 1288
+      }
+     ],
+     "y0": 0,
+     "y1": 2070
+    },
+    {
+     "rows": [],
+     "y0": 2070,
+     "y1": 4110
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "촉감이 부드러운 고급원단으로 클럽헤드를 안전하게 보호합니다.",
+       "y": 7
+      },
+      {
+       "conf": 0.963,
+       "text": "460cc 드라이버까지 사용할 수 있습니다.",
+       "y": 754
+      },
+      {
+       "conf": 0.856,
+       "text": "C",
+       "y": 1058
+      },
+      {
+       "conf": 0.963,
+       "text": "•",
+       "y": 1564
+      }
+     ],
+     "y0": 4110,
+     "y1": 6149
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "-",
+       "y": 1169
+      }
+     ],
+     "y0": 6149,
+     "y1": 7746
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.588,
+       "text": "·",
+       "y": 239
+      }
+     ],
+     "y0": 7746,
+     "y1": 9661
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "PRODUCT INFO",
+       "y": 54
+      },
+      {
+       "conf": 0.998,
+       "text": "33cm",
+       "y": 299
+      },
+      {
+       "conf": 0.996,
+       "text": "13cm",
+       "y": 447
+      },
+      {
+       "conf": 0.795,
+       "text": "품명 / 츄츄켓 [드라이버]",
+       "y": 530
+      },
+      {
+       "conf": 0.999,
+       "text": "모델명 / H353",
+       "y": 585
+      },
+      {
+       "conf": 0.994,
+       "text": "구성 / 1개입",
+       "y": 636
+      }
+     ],
+     "y0": 9661,
+     "y1": 10577
+    }
+   ],
+   "status": "read",
+   "width": 945
+  },
+  {
+   "bytes": 391257,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_13/17296442081474onPW_JPEG/p-10982266432-s-1-A-1.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 467505,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_169/1729644208162vjGGC_JPEG/p-10982266432-s-1-A-2.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 538502,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_267/1729644208150fiYwN_JPEG/p-10982266432-s-1-A-3.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 528979,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_94/1729644208153aJuBv_JPEG/p-10982266432-s-1-A-4.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 351304,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_216/1729644208149HsWes_JPEG/p-10982266432-s-1-A-5.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 175257,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_182/17296442081479RfsE_JPEG/p-10982266432-s-1-A-6.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 246120,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_300/1729644208144jtUJ4_JPEG/p-10982266432-s-1-A-7.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 178570,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_190/1729644208142NEckq_JPEG/p-10982266432-s-1-A-8.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 28626,
+   "height": 371,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241023_81/1729644208142to9Oy_JPEG/p-10982266432-s-1-A-9.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  }
+ ],
+ "key": "fairwardgolf:naver:500049455:11034385408",
+ "links_sha256": "13f83aa490b43d078755df54fd3e70c55b1b49c256df1e211113658b663d0771",
+ "product_id": "11034385408",
+ "seconds": 14.8,
+ "skipped": []
+}

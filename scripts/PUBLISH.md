@@ -187,8 +187,8 @@ The owner's rules (`shopify_payload.py`):
   ("Batteries not included. The batteries are taken out before international shipping, so the package is opened
   before it ships; fit new ones of the type the product takes."; the opened package the owner's, 2026-11-29), English in every shop, built here, never by the model; a product with no describe row gets the
   note alone. An accumulator in the device (`built_in`, `rechargeable`) ships with it: no note (2026-11-28). Nothing else changes for a product without `power`: no resend (`VERSION` unchanged).
-- **Title clean-up** (`clean_title`): "(Parallel Import)", a word written twice in a row, a model code written
-  twice. SEO title = the title (the site's page `<title>`), cut at a whole word within 70 characters.
+- **Title clean-up** (`clean_title`): "(Parallel Import)", a word written twice in a row (a short name the Korean
+  doubles stays, not the brand's word: "Choo Choo Cat" of 츄츄, 2026-12-02), a model code written twice. SEO title = the title (the site's page `<title>`), cut at a whole word within 70 characters.
 - **Title length** (`fit_title`): at most 150 characters, Google Merchant Center's limit for `title` (a longer one
   is an item issue there; Shopify itself takes 255). The translation already asks the model again for a title over
   100 (TRANSLATION.md); this is the last guard, with the brand put in front counted: the facts after a comma go

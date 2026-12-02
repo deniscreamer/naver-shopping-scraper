@@ -700,6 +700,24 @@ def test_polo_is_never_found_in_a_title():
     assert B.in_title("POLO shirt golf", ["Polo"]) == []
 
 
+def test_head_is_never_found_in_a_title_or_the_images():
+    # 2026-12-02, the character headcovers' 30: 헤드 (a shop brand from two covers' 브랜드 row) read in 헤드커버 titles
+    # and in "드라이버 헤드" of junior clubs' images
+    assert B.in_title("케이로 동물 드라이버 우드 유틸리티 헤드 커버 다양한 애니멀 캐릭터", ["헤드", "케이로"]) == ["케이로"]
+    assert B.in_title("곰돌이 캐릭터 드라이버 헤드커버", ["헤드", "HEAD"]) == []
+    assert B.leading("헤드커버 곰 캐릭터", ["헤드"]) is None
+    assert not B.in_images(["드라이버 헤드 소재", "HEAD COVER", "헤드 헤드 헤드"], ["헤드", "HEAD"])
+    assert B.in_images(["인파로 헤드 인파로"], ["헤드", "인파로"]) == {"인파로": 2}
+
+
+def test_a_product_held_for_a_license_gives_no_shop_brand():
+    # 2026-12-02: 13703999627 (brand row 스타벅스, held character_license_unknown) made a raincoat Starbucks
+    held = {"product": {"brand_ko": "스타벅스", "brand_source": "specs:브랜드"},
+            "held": [{"code": "character_license_unknown", "detail": "x"}]}
+    kept = {"product": {"brand_ko": "볼빅", "brand_source": "specs:브랜드"}, "held": [{"code": "price_unknown"}]}
+    assert B.shop_brands([held, kept]) == ["볼빅"]
+
+
 # ---- the rangefinders' review (2026-11-30): the importer, a unit label and the title's own brand -------------------
 def _line(pid):
     """A real collected line (fixtures/collected/<id>.json): its title and its 원산지 as the page states it."""

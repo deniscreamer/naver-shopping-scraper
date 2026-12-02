@@ -1,0 +1,526 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:500116423:6242738961",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 8); 0 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  },
+  {
+   "code": "gift_hidden",
+   "detail": "랜덤"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/bubicat/products/6242738961",
+  "channel_no": "500116423",
+  "product_id": "6242738961",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "햄스터 드라이버커버 골프채 골프 헤드 인형 커버 캐릭터",
+  "brand_ko": "햄프로",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [],
+  "facts": [
+   {
+    "label_ko": "선 택",
+    "value_ko": "골드오렌지"
+   }
+  ],
+  "variants": [
+   {
+    "source_id": "observed:[\"골드오렌지\"]",
+    "naver_variant_id": "59733387346",
+    "options_ko": [],
+    "price_krw": 29800,
+    "price_usd": "29.80",
+    "sku": "FW-8a84f3cdfbdef0b744667795",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 100,
+      "central": 220,
+      "high": 450,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 300,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 180,
+      "central": 220,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 220,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "plush",
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 29800,
+   "original_krw": 35000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "아임펄"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "햄프로"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "햄프로 골프 드라이버 커버"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리에스테르, 폴리우레탄"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "드라이버용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "1개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.88,
+   "count": 187
+  },
+  "reviews": [
+   {
+    "id": "4278693706",
+    "score": 5,
+    "text_ko": "그거 아시죠? 왕크면 왕귀여운거\n일단 무지막지하게 귀엽습니다!\n사이즈는 드라이버에 너무 꽉 끼는 건 아니라사 탈착이 편합니다.\n다만 아이 사이즈가 커서 제 백은 저 아이가 당분간은 저렇게 열어두어야 할 듯.\n잠그면 잠글 수 있는데 굳이. 귀얍습니다",
+    "created_at": "2023-06-23T02:53:33Z",
+    "writer": "mc****",
+    "photos": [
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-8d7872ed98144036.webp",
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-10c581b7ebc9566e.webp",
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-7da47dcb5c0347c0.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-avatar-544548a4a8fda7ac.webp",
+    "tier": "primary",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 99,
+    "text_original_ko": "그거 아시죠? 왕크면 왕귀여운거😆\n일단 무지막지하게 귀엽습니다!!\n사이즈는 드라이버에 너무 꽉 끼는 건 아니라사 탈착이 편합니다~🥰\n다만 아이 사이즈가 커서 제 백은 저 아이가 당분간은 저렇게 열어두어야 할 듯~ \n잠그면 잠글 수 있는데 굳이..ㅎㅎ 귀얍습니다😘"
+   },
+   {
+    "id": "4117902834",
+    "score": 5,
+    "text_ko": "드라이버 커버 바꾸고 싶어서 이것저것 보다가 넘 귀여워서 주문해버렸네요.\n받자마자 사용했는데 보는 사람마다 넘 귀엽다고 눈독드려서 큰일이네요",
+    "created_at": "2022-11-03T13:30:21Z",
+    "writer": "yjh7***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-avatar-0f4f1785f8248337.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 75,
+    "text_original_ko": "드라이버 커버 바꾸고 싶어서 이것저것 보다가 넘 귀여워서 주문해버렸네요~\n받자마자 사용했는데 보는 사람마다 넘 귀엽다고 눈독드려서 큰일이네요^^;;"
+   },
+   {
+    "id": "4099040891",
+    "score": 5,
+    "text_ko": "부모님이 햄스터를 좋아하셔서 햄스터 드라이버 커버를 구매 해보았습니다. 골프공을 들고있는 햄스터의 조그마한 손이 정말 귀엽고 햄스터의 볼따구를 꼬집어 주고 싶을 만큼 귀엽습니다. 하지만 드라이버 커버 치고는 사이즈가 커서 골프 백에 들어갈지가\n의문 입니다. 얼마나 사이즈가 크나면 저희 어머니가 현재 드라이버 커버를 껴안고 누워계십니다.",
+    "created_at": "2022-10-07T14:13:40Z",
+    "writer": "pde0***",
+    "photos": [
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-d1f13ee1edf9dfa0.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-avatar-045aa310ac608781.webp",
+    "tier": "primary",
+    "likes": 4,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "부모님이 햄스터를 좋아하셔서 햄스터 드라이버 커버를 구매 해보았습니다.골프공을 들고있는 햄스터의 조그마한 손이 정말 귀엽고 햄스터의 볼따구를 꼬집어 주고 싶을 만큼 귀엽습니다.하지만 드라이버 커버 치고는 사이즈가 커서 골프 백에 들어갈지가 \n의문 입니다.얼마나 사이즈가 크나면 저희 어머니가 현재 드라이버 커버를 껴안고 누워계십니다.."
+   },
+   {
+    "id": "3359734704",
+    "score": 5,
+    "text_ko": "골프를 시작한지 얼마 안된 골린이 입니당\n운동은 시작전 장비빨이라죠.\n드라이버커버를 찾는와중에 눈에 확 들어온\n햄프로\n아 겁내 귀여워요.\n이건 장식용으로 모셔두고싶을 정도로\n귀엽네여\n대 만족입니다. 번창하세여",
+    "created_at": "2022-02-04T14:51:12Z",
+    "writer": "ek****",
+    "photos": [
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-c5cee16b069384e1.webp",
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-a2fe00ea08e37bf4.webp",
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-e3855d670b231f35.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-avatar-df097125971a932e.webp",
+    "tier": "primary",
+    "likes": 4,
+    "text_grade": "full",
+    "text_quality": 97,
+    "text_original_ko": "골프를 시작한지 얼마 안된 골린이 입니당~\n운동은 시작전 장비빨이라죠 ㅋㅋ\n드라이버커버를 찾는와중에 눈에 확 들어온\n햄프로 ㅋ\n아 겁내 귀여워요~~\n이건 장식용으로 모셔두고싶을 정도로\n귀엽네여~~~\n대 만족입니다~~ 번창하세여~~"
+   },
+   {
+    "id": "3359029027",
+    "score": 5,
+    "text_ko": "보들보들 촉감에 먼지도 안나고\n실물이 오동통하니 넘 귀여워요.\n넉넉한 사이즈 덕분에 드라이버커버에 쏙 들어가\n넣고 빼기도 편하네요. 들고 다니면 시선 강탈할듯!\n남편이랑 커플로 구매한건데, 아들이 더 좋아해서\n인형처럼 손넣고 놀다가 갖고 자네요.\n뺏기기 싫은데\n햄프로처럼 예쁘고 질 좋은제품 마니 만들어주세요",
+    "created_at": "2022-02-03T15:38:39Z",
+    "writer": "meiy*****",
+    "photos": [
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-224cace9bd9bcc37.webp",
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-73b5a0f0cbf8e727.webp",
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-f0867bf844efe75a.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-avatar-cb229674e0255aee.webp",
+    "tier": "primary",
+    "likes": 5,
+    "text_grade": "full",
+    "text_quality": 100,
+    "text_original_ko": "보들보들 촉감에 먼지도 안나고  \n실물이 오동통하니 넘 귀여워요~\n넉넉한 사이즈 덕분에 드라이버커버에 쏙 들어가 \n넣고 빼기도 편하네요. 들고 다니면 시선 강탈할듯!\n남편이랑 커플로 구매한건데, 아들이 더 좋아해서\n인형처럼 손넣고 놀다가 갖고 자네요 ㅋㅋ\n뺏기기 싫은데\n햄프로처럼 예쁘고 질 좋은제품 마니 만들어주세요~~"
+   },
+   {
+    "id": "4729774354",
+    "score": 5,
+    "text_ko": "와 정말 귀엽네요. 크기는 정말 큰데, 골프백에 들어있으면 넘 귀여울듯. 햄스터 목쪽 안쪽에 고무밴딩으로 되어있어서 우드 커버가 하나 없는데 우드 3번에 끼워야 겠어요",
+    "created_at": "2025-05-24T09:40:11Z",
+    "writer": "me****",
+    "photos": [
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-b9f19a0bba13a9f6.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 91,
+    "text_original_ko": "와~~ 정말 귀엽네요~ 크기는 정말 큰데, 골프백에 들어있으면 넘 귀여울듯~ 햄스터 목쪽 안쪽에 고무밴딩으로 되어있어서 우드 커버가 하나 없는데 우드 3번에 끼워야 겠어요~^^"
+   },
+   {
+    "id": "4723460068",
+    "score": 5,
+    "text_ko": "와이프 사줬는데 귀엽구 이쁘다고합니다 근데 음. 제가 봤을때 귀엽긴한데 퀄리티는 완전고급은 아닌것같습니다 딱 가성비 맞아요 디자인은 정말 귀엽습니다 사진참조해주세요",
+    "created_at": "2025-05-15T05:43:38Z",
+    "writer": "pixy****",
+    "photos": [],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 78,
+    "text_original_ko": "와이프 사줬는데 귀엽구 이쁘다고합니다 근데 음.. 제가 봤을때 귀엽긴한데 퀄리티는 완전고급은 아닌것같습니다 딱 가성비 맞아요 디자인은 정말 귀엽습니다 사진참조해주세요~"
+   },
+   {
+    "id": "4013075192",
+    "score": 5,
+    "text_ko": "도토리대신 골프공들고있는 햄토리(프로)\n진심귀여움에 심장폭격당했어요.\n너무 부드럽고 가볍고 맘에 쏘옥 들어요.\n뇌물도 주셨네요",
+    "created_at": "2022-06-03T11:34:08Z",
+    "writer": "nabl****",
+    "photos": [
+     "collected/50002788-fixtures/images/6242738961/fairwardgolf-review-image-8c5085fd3b24f4ea.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 1,
+    "text_grade": "full",
+    "text_quality": 88,
+    "text_original_ko": "도토리대신 골프공들고있는 햄토리(프로)\n진심귀여움에 심장폭격당했어요.\n너무 부드럽고 가볍고 맘에 쏘옥 들어요~~\n뇌물도 주셨네요~"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-001-74685215bc0488cb.webp",
+    "sha256": "74685215bc0488cb7b67d498bd8020c8e3e4703f1f0d60d93f73bb9740e0e465",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-002-0671ba631e81eecb.webp",
+    "sha256": "0671ba631e81eecb9cad63e8e304db147600aadd198b4af701a3513453fe2565",
+    "width": 780,
+    "height": 780
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-003-e590c0e633f83f94.webp",
+    "sha256": "e590c0e633f83f944947faa397e0c42f139de32813113105d26824c73bca2c9f",
+    "width": 600,
+    "height": 600
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-004-9b9ef89725c04e69.webp",
+    "sha256": "9b9ef89725c04e69df8cb5eae7dde2f8c216c93452dda41a01412c2c53e92777",
+    "width": 780,
+    "height": 780
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-005-c195ce6bcb2cb39b.webp",
+    "sha256": "c195ce6bcb2cb39b1f6ae66cab1ef1cf570e86c3d028a3ffd54e85c78670b61e",
+    "width": 780,
+    "height": 780
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-006-7699584520b9fdd4.webp",
+    "sha256": "7699584520b9fdd40755e5b74dc1392b070c6500d48485724d651114f0b00c79",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-007-1f752b53c61ff723.webp",
+    "sha256": "1f752b53c61ff72326352304931468839ef84af5f3805cdbb82b2331a9cecb4f",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-008-680f374a3a541660.webp",
+    "sha256": "680f374a3a541660cf02159a28031760d176a79d0755ebd830809d13b1a7ac61",
+    "width": 740,
+    "height": 740
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/6242738961/fairwardgolf-6242738961-009-574d68cca4561256.webp",
+    "sha256": "574d68cca4561256704690d75f102cb933acbd0b1b48f3b6eb943ecc8f66a4cb",
+    "width": 764,
+    "height": 764
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 6000,
+   "policy_text": "50,000원 이상 구매 시 무료 / 제주 추가 3,000원, 제주 외 도서지역 추가 6,000원",
+   "lead_time": {
+    "seller_average_days": 1.5092592,
+    "product_average_days": 1.3333334,
+    "today_cutoff": "15:30",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.4.(금)",
+    "arrival_probability": 90,
+    "ship_date_text": null
+   },
+   "extra_fee_text": "해당 지역에 따라 차등배송비가 있습니다. 전화로 배송비 추가안내를 할 경우가 있습니다."
+  },
+  "description_ko": "햄프로 골프 드라이버 골프채 클럽 헤드 커버\n(골프용품선물 추천)\n완전 귀여운 햄스터 인형 드라이버 커버~\n햄프로 골프채 커버로 필드에서 기분좋은 라운딩 즐기세요~\n\n품명 : 햄프로 드라이버커버\n색상 : 골드오렌지\n제조국 : 중국\n사용연령 : 15세이상\n제조사 : HK엔터코리아\n\n★ 꼭 확인해주세요!! ★\n봉제인형 제조과정의 특성상\n1. 좌우대칭이 맞지 않는 경우가 있습니다.\n2. 실밥이 튀어나오는 경우가 있습니다.\n3. 여러 과정중 오염이 생기는 부위가 있을 수 있습니다.\n4. 양쪽 대칭이 삐뚤어진 곳이 있을 수 있습니다.\n이러한 이유로는 절대 교환/반품이 불가하니, 구매 전 꼭 확인 부탁드리겠습니다!!\n\n상세 사진\n\n뽀너~스!! 손가락 인형으로도 사용 가능합니다!!!!\n\nDesign by Impearl Korea\n\nINFORMATION\n\n상세페이지를 참조해주세요~",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20220129_100/1643455989319wWvSo_JPEG/hampro1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220412_110/1649735674317xhoEQ_JPEG/KakaoTalk_20220412_125020504_02.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20171017_216/editorteam_1508229981002CG8Bf_PNG/b3.png?type=w848",
+   "https://shop-phinf.pstatic.net/20240412_88/1712902677584sUKTW_JPEG/%ED%96%84%ED%94%84%EB%A1%9C%EC%83%81%EC%84%B8_new.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20260821_98/17872980734798bzCv_JPEG/%ED%96%84%ED%94%84%EB%A1%9C%EC%83%81%EC%84%B82.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20220412_59/1649735691912SxE3v_JPEG/KakaoTalk_20220412_125020504_01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20171017_149/editorteam_1508229982894P6WJe_PNG/b4.png?type=w848"
+  ],
+  "description_dropped": [
+   {
+    "rule": "store_name",
+    "text": "부비캣에서 판매하는 정품입니다."
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "title:58ad64679fba4d71",
+   "kind": "title",
+   "ko": "햄스터 드라이버커버 골프채 골프 헤드 인형 커버 캐릭터"
+  },
+  {
+   "id": "brand:982ff4b57a0fadfc",
+   "kind": "brand",
+   "ko": "햄프로"
+  },
+  {
+   "id": "fact_label:d34171b7d6504266",
+   "kind": "fact_label",
+   "ko": "선 택"
+  },
+  {
+   "id": "fact_value:717c214b748d2b9a",
+   "kind": "fact_value",
+   "ko": "골드오렌지"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:d85daf9e8e5e1498",
+   "kind": "spec_value",
+   "ko": "아임펄"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:982ff4b57a0fadfc",
+   "kind": "spec_value",
+   "ko": "햄프로"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:722a4d521e0d747c",
+   "kind": "spec_value",
+   "ko": "햄프로 골프 드라이버 커버"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:0136c94aa10dbfb4",
+   "kind": "spec_value",
+   "ko": "폴리에스테르, 폴리우레탄"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:aa9897b26762c121",
+   "kind": "spec_value",
+   "ko": "드라이버용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:989beb1b90b25405",
+   "kind": "spec_value",
+   "ko": "1개"
+  },
+  {
+   "id": "review:bb63f3f816f7cb09",
+   "kind": "review",
+   "ko": "그거 아시죠? 왕크면 왕귀여운거\n일단 무지막지하게 귀엽습니다!\n사이즈는 드라이버에 너무 꽉 끼는 건 아니라사 탈착이 편합니다.\n다만 아이 사이즈가 커서 제 백은 저 아이가 당분간은 저렇게 열어두어야 할 듯.\n잠그면 잠글 수 있는데 굳이. 귀얍습니다"
+  },
+  {
+   "id": "review:944e9d2d35d6565a",
+   "kind": "review",
+   "ko": "드라이버 커버 바꾸고 싶어서 이것저것 보다가 넘 귀여워서 주문해버렸네요.\n받자마자 사용했는데 보는 사람마다 넘 귀엽다고 눈독드려서 큰일이네요"
+  },
+  {
+   "id": "review:86c89caa30a69a48",
+   "kind": "review",
+   "ko": "부모님이 햄스터를 좋아하셔서 햄스터 드라이버 커버를 구매 해보았습니다. 골프공을 들고있는 햄스터의 조그마한 손이 정말 귀엽고 햄스터의 볼따구를 꼬집어 주고 싶을 만큼 귀엽습니다. 하지만 드라이버 커버 치고는 사이즈가 커서 골프 백에 들어갈지가\n의문 입니다. 얼마나 사이즈가 크나면 저희 어머니가 현재 드라이버 커버를 껴안고 누워계십니다."
+  },
+  {
+   "id": "review:2523c6f7e6e10e14",
+   "kind": "review",
+   "ko": "골프를 시작한지 얼마 안된 골린이 입니당\n운동은 시작전 장비빨이라죠.\n드라이버커버를 찾는와중에 눈에 확 들어온\n햄프로\n아 겁내 귀여워요.\n이건 장식용으로 모셔두고싶을 정도로\n귀엽네여\n대 만족입니다. 번창하세여"
+  },
+  {
+   "id": "review:6c790bd19f125072",
+   "kind": "review",
+   "ko": "보들보들 촉감에 먼지도 안나고\n실물이 오동통하니 넘 귀여워요.\n넉넉한 사이즈 덕분에 드라이버커버에 쏙 들어가\n넣고 빼기도 편하네요. 들고 다니면 시선 강탈할듯!\n남편이랑 커플로 구매한건데, 아들이 더 좋아해서\n인형처럼 손넣고 놀다가 갖고 자네요.\n뺏기기 싫은데\n햄프로처럼 예쁘고 질 좋은제품 마니 만들어주세요"
+  },
+  {
+   "id": "review:3bd985bdd71cc9fb",
+   "kind": "review",
+   "ko": "와 정말 귀엽네요. 크기는 정말 큰데, 골프백에 들어있으면 넘 귀여울듯. 햄스터 목쪽 안쪽에 고무밴딩으로 되어있어서 우드 커버가 하나 없는데 우드 3번에 끼워야 겠어요"
+  },
+  {
+   "id": "review:62b594895b8c48de",
+   "kind": "review",
+   "ko": "와이프 사줬는데 귀엽구 이쁘다고합니다 근데 음. 제가 봤을때 귀엽긴한데 퀄리티는 완전고급은 아닌것같습니다 딱 가성비 맞아요 디자인은 정말 귀엽습니다 사진참조해주세요"
+  },
+  {
+   "id": "review:5f9475bb050f0bfd",
+   "kind": "review",
+   "ko": "도토리대신 골프공들고있는 햄토리(프로)\n진심귀여움에 심장폭격당했어요.\n너무 부드럽고 가볍고 맘에 쏘옥 들어요.\n뇌물도 주셨네요"
+  }
+ ]
+}

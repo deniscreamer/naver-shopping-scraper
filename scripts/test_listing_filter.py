@@ -812,6 +812,13 @@ def test_the_page_title_screen_keeps_the_listings_store_and_stop_word_behaviour(
     ("스누피 유틸리티 하이브리드 커버 귀여운 캐릭터 골프채 헤드 카바", "title:character_ip"),       # 10849445909
     ("콜리스 파일럿 베어 캐릭터커버 드라이버/우드/유틸", "title:not_headcover"),                  # no club word joined
     ("포포베 캐릭터 퍼터키퍼 커버 분실방지 12종", "title:not_headcover"),                         # a putter keeper
+    # 2026-12-02, the pilot of 30's review: characters that passed, and park golf
+    ("골프 캐릭터 헤드커버 드라이버용 테드 TED", "title:character_ip"),                          # 2828696703
+    ("뽀빠이드라이버커버 올리브 골프채 헤드커버 캐릭터 인형", "title:character_ip"),               # 10533469000
+    ("골프용품 캐릭터 헤드 카바 선물용 남성 여성 골프채 골프 드라이버 커버 할리퀸", "title:character_ip"),   # 13655732752
+    ("골프 캐릭터 헤드커버 드라이버용 케어베어 귀여운 클럽커버 골프선물 H-235", "title:character_ip"),     # 5797283800
+    ("[스팍스]남성 캐릭터 파크골프 헤드커버 SO3MAV001", "title:park_golf"),                        # 12484125096
+    ("캐릭터 스테드 드라이버 헤드커버", None),                                                    # not Ted
 ])
 def test_character_headcovers_need_a_character_and_a_cover_word_and_leave_out_unlicensed_ip(title, code):
     assert Screen("50002819", namespace="fairwardgolf").check(

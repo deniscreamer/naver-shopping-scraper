@@ -1,0 +1,361 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100020225:2828696703",
+ "shop": "fairwardgolf",
+ "status": "held",
+ "held": [
+  {
+   "code": "character_license_unknown",
+   "detail": "the title names '테드', no license on the page"
+  }
+ ],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "8 of 8 kept (full 6, short 2); 6 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "UNIT_QUANTITY_PAID 8800 KRW"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/tokyotimes/products/2828696703",
+  "channel_no": "100020225",
+  "product_id": "2828696703",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "골프 캐릭터 헤드커버 드라이버용 테드 TED",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "2828696703",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 37800,
+    "price_usd": "37.80",
+    "sku": "FW-8ac62047b6f64a786918a6d5",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 60,
+      "central": 180,
+      "high": 400,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_weight_g": {
+      "low": 150,
+      "central": 350,
+      "high": 700,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_length_mm": {
+      "low": 180,
+      "central": 330,
+      "high": 380,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_width_mm": {
+      "low": 120,
+      "central": 160,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 90,
+      "high": 180,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 36,
+      "approved_by": "agent",
+      "approved_at": "2026-12-02"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 37800,
+   "original_krw": 37800,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.93,
+   "count": 119
+  },
+  "reviews": [
+   {
+    "id": "3109002578",
+    "score": 5,
+    "text_ko": "생각보다 너무 이쁘고 귀여워요.\n타 싸이트에서 터무니없는 가격에 판매하고 있는데 사서 아쥬 감사합니다.\n일본 현지가격보다 샀습니다.",
+    "created_at": "2021-02-07T08:58:12Z",
+    "writer": "di****",
+    "photos": [
+     "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-image-ed5fbcfaece62277.webp",
+     "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-image-30fcb58bae6e7efa.webp",
+     "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-image-372f4697ce7c2272.webp"
+    ],
+    "avatar": "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-avatar-297b16fe413afc8e.webp",
+    "tier": "primary",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 68,
+    "text_original_ko": "생각보다 너무 이쁘고 귀여워요~~\n타 싸이트에서 터무니없는 가격에 판매하고 있는데 저렴하게 사서 아쥬 감사합니다.\n일본 현지가격보다 저렴하게 샀습니다.",
+    "text_cut": [
+     "price"
+    ]
+   },
+   {
+    "id": "4388684433",
+    "score": 5,
+    "text_ko": "이건 뭐 정말 정말 마음에 드는\n물건이네요.\n비우고 기다렸는데\n생각보다 일찍 왔구요.\n클럽 커버보다 헤드폰 거치대로\n딱입니다",
+    "created_at": "2023-12-14T05:29:43Z",
+    "writer": "poro******",
+    "photos": [
+     "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-image-136e9288ceb7d3e2.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 27,
+    "text_original_ko": "이건 뭐 정말 정말 마음에 드는 \n물건이네요~\n배송도 마음 비우고 기다렸는데 \n생각보다 일찍 왔구요 ^^\n클럽 커버보다 헤드폰 거치대로 \n딱입니다 ~~ㅎㅎ",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "4101362861",
+    "score": 5,
+    "text_ko": "쫌 멍충하게 생기긴 했지만 그게 또 테드의 매력 인거같아여 드라이버가 잘 안들어갈거같아 우드 넣으려구요 너모 귀엽습니다",
+    "created_at": "2022-10-11T12:26:44Z",
+    "writer": "jay8***",
+    "photos": [
+     "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-image-1d3ac81f32133852.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 87
+   },
+   {
+    "id": "3333419463",
+    "score": 5,
+    "text_ko": "국내 해서 구하기 어렵다고 생각했는데 이렇게 구입하게 되다니요!\n실물 더 귀엽고 이쁩니다",
+    "created_at": "2021-12-27T10:40:52Z",
+    "writer": "resp****",
+    "photos": [
+     "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-image-1b2a4dad95376cc7.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 64,
+    "text_original_ko": "국내 사이트에서 리미티드로 팔았다고 해서 구하기 어렵다고 생각했는데 이렇게 구입하게 되다니요!!!\n실물 더 귀엽고 이쁩니다",
+    "text_cut": [
+     "platform"
+    ]
+   },
+   {
+    "id": "3233096162",
+    "score": 5,
+    "text_ko": "너무 귀여워요! 아래 후기 처럼 드라이버 헤드를 넣기가 좀 쉽지 않지만 귀여워서 그런건 상관 없는거 같아요",
+    "created_at": "2021-08-03T12:53:08Z",
+    "writer": "gs****",
+    "photos": [
+     "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-image-26377fe44f85ebe6.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 65,
+    "text_original_ko": "너무 귀여워요!! 배송도 엄청 빨랐어요~ 아래 후기 처럼 드라이버 헤드를 넣기가 좀 쉽지 않지만 귀여워서 그런건 상관 없는거 같아요^^",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "3188760902",
+    "score": 5,
+    "text_ko": "일제라 고민많이 했는데 커플로 샀어요 너무 맘에 들어서 살뻔햇지 뭐에요\n하지만 나만 알고 싶어",
+    "created_at": "2021-06-02T11:58:23Z",
+    "writer": "grea********",
+    "photos": [
+     "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-image-bad2da8fab5d0f62.webp"
+    ],
+    "avatar": null,
+    "tier": "photo",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 24,
+    "text_original_ko": "일제라 고민많이 했는데 커플로 샀어요 타사이트에서 비싸게 파는데 너무 맘에 들어서 살뻔햇지 뭐에요 많이파세요 \n하지만 나만 알고 싶어 ㅋㅋㅋ",
+    "text_cut": [
+     "platform",
+     "price",
+     "seller"
+    ]
+   },
+   {
+    "id": "3124834936",
+    "score": 4,
+    "text_ko": "약간 실밥이 길게 나와있는 부분들이 좀 있어서 잘라내야해서 1점 뺐습니다. 하지만 원래 테드가 그런 이미지(?)인것 같기도하고 하찮아보이는 모습이 귀엽습니다",
+    "created_at": "2021-03-04T06:41:27Z",
+    "writer": "da****",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-avatar-655a22482cbd1341.webp",
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 36,
+    "text_original_ko": "잘 받았습니다. 약간 실밥이 길게 나와있는 부분들이 좀 있어서 잘라내야해서 1점 뺐습니다. 하지만 원래 테드가 그런 이미지(?)인것 같기도하고 하찮아보이는 모습이 귀엽습니다 ~",
+    "text_cut": [
+     "shipping"
+    ]
+   },
+   {
+    "id": "3035086450",
+    "score": 5,
+    "text_ko": "너무 귀여워요! 생각보다 커서 캐디백에 들어갈까 했는데 들어가더라구요 드라이버 주문한게 아직 안와서 씌워보진 못했지만 잘 맞을것 같아요",
+    "created_at": "2020-10-28T04:43:44Z",
+    "writer": "iim8***",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/2828696703/fairwardgolf-review-avatar-fb80d129b64b39fe.webp",
+    "tier": "text",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 74
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/2828696703/fairwardgolf-2828696703-001-f139d3a398422a10.webp",
+    "sha256": "f139d3a398422a10a87e0095c2a3b4aec93c3c4d7b86140d067a2bc9d8bf65f7",
+    "width": 373,
+    "height": 500
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "UNIT_QUANTITY_PAID",
+   "base_fee": 8800,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "policy_text": "1개마다 부과 / 제주,도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 5.509804,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "캐릭터 헤드커버 골프 드라이버 헤드커버 테드 TED\n\n그 다크 히어로가 돌아온다! !\n외형은 귀여운 테디 베어, 그렇지만 내용은 천한 중년 아저씨!\n참신한 너무 캐릭터로 인기 '테드'가 460cc 대형 헤드 용 헤드 커버되어 다시 등장! ! !\n▼ 추가상품 - 테드 볼 케이스 C-123\n※골프공 2개 수납 가능합니다.",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20180501_25/100860144_1525167701209s3BaO_JPEG/119.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210630_75/1625022127212vndlQ_JPEG/71n9XQuTMPL._AC_SL1500_.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210630_227/16250221331499g8GI_JPEG/71g0S5HrxvL._AC_SL1500_.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20210630_75/1625022133188mQodo_JPEG/91VKv9hrvdL._AC_SL1500_.jpg?type=w848"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:66424d9206ff1ae2",
+   "kind": "title",
+   "ko": "골프 캐릭터 헤드커버 드라이버용 테드 TED"
+  },
+  {
+   "id": "review:2148b7bb5ae8a344",
+   "kind": "review",
+   "ko": "생각보다 너무 이쁘고 귀여워요.\n타 싸이트에서 터무니없는 가격에 판매하고 있는데 사서 아쥬 감사합니다.\n일본 현지가격보다 샀습니다."
+  },
+  {
+   "id": "review:d7160a3bcb0ecd67",
+   "kind": "review",
+   "ko": "이건 뭐 정말 정말 마음에 드는\n물건이네요.\n비우고 기다렸는데\n생각보다 일찍 왔구요.\n클럽 커버보다 헤드폰 거치대로\n딱입니다"
+  },
+  {
+   "id": "review:649184c4abbf4b49",
+   "kind": "review",
+   "ko": "쫌 멍충하게 생기긴 했지만 그게 또 테드의 매력 인거같아여 드라이버가 잘 안들어갈거같아 우드 넣으려구요 너모 귀엽습니다"
+  },
+  {
+   "id": "review:72febf016ec43726",
+   "kind": "review",
+   "ko": "국내 해서 구하기 어렵다고 생각했는데 이렇게 구입하게 되다니요!\n실물 더 귀엽고 이쁩니다"
+  },
+  {
+   "id": "review:3905b52f8e3590d4",
+   "kind": "review",
+   "ko": "너무 귀여워요! 아래 후기 처럼 드라이버 헤드를 넣기가 좀 쉽지 않지만 귀여워서 그런건 상관 없는거 같아요"
+  },
+  {
+   "id": "review:48766298696942fa",
+   "kind": "review",
+   "ko": "일제라 고민많이 했는데 커플로 샀어요 너무 맘에 들어서 살뻔햇지 뭐에요\n하지만 나만 알고 싶어"
+  },
+  {
+   "id": "review:eced8c4b1e37075c",
+   "kind": "review",
+   "ko": "약간 실밥이 길게 나와있는 부분들이 좀 있어서 잘라내야해서 1점 뺐습니다. 하지만 원래 테드가 그런 이미지(?)인것 같기도하고 하찮아보이는 모습이 귀엽습니다"
+  },
+  {
+   "id": "review:ef10ea2083940cd3",
+   "kind": "review",
+   "ko": "너무 귀여워요! 생각보다 커서 캐디백에 들어갈까 했는데 들어가더라구요 드라이버 주문한게 아직 안와서 씌워보진 못했지만 잘 맞을것 같아요"
+  }
+ ]
+}

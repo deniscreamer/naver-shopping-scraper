@@ -1,0 +1,199 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 1170878,
+   "height": 5350,
+   "host": "seller",
+   "link": "https://tmdcf5716.cafe24.com/image/sparks/SO3MAV001.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "SPARKS",
+       "y": 44
+      },
+      {
+       "conf": 0.969,
+       "text": "STYLE NO.SO3MAV001",
+       "y": 172
+      },
+      {
+       "conf": 0.97,
+       "text": "남성 캐릭터 파크골프 헤드커버",
+       "y": 222
+      },
+      {
+       "conf": 0.992,
+       "text": "SPARKS",
+       "y": 640
+      },
+      {
+       "conf": 0.994,
+       "text": "SPARKS",
+       "y": 1606
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.942,
+       "text": "PARKC",
+       "y": 251
+      },
+      {
+       "conf": 0.997,
+       "text": "SPARKS",
+       "y": 739
+      }
+     ],
+     "y0": 1720,
+     "y1": 3211
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "-",
+       "y": 1060
+      },
+      {
+       "conf": 0.992,
+       "text": "PRODUCT INFO",
+       "y": 1204
+      },
+      {
+       "conf": 0.864,
+       "text": "색상 / LOHI(NY)",
+       "y": 1284
+      },
+      {
+       "conf": 0.856,
+       "text": "소재 / 걸감 / 폴리에스터 100%",
+       "y": 1377
+      },
+      {
+       "conf": 0.987,
+       "text": "가로 / 12cm",
+       "y": 1461
+      },
+      {
+       "conf": 0.982,
+       "text": "사이즈 / 세로 / 10cm",
+       "y": 1527
+      },
+      {
+       "conf": 0.994,
+       "text": "폭 / 4.5cm",
+       "y": 1594
+      }
+     ],
+     "y0": 3211,
+     "y1": 4890
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.742,
+       "text": "판원: ()두리선",
+       "y": 32
+      },
+      {
+       "conf": 0.681,
+       "text": "전기성활용안전관리에 / 소비자상담실:070-8881-2748",
+       "y": 49
+      },
+      {
+       "conf": 0.785,
+       "text": "따안전기준용준수한저품임 / 서울시 서초구 서조중앙로 61",
+       "y": 65
+      },
+      {
+       "conf": 0.811,
+       "text": "송산발딩2F",
+       "y": 85
+      },
+      {
+       "conf": 0.941,
+       "text": "S/NO: SO3-MAV-001 / www.dooricollaction.co.kr",
+       "y": 96
+      },
+      {
+       "conf": 0.965,
+       "text": "SIZE:FREE (NY)",
+       "y": 118
+      },
+      {
+       "conf": 0.904,
+       "text": "플리에스터 / 100%",
+       "y": 145
+      },
+      {
+       "conf": 0.913,
+       "text": "SO3MAVOOINYFRE",
+       "y": 161
+      },
+      {
+       "conf": 0.761,
+       "text": "(자수,장식.상표,무늬.레이스",
+       "y": 170
+      },
+      {
+       "conf": 0.78,
+       "text": "밴드.심지,보강재 재외)",
+       "y": 183
+      },
+      {
+       "conf": 0.652,
+       "text": "세닥시 주의사항 / 사",
+       "y": 184
+      },
+      {
+       "conf": 0.862,
+       "text": "MAOE IN CIINA",
+       "y": 239
+      },
+      {
+       "conf": 0.767,
+       "text": "이상풍은세닥쌓가입니다",
+       "y": 248
+      },
+      {
+       "conf": 0.942,
+       "text": "재조년:2024년 06",
+       "y": 260
+      },
+      {
+       "conf": 0.916,
+       "text": "사이즈 측정방법에 따라 ±~3cm오차가 있을 수 있습니다.",
+       "y": 325
+      }
+     ],
+     "y0": 4890,
+     "y1": 5350
+    }
+   ],
+   "status": "read",
+   "width": 860
+  }
+ ],
+ "key": "fairwardgolf:naver:102747077:12484125096",
+ "links_sha256": "38d7cebd4b85671ffa129206b3b560dc2d2a4ee65868f6a9d3e72391251af49c",
+ "product_id": "12484125096",
+ "seconds": 7.1,
+ "skipped": []
+}

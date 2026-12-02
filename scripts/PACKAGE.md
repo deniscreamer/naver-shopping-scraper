@@ -217,7 +217,11 @@ one club and no set keeps one cover). No `OWN_ITEM`: a cover's own weight is rar
 32 x 15.5 cm (Collys 13268697570's size table), so the default box is 33 x 16 x 9 cm, 350 g (0.95 kg by volume, still
 the 1 kg step), and kind `small_cover` (a wood, hybrid or putter cover with no driver word: 21 x 11.5, 19 x 12, 24 x 13
 cm stated) 25 x 15 x 9 cm, 250 g; table and row 35. The size tables of the images (가로 / 세로 per club) are not read
-yet.
+yet. 2026-12-02 (the pilot of 30): `iron_set` never takes a single cover (낱개 / 단품 / 1개 / 1pcs: a 3,500 KRW wedge
+cover, 5892317060, billed 1.5 kg); `small_cover` takes a single iron or wedge cover too, and a variant naming only a
+wood, hybrid or putter cover of a driver listing (`alone`); kind `plush` (인형 / 봉제 / 플러시 / plush, read last, so a
+plush wood cover keeps the small box): a plush driver cover 30 x 22 x 15 cm, 450 g (the 2 kg step; 6242738961 states 26
+x 20 x 20 cm); table and row 36.
 Product sizes (not the package: kind product or unknown) are kept apart, optional.
 
 **`own_box`** (2026-11-27, the stand bags' pilot of 30; `description_measures.own_box`, checked by `check_row`, never

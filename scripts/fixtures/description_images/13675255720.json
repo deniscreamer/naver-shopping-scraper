@@ -1,0 +1,487 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 709161,
+   "height": 1714,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_150/1784624666049TQDlQ_JPEG/IMG_3712_(%EC%A0%9C%ED%92%88_%EC%97%B0%EC%B6%9C)-Photoroom.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.547,
+       "text": "CWROERAWNE",
+       "y": 1209
+      },
+      {
+       "conf": 0.837,
+       "text": "A.C. / 'AC.",
+       "y": 1341
+      }
+     ],
+     "y0": 0,
+     "y1": 1714
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3204771,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_120/1784624666030UH3SD_JPEG/IMG_3704.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "MYSTERY",
+       "y": 128
+      },
+      {
+       "conf": 0.847,
+       "text": "BENTLEY",
+       "y": 367
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 548698,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_94/1784624666121AgMqQ_JPEG/IMG_3712-Photoroom.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.861,
+       "text": "•",
+       "y": 549
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3315395,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_151/1784624664479zew3b_JPEG/IMG_3716.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "PNP",
+       "y": 146
+      },
+      {
+       "conf": 0.995,
+       "text": "GOLF STUDIO",
+       "y": 257
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3812636,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_21/1784624664850VW7ME_JPEG/IMG_3718.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.934,
+       "text": "AUTOPOWER",
+       "y": 9
+      },
+      {
+       "conf": 0.99,
+       "text": "BEER",
+       "y": 648
+      },
+      {
+       "conf": 0.972,
+       "text": "BEER",
+       "y": 831
+      },
+      {
+       "conf": 0.507,
+       "text": "un",
+       "y": 1072
+      },
+      {
+       "conf": 0.993,
+       "text": "GOL",
+       "y": 984
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3490398,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_41/1784624664487ArUFv_JPEG/IMG_3712.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.87,
+       "text": "-MYSTERY",
+       "y": 0
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2824951,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_114/1784624664098OfCNq_JPEG/IMG_3713_2.JPG",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3134199,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_79/1784624664562iuYyc_JPEG/IMG_3714.JPG",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2842845,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260721_43/1784624664506G3vPh_JPEG/IMG_3715.JPG",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3589673,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260702_277/1782961330142jFlBm_JPEG/IMG_3013.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "OLF STUDIO PNP",
+       "y": 419
+      },
+      {
+       "conf": 0.964,
+       "text": "CLUBTESTING",
+       "y": 529
+      },
+      {
+       "conf": 0.717,
+       "text": "GRAV:IT / monsiaa",
+       "y": 623
+      },
+      {
+       "conf": 0.779,
+       "text": "FIREY",
+       "y": 1022
+      },
+      {
+       "conf": 0.658,
+       "text": "CFIRE!",
+       "y": 1086
+      },
+      {
+       "conf": 0.984,
+       "text": "H",
+       "y": 1172
+      },
+      {
+       "conf": 0.744,
+       "text": "Aloha",
+       "y": 1215
+      },
+      {
+       "conf": 0.919,
+       "text": "SYCHO",
+       "y": 1342
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3793683,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260702_27/1782961330076THCnz_JPEG/IMG_3014.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.878,
+       "text": "-Premium Shaft.",
+       "y": 32
+      },
+      {
+       "conf": 0.764,
+       "text": "RAVITS / monsian",
+       "y": 43
+      },
+      {
+       "conf": 0.956,
+       "text": "GOLF",
+       "y": 82
+      },
+      {
+       "conf": 0.632,
+       "text": "I=트Y / I=",
+       "y": 736
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4136621,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260702_28/1782961330001Vv8oo_JPEG/IMG_3015.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.916,
+       "text": "AOES ZONE",
+       "y": 126
+      },
+      {
+       "conf": 0.562,
+       "text": "bci",
+       "y": 269
+      },
+      {
+       "conf": 0.652,
+       "text": "DRV를",
+       "y": 568
+      },
+      {
+       "conf": 0.981,
+       "text": "FOR",
+       "y": 643
+      },
+      {
+       "conf": 0.76,
+       "text": "Ow",
+       "y": 682
+      },
+      {
+       "conf": 0.98,
+       "text": "ROR",
+       "y": 793
+      },
+      {
+       "conf": 0.589,
+       "text": "FRE",
+       "y": 780
+      },
+      {
+       "conf": 0.748,
+       "text": "FIREN",
+       "y": 946
+      },
+      {
+       "conf": 0.998,
+       "text": "F",
+       "y": 1080
+      },
+      {
+       "conf": 0.587,
+       "text": "ACS",
+       "y": 1143
+      },
+      {
+       "conf": 0.94,
+       "text": "arsen / FIRE!",
+       "y": 1220
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2571508,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260702_262/17829613287632VFxH_JPEG/IMG_3016.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "HPoint 신",
+       "y": 248
+      },
+      {
+       "conf": 0.991,
+       "text": "매장에서",
+       "y": 261
+      },
+      {
+       "conf": 0.983,
+       "text": "7,000포",
+       "y": 278
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3259042,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260702_49/1782961329271gP7Wt_JPEG/IMG_3017.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.622,
+       "text": "GOLF BAG / RVSSIE",
+       "y": 316
+      },
+      {
+       "conf": 0.663,
+       "text": "RE",
+       "y": 598
+      },
+      {
+       "conf": 0.559,
+       "text": "* / *",
+       "y": 1213
+      },
+      {
+       "conf": 0.699,
+       "text": "cinmrity / riniarity / *",
+       "y": 1252
+      },
+      {
+       "conf": 0.736,
+       "text": "Euuroll.",
+       "y": 1512
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3222741,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260702_274/1782961329495cI5UA_JPEG/IMG_3018.JPG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.63,
+       "text": "K성 / 자성",
+       "y": 262
+      },
+      {
+       "conf": 0.594,
+       "text": "교프비스티",
+       "y": 412
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "fairwardgolf:naver:1100184255:13675255720",
+ "links_sha256": "af63b90bd6b9e62fd62105e7f97f8b7de18ac2bf05b477a728e605cd18fd5741",
+ "product_id": "13675255720",
+ "seconds": 35.2,
+ "skipped": []
+}

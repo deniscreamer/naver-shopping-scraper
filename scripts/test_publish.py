@@ -562,6 +562,10 @@ def test_weight_from_the_description_images_range():
 
 def test_pilot_payload_rules():
     assert sp.clean_title("Tour Edge Edge Complete Set") == "Tour Edge Complete Set"
+    # 2026-12-02 (11034385408): a short doubled name stays, a brand's word or a longer word goes
+    assert sp.clean_title("Golf it! Choo Choo Cat H353 Head Cover", "Golf it!") == "Golf it! Choo Choo Cat H353 Head Cover"
+    assert sp.clean_title("Tour Edge Edge Complete Set", "Tour Edge") == "Tour Edge Complete Set"
+    assert sp.clean_title("FootJoy Golf Shoes White White Gray", "FootJoy") == "FootJoy Golf Shoes White Gray"
     assert sp.clean_title("Bridgestone BG-100 BG100 Set (Parallel Import)") == "Bridgestone BG-100 Set"
     assert sp.vendor_name("Mizuno, Hillcreek") == "Mizuno"
     assert sp.close_review("Lightweight and") == "Lightweight." and sp.close_review("Great, but?") == "Great, but?"

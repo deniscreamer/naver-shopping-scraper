@@ -150,6 +150,11 @@ EXPECTED = {
     # 50002819 character head covers, the pilot of 5 (2026-12-02): the Starbucks cover held (character_license_unknown)
     "13268697570": ("character-headcovers",), "13273705428": ("character-headcovers",),
     "8505137539": ("character-headcovers",), "10272402198": ("character-headcovers",), "13703999627": (),
+    # 2026-12-02, the pilot of 30's review: Ted held, the rest the section (park golf is the screen's, not placement's)
+    "2828696703": (), "6550551504": ("character-headcovers",), "13675255720": ("character-headcovers",),
+    "5892317060": ("character-headcovers",), "6242738961": ("character-headcovers",),
+    "12484125096": ("character-headcovers",), "11034385408": ("character-headcovers",),
+    "11751741734": ("character-headcovers",),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
 BAGS = {"lightweight-stand-bags", "travel-covers", "boston-shoe-compartment-bags"}   # the first bag fixture (6502624011,

@@ -5885,7 +5885,7 @@
    },
    {
     "code": "character_ip",
-    "why": "2026-12-01, the agent's IP policy (the owner delegated it; scripts/TRANSFORM.md 'Character IP'): the section sells (a) officially licensed character goods, (b) a golf brand's own mascot, (c) generic novelty, animal, food and funny designs; a famous third party's character with no license word in the title is left out before its page is read (the leaf's own '이웃집 토토로 캐릭터 골프채 헤드 커버 케이스 캐릭터인형' of 50002820, '산리오 캐릭터 골프 항공커버' of 50002793, '포켓몬스터 ... 거리측정기 가죽케이스' of 50002814: unlicensed character goods are common on Naver). `unless`: a license word (정품, 라이선스, 라이센스, 공식, 정식, license, official) or a golf brand that sells licensed character covers (Titleist / Scotty Cameron, Callaway / Odyssey, TaylorMade, Pearly Gates, Master Bunny, Malbon, Honma): such a row is read, and the transform holds it character_license_unknown unless its page shows the license (`page_evidence` in the description, the spec rows or the images' text; a `licensors` name in the brand or maker row). Words that would hit other things are left out or bound: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone, 마리오 alone, 카카오 alone (카카오페이, 카카오톡); 아이언맨 not before 즈 (아이언 맨즈), 라이언 not after 브 / 클 / 크 / 그 / 트 (브라이언, 클라이언트), 미키 not before 모토; 원피스 (also a dress) is `titleOnly`: read in a title, an option or a spec value, never in the description or the images (the review of 2026-12-01). A lion cover written 라이언 is read as Kakao's Ryan (Koreans write 사자 for a lion): held for the review. 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14). 2026-12-02 (the pilot of 5's review): a famous company's trademark on novelty goods is the same risk as a character: 스타벅스 / Starbucks and its bear 베어리스타 / Bearista (13703999627 '스타벅스 골프 드라이버 헤드 커버 우드커버 테디베어 캐릭터' of 첫잔마켓, brand row 스타벅스, only the seller's '100% 정품만 판매합니다': passed, published as a draft, now held).",
+    "why": "2026-12-01, the agent's IP policy (the owner delegated it; scripts/TRANSFORM.md 'Character IP'): the section sells (a) officially licensed character goods, (b) a golf brand's own mascot, (c) generic novelty, animal, food and funny designs; a famous third party's character with no license word in the title is left out before its page is read (the leaf's own '이웃집 토토로 캐릭터 골프채 헤드 커버 케이스 캐릭터인형' of 50002820, '산리오 캐릭터 골프 항공커버' of 50002793, '포켓몬스터 ... 거리측정기 가죽케이스' of 50002814: unlicensed character goods are common on Naver). `unless`: a license word (정품, 라이선스, 라이센스, 공식, 정식, license, official) or a golf brand that sells licensed character covers (Titleist / Scotty Cameron, Callaway / Odyssey, TaylorMade, Pearly Gates, Master Bunny, Malbon, Honma): such a row is read, and the transform holds it character_license_unknown unless its page shows the license (`page_evidence` in the description, the spec rows or the images' text; a `licensors` name in the brand or maker row). Words that would hit other things are left out or bound: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone, 마리오 alone, 카카오 alone (카카오페이, 카카오톡); 아이언맨 not before 즈 (아이언 맨즈), 라이언 not after 브 / 클 / 크 / 그 / 트 (브라이언, 클라이언트), 미키 not before 모토; 원피스 (also a dress) is `titleOnly`: read in a title, an option or a spec value, never in the description or the images (the review of 2026-12-01). A lion cover written 라이언 is read as Kakao's Ryan (Koreans write 사자 for a lion): held for the review. 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14). 2026-12-02 (the pilot of 5's review): a famous company's trademark on novelty goods is the same risk as a character: 스타벅스 / Starbucks and its bear 베어리스타 / Bearista (13703999627 '스타벅스 골프 드라이버 헤드 커버 우드커버 테디베어 캐릭터' of 첫잔마켓, brand row 스타벅스, only the seller's '100% 정품만 판매합니다': passed, published as a draft, now held). 2026-12-02 (the pilot of 30's review): Ted (테드; Seth MacFarlane's film bear, 2828696703 '... 드라이버용 테드 TED'; not after 스 / 로 / 포; the Latin 'ted' is left out: bare it is inside fitted, printed), Harley Quinn (할리퀸, DC; 13655732752), Care Bears (케어베어; 5797283800), Popeye (뽀빠이; 10533469000 '뽀빠이드라이버커버 올리브') and Ralph Lauren's Polo Bear (폴로베어; 13052945924 shows it only on its photos, held by hand) passed the screen and were published as drafts, now held.",
     "tokens": [
      {
       "text": "디즈니",
@@ -6702,6 +6702,55 @@
       "text": "bearista",
       "notFollowedBy": [],
       "notPrecededBy": []
+     },
+     {
+      "text": "테드",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "스",
+       "로",
+       "포"
+      ]
+     },
+     {
+      "text": "할리퀸",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "harleyquinn",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "케어베어",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "carebear",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "뽀빠이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "popeye",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "폴로베어",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "polobear",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ],
     "unless": [
@@ -7086,6 +7135,22 @@
        "그",
        "사"
       ]
+     }
+    ]
+   },
+   {
+    "code": "park_golf",
+    "why": "2026-12-02 (the character headcovers' pilot of 30): park golf is another sport with its own clubs (as 50002788's park_golf): 12484125096 '[스팍스]남성 캐릭터 파크골프 헤드커버 SO3MAV001' (12 x 10 x 4.5 cm) passed and was published as a draft, now withdrawn.",
+    "tokens": [
+     {
+      "text": "파크골프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "parkgolf",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ]
    }

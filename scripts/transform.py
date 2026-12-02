@@ -2980,6 +2980,13 @@ def _sizes_by_gender(ov: dict[str, Any], cat: CategoryRules, variant_gender: Map
     return out
 
 
+# a 브랜드 row 헤드 / HEAD is the brand only when the title names HEAD itself, not 헤드 of 헤드커버 (2026-12-02, the
+# character headcovers' 30: two 4golf covers, 13675255720 and 13655732752, 브랜드 헤드 "(자체제작 상품)", maker
+# 피앤피코리아; the row made 헤드 a shop brand, then the brand of covers and clubs by their titles and images)
+_HEAD_ROW = re.compile(r"(?i)^\s*(?:헤드|head)\s*(?:\(.*\))?\s*$")   # "헤드(자체제작 상품)"
+_HEAD_NAMED = re.compile(r"(?i)(?<![가-힣a-z])(?:헤드|head)(?![가-힣a-z])(?!\s*-?\s*(?:커버|카바|커바|덮개|cover))")
+
+
 def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
             images_text: dict[str, Any] | None = None,
             owner_variants: Mapping[str, list[str]] | None = None,
@@ -3067,7 +3074,8 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     if str(brand.get("value") or "").strip() not in NOT_A_BRAND \
             and brand_fallback.resellers_own(str(brand.get("value") or ""), raw_maker, shop):
         own_row = str(brand.get("value"))
-    if str(brand.get("value") or "").strip() in NOT_A_BRAND or own_row:
+    if str(brand.get("value") or "").strip() in NOT_A_BRAND or own_row \
+            or _HEAD_ROW.match(str(brand.get("value") or "")) and not _HEAD_NAMED.search(str(details.get("name") or "")):
         brand = {}                                  # 기타; the reselling seller's own shop (재팬도코도코, 2026-11-12)
     elif brand.get("value"):                        # a shop's name (세모물상점, 2026-11-11), an age and a club,
         brand_value = brand_fallback.clean(str(brand["value"]))   # a code, a title (2026-11-12): brand_fallback.clean

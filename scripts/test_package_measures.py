@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 35 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 36 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -330,13 +330,13 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     its pilot of 5: the default box from the stated bodies and an own_box block, to 32. 2026-11-29: the row of
     50002814 (laser rangefinders) to 33, its own defaults_version 33. 2026-12-01: the row of 50002819 (character
     head covers) to 34, its own defaults_version 34; 2026-12-02 its pilot of 5: the driver box and kind small_cover,
-    to 35."""
+    to 35; its pilot of 30: single iron covers, the alone small cover and kind plush, to 36."""
     table = load_table()
-    assert table["version"] == 35 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 36 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 35}
+        "50002814": 33, "50002819": 36}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -1115,7 +1115,7 @@ def test_the_character_headcovers_row_and_its_set_kinds():
                    "package_length_mm": (180, 330, 380), "package_width_mm": (120, 160, 280),
                    "package_height_mm": (60, 90, 180)}
     assert (row["approved_by"], row["approved_at"], row["defaults_version"], row["unit"]) == \
-        ("agent", "2026-12-02", 35, "set")
+        ("agent", "2026-12-02", 36, "set")
     set_title = "캐릭터 헤드커버 드라이버 우드 유틸 3종 세트"
     assert (default_kind(row, set_title, "3종 세트") or {}).get("kind") == "set"
     assert (default_kind(row, set_title, "블랙") or {}).get("kind") == "set"
@@ -1128,6 +1128,15 @@ def test_the_character_headcovers_row_and_its_set_kinds():
     assert (default_kind(row, small, "지퍼후드_레드") or {}).get("kind") == "small_cover"
     assert (default_kind(row, "콜리스 유틸리티커버 불리스11 캐릭터 헤드커버", "네이비") or {}).get("kind") == "small_cover"
     assert default_kind(row, "콜리스 드라이버커버 불리스11 캐릭터 헤드커버", "네이비") is None
-    assert default_kind(row, "웨스트스타일 푸들 골프 드라이버 커버 유틸리티 우드 클럽 캐릭터 강아지 인형 헤드커버",
-                        "푸들 드라이버커버(브라운)") is None
+    assert (default_kind(row, "웨스트스타일 푸들 골프 드라이버 커버 유틸리티 우드 클럽 캐릭터 강아지 인형 헤드커버",
+                         "푸들 드라이버커버(브라운)") or {}).get("kind") == "plush"
+    # 2026-12-02, the pilot of 30: a single iron or wedge cover is a small one (5892317060), a wood / hybrid option of
+    # a driver listing the small box (11751741734), a plush driver cover the plush box (6242738961, 26 x 20 x 20 cm)
+    assert (default_kind(row, "헤드 위너 블랙캣 웨지/아이언 헤드커버", "낱개-1개") or {}).get("kind") == "small_cover"
+    assert (default_kind(row, "아이언커버 동물 캐릭터 9개 세트", "A") or {}).get("kind") == "iron_set"
+    baronti = "인형우드커버 유틸 인형드라이버커버 캐릭터 곰돌이 곰인형"
+    assert (default_kind(row, baronti, "유틸커버 (단품)") or {}).get("kind") == "small_cover"
+    assert (default_kind(row, baronti, "드라이버커버 (단품)") or {}).get("kind") == "plush"
+    assert (default_kind(row, "햄스터 드라이버커버 골프채 골프 헤드 인형 커버 캐릭터", "골드오렌지") or {}).get("kind") == "plush"
+    assert [k["kind"] for k in row["kinds"]] == ["iron_set", "set", "small_cover", "plush"]
     assert (default_kind(row, "캐릭터 헤드커버 드라이버 우드 유틸 3종 세트", None) or {}).get("kind") == "set"
