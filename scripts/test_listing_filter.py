@@ -775,16 +775,16 @@ def test_the_page_title_screen_keeps_the_listings_store_and_stop_word_behaviour(
 
 @pytest.mark.parametrize("title, code", [
     # 50002819, Character & Novelty Headcovers (2026-12-01): the leaf's saved titles (listings of 2026-11-02 and
-    # 2026-11-12; the probe stopped at a captcha); the owner's literal 캐릭터 + 헤드커버 (narrowed back 2026-12-01)
-    ("캐릭터 드라이버 클럽커버 불리스13 선물용 충격보호 답례품 주니어 케이스 스크래치방지 골프채 퍼터보관", "title:not_headcover"),
-    ("동물 캐릭터 클럽 유틸리티커버 여성 주니어 흰토끼 골프채 여친 선물", "title:not_headcover"),
+    # 2026-11-12; the probe stopped at a captcha); the owner's literal 캐릭터 + 헤드커버 (narrowed back 2026-12-01), a club's cover too (2026-12-02)
+    ("캐릭터 드라이버 클럽커버 불리스13 선물용 충격보호 답례품 주니어 케이스 스크래치방지 골프채 퍼터보관", None),
+    ("동물 캐릭터 클럽 유틸리티커버 여성 주니어 흰토끼 골프채 여친 선물", None),
     ("고양이 드라이버 클럽 동물 커버 여성 선물용 기념품 커플용 주니어 답례품 골프채덮개 포인트 악세사리", "title:not_character"),
     ("귀여운 강아지 드라이버 커버 부드러운 골프채 헤드 커버 골프 인형", "title:not_character"),
     ("코지온 골프 클럽 커버, 재미있는 프렌치 불독/슬롯 헤드 남성, 여성 및 어린이용 플러시 애니멀 드라이버 커버", "title:not_character"),
     ("소렌토로 HE-507 고양이 퍼터 커버", "title:not_character"),
     ("한사골프 8188 사자 동물 드라이버 골프채 커버", "title:not_character"),
     # 악세사리 퍼터보관 read bare is 악세사리퍼터: no 리퍼
-    ("캐릭터 유틸리티 클럽커버 불리스13 답례품 골프입문 선물 악세사리 퍼터보관 캐디백 주니어 케이스 커플용", "title:not_headcover"),
+    ("캐릭터 유틸리티 클럽커버 불리스13 답례품 골프입문 선물 악세사리 퍼터보관 캐디백 주니어 케이스 커플용", None),
     ("캐릭터 유틸리티 헤드커버 답례품 골프입문 선물 악세사리 퍼터보관 캐디백 주니어 케이스 커플용", None),
     ("네오프렌 골프 아이언 커버 9개세트 스포츠 골프채 헤드 커버 보호", "title:not_character"),     # plain covers
     ("마그네틱 골프 퍼터 커버 인조 골프채 헤드 커버 가죽 용품", "title:not_character"),
@@ -797,12 +797,21 @@ def test_the_page_title_screen_keeps_the_listings_store_and_stop_word_behaviour(
     ("[정품] 스누피 캐릭터 드라이버 헤드커버", None),                                           # read, held unless
     ("타이틀리스트 스타워즈 캐릭터 헤드커버", None),                                             # the page says so
     ("남성 아이언 맨즈 동물 캐릭터 헤드커버", None),
-    ("귀여운 곰 캐릭터 드라이버 헤드 커버", None),                                              # 헤드 커버 read bare                                             # no Iron Man
+    ("귀여운 곰 캐릭터 드라이버 헤드 커버", None),                                              # 헤드 커버 read bare
     ("캐릭터 헤드커버 키링 미니 골프 인형", "title:not_a_headcover"),
     ("캐릭터 드라이버 헤드커버 볼마커 증정", None),                                              # a gift with it
     ("시나모롤 캐릭터 골프 장난감 헤드커버 세트", "title:character_ip"),
     ("귀여운 캐릭터 골프 장난감 헤드커버 세트", "title:kids_toy"),
     ("[중고] 캐릭터 드라이버 헤드커버", "title:used"),
+    # 2026-12-02, the owner ("Да, расширить"): a cover named by its club is a headcover too (the pilot's first batch)
+    ("캐릭터 일자형 퍼터커버 골프 블레이드 커버", None),                                         # 8966573270
+    ("골프 귀엽고 세련된 여성용 아이언커버 동물 캐릭터 9개 세트", None),                           # 13336879662
+    ("햄스터 드라이버커버 골프채 골프 헤드 인형 커버 캐릭터", None),                               # 6242738961
+    ("골드래빗 강아지 캐릭터 블레이드 일자형 퍼터 커버", None),                                   # 9091331871
+    ("라인프렌즈 캐릭터 드라이버 커버 V2 2종 택1", "title:character_ip"),                        # 13850964191
+    ("스누피 유틸리티 하이브리드 커버 귀여운 캐릭터 골프채 헤드 카바", "title:character_ip"),       # 10849445909
+    ("콜리스 파일럿 베어 캐릭터커버 드라이버/우드/유틸", "title:not_headcover"),                  # no club word joined
+    ("포포베 캐릭터 퍼터키퍼 커버 분실방지 12종", "title:not_headcover"),                         # a putter keeper
 ])
 def test_character_headcovers_need_a_character_and_a_cover_word_and_leave_out_unlicensed_ip(title, code):
     assert Screen("50002819", namespace="fairwardgolf").check(

@@ -5851,11 +5851,34 @@
    },
    {
     "code": "not_headcover",
-    "why": "The owner 2026-12-01: the title must say 헤드커버. 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14). The leaf's character covers write a cover word and a club or head word apart more often than 헤드커버 ('캐릭터 드라이버 클럽커버 불리스13', '캐릭터 유틸리티 클럽커버', '동물 캐릭터 클럽 유틸리티커버', '고양이 드라이버 클럽 동물 커버', '골프채덮개'), so the agent requires a cover word (커버, 카바, cover, 덮개) and a club or head word (헤드, 드라이버, 우드, 유틸, 하이브리드, 퍼터, 아이언, 클럽, 골프채, 페어웨이 and the English ones): a sun cap, a kids' golf set or a boxing guard filed under the leaf ('디자인펌프 어린이 썬캡', '시나모롤 골프 홀컵세트', '킥복싱 보호구') says no cover. 2026-12-01, the agent: narrowed back to the owner's literal word «헤드커버» (matched without spaces, so 헤드 커버 counts); the widened cover + club words left out.",
+    "why": "The owner 2026-12-01: the title must say 헤드커버. 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14). The leaf's character covers write a cover word and a club or head word apart more often than 헤드커버 ('캐릭터 드라이버 클럽커버 불리스13', '캐릭터 유틸리티 클럽커버', '동물 캐릭터 클럽 유틸리티커버', '고양이 드라이버 클럽 동물 커버', '골프채덮개'), so the agent requires a cover word (커버, 카바, cover, 덮개) and a club or head word (헤드, 드라이버, 우드, 유틸, 하이브리드, 퍼터, 아이언, 클럽, 골프채, 페어웨이 and the English ones): a sun cap, a kids' golf set or a boxing guard filed under the leaf ('디자인펌프 어린이 썬캡', '시나모롤 골프 홀컵세트', '킥복싱 보호구') says no cover. 2026-12-01, the agent: narrowed back to the owner's literal word «헤드커버» (matched without spaces, so 헤드 커버 counts); the widened cover + club words left out. 2026-12-02, the owner (\"Да, расширить\"): a club cover named by its club counts as a headcover too (드라이버커버, 우드커버, 페어웨이커버, 유틸(리티)커버, 하이브리드커버, 퍼터커버, 블레이드 / 말렛커버, 아이언커버, 클럽 / 골프채커버, the 카바 spellings and the English ones; matched without spaces, so 드라이버 커버 counts). Measured on the pilot's first batch (33 non-ad rows screened): of the 16 left out as not_headcover, 10 now pass ('캐릭터 일자형 퍼터커버', '동물 캐릭터 아이언커버 9개 세트', '햄스터 드라이버커버'), 5 move to character_ip (Line Friends x3, Totoro, Snoopy with no license word), 1 stays out ('콜리스 파일럿 베어 캐릭터커버 드라이버/우드/유틸': a cover word with no club joined to it); a putter keeper (퍼터키퍼 커버) stays out.",
     "requires": [
      [
       "헤드커버",
-      "headcover"
+      "headcover",
+      "헤드카바",
+      "드라이버커버",
+      "드라이버카바",
+      "drivercover",
+      "우드커버",
+      "우드카바",
+      "페어웨이커버",
+      "woodcover",
+      "유틸커버",
+      "유틸리티커버",
+      "하이브리드커버",
+      "utilitycover",
+      "hybridcover",
+      "퍼터커버",
+      "퍼터카바",
+      "블레이드커버",
+      "말렛커버",
+      "puttercover",
+      "아이언커버",
+      "ironcover",
+      "클럽커버",
+      "골프채커버",
+      "clubcover"
      ]
     ],
     "tokens": []
