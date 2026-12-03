@@ -1,11 +1,17 @@
 {
  "format": "dictionary/1",
  "kind": "fact_label",
- "backed_up": "2026-12-02T10:33:46Z",
+ "backed_up": "2026-12-03T08:28:10Z",
  "entries": {
+  "모델": "Model",
+  "사이즈": "Size",
   "색상": "Color",
   "선 택": "Selection",
   "수량": "Quantity",
-  "컬러": "Color"
+  "캐릭터": "Character",
+  "커버선택": "Cover Selection",
+  "커버종류": "Cover Type",
+  "컬러": "Color",
+  "타입": "Type"
  }
 }

@@ -1,14 +1,30 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-12-02T10:33:46Z",
+ "backed_up": "2026-12-03T08:28:10Z",
  "entries": {
+  "구분": "Type",
+  "디자인": "Design",
+  "모델명/": "Model",
+  "번호": "Number",
+  "사이즈": "Size",
   "색깔": "Color",
   "색상": "Color",
+  "색상계열": "Color",
+  "색상선택": "Color",
+  "스타일": "Style",
+  "아이언커버 단품 선택": "Iron Cover",
+  "우드&퍼터 중 선택": "Club Type",
+  "이름": "Name",
   "제품 선택": "Design",
+  "종류/": "Type",
+  "캐릭터": "Character",
+  "캐릭터-커버": "Character and Cover",
+  "커버선택": "Cover Type",
   "컬러": "Color",
   "컬러 선택": "Color",
   "클럽 선택": "Club",
-  "타입": "Type"
+  "타입": "Type",
+  "퍼터종류": "Putter Type"
  }
 }
