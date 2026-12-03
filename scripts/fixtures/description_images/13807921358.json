@@ -1,0 +1,71 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 92764,
+   "height": 719,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261013_19/1791862496670nu6Vu_JPEG/p-13746728605-s-1-A-0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.908,
+       "text": "옵션 안내",
+       "y": 20
+      },
+      {
+       "conf": 0.996,
+       "text": "브라운 / 화이트",
+       "y": 77
+      },
+      {
+       "conf": 0.992,
+       "text": "재료 / 플러시",
+       "y": 370
+      },
+      {
+       "conf": 0.893,
+       "text": "제품크기L W / 26.9길이 ×24.9너비 센티미터",
+       "y": 413
+      },
+      {
+       "conf": 0.922,
+       "text": "클로저 유형 / 후크및고리",
+       "y": 456
+      },
+      {
+       "conf": 0.995,
+       "text": "색상 / 브라운",
+       "y": 497
+      },
+      {
+       "conf": 0.965,
+       "text": "패턴 / 솔리드",
+       "y": 540
+      }
+     ],
+     "y0": 0,
+     "y1": 719
+    }
+   ],
+   "status": "read",
+   "width": 945
+  }
+ ],
+ "key": "fairwardgolf:naver:1100195955:13807921358",
+ "links_sha256": "2b4bc206f5934bd4b4a36b451bbf706eb20c21ca49f9d25652111264c55117d6",
+ "product_id": "13807921358",
+ "seconds": 1.0,
+ "skipped": []
+}

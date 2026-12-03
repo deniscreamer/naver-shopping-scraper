@@ -866,3 +866,47 @@ def test_the_images_brand_row_the_title_names_before_the_origins_maker():
 ])
 def test_these_images_rows_name_no_brand_of_the_title(rows, title):
     assert B.images_row(rows, title) is None
+
+
+# 2026-12-03, the character headcovers' pilot of 100 (real OCR rows, trimmed)
+HANSA_ROWS = ["HANSA의 디자이너는 10cm에서 7m에 이르는 제품들의 실제동물들을 모두 장시간", "WHY HANSA GOLF",
+              "보호하기위한튼튼한밴딩으로한사토이의장인이한땅한땅정성들여", "HANSA GOLF / HANSA GOLF / HANSA GCLF",
+              "제조원 / HANSA CREATION INC.", "1.제조시공정현황에따라소재변동이있을수있습니다"]
+DAPHNE_ROWS = ["DAPHNE'S", "DAPHNE'S / HEADCOVERS", "Titleist'", "미국의 동물 헤드커버 전문 브랜드 입니다.",
+               "제조사:DAPHNE'S HDEADCOVERS(미국)", "온(Onco)는 국 Daphne's Headcovers의 한국 공식 총판사입니다."]
+
+
+def test_the_images_maker_row_names_the_maker_as_far_as_the_other_rows_show_it():
+    assert B.images_maker(HANSA_ROWS) == "HANSA"
+    assert B.images_maker(DAPHNE_ROWS) == "DAPHNE'S"
+    # before a shop brand the photos show once (Titleist: a club in a lifestyle photo, 13872519021)
+    assert B.decide("동물 캐릭터 드라이버 페어웨이 헤드커버", None, ["타이틀리스트", "Titleist", "장인"], DAPHNE_ROWS) == \
+        ("DAPHNE'S", "images_maker", [])
+    # 장인 (craftsman) is no brand found in the images (12793832315)
+    assert B.decide("골린이 선물 허스키 유틸 헤드커버", None, ["장인"], HANSA_ROWS)[:2] == ("HANSA", "images_maker")
+    assert B.in_images(["한사토이의 장인이 한땀한땀"], ["장인"]) == {}
+
+
+@pytest.mark.parametrize("rows", [
+    ["제조원 / HANSA CREATION INC."],                                   # no other row shows it
+    ["제조사 / Shenzhen Hansa Technology Co., Ltd.", "Shenzhen Hansa"],  # a factory
+    ["제조사 / 한사토이", "한사토이"],                                       # a Korean name: other steps
+    ["제조사의 사정으로 제품포장이 변경될 수 있습니다"],                      # no row
+])
+def test_these_images_maker_rows_name_no_maker(rows):
+    assert B.images_maker(rows) is None
+
+
+def test_a_sound_spelt_country_and_an_agency_typo_in_the_origin_name_no_firm():
+    assert B.distributors("중국산(차이나)") == []                           # 10154007662, 10041682447
+    assert B.distributors("중국산(해외구매대랭)") == []                      # 11106717712
+    assert B.distributors("중국산(인파로)") == ["인파로"]
+
+
+def test_an_animal_brand_counts_only_before_its_model_number():
+    assert B.in_title("동물 캐릭터 골프 헤드커버 우드, 코알라", ["코알라"]) == []    # 13805552706
+    assert B.as_word("동물 캐릭터 골프 헤드커버 우드, 코알라", ["코알라"]) is None
+    assert B.in_images(["당나귀 / 판다 코알라 / 브라운 타이거"], ["코알라"]) == {}    # 13798701258
+    assert B.in_images(["코알라801 7/8 아이언"], ["코알라"]) == {"코알라": 1}      # 13411571283, a junior maker
+    assert B.in_images(["코알라 / 8017/8 아이언"], ["코알라"]) == {"코알라": 1}    # 12646586665
+    assert B.in_title("코알라 801 주니어 아이언", ["코알라"]) == ["코알라"]

@@ -1,0 +1,839 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100638682:5241231919",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "1 of 1 kept (full 1); 0 trimmed"
+  },
+  {
+   "code": "option_name_placeholder",
+   "detail": "옵션"
+  },
+  {
+   "code": "overseas_shipping",
+   "detail": "NOT_APPLICABLE"
+  },
+  {
+   "code": "purchase_agency",
+   "detail": "구매대행 in the specs / notice / delivery policy"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/bosungretail/products/5241231919",
+  "channel_no": "100638682",
+  "product_id": "5241231919",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "팬더 캐릭터 헤드커버 드라이버 우드 유틸리티 커버 1번 3번 5번 여성용 초보",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {
+   "gender": {
+    "value": "womens",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "title",
+      "value": "womens",
+      "text": "팬더 캐릭터 헤드커버 드라이버 우드 유틸리티 커버 1번 3번 5번 여성용 초보"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "캐릭터 골프 헤드커버"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [
+   {
+    "name_ko": "옵션",
+    "values_ko": [
+     "드라이버커버",
+     "우드3번커버",
+     "우드5번커버",
+     "유틸커버",
+     "3개(드라이버1개 우드2개)",
+     "3개(드라이버1개 우드1개 유틸1개)",
+     "4개(드라이버1개 우드2 유틸1)"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"드라이버커버\"]",
+    "naver_variant_id": "15963702143",
+    "options_ko": [
+     "드라이버커버"
+    ],
+    "price_krw": 29000,
+    "price_usd": "29.00",
+    "sku": "FW-9888e633fa47303d0b228a05",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 100,
+      "central": 220,
+      "high": 450,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 300,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 180,
+      "central": 220,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 220,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"우드3번커버\"]",
+    "naver_variant_id": "15963702144",
+    "options_ko": [
+     "우드3번커버"
+    ],
+    "price_krw": 28000,
+    "price_usd": "28.00",
+    "sku": "FW-c3f6ef492533f8b6960c18d9",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"우드5번커버\"]",
+    "naver_variant_id": "15963702145",
+    "options_ko": [
+     "우드5번커버"
+    ],
+    "price_krw": 28000,
+    "price_usd": "28.00",
+    "sku": "FW-4eb38a2316c87765a1372ab5",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"유틸커버\"]",
+    "naver_variant_id": "15963702146",
+    "options_ko": [
+     "유틸커버"
+    ],
+    "price_krw": 26000,
+    "price_usd": "26.00",
+    "sku": "FW-f5acee59a899e96284ba4bfc",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"3개(드라이버1개 우드2개)\"]",
+    "naver_variant_id": "15963702147",
+    "options_ko": [
+     "3개(드라이버1개 우드2개)"
+    ],
+    "price_krw": 34500,
+    "price_usd": "34.50",
+    "sku": "FW-f9df78b35504a36833de8f3d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 250,
+      "central": 550,
+      "high": 1100,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 500,
+      "central": 900,
+      "high": 1600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 300,
+      "central": 350,
+      "high": 450,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 250,
+      "high": 320,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"3개(드라이버1개 우드1개 유틸1개)\"]",
+    "naver_variant_id": "15963702148",
+    "options_ko": [
+     "3개(드라이버1개 우드1개 유틸1개)"
+    ],
+    "price_krw": 34500,
+    "price_usd": "34.50",
+    "sku": "FW-9b3ebadf8e47d794bc30c38d",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 250,
+      "central": 550,
+      "high": 1100,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 500,
+      "central": 900,
+      "high": 1600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 300,
+      "central": 350,
+      "high": 450,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 250,
+      "high": 320,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   },
+   {
+    "source_id": "observed:[\"4개(드라이버1개 우드2 유틸1)\"]",
+    "naver_variant_id": "15963702149",
+    "options_ko": [
+     "4개(드라이버1개 우드2 유틸1)"
+    ],
+    "price_krw": 35500,
+    "price_usd": "35.50",
+    "sku": "FW-266cd97b1177d78e28976ce4",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 250,
+      "central": 550,
+      "high": 1100,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 500,
+      "central": 900,
+      "high": 1600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 300,
+      "central": 350,
+      "high": 450,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 220,
+      "central": 250,
+      "high": 320,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 140,
+      "high": 200,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 26000,
+   "original_krw": 27000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "모델명",
+    "value_ko": "골프채커버"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리우레탄"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "우드용, 드라이버용, 세트"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "일반형"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.0,
+   "count": 1
+  },
+  "reviews": [
+   {
+    "id": "4034540000",
+    "score": 4,
+    "text_ko": "너무 귀여워용 오늘 연습장 에 못가서 아직 못 쒸워 봤는데. 잘어울릴것 같습니당.",
+    "created_at": "2022-07-03T09:38:08Z",
+    "writer": "anga******",
+    "photos": [],
+    "avatar": "collected/50002788-fixtures/images/5241231919/fairwardgolf-review-avatar-fbaaa0e2f9ac797c.webp",
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 28,
+    "text_original_ko": "너무 귀여워용~오늘 연습장 에 못가서 아직 못 쒸워 봤는데..잘어울릴것 같습니당."
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-001-9c5bfaff3113597b.webp",
+    "sha256": "9c5bfaff3113597b78e4b2b1d9e07e4d6e0f7efec3087b01a012ccf7296edb2a",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-002-5f293b8156220de9.webp",
+    "sha256": "5f293b8156220de99528fbe019afbc8b8adafc371689f7157dbc7ac237026801",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-003-9f38f25142dba510.webp",
+    "sha256": "9f38f25142dba510f8f6a3dc64d3cac85f806709985a0cf6612f55722c57121f",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-004-8172971dfd6c1872.webp",
+    "sha256": "8172971dfd6c1872c97370ee1426c28d493852b5de7c867b262c8ed5abe5c84f",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-005-7185dd3e8cb94481.webp",
+    "sha256": "7185dd3e8cb94481dab4d0d29b435719c907bcd45d5a19eb45ab2003a11c4f63",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-006-90e0172d96aa2582.webp",
+    "sha256": "90e0172d96aa25825906c0af62f97599b12cbaeb392f1ae79bf7864239eb8b43",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-007-68cbaf3563c6be03.webp",
+    "sha256": "68cbaf3563c6be0337f8366359c1e0d38b106eb52466999b26aeff18fc3f2c97",
+    "width": 750,
+    "height": 1137
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-008-79581f1d5f48b757.webp",
+    "sha256": "79581f1d5f48b75745410281428ff9daf9f5f3e166f754420bc03587a1c40d31",
+    "width": 750,
+    "height": 1703
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-009-5a40a03f21fcb14d.webp",
+    "sha256": "5a40a03f21fcb14df501656998845194ea7a5447d54a08f2563d9c3e4ca58f3b",
+    "width": 750,
+    "height": 924
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/5241231919/fairwardgolf-5241231919-010-e230108fb5662544.webp",
+    "sha256": "e230108fb56625447d2a38b2ba357a119cf7a7476f54871fbd6d065aa3f9fd04",
+    "width": 750,
+    "height": 1050
+   }
+  ],
+  "delivery": {
+   "scope": "international",
+   "fee_type": "FREE",
+   "base_fee": 0,
+   "is_overseas": true,
+   "customs_tax_type": "NOT_APPLICABLE",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 6000,
+   "policy_text": "제주 추가 3,000원, 제주 외 도서지역 추가 6,000원",
+   "lead_time": {
+    "seller_average_days": null,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": "팬더 캐릭터 헤드커버\n드라이버 우드 커버 1번 3번 5번 세트\n블랙 화이트 여성용 초보\n\n귀여운 팬더 캐릭터 헤드커버\n\n옵션\n1번 :드라이버커버1개, 우드커버 2개 (3개)\n2번 : 드라이버커버 1개 우드커버 1개,유틸 커버 1개(3개)\n3번 : 드라이버커버 1개, 우드 커버 2개, 유틸커버 1개(4개)\n\n중국 구매 대행 상품입니다.",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20201126_51/16063937317861fDa4_JPEG/팬더01.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_38/16063937318070ISOg_JPEG/팬더03.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_106/1606393731795IueGp_JPEG/팬더05.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_146/1606393731805ypf2L_JPEG/%ED%8C%AC%EB%8D%9404.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_264/16063937318078wpNz_JPEG/팬더06.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_104/1606393732042wG6Dn_JPEG/팬더10.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_296/1606393732075g9mqI_JPEG/팬더11.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_196/1606393732170eWggU_JPEG/팬더13.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_269/1606393732176joNUn_JPEG/팬더14.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_125/1606393732247KPULs_JPEG/팬더15.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_215/1606393732290vDnGw_JPEG/팬더16.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_192/1606393732366hOh8j_JPEG/팬더17.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_268/1606393732503AAGXr_JPEG/팬더20.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_190/160639373250047ok7_JPEG/팬더21.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20201126_199/1606393732520WgkLC_JPEG/팬더메인.jpg?type=w848"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:fee6c283c537da74",
+   "kind": "title",
+   "ko": "팬더 캐릭터 헤드커버 드라이버 우드 유틸리티 커버 1번 3번 5번 여성용 초보"
+  },
+  {
+   "id": "option_name:cb076d9796f531e2",
+   "kind": "option_name",
+   "ko": "옵션"
+  },
+  {
+   "id": "option_value:7f7cc4ae15cdd322",
+   "kind": "option_value",
+   "ko": "드라이버커버"
+  },
+  {
+   "id": "option_value:183bf55e30f0f391",
+   "kind": "option_value",
+   "ko": "우드3번커버"
+  },
+  {
+   "id": "option_value:1c5bd0d34c7a40fd",
+   "kind": "option_value",
+   "ko": "우드5번커버"
+  },
+  {
+   "id": "option_value:96ab079e150d51d2",
+   "kind": "option_value",
+   "ko": "유틸커버"
+  },
+  {
+   "id": "option_value:f3f3d59d2e9d6573",
+   "kind": "option_value",
+   "ko": "3개(드라이버1개 우드2개)"
+  },
+  {
+   "id": "option_value:767d6f65aeec100a",
+   "kind": "option_value",
+   "ko": "3개(드라이버1개 우드1개 유틸1개)"
+  },
+  {
+   "id": "option_value:976507d00047b9e6",
+   "kind": "option_value",
+   "ko": "4개(드라이버1개 우드2 유틸1)"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:3219edc3fae882c2",
+   "kind": "spec_value",
+   "ko": "골프채커버"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:1fdbacdf01254643",
+   "kind": "spec_value",
+   "ko": "폴리우레탄"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:551ea18ba91e04e8",
+   "kind": "spec_value",
+   "ko": "우드용, 드라이버용, 세트"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:7aa34366f37ae998",
+   "kind": "spec_value",
+   "ko": "일반형"
+  },
+  {
+   "id": "review:cecada19ca572c47",
+   "kind": "review",
+   "ko": "너무 귀여워용 오늘 연습장 에 못가서 아직 못 쒸워 봤는데. 잘어울릴것 같습니당."
+  }
+ ]
+}

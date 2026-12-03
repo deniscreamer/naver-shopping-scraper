@@ -5885,7 +5885,7 @@
    },
    {
     "code": "character_ip",
-    "why": "2026-12-01, the agent's IP policy (the owner delegated it; scripts/TRANSFORM.md 'Character IP'): the section sells (a) officially licensed character goods, (b) a golf brand's own mascot, (c) generic novelty, animal, food and funny designs; a famous third party's character with no license word in the title is left out before its page is read (the leaf's own '이웃집 토토로 캐릭터 골프채 헤드 커버 케이스 캐릭터인형' of 50002820, '산리오 캐릭터 골프 항공커버' of 50002793, '포켓몬스터 ... 거리측정기 가죽케이스' of 50002814: unlicensed character goods are common on Naver). `unless`: a license word (정품, 라이선스, 라이센스, 공식, 정식, license, official) or a golf brand that sells licensed character covers (Titleist / Scotty Cameron, Callaway / Odyssey, TaylorMade, Pearly Gates, Master Bunny, Malbon, Honma): such a row is read, and the transform holds it character_license_unknown unless its page shows the license (`page_evidence` in the description, the spec rows or the images' text; a `licensors` name in the brand or maker row). Words that would hit other things are left out or bound: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone, 마리오 alone, 카카오 alone (카카오페이, 카카오톡); 아이언맨 not before 즈 (아이언 맨즈), 라이언 not after 브 / 클 / 크 / 그 / 트 (브라이언, 클라이언트), 미키 not before 모토; 원피스 (also a dress) is `titleOnly`: read in a title, an option or a spec value, never in the description or the images (the review of 2026-12-01). A lion cover written 라이언 is read as Kakao's Ryan (Koreans write 사자 for a lion): held for the review. 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14). 2026-12-02 (the pilot of 5's review): a famous company's trademark on novelty goods is the same risk as a character: 스타벅스 / Starbucks and its bear 베어리스타 / Bearista (13703999627 '스타벅스 골프 드라이버 헤드 커버 우드커버 테디베어 캐릭터' of 첫잔마켓, brand row 스타벅스, only the seller's '100% 정품만 판매합니다': passed, published as a draft, now held). 2026-12-02 (the pilot of 30's review): Ted (테드; Seth MacFarlane's film bear, 2828696703 '... 드라이버용 테드 TED'; not after 스 / 로 / 포; the Latin 'ted' is left out: bare it is inside fitted, printed), Harley Quinn (할리퀸, DC; 13655732752), Care Bears (케어베어; 5797283800), Popeye (뽀빠이; 10533469000 '뽀빠이드라이버커버 올리브') and Ralph Lauren's Polo Bear (폴로베어; 13052945924 shows it only on its photos, held by hand) passed the screen and were published as drafts, now held.",
+    "why": "2026-12-01, the agent's IP policy (the owner delegated it; scripts/TRANSFORM.md 'Character IP'): the section sells (a) officially licensed character goods, (b) a golf brand's own mascot, (c) generic novelty, animal, food and funny designs; a famous third party's character with no license word in the title is left out before its page is read (the leaf's own '이웃집 토토로 캐릭터 골프채 헤드 커버 케이스 캐릭터인형' of 50002820, '산리오 캐릭터 골프 항공커버' of 50002793, '포켓몬스터 ... 거리측정기 가죽케이스' of 50002814: unlicensed character goods are common on Naver). `unless`: a license word (정품, 라이선스, 라이센스, 공식, 정식, license, official) or a golf brand that sells licensed character covers (Titleist / Scotty Cameron, Callaway / Odyssey, TaylorMade, Pearly Gates, Master Bunny, Malbon, Honma): such a row is read, and the transform holds it character_license_unknown unless its page shows the license (`page_evidence` in the description, the spec rows or the images' text; a `licensors` name in the brand or maker row). Words that would hit other things are left out or bound: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone, 마리오 alone, 카카오 alone (카카오페이, 카카오톡); 아이언맨 not before 즈 (아이언 맨즈), 라이언 not after 브 / 클 / 크 / 그 / 트 (브라이언, 클라이언트), 미키 not before 모토; 원피스 (also a dress) is `titleOnly`: read in a title, an option or a spec value, never in the description or the images (the review of 2026-12-01). A lion cover written 라이언 is read as Kakao's Ryan (Koreans write 사자 for a lion): held for the review. 2026-12-01 (Character & Novelty Headcovers, character-headcovers under accessories; the agent's, the owner delegated 'принимай решения самостоятельно'). NOT MEASURED ON A PROBE: Naver's captcha stopped the probe of 2026-12-01 (listing 20261130-234029-afd9); the words were read on the 99 distinct titles of 50002819 the saved listings of 2026-11-02 and 2026-11-12 hold (adjacent-leaf rows of the club and bag probes) and are to be measured on the probe before the pilot of 30 (ONBOARDING.md A14). 2026-12-02 (the pilot of 5's review): a famous company's trademark on novelty goods is the same risk as a character: 스타벅스 / Starbucks and its bear 베어리스타 / Bearista (13703999627 '스타벅스 골프 드라이버 헤드 커버 우드커버 테디베어 캐릭터' of 첫잔마켓, brand row 스타벅스, only the seller's '100% 정품만 판매합니다': passed, published as a draft, now held). 2026-12-02 (the pilot of 30's review): Ted (테드; Seth MacFarlane's film bear, 2828696703 '... 드라이버용 테드 TED'; not after 스 / 로 / 포; the Latin 'ted' is left out: bare it is inside fitted, printed), Harley Quinn (할리퀸, DC; 13655732752), Care Bears (케어베어; 5797283800), Popeye (뽀빠이; 10533469000 '뽀빠이드라이버커버 올리브') and Ralph Lauren's Polo Bear (폴로베어; 13052945924 shows it only on its photos, held by hand) passed the screen and were published as drafts, now held. 2026-12-03 (the pilot of 100's review): Shaun the Sheep (숀더쉽, '어린 양 숀' of LITE H-379 5680559983), The Little Prince (어린왕자), Larva (라바, not 고무라바 (rubber) / 실라바 or a 라바 material: 11535988108, 10272454195), Sonic (소닉, 11639018504; not 소닉케어 / 울트라소닉), Luigi and the misspelt 슈퍼마리어 (11644496523), Rascal (라스칼), Coca-Cola (13686714252), Choo Choo Cat (츄츄캣, Jetoy's: LITE H-353 5682857855; Golf it!'s 일본정식수입 one passes by 정식), Gudetama and Tweety (held by the transform from the description, 5696888067, 5799478560), Toothless and Shrek (DreamWorks; 13456248752, 13798701258 named them only on the photos), Happy Gilmore (13473664085, the photos).",
     "tokens": [
      {
       "text": "디즈니",
@@ -6751,6 +6751,186 @@
       "text": "polobear",
       "notFollowedBy": [],
       "notPrecededBy": []
+     },
+     {
+      "text": "숀더쉽",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "숀더십",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "shaunthesheep",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "양숀",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "어린왕자",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "littleprince",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "라바",
+      "notFollowedBy": [
+       "재질",
+       "소재",
+       "코팅",
+       "그립",
+       "밴드",
+       "패드"
+      ],
+      "notPrecededBy": [
+       "고무",
+       "무",
+       "실",
+       "파",
+       "카",
+       "발",
+       "드",
+       "타",
+       "알",
+       "바"
+      ]
+     },
+     {
+      "text": "larva",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "소닉",
+      "notFollowedBy": [
+       "케어"
+      ],
+      "notPrecededBy": [
+       "울트라"
+      ]
+     },
+     {
+      "text": "sonic",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "ultra",
+       "super"
+      ]
+     },
+     {
+      "text": "슈퍼소닉",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "supersonic",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "슈퍼마리어",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "루이지",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "luigi",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "라스칼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "코카콜라",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "cocacola",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "츄츄캣",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "choochoocat",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "구데타마",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "gudetama",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "트위티",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "tweety",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "투슬리스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "toothless",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "드래곤길들이기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "슈렉",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "shrek",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "해피길모어",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "happygilmore",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ],
     "unless": [
@@ -6835,6 +7015,22 @@
      "malbon",
      "혼마",
      "honma"
+    ]
+   },
+   {
+    "code": "no_online_resale",
+    "why": "2026-12-03 (the pilot of 100's review, the agent's): Collys Golf (콜리스) forbids the online resale of its covers except by its contracted sellers ('본 상품은 온라인 유통업체의 재판매를 금지합니다', '온라인 판매 금지상품' on its pages 13268697570, 13273705428, 13273201437); held since the pilot of 30 (2026-12-02), as 602882338 / 6654716012. The pilot of 100 took 12 more Collys covers from resellers (투딘몰, 준골프 ...): left out before the page is read.",
+    "tokens": [
+     {
+      "text": "콜리스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "collys",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
     ]
    },
    {

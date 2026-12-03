@@ -1,0 +1,270 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:101283304:11444263431",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "3 of 3 kept (full 2, short 1); 0 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/sellingdream/products/11444263431",
+  "channel_no": "101283304",
+  "product_id": "11444263431",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "고양이 귀여운 동물 캐릭터 골프채 우드 헤드커버 클럽 지인 커플",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {},
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "11444263431",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 46080,
+    "price_usd": "46.08",
+    "sku": "FW-9992a0770e3410b2ed74cf4e",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 50,
+      "central": 150,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 120,
+      "central": 250,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 160,
+      "central": 250,
+      "high": 330,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 250,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 50,
+      "central": 90,
+      "high": 160,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "small_cover",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 46080,
+   "original_krw": 51200,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "지니몰협력사"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 4.33,
+   "count": 3
+  },
+  "reviews": [
+   {
+    "id": "4999192265",
+    "score": 3,
+    "text_ko": "입구 사이즈가 작아서 겨우 들어 갑니다. 근데 참 귀여워요.",
+    "created_at": "2026-06-15T10:13:37Z",
+    "writer": "rimi****",
+    "photos": [
+     "collected/50002788-fixtures/images/11444263431/fairwardgolf-review-image-013f4c6f8444a22f.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 60
+   },
+   {
+    "id": "4958196073",
+    "score": 5,
+    "text_ko": "넘 귀엽네요. 퀄리티도 좋구요.\n이름도 \"우디\"라고 지었어요.",
+    "created_at": "2026-04-20T09:19:43Z",
+    "writer": "rimi****",
+    "photos": [
+     "collected/50002788-fixtures/images/11444263431/fairwardgolf-review-image-e41e2b1cb678e18f.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 60,
+    "text_original_ko": "넘 귀엽네요. 퀄리티도 좋구요. \n이름도 \"우디\"라고 지었어요."
+   },
+   {
+    "id": "4678405168",
+    "score": 5,
+    "text_ko": "동물과 흡사동반란딩장도 구매하라해서셋트로 재구매함",
+    "created_at": "2025-03-10T06:42:13Z",
+    "writer": "danb***",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "short",
+    "text_quality": 6,
+    "text_original_ko": "동물과 흡사ㅡ동반란딩장도 구매하라해서ㅡ셋트로 재구매함"
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/11444263431/fairwardgolf-11444263431-001-fc36d3f129c3c38c.webp",
+    "sha256": "fc36d3f129c3c38c06e1988951dc55bf7f5953c52d2892d3d5439cfc875b82a6",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/11444263431/fairwardgolf-11444263431-002-ecdbc4e914935343.webp",
+    "sha256": "ecdbc4e9149353437e00eee5735d2569767c2f83a9e039e8cf203a4db3591cc8",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/11444263431/fairwardgolf-11444263431-003-4d90b8cdcb619d55.webp",
+    "sha256": "4d90b8cdcb619d55116aeffc1eb1f302c5cafcb05d89870b8e6bded31004b214",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/11444263431/fairwardgolf-11444263431-004-dfe49d8a7f3593e5.webp",
+    "sha256": "dfe49d8a7f3593e5245eed17ff95e1ac75c2a81a208e35246eccf663193588e8",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 5000,
+   "extra_fee_area3": 5000,
+   "policy_text": "제주 추가 5,000원, 제주 외 도서지역 추가 5,000원",
+   "lead_time": {
+    "seller_average_days": 1.75,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 83,
+    "ship_date_text": null
+   },
+   "extra_fee_text": null
+  },
+  "description_ko": null,
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20250208_138/1738945984638miX0p_JPEG/p-11390830586-s-1-A-0.jpg",
+   "https://shop-phinf.pstatic.net/20250208_55/1738945984637v4RiS_JPEG/p-11390830586-s-1-A-1.jpg",
+   "https://shop-phinf.pstatic.net/20250208_294/17389459846424K2h7_JPEG/p-11390830586-s-1-A-2.jpg",
+   "https://shop-phinf.pstatic.net/20250208_8/1738945984635Refy8_JPEG/p-11390830586-s-1-A-3.jpg",
+   "https://shop-phinf.pstatic.net/20250208_250/1738945984637nsW7o_JPEG/p-11390830586-s-1-A-4.jpg",
+   "https://shop-phinf.pstatic.net/20250208_118/1738945984635XW2et_JPEG/p-11390830586-s-1-A-5.jpg",
+   "https://shop-phinf.pstatic.net/20250208_138/1738945984637w1iLz_JPEG/p-11390830586-s-1-A-6.jpg",
+   "https://shop-phinf.pstatic.net/20250208_293/1738945984640sh34s_JPEG/p-11390830586-s-1-A-7.jpg",
+   "https://shop-phinf.pstatic.net/20250208_66/1738945984638t1w2E_JPEG/p-11390830586-s-1-A-8.jpg"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:4731ff139907dd96",
+   "kind": "title",
+   "ko": "고양이 귀여운 동물 캐릭터 골프채 우드 헤드커버 클럽 지인 커플"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:c15dcd9fbde58e93",
+   "kind": "spec_value",
+   "ko": "지니몰협력사"
+  },
+  {
+   "id": "review:b86b091b8d2f4fc4",
+   "kind": "review",
+   "ko": "입구 사이즈가 작아서 겨우 들어 갑니다. 근데 참 귀여워요."
+  },
+  {
+   "id": "review:4d2e866c27faa55a",
+   "kind": "review",
+   "ko": "넘 귀엽네요. 퀄리티도 좋구요.\n이름도 \"우디\"라고 지었어요."
+  },
+  {
+   "id": "review:bbab1702bd97c520",
+   "kind": "review",
+   "ko": "동물과 흡사동반란딩장도 구매하라해서셋트로 재구매함"
+  }
+ ]
+}

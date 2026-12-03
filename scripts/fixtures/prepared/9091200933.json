@@ -1,0 +1,465 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:100299822:9091200933",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "2 of 2 kept (full 2); 0 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "CONDITIONAL_FREE 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/ara123/products/9091200933",
+  "channel_no": "100299822",
+  "product_id": "9091200933",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "골드래빗 강아지 캐릭터 자석 아이언 헤드 커버",
+  "brand_ko": "골드래빗",
+  "brand_source": "specs:브랜드",
+  "attributes": {},
+  "options": [
+   {
+    "name_ko": "색상",
+    "values_ko": [
+     "화이트",
+     "네이비"
+    ]
+   }
+  ],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "observed:[\"화이트\"]",
+    "naver_variant_id": "34115756168",
+    "options_ko": [
+     "화이트"
+    ],
+    "price_krw": 45000,
+    "price_usd": "45.00",
+    "sku": "FW-c03c728d88157e92ed12fdd4",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 150,
+      "central": 300,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 300,
+      "central": 500,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 220,
+      "central": 280,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 160,
+      "central": 200,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 100,
+      "high": 150,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": true
+   },
+   {
+    "source_id": "observed:[\"네이비\"]",
+    "naver_variant_id": "34115756169",
+    "options_ko": [
+     "네이비"
+    ],
+    "price_krw": 45000,
+    "price_usd": "45.00",
+    "sku": "FW-eb24357d24802885e8122cd8",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "low": 150,
+      "central": 300,
+      "high": 600,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_weight_g": {
+      "low": 300,
+      "central": 500,
+      "high": 900,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 220,
+      "central": 280,
+      "high": 350,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 160,
+      "central": 200,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 60,
+      "central": 100,
+      "high": 150,
+      "source": "category_default",
+      "confidence": 1,
+      "kind": "iron_set",
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": true
+   }
+  ],
+  "pricing": {
+   "base_krw": 45000,
+   "original_krw": 60000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "GR스포츠"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "골드래빗"
+   },
+   {
+    "label_ko": "모델명",
+    "value_ko": "골드래빗 비글 아이언 커버"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "기타"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "아이언용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "9개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 2
+  },
+  "reviews": [
+   {
+    "id": "5037789439",
+    "score": 5,
+    "text_ko": "이쁘고 맘에 들어요. 많이 소개할게요.",
+    "created_at": "2026-08-06T15:21:23Z",
+    "writer": "yeol****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 23,
+    "text_original_ko": "이쁘고 맘에 들어요.많이 소개할게요."
+   },
+   {
+    "id": "4791879917",
+    "score": 5,
+    "text_ko": "디자인이 귀엽네요 크기도 적당하구",
+    "created_at": "2025-08-27T07:25:14Z",
+    "writer": "dd****",
+    "photos": [],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 63
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/9091200933/fairwardgolf-9091200933-001-29469ad058a57da3.webp",
+    "sha256": "29469ad058a57da33c8b1e61a1394712dc16488a8ed474e0b1dd56630b9510ee",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/9091200933/fairwardgolf-9091200933-002-a41ab2395de89272.webp",
+    "sha256": "a41ab2395de89272e79eff031d693ff2989f2e20eb8f7ad027aca831aa09ca7a",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/9091200933/fairwardgolf-9091200933-003-74846a0d3dfb0572.webp",
+    "sha256": "74846a0d3dfb05729805167eb2ae042295bd0414b91fe88de062fdb2d1439520",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/9091200933/fairwardgolf-9091200933-004-38f070d2890776d1.webp",
+    "sha256": "38f070d2890776d18c31752057f184a7cc121793c6c608e19e5f3a0af60d2e5d",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/9091200933/fairwardgolf-9091200933-005-9d75fa062311f042.webp",
+    "sha256": "9d75fa062311f04237741ff3b1640982e6e5bbcad9ba56c23387fdccc7c63b55",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/9091200933/fairwardgolf-9091200933-006-39db6ca500e46d24.webp",
+    "sha256": "39db6ca500e46d24c842b87a445ce3dd37d9d12a42a0970694cf2ee747ad0919",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/9091200933/fairwardgolf-9091200933-007-16169bc6175f18e4.webp",
+    "sha256": "16169bc6175f18e4c72df4bb6af846ddf16d6658949e6ba4778d48bcc43d6e6c",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "policy_text": "70,000원 이상 구매 시 무료 / 제주,도서지역 추가 3,000원",
+   "lead_time": {
+    "seller_average_days": 2.6,
+    "product_average_days": null,
+    "today_cutoff": "13:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.5.(토)",
+    "arrival_probability": 93,
+    "ship_date_text": "12.4.(금)"
+   },
+   "extra_fee_text": "제주/도서산간 배송비 3000원 추가"
+  },
+  "description_ko": "골드래빗 비글 캐릭터\n\n아이언 헤드커버\n\n-네이비, 화이트-\n\n귀여운 비글 강아지 캐릭터 자수가\n예쁜 자석 아이언 커버 입니다\n5,6,7,8,9,P,A,S + 별 구성으로\n9개 1세트 입니다\n\n카툰 자수 패치 디자인\n자수 강아지 캐릭터와 골프 카툰 패치\n디자인이 귀여운 아이언 커버 입니다\n\n헤드 끝 내장 자석\n헤드 끝부분에 자석이 있어\n아이언에 씌우면 착 붙습니다\n\n함께 구성하시면 좋은 제품",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20230823_283/1692775582579wPNb0_JPEG/2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230823_4/1692775600848dJhof_JPEG/1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_178/1692694931856Kiijm_JPEG/SE-16ebdbb7-d784-4b9e-8c54-fc3538206046.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_300/1692696780841asaTk_JPEG/Untitled-0.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_139/1692695221500ylAX9_JPEG/SE-7b30cb19-9e35-40da-b914-82c01bc67d32.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_59/16926968322032nAmt_JPEG/SE-48dbabad-7a50-454b-be86-3de9242e8c0f.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20221027_177/1666854313609GogDq_JPEG/SE-1b5fc557-7f26-427c-93c5-1a8964637b3e.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_282/16926969003058Uew2_JPEG/SE-addf2a33-1cd0-46a9-b4b5-6b7a76469d7a.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_3/1692695648885CKuOG_JPEG/SE-faa8bc3b-b42c-49e3-9c72-1f7e9f9f7531.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_83/1692697129772Pmhrm_JPEG/SE-ca24c37e-376d-481a-8b33-59fa03fc430f.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_258/1692696999099RYeLJ_JPEG/SE-d1ce9343-ba5c-4012-abb8-e395b3b053f5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_16/1692695760340Kr5tG_PNG/SE-d3499375-1444-4cd2-afbc-41c7c0966ed6.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_262/1692697138700IreAR_JPEG/SE-75f67ac0-ceae-4858-8d39-e556111506f5.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_263/1692697117865VPfVe_JPEG/SE-1a71866c-ed9d-4908-96a8-55d01e799862.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_272/16926990325142mFqU_JPEG/SE-1888e652-5f85-47b3-a39c-018851399c80.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_196/1692699221112fMICQ_JPEG/SE-e742d5f2-1f3b-4051-8f57-2d416bcc3048.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20230822_178/1692697181930SvDkt_JPEG/SE-a2e90cc2-42ed-48e2-ab9e-7d3af699c9f4.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20221122_85/1669109465574BfJD0_JPEG/Shopping-Guide.jpg?type=w848"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:06b8881541430b28",
+   "kind": "title",
+   "ko": "골드래빗 강아지 캐릭터 자석 아이언 헤드 커버"
+  },
+  {
+   "id": "brand:485dc6fb158b594e",
+   "kind": "brand",
+   "ko": "골드래빗"
+  },
+  {
+   "id": "option_name:d1b87acb2d2239e7",
+   "kind": "option_name",
+   "ko": "색상"
+  },
+  {
+   "id": "option_value:4b6304d7eb9d5185",
+   "kind": "option_value",
+   "ko": "화이트"
+  },
+  {
+   "id": "option_value:efa51b9f23b93146",
+   "kind": "option_value",
+   "ko": "네이비"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:40a1bb0c0ef62668",
+   "kind": "spec_value",
+   "ko": "GR스포츠"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:485dc6fb158b594e",
+   "kind": "spec_value",
+   "ko": "골드래빗"
+  },
+  {
+   "id": "spec_label:45ecef3c70c3d0be",
+   "kind": "spec_label",
+   "ko": "모델명"
+  },
+  {
+   "id": "spec_value:02da3718c40ffaf0",
+   "kind": "spec_value",
+   "ko": "골드래빗 비글 아이언 커버"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:2991f61ced07a61e",
+   "kind": "spec_value",
+   "ko": "기타"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:16f57f911439c1e8",
+   "kind": "spec_value",
+   "ko": "아이언용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:5738400b2e82c687",
+   "kind": "spec_value",
+   "ko": "9개"
+  },
+  {
+   "id": "review:f03e1c12ff3e987b",
+   "kind": "review",
+   "ko": "이쁘고 맘에 들어요. 많이 소개할게요."
+  },
+  {
+   "id": "review:fa9c2a1ded34dd03",
+   "kind": "review",
+   "ko": "디자인이 귀엽네요 크기도 적당하구"
+  }
+ ]
+}

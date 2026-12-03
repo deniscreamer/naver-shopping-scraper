@@ -155,6 +155,10 @@ EXPECTED = {
     "5892317060": ("character-headcovers",), "6242738961": ("character-headcovers",),
     "12484125096": ("character-headcovers",), "11034385408": ("character-headcovers",),
     "11751741734": ("character-headcovers",),
+    # 2026-12-03, the pilot of 100's review: the plush box, an iron set by 헤드, a counted set, HANSA, Daphne's, 차이나
+    "13807921358": ("character-headcovers",), "9091200933": ("character-headcovers",),
+    "5241231919": ("character-headcovers",), "11444263431": ("character-headcovers",),
+    "13872519021": ("character-headcovers",), "10154007662": ("character-headcovers",),
 }
 APPAREL = {KNITS, TOPS_W, TOPS_M, WIND, PANTS, "rainwear-midlayers", "womens-skirts-culottes"}
 BAGS = {"lightweight-stand-bags", "travel-covers", "boston-shoe-compartment-bags"}   # the first bag fixture (6502624011,

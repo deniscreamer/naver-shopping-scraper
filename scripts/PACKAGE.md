@@ -221,7 +221,13 @@ yet. 2026-12-02 (the pilot of 30): `iron_set` never takes a single cover (낱개
 cover, 5892317060, billed 1.5 kg); `small_cover` takes a single iron or wedge cover too, and a variant naming only a
 wood, hybrid or putter cover of a driver listing (`alone`); kind `plush` (인형 / 봉제 / 플러시 / plush, read last, so a
 plush wood cover keeps the small box): a plush driver cover 30 x 22 x 15 cm, 450 g (the 2 kg step; 6242738961 states 26
-x 20 x 20 cm); table and row 36.
+x 20 x 20 cm); table and row 36. 2026-12-03 (the pilot of 100's review): a character driver cover is mostly plush (16
+of the 100 drafts were plush in the 33 x 16 x 9 box, under-billed a weight step; of the leaf's 54 drafts in that box
+36 name no material anywhere): the row's own box is now the plush one, 30 x 22 x 15 cm, 450 g (in doubt the larger
+box, the owner 2026-11-11), and kind `flat_driver` (니트 / 뜨개 / 가죽 / 레더 / 네오프렌 / PU / knit / leather / crochet,
+read last) keeps 33 x 16 x 9 cm, 350 g; `iron_set` reads "아이언 헤드 커버" (9091200933) and leaves a putter cover
+option out (6906100667); `set` takes a variant counting its covers, "3개(드라이버1개 우드2개)" (`always`, 5241231919);
+`small_cover` takes 블레이드 / 말렛 / 페어웨이 (12053413295, 12492137772, 13821470584); table and row 37.
 Product sizes (not the package: kind product or unknown) are kept apart, optional.
 
 **`own_box`** (2026-11-27, the stand bags' pilot of 30; `description_measures.own_box`, checked by `check_row`, never

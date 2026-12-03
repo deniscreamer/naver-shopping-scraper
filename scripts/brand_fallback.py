@@ -64,7 +64,8 @@ MIN_LATIN = 5
 _LATIN_PHRASE = re.compile(r"\b[A-Z][A-Za-z]{2,}(?:\s+[A-Z][A-Za-z]{2,})+\b")
 _BRACKETS = re.compile(r"\(([^()]+)\)")
 _POINTER = re.compile(r"상세|참조|페이지|설명")
-_AGENCY = re.compile(r"구매\s*대행|병행\s*수입|해외\s*직구")
+# 2026-12-03 (the headcover pilot of 100): the seller's typo "해외구매대랭" (11106717712, 11106921732) went out as a vendor
+_AGENCY = re.compile(r"구매\s*대[행랭]|병행\s*수입|해외\s*직구")
 # a trading company's name, not a maker's brand (2026-11-11, junior clubs: a seller wrote its shop 세모물상점 as the
 # 브랜드, another's 원산지 named its supplier 스퀘어홀딩 where the title says PMG): a shop, a holding, a trader, a
 # distributor. 혼마코리아 (a maker's Korean branch) stays.
@@ -118,7 +119,7 @@ _NO_FIRM = re.compile(r"(?i)^(?:별도\s*표기|알\s*수\s*없음|미상|불명
                       # a purchase agency in the 브랜드 row (2026-11-29, the Boston bags' pilot of 30: 8860143985's
                       # "구매대행" went out as the vendor "Purchasing Agent"; the images' 구매대행 of 23 others the vendor
                       # step had already passed over)
-                      r"|(?:해외\s*)?구매\s*대행|병행\s*수입|해외\s*직구"
+                      r"|(?:해외\s*)?구매\s*대[행랭]|병행\s*수입|해외\s*직구"
                       # Amazon's word for no brand (2026-11-15: two Bermuda wedge sets, 13370440703 and 13099713088,
                       # published under the vendor "Generic" from their 브랜드 rows)
                       r"|generic|제네릭"
@@ -303,7 +304,15 @@ def shop_brands(prepared: list[Any]) -> list[str]:
 # row, never found in a title or the images (2026-12-02, the character headcovers' 30: two covers' 브랜드 row 헤드 made
 # it a shop brand, then 헤드 of "... 헤드커버" made seven covers HEAD by the title, 6550551504 K-Ro, and "드라이버 헤드"
 # in the images some 120 junior and other clubs' brand, none resent)
-_GARMENT_WORDS = frozenset({"폴로", "polo", "헤드", "head"})
+# 2026-12-03 (the headcover pilot of 100): 장인 (craftsman, a wedge maker's name) read in "한사토이의 장인이" made a HANSA
+# cover Jangin (12793832315)
+_GARMENT_WORDS = frozenset({"폴로", "polo", "헤드", "head", "장인"})
+# a brand that is also an animal counts only before its model number (2026-12-03, the headcover pilot of 100: 코알라,
+# a junior maker by its "코알라801 7/8 아이언" (12646586665, 13411571283, 13254242275), read as the animal of
+# "동물 캐릭터 골프 헤드커버 우드, 코알라" and of an option table "판다 코알라" made two covers Koara, 13805552706,
+# 13798701258)
+_MODEL_ONLY = frozenset({"코알라"})
+_MODEL_NO = re.compile(r"\s*(?:/\s*)?\d")
 
 
 def in_title(title: str | None, brands: list[str]) -> list[str]:
@@ -323,7 +332,8 @@ def in_title(title: str | None, brands: list[str]) -> list[str]:
             # junior set 13848307900 (published as PING); 핑골프, 핑 치퍼, 핑(골프) still match
             pattern = _count_pattern(b)
             raw = title or ""
-            starts = [len(_norm(raw[:m.start()])) for m in pattern.finditer(raw)] if pattern else []
+            starts = [len(_norm(raw[:m.start()])) for m in pattern.finditer(raw)
+                      if n not in _MODEL_ONLY or _MODEL_NO.match(raw, m.end())] if pattern else []
         else:
             starts, at = [], t.find(n)
             while at >= 0:
@@ -360,7 +370,9 @@ _REGION = (r"(?:서울|부산|대구|인천|광주|대전|울산|세종|경기|�
            r"|경상[남북])(?:특별자치시|특별자치도|특별시|광역시|시|도)?|국내|대한민국|한국")
 _PLACE = r"[가-힣]{1,6}(?:특별자치시|특별자치도|특별시|광역시|시|군|구|읍|면|동|리|도)"
 # ... and a bare country, alone or with 등 ("홍콩", "日本", "China", "인도네시아 등" in the shop's brackets)
-_COUNTRY = r"(?i:홍콩|중국|일본|대만|미국|영국|베트남|태국|인도네시아|日本|中国|china|japan|usa?|uk|hong\s*kong)(?:\s*등)?"
+# ... and its sound-spelt English ("중국산(차이나)": 10154007662 and 10041682447 went out as the vendor "China", the
+# headcover pilot of 100, 2026-12-03)
+_COUNTRY = r"(?i:홍콩|중국|차이나|일본|재팬|대만|미국|영국|베트남|태국|인도네시아|日本|中国|china|japan|usa?|uk|hong\s*kong)(?:\s*등)?"
 # ... and a Chinese making city or province (2026-11-22, the men's tops pilot: "중국(광저우)" by 케간지골프 became the brand
 # 광저우, Guangzhou, 9723948321), with 시 / 성 or a country word before it ("중국 광저우")
 _CN_PLACE = (r"(?:(?:중국|china)\s*)?(?:광저우|광주우|심천|선전|상해|상하이|청도|칭다오|항주|항저우|이우|동관|둥관|소주|쑤저우|북경|베이징"
@@ -421,6 +433,8 @@ def _count_pattern(brand: str) -> re.Pattern[str] | None:
 
 def _count(text: str, spaced: str, brand: str) -> int:
     pattern = _count_pattern(brand)
+    if pattern and _norm(brand) in _MODEL_ONLY:
+        return sum(1 for m in pattern.finditer(spaced) if _MODEL_NO.match(spaced, m.end()))
     return len(pattern.findall(spaced)) if pattern else text.count(_norm(brand))
 
 
@@ -484,7 +498,8 @@ def as_word(title: str | None, known: list[str]) -> str | None:
     titles after 남성용 or before a model). A Hangul brand is not inside a longer Hangul word, a Latin one not inside
     a longer Latin word or number."""
     t = title or ""
-    found = [b for b in known if (pattern := _word_pattern(b)) and pattern.search(t)]
+    found = [b for b in known if _norm(b) not in _GARMENT_WORDS and (pattern := _word_pattern(b))
+             and any(_norm(b) not in _MODEL_ONLY or _MODEL_NO.match(t, m.end()) for m in pattern.finditer(t))]
     return max(found, key=lambda b: len(_norm(b))) if found else None
 
 
@@ -668,6 +683,35 @@ def images_row(rows: list[str], title: str | None) -> str | None:
     return None
 
 
+# 3e': the images' maker row ("제조원 / HANSA CREATION INC.", "제조사:DAPHNE'S HDEADCOVERS(미국)"), its Latin name cut to
+# the words the other image rows also show ("HANSA GOLF", "DAPHNE'S / HEADCOVERS"): before a shop brand the photos
+# show once (2026-12-03, the headcover pilot of 100: 13872519021, a Daphne's cover, went out as Titleist, a club in a
+# lifestyle photo; 11444263431 and 12793832315, HANSA plush covers, as the house vendor and as Jangin). A factory or
+# a trader, a Korean name, a pointer: none.
+_IMAGE_MAKER_ROW = re.compile(r"(?i)^\s*(?:제조\s*(?:사|원|자|업체)|manufacturer|maker)\s*[/:|：]\s*(.+?)\s*$")
+_LATIN_WORD = re.compile(r"[A-Za-z][A-Za-z'&.\-]*")
+
+
+def images_maker(rows: list[str]) -> str | None:
+    """The first Latin firm an images' maker row names, as far as the other rows show its words; None."""
+    others = " ".join(r for r in rows if not _IMAGE_MAKER_ROW.match(r)).casefold()
+    for row in rows:
+        m = _IMAGE_MAKER_ROW.match(row)
+        value = re.split(r"\s*/\s*|\s*\(", m.group(1))[0].strip(" .,-") if m else ""
+        if not value or re.search(r"[가-힣]", value) or _FACTORY.search(value):
+            continue
+        took: list[str] = []
+        for word in _LATIN_WORD.findall(value):
+            name = " ".join([*took, word]).casefold()
+            if not re.search(r"(?<![a-z0-9])" + re.escape(name) + r"(?![a-z0-9])", others):
+                break
+            took.append(word)
+        name = " ".join(took).strip(" .,-'")
+        if len(re.sub(r"[^A-Za-z]", "", name)) >= 3 and not _NO_FIRM.search(name) and clean(name):
+            return name
+    return None
+
+
 def _own_shop(name: str, store: set[str]) -> bool:
     words = name.split()
     return len(words) <= 3 and any(_norm("".join(w)) in store for w in itertools.permutations(words))
@@ -704,6 +748,9 @@ def decide(title: str | None, origin: str | None, brands: list[str], rows: list[
     row = images_row(rows, title)                                       # 3e (7085629829, 2026-11-30)
     if row:
         return row, "images_row", []
+    maker = images_maker(rows)                                          # 3e' (13872519021, 11444263431, 2026-12-03)
+    if maker:
+        return maker, "images_maker", []
     counted = brands + [b for b in leads or [] if b not in brands]
     lead = latin_lead(title)                                            # 3f (4977429739, 7851370145, 2026-11-30)
     # ... not the start of a longer brand of the shop or the dictionary: a stem too short for title_stem ("AGX 웨지

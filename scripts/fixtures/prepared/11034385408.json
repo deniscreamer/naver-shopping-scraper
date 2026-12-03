@@ -6,6 +6,10 @@
  "held": [],
  "notes": [
   {
+   "code": "character_licensed",
+   "detail": "'츄츄캣'; title: 정식"
+  },
+  {
    "code": "reviews_cleaned",
    "detail": "1 of 1 kept (short 1); 0 trimmed"
   },

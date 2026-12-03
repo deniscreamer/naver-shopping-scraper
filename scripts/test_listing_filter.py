@@ -793,7 +793,7 @@ def test_the_page_title_screen_keeps_the_listings_store_and_stop_word_behaviour(
     ("이웃집 토토로 캐릭터 골프채 헤드 커버 케이스 캐릭터인형", "title:character_ip"),            # 50002820's
     ("스누피 캐릭터 드라이버 헤드커버 골프 선물", "title:character_ip"),
     ("스타벅스 골프 드라이버 헤드커버 우드커버 테디베어 캐릭터", "title:character_ip"),          # 2026-12-02, 13703999627
-    ("콜리스 드라이버커버 불리스11 캐릭터 헤드커버", None),                                 # a golf brand's own character
+    ("콜리스 드라이버커버 불리스11 캐릭터 헤드커버", "title:no_online_resale"),   # 2026-12-03: Collys, no online resale
     ("[정품] 스누피 캐릭터 드라이버 헤드커버", None),                                           # read, held unless
     ("타이틀리스트 스타워즈 캐릭터 헤드커버", None),                                             # the page says so
     ("남성 아이언 맨즈 동물 캐릭터 헤드커버", None),
@@ -819,6 +819,16 @@ def test_the_page_title_screen_keeps_the_listings_store_and_stop_word_behaviour(
     ("골프 캐릭터 헤드커버 드라이버용 케어베어 귀여운 클럽커버 골프선물 H-235", "title:character_ip"),     # 5797283800
     ("[스팍스]남성 캐릭터 파크골프 헤드커버 SO3MAV001", "title:park_golf"),                        # 12484125096
     ("캐릭터 스테드 드라이버 헤드커버", None),                                                    # not Ted
+    # 2026-12-03, the pilot of 100's review: characters that passed, and Collys (no online resale)
+    ("골프 캐릭터 헤드커버 드라이버용 못말리는 어린 양 숀 라이트 LITE H-379 클럽커버", "title:character_ip"),  # 5680559983
+    ("라바 일자 캐릭터 퍼터커버", "title:character_ip"),                                          # 11535988108
+    ("NEW 라바 캐릭터 드라이버 헤드커버", "title:character_ip"),                                  # 10272454195
+    ("슈퍼소닉 드라이버커버 인형 캐릭터 골프 헤드커버", "title:character_ip"),                     # 11639018504
+    ("골프 선물 캐릭터 인형 헤드카바 남자여자 선물용 골프 커버 드라이버 카바 코카콜라 뚜껑", "title:character_ip"),  # 13686714252
+    ("골프 캐릭터 헤드커버 드라이버용 츄츄캣 고양이 귀여운 클럽커버 H-353", "title:character_ip"),   # 5682857855
+    ("골프잇 일본정식수입 츄츄캣 드라이버커버 인형 캐릭터 골프 헤드커버 H353", None),               # 11034385408: 정식
+    ("콜리스 우드커버 불리스11 캐릭터 헤드커버", "title:no_online_resale"),                       # 13273201437
+    ("캐릭터 고무라바 퍼터커버", None),                                                           # rubber, not Larva
 ])
 def test_character_headcovers_need_a_character_and_a_cover_word_and_leave_out_unlicensed_ip(title, code):
     assert Screen("50002819", namespace="fairwardgolf").check(

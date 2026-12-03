@@ -547,6 +547,11 @@ link. The report says how many were dropped. The step is pure: same products in,
   product held `character_license_unknown` gives the shop no brand (`brand_fallback.shop_brands`: 13703999627's
   스타벅스 had made a raincoat Starbucks by a coffee coupon in its images, 8607316363). Before these, 헤드 was the brand
   of seven covers by their titles and of ~120 junior and other clubs by "드라이버 헤드" in their images (none resent).
+  2026-12-03 (the headcover pilot of 100): 장인 (craftsman; "한사토이의 장인이" made a HANSA cover Jangin, 12793832315) and
+  코알라 (koala) counts only before its model number (a junior maker's "코알라801 7/8 아이언"; the animal of "헤드커버 우드,
+  코알라" and of "판다 코알라" had made two covers Koara, 13805552706, 13798701258); the origin's
+  brackets name no firm by a sound-spelt country ("중국산(차이나)": two covers China, 10154007662, 10041682447) nor by the
+  typo 해외구매대랭 (an agency, two covers "Haeoe Gumaedaeraeng", 11106717712, 11106921732).
 - **A brand for every product** (the owner, 2026-11-08: the Shopify vendor is never empty; no brand, at least the
   manufacturer). A seller who links no Naver brand leaves no 브랜드 row and no brandName, and Naver then knows none
   anywhere (6 of 143 sets: not in the product answer, the page's answer, the search cards, the notice, the page's
@@ -567,7 +572,11 @@ link. The report says how many were dropped. The step is pure: same products in,
   "Shenzhen … Technology Co., Ltd."),
   the images' 브랜드 row (the OCR cell after 브랜드 / 브랜드명 / Brand) when the title names the same firm as a word
   (`images_row`, `brand_fallback.images_row`: "브랜드 / 티맥스" and "[이벤트] 티맥스 레이저캐디 ..." made 7085629829
-  티맥스, not the maker (주)매트로 of "중국산(매트로)"; 2026-11-30, the rangefinders' review), a Latin brand in capitals
+  티맥스, not the maker (주)매트로 of "중국산(매트로)"; 2026-11-30, the rangefinders' review), the images' maker row
+  (`images_maker`, `brand_fallback.images_maker`: "제조원 / HANSA CREATION INC." with "HANSA GOLF" in other rows is
+  HANSA, "제조사:DAPHNE'S HDEADCOVERS(미국)" DAPHNE'S: the Latin words the other rows also show; not a factory, a trader
+  or a Korean name; before a shop brand the photos show once: a Daphne's cover had become Titleist, a club in a
+  lifestyle photo, 13872519021; the headcover pilot of 100, 2026-12-03), a Latin brand in capitals
   leading the title before its Korean words (`title_lead`, `brand_fallback.latin_lead`: 3-12 capitals, no digit, not a
   spec / sales / size / colour word nor a tour, PGA / KPGA / LPGA; "SNDWAY 골프 터치스크린 ..." 4977429739 had been the
   importer kongpupanda, "CNJ 레이저 골프 거리측정기 ..." 7851370145 노브랜드 and the house vendor in its title; not when
@@ -772,7 +781,14 @@ in one place, the category's `character_ip` rule of `listing_title_rules.json` (
   잔망루피, 뽀로로, 펭수, Pinkfong, 둘리, 케로로, Rilakkuma, Moomin, Miffy ...), and a famous company's trademark on novelty
   goods (스타벅스 / Starbucks, 베어리스타, 2026-12-02: 13703999627 of a reseller); the pilot of 30's review (2026-12-02):
   Ted (테드, not after 스 / 로 / 포; no Latin "ted": bare it is inside fitted), Harley Quinn (할리퀸), Care Bears
-  (케어베어), Popeye (뽀빠이), Ralph Lauren's Polo Bear (폴로베어; 13052945924 shows it only on its photos: held by hand). Left out or bound because they name other
+  (케어베어), Popeye (뽀빠이), Ralph Lauren's Polo Bear (폴로베어; 13052945924 shows it only on its photos: held by hand);
+  the pilot of 100's review (2026-12-03): Shaun the Sheep (숀더쉽, 양숀), The Little Prince (어린왕자), Larva (라바, not
+  after 고무 / 실 ..., not before 재질 / 소재), Sonic (소닉, not 소닉케어 / 울트라소닉), Luigi and 슈퍼마리어 (a misspelt
+  Mario), Rascal (라스칼), Coca-Cola (코카콜라), Choo Choo Cat (츄츄캣), Gudetama, Tweety, Toothless, Shrek, Happy
+  Gilmore; 12 more covers showed a character only on their photos (Shaun lookalikes, Disney's Lucifer, Pokemon in
+  bare-letter options, DreamWorks' Donkey and Toothless): held by hand. Collys Golf (콜리스) is left out by the title
+  screen's own rule `no_online_resale` (the maker forbids online resale but by its contracted sellers, its own pages
+  say 온라인 판매 금지; held since 2026-12-02; 12 more from resellers in the pilot of 100). Left out or bound because they name other
   things: 마블 alone (a marble pattern), 스티치 (stitching), 키티 (any cat), 브라운 (a colour), 버즈 / 우디, 루피 alone,
   마리오 alone, 카카오 alone (카카오페이); 아이언맨 not before 즈, 라이언 not after 브 / 클 / 크 / 그 / 트, 미키 not before 모토.
 - The title screen (`listing_filter`) leaves out a title naming one, `unless` a license word (정품, 라이선스, 라이센스,

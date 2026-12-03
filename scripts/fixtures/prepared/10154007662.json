@@ -1,0 +1,385 @@
+{
+ "format": "prepared/5",
+ "key": "fairwardgolf:naver:102263181:10154007662",
+ "shop": "fairwardgolf",
+ "status": "ready",
+ "held": [],
+ "notes": [
+  {
+   "code": "reviews_cleaned",
+   "detail": "1 of 1 kept (full 1); 0 trimmed"
+  },
+  {
+   "code": "shipping_paid",
+   "detail": "PAID 3000 KRW"
+  }
+ ],
+ "source": {
+  "run": "50002788-fixtures",
+  "line": 1,
+  "link": "https://smartstore.naver.com/esrkorea/products/10154007662",
+  "channel_no": "102263181",
+  "product_id": "10154007662",
+  "category_id": "50002819"
+ },
+ "product": {
+  "title_ko": "드라이버커버 여성 골프 헤드 커버 캐릭터 골프용품",
+  "brand_ko": null,
+  "brand_source": null,
+  "attributes": {
+   "gender": {
+    "value": "womens",
+    "variants": {},
+    "evidence": [
+     {
+      "source": "title",
+      "value": "womens",
+      "text": "드라이버커버 여성 골프 헤드 커버 캐릭터 골프용품"
+     },
+     {
+      "source": "listing",
+      "value": "-",
+      "text": "캐릭터 골프 헤드커버"
+     }
+    ],
+    "flags": []
+   }
+  },
+  "options": [],
+  "facts": [],
+  "variants": [
+   {
+    "source_id": "10154007662",
+    "naver_variant_id": null,
+    "options_ko": [],
+    "price_krw": 15000,
+    "price_usd": "15.00",
+    "sku": "FW-b0db1b71cef9e8db87bb1380",
+    "available": true,
+    "package": {
+     "product_weight_g": {
+      "value": {
+       "min": 150.0,
+       "max": 150.0
+      },
+      "source": "source_stated",
+      "confidence": 4,
+      "quote": "중량: 150g",
+      "from": "notice",
+      "locator": {
+       "block": "items",
+       "row": 3
+      },
+      "kind": "unknown",
+      "scope": "unknown",
+      "approximate": false,
+      "flags": [],
+      "binding": {
+       "scope": "product",
+       "variant_ids": []
+      },
+      "also": 0
+     },
+     "package_weight_g": {
+      "low": 250,
+      "central": 450,
+      "high": 800,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_length_mm": {
+      "low": 260,
+      "central": 300,
+      "high": 360,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_width_mm": {
+      "low": 180,
+      "central": 220,
+      "high": 280,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     },
+     "package_height_mm": {
+      "low": 100,
+      "central": 150,
+      "high": 220,
+      "source": "category_default",
+      "confidence": 1,
+      "reliability": "estimated_average",
+      "table_version": 37,
+      "approved_by": "agent",
+      "approved_at": "2026-12-03"
+     }
+    },
+    "today_dispatch": null
+   }
+  ],
+  "pricing": {
+   "base_krw": 15000,
+   "original_krw": 20000,
+   "krw_per_usd": 1000,
+   "rounding": "ceil-cent",
+   "taxable": false,
+   "compare_at": null
+  },
+  "specs": [
+   {
+    "label_ko": "제조사",
+    "value_ko": "이에스알협력사"
+   },
+   {
+    "label_ko": "브랜드",
+    "value_ko": "이에스알"
+   },
+   {
+    "label_ko": "원산지",
+    "value_ko": "중국산"
+   },
+   {
+    "label_ko": "소재",
+    "value_ko": "폴리에스테르"
+   },
+   {
+    "label_ko": "용도",
+    "value_ko": "드라이버용"
+   },
+   {
+    "label_ko": "형태",
+    "value_ko": "캐릭터형"
+   },
+   {
+    "label_ko": "개수",
+    "value_ko": "2개"
+   }
+  ],
+  "personalization": [],
+  "addons": [],
+  "rating": {
+   "value": 5.0,
+   "count": 1
+  },
+  "reviews": [
+   {
+    "id": "4966617498",
+    "score": 5,
+    "text_ko": "신랑이 아주 귀여워하네요",
+    "created_at": "2026-05-01T09:30:27Z",
+    "writer": "mian*****",
+    "photos": [
+     "collected/50002788-fixtures/images/10154007662/fairwardgolf-review-image-dd9233d7719de76c.webp"
+    ],
+    "avatar": null,
+    "tier": "small",
+    "likes": 0,
+    "text_grade": "full",
+    "text_quality": 37
+   }
+  ],
+  "images": [
+   {
+    "position": 0,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-001-91bb20c5754c6cce.webp",
+    "sha256": "91bb20c5754c6ccea2d16c02c024f68cc93c44b646f2b55c6c6ee78c4ee27a2b",
+    "width": 720,
+    "height": 690
+   },
+   {
+    "position": 1,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-002-713d8d4c828c2a6a.webp",
+    "sha256": "713d8d4c828c2a6a1a89edd9caa6af59ddd4e6fbedbcab7fdc72b17fd66a9522",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 2,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-003-b4fe316627776c38.webp",
+    "sha256": "b4fe316627776c386006f7f8ec9430198ddb400b10ba09376f12971945e0b56d",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 3,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-004-17e46a286c42d700.webp",
+    "sha256": "17e46a286c42d700f831680a8a65052cbd6a29c7d8b85147ab369ba1a366c2e4",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 4,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-005-9319963394283b33.webp",
+    "sha256": "9319963394283b33f5e570f193465882d50fee5a88f6da312a356927c82a9cc7",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 5,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-006-d4234196ad976b3b.webp",
+    "sha256": "d4234196ad976b3bf04b6aa556c4768f8b326fc01f0b0b32efb74299c1536f09",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 6,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-007-437be7b52dc0a470.webp",
+    "sha256": "437be7b52dc0a470252f468be99b6747d24b6f1bf8a82c2541048af2cb9d6f03",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 7,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-008-20b01c7e43d458e7.webp",
+    "sha256": "20b01c7e43d458e7041cf4a881d879fed3b418c16bb89ffefc0b21b77daea5e5",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 8,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-009-051dd65c34af9083.webp",
+    "sha256": "051dd65c34af9083bec11d254fdf61242e1d0bf64c6460f549da84cf9127fdb1",
+    "width": 800,
+    "height": 800
+   },
+   {
+    "position": 9,
+    "file": "collected/50002788-fixtures/images/10154007662/fairwardgolf-10154007662-010-2d0f6e500d1d7c01.webp",
+    "sha256": "2d0f6e500d1d7c01a89384fe2b92b7be9bdd1e0d27a37207dbc9c5394610e4d7",
+    "width": 800,
+    "height": 800
+   }
+  ],
+  "delivery": {
+   "scope": "domestic",
+   "fee_type": "PAID",
+   "base_fee": 3000,
+   "is_overseas": false,
+   "customs_tax_type": null,
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "policy_text": null,
+   "lead_time": {
+    "seller_average_days": 1.6981132,
+    "product_average_days": null,
+    "today_cutoff": "13:00",
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 98,
+    "ship_date_text": "12.3.(목)"
+   },
+   "extra_fee_text": "5000"
+  },
+  "description_ko": "눈웃음이 매력적인\n럭키캣 드라이버커버\n유행을 타지않아\n사계절내내\n사용가능하고\n튼튼한 원단과\n고급PU 재질로\n오래오래\n필드에서\n라운딩할수있는\n헤드커버 입니다\n🖐안심하세요\n이에스알은\n상품테스트를 마친\n제품들만\n발송해드립니다.❤\n\n상품의 질을 높이고\n가격을 내렸습니다.\n✔체크포인트✔\n✅방수가 잘 되는지?\n✅외부오염으로 부터\n강한 소재인지?\n✅헤드탈착용이 쉬운지?\n✅헤드보호에 탁월한지?\n저희 이에스알 제품은\n⭕입니다.\n행운이 생길것같은\n기분좋은\n럭키캣 디자인 입니다.\n\n제품디자인\n\n골프하실때\n어떤 표정을\n짓고 계신가요?\n고양이처럼\n웃으며\n재밌는\n라운딩이 되시길\n바랍니다⛳\n\n발바닥 자수도 귀여운\n고양이\n헤드커버\n정교한\n스티치 처리로\n마감이\n매끄럽습니다.\n\n통커버 디자인으로\n헤드 탈착이\n편리합니다.\n\n풍성한 기모로\n클럽보호가 우수합니다.\n\n드라이버 우드 유틸리티 커버세트\n\n깔끔한 구성으로 캐디백정리가\n쉽습니다.👍\n❤우드와 유틸리티도 퍼터커버도 있어요❤\n\n아이언 커버도 있지요💚\n\n제품 실착 동영상\n\n제품 상세 사이즈\n\n⛳이런상품도 있어요⛳\n\n이에스알은\n당신의 행복한\n라운딩을 응원합니다🙋‍♀️",
+  "description_images": [
+   "https://shop-phinf.pstatic.net/20240402_270/1712026228159rtYNt_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_-001_(6).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_112/17120262338371d1uy_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84_%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_-001_(12).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_50/17120262377055rmGI_PNG/20240402_104628.png?type=w848",
+   "https://shop-phinf.pstatic.net/20240415_155/1713155487576xscjE_JPEG/KakaoTalk_20240415_132910488.jpeg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_32/1712038191912GEjxA_JPEG/2.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_129/1712037786102MnxV6_JPEG/6-1.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_285/1712037843545vCO8e_JPEG/12.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_268/1712037882816hxpIp_JPEG/14.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_212/1712037908302f24m0_JPEG/13.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_133/17120379361484m32J_JPEG/3.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_38/1712038089006crCc1_JPEG/%E5%B0%BA%E5%AF%B8.jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_45/1712027451523Egt2c_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84_%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_-001_(10).jpg?type=w848",
+   "https://shop-phinf.pstatic.net/20240402_46/1712027457368kgd1h_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_-001_(7).jpg?type=w848"
+  ],
+  "description_dropped": []
+ },
+ "texts": [
+  {
+   "id": "title:b8e2bb206477e5b7",
+   "kind": "title",
+   "ko": "드라이버커버 여성 골프 헤드 커버 캐릭터 골프용품"
+  },
+  {
+   "id": "spec_label:3ecc0ce552283c4e",
+   "kind": "spec_label",
+   "ko": "제조사"
+  },
+  {
+   "id": "spec_value:5394c0ea44c0296d",
+   "kind": "spec_value",
+   "ko": "이에스알협력사"
+  },
+  {
+   "id": "spec_label:559380a1cea8a17c",
+   "kind": "spec_label",
+   "ko": "브랜드"
+  },
+  {
+   "id": "spec_value:2eb07cc654199745",
+   "kind": "spec_value",
+   "ko": "이에스알"
+  },
+  {
+   "id": "spec_label:765723acfadff305",
+   "kind": "spec_label",
+   "ko": "원산지"
+  },
+  {
+   "id": "spec_value:f6e28ba7ee26a02e",
+   "kind": "spec_value",
+   "ko": "중국산"
+  },
+  {
+   "id": "spec_label:a795d57b8b9f311a",
+   "kind": "spec_label",
+   "ko": "소재"
+  },
+  {
+   "id": "spec_value:6e2d175cb134fc18",
+   "kind": "spec_value",
+   "ko": "폴리에스테르"
+  },
+  {
+   "id": "spec_label:dfa401cd0e8a723c",
+   "kind": "spec_label",
+   "ko": "용도"
+  },
+  {
+   "id": "spec_value:aa9897b26762c121",
+   "kind": "spec_value",
+   "ko": "드라이버용"
+  },
+  {
+   "id": "spec_label:e1b56dd677111a7f",
+   "kind": "spec_label",
+   "ko": "형태"
+  },
+  {
+   "id": "spec_value:9e4b1fbb0ae9ba9f",
+   "kind": "spec_value",
+   "ko": "캐릭터형"
+  },
+  {
+   "id": "spec_label:061d19741e555dba",
+   "kind": "spec_label",
+   "ko": "개수"
+  },
+  {
+   "id": "spec_value:276aca83ba2d4a2a",
+   "kind": "spec_value",
+   "ko": "2개"
+  },
+  {
+   "id": "review:713ae222a0f065c2",
+   "kind": "review",
+   "ko": "신랑이 아주 귀여워하네요"
+  }
+ ]
+}

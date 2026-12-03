@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 36 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 37 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -330,13 +330,14 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     its pilot of 5: the default box from the stated bodies and an own_box block, to 32. 2026-11-29: the row of
     50002814 (laser rangefinders) to 33, its own defaults_version 33. 2026-12-01: the row of 50002819 (character
     head covers) to 34, its own defaults_version 34; 2026-12-02 its pilot of 5: the driver box and kind small_cover,
-    to 35; its pilot of 30: single iron covers, the alone small cover and kind plush, to 36."""
+    to 35; its pilot of 30: single iron covers, the alone small cover and kind plush, to 36; 2026-12-03 its pilot of
+    100: the row's own box the plush one, kind flat_driver, to 37."""
     table = load_table()
-    assert table["version"] == 36 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 37 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 36}
+        "50002814": 33, "50002819": 37}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -1111,11 +1112,17 @@ def test_the_character_headcovers_row_and_its_set_kinds():
     assert row["category_id"] == "50002819"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
-    assert got == {"product_weight_g": (60, 180, 400), "package_weight_g": (150, 350, 700),
-                   "package_length_mm": (180, 330, 380), "package_width_mm": (120, 160, 280),
-                   "package_height_mm": (60, 90, 180)}
+    # 2026-12-03 (the pilot of 100): the row's own box is the plush one (a character driver cover is mostly plush);
+    # the old 33 x 16 x 9 cm box is kind flat_driver (knit, leather, neoprene named)
+    assert got == {"product_weight_g": (100, 220, 450), "package_weight_g": (250, 450, 800),
+                   "package_length_mm": (260, 300, 360), "package_width_mm": (180, 220, 280),
+                   "package_height_mm": (100, 150, 220)}
+    flat = next(k for k in row["kinds"] if k["kind"] == "flat_driver")
+    assert {f: (v["low"], v["central"], v["high"]) for f, v in flat["fields"].items()} == {
+        "product_weight_g": (60, 180, 400), "package_weight_g": (150, 350, 700),
+        "package_length_mm": (180, 330, 380), "package_width_mm": (120, 160, 280), "package_height_mm": (60, 90, 180)}
     assert (row["approved_by"], row["approved_at"], row["defaults_version"], row["unit"]) == \
-        ("agent", "2026-12-02", 36, "set")
+        ("agent", "2026-12-03", 37, "set")
     set_title = "캐릭터 헤드커버 드라이버 우드 유틸 3종 세트"
     assert (default_kind(row, set_title, "3종 세트") or {}).get("kind") == "set"
     assert (default_kind(row, set_title, "블랙") or {}).get("kind") == "set"
@@ -1138,5 +1145,26 @@ def test_the_character_headcovers_row_and_its_set_kinds():
     assert (default_kind(row, baronti, "유틸커버 (단품)") or {}).get("kind") == "small_cover"
     assert (default_kind(row, baronti, "드라이버커버 (단품)") or {}).get("kind") == "plush"
     assert (default_kind(row, "햄스터 드라이버커버 골프채 골프 헤드 인형 커버 캐릭터", "골드오렌지") or {}).get("kind") == "plush"
-    assert [k["kind"] for k in row["kinds"]] == ["iron_set", "set", "small_cover", "plush"]
+    assert [k["kind"] for k in row["kinds"]] == ["iron_set", "set", "small_cover", "plush", "flat_driver"]
+    # 2026-12-03, the pilot of 100's review
+    assert default_kind(row, "곰 캐릭터 골프 드라이버 헤드커버 곰, 브라운", None) is None       # 13807921358: plush, the row's box
+    for title in ("손뜨개 캐릭터 드라이버커버", "청키칠리 기린 캐릭터 손뜨개 니트 드라이버 골프채 커버",
+                  "골프잇 일본수입정품 해피페이스 드라이버커버 가죽 캐릭터 골프 헤드커버 H470"):
+        assert (default_kind(row, title, None) or {}).get("kind") == "flat_driver", title
+    assert (default_kind(row, "웨스트스타일 푸들 골프 드라이버 커버 니트 인형", None) or {}).get("kind") == "plush"
+    assert (default_kind(row, "손뜨개 캐릭터 우드커버", None) or {}).get("kind") == "small_cover"
+    assert (default_kind(row, "골드래빗 강아지 캐릭터 자석 아이언 헤드 커버", "화이트") or {}).get("kind") == "iron_set"
+    gaenga = "가엔가 5종 캐릭터 빅넘버 아이언커버세트 골프클럽커버 웨지커버 10매세트"
+    assert (default_kind(row, gaenga, "컬러빅넘버 / 화이트블랙넘버-MSBH03") or {}).get("kind") == "iron_set"
+    assert (default_kind(row, gaenga, "스페이스 / 말렛퍼터커버-MSBJ02") or {}).get("kind") == "small_cover"
+    panda = "팬더 캐릭터 헤드커버 드라이버 우드 유틸리티 커버 1번 3번 5번 여성용 초보"
+    assert (default_kind(row, panda, "3개(드라이버1개 우드2개)") or {}).get("kind") == "set"
+    assert (default_kind(row, panda, "4개(드라이버1개 우드2 유틸1)") or {}).get("kind") == "set"
+    assert default_kind(row, panda, "드라이버커버") is None
+    assert (default_kind(row, panda, "우드3번커버") or {}).get("kind") == "small_cover"
+    esr = "캐릭터 골프채 커버 세트 드라이버 우드 유틸리티 헤드커버"
+    assert (default_kind(row, esr, "블레이드커버") or {}).get("kind") == "small_cover"
+    assert (default_kind(row, "캐릭터 골프커버 드라이버커버 우드 유틸리티 골프 선물", "블레이드커버") or {}).get("kind") \
+        == "small_cover"
+    assert (default_kind(row, "캐릭터 가죽 골프 헤드커버 페어웨이, 페어웨이", None) or {}).get("kind") == "small_cover"
     assert (default_kind(row, "캐릭터 헤드커버 드라이버 우드 유틸 3종 세트", None) or {}).get("kind") == "set"

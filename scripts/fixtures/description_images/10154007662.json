@@ -1,0 +1,453 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 84813,
+   "height": 500,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_270/1712026228159rtYNt_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_-001_(6).jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "골프의 시작",
+       "y": 115
+      },
+      {
+       "conf": 0.999,
+       "text": "ESR Korea",
+       "y": 173
+      }
+     ],
+     "y0": 0,
+     "y1": 500
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 57495,
+   "height": 500,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_112/17120262338371d1uy_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84_%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_-001_(12).jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.907,
+       "text": "담밀출고",
+       "y": 105
+      },
+      {
+       "conf": 1.0,
+       "text": "고객님~출발했어요!",
+       "y": 244
+      }
+     ],
+     "y0": 0,
+     "y1": 500
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 106372,
+   "height": 239,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_50/17120262377055rmGI_PNG/20240402_104628.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "같은 제품이라도",
+       "y": 28
+      },
+      {
+       "conf": 0.998,
+       "text": "저희이에스알은",
+       "y": 67
+      },
+      {
+       "conf": 0.964,
+       "text": "샘플테스트를 마친",
+       "y": 105
+      },
+      {
+       "conf": 0.996,
+       "text": "제품들만 보내드립니다",
+       "y": 144
+      }
+     ],
+     "y0": 0,
+     "y1": 239
+    }
+   ],
+   "status": "read",
+   "width": 614
+  },
+  {
+   "bytes": 272754,
+   "height": 690,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240415_155/1713155487576xscjE_JPEG/KakaoTalk_20240415_132910488.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "000",
+       "y": 145
+      },
+      {
+       "conf": 0.932,
+       "text": "Hi! GOLF",
+       "y": 495
+      },
+      {
+       "conf": 0.831,
+       "text": "Kitty",
+       "y": 511
+      }
+     ],
+     "y0": 0,
+     "y1": 690
+    }
+   ],
+   "status": "read",
+   "width": 720
+  },
+  {
+   "bytes": 499685,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_32/1712038191912GEjxA_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.932,
+       "text": "000",
+       "y": 426
+      },
+      {
+       "conf": 0.922,
+       "text": "Hi! GOLF / NRC",
+       "y": 543
+      },
+      {
+       "conf": 0.953,
+       "text": "Kitty / Hi! GOLF / Hi! GOLF",
+       "y": 604
+      },
+      {
+       "conf": 0.889,
+       "text": "Kitty / Kitty / HI!GOLF",
+       "y": 616
+      },
+      {
+       "conf": 0.903,
+       "text": "Kitty",
+       "y": 634
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 282301,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_129/1712037786102MnxV6_JPEG/6-1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.66,
+       "text": "Hi! GOLF / Ne",
+       "y": 641
+      },
+      {
+       "conf": 0.995,
+       "text": "Kitty",
+       "y": 666
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 477990,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_285/1712037843545vCO8e_JPEG/12.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.936,
+       "text": "Kitty / Hi! GOLF",
+       "y": 381
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 263696,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_268/1712037882816hxpIp_JPEG/14.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.611,
+       "text": "-ON",
+       "y": 615
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 386169,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_212/1712037908302f24m0_JPEG/13.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "-",
+       "y": 121
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 408508,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_133/17120379361484m32J_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.841,
+       "text": "000",
+       "y": 184
+      },
+      {
+       "conf": 0.801,
+       "text": "100 / 00",
+       "y": 245
+      },
+      {
+       "conf": 0.605,
+       "text": "Hi! GOLF / NC / N",
+       "y": 568
+      },
+      {
+       "conf": 0.912,
+       "text": "Kitty / Hi! GOLF / Hi! GOLF / Hi! GOLF",
+       "y": 587
+      },
+      {
+       "conf": 0.851,
+       "text": "Kitty / Kitty / \"Kitty",
+       "y": 595
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 388721,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_38/1712038089006crCc1_JPEG/%E5%B0%BA%E5%AF%B8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "13.5cm/5.31in / 20cm/7.87in",
+       "y": 41
+      },
+      {
+       "conf": 0.503,
+       "text": "11",
+       "y": 106
+      },
+      {
+       "conf": 0.974,
+       "text": "00",
+       "y": 133
+      },
+      {
+       "conf": 0.999,
+       "text": "11cm/4.33in / 13cm/5.12in",
+       "y": 136
+      },
+      {
+       "conf": 0.988,
+       "text": "HOLE",
+       "y": 216
+      },
+      {
+       "conf": 0.87,
+       "text": "IN ONE",
+       "y": 234
+      },
+      {
+       "conf": 0.972,
+       "text": "NRC",
+       "y": 254
+      },
+      {
+       "conf": 0.999,
+       "text": "34cm/13.39in / 30cm/11.81in / 30cm/11.81 / 24.5cm/9.65in",
+       "y": 489
+      },
+      {
+       "conf": 0.999,
+       "text": "1in",
+       "y": 613
+      },
+      {
+       "conf": 0.959,
+       "text": "Hi! GOLF",
+       "y": 680
+      },
+      {
+       "conf": 0.796,
+       "text": "※ / \"Kitty / Hi! GOLF / Hi! GOLF / HI!GOLF",
+       "y": 695
+      },
+      {
+       "conf": 0.958,
+       "text": "Kitty / Kitty / Kitty",
+       "y": 701
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 37918,
+   "height": 300,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_45/1712027451523Egt2c_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84_%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_-001_(10).jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.525,
+       "text": "D",
+       "y": 140
+      },
+      {
+       "conf": 0.777,
+       "text": "Nice / shor",
+       "y": 160
+      }
+     ],
+     "y0": 0,
+     "y1": 300
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 100987,
+   "height": 500,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240402_46/1712027457368kgd1h_JPEG/%EC%A0%9C%EB%AA%A9%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94_-001_(7).jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "골프의 시작",
+       "y": 113
+      },
+      {
+       "conf": 0.998,
+       "text": "ESR Korea",
+       "y": 173
+      },
+      {
+       "conf": 0.938,
+       "text": "제품의 불량 및 교환 환불은",
+       "y": 320
+      },
+      {
+       "conf": 0.938,
+       "text": "배송 후7일 / 이내 문의주세요!",
+       "y": 353
+      },
+      {
+       "conf": 1.0,
+       "text": "고객센터 / 010-9789-0904",
+       "y": 387
+      }
+     ],
+     "y0": 0,
+     "y1": 500
+    }
+   ],
+   "status": "read",
+   "width": 860
+  }
+ ],
+ "key": "fairwardgolf:naver:102263181:10154007662",
+ "links_sha256": "116e32ec76709c602c6c2cc0fa0f3af264d4049a53aea3ca7c2330d4077abcbb",
+ "product_id": "10154007662",
+ "seconds": 15.1,
+ "skipped": []
+}

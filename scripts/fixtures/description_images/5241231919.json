@@ -1,0 +1,690 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 289344,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_51/16063937317861fDa4_JPEG/팬더01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.964,
+       "text": "1/3/5/UT",
+       "y": 69
+      },
+      {
+       "conf": 0.973,
+       "text": "Golf drivers head cover",
+       "y": 135
+      },
+      {
+       "conf": 0.926,
+       "text": "HI Golf Panda",
+       "y": 627
+      },
+      {
+       "conf": 0.707,
+       "text": "NRCGOLF / HGolPanda",
+       "y": 640
+      },
+      {
+       "conf": 0.78,
+       "text": "NRCO / NRGOLF",
+       "y": 652
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 353275,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_38/16063937318070ISOg_JPEG/팬더03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Panda",
+       "y": 55
+      },
+      {
+       "conf": 0.997,
+       "text": "Golf drivers head cover",
+       "y": 107
+      },
+      {
+       "conf": 0.941,
+       "text": "Hi Golf Panda / NRC GOLF",
+       "y": 528
+      },
+      {
+       "conf": 0.992,
+       "text": "golf1.taobao.com",
+       "y": 590
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 208978,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_106/1606393731795IueGp_JPEG/팬더05.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.956,
+       "text": "golf1.taobao",
+       "y": 391
+      },
+      {
+       "conf": 0.786,
+       "text": "Hi Golf Pa / NRCGS",
+       "y": 561
+      },
+      {
+       "conf": 0.868,
+       "text": "Hi GolfPanda / HI GolfPanda",
+       "y": 589
+      },
+      {
+       "conf": 0.906,
+       "text": "NRCGOLF / NRCGOLF",
+       "y": 606
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 346836,
+   "height": 800,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_146/1606393731805ypf2L_JPEG/%ED%8C%AC%EB%8D%9404.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.903,
+       "text": "golf1.taoba",
+       "y": 673
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 800
+  },
+  {
+   "bytes": 345912,
+   "height": 1137,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_264/16063937318078wpNz_JPEG/팬더06.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.932,
+       "text": "Hi Golf Panda / NRCGOU",
+       "y": 393
+      },
+      {
+       "conf": 0.796,
+       "text": "MKGOLF / Panda",
+       "y": 415
+      },
+      {
+       "conf": 0.872,
+       "text": "NRCGOLF",
+       "y": 463
+      },
+      {
+       "conf": 0.982,
+       "text": "golf1.taobae.com",
+       "y": 506
+      },
+      {
+       "conf": 0.97,
+       "text": "1/3/5/UT",
+       "y": 886
+      }
+     ],
+     "y0": 0,
+     "y1": 1137
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 362638,
+   "height": 1703,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_104/1606393732042wG6Dn_JPEG/팬더10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.971,
+       "text": "제품 정보",
+       "y": 98
+      },
+      {
+       "conf": 0.958,
+       "text": "제품명:팬더 골프 헤드 커버",
+       "y": 282
+      },
+      {
+       "conf": 0.948,
+       "text": "소 제:겉면 방수 PU재질,내부:도통한 기모",
+       "y": 324
+      },
+      {
+       "conf": 0.99,
+       "text": "색상:흑/백",
+       "y": 362
+      },
+      {
+       "conf": 0.991,
+       "text": "규격:드라이버,3번,5번,유틸리티 커버",
+       "y": 407
+      },
+      {
+       "conf": 0.954,
+       "text": "무게 : 119g/90.3g/64g",
+       "y": 447
+      },
+      {
+       "conf": 0.991,
+       "text": "사이즈:드라이버34*17cm/3번5번31*14cm유틸26*11cm",
+       "y": 492
+      },
+      {
+       "conf": 0.994,
+       "text": "golf1.taobao.com",
+       "y": 894
+      },
+      {
+       "conf": 0.998,
+       "text": "34cm",
+       "y": 930
+      },
+      {
+       "conf": 0.995,
+       "text": "31cm",
+       "y": 981
+      },
+      {
+       "conf": 0.928,
+       "text": "Hi Golf Panda / Hi Golf Panda",
+       "y": 1104
+      },
+      {
+       "conf": 0.932,
+       "text": "NRC GOLF / NRCGOLF",
+       "y": 1127
+      },
+      {
+       "conf": 0.997,
+       "text": "14cm / 14cm",
+       "y": 1222
+      },
+      {
+       "conf": 0.994,
+       "text": "golf1.taobao.com",
+       "y": 1389
+      },
+      {
+       "conf": 0.998,
+       "text": "11cm",
+       "y": 1457
+      },
+      {
+       "conf": 0.998,
+       "text": "26cm",
+       "y": 1606
+      }
+     ],
+     "y0": 0,
+     "y1": 1703
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 202064,
+   "height": 859,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_296/1606393732075g9mqI_JPEG/팬더11.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "제품 전시",
+       "y": 37
+      },
+      {
+       "conf": 0.995,
+       "text": "드라이버 커버",
+       "y": 233
+      },
+      {
+       "conf": 0.996,
+       "text": "3,5번 우드커버",
+       "y": 304
+      },
+      {
+       "conf": 0.987,
+       "text": "유틸리티 커버",
+       "y": 372
+      },
+      {
+       "conf": 0.974,
+       "text": "golf1.taobao.com",
+       "y": 502
+      },
+      {
+       "conf": 0.939,
+       "text": "Hi Golf Panda / Hi Golf Panda",
+       "y": 690
+      },
+      {
+       "conf": 0.944,
+       "text": "NRC GOLF / NRCGOLF",
+       "y": 715
+      },
+      {
+       "conf": 0.822,
+       "text": "H Golt Panda",
+       "y": 733
+      },
+      {
+       "conf": 0.963,
+       "text": "NRCGOLF",
+       "y": 746
+      }
+     ],
+     "y0": 0,
+     "y1": 859
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 291474,
+   "height": 924,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_196/1606393732170eWggU_JPEG/팬더13.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.929,
+       "text": "golf1.t / pbao.com",
+       "y": 215
+      },
+      {
+       "conf": 0.865,
+       "text": "HI Goll Panda",
+       "y": 305
+      },
+      {
+       "conf": 0.851,
+       "text": "NRCGOUF / Hi Golf Panda / Golf Panda",
+       "y": 315
+      },
+      {
+       "conf": 0.733,
+       "text": "NRCGOLF / NRCCOU",
+       "y": 323
+      },
+      {
+       "conf": 0.921,
+       "text": "golf1.taobao.col",
+       "y": 629
+      },
+      {
+       "conf": 0.882,
+       "text": "alf Panda / Hi GolPa",
+       "y": 761
+      },
+      {
+       "conf": 0.828,
+       "text": "HIGO / Hi GolfPanda / H Goll Panda",
+       "y": 783
+      },
+      {
+       "conf": 0.851,
+       "text": "NRCGOLF / NRCGOU",
+       "y": 793
+      }
+     ],
+     "y0": 0,
+     "y1": 924
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 203495,
+   "height": 1050,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_269/1606393732176joNUn_JPEG/팬더14.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.905,
+       "text": "제품 상세",
+       "y": 48
+      },
+      {
+       "conf": 0.796,
+       "text": "golf",
+       "y": 504
+      },
+      {
+       "conf": 0.972,
+       "text": "2,3,4,5,7,X 번호 조절 가능",
+       "y": 871
+      },
+      {
+       "conf": 0.996,
+       "text": "회전 번호판",
+       "y": 925
+      }
+     ],
+     "y0": 0,
+     "y1": 1050
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 285756,
+   "height": 794,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_125/1606393732247KPULs_JPEG/팬더15.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.823,
+       "text": "꼼꼼한 바느질",
+       "y": 567
+      },
+      {
+       "conf": 0.988,
+       "text": "정교한 스티치로 튼튼하고 질깁니다.",
+       "y": 638
+      }
+     ],
+     "y0": 0,
+     "y1": 794
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 283061,
+   "height": 786,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_215/1606393732290vDnGw_JPEG/팬더16.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "golf1.taobao.com",
+       "y": 217
+      }
+     ],
+     "y0": 0,
+     "y1": 786
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 461010,
+   "height": 1204,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_192/1606393732366hOh8j_JPEG/팬더17.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.903,
+       "text": "golf1.taobas",
+       "y": 101
+      },
+      {
+       "conf": 0.985,
+       "text": "PU",
+       "y": 569
+      },
+      {
+       "conf": 0.704,
+       "text": "  PU  ",
+       "y": 635
+      },
+      {
+       "conf": 0.626,
+       "text": "E",
+       "y": 924
+      },
+      {
+       "conf": 0.533,
+       "text": "golf1.taobao.com / ↑",
+       "y": 959
+      },
+      {
+       "conf": 0.875,
+       "text": "HI Golf Panda",
+       "y": 1062
+      },
+      {
+       "conf": 0.949,
+       "text": "NRCGOLF",
+       "y": 1071
+      },
+      {
+       "conf": 0.555,
+       "text": "9L5",
+       "y": 1090
+      },
+      {
+       "conf": 0.505,
+       "text": ".",
+       "y": 1093
+      }
+     ],
+     "y0": 0,
+     "y1": 1204
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 548762,
+   "height": 1142,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_268/1606393732503AAGXr_JPEG/팬더20.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.539,
+       "text": "BD",
+       "y": 83
+      },
+      {
+       "conf": 0.544,
+       "text": "Tao",
+       "y": 499
+      },
+      {
+       "conf": 0.946,
+       "text": "Hi Golf Panda",
+       "y": 597
+      },
+      {
+       "conf": 0.942,
+       "text": "Hi Golf Panda",
+       "y": 625
+      },
+      {
+       "conf": 0.972,
+       "text": "NRCGOLF",
+       "y": 637
+      },
+      {
+       "conf": 0.991,
+       "text": "golf",
+       "y": 942
+      },
+      {
+       "conf": 0.958,
+       "text": "HiGolf Panda",
+       "y": 1060
+      },
+      {
+       "conf": 0.854,
+       "text": "IRC GOLF",
+       "y": 1076
+      }
+     ],
+     "y0": 0,
+     "y1": 1142
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 334818,
+   "height": 630,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_190/160639373250047ok7_JPEG/팬더21.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "3",
+       "y": 151
+      },
+      {
+       "conf": 0.96,
+       "text": "golf1.taobao.com",
+       "y": 316
+      },
+      {
+       "conf": 0.948,
+       "text": "Hi Golf Panda / Hi Golf Panda",
+       "y": 458
+      },
+      {
+       "conf": 0.934,
+       "text": "NRCGOLF / NRC GOLF",
+       "y": 473
+      },
+      {
+       "conf": 0.949,
+       "text": "Hi Golf Panda",
+       "y": 492
+      },
+      {
+       "conf": 0.981,
+       "text": "NRCGOLF",
+       "y": 510
+      }
+     ],
+     "y0": 0,
+     "y1": 630
+    }
+   ],
+   "status": "read",
+   "width": 750
+  },
+  {
+   "bytes": 278033,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201126_199/1606393732520WgkLC_JPEG/팬더메인.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.946,
+       "text": "golf1.taobao com",
+       "y": 507
+      },
+      {
+       "conf": 0.907,
+       "text": "Hi Golf Pa / NRCGO",
+       "y": 742
+      },
+      {
+       "conf": 0.924,
+       "text": "Hi GolfPanda / Hi Golf Panda",
+       "y": 780
+      },
+      {
+       "conf": 0.953,
+       "text": "NRCGOLF / NRCGOLF",
+       "y": 800
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  }
+ ],
+ "key": "fairwardgolf:naver:100638682:5241231919",
+ "links_sha256": "f74148b73d569b5e2f251fb96accbd504a1a62aaa69b15740c9b81fd215da048",
+ "product_id": "5241231919",
+ "seconds": 19.9,
+ "skipped": []
+}

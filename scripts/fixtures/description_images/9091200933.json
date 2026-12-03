@@ -1,0 +1,761 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 80848,
+   "height": 400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230823_283/1692775582579wPNb0_JPEG/2.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.916,
+       "text": "070,7788,1872",
+       "y": 0
+      },
+      {
+       "conf": 0.999,
+       "text": "아라골프",
+       "y": 0
+      },
+      {
+       "conf": 0.825,
+       "text": "ARO",
+       "y": 47
+      },
+      {
+       "conf": 0.727,
+       "text": "유한영행 / 누십자",
+       "y": 73
+      },
+      {
+       "conf": 0.803,
+       "text": "070.7788 1872 / 오정공장",
+       "y": 77
+      },
+      {
+       "conf": 0.987,
+       "text": "오창과학산업단지 / 중부로 / 오창2산업단지",
+       "y": 119
+      },
+      {
+       "conf": 0.965,
+       "text": "하워드존슨",
+       "y": 143
+      },
+      {
+       "conf": 0.708,
+       "text": "청주호램",
+       "y": 152
+      },
+      {
+       "conf": 0.607,
+       "text": "ARR / 아라골프",
+       "y": 173
+      },
+      {
+       "conf": 0.961,
+       "text": "아라골프",
+       "y": 191
+      },
+      {
+       "conf": 0.685,
+       "text": "사임당화정용",
+       "y": 210
+      },
+      {
+       "conf": 0.662,
+       "text": "4////4 / 오창공장",
+       "y": 215
+      },
+      {
+       "conf": 0.809,
+       "text": "CU팬의정•",
+       "y": 228
+      },
+      {
+       "conf": 0.963,
+       "text": "충북 청주시 청원구 오창읍 양청송대길 129",
+       "y": 296
+      }
+     ],
+     "y0": 0,
+     "y1": 400
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 40820,
+   "height": 150,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230823_4/1692775600848dJhof_JPEG/1.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.889,
+       "text": "청주 오창 골프삽 아라골프",
+       "y": 39
+      },
+      {
+       "conf": 0.951,
+       "text": "저희 아라골프는 정품만을 / 판매합니다",
+       "y": 80
+      }
+     ],
+     "y0": 0,
+     "y1": 150
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 25822,
+   "height": 122,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_178/1692694931856Kiijm_JPEG/SE-16ebdbb7-d784-4b9e-8c54-fc3538206046.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.868,
+       "text": "GoLD / RABBIT",
+       "y": 59
+      }
+     ],
+     "y0": 0,
+     "y1": 122
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 552558,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_300/1692696780841asaTk_JPEG/Untitled-0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.936,
+       "text": "S",
+       "y": 33
+      },
+      {
+       "conf": 0.783,
+       "text": "+",
+       "y": 124
+      },
+      {
+       "conf": 0.721,
+       "text": "Do",
+       "y": 155
+      },
+      {
+       "conf": 0.825,
+       "text": "+",
+       "y": 253
+      },
+      {
+       "conf": 0.756,
+       "text": "Do",
+       "y": 311
+      },
+      {
+       "conf": 0.8,
+       "text": "X",
+       "y": 410
+      },
+      {
+       "conf": 0.884,
+       "text": "×",
+       "y": 459
+      },
+      {
+       "conf": 0.705,
+       "text": "가 / 8",
+       "y": 533
+      },
+      {
+       "conf": 0.541,
+       "text": "+",
+       "y": 583
+      },
+      {
+       "conf": 0.617,
+       "text": "X / X / <<",
+       "y": 627
+      },
+      {
+       "conf": 0.607,
+       "text": "X / 6",
+       "y": 777
+      },
+      {
+       "conf": 0.512,
+       "text": "X / <≤<",
+       "y": 848
+      },
+      {
+       "conf": 0.637,
+       "text": "'5<",
+       "y": 858
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 12637,
+   "height": 130,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_139/1692695221500ylAX9_JPEG/SE-7b30cb19-9e35-40da-b914-82c01bc67d32.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.898,
+       "text": "Point / 01",
+       "y": 48
+      }
+     ],
+     "y0": 0,
+     "y1": 130
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 642402,
+   "height": 819,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_59/16926968322032nAmt_JPEG/SE-48dbabad-7a50-454b-be86-3de9242e8c0f.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.974,
+       "text": "X",
+       "y": 197
+      },
+      {
+       "conf": 0.733,
+       "text": "<",
+       "y": 245
+      },
+      {
+       "conf": 0.991,
+       "text": "S",
+       "y": 266
+      }
+     ],
+     "y0": 0,
+     "y1": 819
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 16107,
+   "height": 170,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221027_177/1666854313609GogDq_JPEG/SE-1b5fc557-7f26-427c-93c5-1a8964637b3e.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.982,
+       "text": "Point / 02",
+       "y": 69
+      }
+     ],
+     "y0": 0,
+     "y1": 170
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 207159,
+   "height": 496,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_282/16926969003058Uew2_JPEG/SE-addf2a33-1cd0-46a9-b4b5-6b7a76469d7a.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.931,
+       "text": "이 부분에",
+       "y": 10
+      },
+      {
+       "conf": 0.998,
+       "text": "자석이 내장됨",
+       "y": 58
+      }
+     ],
+     "y0": 0,
+     "y1": 496
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 25053,
+   "height": 185,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_3/1692695648885CKuOG_JPEG/SE-faa8bc3b-b42c-49e3-9c72-1f7e9f9f7531.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "COLOR",
+       "y": 23
+      },
+      {
+       "conf": 1.0,
+       "text": "화이트",
+       "y": 114
+      }
+     ],
+     "y0": 0,
+     "y1": 185
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 212659,
+   "height": 429,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_83/1692697129772Pmhrm_JPEG/SE-ca24c37e-376d-481a-8b33-59fa03fc430f.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 429
+    }
+   ],
+   "status": "read",
+   "width": 700
+  },
+  {
+   "bytes": 339233,
+   "height": 419,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_258/1692696999099RYeLJ_JPEG/SE-d1ce9343-ba5c-4012-abb8-e395b3b053f5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.659,
+       "text": "S / 8 / S",
+       "y": 69
+      },
+      {
+       "conf": 0.527,
+       "text": "<5 / '5 / 155 / <5",
+       "y": 89
+      },
+      {
+       "conf": 0.761,
+       "text": "X / + / 수",
+       "y": 267
+      }
+     ],
+     "y0": 0,
+     "y1": 419
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 8347,
+   "height": 160,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_16/1692695760340Kr5tG_PNG/SE-d3499375-1444-4cd2-afbc-41c7c0966ed6.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "네이비",
+       "y": 82
+      }
+     ],
+     "y0": 0,
+     "y1": 160
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 254603,
+   "height": 404,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_262/1692697138700IreAR_JPEG/SE-75f67ac0-ceae-4858-8d39-e556111506f5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.524,
+       "text": "<≤≤",
+       "y": 18
+      }
+     ],
+     "y0": 0,
+     "y1": 404
+    }
+   ],
+   "status": "read",
+   "width": 700
+  },
+  {
+   "bytes": 452775,
+   "height": 395,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_263/1692697117865VPfVe_JPEG/SE-1a71866c-ed9d-4908-96a8-55d01e799862.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.587,
+       "text": "SI / • / >55 / 8 / S",
+       "y": 59
+      },
+      {
+       "conf": 0.612,
+       "text": "55 / 255 / 155 / <5 / <",
+       "y": 77
+      },
+      {
+       "conf": 0.812,
+       "text": "* / + / + / +",
+       "y": 247
+      }
+     ],
+     "y0": 0,
+     "y1": 395
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 625267,
+   "height": 1016,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_272/16926990325142mFqU_JPEG/SE-1888e652-5f85-47b3-a39c-018851399c80.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.955,
+       "text": "GOLD RABBIT",
+       "y": 48
+      },
+      {
+       "conf": 0.687,
+       "text": "GRSports",
+       "y": 378
+      },
+      {
+       "conf": 0.793,
+       "text": "GR Sports",
+       "y": 448
+      },
+      {
+       "conf": 0.808,
+       "text": "드라이버",
+       "y": 589
+      },
+      {
+       "conf": 0.914,
+       "text": "유탈 커버브리가기",
+       "y": 748
+      }
+     ],
+     "y0": 0,
+     "y1": 1016
+    }
+   ],
+   "status": "read",
+   "width": 1016
+  },
+  {
+   "bytes": 500995,
+   "height": 1016,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_196/1692699221112fMICQ_JPEG/SE-e742d5f2-1f3b-4051-8f57-2d416bcc3048.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.953,
+       "text": "GOLD RABBIT / 퍼터커버",
+       "y": 4
+      },
+      {
+       "conf": 0.997,
+       "text": "보러가기",
+       "y": 178
+      },
+      {
+       "conf": 0.554,
+       "text": "<≤4",
+       "y": 750
+      }
+     ],
+     "y0": 0,
+     "y1": 1016
+    }
+   ],
+   "status": "read",
+   "width": 1016
+  },
+  {
+   "bytes": 125295,
+   "height": 696,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230822_178/1692697181930SvDkt_JPEG/SE-a2e90cc2-42ed-48e2-ab9e-7d3af699c9f4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "Product Info",
+       "y": 63
+      },
+      {
+       "conf": 0.949,
+       "text": "상품명 / 골드래빗비글자석아이언커버",
+       "y": 235
+      },
+      {
+       "conf": 0.986,
+       "text": "소재 / 합성피혁,PU",
+       "y": 305
+      },
+      {
+       "conf": 0.902,
+       "text": "색상 / 화이트 / 네이비",
+       "y": 374
+      },
+      {
+       "conf": 0.934,
+       "text": "타입 / 골프아이언커버 9P",
+       "y": 448
+      },
+      {
+       "conf": 0.918,
+       "text": "제조국 / 중국 OEM",
+       "y": 523
+      },
+      {
+       "conf": 0.99,
+       "text": "제조원 / GR스포츠",
+       "y": 594
+      }
+     ],
+     "y0": 0,
+     "y1": 696
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 426383,
+   "height": 1189,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221122_85/1669109465574BfJD0_JPEG/Shopping-Guide.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Shopping Guide",
+       "y": 68
+      },
+      {
+       "conf": 0.997,
+       "text": "색상/사이즈/중량",
+       "y": 246
+      },
+      {
+       "conf": 0.94,
+       "text": "-모니터 화질에 따라 색상이 약간씩 달라보일수있습니다.",
+       "y": 288
+      },
+      {
+       "conf": 0.899,
+       "text": "-사이즈와 중량은 실측치를 기반으로 하므로약간의 오차가있을 수 있습니다.",
+       "y": 314
+      },
+      {
+       "conf": 0.999,
+       "text": "주문과배송",
+       "y": 378
+      },
+      {
+       "conf": 0.913,
+       "text": "-재고가 있는 한 평일 오후1시까지 주문완료 건에대하여 당일 발송 합니다.",
+       "y": 419
+      },
+      {
+       "conf": 0.903,
+       "text": "-공휴일, 주말(토요일, 일요일) 주문건의경우 도래하는 평일에 일괄 발송 됩니다.",
+       "y": 447
+      },
+      {
+       "conf": 0.935,
+       "text": "-배송기간은 보통 2-3.일 소요되며, 택배사의 사정에 따라 달라질 수 있습니다.",
+       "y": 476
+      },
+      {
+       "conf": 0.965,
+       "text": "-기본 계약 택배사는 로젠택배이며,제품에 따라 타사의 택배사에서 발송될 수 있습니다.",
+       "y": 504
+      },
+      {
+       "conf": 0.915,
+       "text": "-운송장 입력은 오후4 -6시에 진행됩니다.",
+       "y": 530
+      },
+      {
+       "conf": 0.925,
+       "text": "-주문제작이 진행되는 상품의 경우 배송기간이 연장될 수 있습니다.",
+       "y": 559
+      },
+      {
+       "conf": 0.999,
+       "text": "반품과교환",
+       "y": 608
+      },
+      {
+       "conf": 0.967,
+       "text": "구매자의 단순변심에 따른 반품/교환은 상품 수령 후 7일 이내이며, 구매자가 배송비를 부담합니다.",
+       "y": 652
+      },
+      {
+       "conf": 0.972,
+       "text": "(무료배송인 경우배송비청구)",
+       "y": 680
+      },
+      {
+       "conf": 0.971,
+       "text": "-표시/광고와상이,상품하자의경우상품수럼후3개월이내혹은표시/광고와다른사실을안날로부터",
+       "y": 718
+      },
+      {
+       "conf": 0.974,
+       "text": "30일이내.둘중하나경과시반품/교환불가(판매가가반품배송비 부담).",
+       "y": 747
+      },
+      {
+       "conf": 0.948,
+       "text": "-다음사항중1가지 이상에해당될경우 반품이불가합니다.",
+       "y": 783
+      },
+      {
+       "conf": 0.988,
+       "text": "1.반품 요청 기간이 지난 경우",
+       "y": 824
+      },
+      {
+       "conf": 0.926,
+       "text": "2.구매자의 책임 있는 사유로 상품 등이 멸실 또는 웨손된 경우",
+       "y": 851
+      },
+      {
+       "conf": 0.974,
+       "text": "3.포장을개봉하였으나포장이훼손되어상품가치가현저히상실된경우",
+       "y": 879
+      },
+      {
+       "conf": 0.951,
+       "text": "4.구매자의 사용 또는 일부 소비에 의하여 상품의 가치가 현저히 감소한 경우",
+       "y": 908
+      },
+      {
+       "conf": 0.93,
+       "text": "5.시간의 경과에 의하여 재 판매가 곤란할 정도로 상품 등의 가치가현저히 감소한 경우",
+       "y": 936
+      },
+      {
+       "conf": 0.958,
+       "text": "6.고객 주문 확인 후 상품 제작에 들어가는 주문 제작 상품",
+       "y": 965
+      },
+      {
+       "conf": 0.972,
+       "text": "반송지:충북 청주시 청원구 오창읍 양청송대길129,아라골프",
+       "y": 1014
+      },
+      {
+       "conf": 0.999,
+       "text": "고객센터",
+       "y": 1066
+      },
+      {
+       "conf": 0.953,
+       "text": "010-3686-8095로 문자 또는 전화 주시면 친절히 응대하도록 하겠습니다.",
+       "y": 1109
+      },
+      {
+       "conf": 0.946,
+       "text": "업무시간은 평일 오전 10시부터 오후6시까지 입니다.(점심시간 1시-2시)",
+       "y": 1138
+      }
+     ],
+     "y0": 0,
+     "y1": 1189
+    }
+   ],
+   "status": "read",
+   "width": 850
+  }
+ ],
+ "key": "fairwardgolf:naver:100299822:9091200933",
+ "links_sha256": "f9751f01b19b8d00fe741aee9a497aad9215161a3d21664d4988790621a86f63",
+ "product_id": "9091200933",
+ "seconds": 11.1,
+ "skipped": []
+}
