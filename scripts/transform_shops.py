@@ -337,7 +337,8 @@ RULES = {
                 no_choice_out=True, own_brand_wordmark=True,
                 variant_drop=("used",),
                 character_ip=True,
-                reviewed=False),      # a new category: DRAFT until the pilot's review and the owner's word
+                reviewed=True),       # the owner 2026-12-02 ('Да активируй'): 25 drafts of the pilots of 5 and 30
+                                      # activated after the pilot of 30's review
         }),
 }
 
