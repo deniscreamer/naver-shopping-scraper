@@ -199,6 +199,23 @@ class CategoryPrice:
 
 
 @dataclass(frozen=True)
+class SetRule:
+    """Sets made by us of one Naver product, for a category (set_pricing.py; PRICE.md "Sets"). The ladders are tried in
+    order: the first whose smallest and largest set and whose largest parcel are inside the limits."""
+    ladders: tuple[tuple[int, ...], ...]
+    smallest_max_usd: int
+    largest_max_usd: int
+    max_parcel_kg: Decimal
+    min_goods_share: Decimal            # the goods' least share of the smallest set's price; under it: held
+    wrap_mm: int = 10                   # added to each side of a piece
+    wall_mm: int = 10                   # the carton's wall, each side
+    carton_g: int = 150
+
+    def describe(self) -> dict[str, Any]:
+        return {k: [list(x) for x in v] if k == "ladders" else str(v) for k, v in vars(self).items()}
+
+
+@dataclass(frozen=True)
 class Delivered:
     """The owner's rule for a shop whose buyers pay no delivery (all amounts in USD)."""
     tariff: str
@@ -217,15 +234,23 @@ class Delivered:
                                                               # the shop's own coefficients and duty on purpose
                                                               # (2026-11-28): read by job.py's preflight only, never
                                                               # by quote() or describe() (no product sent again)
+    margin_on: str = "base"                                   # what margin_rate is a share of: "base", or "purchase"
+                                                              # (the Naver price alone, no delivery in Korea)
+    endings: tuple[int, ...] = ()                             # the prices' last digits; (): pretty()'s 9 and 99
+    sets: dict[str, SetRule] = field(default_factory=dict)    # Naver leaf id -> it is sold in sets
 
-    def margin(self, base: Decimal) -> Decimal:
-        """A fixed part and a share of the base, never under the minimum."""
-        return max(self.margin_min, self.margin_fixed + self.margin_rate * base)
+    def margin(self, base: Decimal, purchase: int = 0) -> Decimal:
+        """A fixed part and a share of the base (or the purchase), never under the minimum."""
+        return max(self.margin_min, self.margin_fixed + self.margin_rate * (purchase if self.margin_on == "purchase"
+                                                                            else base))
 
 
-def pretty(amount: Decimal) -> int:
-    """Up to a whole dollar, then to a number ending in 9 under 1000 and in 99 from 1000 (164 -> 169, 1254 -> 1299)."""
+def pretty(amount: Decimal, endings: tuple[int, ...] = ()) -> int:
+    """Up to a whole dollar, then to a number ending in 9 under 1000 and in 99 from 1000 (164 -> 169, 1254 -> 1299);
+    with `endings`, to the next number whose last digit is one of them."""
     whole = int(amount.to_integral_value(rounding=ROUND_CEILING))
+    if endings:
+        return next(x for x in range(whole, whole + 10) if x % 10 in endings)
     if whole < 1000:
         return whole + (9 - whole % 10) % 10
     return whole + (99 - whole % 100) % 100
@@ -279,6 +304,7 @@ class Policy:
         coefficients = own.coefficients if own else rule.coefficients
         delivery = product.get("delivery") or {}
         korea = int(delivery.get("base_fee") or 0) if delivery.get("fee_type") in rule.korea_paid else 0
+        korea = int(variant.get("korea_krw", korea))          # a set's own (set_pricing.korea_krw)
         purchase = self.cost_usd(krw + korea)
         duty = (purchase * duty_rate).quantize(CENT, rounding=ROUND_CEILING)
         cost: Decimal = purchase + rule.service_usd           # Shopify's cost per item: the duty is apart
@@ -309,10 +335,10 @@ class Policy:
         carried = (((grid - inside) * coefficient).quantize(CENT, rounding=ROUND_HALF_UP) + inside) * boxes
         fee = sum((Decimal(s["usd"]) for s in answer["surcharges"]), Decimal(0)) * boxes
         base = cost + duty + carried + fee
-        margin = rule.margin(base).quantize(CENT, rounding=ROUND_HALF_UP)
+        margin = rule.margin(base, self.cost_usd(krw)).quantize(CENT, rounding=ROUND_HALF_UP)
         keep = base + margin
         needed = keep / (1 - rule.payment_rate)
-        price = pretty(needed)
+        price = pretty(needed, rule.endings)
         payment = (price * rule.payment_rate).quantize(CENT, rounding=ROUND_HALF_UP)
         breakdown = {
             "rule": VERSION_DELIVERED, "krwPerUsd": self.krw_per_usd, "naverKrw": krw, "koreaDeliveryKrw": korea,
@@ -344,6 +370,8 @@ class Policy:
         own = rule.categories.get(str(category_id)) if category_id is not None else None
         if own:
             out["category"] = {"id": str(category_id), **own.describe()}
+        if sets := rule.sets.get(str(category_id)):
+            out["sets"] = sets.describe()
         return out
 
     def _describe(self, rule: Delivered) -> dict[str, Any]:
@@ -352,8 +380,10 @@ class Policy:
                 "dutyRate": str(rule.duty_rate), "koreaPaid": list(rule.korea_paid),
                 "coefficients": {str(k): str(v) for k, v in sorted(rule.coefficients.items(), reverse=True)},
                 "margin": {"fixedUsd": _usd(rule.margin_fixed), "rate": str(rule.margin_rate),
-                           "minUsd": _usd(rule.margin_min)}, "paymentRate": str(rule.payment_rate),
-                "rounding": "up to a whole dollar ending in 9 under 1000, in 99 from 1000",
+                           "minUsd": _usd(rule.margin_min),
+                           **({"on": rule.margin_on} if rule.margin_on != "base" else {})}, "paymentRate": str(rule.payment_rate),
+                "rounding": f"up to a whole dollar ending in {' or '.join(map(str, rule.endings))}" if rule.endings
+                else "up to a whole dollar ending in 9 under 1000, in 99 from 1000",
                 "tariff": {"id": tariff.id, "checkedAt": tariff.row["checked_at"], "version": tariff.version,
                            "sha256": tariff.sha256},
                 "decided": dict(rule.decided)}
@@ -543,24 +573,44 @@ FAIRWARDGOLF = Delivered(
         "50002784": "2026-11-18, the owner: chippers, the shop's general rule, no override",
     })
 
-POLICIES = {"fairwardgolf": Policy(delivered=FAIRWARDGOLF)}   # which shops carry delivery in the price: this map
-                                                                # (delivery_tariffs.json's `shops` must agree: a test)
+# the owner, 2026-12-04 ("Да, утверждаю"): free delivery inside the price, sold in sets; profit 40 USD + 5 % of the
+# purchase, FedEx x1.10 for a box read wrong, prices ending in 4 or 9. Candles' duty is not checked yet: 12.5 % as golf
+CHOUXCANDLES = Delivered(
+    tariff="shopnship-fedex-ip-kr-us",
+    service_usd=Decimal("3"),
+    duty_rate=Decimal("0.125"),
+    coefficients={level: Decimal("1.10") for level in (5, 4, 3, 2, 1)},
+    margin_fixed=Decimal("40"),
+    margin_rate=Decimal("0.05"),
+    margin_min=Decimal("40"),
+    payment_rate=Decimal("0.03"),
+    korea_paid=("PAID", "UNIT_QUANTITY_PAID"),
+    decided={"all": "2026-12-04"},
+    shop_rule={"50003353": "2026-12-04, the owner: candles in sets"},
+    margin_on="purchase",
+    endings=(4, 9),
+    sets={"50003353": SetRule(
+        ladders=((6, 12, 18), (4, 8, 12), (3, 6, 9), (2, 4, 6), (1, 2, 3), (1, 2)),
+        smallest_max_usd=185, largest_max_usd=400, max_parcel_kg=Decimal("8.5"), min_goods_share=Decimal("0.15"))})
 
-
-PRICE_PENDING = frozenset({"chouxcandles"})   # sells with free delivery, its rule not given yet (2026-12-03): the
-                                              # preflight stops on A5, else a candle goes out at the bare Naver price
+POLICIES = {"fairwardgolf": Policy(delivered=FAIRWARDGOLF),     # which shops carry delivery in the price: this map
+            "chouxcandles": Policy(delivered=CHOUXCANDLES)}     # (delivery_tariffs.json's `shops` must agree: a test)
 
 
 def policy(shop: str) -> Policy:
     return POLICIES.get(shop) or Policy()
 
 
+def set_rule(shop: str, category_id: str | None) -> SetRule | None:
+    """The category's sets in this shop (set_pricing.py); None: sold as the seller lists it."""
+    rule = policy(shop).delivered
+    return rule.sets.get(str(category_id)) if rule else None
+
+
 def priced(shop: str, category_id: str) -> bool:
     """The shop prices the leaf on purpose (job.py's preflight, ONBOARDING.md A5): its own rule
     (`Delivered.categories`), the dated word for the shop's rule (`Delivered.shop_rule`), or a shop without the
     delivered rule (B6: no per-category price to miss)."""
-    if shop in PRICE_PENDING:
-        return False
     rule = policy(shop).delivered
     return rule is None or str(category_id) in rule.categories or str(category_id) in rule.shop_rule
 

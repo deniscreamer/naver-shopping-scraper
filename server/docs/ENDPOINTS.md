@@ -491,9 +491,10 @@ the store backend's
 
 `options` (`parsers.parse_page_options`): what can be bought, from the product answer the page itself fetched
 (`/channels/<uid>/products/<id>`, copied by the adapter; `ext_product._product_answer`); null when the page gave
-none. `{has_options, status, is_sold_out, stock_quantity, option_groups, variants, simple_options, text_options,
-supplements}`:
+none. `{has_options, status, is_sold_out, stock_quantity, purchase_limit, option_groups, variants, simple_options,
+text_options, supplements}`:
 
+- `purchase_limit`: the most pieces one buyer may order (the smaller of the seller's limits), null when none is stated.
 - `option_groups[]`: `{id, name, type}`; `type` COMBINATION (its values form the variants), CUSTOM (a text the
   buyer types, e.g. an engraving) or SIMPLE.
 - `variants[]`: every combination the store declared, in its order: `{id, name, options, extra_price,

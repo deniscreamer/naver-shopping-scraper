@@ -41,7 +41,7 @@ QUERY = """query($ids: [ID!]!) { nodes(ids: $ids) { ... on Product {
   options { name values }
   media(first: 60) { nodes { ... on MediaImage { image { url } } } }
   metafields(first: 60) { nodes { namespace key value } }
-  variants(first: 100) { nodes { sku price selectedOptions { name value } metafields(first: 10) {
+  variants(first: 100) { nodes { sku price compareAtPrice selectedOptions { name value } metafields(first: 10) {
     nodes { namespace key value } } } }
 } } }"""
 # 2026-11-16: a query of 50 products costs what one of 20 does (105 of the bucket's 2,000, 100 back a second) and
@@ -91,6 +91,8 @@ def compare(payload: dict[str, Any], live: dict[str, Any], feed_sha: str | None,
             continue
         if f"{float(h['price']):.2f}" != f"{float(v['price']):.2f}":
             out.append(f"price {v['sku']}: {h['price']} -> {v['price']}")
+        if "compareAtPrice" in v and float(h.get("compareAtPrice") or 0) != float(v["compareAtPrice"] or 0):
+            out.append("variant compareAtPrice")
         if [o["value"] for o in h["selectedOptions"]] != [o["name"] for o in v["optionValues"]] and v["optionValues"]:
             out.append(f"option values {v['sku']}")
         hm = {(m["namespace"], m["key"]): _value(m["value"]) for m in h["metafields"]["nodes"]}

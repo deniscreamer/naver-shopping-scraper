@@ -15,7 +15,7 @@ The owner's rules:
   purchase with ShopNShip's commission (the duty is a line of the price, never in the cost), and the variant's
   fairwardgolf.price says how; elsewhere cost = price =
   KRW at 1 000 = 1 USD up to a dollar. A variant that cannot be priced holds the product (PayloadError). No
-  compare-at price.
+  compare-at price, except on sets (set_pricing.py).
 - Buyable: every variant is untracked and sold without limit (CONTINUE), one sold out on Naver too (the owner,
   2026-11-09: the site opens buying later); `available` in the variant's fairwardgolf.source says which it is.
 - A seller's "1+1" listing repeats one option (two sets, one flex each): an option with the same English name and
@@ -39,6 +39,7 @@ import unicodedata
 from typing import Any
 
 import apparel_sizes
+import set_pricing
 from power import batteries_removed as power_removed
 from review_clean import cut_english
 from shop_pricing import Policy, PriceError, money
@@ -546,6 +547,10 @@ def _options(product: dict[str, Any], en: English) -> tuple[list[dict[str, Any]]
     sizes = product.get("sizes") or {}
     us = {v["ko"]: v["us"] for v in sizes.get("values") or []}
     for n, o in enumerate(options):
+        if o.get("english"):                         # our own option (set_pricing.expand): written in English already
+            out.append({"name": o["name_ko"], "values": [{"name": v} for v in o["values_ko"]]})
+            values_en.append(list(o["values_ko"]))
+            continue
         if n == sizes.get("option") and us:          # apparel: the US sizes, never the Korean (apparel_sizes.py)
             names = [us[v] for v in o["values_ko"]]
             # one US size for two models' spellings ("82" and "M(32)": W32, 10076109143, 2026-11-25): one value
@@ -611,7 +616,7 @@ def _variants(prepared: dict[str, Any], options: list[dict[str, Any]], values_en
         if combo in seen:
             raise PayloadError(f"two variants with the same options {combo}")
         seen.add(combo)
-        krw = int(v["price_krw"])
+        krw, made = int(v["price_krw"]), v.get("set")
         try:
             quote = pricing.quote(v, product, (prepared.get("source") or {}).get("category_id"))
         except PriceError as e:
@@ -627,11 +632,15 @@ def _variants(prepared: dict[str, Any], options: list[dict[str, Any]], values_en
             "inventoryPolicy": "CONTINUE", "inventoryItem": item,
             "metafields": [{"namespace": ns, "key": "source", "type": "json", "value": _json({
                 "schemaVersion": "fairwardgolf-variant-source/1", "naverVariantId": v.get("naver_variant_id"),
-                "sourceId": v.get("source_id"), "optionsKo": v.get("naver_options_ko") or v.get("options_ko") or [],
+                "sourceId": v.get("source_id"),
+                "optionsKo": v["naver_options_ko"] if made else v.get("naver_options_ko") or v.get("options_ko") or [],
+                **({"setCount": made["count"], "unitPriceKrw": made["unit_krw"]} if made else {}),   # what to buy
                 "priceKrw": krw,
                 "costUsd": float(cost) if cost != int(cost) else int(cost), "priceUsd": price,
                 "available": available})}],
         }
+        if made:                                        # None clears an old one
+            variant["compareAtPrice"] = money(made["compare_at"]) if made["compare_at"] else None
         sizes = product.get("sizes") or {}
         picked_ko = v.get("options_ko") or []
         size_pair = None                                # which Naver size to order (the owner, 2026-11-19)
@@ -797,8 +806,14 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     prepared = {**prepared, "product": _sizes_after_twins(prepared["product"], _twins(prepared["product"], en))}
     product, source, ns = prepared["product"], prepared["source"], namespace(prepared["key"])
     title, brand = title_vendor(product, en, vendors, tenant)
-    options, values_en = _options(product, en)
-    variants = _variants(prepared, options, values_en, pricing, location_id)
+    try:                                            # the sets the shop makes of it (a category without them: as it is)
+        sold = set_pricing.expand(product, pricing, source.get("category_id"), prepared.get("sets"))
+    except PriceError as e:
+        raise PayloadError(str(e)) from None
+    options, values_en = _options(sold, en)
+    variants = _variants({**prepared, "product": sold}, options, values_en, pricing, location_id)
+    set_sizes = set_pricing.sizes_of({"variants": variants})
+    description_html = set_pricing.note_html(set_sizes) + description_html
     personal, (extra, extra_all, must) = personalization(prepared, en), addons(prepared, en, pricing)
     for r in product.get("reviews") or []:
         en("review", r.get("text_ko"))
@@ -867,7 +882,7 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
             "mergedKo": sizes.get("merged") or {}, "chartCm": (sizes.get("chart") or {}).get("rows") or []})})
         description_html += apparel_sizes.chart_html(sizes, section_en=lambda ko: _value(en("option_value", ko)))
     return {
-        "title": title, "handle": handle_override or handle(title, brand), "vendor": brand,
+        "title": set_pricing.title(title, set_sizes), "handle": handle_override or handle(title, brand), "vendor": brand,
         "productType": product_type, "tags": tags, "status": "ACTIVE",    # 2026-11-16: publish_one sets the
                                                                     # status it sends (draft first); output with ACTIVE
         "descriptionHtml": description_html,

@@ -158,7 +158,7 @@ The owner's rules (`shopify_payload.py`):
   rule (fairwardgolf, the owner 2026-11-11) the price holds the purchase, the duty, the delivery and the margin,
   and Shopify's cost per item is the purchase with ShopNShip's commission (the duty is not in it); elsewhere cost = price =
   the Naver KRW at 1 000 KRW = 1 USD rounded UP to a whole dollar. A variant that cannot be priced (no box, a box
-  over the tariff's 50 kg) holds the product (`PayloadError`). No compare-at price. Add-ons: the KRW at the same
+  over the tariff's 50 kg) holds the product (`PayloadError`). No compare-at price, except on sets (PRICE.md "Sets"). Add-ons: the KRW at the same
   rate only, no delivery, duty or margin.
 - **Buyable**: every variant is untracked and sold without limit (CONTINUE), one sold out on Naver too (the owner,
   2026-11-09: buying opens on the site later); the variant's `fairwardgolf.source.available` keeps Naver's state.

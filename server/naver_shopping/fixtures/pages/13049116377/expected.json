@@ -144,6 +144,7 @@
    "status": "SALE",
    "is_sold_out": false,
    "stock_quantity": 4,
+   "purchase_limit": null,
    "option_groups": [],
    "variants": [],
    "simple_options": [],

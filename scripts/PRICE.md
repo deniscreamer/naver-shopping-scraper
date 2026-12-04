@@ -4,7 +4,8 @@ The price rule per shop (delivery, duty and margin inside the price), the delive
 
 ## Why is this product priced X (how to use)
 
-A shop whose buyers pay no delivery carries everything in the variant's price: today fairwardgolf
+A shop whose buyers pay no delivery carries everything in the variant's price: today fairwardgolf, and chouxcandles
+with its own numbers and [sets](#sets-set_pricingpy-the-owner-2026-12-04)
 (`shop_pricing.POLICIES`). A shop not there keeps `krw-cost/1`: cost = price = the Naver KRW at 1 000 KRW = 1 USD,
 up to a whole dollar. The rule is `landed/2` (`shop_pricing.VERSION_DELIVERED`, raised on a change of its
 arithmetic). Per variant, `Policy.quote(variant, product)` gives the cost per item, the price and the breakdown, in
@@ -293,6 +294,32 @@ published product no longer ready is named on stderr; the same table goes to
 goes on. `--apply` sends the products that are not held through `publish.publish_one` (a product whose digest did
 not change is skipped). The rule "ask the owner before touching published products" ([OWNER_RULES.md](OWNER_RULES.md) rule 1) holds:
 `--apply` runs on the owner's word, after the table was read. The runs done so far: History, below.
+
+## Sets (`set_pricing.py`, the owner 2026-12-04)
+
+A shop with free delivery may sell a product in sets we make: n pieces in one carton, so FedEx is paid once. On for a
+Naver leaf with a `SetRule` in the shop's `Delivered.sets` (chouxcandles: 50003353, candles); off everywhere else, where
+nothing changes.
+
+| Step | Rule (chouxcandles) |
+|---|---|
+| The sizes | the first of 6/12/18, 4/8/12, 3/6/9, 2/4/6, 1/2/3, 1/2 whose smallest set is <= $185, largest <= $400, largest parcel <= 8.5 kg; else one piece. Sizes over the seller's purchase limit or stock are left out first. One choice a product, by its dearest variant |
+| The carton | the smallest a x b x layers, 1 cm of wrap a side of a piece, 1 cm of wall, 150 g (`carton`) |
+| The price | `Policy.quote` of n pieces: (purchase + delivery in Korea for n pieces + 12.5 % duty + $3 + FedEx x1.10 + profit) / 0.97, ending in 4 or 9; profit $40 + 5 % of the purchase |
+| The strikethrough (`compareAtPrice`) | what as many pieces cost as the smaller sets on the page; none on the smallest. The site must label it "bought as separate sets", never "was": it is no former price |
+| Held | the goods are under 15 % of the smallest set's price, for any one variant (a small and a large jar on one page): the owner decides |
+| Sold as listed, one by one | the seller's own multi-pack, an apparel size, a required choice, three options already |
+| After publication | a product sold in sets keeps its sizes (the ledger's `sets`) until a limit is passed by more than 10 %; the prices move. A low stock takes the bigger sets off until it is back. One sold by the piece gets sets once a ladder fits |
+
+Shopify gets the option "Set Size", the SKU `<unit SKU>-S<n>`, the title's ", Set of 3, 6 or 9" and the description's
+first line; the variant's `source` metafield says what to buy: `setCount` pieces of `optionsKo`. The category's package
+row (ONBOARDING.md A1) is one piece as packed for a shared carton, without a carton of its own. With sets the shop's
+`variant_cap` is 100 / 3 = 33 (Shopify's 100 variants).
+
+Another shop: a `SetRule` with its own numbers in its `Delivered.sets`. Tests and the owner's examples:
+`test_set_pricing.py`, `fixtures/sets/candles.json`.
+
+Not checked yet: the candles' duty, their real weights and boxes (the pilot of 5).
 
 ## Open, not decided by the owner (2026-11-11)
 

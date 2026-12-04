@@ -91,6 +91,7 @@ from package_measures import (CategoryDefaultsInvalid, count_band, count_kind, c
 from spec_variants import (check_specs, hide_title_model_rows, title_cut, title_lofts_not_sold, title_one_variant,
                            title_variant_tail, title_word_unproven)
 from review_clean import clean_reviews, cut_battery_in_box
+from shop_pricing import set_rule
 from shop_types import (CollectedLine, PreparedAddon, PreparedImage, PreparedPack, PreparedPersonalization,
                         PreparedProduct, PreparedRating, PreparedSource, PreparedVariant)
 from transform_shops import CategoryRules, ShopRules
@@ -3440,6 +3441,15 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         product["composition_ko"] = composition_rows(specs, details)
     if sizes is not None:
         product["sizes"] = sizes
+    if sets := set_rule(rules.shop.value, category.get("id")):      # what limits our sets (set_pricing.py); the stock up
+        page = specs.get("options") or {}                           # to the largest set: its daily changes send nothing
+        most = max(n for ladder in sets.ladders for n in ladder)
+        stock = {str(v.get("id")): v.get("stock_quantity") for v in page.get("variants") or []}
+        for v in ov["variants"]:
+            left = stock.get(str(v.get("naver_variant_id")), page.get("stock_quantity"))
+            v["stock"] = None if left is None else min(int(left), most)
+        if page.get("purchase_limit"):
+            product["buy_max"] = min(int(page["purchase_limit"]), most)
     if pack := product_pack(ov["variants"]):        # every variant one count: the title says it (2026-11-28)
         product["pack"] = pack
     if pw is not None:                              # power.screen's answer: the payload's note and metafield

@@ -69,6 +69,7 @@ class _PreparedVariantNative(TypedDict, total=False):
                                        # value when transform._gender_colour_split split it (2026-11-25, 505840359)
     naver_size_ko: str                 # ... and then the seller's value that held the size ("남성용-그레이L(100)"):
                                        # shopify_payload sizeKo, never the split "남성 L(100)" (2026-11-25)
+    stock: int | None                  # only where the shop sells sets (set_pricing.py): at most the largest set
     pack: PreparedPack                 # a multi-pack variant (2026-11-28): its package is n pieces' (a piece row)
 
 
@@ -186,6 +187,7 @@ class PreparedProduct(TypedDict, total=False):
     delivery: dict[str, Any]
     description_ko: str | None
     description_images: list[str]
+    buy_max: int                       # the seller's purchase limit, only where the shop sells sets
     description_dropped: list[dict[str, Any]]    # {rule, text}: the seller's boilerplate, for audit
     description_images_text: PreparedImageText   # run_transform.image_texts, not prepare
     composition_ko: list[dict[str, str]]         # CategoryRules.composition only: the fibre rows {label_ko, value_ko,
@@ -236,6 +238,7 @@ class LedgerRow(TypedDict, total=False):
     feed_url: str | None
     pricing: str                       # shop_pricing's version
     prices_usd: list[int]              # [lowest, highest]
+    sets: list[int]                    # the set sizes it sells (set_pricing.py), absent without sets
     admin_url: str
     preview_url: str | None
     store_status: str                  # only when not ACTIVE (a draft, a withdrawal), or after a restore / activation

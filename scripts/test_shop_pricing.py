@@ -693,6 +693,6 @@ def test_a_set_rows_pack_ships_n_boxes():
     assert (a.price, b.price) == (2099, 2899) and b.cost == a.cost       # $742.90 a box (the tariff of the day)
 
 
-def test_a_shop_waiting_for_its_price_rule_is_not_priced():
-    """Choux Candles, 2026-12-03: the preflight stops on A5 instead of a bare Naver price."""
-    assert not shop_pricing.priced("chouxcandles", "50003353") and shop_pricing.priced("skinsli", "50003353")
+def test_choux_candles_is_priced_for_its_candles_only():
+    """2026-12-04, the owner's rule: another leaf of the shop stops at job.py's preflight (A5)."""
+    assert shop_pricing.priced("chouxcandles", "50003353") and not shop_pricing.priced("chouxcandles", "50003354")

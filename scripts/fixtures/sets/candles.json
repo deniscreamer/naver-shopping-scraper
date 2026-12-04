@@ -1,0 +1,170 @@
+{
+ "mini bear": {
+  "title_ko": "미니곰돌이+미니큐브 세트 답레품 카페스튜디오소품",
+  "krw": 4000,
+  "grams": 100,
+  "box": [
+   80,
+   70,
+   70
+  ],
+  "expected": [
+   {
+    "set": 6,
+    "price": 144,
+    "compare_at": null,
+    "billable_kg": "1.03"
+   },
+   {
+    "set": 12,
+    "price": 179,
+    "compare_at": 288,
+    "billable_kg": "1.87"
+   },
+   {
+    "set": 18,
+    "price": 224,
+    "compare_at": 323,
+    "billable_kg": "2.70"
+   }
+  ]
+ },
+ "bubble cube": {
+  "title_ko": "오브제 캔들 큐브 블랙베리 앤 베이 양초 인테리어 선물",
+  "krw": 9000,
+  "grams": 250,
+  "box": [
+   90,
+   90,
+   90
+  ],
+  "expected": [
+   {
+    "set": 4,
+    "price": 159,
+    "compare_at": null,
+    "billable_kg": "1.16"
+   },
+   {
+    "set": 8,
+    "price": 214,
+    "compare_at": 318,
+    "billable_kg": "2.15"
+   },
+   {
+    "set": 12,
+    "price": 274,
+    "compare_at": 373,
+    "billable_kg": "3.15"
+   }
+  ]
+ },
+ "soy jar 200 g": {
+  "title_ko": "힐조 소이 캔들 200g 향초 아로마 집들이 선물",
+  "krw": 15000,
+  "grams": 450,
+  "box": [
+   120,
+   110,
+   110
+  ],
+  "expected": [
+   {
+    "set": 3,
+    "price": 174,
+    "compare_at": null,
+    "billable_kg": "1.60"
+   },
+   {
+    "set": 6,
+    "price": 244,
+    "compare_at": 348,
+    "billable_kg": "2.96"
+   },
+   {
+    "set": 9,
+    "price": 319,
+    "compare_at": 418,
+    "billable_kg": "4.33"
+   }
+  ]
+ },
+ "large jar 500 g": {
+  "title_ko": "대용량 천연 소이 캔들 향초 600g",
+  "krw": 25000,
+  "grams": 1000,
+  "box": [
+   170,
+   130,
+   130
+  ],
+  "expected": [
+   {
+    "set": 1,
+    "price": 144,
+    "compare_at": null,
+    "billable_kg": "1.15"
+   },
+   {
+    "set": 2,
+    "price": 189,
+    "compare_at": 288,
+    "billable_kg": "2.15"
+   },
+   {
+    "set": 3,
+    "price": 234,
+    "compare_at": 333,
+    "billable_kg": "3.15"
+   }
+  ]
+ },
+ "sculpture": {
+  "title_ko": "컬러 서양배 오브제캔들 필라 문진 인테리어소품",
+  "krw": 32000,
+  "grams": 600,
+  "box": [
+   200,
+   130,
+   130
+  ],
+  "expected": [
+   {
+    "set": 1,
+    "price": 154,
+    "compare_at": null,
+    "billable_kg": "1.18"
+   },
+   {
+    "set": 2,
+    "price": 204,
+    "compare_at": 308,
+    "billable_kg": "2.21"
+   },
+   {
+    "set": 3,
+    "price": 259,
+    "compare_at": 358,
+    "billable_kg": "3.24"
+   }
+  ]
+ },
+ "luxury object": {
+  "title_ko": "빈티지 석고상 오브제 캔들 향초 인테리어",
+  "krw": 60000,
+  "grams": 1300,
+  "box": [
+   220,
+   180,
+   180
+  ],
+  "expected": [
+   {
+    "set": 1,
+    "price": 199,
+    "compare_at": null,
+    "billable_kg": "2.21"
+   }
+  ]
+ }
+}

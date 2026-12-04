@@ -28,7 +28,7 @@ def test_the_shop_has_its_tariff_and_another_shop_has_none():
     assert FEDEX.describe() == {"tariff": FEDEX.id, "checked_at": "2026-11-11", "currency": "USD",
                                 "version": TARIFFS.version, "sha256": FEDEX.sha256}
     assert len(FEDEX.sha256) == 16 and DT.Tariff(FEDEX.id, {**FEDEX.row, "divisor": 6000}).sha256 != FEDEX.sha256
-    assert set(TARIFFS.shops) <= {"fairwardgolf", "skinsli", "kyobooks", "banafish"}       # shop_stores.StoreId
+    assert set(TARIFFS.shops) <= {"fairwardgolf", "skinsli", "kyobooks", "banafish", "chouxcandles"}       # shop_stores.StoreId
 
 
 def test_every_captured_answer_is_the_calculators_base():

@@ -500,6 +500,7 @@ surfaces.
   2026-11-17); the import's description lists the whole values. A combination option of club slots ("옵션 1/2/3",
   TaylorMade MG5) holds every product of the slots, the same loft on two slots and every order of one set (343 rows
   for 35 sets, one stock template). -> `scripts/transform.py` `_uncut`, `_slot_rows` comments.
+- The seller's purchase limit is in the page's own answer, `purchaseQuantityInfo` (2026-12-04: `parsers._purchase_limit`).
 
 ### 13.7 search.shopping listing (extension)
 

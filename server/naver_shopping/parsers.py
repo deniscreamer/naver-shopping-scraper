@@ -494,6 +494,14 @@ def _text_option(t, fields):
     return option
 
 
+def _purchase_limit(p):
+    """The most pieces one buyer may order: the smaller of the seller's limits per order and per account (2026-12-04,
+    purchaseQuantityInfo of the page's own answer, on 3 of 55 saved pages; absent: no limit stated)."""
+    info = _dict(p.get("purchaseQuantityInfo"))
+    limits = [_int(info.get(k)) for k in ("maxPurchaseQuantityPerOrder", "maxPurchaseQuantityPerId")]
+    return min((x for x in limits if x), default=None)
+
+
 def parse_page_options(p, fields=()):
     """The product page's own product answer (ext_product._product_answer) -> what can be bought. `fields`: the
     page's text fields (pdp.text_fields of its HTML), merged into text_options.
@@ -512,6 +520,7 @@ def parse_page_options(p, fields=()):
         "status": _clean(p.get("productStatusType")),
         "is_sold_out": _bool(p.get("soldout")),
         "stock_quantity": _int(p.get("stockQuantity")),
+        "purchase_limit": _purchase_limit(p),
         "option_groups": _option_groups(p),
         "variants": [_variant(c) for c in combos if isinstance(c, dict)],
         "simple_options": _simple_options(p),

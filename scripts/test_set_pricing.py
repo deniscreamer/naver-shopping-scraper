@@ -1,0 +1,187 @@
+"""The sets a shop makes of one Naver product (set_pricing.py; PRICE.md "Sets"): offline, pure functions.
+
+fixtures/sets/candles.json: six kinds of candle of the owner's scheme (2026-12-04): the titles are real (the probe of
+2026-12-03), the packages are assumed until the first candles are collected. `expected`: each set's price, strikethrough
+price and parcel. After a deliberate change of the rule:
+    UPDATE_GOLDEN=1 .venv/bin/python -m pytest scripts/test_set_pricing.py      (read the diff: R-TEST-5)
+"""
+import json
+import os
+from decimal import Decimal
+
+import pytest
+
+import set_pricing as S
+import shopify_payload as sp
+import sweep
+from shop_pricing import PriceError, policy, pretty, set_rule
+from test_publish import _product
+
+PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "sets", "candles.json")
+LEAF, SHOP = "50003353", policy("chouxcandles")
+RULE = set_rule("chouxcandles", LEAF)
+with open(PATH, encoding="utf-8") as _f:
+    CANDLES = json.load(_f)
+
+
+def candle(krw=15000, grams=450, box=(120, 110, 110), **more):
+    fields = dict(zip(("package_length_mm", "package_width_mm", "package_height_mm", "package_weight_g"), (*box, grams)))
+    package = {k: {"central": v, "confidence": 1, "source": "category_default"} for k, v in fields.items()}
+    return {"options": [], "delivery": {"fee_type": "PAID", "base_fee": 3000}, "variants": [
+        {"sku": "CC-1", "price_krw": krw, "options_ko": [], "available": True, "package": package}], **more}
+
+
+def sold(product, **kw):
+    return [((v.get("set") or {"count": 1})["count"], SHOP.quote(v, product, LEAF).price)
+            for v in S.expand(product, SHOP, LEAF, **kw)["variants"]]
+
+
+@pytest.mark.parametrize("name", list(CANDLES))
+def test_the_owners_examples(name):
+    c = CANDLES[name]
+    product = S.expand(candle(c["krw"], c["grams"], c["box"]), SHOP, LEAF)
+    got = []
+    for v in product["variants"]:
+        q = SHOP.quote(v, product, LEAF)
+        got.append({"set": (v.get("set") or {"count": 1})["count"], "price": q.price,
+                    "compare_at": (v.get("set") or {}).get("compare_at"), "billable_kg": q.breakdown["box"]["billableKg"]})
+    if os.environ.get("UPDATE_GOLDEN"):
+        c["expected"] = got
+        with open(PATH, "w", encoding="utf-8") as f:
+            f.write(json.dumps(CANDLES, ensure_ascii=False, indent=1) + "\n")
+    assert got == c["expected"]
+
+
+def test_every_set_earns_and_a_bigger_one_is_cheaper_a_piece():
+    """The owner: no order under 30 USD, also when the parcel is one step of the tariff heavier (9.59 USD at most up
+    to 8.5 kg, 10.39 over it)."""
+    for krw in range(3000, 80000, 3500):
+        for grams, box in ((100, (80, 70, 70)), (450, (120, 110, 110)), (1000, (170, 130, 130))):
+            try:
+                product = S.expand(candle(krw, grams, box), SHOP, LEAF)
+            except PriceError as e:
+                assert "the owner decides" in str(e)
+                continue
+            each = []
+            for v in product["variants"]:
+                b = SHOP.quote(v, product, LEAF).breakdown
+                left = b["priceUsd"] * Decimal("0.97") - Decimal(b["costUsd"]) - Decimal(b["dutyUsd"]) - Decimal(b["gridUsd"])
+                assert left >= 30 + Decimal("10.39")
+                each.append(b["priceUsd"] / (v.get("set") or {"count": 1})["count"])
+            assert each == sorted(each, reverse=True)
+
+
+@pytest.mark.parametrize("delivery,n,krw", [
+    ({"fee_type": "FREE", "base_fee": 0}, 3, 0),
+    ({"fee_type": "PAID", "base_fee": 3000}, 3, 3000),
+    ({"fee_type": "UNIT_QUANTITY_PAID", "base_fee": 3000, "policy_text": "1개마다 부과 / 제주,도서지역 추가 5,000원"}, 3, 9000),
+    ({"fee_type": "UNIT_QUANTITY_PAID", "base_fee": 3000, "policy_text": "10개마다 부과"}, 12, 6000),
+    ({"fee_type": "CONDITIONAL_FREE", "base_fee": 3000, "policy_text": "50,000원 이상 구매 시 무료 / 제주 추가 3,000원"}, 3, 3000),
+    ({"fee_type": "CONDITIONAL_FREE", "base_fee": 3000, "policy_text": "50,000원 이상 구매 시 무료"}, 4, 0),
+    ({"fee_type": "CONDITIONAL_FREE", "base_fee": 3000, "policy_text": None}, 9, 3000),
+    ({"fee_type": "RANGE_QUANTITY_PAID", "base_fee": 4500,
+      "policy_text": "3개~4개 9,000원, 5개 이상 13,500원 / 제주 추가 4,000원"}, 6, 13500),
+    ({"fee_type": "RANGE_QUANTITY_PAID", "base_fee": 4500, "policy_text": "3개~4개 9,000원, 5개 이상 13,500원"}, 2, 4500),
+    (None, 3, 0),
+])
+def test_the_delivery_in_korea_of_a_set(delivery, n, krw):
+    assert S.korea_krw(delivery, 15000 * n, n) == krw
+
+
+def test_the_carton_is_the_smallest_arrangement():
+    box = S.carton(candle()["variants"][0]["package"], 6, RULE)
+    assert [box[f]["central"] for f in S.SIDES] == [380, 260, 150] and box["package_weight_g"]["central"] == 2850
+
+
+def test_the_sellers_limits_and_what_is_sold_as_listed():
+    assert [n for n, _ in sold(candle())] == [3, 6, 9]
+    assert [n for n, _ in sold(candle(buy_max=7))] == [3, 6]
+    few = candle()
+    few["variants"][0]["stock"] = 2
+    assert [n for n, _ in sold(few)] == [2]                             # a smaller ladder, its sizes over the stock out
+    pack = candle(30000)
+    pack["variants"][0]["pack"] = {"count": 2, "from": "title 1+1"}
+    for listed in (pack, candle(30000, sizes={"values": []}), candle(30000, addons=[{"required": True}]),
+                   candle(30000, options=[{"name_ko": x, "values_ko": ["a"]} for x in "abc"])):
+        assert S.expand(listed, SHOP, LEAF)["options"] == listed["options"] and [n for n, _ in sold(listed)] == [1]
+
+
+def test_a_published_product_keeps_its_sizes_until_a_limit_is_passed_by_a_tenth():
+    assert [n for n, _ in sold(candle(19000))] == [2, 4, 6]
+    assert [n for n, _ in sold(candle(19000), keep=[3, 6, 9])] == [3, 6, 9]
+    assert [n for n, _ in sold(candle(40000), keep=[3, 6, 9])] != [3, 6, 9]
+
+
+def test_a_low_stock_takes_the_bigger_sets_off_only_until_it_is_back():
+    def stocked(n):
+        product = candle()
+        product["variants"][0]["stock"] = n
+        return product
+    assert [n for n, _ in sold(stocked(5), keep=[3, 6, 9])] == [3]
+    assert [n for n, _ in sold(stocked(18), keep=[3])] == [3, 6, 9]
+    for left in (0, 2):                                     # under the smallest set: the sets stay, unavailable
+        variants = S.expand(stocked(left), SHOP, LEAF, [3, 6, 9])["variants"]
+        assert [v["set"]["count"] for v in variants] == [3, 6, 9] and not any(v["available"] for v in variants)
+
+
+def test_the_transform_keeps_the_limits_only_where_sets_are_sold(monkeypatch):
+    import transform
+    from transform_shops import rules_for
+    with open(os.path.join(os.path.dirname(PATH), "..", "collected", "11034385408.json"), encoding="utf-8") as f:
+        line = json.load(f)
+    line["specs"]["options"]["purchase_limit"] = 5
+    plain = transform.prepare(line, rules_for("fairwardgolf"), "r", 1)["product"]
+    monkeypatch.setattr(transform, "set_rule", lambda shop, category: RULE)
+    product = transform.prepare(line, rules_for("fairwardgolf"), "r", 1)["product"]
+    assert product["buy_max"] == 5 and all(v["stock"] == 18 for v in product["variants"])
+    assert "buy_max" not in plain and "stock" not in plain["variants"][0]
+
+
+def test_goods_too_small_a_part_of_the_price_wait_for_the_owner():
+    with pytest.raises(PriceError, match="the owner decides"):
+        S.expand(candle(3000, 1600, (200, 150, 150)), SHOP, LEAF)
+
+
+def test_the_strikethrough_is_the_cheapest_way_to_buy_as_many():
+    assert S.cheapest(12, {4: 159, 8: 214}) == 373 and S.cheapest(5, {2: 100}) is None
+
+
+def test_a_shop_or_category_without_sets_is_untouched():
+    product = candle()
+    assert S.expand(product, policy("fairwardgolf"), LEAF) is product
+    assert S.expand(product, SHOP, "50002788") is product and S.expand(product, policy("skinsli"), LEAF) is product
+    assert pretty(Decimal("164.2")) == 169 and pretty(Decimal("160.2"), (4, 9)) == 164
+    assert "sets" not in policy("fairwardgolf").describe("50002788") and SHOP.describe(LEAF)["sets"]["ladders"]
+
+
+def _payload(**kw):
+    prepared, translated, placement = _product(**kw)[:3]
+    key = "chouxcandles:naver:100:555"
+    prepared = {**prepared, "key": key, "source": {**prepared["source"], "category_id": LEAF}}
+    unit = candle(9000, 250, (90, 90, 90))["variants"][0]
+    prepared["product"] = {**prepared["product"], "delivery": {"fee_type": "PAID", "base_fee": 3000}, "variants": [
+        {**v, "price_krw": 9000, "package": unit["package"]} for v in prepared["product"]["variants"]]}
+    return sp.product_input(prepared, {**translated, "key": key}, placement, SHOP, "L", [], description_html="<p>Text.</p>")
+
+
+def test_the_store_gets_the_sets_and_the_warehouse_what_to_buy():
+    out = _payload(extras=False)
+    assert out["productOptions"][0] == {"name": "Set Size", "values": [{"name": f"Set of {n}"} for n in (4, 8, 12)]}
+    assert [o["name"] for o in out["productOptions"]] == ["Set Size", "Color", "Number"]
+    assert len(out["variants"]) == 6 and len({v["sku"] for v in out["variants"]}) == 6
+    small, large = out["variants"][0], out["variants"][4]
+    assert small["sku"].endswith("-S4") and small["compareAtPrice"] is None
+    assert float(large["compareAtPrice"]) > float(large["price"]) > float(small["price"])
+    source = json.loads(large["metafields"][0]["value"])
+    assert (source["setCount"], source["unitPriceKrw"], source["priceKrw"]) == (12, 9000, 108000)
+    assert source["optionsKo"] == ["빨강", "1번"]                                          # the seller's own, no "Set of"
+    assert out["title"].endswith(", Set of 4, 8 or 12") and "Set of" not in out["seo"]["title"]
+    assert out["descriptionHtml"] == "<p>You receive 4, 8 or 12 pieces, as you choose under Set Size.</p><p>Text.</p>"
+    assert S.sizes_of(out) == [4, 8, 12]
+    assert sweep.text_of(out["descriptionHtml"]) == ["Text."]             # sweep judges the model's text alone
+
+
+def test_a_product_without_options_sells_the_set_size_alone():
+    out = _payload(options=False, available=(True,), extras=False)
+    assert [o["name"] for o in out["productOptions"]] == ["Set Size"] and len(out["variants"]) == 3
+    assert json.loads(out["variants"][0]["metafields"][0]["value"])["optionsKo"] == []

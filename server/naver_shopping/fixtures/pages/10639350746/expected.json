@@ -117,6 +117,7 @@
    "status": "SALE",
    "is_sold_out": false,
    "stock_quantity": 97,
+   "purchase_limit": null,
    "option_groups": [],
    "variants": [],
    "simple_options": [],

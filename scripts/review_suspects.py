@@ -117,10 +117,12 @@ def reasons(product: dict[str, Any], kinds: dict[str, Any], junior: list[dict], 
 def price(shop: str, product: dict[str, Any], category_id: str | None = None) -> str:
     """The variants' prices by today's price rule (shop_pricing, offline: what publish.py sends), USD; a product
     the rule cannot price: its Naver price in KRW."""
+    from set_pricing import expand
     from shop_pricing import policy
     rule = policy(shop)
     try:
-        values = sorted({float(rule.quote(v, product, category_id).price) for v in product.get("variants") or []})
+        sold = expand(product, rule, category_id)
+        values = sorted({float(rule.quote(v, sold, category_id).price) for v in sold.get("variants") or []})
     except Exception:                                     # PriceError, a variant without a price: shown in KRW
         values = []
     if values:

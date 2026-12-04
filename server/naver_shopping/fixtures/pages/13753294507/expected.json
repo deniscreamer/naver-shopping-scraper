@@ -76,6 +76,7 @@
    "status": "SALE",
    "is_sold_out": false,
    "stock_quantity": 48000,
+   "purchase_limit": 999,
    "option_groups": [
     {
      "id": "11890482642",

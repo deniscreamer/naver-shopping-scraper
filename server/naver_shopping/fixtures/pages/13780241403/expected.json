@@ -138,6 +138,7 @@
    "status": "SALE",
    "is_sold_out": false,
    "stock_quantity": 2,
+   "purchase_limit": null,
    "option_groups": [
     {
      "id": "11910263902",

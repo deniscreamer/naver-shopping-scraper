@@ -26,6 +26,7 @@ from datetime import datetime, timezone
 from typing import Any
 
 import publish as PB
+import set_pricing
 import shopify_payload as sp
 from shop_files import locked
 from shop_pricing import Policy, PriceError, policy
@@ -68,7 +69,8 @@ def reprice(shop: str, key: str, prepared: dict[str, Any], published: LedgerRow)
     try:
         if not variants:
             raise PriceError("no variant")
-        quotes = [rule.quote(v, product, category) for v in variants]
+        sold = set_pricing.expand(dict(product), rule, category, published.get("sets"))
+        quotes = [rule.quote(v, sold, category) for v in sold["variants"]]
     except (PriceError, KeyError, TypeError, ValueError) as e:     # one product never stops the table
         return {**row, "status": "held", "reason": str(e) if isinstance(e, PriceError) else f"{type(e).__name__}: {e}"}
     breakdowns = [q.breakdown for q in quotes if q.breakdown]

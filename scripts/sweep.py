@@ -65,6 +65,7 @@ from typing import Any, Iterable, Mapping
 import apparel_sizes
 import describe
 import power
+import set_pricing
 import publish as P
 import shop_stores
 import shopify_payload as sp
@@ -272,8 +273,10 @@ def _imported(prepared: Mapping[str, Any], origin: str | None = None) -> bool:
 def text_of(description_html: str) -> list[str]:
     """The description's texts, one a paragraph, heading or list item, unescaped; the size chart block the payload
     appends (apparel_sizes.chart_html: built by rule, no model text) left out (2026-11-19 review), and the battery
-    note (shopify_payload.BATTERY_NOTE, 2026-11-28: code's words, its "shipping" no shop talk of the model's)."""
+    note (shopify_payload.BATTERY_NOTE, 2026-11-28: code's words, its "shipping" no shop talk of the model's), and the
+    sets' first line (set_pricing.note_html)."""
     body = (description_html or "").split(apparel_sizes.CHART_MARK)[0].replace(sp.BATTERY_NOTE, "")
+    body = set_pricing.NOTE_RE.sub("", body)
     return [t for t in (html.unescape(x).strip() for x in _TAG_RE.split(body)) if t]
 
 
@@ -659,6 +662,7 @@ def as_live(product_input: Mapping[str, Any]) -> dict[str, Any]:
         "options": [{"name": o["name"], "values": [v["name"] for v in o["values"]]}
                     for o in product_input.get("productOptions") or []],
         "variants": {"nodes": [{"sku": v["sku"], "price": v["price"],
+                                "compareAtPrice": v.get("compareAtPrice"),
                                 "selectedOptions": [{"name": o.get("optionName"), "value": o["name"]}
                                                     for o in v.get("optionValues") or []],
                                 "metafields": {"nodes": list(v.get("metafields") or [])}}
@@ -770,7 +774,7 @@ def guards(old: Mapping[str, Any], new: Mapping[str, Any], description_row: Mapp
     if len(new.get("files") or []) < len(old.get("files") or []):
         out.append(f"fewer_photos: {len(old['files'])} -> {len(new.get('files') or [])}")
     body_was, body = old.get("descriptionHtml") or "", new.get("descriptionHtml") or ""
-    if body_was and not body:
+    if text_of(body_was) and not text_of(body):
         out.append("description_lost: gone")
     elif body_was and body != body_was and (description_row or {}).get("status") == "fallback" \
             and not was_fallback(old, body):

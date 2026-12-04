@@ -151,6 +151,7 @@
    "status": "SALE",
    "is_sold_out": false,
    "stock_quantity": 68,
+   "purchase_limit": null,
    "option_groups": [
     {
      "id": "7824028258",

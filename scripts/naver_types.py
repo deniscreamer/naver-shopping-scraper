@@ -425,6 +425,7 @@ class PageOptions(TypedDict):
     status: str | None
     is_sold_out: bool | None
     stock_quantity: int | None
+    purchase_limit: NotRequired[int | None]   # pieces per order or account; absent from records before 2026-12-04
     option_groups: list[OptionGroup]
     variants: list[Variant]
     simple_options: list[SimpleOption]

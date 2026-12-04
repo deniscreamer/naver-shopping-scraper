@@ -351,3 +351,11 @@ def test_description_table_edges():
             '<td><table><tr><td>D1</td><td>D0</td></tr></table></td></tr></table></div>'
             '<div class="se-component se-text"><p>a</p><p>b</p></div>')
     assert pdp.description_text(html) == "구분 | R | S\n샤프트 강도 | | S\n밸런스 | D1; D0\n\na\nb"
+
+
+def test_the_purchase_limit_is_the_smaller_of_the_sellers():
+    """2026-12-04: purchaseQuantityInfo of the page's own answer (99 on 13728190518)."""
+    info = {"maxPurchaseQuantityPerOrder": 99, "maxPurchaseQuantityPerId": 5}
+    assert P.parse_page_options({"purchaseQuantityInfo": info})["purchase_limit"] == 5
+    assert P.parse_page_options({"purchaseQuantityInfo": {"maxPurchaseQuantityPerOrder": 99}})["purchase_limit"] == 99
+    assert P.parse_page_options({})["purchase_limit"] is None

@@ -53,6 +53,7 @@ from datetime import datetime, timezone
 from typing import Any, Mapping, NamedTuple
 
 import describe
+import set_pricing
 import shopify_payload as sp
 import transform_shops
 from shop_files import append_line, locked, read_jsonl, write_atomic
@@ -385,8 +386,11 @@ def sources(shop: Shop, key: str) -> Sources:
     extra = gallery(shop, prepared)
     store = _memo(os.path.join(shop.dir, "translation", describe.STORE), lambda _: describe.load_store(shop.dir))
     description = (store.get(key) or {}).get("html") or ""
-    return Sources(prepared, translated, placement, extra, description,
-                   inputs_digest(prepared, translated, placement, shop.shop, extra, description))
+    digest = inputs_digest(prepared, translated, placement, shop.shop, extra, description)
+    row = shop.ledger().get(key)
+    if row and row.get("sets"):                     # sold in sets already: the sizes stay
+        prepared = {**prepared, "sets": row["sets"]}
+    return Sources(prepared, translated, placement, extra, description, digest)
 
 
 def _check(src: Sources, pricing: Any) -> None:
@@ -587,6 +591,8 @@ def publish_one(shop: Shop, key: str, products: Any, files: Any, ids: dict[str, 
                         f"{product['id'].rsplit('/', 1)[-1]}",
            "preview_url": product.get("onlineStorePreviewUrl")}
     status = product.get("status") or payload.get("status") or (before or {}).get("store_status")
+    if sets := set_pricing.sizes_of(payload):
+        row["sets"] = sets
     if status and status != "ACTIVE":                    # the ledger's shape as before for a live product
         row["store_status"] = status
     _append(shop.ledger_path, row)

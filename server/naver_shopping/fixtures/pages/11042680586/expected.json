@@ -118,6 +118,7 @@
    "status": "SALE",
    "is_sold_out": false,
    "stock_quantity": 39,
+   "purchase_limit": null,
    "option_groups": [
     {
      "id": "9733765703",
