@@ -11,6 +11,14 @@ webhook (`notify.py`). ShopNShip's public shipping calculator is asked by hand o
 
 ## How to use
 
+Run `.venv/bin/python scripts/store_preview.py '<store or category URL>'` to inspect one page through the local API.
+A SmartStore or brand homepage returns its menu and featured products. A direct category link reads only the requested
+page of that category, with the actual pagination and product records. `saved_to` identifies the HTML for comparison.
+Add `--all-pages` for a category to start at cp=1 and follow that category sequentially. The JSON report contains
+the unique products, each requested page and its actual pagination, IDs, new ID count and saved HTML location.
+Check `complete` and `stop_reason`. A repeated page, stalled listing, changing pagination or failed request
+leaves a partial report and exits with status 1. Use `store.link` for the store address (`store.slug` can differ).
+
 Working with the shop's products (the operator's tasks), each a skill (`.claude/skills/<name>/SKILL.md`) to read
 first; what waits for the owner: [OWNER_RULES.md](OWNER_RULES.md).
 
