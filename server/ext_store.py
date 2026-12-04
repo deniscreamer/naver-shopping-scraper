@@ -1,9 +1,10 @@
 """stores/page and stores/categories?live=true (BETA): a store's own page read
 in the owner's Chrome through the adapter (extension/).
 
-Why (2026-12-04): the curl store page has been login-gated since 2026-11-24 (ARCHITECTURE.md 13.2), and
-/stores/categories needs a page the owner saved by hand. Both routes use the validated Naver destination.
-Both open it through the owner's Google link. A login gate ends the read;
+Why (2026-12-04): the owner reads store pages in his own Chrome, the browser he is logged in with;
+/stores/categories can also use a page the owner saved by hand. Both routes use the validated Naver
+destination and open it through the owner's Google link, his usual entry to the store; the page is served
+to his session as to any human visitor. A login gate ends the read;
 interactive verification waits for the owner. DEVELOPMENT_RULES.md decision 2026-12-04.
 
 The page's server-rendered state holds the store record, the category menu and some products

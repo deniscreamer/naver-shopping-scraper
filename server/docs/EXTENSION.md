@@ -147,7 +147,9 @@ listing answers 409 and a listing during a read 409. ~30-60 s a read; cached 24 
 
 ## Store page (`/stores/page`)
 
-For `/stores/page`, the adapter opens a Google URL with the resolved Naver store or category URL in its `q` parameter.
+For `/stores/page`, the adapter opens the owner's Google link to the resolved Naver store or category URL (its `q`
+parameter) in his own logged-in Chrome, the owner's usual entry to the store; the page is served to his session as to
+any human visitor.
 For `/stores/categories?live=true`, the same Google link points to the resolved store homepage. Each read opens its own tab, reads it up to 8 times, 2 s apart, until the
 store state is there, and closes that tab; the kept search tab stays. Walls are checked before every read
 (`ext_listing.check`): a captcha waits for the owner, an access restriction stops. A **login gate** ends the read (503
