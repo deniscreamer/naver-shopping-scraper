@@ -1,4 +1,5 @@
 """Offline tests for /stores/page and /stores/categories?live=true: a fake adapter serves saved store pages."""
+import json
 import os
 from urllib.parse import quote_plus
 
@@ -81,6 +82,7 @@ def test_the_page_its_categories_and_products_never_cached(use):
         assert status == 200, body
         assert body["store"]["id"] == "101990134" and body["link"] == body["url"] == BAUATO
         assert len(body["categories"]) == 10 and body["categories"][0]["product_count"] == 8
+        assert body["pagination"] is None
         assert len(body["products"]) == 12
         assert body["products"][0]["link"] == "https://brand.naver.com/bauato/products/10254169211"   # a brand store
         assert body["html"] == page("store_best_bauato.html") and body["read_at"].endswith("Z")
@@ -101,8 +103,34 @@ def test_a_category_link_opens_that_category(use):
     bridge = use((link, page("store_best_bauato.html")))
     status, body = call("GET", "/stores/page", store=link)
     assert status == 200 and body["link"] == link and bridge.opened == [google_link(link)]
+    assert body["products"] == []  # the saved page carries an empty listing and populated best-product widgets
+    assert body["pagination"] == {"page": 1, "page_size": 20, "total_count": 0}
     call("GET", "/stores/categories", store=link, live="1")      # the whole store's tree: its own link
     assert bridge.opened == [google_link(link), google_link(BAUATO)]
+
+
+@pytest.mark.parametrize("empty", [False, True])
+def test_category_listing_uses_only_its_cards_and_actual_pagination(use, empty):
+    """2026-12-05: cellardoor returned page=1 for cp=2, with 20 listing items and 25 menu mappings."""
+    category_id = "9b5750c915d64aaebf091c553c059141"
+    link = f"https://smartstore.naver.com/cellardoor/category/{category_id}?cp=2"
+
+    def card(product_id, **extra):
+        return {"id": product_id, "name": "card", "salePrice": 7600, **extra}
+
+    cards = [card(5957749779, categoryNavigations=[{"categoryId": category_id}, {"categoryId": "other"}]),
+             card(6403371747, categoryNavigations=[]), card(5886335965)]
+    listing = {"page": 1, "pageSize": 40, "totalCount": 0 if empty else 20,
+               "simpleProducts": [] if empty else cards}
+    state = {"channel": {"channelUid": "u", "url": "cellardoor"}, "categoryProducts": listing,
+             "widgetContents": {"best": [card(123)]}}
+    html = "window.__PRELOADED_STATE__=" + json.dumps(state) + ";window.__QUERY_STATE__=" + json.dumps({"queries": [card(456)]})
+    use((link, html))
+    status, body = call("GET", "/stores/page", store=link)
+    assert status == 200
+    assert body["pagination"] == {"page": 1, "page_size": 40, "total_count": listing["totalCount"]}
+    assert [p["id"] for p in body["products"]] == ([] if empty else [str(c["id"]) for c in cards])
+    assert [p["store_category_ids"] for p in body["products"]] == ([] if empty else [[category_id, "other"], [], None])
 
 
 def test_live_categories_are_cached(use):
@@ -232,13 +260,13 @@ def test_products_of_the_page_wherever_the_state_lists_them():
     html = ('window.__PRELOADED_STATE__={"channel":{"channelUid":"u","url":"s"},"widgetContents":{"w":{"data":'
             '{"simpleProducts":[{"id":1,"name":"a","salePrice":10,"channel":{"channelUid":"u"}},'
             '{"id":1,"name":"a","salePrice":10},{"id":2,"name":"b","salePrice":5,"channel":{"channelUid":"x"}},null]}}}}')
-    assert [p["id"] for p in parsers.parse_store_page_products(html)] == ["1"]
-    assert parsers.parse_store_page_products(None) == parsers.parse_store_page_products("<html></html>") == []
+    assert [p["id"] for p in parsers.parse_store_page_listing(html)["products"]] == ["1"]
+    assert parsers.parse_store_page_listing(None)["products"] == parsers.parse_store_page_listing("<html></html>")["products"] == []
 
 
 def test_a_smartstore_s_products_are_in_the_query_state():
     """2026-12-04: its __PRELOADED_STATE__ lists none."""
-    products = parsers.parse_store_page_products(page("store_best_seragio.html"))
+    products = parsers.parse_store_page_listing(page("store_best_seragio.html"))["products"]
     assert len(products) == 58 and products[0]["link"].startswith("https://smartstore.naver.com/seragio/products/")
 
 
@@ -248,4 +276,4 @@ def test_a_smartstore_s_products_are_in_the_query_state():
 def test_store_parsers_never_raise(state):
     html = "window.__PRELOADED_STATE__=" + state
     parsers.parse_store_categories(html)
-    assert parsers.parse_store_page_products(html) == []
+    assert parsers.parse_store_page_listing(html)["products"] == []

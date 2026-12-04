@@ -7,7 +7,7 @@ Both open it through the owner's Google link. A login gate ends the read;
 interactive verification waits for the owner (R-EXT-3). DEVELOPMENT_RULES.md decision 2026-12-04.
 
 The page's server-rendered state holds the store record, the category menu and some products
-(parsers.parse_store_categories, parse_store_page_products); the HTML is saved as local evidence.
+(parsers.parse_store_categories, parse_store_page_listing); the HTML is saved as local evidence.
 """
 import os
 import time
@@ -108,8 +108,9 @@ def store_page(store):
     Never cached: every call reads the page."""
     page = _read(store)
     record = page["record"]
+    listing = parsers.parse_store_page_listing(page["html"], is_category="/category/" in store)
     return {"store": record["store"], "link": store, "url": page["url"], "title": page["title"],
-            "categories": record["results"], "products": parsers.parse_store_page_products(page["html"]),
+            "categories": record["results"], **listing,
             "html": page["html"], "saved_to": page["saved_to"], "read_at": page["read_at"]}
 
 

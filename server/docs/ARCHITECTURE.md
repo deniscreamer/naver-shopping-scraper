@@ -412,7 +412,8 @@ surfaces.
   (`naver_shopping/saved_pages.py`, `/stores/categories`) or the store's page in the owner's Chrome (`ext_store.py`). ->
   `parsers._category_products`.
 - A store page lists some of the store's products in its states: `bsProductCollection.bestProducts` (brand stores) and
-  `window.__QUERY_STATE__` (a smartstore's only ones; 3 saved `/best` pages, 2026-12-04). -> `parsers.parse_store_page_products`.
+  `window.__QUERY_STATE__` (a smartstore's only ones; 3 saved `/best` pages, 2026-12-04). -> `parsers.parse_store_page_listing`.
+- 2026-12-05, cellardoor: category cards and actual pagination come from `categoryProducts`. Both cp=1 and cp=2 returned page 1 (20 cards, page size 40). `categoryNavigations[].categoryId` identifies seller sections.
 - The brand host answers a non-brand slug with a "not operating" page.
   -> `fetch.fetch_store_page` docstring, `fetch.NOT_OPERATING_TITLE`.
 - The brand product page is server-rendered (`__PRELOADED_STATE__`); an

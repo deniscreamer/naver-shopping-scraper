@@ -207,7 +207,7 @@ class NaverApiClient:
         return self.get("/stores/details", store=store)
 
     def store_page(self, store: str) -> T.StorePage:
-        """The store's own page as the owner's Chrome renders it, with its categories and products (never cached).
+        """The store's own page as the owner's Chrome renders it, with its menu, products and reported category pagination (never cached).
         `store`: a slug, a store link or a link to one of its categories (.../category/<id>?cp=1).
         ApiError 404 = no such store, 409 = the adapter is busy, 503 = not connected or a stop (`wall:` is final)."""
         return self.get("/stores/page", store=store)

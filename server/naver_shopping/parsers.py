@@ -273,32 +273,53 @@ def parse_store_categories(page_html):
             "results": results}
 
 
-def parse_store_page_products(page_html):
-    """The store's own products a store page carries in its state, in page order, once each. Seen 2026-12-04 on 3
-    saved /best pages: bsProductCollection.bestProducts (2 brand stores) and the best lists in window.__QUERY_STATE__ (a
-    smartstore's only ones, 58), so both states are walked, not one key. Products of another store (a recommendation) are left out by channelUid."""
+def _store_page_cards(node):
+    """Homepage widgets can carry product cards in either embedded state."""
+    if isinstance(node, dict):
+        if node.get("id") and node.get("name") and "salePrice" in node:
+            yield node
+            return
+        for child in node.values():
+            yield from _store_page_cards(child)
+    elif isinstance(node, list):
+        for child in node:
+            yield from _store_page_cards(child)
+
+
+def parse_store_page_listing(page_html, is_category=False):
+    """The store's product cards, in page order, and the category's reported pagination."""
     state = parse_state(page_html)
     uid = _clean(_dict(state.get("channel")).get("channelUid"))
     link = parse_channel(state.get("channel"))["link"] or ""
-    slug, brand, found = link.rstrip("/").split("/")[-1] or None, link.startswith(BRAND), {}
+    slug, brand = link.rstrip("/").split("/")[-1] or None, link.startswith(BRAND)
+    pagination = None
+    if is_category:
+        # 2026-12-05, cellardoor: cp=2 returned page 1 again. Widgets and menu mappings
+        # have their own product lists, separate from this category's displayed cards.
+        listing = _dict(state.get("categoryProducts"))
+        cards = _list(listing.get("simpleProducts"))
+        if listing:
+            pagination = {"page": _int(listing.get("page")), "page_size": _int(listing.get("pageSize")),
+                          "total_count": _int(listing.get("totalCount"))}
+    else:
+        cards = _store_page_cards([state, parse_state(page_html, _QUERY_STATE_RE)])
 
-    def walk(node):
-        if isinstance(node, list):
-            for item in node:
-                walk(item)
-        elif isinstance(node, dict):
-            if node.get("id") and node.get("name") and "salePrice" in node:
-                if _clean(_dict(node.get("channel")).get("channelUid")) in (None, uid):
-                    product = parse_simple_product(node, slug, is_brand=brand)
-                    found.setdefault(product["id"], product)
-                return
-            for item in node.values():
-                walk(item)
-
-    if uid:
-        walk(state)
-        walk(parse_state(page_html, _QUERY_STATE_RE))
-    return list(found.values())
+    found = {}
+    for card in cards:
+        card = _dict(card)
+        if not uid or not card.get("id") or not card.get("name") or "salePrice" not in card:
+            continue
+        if _clean(_dict(card.get("channel")).get("channelUid")) not in (None, uid):
+            continue
+        product = parse_simple_product(card, slug, is_brand=brand)
+        navigations = card.get("categoryNavigations")
+        product["store_category_ids"] = [
+            str(category_id) for nav in navigations
+            if isinstance((category_id := _clean(_dict(nav).get("categoryId"))), (str, int))
+            and not isinstance(category_id, bool)
+        ] if isinstance(navigations, list) else None
+        found.setdefault(product["id"], product)
+    return {"products": list(found.values()), "pagination": pagination}
 
 
 def parse_category_tree(tree):

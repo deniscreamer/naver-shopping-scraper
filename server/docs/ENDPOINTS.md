@@ -397,10 +397,17 @@ curl "http://localhost:8000/stores/categories?store=https://smartstore.naver.com
 Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)). The tab opens a Google link with the validated
 store or category URL as its `q` parameter. If Google displays its redirect notice, the adapter follows the matching destination link once. The response's `link` holds that Naver destination.
 Never cached: every call reads the page.
-Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], html
+Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], pagination, html
 (the rendered DOM, up to 8 M chars), saved_to (the server's local evidence folder), read_at}`. A category is as in
-`/stores/categories`, a product record as in `/stores/products`. `products` is what the opened page's own state carries, not the
-whole catalogue or category; it may be empty.
+`/stores/categories`. Each product extends the `/stores/products` record with `store_category_ids`, the seller's
+category IDs from `categoryNavigations` in source order. A missing navigation list gives null, an empty list gives [].
+
+On the homepage, `products` contains unique products found in the page widgets and embedded states, and `pagination`
+is null. For a category link, `products` comes exclusively from `categoryProducts.simpleProducts`, in listing order.
+An empty or missing list gives []. `pagination` contains the actual `page`, `page_size` and `total_count` reported
+by Naver (null for missing fields or null for an absent listing). Compare the actual page with the requested `cp`
+before collecting another page. On cellardoor, requesting `cp=2` returned page 1 again. Use `total_count` for the
+listing total and the menu's `product_count` for the number of seller mappings.
 404: the store is not operating, or the page is another store's. 409 / 503 as `/products/specs`
 ([Errors](#errors-routescall)); a login gate is a 503 `wall:` at once.
 

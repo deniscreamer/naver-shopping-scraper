@@ -830,6 +830,16 @@ class StoreProducts(TypedDict):
 
 # ---- /stores/page --------------------------------------------------------------------
 
+class StorePageProduct(StoreProduct):
+    store_category_ids: list[str] | None
+
+
+class StorePagePagination(TypedDict):
+    page: int | None
+    page_size: int | None
+    total_count: int | None
+
+
 class StorePage(TypedDict):
     """/stores/page (ext_store.store_page): the store's own page read in the owner's Chrome."""
     store: SavedStore
@@ -837,7 +847,8 @@ class StorePage(TypedDict):
     url: str
     title: str
     categories: list[StoreMenuCategory]
-    products: list[StoreProduct]
+    products: list[StorePageProduct]
+    pagination: StorePagePagination | None
     html: str
     saved_to: str
     read_at: str
