@@ -1,9 +1,9 @@
 """stores/page and stores/categories?live=true (BETA): a store's own page read
 in the owner's Chrome through the adapter (extension/).
 
-Why (2026-12-04): the owner reads store pages in his own Chrome, the browser he is logged in with;
+Why (2026-12-04): the owner reads store pages in his own Chrome;
 /stores/categories can also use a page the owner saved by hand. Both routes use the validated Naver
-destination and open it through the owner's Google link, his usual entry to the store; the page is served
+destination and open it through the owner's entry link, his usual way into the store; the page is served
 to his session as to any human visitor. A login gate ends the read;
 interactive verification waits for the owner. DEVELOPMENT_RULES.md decision 2026-12-04.
 

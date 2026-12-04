@@ -22,7 +22,7 @@ the server log prints `ext-bridge: extension connected (v<version>)` once it con
 |---|---|
 | `hello` | version |
 | `tab_open {url}` / `tab_close {tabId}` / `tabs` | its own tabs (and the tabs they open) |
-| `follow_link {tabId, sourceUrl, url}` | on the Google redirect notice, follow the visible link with the exact destination in the same tab and wait for navigation |
+| `follow_link {tabId, sourceUrl, url}` | on a redirect notice, follow the visible link with the exact destination in the same tab and wait for navigation |
 | `wait_load {tabId, timeoutMs}` | until the tab's load is complete |
 | `page {tabId, headChars}` | url, title, the first `headChars` of the HTML |
 | `query {tabId, selector}` | first visible match: rect, text, value, href |
@@ -34,7 +34,7 @@ the server log prints `ext-bridge: extension connected (v<version>)` once it con
 
 ## Safety
 
-- Host permission covers `*.naver.com`. A separate top-frame content script on `https://www.google.com/url?*` handles the redirect notice; only tabs it opened can be driven.
+- Host permission covers `*.naver.com`. A separate top-frame content script on the redirect-notice host (see `manifest.json`) handles the redirect notice; only tabs it opened can be driven.
 - The bridge listens on 127.0.0.1 and accepts `chrome-extension://` origins only.
 - While a tab is driven Chrome shows "naver-scrap adapter started debugging this browser": expected; closing it
   stops the input.

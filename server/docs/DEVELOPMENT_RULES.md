@@ -270,8 +270,8 @@ OWNER_RULES.md "Never" bullet and the store-page entry's login-gate sentence. R-
 Cloudflare / browserforge code stay, not enabled for Naver. Why: the owner (2026-12-04) rules these obsolete.
 Author: Denis.
 
-### 2026-12-04: R-NAVER-1: open the store page through the owner's Google link
-Both live store reads open a Google link with the validated Naver destination in `q`. Adapter 0.4.5 follows
+### 2026-12-04: R-NAVER-1: open the store page through the owner's entry link
+Both live store reads open the owner's entry link carrying the validated Naver destination. Adapter 0.4.5 follows
 the matching link on a redirect notice. Covered by `test_ext_store.py`.
 
 ### 2026-12-04: R-NAVER-1, R-EXT-3, R-CACHE-1, R-TYPE-2: read a store page in the owner's Chrome (beta)

@@ -375,7 +375,7 @@ curl "http://localhost:8000/stores/details?store=dailyromantic"
 Transport: none by default. It then never reaches Naver: the owner opens the store's link in a browser and saves the page (Cmd+S) as
 `server/output/store-pages/<slug>.html`; any page of the store that carries its menu will do. Cache: 24 h per saved file
 (`STORE_CATEGORIES_CACHE`); a new save is read at once.
-With `live=true` Chrome opens the resolved store homepage through the same Google link as `/stores/page` on a cache miss, the answer is cached 24 h on its own and the errors are `/stores/page`'s.
+With `live=true` Chrome opens the resolved store homepage through the same entry link as `/stores/page` on a cache miss, the answer is cached 24 h on its own and the errors are `/stores/page`'s.
 Output: `{store: {id, uid, name, slug, link}, saved_at, count, results: [category]}`, `count` the top-level categories;
 `live=true`: `saved_at` null, plus `read_at`.
 A category: `{id, parent_id, name, level, is_all_products, link, product_count, products: [{id, link}],
@@ -394,8 +394,8 @@ curl "http://localhost:8000/stores/categories?store=https://smartstore.naver.com
 |---|---|---|---|
 | `store` | store ref, required | | a slug (smartstore), a store link, or a link to one of its categories: `<store link>/category/<id>?cp=1` (`cp`: its page) |
 
-Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)). The tab opens a Google link with the validated
-store or category URL as its `q` parameter. If Google displays its redirect notice, the adapter follows the matching destination link once. The response's `link` holds that Naver destination.
+Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)). The tab opens the owner's entry link carrying the validated
+store or category URL. If a redirect notice is shown, the adapter follows the matching destination link once. The response's `link` holds that Naver destination.
 Never cached: every call reads the page.
 Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], pagination, html
 (the rendered DOM, up to 8 M chars), saved_to (the server's local evidence folder), read_at}`. A category is as in
