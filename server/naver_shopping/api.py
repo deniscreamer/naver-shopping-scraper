@@ -12,11 +12,12 @@ Two cached bundles are shared across endpoints:
                            summary) in one box round trip — products/details
                            slices it, products/reviews reads its ids
 """
+from datetime import datetime, timezone
 from urllib.parse import quote
 
 from cache import cached_call, peek
 from naver_shopping import cache_config as ttl
-from naver_shopping import parsers, review_select
+from naver_shopping import parsers, review_select, saved_pages
 from naver_shopping.fetch import (NaverBadRequest, NaverBlocked, NaverNotFound, box_get, box_get_many, box_post, fetch_brand_product_page,
                                   fetch_datalab, fetch_search, fetch_search_count, fetch_store_page)
 from naver_shopping.refs import catalog_link, split_product_link, split_store_link, store_link
@@ -172,6 +173,25 @@ def _product_store(slug, brand=False):
 def store_details(store):
     record = _store(store)
     return {**record["store"], "categories": record["categories"]}
+
+
+def _store_categories(store, saved_at):
+    record = parsers.parse_store_categories(saved_pages.read(store))
+    if record is None:
+        raise NaverNotFound(f"the saved page {saved_pages.path_of(store)} has no store data (a login page?): open "
+                            f"{store} in your browser and save it again")
+    slug = split_store_link(store)["slug"].lower()
+    seen = record["store"]
+    if slug not in {(seen["slug"] or "").lower(), (seen["link"] or "").rstrip("/").split("/")[-1].lower()}:
+        raise NaverNotFound(f"the saved page {saved_pages.path_of(store)} is of another store: {seen['link']}")
+    saved = datetime.fromtimestamp(saved_at, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return {"store": seen, "saved_at": saved, "count": record["count"], "results": record["results"]}
+
+
+def store_categories(store):
+    """The store's own categories, from the page the owner saved (saved_pages): no request to Naver."""
+    data = {"store": store, "saved_at": saved_pages.saved_at(store)}
+    return cached_call("naver_shopping.store_categories", data, _store_categories, ttl.STORE_CATEGORIES_CACHE)
 
 
 def _store_products(**data):

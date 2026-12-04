@@ -1,4 +1,4 @@
-"""The 13 Naver Shopping endpoints. Every path is served with and without the
+"""The 15 Naver Shopping endpoints. Every path is served with and without the
 `/naver-shopping` prefix, so code generated against the hosted API on RapidAPI
 (paths like /products/details) runs unchanged against this server.
 
@@ -123,6 +123,7 @@ ENDPOINTS = [
     ("/products/reviews", schemas.ProductReviewsSchema, api.product_reviews, True),
     ("/products/reviews/selected", schemas.ProductReviewsSelectedSchema, api.product_reviews_selected, False),
     ("/stores/details", schemas.StoreSchema, api.store_details, False),
+    ("/stores/categories", schemas.StoreSchema, api.store_categories, False),
     ("/stores/products", schemas.StoreProductsSchema, api.store_products, False),
     ("/catalogs/reviews", schemas.CatalogSchema, api.catalog_reviews, False),
     ("/keywords/rank", schemas.KeywordsRankSchema, api.keywords_rank, True),

@@ -226,6 +226,51 @@ def parse_store_page(page_html):
     }
 
 
+def _category_products(item, slug, brand):
+    """A menu category's mappingConfig -> (products, naver_category_ids). Seen 2026-12-04 on 3 store pages: PRODUCT
+    lists every product id ("1|2|3", 33 of 33 equal to mappingCount), STANDARDCATEGORY names Naver categories
+    ("50000003>50000205>50001380"; empty = all products). Only level 1 has one: None below it."""
+    mapping = _dict(item.get("mappingConfig"))
+    parts = [p for p in (_clean(mapping.get("mappingContent")) or "").split("|") if p]
+    if mapping.get("mappingType") == "PRODUCT":
+        return [{"id": p, "link": product_link(p, slug, brand=brand)} for p in parts], None
+    if mapping.get("mappingType") == "STANDARDCATEGORY":
+        return None, [p.split(">")[-1] for p in parts] or None
+    return None, None
+
+
+def parse_store_categories(page_html):
+    """Any page of a store -> {store, count, results: the category tree}, or None (no store state). The tree is
+    categoryMenu.storeCategoryTree (every level); firstCategories, level 1 only, adds the products."""
+    state = parse_state(page_html)
+    channel = _dict(state.get("channel"))
+    if not channel.get("channelUid"):
+        return None
+    full = parse_channel(channel)
+    link = full["link"] or ""
+    brand = link.startswith(BRAND)
+    slug = link.rstrip("/").split("/")[-1] or None
+    menu = _dict(state.get("categoryMenu"))
+    first = {item.get("id"): item for item in map(_dict, _list(menu.get("firstCategories")))}
+
+    def node(item, parent_id=None):
+        item = _dict(item)
+        category_id = _clean(item.get("id"))
+        products, naver_ids = _category_products(_dict(first.get(item.get("id"))), slug, brand)
+        return {
+            "id": category_id, "parent_id": parent_id, "name": _clean(item.get("name")),
+            "level": _int(item.get("level")), "is_all_products": _bool(item.get("allProductCategory")),
+            "link": f"{link}/category/{category_id}" if link and category_id else None,
+            "product_count": len(products) if products is not None else None,
+            "products": products, "naver_category_ids": naver_ids,
+            "children": [node(c, category_id) for c in _list(item.get("subCategories"))],
+        }
+
+    results = [node(c) for c in _list(_dict(menu.get("storeCategoryTree")).get("subCategories"))]
+    return {"store": {k: full[k] for k in ("id", "uid", "name", "slug", "link")}, "count": len(results),
+            "results": results}
+
+
 def parse_category_tree(tree):
     """The /categories/tree/DISPLAY answer -> nested list (root dropped)."""
     def node(item):

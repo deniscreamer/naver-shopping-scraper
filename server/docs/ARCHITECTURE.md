@@ -33,7 +33,7 @@ All paths are relative to `server/`, which is the import root (section 11).
 |---|---|
 | `run.py` | Entry point. cheroot WSGI server on `config.HOST:config.PORT` (default `127.0.0.1:8000`), 16 threads, serving bottle's default app. |
 | `main.py` | In-process demo: calls `naver_shopping.api` directly and writes `output/*.json` relative to the CWD. |
-| `routes.py` | Mounts the 14 endpoints (`routes.ENDPOINTS`) at `/path` and `/naver-shopping/path`, plus the listing job and held listing tab routes (`routes.LISTING_PATHS`, both prefixes) and unprefixed `/` and `/health` (with the extension status). `routes.call` validates, runs, maps errors to HTTP. `routes.paginate` flattens pagination. |
+| `routes.py` | Mounts the 15 endpoints (`routes.ENDPOINTS`) at `/path` and `/naver-shopping/path`, plus the listing job and held listing tab routes (`routes.LISTING_PATHS`, both prefixes) and unprefixed `/` and `/health` (with the extension status). `routes.call` validates, runs, maps errors to HTTP. `routes.paginate` flattens pagination. |
 | `schema_fields.py` | marshmallow base schema (`unknown=RAISE`), `load_query`, field types (`RefField`, `Flag`, page fields). |
 | `scraper_errors.py` | Base taxonomy: `UpstreamError`, `Blocked(UpstreamError)`, `BadRequest`, `NotFound`. |
 | `cache.py` | In-process TTL cache, `cached_call`. |
@@ -49,6 +49,7 @@ All paths are relative to `server/`, which is the import root (section 11).
 | `naver_shopping/fetch.py` | The only module that talks to Naver: curl surfaces, box calls, error classification. |
 | `naver_shopping/parsers.py` | Pure functions: raw JSON / HTML to output dicts. |
 | `naver_shopping/review_select.py` | Pure: which reviews `/products/reviews/selected` keeps (tiers, caps). |
+| `naver_shopping/saved_pages.py` | Local files only: the store pages the owner saved, read by `/stores/categories`. |
 | `naver_shopping/cache_config.py` | One TTL per cached namespace, each with its reason. |
 | `test_import_smoke.py`, `naver_shopping/test_*.py` | Offline tests (all pass: `scripts/check.sh`). Fixtures in `naver_shopping/fixtures/`. |
 
@@ -403,6 +404,9 @@ surfaces.
   shopping warm-up first or not; a product page read in the owner's Chrome carries the same record:
   `api.remember_store_from_page`, the fallback of `api._product_store`). -> `naver_shopping.fetch` module docstring
   (STORE).
+- A store page's `categoryMenu` (seen 2026-12-04 on 3 pages): `storeCategoryTree` is the whole tree, `firstCategories`
+  level 1 with every product id of a hand-picked category. Read only from a page the owner saved
+  (`naver_shopping/saved_pages.py`, `/stores/categories`). -> `parsers._category_products`.
 - The brand host answers a non-brand slug with a "not operating" page.
   -> `fetch.fetch_store_page` docstring, `fetch.NOT_OPERATING_TITLE`.
 - The brand product page is server-rendered (`__PRELOADED_STATE__`); an

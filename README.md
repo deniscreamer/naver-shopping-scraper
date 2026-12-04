@@ -64,6 +64,7 @@ Every endpoint is served at `/path` and at `/naver-shopping/path`. `/` and
 | `/products/reviews` | yes | One page of a product's reviews (paginated; sort, photo/video or text filter) |
 | `/products/reviews/selected` | yes | Up to 20 reviews worth showing: photo + text + avatar first (no adapter) |
 | `/stores/details` | no | Store profile |
+| `/stores/categories` | no | A store's category tree with each category's products, from a page you saved (no request to Naver) |
 | `/stores/products` | yes | A store's popular products or best-sellers |
 | `/catalogs/reviews` | yes | Review sample of a price-comparison catalog |
 | `/keywords/rank` | no | Top trending keywords of a category (paginated) |

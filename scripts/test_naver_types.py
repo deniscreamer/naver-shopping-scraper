@@ -29,6 +29,7 @@ FIXTURES = {
     "products_reviews.json": T.ReviewsPage,
     "products_reviews_selected.json": T.SelectedReviews,
     "stores_details.json": T.StoreDetails,
+    "stores_categories.json": T.StoreCategories,
     "stores_products.json": T.StoreProducts,
     "catalogs_reviews.json": T.CatalogReviews,
     "categories_list.json": T.CategoryList,

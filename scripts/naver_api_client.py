@@ -206,6 +206,10 @@ class NaverApiClient:
     def store_details(self, store: str) -> T.StoreDetails:
         return self.get("/stores/details", store=store)
 
+    def store_categories(self, store: str) -> T.StoreCategories:
+        """The store's category tree and products, from the page the owner saved (404 says where to save it)."""
+        return self.get("/stores/categories", store=store)
+
     def store_products(self, store: str, list: str = "popular", period: str | None = None) -> T.StoreProducts:
         """list: popular (20) or best (30, period: realtime / daily / weekly / monthly)."""
         return self.get("/stores/products", store=store, list=list, period=period)

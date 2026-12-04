@@ -29,6 +29,7 @@ How the routes that run in the owner's Chrome work (the adapter, its visible UI 
 | a product's 상품정보 rows, options, delivery promise, weights and sizes | [`/products/specs`](#productsspecs-beta-the-owners-chrome) ([two ways](#product-details-two-ways)) | the owner's Chrome |
 | reviews: one page, or the ones worth showing | [`/products/reviews`](#productsreviews-paginated), [`/products/reviews/selected`](#productsreviewsselected) | box |
 | a store, its popular / best products | [`/stores/details`](#storesdetails), [`/stores/products`](#storesproducts) | curl (+ box) |
+| a store's own category tree and the products of each category | [`/stores/categories`](#storescategories) | none: a page the owner saved |
 | catalog reviews; DataLab keywords and categories | [`/catalogs/reviews`](#catalogsreviews), [DataLab](#datalab-window-params), [`/categories/list`](#categorieslist) | box; curl |
 
 3. Read the status (table: [Errors](#errors-routescall)): 200 use it; 400 / 404 final, fix the call or skip the
@@ -37,10 +38,10 @@ How the routes that run in the owner's Chrome work (the adapter, its visible UI 
 
 ## Basics
 
-- The 14 endpoints (`routes.ENDPOINTS`) and `/captcha` are `GET` with query-string params; the listing job and held
+- The 15 endpoints (`routes.ENDPOINTS`) and `/captcha` are `GET` with query-string params; the listing job and held
   listing tab routes add `POST` and `DELETE` (their tables below). Every answer is JSON encoded as UTF-8 with Korean
   text unescaped. The `Content-Type` header is `application/json` with no `charset` parameter (`routes.json_response`).
-- Each of the 14 endpoints is served at `/<path>` and at `/naver-shopping/<path>` (`routes.mount`). Both forms are
+- Each of the 15 endpoints is served at `/<path>` and at `/naver-shopping/<path>` (`routes.mount`). Both forms are
   equivalent; the unprefixed form (`/products/details`) matches the hosted RapidAPI paths, and `/naver-shopping/...`
   is an alias.
 - `/` and `/health` exist only unprefixed (`routes.health`). `/naver-shopping/health` is a 404.
@@ -361,6 +362,26 @@ Output: the store record (`id`, `uid`, `name`, `slug`, `link`, `type`, `descript
 
 ```
 curl "http://localhost:8000/stores/details?store=dailyromantic"
+```
+
+### `/stores/categories`
+
+| Param | Type | Default | Notes |
+|---|---|---|---|
+| `store` | store ref, required | | the store's direct link or slug |
+
+Transport: none. It never reaches Naver: the owner opens the store's link in a browser and saves the page (Cmd+S) as
+`server/output/store-pages/<slug>.html`; any page of the store that carries its menu will do. Cache: 24 h per saved file
+(`STORE_CATEGORIES_CACHE`); a new save is read at once.
+Output: `{store: {id, uid, name, slug, link}, saved_at, count, results: [category]}`, `count` the top-level categories.
+A category: `{id, parent_id, name, level, is_all_products, link, product_count, products: [{id, link}],
+naver_category_ids, children: [category]}`. `products` is the category's whole list when the seller picked its products
+by hand; null when the category is a Naver category (`naver_category_ids`), all products, or below level 1 (the page does not
+carry its list). `store.id` is the listing rows' `store.channel_no`; a product's `link` goes to `/products/details`.
+404: no saved page (the error names the link and the file), a page without store data, or another store's page.
+
+```
+curl "http://localhost:8000/stores/categories?store=https://smartstore.naver.com/cellardoor"
 ```
 
 ### `/stores/products`

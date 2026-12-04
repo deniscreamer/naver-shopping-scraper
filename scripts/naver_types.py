@@ -681,6 +681,44 @@ class StoreDetails(TypedDict):
     categories: list[StoreCategory]
 
 
+# ---- /stores/categories -------------------------------------------------------------
+
+class SavedStore(TypedDict):
+    """/stores/categories .store."""
+    id: str | None
+    uid: str | None
+    name: str | None
+    slug: str | None
+    link: str | None
+
+
+class CategoryProduct(TypedDict):
+    id: str
+    link: str
+
+
+class StoreMenuCategory(TypedDict):
+    """/stores/categories .results[]: a category with its products (null: not listed on the page)."""
+    id: str | None
+    parent_id: str | None
+    name: str | None
+    level: int | None
+    is_all_products: bool | None
+    link: str | None
+    product_count: int | None
+    products: list[CategoryProduct] | None
+    naver_category_ids: list[str] | None
+    children: list["StoreMenuCategory"]
+
+
+class StoreCategories(TypedDict):
+    """/stores/categories response: read from a page the owner saved."""
+    store: SavedStore
+    saved_at: str
+    count: int
+    results: list[StoreMenuCategory]
+
+
 # ---- /stores/products ---------------------------------------------------------------
 
 class StoreRef(TypedDict):
