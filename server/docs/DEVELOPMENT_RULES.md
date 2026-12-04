@@ -272,19 +272,15 @@ What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ```
 
 ### 2026-12-04: R-NAVER-1: open the store page through the owner's Google link
-At the owner's request, `/stores/page` opens the validated store or category URL as the Google link's `q` parameter.
-Live categories use the same Google link with the resolved store homepage. A login gate still ends either read. Covered by `test_ext_store.py`.
+Both live store reads open a Google link with the validated Naver destination in `q`. Adapter 0.4.5 follows
+the matching link on a redirect notice. A login gate ends the read. Covered by `test_ext_store.py`.
 
-### 2026-12-04: R-NAVER-1, R-EXT-3, R-CACHE-1, R-TYPE-2: a store's own page by its link in the owner's Chrome (beta)
-`/stores/page` and `/stores/categories?live=true` (`ext_store.py`) open a store's link, `smartstore.naver.com/<slug>` or
-`brand.naver.com/<slug>`, through the adapter: the first page after naver.com opened by its address, not by a click. A link to one of the
-store's categories (`/category/<id>?cp=<page>`) is opened as given (the owner's list of stores has such links). Nothing else is
-opened: no `/best`, redirector or search path. A login gate ends the read (503 `wall:`), without the naver.com path of
-the product reads (2026-11-07); interactive verification waits for the owner. `/stores/page` is not cached, like
-`/products/page`: it is the page as it is now. Why: the curl store page is login-gated since 2026-11-24 and the saved page
-needs the owner's hand for every store; the owner chose the direct read (2026-12-04). Evidence: offline tests over saved
-store pages (`server/test_ext_store.py`); no live read yet, so the two consumer fixtures are the routes' answers over a
-saved page (R-TYPE-2, R-TYPE-6) until the first live read replaces them. Owner: Denis.
+### 2026-12-04: R-NAVER-1, R-EXT-3, R-CACHE-1, R-TYPE-2: read a store page in the owner's Chrome (beta)
+`/stores/page` reads the specified store or category page (`/category/<id>?cp=<page>`) and returns its menu,
+products and rendered HTML on each call. `/stores/categories?live=true` reads the store homepage and caches its
+category tree. Both routes stop on login (503 `wall:`) and wait for the owner on interactive verification.
+The original consumer fixtures replay saved pages (R-TYPE-2, R-TYPE-6). The subsequent live check on cellardoor
+returned HTTP 200 and nine top-level categories through adapter 0.4.5.
 
 ### 2026-11-29: R-EXT-3: a page-2 refusal ends the query in a scroll job; the refused answer is logged
 Since 2026-11-28 every sorted listing whose first batch had 50 cards was refused its batch 2 (HTTP 418, 6 of 6),

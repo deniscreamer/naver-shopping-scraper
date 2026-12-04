@@ -405,8 +405,17 @@ whole catalogue or category; it may be empty.
 ([Errors](#errors-routescall)); a login gate is a 503 `wall:` at once.
 
 ```
-curl "http://localhost:8000/stores/page?store=https://smartstore.naver.com/cellardoor"
+curl -fsS 'http://localhost:8000/stores/page?store=cellardoor' > /tmp/cellardoor-page.json
+jq '.products[] | {id, name, link, pricing, reviews, category}' /tmp/cellardoor-page.json
+jq '.categories[] | recurse(.children[]) | {id, parent_id, level, name, link, product_count, naver_category_ids}' /tmp/cellardoor-page.json
 ```
+
+For a category page, pass a returned category link (including the desired page number) using
+`curl -G --data-urlencode "store=${category_link}?cp=1" http://localhost:8000/stores/page`.
+The menu IDs identify seller-defined categories. Product records carry the Naver classification under
+`category.path_ids` and `category.path`. A null menu product count means the page supplies no explicit product list.
+To verify tree coverage, compare the returned IDs and parent-child relationships to the nested
+`categoryMenu.storeCategoryTree.subCategories` in the saved HTML (`saved_to/store.html`).
 
 ### `/stores/products`
 
