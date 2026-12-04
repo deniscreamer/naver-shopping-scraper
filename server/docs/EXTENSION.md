@@ -147,8 +147,8 @@ listing answers 409 and a listing during a read 409. ~30-60 s a read; cached 24 
 
 ## Store page (`/stores/page`)
 
-The one page besides naver.com opened by its address (decision log 2026-12-04): `ext_store.read_page` opens the store's own link,
-`smartstore.naver.com/<slug>` or `brand.naver.com/<slug>`, or the link of one of its categories (`/category/<id>?cp=<page>`) when the caller gives that, in a tab of its own, reads it up to 8 times, 2 s apart, until the
+For `/stores/page`, the adapter opens a Google URL with the resolved Naver store or category URL in its `q` parameter.
+For `/stores/categories?live=true`, the same Google link points to the resolved store homepage. Each read opens its own tab, reads it up to 8 times, 2 s apart, until the
 store state is there, and closes that tab; the kept search tab stays. Walls are checked before every read
 (`ext_listing.check`): a captcha waits for the owner, an access restriction stops. A **login gate** ends the read (503
 `wall:`): no other path to the store is tried. Existing ops only, no extension change. The page is saved as

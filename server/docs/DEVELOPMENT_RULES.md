@@ -271,6 +271,10 @@ One entry per MUST exception or rule change, newest first. Format:
 What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ```
 
+### 2026-12-04: R-NAVER-1: open the store page through the owner's Google link
+At the owner's request, `/stores/page` opens the validated store or category URL as the Google link's `q` parameter.
+Live categories use the same Google link with the resolved store homepage. A login gate still ends either read. Covered by `test_ext_store.py`.
+
 ### 2026-12-04: R-NAVER-1, R-EXT-3, R-CACHE-1, R-TYPE-2: a store's own page by its link in the owner's Chrome (beta)
 `/stores/page` and `/stores/categories?live=true` (`ext_store.py`) open a store's link, `smartstore.naver.com/<slug>` or
 `brand.naver.com/<slug>`, through the adapter: the first page after naver.com opened by its address, not by a click. A link to one of the

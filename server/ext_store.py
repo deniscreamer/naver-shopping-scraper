@@ -2,9 +2,8 @@
 in the owner's Chrome through the adapter (extension/).
 
 Why (2026-12-04): the curl store page has been login-gated since 2026-11-24 (ARCHITECTURE.md 13.2), and
-/stores/categories needs a page the owner saved by hand. The owner chose a direct read: ONLY the store's own
-link is opened, smartstore.naver.com/<slug> or brand.naver.com/<slug>, or the link of one of its categories when the
-caller gives that (refs.resolve_store_page), never a redirector, a search path or a second address. A login gate ends the read (not the naver.com path of the product reads);
+/stores/categories needs a page the owner saved by hand. Both routes use the validated Naver destination.
+Both open it through the owner's Google link. A login gate ends the read;
 interactive verification waits for the owner (R-EXT-3). DEVELOPMENT_RULES.md decision 2026-12-04.
 
 The page's server-rendered state holds the store record, the category menu and some products
@@ -13,6 +12,7 @@ The page's server-rendered state holds the store record, the category menu and s
 import os
 import time
 from datetime import datetime, timezone
+from urllib.parse import urlencode
 
 import ext_listing
 import ext_product
@@ -74,9 +74,11 @@ def read_page(bridge, store, out_dir):
     """Open the store's link in a tab of its own, read it (_read_store) and close that tab, whatever happened."""
     os.makedirs(out_dir, exist_ok=True)
     what = f"store {split_store_link(store)['slug']}"
+    query = urlencode({"q": store, "sa": "D", "source": "editors", "ust": "1796391601675086",
+                       "usg": "AOvVaw0g1MmamsT1BETAFEzSfX0_"})
     tab = None
     try:
-        tab = bridge.call("tab_open", url=store)["tabId"]
+        tab = bridge.call("tab_open", url="https://www.google.com/url?" + query)["tabId"]
         return _read_store(bridge, tab, store, out_dir)
     except ext_listing.LoginGate as e:
         raise ext_product.PageBlocked(f"wall: {what}: a login gate ({e})")

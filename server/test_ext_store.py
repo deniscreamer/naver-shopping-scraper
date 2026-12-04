@@ -1,5 +1,6 @@
 """Offline tests for /stores/page and /stores/categories?live=true: a fake adapter serves saved store pages."""
 import os
+from urllib.parse import quote_plus
 
 import pytest
 
@@ -17,6 +18,11 @@ DRBRIAN = "https://brand.naver.com/drbrian"
 LOGIN = ("https://nid.naver.com/nidlogin.login", "<html>login</html>")
 CAPTCHA = (BAUATO, '<html><img title="captcha"></html>')
 EMPTY = (BAUATO, "<html></html>")
+
+
+def google_link(store):
+    return (f"https://www.google.com/url?q={quote_plus(store)}&sa=D&source=editors"
+            "&ust=1796391601675086&usg=AOvVaw0g1MmamsT1BETAFEzSfX0_")
 
 
 def page(name):
@@ -79,14 +85,14 @@ def test_the_page_its_categories_and_products_never_cached(use):
         assert body["products"][0]["link"] == "https://brand.naver.com/bauato/products/10254169211"   # a brand store
         assert body["html"] == page("store_best_bauato.html") and body["read_at"].endswith("Z")
         assert os.path.exists(os.path.join(body["saved_to"], "store.html"))
-    assert bridge.opened == [BAUATO, BAUATO] and bridge.closed == [1, 2]   # the store's own link and nothing else
+    assert bridge.opened == [google_link(BAUATO)] * 2 and bridge.closed == [1, 2]
     assert bridge.ops == {"tab_open", "tabs", "page", "tab_close"}
 
 
 def test_a_brand_store_is_opened_on_its_host(use):
     bridge = use((DRBRIAN, page("brand_best_drbrian.html")))
     status, body = call("GET", "/stores/page", store=DRBRIAN)
-    assert status == 200 and body["store"]["link"] == DRBRIAN and bridge.opened == [DRBRIAN]
+    assert status == 200 and body["store"]["link"] == DRBRIAN and bridge.opened == [google_link(DRBRIAN)]
     assert len(body["products"]) == 51 and body["products"][0]["link"].startswith(DRBRIAN + "/products/")
 
 
@@ -94,9 +100,9 @@ def test_a_category_link_opens_that_category(use):
     link = BAUATO + "/category/21f196d5fa454e69b5a649dfad406f64?cp=1"
     bridge = use((link, page("store_best_bauato.html")))
     status, body = call("GET", "/stores/page", store=link)
-    assert status == 200 and body["link"] == link and bridge.opened == [link]
+    assert status == 200 and body["link"] == link and bridge.opened == [google_link(link)]
     call("GET", "/stores/categories", store=link, live="1")      # the whole store's tree: its own link
-    assert bridge.opened == [link, BAUATO]
+    assert bridge.opened == [google_link(link), google_link(BAUATO)]
 
 
 def test_live_categories_are_cached(use):
@@ -104,7 +110,7 @@ def test_live_categories_are_cached(use):
     status, body = call("GET", "/stores/categories", store="bauato", live="true")
     assert status == 200 and body["saved_at"] is None and body["read_at"].endswith("Z") and body["count"] == 10
     assert call("GET", "/naver-shopping/stores/categories", store=BAUATO, live="1") == (200, body)
-    assert bridge.opened == [BAUATO]
+    assert bridge.opened == [google_link(BAUATO)]
 
 
 def test_the_saved_page_stays_the_default(use, monkeypatch):
@@ -117,7 +123,7 @@ def test_the_saved_page_stays_the_default(use, monkeypatch):
 
 def test_a_page_that_renders_late_is_waited_for(use):
     bridge = use(EMPTY, EMPTY, (BAUATO, page("store_best_bauato.html")))
-    assert call("GET", "/stores/page", store="bauato")[0] == 200 and bridge.opened == [BAUATO]
+    assert call("GET", "/stores/page", store="bauato")[0] == 200 and bridge.opened == [google_link(BAUATO)]
 
 
 @pytest.mark.parametrize("pages", [[LOGIN], [EMPTY, LOGIN], [EMPTY, EMPTY, LOGIN]])
@@ -126,7 +132,7 @@ def test_a_login_gate_ends_the_read(use, pages):
     bridge = use(*pages)
     status, body = call("GET", "/stores/page", store="bauato")
     assert status == 503 and body["error"].startswith("wall: store bauato: a login gate")
-    assert bridge.opened == [BAUATO] and bridge.closed == [1] and bridge.ops == {"tab_open", "tabs", "page", "tab_close"}
+    assert bridge.opened == [google_link(BAUATO)] and bridge.closed == [1] and bridge.ops == {"tab_open", "tabs", "page", "tab_close"}
 
 
 @pytest.mark.parametrize("before", [0, 2, 15])
