@@ -7350,6 +7350,98 @@
      }
     ]
    }
+  ],
+  "50003353": [
+   {
+    "code": "not_a_candle",
+    "why": "2026-12-03 (Choux Candles, the probe 50003353-default-20261204T071458Z of 4 queries, 342 distinct titles read): diffusers, LED candles, warmers and warmer sets (mains lamps), holders, incense, dyes; '워머전용' / '워머용' candles stay, a taper's '촛대캔들' too.",
+    "tokens": [
+     {
+      "text": "디퓨저",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "led",
+      "boundary": "latin-word",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캔들워머",
+      "notFollowedBy": [
+       "전용",
+       "용"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캔들홀더",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "인센스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "염료",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "촛대",
+      "notFollowedBy": [
+       "캔들",
+       "초"
+      ],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "craft_kit",
+    "why": "2026-12-03 (Choux Candles, the probe 50003353-default-20261204T071458Z of 4 queries, 342 distinct titles read): kits to make a candle, and a bride's own bouquet dried into one (made from the buyer's flowers).",
+    "tokens": [
+     {
+      "text": "만들기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "diy",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "키트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "부케말리기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "부케캔들",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "made_to_order",
+    "why": "2026-12-03 (Choux Candles, the probe 50003353-default-20261204T071458Z of 4 queries, 342 distinct titles read): a label printed for the buyer.",
+    "tokens": [
+     {
+      "text": "맞춤라벨",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   }
   ]
  },
  "together": {

@@ -1566,3 +1566,29 @@ def test_the_store_tag_before_the_gift_and_only_that_stores():
     other = {"id": "t", "kind": "title", "source": "테스트 드라이버 SF"}
     T.title_store_tag(other, "fairwardgolf:naver:100022442:1")
     assert other["source"] == "테스트 드라이버 SF" and "strip" not in other
+
+
+def test_another_shops_brands_are_its_own_file(tmp_path):
+    """2026-12-03: a candle brand never enters the golf dictionary, nor a golf one the candles'."""
+    live, backup = str(tmp_path / "live"), str(tmp_path / "backup")
+    golf, candles = D.Dictionaries(live, backup, shop="fairwardgolf"), D.Dictionaries(live, backup, shop="chouxcandles")
+    golf.add("brand", "핑", "PING")
+    candles.add("brand", "티히", "tehe")
+    golf.save()
+    candles.save()
+    assert sorted(os.listdir(live)) == ["brand.chouxcandles.json", "brand.json"]
+    assert D.Dictionaries(live, backup).vendors() == ["PING"]
+    assert D.Dictionaries(live, backup, shop="chouxcandles").vendors() == ["tehe"]
+    assert D.backup(live, backup) == ["brand", "brand.chouxcandles"]
+
+
+def test_a_shop_may_have_its_own_base_prompt():
+    assert "caddie" in T.system_prompt("fairwardgolf", "50002788")
+    candles = T.system_prompt("chouxcandles", "50003353")
+    assert "golf" not in candles.lower() and "Choux Candles" in candles and "tealight" in candles
+
+
+@pytest.mark.parametrize("ko,out", [("3호", "No. 3"), ("25도", "25℃"), ("향 20종", "향 20가지"), ("3종 세트", "3 pcs 세트")])
+def test_a_candles_numbers_are_no_sizes_lofts_or_pieces(ko, out):
+    """50003353, 2026-12-03: a scent's number, a temperature, a choice of scents."""
+    assert sanitize("option_value", ko, "Choux Candles", "50003353") == out

@@ -203,7 +203,8 @@ _IMPORT_RE = re.compile(r"\s*\(?\b(?:Parallel[- ]Import(?:ed)?|Korea(?:n)? (?:Ge
 _DANGLING_RE = re.compile(r"(?:[\s,;:/&+–-]+|\s+(?:(?i:with|and|for|in|of|the|an|to|by|or|made|from|on|at|including"
                           r"|w/?)|a)(?=\s*$|[\s,;:/&+–-]))+$")
 _COUNTED_RE = re.compile(r"(?:pieces?|pcs?|irons?|woods?|hybrids?|wedges?|clubs?|putters?|balls?|dozen|packs?|sets?|"
-                         r"degrees?|inch(?:es)?|in|cm|mm|g|kg|oz|lbs?)\b", re.I)
+                         r"degrees?|inch(?:es)?|in|cm|mm|g|kg|oz|lbs?|"
+                         r"ml|fl|hours?|hrs?|scents?|candles?|wicks?|tealights?|jars?)\b", re.I)   # candles, 2026-12-03
 FIT_KEEP = 0.6                                # a cut at a comma must keep this share of the limit, else words are cut
 
 
@@ -370,24 +371,25 @@ def review_rank(review: dict[str, Any]) -> float | None:
     return rank
 
 
-def _shown(meta: dict[str, Any]) -> bool:
+def _shown(meta: dict[str, Any], max_green: float = GALLERY_MAX_GREEN) -> bool:
     """A photo the gallery may show by its file: not small, not a strip, not mostly grass (a course, a range, a
     screen-golf room: 7 of 7 such picks of the pilot showed a person or a place, none of 65 product photos was over
     0.03). No meta: not judged."""
     w, h = meta.get("width") or 0, meta.get("height") or 0
     if w and h and (min(w, h) < GALLERY_MIN_SIDE or max(w, h) / min(w, h) > GALLERY_MAX_RATIO):
         return False
-    return (meta.get("green") or 0) <= GALLERY_MAX_GREEN
+    return (meta.get("green") or 0) <= max_green
 
 
 def review_gallery(prepared: dict[str, Any], info: dict[str, dict[str, Any]] | None = None,
-                   skip: Any = frozenset()) -> list[str]:
+                   skip: Any = frozenset(), max_green: float = GALLERY_MAX_GREEN) -> list[str]:
     """The buyers' photos (paths relative to the shop folder) that follow the product's own in its gallery: a
     product with fewer than GALLERY_MIN photos gets them until the gallery holds GALLERY_MAX (the owner, 2026-11-09).
     Reviews in review_rank() order; one photo per review a round (its first photo the gallery may show), up to
     GALLERY_PER_REVIEW rounds, so the gallery shows several buyers. `info` {path: {sha256, width, height, green}}
     (publish.py reads the files): a photo shown already (same hash: the product's own, or one buyer's photo in two
-    reviews) or not _shown() is passed over. `skip`: photos a person struck out (the shop's gallery_skip list)."""
+    reviews) or not _shown() is passed over. `skip`: photos a person struck out (the shop's gallery_skip list). `max_green`:
+    a golf shop's rule (grass); another shop shows green photos (publish.gallery)."""
     product = prepared["product"]
     own = product.get("images") or []
     room = GALLERY_MAX - len(own)
@@ -406,7 +408,7 @@ def review_gallery(prepared: dict[str, Any], info: dict[str, dict[str, Any]] | N
                 rel = photos[next_photo[n]]
                 next_photo[n] += 1
                 meta = info.get(rel) or {}
-                if rel in out or rel in skip or (meta.get("sha256") and meta["sha256"] in seen) or not _shown(meta):
+                if rel in out or rel in skip or (meta.get("sha256") and meta["sha256"] in seen) or not _shown(meta, max_green):
                     continue
                 out.append(rel)
                 if meta.get("sha256"):
@@ -592,7 +594,7 @@ def _weight_g(variant: dict[str, Any]) -> int | None:
 
 def _variants(prepared: dict[str, Any], options: list[dict[str, Any]], values_en: list[list[str]],
               pricing: Policy, location_id: str) -> list[dict[str, Any]]:
-    product = prepared["product"]
+    product, ns = prepared["product"], namespace(prepared["key"])
     taxable = bool((product.get("pricing") or {}).get("taxable"))
     out, seen = [], set()
     for v in product["variants"]:
@@ -623,7 +625,7 @@ def _variants(prepared: dict[str, Any], options: list[dict[str, Any]], values_en
         variant: dict[str, Any] = {
             "optionValues": picked, "sku": v["sku"], "price": money(price), "taxable": taxable,
             "inventoryPolicy": "CONTINUE", "inventoryItem": item,
-            "metafields": [{"namespace": "fairwardgolf", "key": "source", "type": "json", "value": _json({
+            "metafields": [{"namespace": ns, "key": "source", "type": "json", "value": _json({
                 "schemaVersion": "fairwardgolf-variant-source/1", "naverVariantId": v.get("naver_variant_id"),
                 "sourceId": v.get("source_id"), "optionsKo": v.get("naver_options_ko") or v.get("options_ko") or [],
                 "priceKrw": krw,
@@ -651,11 +653,11 @@ def _variants(prepared: dict[str, Any], options: list[dict[str, Any]], values_en
             source.update(sizeKo=size_pair[0], sizeUs=size_pair[1])
             variant["metafields"][0]["value"] = _json(source)
         if quote.breakdown:
-            variant["metafields"].append({"namespace": "fairwardgolf", "key": "price", "type": "json", "value": _json({
+            variant["metafields"].append({"namespace": ns, "key": "price", "type": "json", "value": _json({
                 "schemaVersion": "fairwardgolf-variant-price/1", **quote.breakdown})})
         package = _package(v)
         if package:
-            variant["metafields"].append({"namespace": "fairwardgolf", "key": "package", "type": "json",
+            variant["metafields"].append({"namespace": ns, "key": "package", "type": "json",
                                           "value": _json(package)})
         out.append(variant)
     if not out:
@@ -793,7 +795,7 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     BATTERY_NOTE alone)."""
     en = English(translated)
     prepared = {**prepared, "product": _sizes_after_twins(prepared["product"], _twins(prepared["product"], en))}
-    product, source = prepared["product"], prepared["source"]
+    product, source, ns = prepared["product"], prepared["source"], namespace(prepared["key"])
     title, brand = title_vendor(product, en, vendors, tenant)
     options, values_en = _options(product, en)
     variants = _variants(prepared, options, values_en, pricing, location_id)
@@ -811,16 +813,16 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
         files.append(f)
     base = product.get("pricing") or {}
     metafields = [
-        {"namespace": "fairwardgolf", "key": "source_offer_id", "type": "single_line_text_field",
+        {"namespace": ns, "key": "source_offer_id", "type": "single_line_text_field",
          "value": prepared["key"]},
-        {"namespace": "fairwardgolf", "key": "source_url", "type": "url", "value": source["link"].split("?")[0]},
-        {"namespace": "fairwardgolf", "key": "source", "type": "json", "value": _json({
+        {"namespace": ns, "key": "source_url", "type": "url", "value": source["link"].split("?")[0]},
+        {"namespace": ns, "key": "source", "type": "json", "value": _json({
             "schemaVersion": "fairwardgolf-source/1", "platform": "naver", "key": prepared["key"],
             "url": source["link"].split("?")[0], "channelNo": source.get("channel_no"),
             "productId": source.get("product_id"), "categoryId": source.get("category_id"),
             "run": source.get("run"), "titleKo": product["title_ko"], "brandKo": product.get("brand_ko"),
             "priceKrw": base.get("base_krw"), "originalPriceKrw": base.get("original_krw")})},
-        {"namespace": "fairwardgolf", "key": "pricing", "type": "json", "value": _json({
+        {"namespace": ns, "key": "pricing", "type": "json", "value": _json({
             "schemaVersion": "fairwardgolf-pricing/2" if pricing.delivered else "fairwardgolf-pricing/1",
             **pricing.describe(source.get("category_id"))})},
     ]
@@ -843,10 +845,10 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     if must:
         metafields.append({"namespace": "custom", "key": "required_selections", "type": "json", "value": _json(must)})
     if extra_all:
-        metafields.append({"namespace": "fairwardgolf", "key": "addons", "type": "json", "value": _json(extra_all)})
+        metafields.append({"namespace": ns, "key": "addons", "type": "json", "value": _json(extra_all)})
     power = product.get("power")
     if power:                                       # for the warehouse: what to take out (power.py, 2026-11-28)
-        metafields.append({"namespace": "fairwardgolf", "key": "power", "type": "json", "value": _json({
+        metafields.append({"namespace": ns, "key": "power", "type": "json", "value": _json({
             "schemaVersion": "fairwardgolf-power/1", **{k: power[k] for k in ("batteries", "laser", "radio", "mains",
                                                                              "battery_only") if k in power},
             "evidence": power.get("evidence") or []})})
@@ -855,7 +857,7 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     sizes = product.get("sizes")
     if sizes and (sizes.get("values") or sizes.get("chart") or sizes.get("fact")):   # apparel: US -> the Korean value
                                                                                        # on Naver, and the chart
-        metafields.append({"namespace": "fairwardgolf", "key": "sizes", "type": "json", "value": _json({   # chart
+        metafields.append({"namespace": ns, "key": "sizes", "type": "json", "value": _json({   # chart
             "schemaVersion": "fairwardgolf-sizes/1", "rules": sizes.get("version"), "profile": sizes.get("profile"),
             "brandRow": sizes.get("brand_row"),
             "map": [{"us": v["us"], "ko": v["ko"], "chestCm": v.get("chest_cm"), "basis": v["basis"]}
@@ -882,10 +884,19 @@ MANAGED = (("custom", "review"), ("custom", "rating_count"), ("custom", "reviews
            ("fairwardgolf", "addons"), ("fairwardgolf", "sizes"), ("fairwardgolf", "power"))
 
 
+def namespace(key: str) -> str:
+    """The shop's own metafield namespace: the source key's first part ("<shop>:naver:<channel>:<product>"), which is
+    Shopify.namespace (shopify_catalog refuses any other key). Literal "fairwardgolf" until 2026-12-03 (a second shop's
+    products were not found by its catalog: ONBOARDING.md C1); the schemaVersion names keep theirs, format names."""
+    return key.split(":", 1)[0]
+
+
 def stale(payload: dict[str, Any]) -> list[tuple[str, str]]:
-    """The managed metafields this payload does not set (to delete on an update)."""
-    have = {(m["namespace"], m["key"]) for m in payload["metafields"]}
-    return [k for k in MANAGED if k not in have]
+    """The managed metafields this payload does not set (to delete on an update), in the shop's own namespace."""
+    fields = payload.get("metafields") or []
+    have = {(m["namespace"], m["key"]) for m in fields}
+    ns = next((m["namespace"] for m in fields if m["key"] == "source_offer_id"), "fairwardgolf")
+    return [k for k in ((n if n == "custom" else ns, key) for n, key in MANAGED) if k not in have]
 
 
 def digest(value: Any) -> str:

@@ -634,7 +634,7 @@ def cmd_refresh(args: argparse.Namespace) -> int:
         return 2
 
     def body() -> int:
-        added = refresh(job, NaverApiClient(), get_store(), args.more)
+        added = refresh(job, NaverApiClient(), get_store(job.shop), args.more)
         print(f"job {job.id}: {added} products added")
         return 0
     return locked(job.shops_root, job.shop, f"job.py refresh {job.id}", body)

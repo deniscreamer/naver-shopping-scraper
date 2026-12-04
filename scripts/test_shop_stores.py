@@ -28,4 +28,7 @@ def test_shopify_values():
     shop = STORES[StoreId.FAIRWARDGOLF].shopify
     assert shop and shop.domain.endswith(".myshopify.com") and shop.shop_id.startswith("gid://shopify/Shop/")
     assert shop.credentials_env == "SHOPIFY_CREDENTIALS_FAIRWARDGOLF" and shop.namespace == "fairwardgolf"
-    assert all(s.shopify is None for k, s in STORES.items() if k is not StoreId.FAIRWARDGOLF)   # not given yet
+    choux = STORES[StoreId.CHOUXCANDLES].shopify
+    assert choux and choux.namespace == "chouxcandles" and choux.credentials_env == "SHOPIFY_CREDENTIALS_CHOUXCANDLES"
+    assert all(s.shopify is None for k, s in STORES.items()                                     # not given yet
+               if k not in (StoreId.FAIRWARDGOLF, StoreId.CHOUXCANDLES))

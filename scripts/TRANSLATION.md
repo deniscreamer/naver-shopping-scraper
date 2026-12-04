@@ -68,7 +68,7 @@ Per text, the first that answers: (1) the product's own store, (2) the dictionar
 | Claude Sonnet 5.5 at effort low; OpenAI as the fallback; models changed in `.env`, not in code | `settings()`, `.env.example` |
 | The description and the images' text are not translated: `describe.py` reads them in Korean and writes the English description (the owner, 2026-11-10; [DESCRIBE.md](DESCRIBE.md) "The product's description") | `transform._texts` (not in `texts`), `describe.packet` |
 | One dictionary per kind of text, in JSON, growing during runs out of git; backups in git, updated by hand; `status` says when a backup is due | `translation_dicts.py`, `scripts/dictionaries/` |
-| Brands are the shop's (`dictionaries/brand.json`); every other kind is a Naver category's own (`dictionaries/<category id>/<kind>.json`): a new category starts empty and its entries never reach another (2026-11-11: 50002787's entries had changed four products of 50002788) | `translation_dicts.SHARED`, `Dictionaries.scope` |
+| Brands are the shop's (`dictionaries/brand.json` fairwardgolf's, `brand.<shop>.json` another shop's); every other kind is a Naver category's own (`dictionaries/<category id>/<kind>.json`): a new category starts empty and its entries never reach another (2026-11-11: 50002787's entries had changed four products of 50002788) | `translation_dicts.SHARED`, `Dictionaries.scope` |
 | The brand is looked up first; one spelling per brand in the whole shop | brand dictionary, `vendors` in the request |
 | A brand written in Latin letters (a 브랜드 row "MASTER BEAR") takes the brand dictionary's spelling of it, compared without case, spaces or dots (Master Bear, 2026-11-24, 5489884876); one the dictionary does not know stays as written | `translate.plan`, `Dictionaries.brand_spelling` |
 | No brand (노브랜드): the tenant's name; inside a text the word is removed. A brand of 기타 ("other", the owner 2026-11-11): the tenant's name too (transform already leaves it out: the fallback decides) | `translation_rules.sanitize`, `transform.NOT_A_BRAND` |
@@ -207,7 +207,8 @@ state; the cut word at its very end, "S" / "샌", is left out and is not checked
 saying forged: leave it out; a title already translated keeps its "Forged" until it is asked again).
 
 **The system prompt is assembled** (`system_prompt`):
-- the translator's role and rules (`prompts/translate_system.md`);
+- the translator's role and rules (`prompts/translate_system.md`, golf-worded; another shop's own
+  `prompts/translate_system.<shop>.md` when it has one, 2026-12-03);
 - the shop's brief (`prompts/tenants/<shop>.md`: who sells to whom, spelling, tone);
 - the category's brief (`prompts/categories/<Naver category id>.md`: what the products are, their terms, how buyers
   write about them).

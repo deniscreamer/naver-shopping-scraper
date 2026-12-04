@@ -8,7 +8,7 @@ import os
 
 import pytest
 
-from listing_filter import REASONS, Screen, load_exclusions, normalize, source_key, stop_word, title_rule
+from listing_filter import REASONS, Screen, load_exclusions, normalize, source_key, stop_word, title_rule, title_rules
 
 FX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
 RULES = load_exclusions()["universal"]["rules"]
@@ -833,3 +833,17 @@ def test_the_page_title_screen_keeps_the_listings_store_and_stop_word_behaviour(
 def test_character_headcovers_need_a_character_and_a_cover_word_and_leave_out_unlicensed_ip(title, code):
     assert Screen("50002819", namespace="fairwardgolf").check(
         {"name": title, "category_id": "50002819", "product_id": "1", "store": {"channel_no": "2"}}) == code
+
+
+@pytest.mark.parametrize("title,code", [
+    ("오브제 캔들 큐브 블랙베리 앤 베이 양초 인테리어 선물", None),
+    ("미니안개 디자인 소이캔들 워머전용 베이 300g 선물 답례품", None),          # a candle made for a warmer
+    ("테이퍼 캔들 / 테이퍼초 촛대캔들 긴초 인테리어", None),
+    ("하모니캔들워머 엔틱미니 양키캔들선물세트 (밝기조절)", "title:not_a_candle"),
+    ("글라스 유리 양초 LED 심지 흔들리는 캔들", "title:not_a_candle"),
+    ("소이캔들 만들기세트 DIY", "title:craft_kit"),
+    ("[한개부터 맞춤라벨]3oz소이캔들 답례품(90ml)", "title:made_to_order"),
+])
+def test_candles_leave_out_warmers_kits_and_made_to_order(title, code):
+    """Choux Candles, the probe of 2026-12-03."""
+    assert title_rule(title, title_rules("50003353")) == code

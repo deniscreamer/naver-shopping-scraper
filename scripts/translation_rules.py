@@ -71,6 +71,16 @@ CATEGORY_RULES["50002787"] = CATEGORY_RULES["50002788"]       # junior clubs wri
 CATEGORY_RULES["50002670"] = CATEGORY_RULES["50002788"]       # women's iron sets write their specs the same way (2026-11-14)
 CATEGORY_RULES["50002783"] = CATEGORY_RULES["50002788"]       # wedge sets write their specs the same way (2026-11-15)
 CATEGORY_RULES["50002784"] = CATEGORY_RULES["50002788"]       # chippers: the clubs' rule (2026-11-18, none collected yet)
+# candles (초/향초, 2026-12-03): 호 and 도 are a scent's or a digit candle's number and a temperature, not a size and a
+# loft; "향 20종" is a choice of 20 scents, not 20 pieces ("3종 세트" stays a set)
+CATEGORY_RULES["50003353"] = [
+    (re.compile(r"([A-Z]{2}\d{2}-[\d-]+)\s*호"), r"\1"),                        # a safety report's number
+    (re.compile(r"(\d+)\s*[~–-]\s*(\d+)\s*호(?![가-힣])"), r"No. \1–\2"),
+    (re.compile(r"(\d+)\s*호(?![가-힣])"), r"No. \1"),
+    (re.compile(r"(\d+(?:\.\d+)?)\s*도(?![가-힣])"), r"\1℃"),
+    (re.compile(r"(?<![\d.])(\d{1,2})\s*종(?!\s*세트)(?![가-힣])"), r"\1가지"),
+    (re.compile(r"(?i)(\d)\s*(g|ml)(?![A-Za-z])"), r"\1 \2"),
+]
 
 
 def _loft_run(m: re.Match[str]) -> str:

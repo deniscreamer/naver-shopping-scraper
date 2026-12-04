@@ -286,7 +286,7 @@ def test_translate_one_closes_fails_or_stops(tmp_path, monkeypatch):
     from test_translate import FakeModel
     import translation_dicts as D
     monkeypatch.setattr(D, "LIVE_ROOT", str(tmp_path / "live"))              # the job's run uses the live default
-    monkeypatch.setattr(T, "Dictionaries", lambda: D.Dictionaries(str(tmp_path / "live")))
+    monkeypatch.setattr(T, "Dictionaries", lambda **kw: D.Dictionaries(str(tmp_path / "live")))
     job = _translating_job(tmp_path)
     what = J.translate_one(job, {"translator": T.Chain([FakeModel()])}, KEYS[0])
     assert what.startswith("translated (") and [e["event"] for e in job.events()] == ["translated"]

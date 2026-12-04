@@ -13,7 +13,7 @@ delete an entry for good, delete it in both copies.
 
 Scopes (2026-11-11, after the first new category: an entry of 50002787 changed four products of 50002788, and
 `호수` -> "Club Number" or `선택하세요` -> "Club Type" would have read wrong anywhere else): a brand is the shop's,
-one spelling for every category (`<root>/brand.json`); every other kind is a category's own, `<root>/<Naver
+one spelling for every category (`<root>/brand.json`, another shop's `<root>/brand.<shop>.json`); every other kind is a category's own, `<root>/<Naver
 category id>/<kind>.json` (live and backup alike). A new category starts empty (or from a hand copy of another category's git backup
 when both feed one shop section: 50002799 from 50002798, 2026-11-21): the model translates its texts once,
 and nothing it learns reaches another category. `get` / `add` take the product's category; status and backup cover
@@ -51,7 +51,14 @@ KINDS = ("brand", "option_name", "option_value", "spec_label", "spec_value", "fa
          "addon_group", "addon_name", "text_label", "text_placeholder")
 
 
-SHARED = ("brand",)            # one per shop; the other kinds are per Naver category (a scope)
+SHARED = ("brand",)            # one per shop (file_name); the other kinds are per Naver category (a scope)
+
+
+def file_name(kind: str, shop: str | None = None) -> str:
+    """The file of a kind at the root: brand.json is fairwardgolf's, another shop's is brand.<shop>.json (2026-12-03:
+    a second shop's brands would enter the golf prompts and the golf brand fallback, and golf's theirs). A file, not a
+    folder: scopes() reads every folder as a Naver category."""
+    return f"{kind}.json" if kind not in SHARED or shop in (None, "fairwardgolf") else f"{kind}.{shop}.json"
 
 
 def scopes(*roots: str) -> list[str]:
@@ -65,6 +72,10 @@ def _files(live_root: str, backup_root: str) -> list[tuple[str, str, str, str]]:
     under each category's folder."""
     out = [(kind, kind, os.path.join(live_root, f"{kind}.json"), os.path.join(backup_root, f"{kind}.json"))
            for kind in SHARED]
+    names = {f for r in (live_root, backup_root) if os.path.isdir(r) for f in os.listdir(r)}
+    out += [(f[:-5], kind, os.path.join(live_root, f), os.path.join(backup_root, f))             # another shop's
+            for kind in SHARED for f in sorted(names) if f.startswith(f"{kind}.") and f.endswith(".json")
+            and f != f"{kind}.json"]
     for scope in scopes(live_root, backup_root):
         out += [(f"{scope}/{kind}", kind, os.path.join(live_root, scope, f"{kind}.json"),
                  os.path.join(backup_root, scope, f"{kind}.json")) for kind in KINDS if kind not in SHARED]
@@ -103,16 +114,17 @@ class Dictionaries:
     added to it (a newer backup from git), never the other way round."""
 
     def __init__(self, live_root: str = LIVE_ROOT, backup_root: str = BACKUP_ROOT, kinds: tuple[str, ...] = SHARED,
-                 write: bool = True):
+                 write: bool = True, shop: str | None = None):
         """`write=False`: the same entries, nothing written (no live copy seeded, no pulled entries written, save()
-        refused): a read-only tool's view (sweep.py, 2026-11-19)."""
+        refused): a read-only tool's view (sweep.py, 2026-11-19). `shop`: whose brands (file_name)."""
+        self.shop = shop
         self.live_root, self.backup_root, self.kinds, self.write = live_root, backup_root, kinds, write
         self.entries: dict[str, dict[str, str]] = {k: {} for k in KINDS}
         self.added: dict[str, dict[str, str]] = {k: {} for k in KINDS}      # this run's new entries
         self._scopes: dict[str, "Dictionaries"] = {}
         for kind in kinds:
             live = self.path(kind)
-            backup = os.path.join(backup_root, f"{kind}.json")
+            backup = os.path.join(backup_root, file_name(kind, shop))
             if not os.path.exists(live) and os.path.exists(backup):
                 if not write:                           # what the seeded copy would hold
                     self.entries[kind] = _read(backup, kind)
@@ -128,7 +140,7 @@ class Dictionaries:
                         _write(live, kind, self.entries[kind])
 
     def path(self, kind: str) -> str:
-        return os.path.join(self.live_root, f"{kind}.json")
+        return os.path.join(self.live_root, file_name(kind, self.shop))
 
     def scope(self, category: str | None) -> "Dictionaries":
         """The dictionaries of one Naver category (its own folder; created by the first entry it learns)."""

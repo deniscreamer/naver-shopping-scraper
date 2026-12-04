@@ -90,7 +90,7 @@ _PARTNER = re.compile(r"\s*(?:협력\s*(?:사|업체)|제휴(?:\s*(?:사|업체)
 # brand, then the brand of every title with 치퍼: vendor "Chipper" on MAZEL 10179980640, Pinemeadow 13478213249, TTY / PGM
 # 7518807949, CHIPPER Lab 11664750138); "CHIPPER Lab" is a maker and stays, as 치퍼랩 / 치퍼 랩: the chipper words end
 # there (치퍼용, 칩퍼터 still go; the review of 569b77f: "XYZ 치퍼랩" was cut to "XYZ", "치퍼 랩" read as no brand)
-_WORDS = (r"(?:어린이|유아|아동|주니어|키즈|골프\s*클럽|골프채|클럽|퍼터|아이언|드라이버|우드|웨지|유틸|세트"
+_WORDS = (r"(?:어린이|유아|아동|주니어|키즈|골프\s*클럽|골프채|클럽|퍼터|아이언|드라이버|우드(?!\s*윅)|웨지|유틸|세트"
           r"|(?:치퍼|칩퍼)(?:용|터)?(?![가-힣]|\s*랩)|(?i:chipper)(?!\s*(?i:lab)))")
 # ... and one that starts with them as a word of its own ("주니어", "주니어 어린이용 골프채": 2026-11-13) is none;
 # a brand that only starts like one (키즈짐) stays
@@ -157,7 +157,10 @@ _NO_FIRM = re.compile(r"(?i)^(?:별도\s*표기|알\s*수\s*없음|미상|불명
                       r"|사입|수입|국내\s*제작"
                       # a season / new-arrival phrase (the stand-bag 100 review, 2026-11-27, 13488140075: 26년신상, "new
                       # for 2026", in the 브랜드 and 제조사 rows went out as the vendor "New for 26" on a TaylorMade bag)
-                      r"|(?:\d{2,4}\s*(?:년\s*)?(?:형\s*)?)?(?:신상(?:품)?|신제품|new(?:\s*arrivals?)?))$")
+                      r"|(?:\d{2,4}\s*(?:년\s*)?(?:형\s*)?)?(?:신상(?:품)?|신제품|new(?:\s*arrivals?)?)"
+                      # the goods themselves in a candle's 브랜드 row (2026-12-03, as 골프 above: a shop brand, then the
+                      # brand of every title that says 캔들)
+                      r"|(?:소이\s*|아로마\s*)?캔들|향초|양초|디퓨저|소이\s*왁스|수제)$")
 # a maker's "OEM" / "ODM" (2026-11-21): glued to a label it is that label's contract making ("필드가OEM": Fieldga,
 # 10780424641); after a company's form (주식회사, (주), ㈜) it is the contract factory, no brand ("주식회사 더살림oem" became
 # the vendor "The Sallim OEM" of 수아무아's 10669638240)
@@ -475,7 +478,9 @@ def in_images(rows: list[str], brands: list[str]) -> Counter:
 # (13848307900, 2026-11-18: "DETAILED DESIGN" read 10 times on a junior set once 핑크 no longer gave it PING)
 _SPEC_WORDS = {"DEGREE", "LOFT", "LIE", "ANGLE", "LENGTH", "SHAFT", "FLEX", "GRIP", "WEIGHT", "HEAD", "CLUB", "IRON",
                "DRIVER", "PUTTER", "WEDGE", "WOOD", "SIZE", "AGE", "HEIGHT", "TOTAL", "MODEL", "TYPE", "COLOR", "SPEC",
-               "DETAIL", "DETAILED", "DESIGN", "PRODUCT", "PARAMETER", "PARAMETERS"}
+               "DETAIL", "DETAILED", "DESIGN", "PRODUCT", "PARAMETER", "PARAMETERS",
+               # candles (2026-12-03): "SOY CANDLE" / "SOY WAX" in the images is the kind, not a brand
+               "SOY", "WAX", "CANDLE", "CANDLES", "SCENTED", "SCENT", "AROMA", "FRAGRANCE"}
 
 
 def latin_phrases(rows: list[str]) -> Counter:

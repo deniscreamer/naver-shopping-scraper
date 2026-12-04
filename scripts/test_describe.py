@@ -590,7 +590,7 @@ PIDS = ("13627933340", "12434254421")
 
 @pytest.fixture
 def shop(tmp_path, monkeypatch):
-    monkeypatch.setattr(PB, "vendor_spellings", lambda store: {})
+    monkeypatch.setattr(PB, "vendor_spellings", lambda store, **kw: {})
     d = tmp_path / "fairwardgolf"
     (d / "prepared").mkdir(parents=True)
     (d / "translation").mkdir()

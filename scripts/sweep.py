@@ -137,10 +137,11 @@ DICTS_LIVE = D.LIVE_ROOT                        # the live dictionaries read (a 
 _TAG_RE = re.compile(r"<[^>]+>")
 
 
-def read_dictionaries(live_root: str = D.LIVE_ROOT, backup_root: str = D.BACKUP_ROOT) -> D.Dictionaries:
+def read_dictionaries(live_root: str = D.LIVE_ROOT, backup_root: str = D.BACKUP_ROOT,
+                      shop: str | None = None) -> D.Dictionaries:
     """The dictionaries as translate.py sees them (the live copy, with the backup's entries it lacks), nothing
     written: the default Dictionaries() seeds a missing live copy and writes the pulled entries into it."""
-    return D.Dictionaries(live_root, backup_root, write=False)
+    return D.Dictionaries(live_root, backup_root, write=False, shop=shop)
 
 
 # ---- the checks ----------------------------------------------------------------------------------------------
@@ -433,7 +434,7 @@ def run(shop: str, shops_root: str = P.SHOPS_ROOT, keys: Iterable[str] | None = 
     Reads only; the caller writes."""
     started = time.monotonic()
     tenant = shop_stores.STORES[shop_stores.StoreId(shop)].publisher
-    dicts = dicts or read_dictionaries(DICTS_LIVE)
+    dicts = dicts or read_dictionaries(DICTS_LIVE, shop=shop)
     shop_obj = P.Shop(shop, shops_root)
     prepared_all, translated_all, _ = shop_obj.inputs()
     ledger = shop_obj.ledger()
@@ -573,7 +574,7 @@ def seed_sent(shop: str, shops_root: str = P.SHOPS_ROOT, keys: Iterable[str] | N
     read once at the start stays the ledger while it writes."""
     started = time.monotonic()
     tenant = shop_stores.STORES[shop_stores.StoreId(shop)].publisher
-    dicts = dicts or read_dictionaries(DICTS_LIVE)
+    dicts = dicts or read_dictionaries(DICTS_LIVE, shop=shop)
     ids = {"vendors": P.vendor_spellings({}, list(dicts.entries.get("brand", {}).values())), "tenant": tenant}
     shop_obj = P.Shop(shop, shops_root)
     ledger = shop_obj.ledger()
@@ -841,7 +842,7 @@ def store_run(shop: str, shops_root: str = P.SHOPS_ROOT, keys: Iterable[str] | N
     a brand the store spells otherwise is no change (10476142508 LAROUGE, stage 0). Reads only; the caller writes."""
     started = time.monotonic()
     tenant = shop_stores.STORES[shop_stores.StoreId(shop)].publisher
-    dicts = dicts or read_dictionaries(DICTS_LIVE)
+    dicts = dicts or read_dictionaries(DICTS_LIVE, shop=shop)
     shop_obj = P.Shop(shop, shops_root)
     prepared_all, _, _ = shop_obj.inputs()
     ledger = shop_obj.ledger()
@@ -1205,7 +1206,8 @@ def decline(shop: str, shops_root: str, keys: list[str], reason: str, check: str
     if check is not None:
         found = {f["key"] for f in ((_latest(shops_root, shop, "answers.json").get("checks") or {}).get(check) or {})
                  .get("findings") or []}
-    ids = send_ids(store_baselines(shop_obj, shop_obj.ledger())[0], dicts or read_dictionaries(DICTS_LIVE), tenant)
+    ids = send_ids(store_baselines(shop_obj, shop_obj.ledger())[0], dicts or
+                   read_dictionaries(DICTS_LIVE, shop=shop), tenant)
     ready = set(shop_obj.ready())
     if check is None:
         where = {k: g for g in groups for k in g["keys"]}
@@ -1252,7 +1254,8 @@ def confirm(shop: str, shops_root: str, gid: str, dicts: D.Dictionaries | None =
     shop_obj = P.Shop(shop, shops_root)
     ledger = shop_obj.ledger()
     withdrawn = shop_obj.withdrawn()
-    ids = send_ids(store_baselines(shop_obj, ledger)[0], dicts or read_dictionaries(DICTS_LIVE), tenant)
+    ids = send_ids(store_baselines(shop_obj, ledger)[0], dicts or
+                   read_dictionaries(DICTS_LIVE, shop=shop), tenant)
     ready = set(shop_obj.ready())
     said = declines(shops_root, shop)
     kept: list[str] = []
@@ -1391,7 +1394,7 @@ def main(argv: list[str] | None = None) -> int:
     except ShopBusy as e:
         print(f"sweep: stop: {e}", flush=True)
         return 2
-    dicts = read_dictionaries(DICTS_LIVE)
+    dicts = read_dictionaries(DICTS_LIVE, shop=args.shop)
     try:
         answers = run(args.shop, args.shops_root, keys, dicts) if both or args.answers else None
         store = store_run(args.shop, args.shops_root, keys, dicts) if both or args.store else None

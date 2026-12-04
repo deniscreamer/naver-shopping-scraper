@@ -306,7 +306,7 @@ def test_a_prepare_of_a_copy_with_copy_of_equals_the_prepare_in_place(shop_fixtu
         f.write("".join(json.dumps({"product_id": p}) + "\n" for p in pids))
     real = os.path.abspath(fx.shops)
     seen = []
-    def known_brands(root):
+    def known_brands(root, shop=None):
         seen.append(root)
         return ["테스트브랜드"] if os.path.abspath(root) == real else []
     monkeypatch.setattr(run_transform, "_known_brands", known_brands)

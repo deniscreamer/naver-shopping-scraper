@@ -507,14 +507,14 @@ def apply_specs_by_owner(prepared: list[Any], by_owner: dict[str, dict[str, str 
     return counts
 
 
-def _known_brands(shops_root: str) -> list[str]:
+def _known_brands(shops_root: str, shop: str | None = None) -> list[str]:
     """The Korean names of the brand dictionary and its Latin spellings (brand_fallback steps 3b, 3c); none for another
     shops root (a test's)."""
     if os.path.abspath(shops_root) != os.path.abspath(SHOPS_ROOT):
         return []
     try:
         from translation_dicts import Dictionaries
-        entries = Dictionaries().entries["brand"]
+        entries = Dictionaries(shop=shop).entries["brand"]
         return sorted({k for k in entries if re.search(r"[가-힣]", k)}
                       | {v for v in entries.values() if re.fullmatch(r"[A-Za-z][A-Za-z0-9 .&'-]{2,}", v or "")})
     except Exception:                                                   # a test's shops root: no dictionary
@@ -569,7 +569,7 @@ def run(shop: str, runs: list[str] | None = None, shops_root: str = SHOPS_ROOT,
     prepared.sort(key=lambda p: p["key"])
     prepared = drop_shared_images(prepared)                             # run-level: needs the store's other listings
     image_texts(shop, prepared, reads, shops_root)                      # run-level: blocks a store repeats
-    brands = _known_brands(shops_root) if brands is None else brands
+    brands = _known_brands(shops_root, shop) if brands is None else brands
     brand_fallback.fill(                                                # run-level: the shop's own brands
         prepared,
         lambda key: [r for img in image_rows(load_sidecar(shop, key.split(":")[3], shops_root)) for r in img],
@@ -669,7 +669,7 @@ def main(argv: list[str] | None = None) -> int:
     except LedgerError as e:
         print(f"run_transform: stop: {e}")
         return 2
-    brands = _known_brands(as_root)
+    brands = _known_brands(as_root, args.shop)
     if args.verify:                                                     # reads only: allowed while a job runs
         try:
             code, lines = verify(args.shop, args.runs or None, args.shops_root, choices)

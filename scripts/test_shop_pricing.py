@@ -691,3 +691,8 @@ def test_a_set_rows_pack_ships_n_boxes():
     assert Decimal(b.breakdown["feeUsd"]) == 2 * Decimal(a.breakdown["feeUsd"])
     assert b.breakdown["box"] == {**a.breakdown["box"], "boxes": 2} and "boxes" not in a.breakdown["box"]
     assert (a.price, b.price) == (2099, 2899) and b.cost == a.cost       # $742.90 a box (the tariff of the day)
+
+
+def test_a_shop_waiting_for_its_price_rule_is_not_priced():
+    """Choux Candles, 2026-12-03: the preflight stops on A5 instead of a bare Naver price."""
+    assert not shop_pricing.priced("chouxcandles", "50003353") and shop_pricing.priced("skinsli", "50003353")

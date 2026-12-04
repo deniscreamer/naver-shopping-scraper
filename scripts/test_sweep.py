@@ -65,7 +65,7 @@ def fx(shop_fixture, tmp_path, monkeypatch):
     monkeypatch.setattr(S, "DICTS_LIVE", str(tmp_path / "live"))
     real = P.vendor_spellings
     backup = list(S.read_dictionaries(str(tmp_path / "live")).entries["brand"].values())
-    monkeypatch.setattr(P, "vendor_spellings", lambda store, brands=None: real(store, backup if brands is None
+    monkeypatch.setattr(P, "vendor_spellings", lambda store, brands=None, shop=None: real(store, backup if brands is None
                                                                                else brands))
     return shop_fixture
 

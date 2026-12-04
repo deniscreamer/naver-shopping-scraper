@@ -236,7 +236,7 @@ images, verified false, source, createdAt), `reviews_feed_url` (the JSON feed, e
 `maxLength` only when the seller set one), `optional_addons` (product-optional-addons/v1: complimentary choices
 only, `{key, label, priceKrw: 0}` and nothing more). The site reads these through strict schemas (naver-harvester
 `store-scripts/shared/src/product-*.ts`, `shared/product-configuration/limits.ts`, `shared/reviews/`): an extra key
-or a paid choice hides the whole block (seen on the site 2026-11-08). Ours (`fairwardgolf.*`, not on the storefront, one JSON per
+or a paid choice hides the whole block (seen on the site 2026-11-08). Ours (`<shop>.*`, here `fairwardgolf.*`; the schemaVersion names say fairwardgolf in every shop, not on the storefront, one JSON per
 concern with a `schemaVersion`; a new value is a new field there, a new concern a new key):
 
 | Owner | Key | What |

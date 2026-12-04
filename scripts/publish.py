@@ -315,7 +315,8 @@ def gallery(shop: "Shop", prepared: dict[str, Any]) -> list[dict[str, Any]]:
             for rel in r.get("photos") or [] if sp.review_rank(r) is not None}
     skip_sha = shop.gallery_skip()
     skip = {rel for rel, meta in info.items() if meta["sha256"] in skip_sha}
-    return [{"file": rel, "sha256": info[rel]["sha256"]} for rel in sp.review_gallery(prepared, info, skip)]
+    return [{"file": rel, "sha256": info[rel]["sha256"]} for rel in sp.review_gallery(
+        prepared, info, skip, sp.GALLERY_MAX_GREEN if shop.shop == "fairwardgolf" else 1.0)]
 
 
 # A photo's file name carries its content's hash ("fairwardgolf-12211893510-007-73e48f31ce6df744.webp"); Shopify
@@ -607,7 +608,8 @@ def prices_of(payload: dict[str, Any]) -> list[int]:
     return [min(prices), max(prices)]
 
 
-def vendor_spellings(store: dict[str, str], brands: list[str] | None = None) -> dict[str, str]:
+def vendor_spellings(store: dict[str, str], brands: list[str] | None = None,
+                     shop: str | None = None) -> dict[str, str]:
     """{brand_key: spelling}: the first spelling a brand was known by stays, compared without case, dots or spaces
     (the owner, 2026-11-17: "whichever came first stays, upper or lower case"): the store's oldest spelling
     (shopify_admin's order), then the brand dictionary's for a brand the store does not have yet (its first value:
@@ -621,7 +623,7 @@ def vendor_spellings(store: dict[str, str], brands: list[str] | None = None) -> 
         out.setdefault(sp.brand_key(v), v)
     if brands is None:
         try:
-            brands = list(Dictionaries().entries.get("brand", {}).values())
+            brands = list(Dictionaries(shop=shop).entries.get("brand", {}).values())
         except Exception:                                   # no dictionary: the shop's spellings only
             brands = []
     for v in brands:
@@ -634,7 +636,7 @@ def offline_ids(shop: str) -> dict[str, Any]:
     payload spells the vendor and the title as the real run does (2026-11-11: without them a dry run wrote "maruman"
     for Maruman and put "Fairward Golf" before a title of the shop's own brand, and read as a regression). The
     shop's own spellings of brands the dictionary lacks come only with the store."""
-    return {"vendors": vendor_spellings({}), "tenant": get_store(shop).publisher}
+    return {"vendors": vendor_spellings({}, shop=shop), "tenant": get_store(shop).publisher}
 
 
 def clients(shop: str) -> tuple[Any, Any, dict[str, Any]]:
@@ -644,7 +646,7 @@ def clients(shop: str) -> tuple[Any, Any, dict[str, Any]]:
     products.check_shop()
     files.check_shop()
     ids = {"publications": products.publication_ids(), "location": products.location_id(),
-           "vendors": vendor_spellings(products.vendor_spellings()), "tenant": store.publisher}
+           "vendors": vendor_spellings(products.vendor_spellings(), shop=shop), "tenant": store.publisher}
     return products, files, ids
 
 

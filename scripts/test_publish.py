@@ -620,7 +620,7 @@ def test_vendor_spellings_keep_the_stores_first_then_the_dictionarys(monkeypatch
     a dictionary entry written later as "Kirkland" no longer turns a live KIRKLAND), the dictionary's for a brand the
     store does not have yet (PING, Yonex, 2026-11-09), the shop's own for one the dictionary lacks."""
     import translation_dicts
-    monkeypatch.setattr(translation_dicts.Dictionaries, "__init__", lambda self: setattr(
+    monkeypatch.setattr(translation_dicts.Dictionaries, "__init__", lambda self, **kw: setattr(
         self, "entries", {"brand": {"핑": "PING", "요넥스": "Yonex", "커클랜드": "Kirkland"}}))
     out = PB.vendor_spellings({"kirkland": "KIRKLAND", "acme": "ACME"})
     assert out == {"kirkland": "KIRKLAND", "acme": "ACME", "ping": "PING", "yonex": "Yonex"}
@@ -1249,3 +1249,14 @@ def test_a_review_telling_of_a_defect_gives_no_gallery_photo():
     assert sp.review_rank({**base, "text_ko": "배송도 아무 하자 없이 깔끔하게 왔습니다"}) is not None   # 5771181299
     assert sp.review_rank({**base, "text_ko": "흠집 하나 없어요"}) is not None
     assert sp.review_rank({**base, "text_ko": "그린 상태가 안좋아도 잘 굴러가요 다만 헤드 상태가 안좋네요"}) is None
+
+
+def test_another_shops_own_metafields_go_under_its_own_namespace():
+    """2026-12-03 (Choux Candles, ONBOARDING.md C1): the catalog finds a product by <namespace>.source_offer_id."""
+    prepared, translated, placement = _product()[:3]
+    key = "chouxcandles:naver:100:555"
+    out = sp.product_input({**prepared, "key": key}, {**translated, "key": key}, placement, Policy(), "L", [])
+    every = out["metafields"] + [m for v in out["variants"] for m in v["metafields"]]
+    assert {m["namespace"] for m in every} == {"custom", "chouxcandles"}
+    assert next(m["value"] for m in every if m["key"] == "source_offer_id") == key
+    assert ("chouxcandles", "power") in sp.stale(out) and not [k for k in sp.stale(out) if k[0] == "fairwardgolf"]

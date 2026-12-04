@@ -981,7 +981,7 @@ def run(shop: str, model: "Model | Chain | None", shops_root: str = SHOPS_ROOT,
     translated = _jsonl(os.path.join(shop_dir, "translation", "translated.jsonl"))
     store = load_store(shop_dir)
     in_shop = set(publish.Shop(shop, shops_root).ledger())
-    vendors = publish.vendor_spellings({})
+    vendors = publish.vendor_spellings({}, shop=shop)
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", clock())
     usage: dict[str, dict[str, int]] = {}
     rows: list[dict[str, Any]] = []
@@ -1060,7 +1060,7 @@ def main(argv: list[str] | None = None) -> int:
         p = prepared[args.only]
         t = _jsonl(os.path.join(shop_dir, "translation", "translated.jsonl")).get(args.only) or {}
         tenant = shop_stores.STORES[shop_stores.StoreId(args.shop)].publisher
-        print(packet(p, t, load_blocks(shop_dir, p["product"]), publish.vendor_spellings({}), tenant)["message"])
+        print(packet(p, t, load_blocks(shop_dir, p["product"]), publish.vendor_spellings({}, shop=args.shop), tenant)["message"])
         return 0
 
     def body() -> int:

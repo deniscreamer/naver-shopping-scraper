@@ -193,7 +193,7 @@ brand. `ImageSeo` takes reviewed English text only (slug `a-z0-9-` up to 200, al
 name there is none and the file is named after the store and product id.
 
 **Stores** (`shop_stores.py`): `StoreId` enum + `STORES` (publisher, site): fairwardgolf (default), skinsli,
-kyobooks, banafish. Pick one per run with `SHOP_STORE` in `.env` or `get_store("...")`. A new store is one enum
+kyobooks, banafish, chouxcandles. Pick one per run with `SHOP_STORE` in `.env` or `get_store("...")`. A new store is one enum
 member and one `STORES` entry; the algorithm does not change.
 
 Not done here: description images, recommendation images, the product gallery's videos.

@@ -48,7 +48,6 @@ QUERY = """query($ids: [ID!]!) { nodes(ids: $ids) { ... on Product {
 # takes 1.9 s; three at a time read the 2,015 products in about 30 s (20 one by one took minutes)
 BATCH = 50
 PARALLEL = 3
-OURS = ("custom", "fairwardgolf")
 
 
 def _value(v: str | None) -> Any:
@@ -98,17 +97,15 @@ def compare(payload: dict[str, Any], live: dict[str, Any], feed_sha: str | None,
         for m in v.get("metafields") or []:
             if hm.get((m["namespace"], m["key"])) != _value(m["value"]):
                 out.append(f"variant {m['namespace']}.{m['key']}")
-    lm = {(m["namespace"], m["key"]): m["value"] for m in live["metafields"]["nodes"] if m["namespace"] in OURS}
-    sent = set()
+    lm = {(m["namespace"], m["key"]): m["value"] for m in live["metafields"]["nodes"]}
     for m in payload.get("metafields") or []:
         k = (m["namespace"], m["key"])
-        sent.add(k)
         if k == ("custom", "reviews_feed_url"):
             if _feed(lm.get(k)) != feed_sha:
                 out.append("reviews feed")
         elif _value(lm.get(k)) != _value(m["value"]):
             out.append(f"{k[0]}.{k[1]}")
-    out += [f"{k[0]}.{k[1]} (deleted)" for k in P.sp.MANAGED if k in lm and k not in sent]
+    out += [f"{k[0]}.{k[1]} (deleted)" for k in P.sp.stale(payload) if k in lm]
     if photos != images:
         out.append(f"photos: {len(photos)} -> {len(images)}" + ("" if len(photos) != len(images) else " (order or content)"))
     return list(dict.fromkeys(out))
@@ -144,7 +141,7 @@ def _diff(args: argparse.Namespace) -> int:
     catalog.check_shop()
     admin = ProductsAdmin(store)                         # read only here: the store's vendor spellings
     admin.check_shop()
-    ids = {"vendors": P.vendor_spellings(admin.vendor_spellings()), "tenant": store.publisher}
+    ids = {"vendors": P.vendor_spellings(admin.vendor_spellings(), shop=store.id.value), "tenant": store.publisher}
     report: dict[str, Any] = {"shop": args.shop, "changes": {}, "same": [], "not_buildable": {}, "adopted": [],
                               "live_drafts": []}
     built: dict[str, Mapping[str, Any]] = {}

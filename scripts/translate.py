@@ -969,8 +969,9 @@ def _spec(folder: str, name: str | None) -> str | None:
 def system_prompt(shop: str | None, category_id: str | None) -> str:
     """The base prompt (the translator's role and rules) + the shop's brief (prompts/tenants/<shop>.md) + the
     category's brief (prompts/categories/<Naver category id>.md: what the products are, how buyers write, terms).
-    A missing brief is left out (the base prompt works alone): add one to make a new shop or category precise."""
-    parts = [_prompt("translate_system.md")]
+    A missing brief is left out (the base prompt works alone): add one to make a new shop or category precise. A shop
+    that does not sell golf has a base of its own (translate_system.<shop>.md, 2026-12-03: the base is golf-worded)."""
+    parts = [_spec(PROMPTS, f"translate_system.{shop}") or _prompt("translate_system.md")]
     tenant = _spec(TENANT_PROMPTS, shop)
     if tenant:
         parts.append("## The shop\n\n" + tenant)
@@ -1324,7 +1325,7 @@ def run(shop: str, model: "Model | Chain | None", shops_root: str = SHOPS_ROOT, 
         raise TranslateError("--reask needs the products named (--only, --keys-file, --job)")
     wanted = {only} if isinstance(only, str) else set(only or ())
     tenant = shop_stores.STORES[shop_stores.StoreId(shop)].publisher
-    dicts = dicts or Dictionaries()
+    dicts = dicts or Dictionaries(shop=shop)
     with open(os.path.join(shops_root, shop, "prepared", "products.jsonl"), encoding="utf-8") as f:
         prepared = [json.loads(x) for x in f if x.strip()]
     out_dir = os.path.join(shops_root, shop, "translation")

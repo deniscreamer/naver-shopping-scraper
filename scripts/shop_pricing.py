@@ -547,6 +547,10 @@ POLICIES = {"fairwardgolf": Policy(delivered=FAIRWARDGOLF)}   # which shops carr
                                                                 # (delivery_tariffs.json's `shops` must agree: a test)
 
 
+PRICE_PENDING = frozenset({"chouxcandles"})   # sells with free delivery, its rule not given yet (2026-12-03): the
+                                              # preflight stops on A5, else a candle goes out at the bare Naver price
+
+
 def policy(shop: str) -> Policy:
     return POLICIES.get(shop) or Policy()
 
@@ -555,6 +559,8 @@ def priced(shop: str, category_id: str) -> bool:
     """The shop prices the leaf on purpose (job.py's preflight, ONBOARDING.md A5): its own rule
     (`Delivered.categories`), the dated word for the shop's rule (`Delivered.shop_rule`), or a shop without the
     delivered rule (B6: no per-category price to miss)."""
+    if shop in PRICE_PENDING:
+        return False
     rule = policy(shop).delivered
     return rule is None or str(category_id) in rule.categories or str(category_id) in rule.shop_rule
 
