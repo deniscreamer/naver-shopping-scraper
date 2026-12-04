@@ -19,3 +19,4 @@ venv/
 !/scripts/output/.gitkeep
 .env.*
 !.env.example
+/research/
