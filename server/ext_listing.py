@@ -94,7 +94,7 @@ SORT_PARAM = {"REVIEW": "sort=RECOMMEND_REVIEW"}   # the page's own batch reques
 SORT_WAIT_S = 20
 # 2026-11-29 (the Boston bags' scroll): since 2026-11-28 every sorted listing whose first batch had 50 cards was refused
 # its batch 2 (HTTP 418), 6 of 6; every one with 47 cards read on (4 of 4); before, both read on (20 and 30 runs). The
-# refused answer's URL (request context is a header and is never read, R-EXT-1), status and the start of its body
+# refused answer's URL (request context is a header and is never read), status and the start of its body
 # are logged and kept (refused_detail) to tell a page-2 refusal from an access-restriction page or a stray request.
 BODY_HEAD = 300
 
@@ -306,7 +306,7 @@ def check(bridge, tab, step, out_dir, summary=None):
 def _show_captcha(bridge, tab, out_dir, step, page, human, n):
     """Screenshot + question + the page itself (local evidence), the cursor put in the answer field so a human can
     type at once (at the Mac or through a remote-desktop app on a phone), and a notice. -> (screenshot, question).
-    Nothing is typed here: the human answers (R-EXT-3)."""
+    Nothing is typed here: the human answers."""
     suffix = "" if n == 1 else f"-{n}"
     shot = screenshot(bridge, tab, out_dir, f"{step}-captcha{suffix}")
     question = captcha_question(page.get("html"))

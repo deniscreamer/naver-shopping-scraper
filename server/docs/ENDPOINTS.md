@@ -111,8 +111,8 @@ field."]}}
 Client policy: 400 and 404 are final, do not retry. 502 is retryable after a pause. For 409 / 503 from
 `/products/specs`, the store page and `/listing-tabs` in the owner's Chrome:
 
-- A 503 whose error starts with `wall:` is final for that read: another request can extend the access restriction
-  (R-EXT-3). The one exception is a held tab's `wall: captcha`: the tab is kept and may be read again (scripts/job.py:
+- A 503 whose error starts with `wall:` is final for that read: another request can extend the access restriction.
+  The one exception is a held tab's `wall: captcha`: the tab is kept and may be read again (scripts/job.py:
   up to 6 times).
 - A 503 with no kind (e.g. the extension not connected) means the adapter or server is unavailable. scripts/job.py
   polls `/health` for up to 15 min and resumes after reconnection instead of immediately retrying the read.
@@ -722,7 +722,7 @@ Client: `NaverApiClient.listing_tab_open / listing_tab_next / listing_tab_specs 
 null), `screenshot` (a local path on the server's machine), `url`, `wait_s`; then `solved`, `timed_out` or `blocked`
 with `step`, `attempt`, `after_s`. A listing or product read only waits (`NAVER_CAPTCHA_WAIT_S`, 600 s) and goes on
 when the page shows no challenge; reporting is separate: `scripts/captcha_watch.py` reads this and prints one line
-per event. The owner answers in Chrome (R-EXT-3).
+per event. The owner answers in Chrome.
 
 ## Search card links
 

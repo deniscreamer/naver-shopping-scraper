@@ -1,7 +1,7 @@
 """Watch for a Naver captcha the adapter is waiting on, and say so: one line per event. Independent of any
 collection: the collection only waits (NAVER_CAPTCHA_WAIT_S) and goes on by itself once the page shows no captcha;
 this watcher only reads GET /captcha and reports, so a human (at the Mac, or from a phone through a remote-desktop
-app) or an agent relaying to the owner's chat knows at once. It never types into the captcha (R-EXT-3).
+app) or an agent relaying to the owner's chat knows at once. It never types into the captcha.
 
     .venv/bin/python scripts/captcha_watch.py            # until Ctrl-C
     .venv/bin/python scripts/captcha_watch.py --once     # print the current state and exit

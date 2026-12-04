@@ -71,7 +71,7 @@ STEADY_READS, STEADY_GAP_S = 6, 0.4
 
 
 # Not UpstreamError / Blocked (502): scripts retry a 502, and a wall in the
-# owner's Chrome is never retried (R-EXT-3). routes.call answers `status`.
+# owner's Chrome is never retried. routes.call answers `status`.
 class AdapterError(Exception):
     """The adapter could not read the page: not connected, or failed mid-read."""
     status = 503

@@ -66,7 +66,7 @@ scripts/ ──HTTP──► run.py: /listings ──► listing_jobs.py ──�
 starts its own bridge on the same port, so stop the API server first (or the port is taken).
 
 The page itself makes every listing call with its own request context. The adapter does not construct listing calls
-or export page request state (R-EXT-1; why: [Why an adapter at all](#why-an-adapter-at-all)).
+or export page request state (why: [Why an adapter at all](#why-an-adapter-at-all)).
 
 1. **Entry through the visible UI.** `www.naver.com` -> mouse click on 쇼핑 (opens a new tab) -> click the shopping
    search box, type the query key by key, Enter -> the site routes to `search.shopping.naver.com/ns/search`. Clicks
@@ -138,7 +138,7 @@ existing ops:
    `ext_product._product_answer` takes the 200 one for this id (up to 5 reads, 2 s apart: a page that got 419 reloads
    itself first) and `parsers.parse_page_options` turns it into `options` (variants with extra price, stock and
    `is_available`, text / simple options, add-ons). The answer is saved as `product.json` next to `product.html`.
-    The adapter neither sends that call itself nor exports its request context (R-EXT-1): the box's own
+     The adapter neither sends that call itself nor exports its request context: the box's own
     `validation-products` call answers 419 since that day. The page's server-rendered state has no options
     (`optionUsable` false, stock 0), so the answer is the only source.
 
@@ -179,8 +179,8 @@ batch; this one 0 in 30). A click that opened nothing is not repeated (the listi
   session's tabs or free the adapter twice.
 - **410 is the one "session gone" signal** (`ext_listing_tab.TabGone`; its causes: [ENDPOINTS.md "Errors"](ENDPOINTS.md#errors-routescall)):
   the caller opens a new tab from the top and skips what it has done. A card that opened in the listing tab itself
-   loses the tab's position: its product is still answered, the session ends. Upstream stops follow the listing rules
-   (R-EXT-3): an access restriction, a refused batch or a stall ends the session (503 `wall:`); verification not
+   loses the tab's position: its product is still answered, the session ends. Upstream stops follow the listing rules:
+   an access restriction, a refused batch or a stall ends the session (503 `wall:`); verification not
    answered on a product page closes only that page's tab (`wall: captcha ...`, the session lives).
 - **No idle timer**: a session whose caller died without DELETE holds the adapter until the next open, a DELETE
   (`curl -X DELETE localhost:8000/listing-tabs/<id>`) or a server restart. `job.py` closes it in a `finally`, SIGTERM
@@ -197,7 +197,7 @@ batch; this one 0 in 30). A click that opened nothing is not repeated (the listi
   agent watching the run relays to the owner's chat) and waits `NAVER_CAPTCHA_WAIT_S` (600 s) while the owner answers
   it in that Chrome window, at the Mac or from a phone through a remote-desktop app. A new challenge after a wrong
   answer is reported again; when the page shows no challenge the run goes on, else it stops. The code never enters an
-  answer (R-EXT-3). The waiting state is served as `GET /captcha`
+  answer. The waiting state is served as `GET /captcha`
   ([ENDPOINTS.md](ENDPOINTS.md#get-captcha-the-captcha-the-adapter-waits-on)).
   **Access-restriction page / refused batch**: stop, never retried. A refused batch's URL (without request context),
   status and body head and the first batch's URL and card count are logged (`refused_detail`; since 2026-11-29: a
@@ -242,4 +242,4 @@ Dated observations from the owner's HAR and probes on 2026-11-01:
 
 Accordingly, the listing is read in the owner's own Chrome and **the page itself makes every listing call**. The
 adapter operates the visible UI and reads the resulting responses. It does not construct listing requests or export
-page request state for use elsewhere (R-EXT-1).
+page request state for use elsewhere.

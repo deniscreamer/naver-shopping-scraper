@@ -4,7 +4,7 @@ in the owner's Chrome through the adapter (extension/).
 Why (2026-12-04): the curl store page has been login-gated since 2026-11-24 (ARCHITECTURE.md 13.2), and
 /stores/categories needs a page the owner saved by hand. Both routes use the validated Naver destination.
 Both open it through the owner's Google link. A login gate ends the read;
-interactive verification waits for the owner (R-EXT-3). DEVELOPMENT_RULES.md decision 2026-12-04.
+interactive verification waits for the owner. DEVELOPMENT_RULES.md decision 2026-12-04.
 
 The page's server-rendered state holds the store record, the category menu and some products
 (parsers.parse_store_categories, parse_store_page_listing); the HTML is saved as local evidence.

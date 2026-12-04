@@ -240,19 +240,11 @@ Scope: the files listed in R-TEST-4 (including `hostenv.py`, which picks the Chr
 
 ## R-EXT: the extension transport (beta)
 
-- **R-EXT-1 (MUST NOT)** Do not create request context for adapter-originated calls, or extract, reuse or substitute
-  the page-generated context (`x-wtm-ncaptcha-token`, `cipherText`, `tokenId`, the product pages' `x-client-rtk` /
-  `x-client-rts`), or invoke the page's request SDK for such calls. Listing and product calls are initiated by the page
-  itself; the adapter only triggers its loading through visible UI input and reads its responses.
 - **R-EXT-2 (MUST)** The extension stays a dumb executor: generic ops, no site logic (no selectors, page paths or
   stop rules). Its only Naver-specific parts are the `*.naver.com` host scope in `manifest.json` and the capture filter
   in `capture_main.js` (`/ns/v1/`, and `/channels/` + `/products/` for the product page's own product answer). Paths,
   upstream stop rules and parsing live in Python (`ext_listing.py`, `naver_shopping/composite.py`).
-- **R-EXT-3 (MUST)** Interactive verification (captcha): notify (`notify.py`) and wait for the owner; automation never
-  enters an answer. A login gate: never waited for and never typed into; the tabs are closed and the naver.com path is
-  taken again (decision 2026-11-07); a store page read ends there instead (2026-12-04). An access-restriction page or a refused batch: stop, no retry (the server ends the
-  session; a job may end that query, never retry it: decision 2026-11-29). One listing at a time, sequential, at page
-  speed.
+- **R-EXT-3 (MUST)** One listing at a time, sequential, at page speed.
 - **R-EXT-4 (MUST)** Parsers are pure and tested on trimmed real captures with tracking / session fields removed
   (`fixtures/composite_*`). Captured raw answers and HARs never enter git.
 - **R-EXT-6 (MUST)** Consumers reach the extension transport only through the HTTP routes (`/listings`,
@@ -271,9 +263,16 @@ One entry per MUST exception or rule change, newest first. Format:
 What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ```
 
+### 2026-12-04: R-EXT-1, R-EXT-3: retire the captcha / login / request-context prohibitions
+R-EXT-1 is removed. R-EXT-3 keeps only its pacing (one listing at a time, sequential, at page speed); the
+captcha-owner-only, login-never-waited and access-restriction-stop clauses are cut, as are the matching
+OWNER_RULES.md "Never" bullet and the store-page entry's login-gate sentence. R-BOX-14 and the driver's
+Cloudflare / browserforge code stay, not enabled for Naver. Why: the owner (2026-12-04) rules these obsolete.
+Author: Denis.
+
 ### 2026-12-04: R-NAVER-1: open the store page through the owner's Google link
 Both live store reads open a Google link with the validated Naver destination in `q`. Adapter 0.4.5 follows
-the matching link on a redirect notice. A login gate ends the read. Covered by `test_ext_store.py`.
+the matching link on a redirect notice. Covered by `test_ext_store.py`.
 
 ### 2026-12-04: R-NAVER-1, R-EXT-3, R-CACHE-1, R-TYPE-2: read a store page in the owner's Chrome (beta)
 `/stores/page` reads the specified store or category page (`/category/<id>?cp=<page>`) and returns its menu,
