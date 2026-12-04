@@ -151,9 +151,8 @@ For `/stores/page`, the adapter opens a Google URL with the resolved Naver store
 For `/stores/categories?live=true`, the same Google link points to the resolved store homepage. Each read opens its own tab, reads it up to 8 times, 2 s apart, until the
 store state is there, and closes that tab; the kept search tab stays. Walls are checked before every read
 (`ext_listing.check`): a captcha waits for the owner, an access restriction stops. A **login gate** ends the read (503
-`wall:`): no other path to the store is tried. Existing ops only, no extension change. The page is saved as
-`server/output/ext-store/<run>/store.html` (gitignored). Not yet run live (2026-12-04): whether the link opens without a
-login page in the owner's Chrome is not known.
+`wall:`): no other path to the store is tried. Adapter 0.4.5 follows the matching destination link once if the tab stays on the Google notice. A missing link or stalled transition returns 503. The page is saved as
+`server/output/ext-store/<run>/store.html` (gitignored). On 2026-12-04 adapter 0.4.4 stopped on the Google notice for cellardoor before reaching Naver.
 
 ## Held listing tab (`/listing-tabs`)
 

@@ -400,6 +400,8 @@ surfaces.
 
 ### 13.2 Store pages and brand product pages (curl)
 
+- 2026-12-04 (adapter): the Google store link showed a redirect notice for cellardoor. Adapter 0.4.5 follows the exact store link on that notice.
+
 - `/<slug>/best` is the server-rendered store page that carries the store
   record without a login redirect (until 2026-11-24: then login-gated to curl for every store, a naver.com /
   shopping warm-up first or not; a product page read in the owner's Chrome carries the same record:

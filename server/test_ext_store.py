@@ -113,6 +113,29 @@ def test_live_categories_are_cached(use):
     assert bridge.opened == [google_link(BAUATO)]
 
 
+@pytest.mark.parametrize("landing,status", [(BAUATO, 200), (LOGIN[0], 503)])
+def test_google_notice_follows_store_once_before_reading(use, monkeypatch, landing, status):
+    """2026-12-04: cellardoor stayed on the Google notice in the owner's Chrome."""
+    bridge = use((landing, LOGIN[1] if status == 503 else page("store_best_bauato.html")))
+    bridge.tab_url = google_link(BAUATO)
+    original = bridge.call
+    clicks = []
+
+    def handle(op, **args):
+        if op == "follow_link":
+            clicks.append(args)
+            bridge.tab_url = landing
+            return True
+        if op == "page":
+            assert bridge.tab_url == landing
+        return original(op, **args)
+
+    monkeypatch.setattr(bridge, "call", handle)
+    assert call("GET", "/stores/categories", store="bauato", live="true")[0] == status
+    assert clicks == [{"tabId": 1, "sourceUrl": google_link(BAUATO), "url": BAUATO}]
+    assert bridge.closed == [1]
+
+
 def test_the_saved_page_stays_the_default(use, monkeypatch):
     bridge = use(EMPTY)
     answer = {"store": {}, "saved_at": "2026-12-04T00:00:00Z", "count": 0, "results": []}

@@ -78,7 +78,11 @@ def read_page(bridge, store, out_dir):
                        "usg": "AOvVaw0g1MmamsT1BETAFEzSfX0_"})
     tab = None
     try:
-        tab = bridge.call("tab_open", url="https://www.google.com/url?" + query)["tabId"]
+        notice = "https://www.google.com/url?" + query
+        tab = bridge.call("tab_open", url=notice)["tabId"]
+        # 2026-12-04: Google displayed a redirect notice for cellardoor on the owner's second machine.
+        if any(t.get("tabId") == tab and t.get("url") == notice for t in bridge.call("tabs") or []):
+            bridge.call("follow_link", tabId=tab, sourceUrl=notice, url=store)
         return _read_store(bridge, tab, store, out_dir)
     except ext_listing.LoginGate as e:
         raise ext_product.PageBlocked(f"wall: {what}: a login gate ({e})")

@@ -395,7 +395,7 @@ curl "http://localhost:8000/stores/categories?store=https://smartstore.naver.com
 | `store` | store ref, required | | a slug (smartstore), a store link, or a link to one of its categories: `<store link>/category/<id>?cp=1` (`cp`: its page) |
 
 Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)). The tab opens a Google link with the validated
-store or category URL as its `q` parameter. The response's `link` holds that Naver destination.
+store or category URL as its `q` parameter. If Google displays its redirect notice, the adapter follows the matching destination link once. The response's `link` holds that Naver destination.
 Never cached: every call reads the page.
 Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], html
 (the rendered DOM, up to 8 M chars), saved_to (the server's local evidence folder), read_at}`. A category is as in

@@ -9,7 +9,7 @@
 // Only tabs this extension opened (or that they opened) can be driven.
 
 const BRIDGE_URL = "ws://127.0.0.1:8765";
-const VERSION = "0.4.4";
+const VERSION = "0.4.5";
 const KEEPALIVE_MS = 20000;          // an active WebSocket keeps the MV3 worker alive
 const MAX_CAPTURES = 300;            // per tab
 
@@ -123,6 +123,25 @@ const OPS = {
     owned.add(tab.id);
     if (url) await waitComplete(tab.id);
     return { tabId: tab.id };
+  },
+
+  async follow_link({ tabId, sourceUrl, url }) {
+    if ((await chrome.tabs.get(tabId)).url !== sourceUrl) return;
+    try {
+      const clicked = await chrome.tabs.sendMessage(tabId, { op: "follow_link", from: sourceUrl, url }, { frameId: 0 });
+      if (!clicked) throw new Error("redirect notice has no matching destination link");
+    } catch (error) {
+      if ((await chrome.tabs.get(tabId)).url === sourceUrl) throw error;
+    }
+    // The click may return while the old document still reports complete.
+    for (let attempt = 0; attempt < 80; attempt++) {
+      if ((await chrome.tabs.get(tabId)).url !== sourceUrl) {
+        if (await waitComplete(tabId) !== "complete") throw new Error("destination did not finish loading");
+        return true;
+      }
+      await sleep(250);
+    }
+    throw new Error("redirect notice did not navigate after the click");
   },
 
   async tab_close({ tabId }) {
