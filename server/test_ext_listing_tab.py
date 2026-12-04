@@ -227,7 +227,7 @@ def test_open_is_busy_while_a_read_holds_the_adapter(chrome):
     assert listing_jobs._adapter.acquire(blocking=False)
     try:
         status, body = call("POST", "/listing-tabs", query="q")
-        assert status == 409 and "another product page read" in body["error"] and listing_jobs.holder is None
+        assert status == 409 and "another page read" in body["error"] and listing_jobs.holder is None
     finally:
         listing_jobs._adapter.release()
 

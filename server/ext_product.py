@@ -311,9 +311,14 @@ def _read_log(product_id, started, selector, page):
 
 def _adapter_error(product_id, e):
     """An ExtError mid-read -> the 503 that says its kind."""
+    return adapter_error(f"product {product_id}", e)
+
+
+def adapter_error(what, e):
+    """The same for any page (ext_store): `what` names it."""
     if "maintenance" in str(e) or "internal-error" in str(e):
-        return AdapterError(f"naver error page: product {product_id}: {e}")
-    return AdapterError(f"adapter error: product {product_id}: {e}")
+        return AdapterError(f"naver error page: {what}: {e}")
+    return AdapterError(f"adapter error: {what}: {e}")
 
 
 def read_page(bridge, product_id, query, out_dir):
@@ -372,8 +377,13 @@ def _read_listed(bridge, product_id, queries, out_dir):
 
 
 def _with_adapter(product_id, queries, out_dir):
+    return use_adapter(lambda bridge: _read_listed(bridge, product_id, queries, out_dir))
+
+
+def use_adapter(read):
+    """listing_jobs.with_adapter with its refusals as the 409 / 503 the routes answer."""
     try:
-        return listing_jobs.with_adapter(lambda bridge: _read_listed(bridge, product_id, queries, out_dir))
+        return listing_jobs.with_adapter(read)
     except listing_jobs.Busy as e:
         raise AdapterBusy(f"the adapter is busy ({e}), retry when it is done")
     except listing_jobs.NoExtension:

@@ -56,6 +56,10 @@ class StoreRefField(RefField):
     resolver = staticmethod(refs.resolve_store)
 
 
+class StorePageRefField(RefField):
+    resolver = staticmethod(refs.resolve_store_page)
+
+
 class CatalogRefField(RefField):
     resolver = staticmethod(refs.resolve_catalog)
 
@@ -120,6 +124,16 @@ class ProductReviewsSelectedSchema(BaseSchema):
 
 class StoreSchema(BaseSchema):
     store = StoreRefField(metadata={"description": "store slug (bauato) or a smartstore.naver.com / brand.naver.com store link"})
+
+
+class StorePageSchema(BaseSchema):
+    store = StorePageRefField(metadata={
+        "description": "store slug, store link or a link to one of its categories (<store link>/category/<id>?cp=1)"})
+
+
+class StoreCategoriesSchema(StoreSchema):
+    live = Flag(load_default=False, metadata={
+        "description": "true: read the store page directly in the owner's Chrome; default: the saved local page"})
 
 
 class StoreProductsSchema(BaseSchema):

@@ -120,7 +120,8 @@ routes: every `routes.ENDPOINTS` entry, every `routes.LISTING_PATHS` route (`/li
 each at both prefixes, plus `/` and `/health` (the count is asserted there, `test_routes_mounted`).
 
 Live smoke (server running, networked, may launch Chrome); required after any transport or browser change. It calls
-every endpoint except `/products/specs`, `/products/page` (the adapter) and `/products/reviews/selected`:
+every endpoint except `/products/specs`, `/products/page`, `/stores/page` (the adapter), `/stores/categories` (a saved
+page) and `/products/reviews/selected`:
 
 ```
 .venv/bin/python scripts/smoke_endpoints.py        # /health + 11 endpoints (curl and Chrome box), sequential

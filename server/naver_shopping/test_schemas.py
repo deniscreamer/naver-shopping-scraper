@@ -67,6 +67,11 @@ def test_reviews_schema():
 
 def test_store_schemas():
     assert schemas.StoreSchema().load({"store": "bauato"}) == {"store": "https://smartstore.naver.com/bauato"}
+    assert schemas.StoreCategoriesSchema().load({"store": "bauato"}) == {
+        "store": "https://smartstore.naver.com/bauato", "live": False}
+    assert schemas.StoreCategoriesSchema().load({"store": "bauato", "live": "yes"})["live"] is True
+    with pytest.raises(ValidationError):
+        schemas.StoreCategoriesSchema().load({"store": "bauato", "live": "perhaps"})
     loaded = schemas.StoreProductsSchema().load({"store": "https://brand.naver.com/samsung"})
     assert loaded == {"store": "https://brand.naver.com/samsung", "list": "popular", "period": "DAILY"}
     loaded = schemas.StoreProductsSchema().load({"store": "bauato", "list": "BEST", "period": "weekly"})

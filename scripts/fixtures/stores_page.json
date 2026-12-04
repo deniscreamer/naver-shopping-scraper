@@ -1,0 +1,662 @@
+{
+ "store": {
+  "id": "101990134",
+  "uid": "2tM2sBNWRoB8NdZLNZItU",
+  "name": "바우아토",
+  "slug": "bauato",
+  "link": "https://brand.naver.com/bauato"
+ },
+ "link": "https://smartstore.naver.com/bauato",
+ "url": "https://smartstore.naver.com/bauato",
+ "title": "바우아토",
+ "categories": [
+  {
+   "id": "21f196d5fa454e69b5a649dfad406f64",
+   "parent_id": null,
+   "name": "N배송 🚚",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/21f196d5fa454e69b5a649dfad406f64",
+   "product_count": 8,
+   "products": [
+    {
+     "id": "10254169211",
+     "link": "https://brand.naver.com/bauato/products/10254169211"
+    },
+    {
+     "id": "10352481064",
+     "link": "https://brand.naver.com/bauato/products/10352481064"
+    },
+    {
+     "id": "10254189278",
+     "link": "https://brand.naver.com/bauato/products/10254189278"
+    },
+    {
+     "id": "12071459550",
+     "link": "https://brand.naver.com/bauato/products/12071459550"
+    },
+    {
+     "id": "11994681671",
+     "link": "https://brand.naver.com/bauato/products/11994681671"
+    }
+   ],
+   "naver_category_ids": null,
+   "children": []
+  },
+  {
+   "id": "88b2ae398e2843769ecb0e9322c6707d",
+   "parent_id": null,
+   "name": "보조배터리 🔋",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/88b2ae398e2843769ecb0e9322c6707d",
+   "product_count": null,
+   "products": null,
+   "naver_category_ids": [
+    "50001380"
+   ],
+   "children": [
+    {
+     "id": "4abdb8fba0f24db98d57d85381a78135",
+     "parent_id": "88b2ae398e2843769ecb0e9322c6707d",
+     "name": "5,000mAh",
+     "level": 2,
+     "is_all_products": false,
+     "link": "https://brand.naver.com/bauato/category/4abdb8fba0f24db98d57d85381a78135",
+     "product_count": null,
+     "products": null,
+     "naver_category_ids": null,
+     "children": []
+    },
+    {
+     "id": "8cc935694d414b02a0517a6d4e8fa197",
+     "parent_id": "88b2ae398e2843769ecb0e9322c6707d",
+     "name": "10,000mAh",
+     "level": 2,
+     "is_all_products": false,
+     "link": "https://brand.naver.com/bauato/category/8cc935694d414b02a0517a6d4e8fa197",
+     "product_count": null,
+     "products": null,
+     "naver_category_ids": null,
+     "children": []
+    },
+    {
+     "id": "5ffd626d0f164d2e852e6888f99e191e",
+     "parent_id": "88b2ae398e2843769ecb0e9322c6707d",
+     "name": "20,000mAh",
+     "level": 2,
+     "is_all_products": false,
+     "link": "https://brand.naver.com/bauato/category/5ffd626d0f164d2e852e6888f99e191e",
+     "product_count": null,
+     "products": null,
+     "naver_category_ids": null,
+     "children": []
+    }
+   ]
+  },
+  {
+   "id": "9f64f1d513ee4561bf7a6f463622384f",
+   "parent_id": null,
+   "name": "생활용품 🏠",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/9f64f1d513ee4561bf7a6f463622384f",
+   "product_count": 2,
+   "products": [
+    {
+     "id": "12417516651",
+     "link": "https://brand.naver.com/bauato/products/12417516651"
+    },
+    {
+     "id": "12216086792",
+     "link": "https://brand.naver.com/bauato/products/12216086792"
+    }
+   ],
+   "naver_category_ids": null,
+   "children": []
+  },
+  {
+   "id": "ce80968ebeaf453498b86fca9f2d9e2e",
+   "parent_id": null,
+   "name": "여름준비 ☀️",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/ce80968ebeaf453498b86fca9f2d9e2e",
+   "product_count": 2,
+   "products": [
+    {
+     "id": "11792510194",
+     "link": "https://brand.naver.com/bauato/products/11792510194"
+    },
+    {
+     "id": "11792399045",
+     "link": "https://brand.naver.com/bauato/products/11792399045"
+    }
+   ],
+   "naver_category_ids": null,
+   "children": []
+  },
+  {
+   "id": "af500b3756d74fb59f3b46ed6f8c5307",
+   "parent_id": null,
+   "name": "셀카봉 📷",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/af500b3756d74fb59f3b46ed6f8c5307",
+   "product_count": null,
+   "products": null,
+   "naver_category_ids": [
+    "50006370"
+   ],
+   "children": []
+  }
+ ],
+ "products": [
+  {
+   "id": "10254169211",
+   "origin_product_id": "10204751813",
+   "name": "포켓쉴 기내반입 도킹형 보조배터리 5000 휴대용 충전기 비행기 기내용 보조배터리",
+   "link": "https://brand.naver.com/bauato/products/10254169211",
+   "catalog_id": "87798672913",
+   "catalog_link": "https://search.shopping.naver.com/catalog/87798672913",
+   "status": "SALE",
+   "sale_type": "NEW",
+   "is_displayed": true,
+   "pricing": {
+    "sale_price": 50900,
+    "discounted_price": 25800,
+    "discount_ratio": 49,
+    "seller_discount": 25100,
+    "manager_discount": 0,
+    "currency": "KRW",
+    "points": {
+     "purchase": 258,
+     "text_review": 0,
+     "photo_video_review": 0,
+     "after_use_text_review": 0,
+     "after_use_photo_video_review": 0,
+     "store_member_review": 0
+    }
+   },
+   "stock_quantity": 580,
+   "has_options": true,
+   "has_supplements": false,
+   "images": [
+    "https://shop-phinf.pstatic.net/20261021_26/1792585439105S0T4W_JPEG/65517570369359391_1129883933.jpg",
+    "https://shop-phinf.pstatic.net/20250924_90/1758698650327qwQoa_PNG/19481513441514671_2009299443.png",
+    "https://shop-phinf.pstatic.net/20241126_129/1732598004898gsg1f_JPEG/66730863551496125_1867339850.jpg",
+    "https://shop-phinf.pstatic.net/20240502_265/1714618635151QGQWg_PNG/115754523862588857_1324958670.png",
+    "https://shop-phinf.pstatic.net/20240502_25/1714618666853IbwuX_PNG/115754555562096013_1241307461.png"
+   ],
+   "category": {
+    "id": "50004603",
+    "name": "보조배터리",
+    "path": [
+     "디지털/가전",
+     "휴대폰액세서리",
+     "휴대폰배터리",
+     "보조배터리"
+    ],
+    "path_ids": [
+     "50000003",
+     "50000205",
+     "50001380",
+     "50004603"
+    ]
+   },
+   "brand": "바우아토",
+   "brand_id": "4040892",
+   "manufacturer": "㈜비바넥사",
+   "model_name": "미니 도킹형 보조배터리 5000 일체형 아이폰 보조배터리 C타입",
+   "tags": [
+    "초고속충전기",
+    "8핀충전기",
+    "기내용",
+    "초경량",
+    "초소형"
+   ],
+   "page_title": null,
+   "reviews": {
+    "count": 6720,
+    "average_score": 4.82,
+    "premium_count": 0
+   },
+   "delivery": {
+    "fee_type": "FREE",
+    "base_fee": 0,
+    "is_free": true,
+    "policy_text": null,
+    "method_types": [
+     "DELIVERY"
+    ],
+    "attribute": "ARRIVAL_GUARANTEE",
+    "is_today_delivery": null,
+    "company": "CJ대한통운",
+    "extra_fee_area2": 3000,
+    "extra_fee_area3": 5000,
+    "extra_fee_text": null
+   },
+   "is_free_delivery": true,
+   "is_today_delivery": false,
+   "has_arrival_guarantee": true,
+   "has_regular_subscription": false,
+   "has_free_return_insurance": false,
+   "is_minor_purchasable": true,
+   "is_adult_restricted": false,
+   "is_in_naver_shopping": true,
+   "editor_type": "SEONE",
+   "store": {
+    "id": "101990134",
+    "uid": "2tM2sBNWRoB8NdZLNZItU",
+    "name": "바우아토",
+    "slug": "bauato",
+    "link": "https://smartstore.naver.com/bauato"
+   }
+  },
+  {
+   "id": "10352481064",
+   "origin_product_id": "10302552667",
+   "name": "포켓쉴 대용량 보조배터리 20000 기내반입 보조배터리 비행기 여행용 휴대용 충전기",
+   "link": "https://brand.naver.com/bauato/products/10352481064",
+   "catalog_id": "87896985537",
+   "catalog_link": "https://search.shopping.naver.com/catalog/87896985537",
+   "status": "SALE",
+   "sale_type": "NEW",
+   "is_displayed": true,
+   "pricing": {
+    "sale_price": 60800,
+    "discounted_price": 37800,
+    "discount_ratio": 37,
+    "seller_discount": 23000,
+    "manager_discount": 0,
+    "currency": "KRW",
+    "points": {
+     "purchase": 378,
+     "text_review": 0,
+     "photo_video_review": 0,
+     "after_use_text_review": 0,
+     "after_use_photo_video_review": 0,
+     "store_member_review": 0
+    }
+   },
+   "stock_quantity": 873,
+   "has_options": true,
+   "has_supplements": false,
+   "images": [
+    "https://shop-phinf.pstatic.net/20240730_156/1722317376409iTq4U_PNG/55790245209428243_358971560.png",
+    "https://shop-phinf.pstatic.net/20240521_159/1716285023057AbD59_PNG/117420865766175097_1232268164.png",
+    "https://shop-phinf.pstatic.net/20251203_79/1764742107484Rnf8n_PNG/2527111687326833_294368963.png",
+    "https://shop-phinf.pstatic.net/20251203_83/1764742163277bIeL9_PNG/50817589083625132_1325213084.png",
+    "https://shop-phinf.pstatic.net/20240521_51/1716256903175qmoRD_PNG/43559587050047669_448371655.png"
+   ],
+   "category": {
+    "id": "50004603",
+    "name": "보조배터리",
+    "path": [
+     "디지털/가전",
+     "휴대폰액세서리",
+     "휴대폰배터리",
+     "보조배터리"
+    ],
+    "path_ids": [
+     "50000003",
+     "50000205",
+     "50001380",
+     "50004603"
+    ]
+   },
+   "brand": "바우아토",
+   "brand_id": "4040892",
+   "manufacturer": "㈜비바넥사",
+   "model_name": "가벼운 일체형 보조배터리 20000 아이폰 휴대용 보조배터리",
+   "tags": [
+    "초경량",
+    "귀여운",
+    "여행용충전기",
+    "8핀충전기",
+    "C타입충전기"
+   ],
+   "page_title": null,
+   "reviews": {
+    "count": 6686,
+    "average_score": 4.86,
+    "premium_count": 0
+   },
+   "delivery": {
+    "fee_type": "FREE",
+    "base_fee": 0,
+    "is_free": true,
+    "policy_text": null,
+    "method_types": [
+     "DELIVERY"
+    ],
+    "attribute": "ARRIVAL_GUARANTEE",
+    "is_today_delivery": null,
+    "company": "CJ대한통운",
+    "extra_fee_area2": 3000,
+    "extra_fee_area3": 5000,
+    "extra_fee_text": null
+   },
+   "is_free_delivery": true,
+   "is_today_delivery": false,
+   "has_arrival_guarantee": true,
+   "has_regular_subscription": false,
+   "has_free_return_insurance": false,
+   "is_minor_purchasable": true,
+   "is_adult_restricted": false,
+   "is_in_naver_shopping": true,
+   "editor_type": "SEONE",
+   "store": {
+    "id": "101990134",
+    "uid": "2tM2sBNWRoB8NdZLNZItU",
+    "name": "바우아토",
+    "slug": "bauato",
+    "link": "https://smartstore.naver.com/bauato"
+   }
+  },
+  {
+   "id": "12417516651",
+   "origin_product_id": "12361227370",
+   "name": "핸딕스 가벼운 차이슨 무선 청소기 자취방 원룸 미니 소형 핸디 청소기 머리카락",
+   "link": "https://brand.naver.com/bauato/products/12417516651",
+   "catalog_id": "89962027376",
+   "catalog_link": "https://search.shopping.naver.com/catalog/89962027376",
+   "status": "SALE",
+   "sale_type": "NEW",
+   "is_displayed": true,
+   "pricing": {
+    "sale_price": 65800,
+    "discounted_price": 37800,
+    "discount_ratio": 42,
+    "seller_discount": 28000,
+    "manager_discount": 0,
+    "currency": "KRW",
+    "points": {
+     "purchase": 378,
+     "text_review": 0,
+     "photo_video_review": 0,
+     "after_use_text_review": 0,
+     "after_use_photo_video_review": 0,
+     "store_member_review": 0
+    }
+   },
+   "stock_quantity": 234,
+   "has_options": true,
+   "has_supplements": false,
+   "images": [
+    "https://shop-phinf.pstatic.net/20250917_253/17580875129972YoWY_JPEG/20637598116326527_541654125.jpg",
+    "https://shop-phinf.pstatic.net/20250917_72/1758087518203c4MhU_JPEG/92220359401161537_326750530.jpg",
+    "https://shop-phinf.pstatic.net/20250917_258/1758096429011MCwFu_JPEG/80906139655226579_2014910450.jpg",
+    "https://shop-phinf.pstatic.net/20250917_88/1758087531315vEbIk_JPEG/92220388416100523_341519053.jpg",
+    "https://shop-phinf.pstatic.net/20250917_36/1758087530943B2LJs_JPEG/92220388044305739_1436139886.jpg"
+   ],
+   "category": {
+    "id": "50015700",
+    "name": "핸디청소기",
+    "path": [
+     "디지털/가전",
+     "청소기",
+     "무선청소기",
+     "핸디청소기"
+    ],
+    "path_ids": [
+     "50000003",
+     "50015460",
+     "50015660",
+     "50015700"
+    ]
+   },
+   "brand": "바우아토",
+   "brand_id": "4040892",
+   "manufacturer": "비바넥사",
+   "model_name": "가벼운 핸디 미니 청소기 소형 차이슨 무선 청소기 원룸 청소기 머리카락",
+   "tags": [
+    "가정용청소기",
+    "귀여운미니청소기",
+    "소형진공청소기",
+    "저렴한",
+    "가성비좋은"
+   ],
+   "page_title": null,
+   "reviews": {
+    "count": 2287,
+    "average_score": 4.8,
+    "premium_count": 0
+   },
+   "delivery": {
+    "fee_type": "FREE",
+    "base_fee": 0,
+    "is_free": true,
+    "policy_text": null,
+    "method_types": [
+     "DELIVERY"
+    ],
+    "attribute": "ARRIVAL_GUARANTEE",
+    "is_today_delivery": null,
+    "company": "CJ대한통운",
+    "extra_fee_area2": 3000,
+    "extra_fee_area3": 5000,
+    "extra_fee_text": null
+   },
+   "is_free_delivery": true,
+   "is_today_delivery": false,
+   "has_arrival_guarantee": true,
+   "has_regular_subscription": false,
+   "has_free_return_insurance": false,
+   "is_minor_purchasable": true,
+   "is_adult_restricted": false,
+   "is_in_naver_shopping": true,
+   "editor_type": "SEONE",
+   "store": {
+    "id": "101990134",
+    "uid": "2tM2sBNWRoB8NdZLNZItU",
+    "name": "바우아토",
+    "slug": "bauato",
+    "link": "https://smartstore.naver.com/bauato"
+   }
+  },
+  {
+   "id": "8895088711",
+   "origin_product_id": "8853144719",
+   "name": "G80 헤드레스트 원통형 차량용 목쿠션 차량용 차 목베개 자동차 목쿠션",
+   "link": "https://brand.naver.com/bauato/products/8895088711",
+   "catalog_id": "86439589034",
+   "catalog_link": "https://search.shopping.naver.com/catalog/86439589034",
+   "status": "SALE",
+   "sale_type": "NEW",
+   "is_displayed": true,
+   "pricing": {
+    "sale_price": 39900,
+    "discounted_price": 25800,
+    "discount_ratio": 35,
+    "seller_discount": 14100,
+    "manager_discount": 0,
+    "currency": "KRW",
+    "points": {
+     "purchase": 258,
+     "text_review": 0,
+     "photo_video_review": 0,
+     "after_use_text_review": 0,
+     "after_use_photo_video_review": 0,
+     "store_member_review": 0
+    }
+   },
+   "stock_quantity": 2365,
+   "has_options": true,
+   "has_supplements": false,
+   "images": [
+    "https://shop-phinf.pstatic.net/20250707_14/1751848200800LmFJG_PNG/65228182600155238_484966067.png",
+    "https://shop-phinf.pstatic.net/20230718_90/1689667416493UxSFR_JPEG/20860445468808257_224359080.jpg",
+    "https://shop-phinf.pstatic.net/20230718_131/1689667417315TiXuh_JPEG/20860446270491013_1171746427.jpg",
+    "https://shop-phinf.pstatic.net/20230718_224/1689667417717xP38F_JPEG/20860446689441208_118085245.jpg",
+    "https://shop-phinf.pstatic.net/20230718_58/1689667418400PeULJ_JPEG/20860447374620261_1513182274.jpg"
+   ],
+   "category": {
+    "id": "50015040",
+    "name": "차량용목쿠션",
+    "path": [
+     "생활/건강",
+     "자동차용품",
+     "인테리어용품",
+     "차량용목쿠션"
+    ],
+    "path_ids": [
+     "50000008",
+     "50000055",
+     "50000943",
+     "50015040"
+    ]
+   },
+   "brand": "엔칸타",
+   "brand_id": null,
+   "manufacturer": "엔칸타 협력사",
+   "model_name": "엔칸타 차량용 가죽 메모리폼 원형 목쿠션 2P",
+   "tags": [
+    "차목베개",
+    "차량용목받침",
+    "차량용목베개",
+    "차량목받침대",
+    "새차선물"
+   ],
+   "page_title": null,
+   "reviews": {
+    "count": 151,
+    "average_score": 4.93,
+    "premium_count": 0
+   },
+   "delivery": {
+    "fee_type": "FREE",
+    "base_fee": 0,
+    "is_free": true,
+    "policy_text": null,
+    "method_types": [
+     "DELIVERY"
+    ],
+    "attribute": "TODAY",
+    "is_today_delivery": null,
+    "company": "CJ대한통운",
+    "extra_fee_area2": null,
+    "extra_fee_area3": null,
+    "extra_fee_text": null
+   },
+   "is_free_delivery": true,
+   "is_today_delivery": true,
+   "has_arrival_guarantee": false,
+   "has_regular_subscription": false,
+   "has_free_return_insurance": false,
+   "is_minor_purchasable": true,
+   "is_adult_restricted": false,
+   "is_in_naver_shopping": true,
+   "editor_type": "SEONE",
+   "store": {
+    "id": "101990134",
+    "uid": "2tM2sBNWRoB8NdZLNZItU",
+    "name": "바우아토",
+    "slug": "bauato",
+    "link": "https://smartstore.naver.com/bauato"
+   }
+  },
+  {
+   "id": "11994002855",
+   "origin_product_id": "11938771339",
+   "name": "락모즈 맥세이프 셀카봉 삼각대 블루투스 셀카봉 미니 긴 아이폰 삼각대 셀카",
+   "link": "https://brand.naver.com/bauato/products/11994002855",
+   "catalog_id": "89538513543",
+   "catalog_link": "https://search.shopping.naver.com/catalog/89538513543",
+   "status": "SALE",
+   "sale_type": "NEW",
+   "is_displayed": true,
+   "pricing": {
+    "sale_price": 59900,
+    "discounted_price": 32800,
+    "discount_ratio": 45,
+    "seller_discount": 27100,
+    "manager_discount": 0,
+    "currency": "KRW",
+    "points": {
+     "purchase": 328,
+     "text_review": 0,
+     "photo_video_review": 0,
+     "after_use_text_review": 0,
+     "after_use_photo_video_review": 0,
+     "store_member_review": 0
+    }
+   },
+   "stock_quantity": 184,
+   "has_options": true,
+   "has_supplements": false,
+   "images": [
+    "https://shop-phinf.pstatic.net/20260508_223/1778227256474URxKJ_PNG/29653224521368846_848664188.png",
+    "https://shop-phinf.pstatic.net/20250620_191/1750396775558Vrg9F_PNG/32827066304611940_883971168.png",
+    "https://shop-phinf.pstatic.net/20250620_277/1750396780778nBpA2_PNG/75785145449045115_1689966425.png",
+    "https://shop-phinf.pstatic.net/20250620_97/1750396923447MmXJY_PNG/5586710260450486_585199474.png",
+    "https://shop-phinf.pstatic.net/20250620_217/1750396927314odEcf_PNG/32827218088137781_281317357.png"
+   ],
+   "category": {
+    "id": "50006370",
+    "name": "셀카봉",
+    "path": [
+     "디지털/가전",
+     "휴대폰액세서리",
+     "셀카봉"
+    ],
+    "path_ids": [
+     "50000003",
+     "50000205",
+     "50006370"
+    ]
+   },
+   "brand": "바우아토",
+   "brand_id": "4040892",
+   "manufacturer": "비바넥사",
+   "model_name": "스마트폰 맥세이프 삼각대 핸드폰 셀카봉 짐벌 아이폰 삼각대 블루투스 맥세이프 셀카봉",
+   "tags": [
+    "일체형셀카봉",
+    "핸드폰삼각대",
+    "마그네틱",
+    "삼각대셀카봉",
+    "셀카봉삼각대"
+   ],
+   "page_title": null,
+   "reviews": {
+    "count": 1258,
+    "average_score": 4.82,
+    "premium_count": 0
+   },
+   "delivery": {
+    "fee_type": "FREE",
+    "base_fee": 0,
+    "is_free": true,
+    "policy_text": null,
+    "method_types": [
+     "DELIVERY"
+    ],
+    "attribute": "ARRIVAL_GUARANTEE",
+    "is_today_delivery": null,
+    "company": "CJ대한통운",
+    "extra_fee_area2": 3000,
+    "extra_fee_area3": 5000,
+    "extra_fee_text": null
+   },
+   "is_free_delivery": true,
+   "is_today_delivery": false,
+   "has_arrival_guarantee": true,
+   "has_regular_subscription": false,
+   "has_free_return_insurance": false,
+   "is_minor_purchasable": true,
+   "is_adult_restricted": false,
+   "is_in_naver_shopping": true,
+   "editor_type": "SEONE",
+   "store": {
+    "id": "101990134",
+    "uid": "2tM2sBNWRoB8NdZLNZItU",
+    "name": "바우아토",
+    "slug": "bauato",
+    "link": "https://smartstore.naver.com/bauato"
+   }
+  }
+ ],
+ "html": "\n<!DOCTYPE html>\n<html lang=\"ko\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Cache-Control\" content=\"no-cache, no-store, must-revalidate\" >\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta nam",
+ "saved_to": "server/output/ext-store/20261204-211720-bauato",
+ "read_at": "2026-12-04T14:17:20Z"
+}

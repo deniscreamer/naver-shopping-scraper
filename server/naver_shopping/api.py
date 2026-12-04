@@ -175,17 +175,23 @@ def store_details(store):
     return {**record["store"], "categories": record["categories"]}
 
 
+def check_same_store(store, record, source):
+    """The parsed page must be the requested store (a brand's channel slug may differ from its link slug)."""
+    slug = split_store_link(store)["slug"].lower()
+    seen = record["store"]
+    if slug not in {(seen["slug"] or "").lower(), (seen["link"] or "").rstrip("/").split("/")[-1].lower()}:
+        raise NaverNotFound(f"{source} is of another store: {seen['link']}")
+    return record
+
+
 def _store_categories(store, saved_at):
     record = parsers.parse_store_categories(saved_pages.read(store))
     if record is None:
         raise NaverNotFound(f"the saved page {saved_pages.path_of(store)} has no store data (a login page?): open "
                             f"{store} in your browser and save it again")
-    slug = split_store_link(store)["slug"].lower()
-    seen = record["store"]
-    if slug not in {(seen["slug"] or "").lower(), (seen["link"] or "").rstrip("/").split("/")[-1].lower()}:
-        raise NaverNotFound(f"the saved page {saved_pages.path_of(store)} is of another store: {seen['link']}")
+    record = check_same_store(store, record, f"the saved page {saved_pages.path_of(store)}")
     saved = datetime.fromtimestamp(saved_at, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    return {"store": seen, "saved_at": saved, "count": record["count"], "results": record["results"]}
+    return {"store": record["store"], "saved_at": saved, "count": record["count"], "results": record["results"]}
 
 
 def store_categories(store):

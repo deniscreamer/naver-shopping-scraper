@@ -81,7 +81,7 @@ Every `scripts/*.py`, by stage; a test of one module is in the pattern row at th
 | **Setup and checks** | |
 | `check_setup.py` | Setup checklist, read only, one line per check (OK / WARN / FAIL, exit 1 on a FAIL): local + running server + extension; `--live` adds one plain-HTTP and one Chrome call to Naver and a read-only Shopify token check; `--notify` one test POST to `NAVER_NOTIFY_WEBHOOK`; `--no-server` local only. A new requirement gets its check here in the same commit (SETUP.md) |
 | `check.sh` | Offline, before a commit: the server suite, the scripts suite and mypy, each in its own process; prints the three results, non-zero exit when any fails |
-| `smoke_endpoints.py` | Live smoke: `/health` plus 11 endpoints (all but `/products/specs`, `/products/page` and `/products/reviews/selected`), one at a time. Networked. |
+| `smoke_endpoints.py` | Live smoke: `/health` plus 11 endpoints (all but `/products/specs`, `/products/page`, `/stores/page`, `/stores/categories` and `/products/reviews/selected`), one at a time. Networked. |
 | `captcha_watch.py` | Reports a Naver captcha the adapter waits on (reads `/captcha`): one line per new captcha / solved / timed out; independent of any collection |
 | `notify.py` | A job's stop / done notice to the owner (`job.py` main, 2026-11-16): a copy of `server/notify.py` (`NAVER_NOTIFY_WEBHOOK`, else a macOS notification, never raises); `conftest.py` replaces it in every test |
 | **The API and collection** | |

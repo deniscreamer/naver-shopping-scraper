@@ -20,6 +20,7 @@ MASK = "********"
 CURRENCY = "KRW"
 
 _STATE_RE = re.compile(r"window\.__PRELOADED_STATE__\s*=\s*")
+_QUERY_STATE_RE = re.compile(r"window\.__QUERY_STATE__\s*=\s*")
 _TAG_RE = re.compile(r"<[^>]+>")
 _UNDEFINED_RE = re.compile(r":\s*undefined\b")
 
@@ -113,15 +114,15 @@ def _dict(value):
 
 # ---- page state ----------------------------------------------------------------------
 
-def parse_state(page_html):
-    """window.__PRELOADED_STATE__ of a smartstore / brand page -> dict ({} when
+def parse_state(page_html, name_re=_STATE_RE):
+    """window.__PRELOADED_STATE__ (or name_re's state) of a smartstore / brand page -> dict ({} when
     absent). It is a JS literal (`:undefined` inside), not strict JSON."""
-    match = _STATE_RE.search(page_html or "")
+    match = name_re.search(page_html or "")
     if not match:
         return {}
     text = _UNDEFINED_RE.sub(":null", page_html[match.end():])
     try:
-        return json.JSONDecoder().raw_decode(text)[0]
+        return _dict(json.JSONDecoder().raw_decode(text)[0])
     except (ValueError, IndexError):
         return {}
 
@@ -231,7 +232,8 @@ def _category_products(item, slug, brand):
     lists every product id ("1|2|3", 33 of 33 equal to mappingCount), STANDARDCATEGORY names Naver categories
     ("50000003>50000205>50001380"; empty = all products). Only level 1 has one: None below it."""
     mapping = _dict(item.get("mappingConfig"))
-    parts = [p for p in (_clean(mapping.get("mappingContent")) or "").split("|") if p]
+    content = mapping.get("mappingContent")
+    parts = [p for p in content.strip().split("|") if p] if isinstance(content, str) else []
     if mapping.get("mappingType") == "PRODUCT":
         return [{"id": p, "link": product_link(p, slug, brand=brand)} for p in parts], None
     if mapping.get("mappingType") == "STANDARDCATEGORY":
@@ -251,12 +253,12 @@ def parse_store_categories(page_html):
     brand = link.startswith(BRAND)
     slug = link.rstrip("/").split("/")[-1] or None
     menu = _dict(state.get("categoryMenu"))
-    first = {item.get("id"): item for item in map(_dict, _list(menu.get("firstCategories")))}
+    first = {str(item.get("id")): item for item in map(_dict, _list(menu.get("firstCategories")))}
 
     def node(item, parent_id=None):
         item = _dict(item)
         category_id = _clean(item.get("id"))
-        products, naver_ids = _category_products(_dict(first.get(item.get("id"))), slug, brand)
+        products, naver_ids = _category_products(_dict(first.get(str(item.get("id")))), slug, brand)
         return {
             "id": category_id, "parent_id": parent_id, "name": _clean(item.get("name")),
             "level": _int(item.get("level")), "is_all_products": _bool(item.get("allProductCategory")),
@@ -269,6 +271,34 @@ def parse_store_categories(page_html):
     results = [node(c) for c in _list(_dict(menu.get("storeCategoryTree")).get("subCategories"))]
     return {"store": {k: full[k] for k in ("id", "uid", "name", "slug", "link")}, "count": len(results),
             "results": results}
+
+
+def parse_store_page_products(page_html):
+    """The store's own products a store page carries in its state, in page order, once each. Seen 2026-12-04 on 3
+    saved /best pages: bsProductCollection.bestProducts (2 brand stores) and the best lists in window.__QUERY_STATE__ (a
+    smartstore's only ones, 58), so both states are walked, not one key. Products of another store (a recommendation) are left out by channelUid."""
+    state = parse_state(page_html)
+    uid = _clean(_dict(state.get("channel")).get("channelUid"))
+    link = parse_channel(state.get("channel"))["link"] or ""
+    slug, brand, found = link.rstrip("/").split("/")[-1] or None, link.startswith(BRAND), {}
+
+    def walk(node):
+        if isinstance(node, list):
+            for item in node:
+                walk(item)
+        elif isinstance(node, dict):
+            if node.get("id") and node.get("name") and "salePrice" in node:
+                if _clean(_dict(node.get("channel")).get("channelUid")) in (None, uid):
+                    product = parse_simple_product(node, slug, is_brand=brand)
+                    found.setdefault(product["id"], product)
+                return
+            for item in node.values():
+                walk(item)
+
+    if uid:
+        walk(state)
+        walk(parse_state(page_html, _QUERY_STATE_RE))
+    return list(found.values())
 
 
 def parse_category_tree(tree):

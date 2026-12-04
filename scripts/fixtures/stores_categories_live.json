@@ -1,0 +1,154 @@
+{
+ "store": {
+  "id": "101990134",
+  "uid": "2tM2sBNWRoB8NdZLNZItU",
+  "name": "바우아토",
+  "slug": "bauato",
+  "link": "https://brand.naver.com/bauato"
+ },
+ "saved_at": null,
+ "read_at": "2026-12-04T14:17:20Z",
+ "count": 10,
+ "results": [
+  {
+   "id": "21f196d5fa454e69b5a649dfad406f64",
+   "parent_id": null,
+   "name": "N배송 🚚",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/21f196d5fa454e69b5a649dfad406f64",
+   "product_count": 8,
+   "products": [
+    {
+     "id": "10254169211",
+     "link": "https://brand.naver.com/bauato/products/10254169211"
+    },
+    {
+     "id": "10352481064",
+     "link": "https://brand.naver.com/bauato/products/10352481064"
+    },
+    {
+     "id": "10254189278",
+     "link": "https://brand.naver.com/bauato/products/10254189278"
+    },
+    {
+     "id": "12071459550",
+     "link": "https://brand.naver.com/bauato/products/12071459550"
+    },
+    {
+     "id": "11994681671",
+     "link": "https://brand.naver.com/bauato/products/11994681671"
+    }
+   ],
+   "naver_category_ids": null,
+   "children": []
+  },
+  {
+   "id": "88b2ae398e2843769ecb0e9322c6707d",
+   "parent_id": null,
+   "name": "보조배터리 🔋",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/88b2ae398e2843769ecb0e9322c6707d",
+   "product_count": null,
+   "products": null,
+   "naver_category_ids": [
+    "50001380"
+   ],
+   "children": [
+    {
+     "id": "4abdb8fba0f24db98d57d85381a78135",
+     "parent_id": "88b2ae398e2843769ecb0e9322c6707d",
+     "name": "5,000mAh",
+     "level": 2,
+     "is_all_products": false,
+     "link": "https://brand.naver.com/bauato/category/4abdb8fba0f24db98d57d85381a78135",
+     "product_count": null,
+     "products": null,
+     "naver_category_ids": null,
+     "children": []
+    },
+    {
+     "id": "8cc935694d414b02a0517a6d4e8fa197",
+     "parent_id": "88b2ae398e2843769ecb0e9322c6707d",
+     "name": "10,000mAh",
+     "level": 2,
+     "is_all_products": false,
+     "link": "https://brand.naver.com/bauato/category/8cc935694d414b02a0517a6d4e8fa197",
+     "product_count": null,
+     "products": null,
+     "naver_category_ids": null,
+     "children": []
+    },
+    {
+     "id": "5ffd626d0f164d2e852e6888f99e191e",
+     "parent_id": "88b2ae398e2843769ecb0e9322c6707d",
+     "name": "20,000mAh",
+     "level": 2,
+     "is_all_products": false,
+     "link": "https://brand.naver.com/bauato/category/5ffd626d0f164d2e852e6888f99e191e",
+     "product_count": null,
+     "products": null,
+     "naver_category_ids": null,
+     "children": []
+    }
+   ]
+  },
+  {
+   "id": "9f64f1d513ee4561bf7a6f463622384f",
+   "parent_id": null,
+   "name": "생활용품 🏠",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/9f64f1d513ee4561bf7a6f463622384f",
+   "product_count": 2,
+   "products": [
+    {
+     "id": "12417516651",
+     "link": "https://brand.naver.com/bauato/products/12417516651"
+    },
+    {
+     "id": "12216086792",
+     "link": "https://brand.naver.com/bauato/products/12216086792"
+    }
+   ],
+   "naver_category_ids": null,
+   "children": []
+  },
+  {
+   "id": "ce80968ebeaf453498b86fca9f2d9e2e",
+   "parent_id": null,
+   "name": "여름준비 ☀️",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/ce80968ebeaf453498b86fca9f2d9e2e",
+   "product_count": 2,
+   "products": [
+    {
+     "id": "11792510194",
+     "link": "https://brand.naver.com/bauato/products/11792510194"
+    },
+    {
+     "id": "11792399045",
+     "link": "https://brand.naver.com/bauato/products/11792399045"
+    }
+   ],
+   "naver_category_ids": null,
+   "children": []
+  },
+  {
+   "id": "af500b3756d74fb59f3b46ed6f8c5307",
+   "parent_id": null,
+   "name": "셀카봉 📷",
+   "level": 1,
+   "is_all_products": false,
+   "link": "https://brand.naver.com/bauato/category/af500b3756d74fb59f3b46ed6f8c5307",
+   "product_count": null,
+   "products": null,
+   "naver_category_ids": [
+    "50006370"
+   ],
+   "children": []
+  }
+ ]
+}

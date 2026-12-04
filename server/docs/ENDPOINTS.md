@@ -29,7 +29,8 @@ How the routes that run in the owner's Chrome work (the adapter, its visible UI 
 | a product's 상품정보 rows, options, delivery promise, weights and sizes | [`/products/specs`](#productsspecs-beta-the-owners-chrome) ([two ways](#product-details-two-ways)) | the owner's Chrome |
 | reviews: one page, or the ones worth showing | [`/products/reviews`](#productsreviews-paginated), [`/products/reviews/selected`](#productsreviewsselected) | box |
 | a store, its popular / best products | [`/stores/details`](#storesdetails), [`/stores/products`](#storesproducts) | curl (+ box) |
-| a store's own category tree and the products of each category | [`/stores/categories`](#storescategories) | none: a page the owner saved |
+| a store's own category tree and the products of each category | [`/stores/categories`](#storescategories) | none: a page the owner saved; `live=true`: the owner's Chrome |
+| a store's own page: its categories, the products it shows, its HTML | [`/stores/page`](#storespage-beta-the-owners-chrome) | the owner's Chrome |
 | catalog reviews; DataLab keywords and categories | [`/catalogs/reviews`](#catalogsreviews), [DataLab](#datalab-window-params), [`/categories/list`](#categorieslist) | box; curl |
 
 3. Read the status (table: [Errors](#errors-routescall)): 200 use it; 400 / 404 final, fix the call or skip the
@@ -38,10 +39,10 @@ How the routes that run in the owner's Chrome work (the adapter, its visible UI 
 
 ## Basics
 
-- The 15 endpoints (`routes.ENDPOINTS`) and `/captcha` are `GET` with query-string params; the listing job and held
+- The 16 endpoints (`routes.ENDPOINTS`) and `/captcha` are `GET` with query-string params; the listing job and held
   listing tab routes add `POST` and `DELETE` (their tables below). Every answer is JSON encoded as UTF-8 with Korean
   text unescaped. The `Content-Type` header is `application/json` with no `charset` parameter (`routes.json_response`).
-- Each of the 15 endpoints is served at `/<path>` and at `/naver-shopping/<path>` (`routes.mount`). Both forms are
+- Each of the 16 endpoints is served at `/<path>` and at `/naver-shopping/<path>` (`routes.mount`). Both forms are
   equivalent; the unprefixed form (`/products/details`) matches the hosted RapidAPI paths, and `/naver-shopping/...`
   is an alias.
 - `/` and `/health` exist only unprefixed (`routes.health`). `/naver-shopping/health` is a 404.
@@ -92,9 +93,9 @@ Every error body is JSON with an `error` string. `<label>` is the path without t
 | 404 | product / store / catalog / category does not exist (`NotFound`) | `{"error": "<message>"}` (or `"not found"`) |
 | 502 | upstream verification or refusal: captcha, login gate, 403/405/418/429/490 (`Blocked`) | `{"error": "naver-shopping blocked the request, retry later: <detail>"}` |
 | 502 | transport failure, upstream 5xx, empty answer, Chrome could not start (`UpstreamError`) | `{"error": "naver-shopping <label> failed: <detail>"}` |
-| 409 | the extension routes (`/products/specs`, `/listing-tabs`): the adapter is busy (a listing job runs, a held listing tab, another read), or a listing tab's own call runs (`ext_product.AdapterBusy`) | `{"error": "the adapter is busy (<job id> \| listing tab <id> (since <at>); free it with DELETE /listing-tabs/<id>), retry when it is done"}`; `{"error": "listing tab <id> is busy with another call, retry when it is done"}` |
+| 409 | the extension routes (`/products/specs`, `/stores/page`, `/stores/categories?live=true`, `/listing-tabs`): the adapter is busy (a listing job runs, a held listing tab, another read), or a listing tab's own call runs (`ext_product.AdapterBusy`) | `{"error": "the adapter is busy (<job id> \| listing tab <id> (since <at>); free it with DELETE /listing-tabs/<id>), retry when it is done"}`; `{"error": "listing tab <id> is busy with another call, retry when it is done"}` |
 | 410 | `/listing-tabs/<id>/next` and `/specs`: the session is gone (unknown id, closed, replaced, the server restarted; its tab closed or no longer a search page; an adapter error on it; a login gate; a card that opened in the listing tab itself) (`ext_listing_tab.TabGone`) | `{"error": "listing tab <id>: <why>; open a new one"}` |
-| 503 | the extension routes: extension not connected, an upstream stop (interactive verification not answered, login gate again after the reset, access-restriction page; a listing tab's refused batch or stall), the page not rendered, an adapter error (`ext_product.AdapterError`) | `{"error": "<detail>"}`; a read's error starts with its kind (2026-11-07): `wall: ...` (stop; `wall: captcha ...` from a listing tab: not answered in time, the tab kept), `naver error page: ...` (K-21, passes in minutes), `adapter error: ...` (a failed read) |
+| 503 | the extension routes: extension not connected, an upstream stop (interactive verification not answered, login gate again after the reset (a store page: the first one), access-restriction page; a listing tab's refused batch or stall), the page not rendered, an adapter error (`ext_product.AdapterError`) | `{"error": "<detail>"}`; a read's error starts with its kind (2026-11-07): `wall: ...` (stop; `wall: captcha ...` from a listing tab: not answered in time, the tab kept), `naver error page: ...` (K-21, passes in minutes), `adapter error: ...` (a failed read) |
 | 500 | anything else (parser surprise) | `{"error": "naver-shopping <label> failed: <ExceptionType>: <detail>"}` |
 
 Validation examples (verified against the schemas):
@@ -108,7 +109,7 @@ field."]}}
 ```
 
 Client policy: 400 and 404 are final, do not retry. 502 is retryable after a pause. For 409 / 503 from
-`/products/specs` and `/listing-tabs` in the owner's Chrome:
+`/products/specs`, the store page and `/listing-tabs` in the owner's Chrome:
 
 - A 503 whose error starts with `wall:` is final for that read: another request can extend the access restriction
   (R-EXT-3). The one exception is a held tab's `wall: captcha`: the tab is kept and may be read again (scripts/job.py:
@@ -369,19 +370,42 @@ curl "http://localhost:8000/stores/details?store=dailyromantic"
 | Param | Type | Default | Notes |
 |---|---|---|---|
 | `store` | store ref, required | | the store's direct link or slug |
+| `live` | boolean | `false` | `true`: read the store's page now in the owner's Chrome, as [`/stores/page`](#storespage-beta-the-owners-chrome) |
 
-Transport: none. It never reaches Naver: the owner opens the store's link in a browser and saves the page (Cmd+S) as
+Transport: none by default. It then never reaches Naver: the owner opens the store's link in a browser and saves the page (Cmd+S) as
 `server/output/store-pages/<slug>.html`; any page of the store that carries its menu will do. Cache: 24 h per saved file
 (`STORE_CATEGORIES_CACHE`); a new save is read at once.
-Output: `{store: {id, uid, name, slug, link}, saved_at, count, results: [category]}`, `count` the top-level categories.
+With `live=true` the saved page is not looked at, the answer is cached 24 h on its own and the errors are `/stores/page`'s.
+Output: `{store: {id, uid, name, slug, link}, saved_at, count, results: [category]}`, `count` the top-level categories;
+`live=true`: `saved_at` null, plus `read_at`.
 A category: `{id, parent_id, name, level, is_all_products, link, product_count, products: [{id, link}],
 naver_category_ids, children: [category]}`. `products` is the category's whole list when the seller picked its products
 by hand; null when the category is a Naver category (`naver_category_ids`), all products, or below level 1 (the page does not
 carry its list). `store.id` is the listing rows' `store.channel_no`; a product's `link` goes to `/products/details`.
-404: no saved page (the error names the link and the file), a page without store data, or another store's page.
+404 (the saved page): no saved page (the error names the link and the file), a page without store data, or another store's page.
 
 ```
 curl "http://localhost:8000/stores/categories?store=https://smartstore.naver.com/cellardoor"
+```
+
+### `/stores/page` (beta: the owner's Chrome)
+
+| Param | Type | Default | Notes |
+|---|---|---|---|
+| `store` | store ref, required | | a slug (smartstore), a store link, or a link to one of its categories: `<store link>/category/<id>?cp=1` (`cp`: its page) |
+
+Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)). Only the given link is opened: the
+store's, or its category's (the one route that keeps the category; the others read such a link as the store).
+Never cached: every call reads the page.
+Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], html
+(the rendered DOM, up to 8 M chars), saved_to (the server's local evidence folder), read_at}`. A category is as in
+`/stores/categories`, a product record as in `/stores/products`. `products` is what the opened page's own state carries, not the
+whole catalogue or category; it may be empty.
+404: the store is not operating, or the page is another store's. 409 / 503 as `/products/specs`
+([Errors](#errors-routescall)); a login gate is a 503 `wall:` at once.
+
+```
+curl "http://localhost:8000/stores/page?store=https://smartstore.naver.com/cellardoor"
 ```
 
 ### `/stores/products`
@@ -614,7 +638,7 @@ default `sort=review` is 리뷰 많은순 as before.
 
 | Route | Params | Answer |
 |---|---|---|
-| `POST /listings` | `query` (1-100 chars, required), `max_batches` (0-200, 0 = all), `sort` (`review` the default, `default`: the page's own order, 2026-12-02) as query params | `202` job; `409 {error, job_id}` another job runs (`job_id` null: a `/products/specs` read holds the adapter, retry shortly, or a held listing tab: the error names it); `503` the browser extension is not connected; `400` bad params |
+| `POST /listings` | `query` (1-100 chars, required), `max_batches` (0-200, 0 = all), `sort` (`review` the default, `default`: the page's own order, 2026-12-02) as query params | `202` job; `409 {error, job_id}` another job runs (`job_id` null: a product page or store page read holds the adapter, retry shortly, or a held listing tab: the error names it); `503` the browser extension is not connected; `400` bad params |
 | `GET /listings/<job_id>` | - | job: `{id, query, status, max_batches, batches, kept, ads, total, cursor, has_more, stop, started_at, finished_at, sort, default_total, filters}` (2026-11-22: `sort` the order read, `default_total` the default order's size, `filters` the page's own `{categories: [{id, name, path, depth}], attributes: [{id, group, name}], price: [{start, end, weight}], facets}`: the query's adjacent categories and the sellers' attributes, for `scripts/listing_probe.py`); `404` unknown |
 | `GET /listings/<job_id>/products` | `page` (1-1000) | rows, 50 a page, the usual pagination shape (works while the job runs: rows so far) |
 

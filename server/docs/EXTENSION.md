@@ -10,12 +10,13 @@ their own requests; the adapter operates visible UI controls and reads the resul
 stays in the browser. Collection is sequential and paced, interactive verification belongs to the owner, and an access
 restriction ends the affected session.
 
-Three jobs:
+Four jobs:
 
 | Job | Route ([ENDPOINTS.md](ENDPOINTS.md)) | Module | Here |
 |---|---|---|---|
 | the full search.shopping.naver.com listing for a query | listing jobs, `POST /listings` ([contract](ENDPOINTS.md#listing-jobs-beta-the-full-search-listing)); also by hand | `server/listing_jobs.py`, `server/ext_listing.py` | [How it works](#how-it-works) |
 | a product page's 상품정보 rows and options | `GET /products/specs`, `GET /products/page` | `server/ext_product.py` | [Product page specs](#product-page-specs-productsspecs) |
+| since 2026-12-04: a store's own page (categories, products, HTML) | `GET /stores/page`, `GET /stores/categories?live=true` | `server/ext_store.py` | [Store page](#store-page-storespage) |
 | since 2026-11-14: a listing tab held open between calls, its products read by a click on their cards | `/listing-tabs` ([contract](ENDPOINTS.md#held-listing-tabs-beta-listing-tabs)) | `server/ext_listing_tab.py` | [Held listing tab](#held-listing-tab-listing-tabs) |
 
 ## How to use
@@ -30,7 +31,7 @@ Three jobs:
    - 409: the adapter is busy (one user at a time, below); retry when the holder is done, or free a left-over held
      tab with `curl -X DELETE localhost:8000/listing-tabs/<id>`.
    - 410: the held listing tab is gone; open a new one.
-   - 503 `wall: ...`: stop (an access restriction, a refused batch, a login gate twice, or interactive verification
+   - 503 `wall: ...`: stop (an access restriction, a refused batch, a login gate twice (a store page: once), or interactive verification
      not answered). Never retry in a loop: further requests can extend the restriction for the owner's network. 503
      `naver error page:` (K-21) or `adapter error:` may be retried after a pause. The full client policy:
      [ENDPOINTS.md "Errors"](ENDPOINTS.md#errors-routescall).
@@ -144,6 +145,16 @@ existing ops:
 One adapter user at a time: `listing_jobs.with_adapter` holds the same lock a listing job holds, so a read during a
 listing answers 409 and a listing during a read 409. ~30-60 s a read; cached 24 h.
 
+## Store page (`/stores/page`)
+
+The one page besides naver.com opened by its address (decision log 2026-12-04): `ext_store.read_page` opens the store's own link,
+`smartstore.naver.com/<slug>` or `brand.naver.com/<slug>`, or the link of one of its categories (`/category/<id>?cp=<page>`) when the caller gives that, in a tab of its own, reads it up to 8 times, 2 s apart, until the
+store state is there, and closes that tab; the kept search tab stays. Walls are checked before every read
+(`ext_listing.check`): a captcha waits for the owner, an access restriction stops. A **login gate** ends the read (503
+`wall:`): no other path to the store is tried. Existing ops only, no extension change. The page is saved as
+`server/output/ext-store/<run>/store.html` (gitignored). Not yet run live (2026-12-04): whether the link opens without a
+login page in the owner's Chrome is not known.
+
 ## Held listing tab (`/listing-tabs`)
 
 The way `scripts/job.py scroll` reads products (the owner, 2026-11-14; [ENDPOINTS.md](ENDPOINTS.md#held-listing-tabs-beta-listing-tabs)):
@@ -211,11 +222,12 @@ batch; this one 0 in 30). A click that opened nothing is not repeated (the listi
 | `server/ext_listing.py` | the listing walk (path, walls, scroll loop, output); also a CLI |
 | `server/listing_jobs.py` | HTTP jobs: one at a time, a thread per job, status + rows for `/listings`; the adapter lock |
 | `server/ext_product.py` | `/products/specs`: the product page read (search, card click, unfold) and its answer |
+| `server/ext_store.py` | `/stores/page`, `/stores/categories?live=true`: the store's own page |
 | `server/ext_listing_tab.py` | `/listing-tabs`: the held listing tab session (open, next batch, a product by its card, close) |
 | `server/naver_shopping/pdp.py` | pure parsers: the 상품정보 rows, the description text walk |
 | `server/naver_shopping/composite.py` | pure parsers (first batch, answers, rows) |
 | `server/notify.py` | captcha / stop notifications (webhook or macOS) |
-| tests | `test_ext_bridge.py`, `test_listing_jobs.py`, `test_ext_product.py`, `test_ext_listing_tab.py`, `naver_shopping/test_composite.py`, `naver_shopping/test_pdp.py` (offline) |
+| tests | `test_ext_bridge.py`, `test_listing_jobs.py`, `test_ext_product.py`, `test_ext_store.py`, `test_ext_listing_tab.py`, `naver_shopping/test_composite.py`, `naver_shopping/test_pdp.py` (offline) |
 
 ## Why an adapter at all
 

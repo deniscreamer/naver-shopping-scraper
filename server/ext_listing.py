@@ -267,7 +267,7 @@ def check(bridge, tab, step, out_dir, summary=None):
     if hard:
         shot = screenshot(bridge, tab, out_dir, f"{step}-blocked")
         log(f"STOP at {step}: {hard}; {shot}")
-        notify("blocked", f"Naver blocked the listing at {step}", url=page.get("url"), markers=hard, screenshot=shot)
+        notify("blocked", f"Naver blocked the read at {step}", url=page.get("url"), markers=hard, screenshot=shot)
         return False
     if not human:
         return True
@@ -299,7 +299,7 @@ def check(bridge, tab, step, out_dir, summary=None):
                          url=page.get("url"), wait_s=HUMAN_WAIT_S - int(time.monotonic() - t0))
     log(f"STOP: captcha at {step} not solved in {HUMAN_WAIT_S} s")
     _set_captcha(status="timed_out", step=step, attempt=seen, after_s=HUMAN_WAIT_S)
-    notify("captcha-timeout", f"Captcha at {step} not solved in {HUMAN_WAIT_S} s; listing stopped")
+    notify("captcha-timeout", f"Captcha at {step} not solved in {HUMAN_WAIT_S} s; read stopped")
     return False
 
 

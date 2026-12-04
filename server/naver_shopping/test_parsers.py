@@ -65,6 +65,22 @@ def test_resolve_store(value, expected):
     assert refs.resolve_store(value) == expected
 
 
+@pytest.mark.parametrize("value,expected", [                 # the owner's list of candle stores, 2026-12-04
+    ("https://smartstore.naver.com/cellardoor", "https://smartstore.naver.com/cellardoor"),
+    ("https://smartstore.naver.com/247candle", "https://smartstore.naver.com/247candle"),
+    ("https://smartstore.naver.com/ioncandle_", "https://smartstore.naver.com/ioncandle_"),
+    ("https://brand.naver.com/wigglewiggle/category/9dbd65c6b0bb4337b26928cdaa2d8895?cp=1",
+     "https://brand.naver.com/wigglewiggle/category/9dbd65c6b0bb4337b26928cdaa2d8895?cp=1"),
+    ("smartstore.naver.com/noo/category/ff253725ebc1470aab5a0bae3635c6f5?x=1&cp=2",
+     "https://smartstore.naver.com/noo/category/ff253725ebc1470aab5a0bae3635c6f5?cp=2"),
+    ("https://smartstore.naver.com/noo/category/ff253725?cp=a", "https://smartstore.naver.com/noo/category/ff253725?cp=1"),
+    ("https://smartstore.naver.com/noo/best", "https://smartstore.naver.com/noo"),
+])
+def test_resolve_store_page(value, expected):
+    assert refs.resolve_store_page(value) == expected
+    assert refs.resolve_store(value) == expected.split("/category/")[0]
+
+
 @pytest.mark.parametrize("value", ["", "10352481064", "https://smartstore.naver.com/main/products/1", "https://example.com/bauato", "a b"])
 def test_resolve_store_invalid(value):
     with pytest.raises(ValueError):

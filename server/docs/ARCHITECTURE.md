@@ -33,7 +33,7 @@ All paths are relative to `server/`, which is the import root (section 11).
 |---|---|
 | `run.py` | Entry point. cheroot WSGI server on `config.HOST:config.PORT` (default `127.0.0.1:8000`), 16 threads, serving bottle's default app. |
 | `main.py` | In-process demo: calls `naver_shopping.api` directly and writes `output/*.json` relative to the CWD. |
-| `routes.py` | Mounts the 15 endpoints (`routes.ENDPOINTS`) at `/path` and `/naver-shopping/path`, plus the listing job and held listing tab routes (`routes.LISTING_PATHS`, both prefixes) and unprefixed `/` and `/health` (with the extension status). `routes.call` validates, runs, maps errors to HTTP. `routes.paginate` flattens pagination. |
+| `routes.py` | Mounts the 16 endpoints (`routes.ENDPOINTS`) at `/path` and `/naver-shopping/path`, plus the listing job and held listing tab routes (`routes.LISTING_PATHS`, both prefixes) and unprefixed `/` and `/health` (with the extension status). `routes.call` validates, runs, maps errors to HTTP. `routes.paginate` flattens pagination. |
 | `schema_fields.py` | marshmallow base schema (`unknown=RAISE`), `load_query`, field types (`RefField`, `Flag`, page fields). |
 | `scraper_errors.py` | Base taxonomy: `UpstreamError`, `Blocked(UpstreamError)`, `BadRequest`, `NotFound`. |
 | `cache.py` | In-process TTL cache, `cached_call`. |
@@ -360,7 +360,8 @@ A second use: a product page's 상품정보 rows (`ext_product.py`, `GET /produc
 search and parsed in Python (`naver_shopping/pdp.py`); it shares one adapter lock with the listing jobs
 (`listing_jobs.with_adapter`). A third (2026-11-14): a held listing tab (`ext_listing_tab.py`, `/listing-tabs`) takes
 that same lock from its open to its close, so nothing else uses the adapter while it is open, and a lock of its own
-keeps its calls in turn. Everything about it: [EXTENSION.md](EXTENSION.md); rules R-EXT-*.
+keeps its calls in turn. A fourth (2026-12-04): a store's own page opened by its link (`ext_store.py`, `/stores/page`),
+under the same lock. Everything about it: [EXTENSION.md](EXTENSION.md); rules R-EXT-*.
 
 ## 13. Naver specifics
 
@@ -405,8 +406,11 @@ surfaces.
   `api.remember_store_from_page`, the fallback of `api._product_store`). -> `naver_shopping.fetch` module docstring
   (STORE).
 - A store page's `categoryMenu` (seen 2026-12-04 on 3 pages): `storeCategoryTree` is the whole tree, `firstCategories`
-  level 1 with every product id of a hand-picked category. Read only from a page the owner saved
-  (`naver_shopping/saved_pages.py`, `/stores/categories`). -> `parsers._category_products`.
+  level 1 with every product id of a hand-picked category. Read from a page the owner saved
+  (`naver_shopping/saved_pages.py`, `/stores/categories`) or the store's page in the owner's Chrome (`ext_store.py`). ->
+  `parsers._category_products`.
+- A store page lists some of the store's products in its states: `bsProductCollection.bestProducts` (brand stores) and
+  `window.__QUERY_STATE__` (a smartstore's only ones; 3 saved `/best` pages, 2026-12-04). -> `parsers.parse_store_page_products`.
 - The brand host answers a non-brand slug with a "not operating" page.
   -> `fetch.fetch_store_page` docstring, `fetch.NOT_OPERATING_TITLE`.
 - The brand product page is server-rendered (`__PRELOADED_STATE__`); an

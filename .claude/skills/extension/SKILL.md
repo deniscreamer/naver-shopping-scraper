@@ -1,6 +1,6 @@
 ---
 name: extension
-description: The owner's Chrome adapter (extension/, the bridge ws://127.0.0.1:8765) behind /products/specs, /products/page, /listings and /listing-tabs: install or reload it, read /health `extension` (connected / disconnected / off), a held listing tab or a dead scroll's tab, the product page read, what a job does when the extension drops (job.py wait_service, RECONNECT_S), its messages and errors. Use for "расширение не подключено", "extension disconnected", "перезагрузи расширение", "Chrome закрыт", "вкладка листинга висит", "adapter busy", "listing tab gone", or when a job prints `waiting up to 15 min for the server and the extension`.
+description: The owner's Chrome adapter (extension/, the bridge ws://127.0.0.1:8765) behind /products/specs, /products/page, /stores/page, /listings and /listing-tabs: install or reload it, read /health `extension` (connected / disconnected / off), a held listing tab or a dead scroll's tab, the product page read, what a job does when the extension drops (job.py wait_service, RECONNECT_S), its messages and errors. Use for "расширение не подключено", "extension disconnected", "перезагрузи расширение", "Chrome закрыт", "вкладка листинга висит", "adapter busy", "listing tab gone", or when a job prints `waiting up to 15 min for the server and the extension`.
 ---
 
 # The Chrome adapter (extension)

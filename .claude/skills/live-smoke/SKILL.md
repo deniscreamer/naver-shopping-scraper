@@ -30,7 +30,7 @@ Procedure (repo root):
 
 Per endpoint (the script's `CALLS`): curl `/products/search`, `/products/count`, `/stores/details`, `/categories/list`,
 `/keywords/rank`, `/keywords/trend`, `/categories/trend`; box `/products/reviews`, `/catalogs/reviews`; both
-`/products/details`, `/stores/products`. Not covered: `/products/specs`, `/products/page`, `/products/reviews/selected`,
+`/products/details`, `/stores/products`. Not covered: `/products/specs`, `/products/page`, `/stores/page`, `/stores/categories`, `/products/reviews/selected`,
 listings, `/listing-tabs`, `/captcha` (the extension: `server/docs/EXTENSION.md` "How to use"; `scripts/check_setup.py`
 shows `extension` and the bridge port).
 

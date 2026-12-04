@@ -124,7 +124,7 @@ def who():
     """Who holds the adapter, for a 409: a running listing job's id, else the held listing tab, else a read."""
     with _lock:
         running = [j["id"] for j in _jobs.values() if j["status"] in ("running", "captcha")]
-    return running[0] if running else (holder or "another product page read")
+    return running[0] if running else (holder or "another page read")
 
 
 def with_adapter(read):

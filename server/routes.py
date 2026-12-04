@@ -1,4 +1,4 @@
-"""The 15 Naver Shopping endpoints. Every path is served with and without the
+"""The 16 Naver Shopping endpoints. Every path is served with and without the
 `/naver-shopping` prefix, so code generated against the hosted API on RapidAPI
 (paths like /products/details) runs unchanged against this server.
 
@@ -15,6 +15,7 @@ import config
 import ext_listing
 import ext_listing_tab
 import ext_product
+import ext_store
 import listing_jobs
 from naver_shopping import api, schemas
 from schema_fields import load_query
@@ -123,7 +124,8 @@ ENDPOINTS = [
     ("/products/reviews", schemas.ProductReviewsSchema, api.product_reviews, True),
     ("/products/reviews/selected", schemas.ProductReviewsSelectedSchema, api.product_reviews_selected, False),
     ("/stores/details", schemas.StoreSchema, api.store_details, False),
-    ("/stores/categories", schemas.StoreSchema, api.store_categories, False),
+    ("/stores/page", schemas.StorePageSchema, ext_store.store_page, False),
+    ("/stores/categories", schemas.StoreCategoriesSchema, ext_store.store_categories, False),
     ("/stores/products", schemas.StoreProductsSchema, api.store_products, False),
     ("/catalogs/reviews", schemas.CatalogSchema, api.catalog_reviews, False),
     ("/keywords/rank", schemas.KeywordsRankSchema, api.keywords_rank, True),
@@ -167,7 +169,7 @@ def listings_start():
             if listing_jobs.holder:
                 return json_response({"error": f"the adapter is held by {listing_jobs.holder}",
                                       "job_id": None}, 409)
-            return json_response({"error": "the adapter is reading a product page (/products/specs), retry shortly",
+            return json_response({"error": "the adapter is reading a product page or a store page, retry shortly",
                                   "job_id": None}, 409)
         return json_response({"error": f"a listing job is running: {e}", "job_id": str(e)}, 409)
     except listing_jobs.NoExtension:

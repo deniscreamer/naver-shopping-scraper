@@ -712,9 +712,10 @@ class StoreMenuCategory(TypedDict):
 
 
 class StoreCategories(TypedDict):
-    """/stores/categories response: read from a page the owner saved."""
+    """/stores/categories response: from a page the owner saved (saved_at), or live=true (read_at, saved_at null)."""
     store: SavedStore
-    saved_at: str
+    saved_at: str | None
+    read_at: NotRequired[str]
     count: int
     results: list[StoreMenuCategory]
 
@@ -825,6 +826,21 @@ class StoreProducts(TypedDict):
     period: StoreBestPeriod | None  # None when list == "popular"
     count: int
     results: list[StoreProduct]
+
+
+# ---- /stores/page --------------------------------------------------------------------
+
+class StorePage(TypedDict):
+    """/stores/page (ext_store.store_page): the store's own page read in the owner's Chrome."""
+    store: SavedStore
+    link: str
+    url: str
+    title: str
+    categories: list[StoreMenuCategory]
+    products: list[StoreProduct]
+    html: str
+    saved_to: str
+    read_at: str
 
 
 # ---- /catalogs/reviews --------------------------------------------------------------

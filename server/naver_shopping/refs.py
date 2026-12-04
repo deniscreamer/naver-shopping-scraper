@@ -34,6 +34,7 @@ _SLUG_RE = re.compile(r"^[A-Za-z0-9_.-]{2,60}$")
 _CATEGORY_RE = re.compile(r"^(0|5[0-9]{7})$")
 _PRODUCT_PATH_RE = re.compile(r"^/([A-Za-z0-9_.-]+)/products/([0-9]{6,14})(?:/|$)")
 _STORE_PATH_RE = re.compile(r"^/([A-Za-z0-9_.-]+)(?:/|$)")
+_STORE_CATEGORY_RE = re.compile(r"^/[^/]+/category/([A-Za-z0-9]+)/?$")
 _CATALOG_PATH_RE = re.compile(r"/catalog/([0-9]{6,14})(?:/|$)")
 
 _STORE_HOSTS = {
@@ -109,7 +110,8 @@ def resolve_store(value):
     raw = (value or "").strip()
     parsed = _url(raw)
     if parsed is None:
-        if _SLUG_RE.match(raw) and raw.lower() not in _RESERVED_SLUGS and not _DIGITS_RE.match(raw):
+        if (_SLUG_RE.match(raw) and raw.strip(".")          # ".." is the host's root, not a store
+                and raw.lower() not in _RESERVED_SLUGS and not _DIGITS_RE.match(raw)):
             return store_link(raw)
         raise ValueError("Must be a store slug (e.g. bauato) or a smartstore.naver.com / brand.naver.com "
                          "store link (https://smartstore.naver.com/<store>).")
@@ -117,10 +119,22 @@ def resolve_store(value):
     if base is None:
         raise ValueError("Must be a smartstore.naver.com or brand.naver.com store link.")
     match = _STORE_PATH_RE.match(parsed.path)
-    if not match or match.group(1).lower() in _RESERVED_SLUGS:
+    if not match or match.group(1).lower() in _RESERVED_SLUGS or not match.group(1).strip("."):
         raise ValueError("Must be a store link (https://smartstore.naver.com/<store>); the slug-less "
                          "/main/products/<id> product links carry no store.")
     return store_link(match.group(1), brand=(base == BRAND))
+
+
+def resolve_store_page(value):
+    """As resolve_store, but a link to one of the store's categories keeps it (the owner's links, 2026-12-04):
+    https://<host>/<slug>/category/<id>?cp=<page>. Other query params are dropped."""
+    link = resolve_store(value)
+    parsed = _url(value)
+    match = _STORE_CATEGORY_RE.match(parsed.path) if parsed else None
+    if not match:
+        return link
+    page = parse_qs(parsed.query).get("cp", ["1"])[0]
+    return f"{link}/category/{match.group(1)}?cp={page if re.fullmatch(r'[1-9][0-9]{0,3}', page) else 1}"
 
 
 def split_store_link(link):

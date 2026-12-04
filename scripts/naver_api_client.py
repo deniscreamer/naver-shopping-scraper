@@ -206,9 +206,16 @@ class NaverApiClient:
     def store_details(self, store: str) -> T.StoreDetails:
         return self.get("/stores/details", store=store)
 
-    def store_categories(self, store: str) -> T.StoreCategories:
-        """The store's category tree and products, from the page the owner saved (404 says where to save it)."""
-        return self.get("/stores/categories", store=store)
+    def store_page(self, store: str) -> T.StorePage:
+        """The store's own page as the owner's Chrome renders it, with its categories and products (never cached).
+        `store`: a slug, a store link or a link to one of its categories (.../category/<id>?cp=1).
+        ApiError 404 = no such store, 409 = the adapter is busy, 503 = not connected or a stop (`wall:` is final)."""
+        return self.get("/stores/page", store=store)
+
+    def store_categories(self, store: str, live: bool = False) -> T.StoreCategories:
+        """The store's category tree and products, from the page the owner saved (404 says where to save it);
+        live: from the store's page in the owner's Chrome, cached a day (errors as store_page)."""
+        return self.get("/stores/categories", store=store, live="true" if live else None)
 
     def store_products(self, store: str, list: str = "popular", period: str | None = None) -> T.StoreProducts:
         """list: popular (20) or best (30, period: realtime / daily / weekly / monthly)."""

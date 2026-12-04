@@ -30,6 +30,9 @@ FIXTURES = {
     "products_reviews_selected.json": T.SelectedReviews,
     "stores_details.json": T.StoreDetails,
     "stores_categories.json": T.StoreCategories,
+    # 2026-12-04: the routes' answers over a saved page (bauato), through a fake adapter; not yet a live capture
+    "stores_categories_live.json": T.StoreCategories,
+    "stores_page.json": T.StorePage,
     "stores_products.json": T.StoreProducts,
     "catalogs_reviews.json": T.CatalogReviews,
     "categories_list.json": T.CategoryList,

@@ -83,13 +83,14 @@ Every surface that is not the store backend uses this path (R-NAVER-2).
 
 ## R-NAVER: upstream surfaces
 
-- **R-NAVER-1 (MUST NOT)** Do not use direct HTTP for surfaces that require a page session: `search.shopping.naver.com/ns/*`, catalog pages, `smartstore.naver.com/<store>/products/<id>` (smartstore PDP), `shopping.naver.com`. In the 2026-10-23/24 probes they returned interactive verification (405/490), a login redirect or 429 (`naver_shopping/fetch.py` module docstring). Store home, category and search pages likewise redirected to login. Supported exceptions (2026-11-01, decision log): the search.shopping listing, and a smartstore product page reached by a click from that search (`/products/specs`) or from a held listing tab (`/listing-tabs`, 2026-11-14), read only in the owner's Chrome through the adapter under R-EXT-*.
+- **R-NAVER-1 (MUST NOT)** Do not use direct HTTP for surfaces that require a page session: `search.shopping.naver.com/ns/*`, catalog pages, `smartstore.naver.com/<store>/products/<id>` (smartstore PDP), `shopping.naver.com`. In the 2026-10-23/24 probes they returned interactive verification (405/490), a login redirect or 429 (`naver_shopping/fetch.py` module docstring). Store home, category and search pages likewise redirected to login. Supported exceptions (2026-11-01, decision log): the search.shopping listing, and a smartstore product page reached by a click from that search (`/products/specs`) or from a held listing tab (`/listing-tabs`, 2026-11-14), and a store's own page by its link (`/stores/page`, 2026-12-04), read only in the owner's Chrome through the adapter under R-EXT-*.
 - **R-NAVER-2 (MUST)** Source each datum from the surface that serves it, on the transport listed:
 
   | Data | Surface | Transport | Symbol |
   |---|---|---|---|
   | Search cards, total count | `ns-portal.shopping.naver.com/api/v3/shopping-paged-slot` (+ `/count`) | curl | `fetch.fetch_search`, `fetch.fetch_search_count` |
   | Store record | `smartstore.naver.com/<slug>/best` or `brand.naver.com/<slug>/best`; on a login gate (2026-11-24, decision log) the product page's `__PRELOADED_STATE__.channel` as the adapter read it | curl; the owner's Chrome | `fetch.fetch_store_page`; `api.remember_store_from_page`, `api._product_store` |
+  | Store page: category menu, its products | `smartstore.naver.com/<slug>` or `brand.naver.com/<slug>` (2026-12-04, decision log); or a page the owner saved | the owner's Chrome; none | `ext_store.read_page`; `saved_pages.read` |
   | Brand product page | `brand.naver.com/<slug>/products/<id>` | curl | `fetch.fetch_brand_product_page` |
   | DataLab | `POST datalab.naver.com/shoppingInsight/<action>.naver` | curl | `fetch.fetch_datalab` |
   | Store backend (products, contents, notice, reviews, best/popular, catalog reviews) | `brand.naver.com/n/v1|v2/*`, for ANY store including smartstore | box only | `fetch.box_get`, `fetch.box_get_many`, `fetch.box_post` |
@@ -249,13 +250,13 @@ Scope: the files listed in R-TEST-4 (including `hostenv.py`, which picks the Chr
   upstream stop rules and parsing live in Python (`ext_listing.py`, `naver_shopping/composite.py`).
 - **R-EXT-3 (MUST)** Interactive verification (captcha): notify (`notify.py`) and wait for the owner; automation never
   enters an answer. A login gate: never waited for and never typed into; the tabs are closed and the naver.com path is
-  taken again (decision 2026-11-07). An access-restriction page or a refused batch: stop, no retry (the server ends the
+  taken again (decision 2026-11-07); a store page read ends there instead (2026-12-04). An access-restriction page or a refused batch: stop, no retry (the server ends the
   session; a job may end that query, never retry it: decision 2026-11-29). One listing at a time, sequential, at page
   speed.
 - **R-EXT-4 (MUST)** Parsers are pure and tested on trimmed real captures with tracking / session fields removed
   (`fixtures/composite_*`). Captured raw answers and HARs never enter git.
 - **R-EXT-6 (MUST)** Consumers reach the extension transport only through the HTTP routes (`/listings`,
-  `/listing-tabs`, `/products/specs`), like every
+  `/listing-tabs`, `/products/specs`, `/products/page`, `/stores/page`, `/stores/categories?live=true`), like every
   other endpoint: `scripts/` never import `ext_*` / `listing_jobs` and never talk to the bridge. A new kind of data
   read through the adapter becomes a server route (or job) first.
 - **R-EXT-5 (SHOULD)** Bump the adapter version in `manifest.json` and `background.js` together on any change, and
@@ -269,6 +270,17 @@ One entry per MUST exception or rule change, newest first. Format:
 ### YYYY-MM-DD: <rule ID>: <short title>
 What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ```
+
+### 2026-12-04: R-NAVER-1, R-EXT-3, R-CACHE-1, R-TYPE-2: a store's own page by its link in the owner's Chrome (beta)
+`/stores/page` and `/stores/categories?live=true` (`ext_store.py`) open a store's link, `smartstore.naver.com/<slug>` or
+`brand.naver.com/<slug>`, through the adapter: the first page after naver.com opened by its address, not by a click. A link to one of the
+store's categories (`/category/<id>?cp=<page>`) is opened as given (the owner's list of stores has such links). Nothing else is
+opened: no `/best`, redirector or search path. A login gate ends the read (503 `wall:`), without the naver.com path of
+the product reads (2026-11-07); interactive verification waits for the owner. `/stores/page` is not cached, like
+`/products/page`: it is the page as it is now. Why: the curl store page is login-gated since 2026-11-24 and the saved page
+needs the owner's hand for every store; the owner chose the direct read (2026-12-04). Evidence: offline tests over saved
+store pages (`server/test_ext_store.py`); no live read yet, so the two consumer fixtures are the routes' answers over a
+saved page (R-TYPE-2, R-TYPE-6) until the first live read replaces them. Owner: Denis.
 
 ### 2026-11-29: R-EXT-3: a page-2 refusal ends the query in a scroll job; the refused answer is logged
 Since 2026-11-28 every sorted listing whose first batch had 50 cards was refused its batch 2 (HTTP 418, 6 of 6),

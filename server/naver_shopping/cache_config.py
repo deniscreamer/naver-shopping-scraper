@@ -24,7 +24,8 @@ STORE_CACHE = timedelta(hours=24)
 # A store record read off a product page in the owner's Chrome (no categories), the fallback while the curl
 # store page is login-gated: the same record, kept as long as the store page's.
 STORE_SEEN_CACHE = STORE_CACHE
-# The category tree of a page the owner saved: the key carries the file's time, so a new save is read at once.
+# Store category trees: the saved-page key carries the file's time so a new save is read at once; a live adapter
+# read has its own namespace so a cached day-old tree does not drive Chrome again.
 STORE_CATEGORIES_CACHE = timedelta(hours=24)
 # Popular / best rails are recomputed by Naver daily.
 STORE_PRODUCTS_CACHE = timedelta(hours=12)
