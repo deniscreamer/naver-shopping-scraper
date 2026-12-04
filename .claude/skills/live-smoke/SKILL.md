@@ -6,8 +6,8 @@ description: Run and read the live smoke of the API (scripts/smoke_endpoints.py:
 # The live smoke
 
 It reaches Naver through the running server (and may launch its Chrome): run it only on the owner's say or as part
-of a change the owner asked for, never during a job, never twice in a row on a 502 (a
-retried block raises the ban risk: ARCHITECTURE.md "13.4 Walls and blocking"). Calls run one at a time on purpose.
+of a change the owner asked for, never during a job, never twice in a row on a 502 (repeating a refused call can
+extend the restriction: ARCHITECTURE.md "13.4 Upstream restrictions"). Calls run one at a time on purpose.
 
 | Task | Doc "Section" |
 |---|---|
@@ -16,7 +16,7 @@ retried block raises the ban risk: ARCHITECTURE.md "13.4 Walls and blocking"). C
 | Which endpoint uses which transport | ENDPOINTS.md "Transports" and "How to use"; ARCHITECTURE.md "5. The two transports" |
 | What a status means, what is retried | ENDPOINTS.md "Errors (`routes.call`)"; ARCHITECTURE.md "7. Retry topology"; skill `api-error-triage` |
 | Why a 200 may prove nothing | ARCHITECTURE.md "8. Cache" (process memory, a restart empties it) |
-| A wall, a block | ARCHITECTURE.md "13.4 Walls and blocking"; OWNER_RULES.md "3. Never" |
+| An upstream stop or refusal | ARCHITECTURE.md "13.4 Upstream restrictions"; OWNER_RULES.md "3. Never" |
 
 Procedure (repo root):
 1. No job runs: `.venv/bin/python scripts/job.py status` (`no runner`). After a Chrome update also

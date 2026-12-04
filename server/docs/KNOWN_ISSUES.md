@@ -39,7 +39,7 @@ is in [ARCHITECTURE.md](ARCHITECTURE.md).
 | K | Issue | Status |
 |---|---|---|
 | K-01 | `no_viewport=True` despite a NEVER comment | open |
-| K-02 | Image/font blocking on an anti-bot target | open |
+| K-02 | Image/font blocking on a browser-backed target | open |
 | K-03 | 418 is not a refusal inside the browser | open |
 | K-04 | Transport failures counted as refusals | open |
 | K-05 | No retry for box answer errors | open |
@@ -66,22 +66,23 @@ is in [ARCHITECTURE.md](ARCHITECTURE.md).
 ### K-01 `no_viewport=True` despite a NEVER comment
 - **Status:** open: working setup, kept until an A/B says otherwise.
 - **Where:** `PatchrightDriver._main`, comment ~761 vs the launch kwargs ~860.
-- **Observed:** the comment says "NEVER no_viewport=True: its window geometry
-  is a DataDome tell", but every launch with a channel passes
+- **Observed:** the comment says "NEVER no_viewport=True: DataDome probes its
+  window geometry", but every launch with a channel passes
   `no_viewport=True`. Naver always launches with channel `"chrome"`, so this is
   the path in use.
 - **Impact:** the code contradicts its own guidance. Naver works with it
   today; whether removing it helps or hurts on Naver is untested.
 
-### K-02 Image/font blocking on an anti-bot target
+### K-02 Image/font blocking on a browser-backed target
 - **Status:** open: working setup, kept until an A/B says otherwise.
 - **Where:** `browser_client.BLOCK_RESOURCES`; `PatchrightDriver.__init__`
   comment ~703-710.
-- **Observed:** the driver comment calls image/font flag blocking
-  "Detectable by WAFs" and meant for pools that never face anti-bot sites.
-  Naver lists `"image"` and `"font"` (plus `"media"`).
-- **Impact:** a possible fingerprint signal. It works today; change only
-  with an A/B.
+- **Observed:** the driver comment notes that site scripts can observe abnormal
+  resource state (`naturalWidth` 0, missing web fonts), and recommends the flags
+  only for pools whose pages do not inspect normal image/font loading. Naver
+  lists `"image"` and `"font"` (plus `"media"`).
+- **Impact:** an observable browser-environment signal. It works today; change
+  only with an A/B.
 
 ### K-03 418 is not a refusal inside the browser
 - **Status:** open.
@@ -98,7 +99,7 @@ is in [ARCHITECTURE.md](ARCHITECTURE.md).
   `_Browser.warm` (goto exception -> `BoxRefused`).
 - **Observed:** an in-page fetch that never completed (status 0: network
   error, 30 s abort) and a failed anchor navigation both raise `BoxRefused`,
-  the same as a captcha or login wall.
+  the same as interactive verification or a login restriction.
 - **Impact:** a network blip closes Chrome and spends a rotation attempt as
   if Naver had refused; logs cannot tell the two apart.
 
@@ -288,7 +289,7 @@ either, every sidecar is read again on the next run; check one product's rows by
 - **Impact:** a collection run stops on a passing Naver error. Callers wait ~2 min and retry (twice), then skip the
   product and come back to it (scripts/COLLECT.md "Checking a run against product pages"). Since 2026-11-07 the 503's
   error starts with its kind: `naver error page:` for this one (`adapter error:` for another failed read, `wall:`
-  for a wall), so `scripts/job.py` waits and retries it and stops only on a wall; the status stays 503.
+  for an upstream stop), so `scripts/job.py` waits and retries it and stops only on `wall:`; the status stays 503.
 
 
 ### K-22 Held listing tab: limits the probes did not cover
@@ -309,9 +310,9 @@ either, every sidecar is read again on the next run; check one product's rows by
     does not come again (the list is virtualized) are not read by the tab: `job.py` reports them as `left` for the
     other mode.
   - Not seen live yet: a reopen, the drain of a product stopped mid-read, a second page load on a partial (the pilot
-    had none of them: 0 reopens, 0 partials, 0 captchas, 0 login gates).
+    had none of them: 0 reopens, 0 partials, 0 interactive-verification challenges, 0 login gates).
 - **Impact:** small so far (the pilot: 100 published of 101 taken, the one closed by translation). A scroll job
-  runs with the owner near for captchas; a stop says why and `scroll --job` resumes.
+  runs with the owner near to answer verification; a stop says why and `scroll --job` resumes.
 
 
 ## Stale references and unused code

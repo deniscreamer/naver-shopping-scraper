@@ -19,7 +19,7 @@ Read the one section your question needs.
 | a block, a 502, a retry that did or did not happen | [5 Transports](#5-the-two-transports), [6 Box mechanics](#6-box-mechanics-step-by-step), [7 Retry topology](#7-retry-topology); then [KNOWN_ISSUES.md](KNOWN_ISSUES.md) |
 | threads, slots, locks; why calls wait for each other | [4 Threading model](#4-threading-model) |
 | why a second call was cheap or stale | [8 Cache](#8-cache) |
-| a proxy, language or timezone; an env var | [9 Default identity](#9-default-identity-with-and-without-a-proxy), [10 Config and environment](#10-config-and-environment) |
+| a proxy, language or timezone; an env var | [9 Egress and locale](#9-default-egress-and-locale-with-and-without-a-proxy), [10 Config and environment](#10-config-and-environment) |
 | an import error, a test that cannot find a module | [11 Import model](#11-import-model) |
 | the owner's Chrome (listings, product pages, held listing tabs) | [12 Extension transport](#12-extension-transport-beta), then [EXTENSION.md](EXTENSION.md) |
 | what Naver does on one surface (search, store, product page, options, reviews, images, DataLab, walls) | [13 Naver specifics](#13-naver-specifics), by surface |
@@ -38,7 +38,7 @@ All paths are relative to `server/`, which is the import root (section 11).
 | `scraper_errors.py` | Base taxonomy: `UpstreamError`, `Blocked(UpstreamError)`, `BadRequest`, `NotFound`. |
 | `cache.py` | In-process TTL cache, `cached_call`. |
 | `config.py` | `PORT`, `HOST`, retry constants, box constants, proxy getters, `exit_geo`. |
-| `egress.py` | Accept-Language table and exit identity (`accept_language`, `exit_profile`, `TIMEZONE`). No network. |
+| `egress.py` | Accept-Language table and egress profile (`accept_language`, `exit_profile`, `TIMEZONE`). No network. |
 | `hostenv.py` | Container / OS detection (`IS_DOCKER`, `IS_IN_KUBERNETES`, `get_os`). |
 | `browser_client.py` | The browser box: one kept Chrome per proxy, warm-up, in-page fetch, refusal detection, `ExitPool`. |
 | `patchright_driver.py` | `PatchrightDriver`: Chrome launch, owner thread, `nav`, `get`, `request`, `close`. Inherited multi-site driver; Naver uses a small part of it. |
@@ -104,7 +104,7 @@ R-NAVER-1, R-NAVER-2.
 `fetch.fetch_search`.
 5. `fetch._portal_json` runs `once()` under `fetch._retrying`:
    - `fetch._session()` returns this thread's curl_cffi session, creating it
-     on first use (proxy, Accept-Language, widget ids, synthetic NNB cookie);
+     on first use (proxy, Accept-Language, widget ids, a locally generated NNB-format cookie);
    - GET `ns-portal.shopping.naver.com/api/v3/shopping-paged-slot` with
      `fetch._widget_headers("mobile")` and `fetch.search_params`;
    - `fetch._classify` maps the status; a body without `data` is raised as
@@ -181,9 +181,9 @@ adds a validation box call and a name search to find the store
 | Timeouts | `PAGE_TIMEOUT` 30 s, `JSON_TIMEOUT` 20 s | in-page `FETCH_TIMEOUT_MS` 30 s, owner-thread `CALL_TIMEOUT` 90 s |
 | Retry | `fetch._retrying` | `fetch._box_call` |
 
-Why the split: the store backend answers 429 to plain HTTP even with a
-browser's cookies replayed, and Naver's own shopping pages are walled. Primary
-record: the `browser_client` and `naver_shopping.fetch` module docstrings.
+Why the split: the store backend requires a same-origin page session and answered 429 to plain HTTP even with copied
+browser cookies. Naver's own shopping pages likewise require their page flow. Primary record: the `browser_client`
+and `naver_shopping.fetch` module docstrings.
 
 ## 6. Box mechanics, step by step
 
@@ -196,13 +196,13 @@ record: the `browser_client` and `naver_shopping.fetch` module docstrings.
    longer than `BROWSER_IDLE`) and takes its lock.
 3. **Launch** (only when no Chrome is open). `browser_client._launch` builds
    `PatchrightDriver(proxy, headless=False, geoip_timezone=bool(proxy), block_resources=["image","font","media"])`:
-   - throwaway profile dir (`tempfile.mkdtemp`), removed on `close`;
+   - temporary profile dir (`tempfile.mkdtemp`), removed on `close`;
    - channel `"chrome"` (always in a container; `PATCHRIGHT_CHANNEL` on a host);
    - images and fonts blocked by Chrome flags (`--blink-settings=imagesEnabled=false`,
      `--disable-remote-fonts`); media blocked by the one abort-only regex
      route from `url_blocking.compile_block_re`;
    - with a proxy: `--force-webrtc-ip-handling-policy=disable_non_proxied_udp`,
-     and Chrome's background hosts (`CHROME_BACKGROUND_HOSTS`) bypass the
+     and Chrome's background hosts (`CHROME_BACKGROUND_HOSTS`) connect directly rather than through the
      proxy;
    - locale and timezone as process settings (section 9);
    - the launched processes are recorded by pid-diff for force-kill on close.
@@ -215,7 +215,7 @@ record: the `browser_client` and `naver_shopping.fetch` module docstrings.
    `nid.naver.com` URL, a status in `REFUSE_STATUSES` (403, 405, 429, 490),
    a `WALL_MARKERS` hit in the first 8000 chars, or no `__PRELOADED_STATE__`
    in the HTML. R-BOX-2.
-5. **Call.** `_Browser.fetch_one` strips identity headers
+5. **Call.** `_Browser.fetch_one` removes headers that Chrome manages itself
    (`_clean_headers`, `_DROP_PREFIXES`), leaving `fetch.BOX_HEADERS`, then
    calls `driver.get` or `driver.request`. These run `_FETCH_JS` through
    `page.evaluate`, which patchright runs in an isolated world by default
@@ -223,7 +223,7 @@ record: the `browser_client` and `naver_shopping.fetch` module docstrings.
    scripts cannot see the call. The fetch uses `credentials:'include'`,
    `referrer=ANCHOR`, `referrerPolicy:'strict-origin-when-cross-origin'` and
    `AbortSignal.timeout(30 s)`; Chrome adds its own sec-* headers, cookies and
-   TLS fingerprint. The JS never throws; it returns
+   TLS/HTTP settings. The JS never throws; it returns
    `{ok,status,url,body,headers,error}`, wrapped as `FetchResponse`.
    R-BOX-3, R-BOX-4, R-BOX-5, R-BOX-8.
 6. **Batch.** A `urls=[...]` call (`box_get_many`) runs the URLs one after
@@ -252,7 +252,7 @@ record: the `browser_client` and `naver_shopping.fetch` module docstrings.
 
 Each curl call has its own budget, so an endpoint that makes several calls
 (search + count, the four DataLab calls of `categories_trend`) retries each
-one separately. With the default single exit, rotation re-mints the same
+one separately. With the default single exit, rotation selects the same
 proxy URL; the retry gets a fresh Chrome and profile on the same exit.
 Rules: R-HTTP-4, R-ERR-3. Gaps: KNOWN_ISSUES K-03 to K-06, K-10.
 
@@ -282,9 +282,9 @@ The two bundles are why details + reviews on one product, or store details
 + store products on one store, cost one upstream fetch for the shared part.
 R-ARCH-7.
 
-## 9. Default identity, with and without a proxy
+## 9. Default egress and locale, with and without a proxy
 
-`NAVER_SHOPPING_PROXY` is the only identity input. Both getters
+`NAVER_SHOPPING_PROXY` is the only egress input. Both getters
 (`config.naver_shopping_proxy`, `config.naver_shopping_browser_proxy`) read it.
 
 | | No proxy (default) | Proxy set |
@@ -300,7 +300,7 @@ Locale and timezone go to the Chrome process (`--lang`, `--accept-lang`,
 `timezone_id`. Primary record: the comments in `PatchrightDriver.__init__`
 and `PatchrightDriver._main`. R-BOX-6.
 
-A Korean identity therefore needs a Korean exit: for Chrome via the geo
+Korean locale and timezone settings therefore need a Korean exit: for Chrome via the geo
 lookup, for curl only via a `__cr.kr` tag in the URL. The no-proxy default is
 what the code is run with today.
 
@@ -310,11 +310,11 @@ what the code is run with today.
 |---|---|---|
 | `PORT` | `config.PORT` (import) | listen port, default 8000 |
 | `API_HOST` | `config.HOST` (import, `config.listen_host`) | listen address, default `127.0.0.1`; `0.0.0.0` = every interface (before 2026-11-15) |
-| `NAVER_SHOPPING_PROXY` | `config.naver_shopping_proxy` (when a thread builds its curl session, `fetch._session`), `config.naver_shopping_browser_proxy` (when the box mints or rotates an exit, `fetch._EXITS`) | proxy for curl and Chrome; set before start; also read into `config.NAVER_SHOPPING_PROXY` at import, which nothing uses (K-15) |
+| `NAVER_SHOPPING_PROXY` | `config.naver_shopping_proxy` (when a thread builds its curl session, `fetch._session`), `config.naver_shopping_browser_proxy` (when the box creates or rotates an egress session, `fetch._EXITS`) | proxy for curl and Chrome; set before start; also read into `config.NAVER_SHOPPING_PROXY` at import, which nothing uses (K-15) |
 | `PATCHRIGHT_CHANNEL` | `PatchrightDriver._main` | browser channel on a host; ignored in a container (always `"chrome"`, see `patchright_driver._in_container`) |
 | `PATCHRIGHT_EXECUTABLE` | `PatchrightDriver._main` | used only when the channel resolves to `""` |
 | `PATCHRIGHT_LANG` | `PatchrightDriver.__init__` | language fallback when no exit profile gives one |
-| `PATCHRIGHT_DIRECT_HOSTS` | `patchright_driver._DEFAULT_DIRECT_HOSTS` (import) | hosts that bypass the proxy; default `CHROME_BACKGROUND_HOSTS` |
+| `PATCHRIGHT_DIRECT_HOSTS` | `patchright_driver._DEFAULT_DIRECT_HOSTS` (import) | hosts connected directly rather than through the proxy; default `CHROME_BACKGROUND_HOSTS` |
 | `PATCHRIGHT_BROWSERFORGE_OS` | `PatchrightDriver._main` | only with `browserforge=True`, which `browser_client._launch` never sets |
 | `ENV` | `hostenv.IS_PRODUCTION` | nothing reads it (K-14) |
 | `DISPLAY` | `patchright_driver._ensure_display` | Linux without it: shared Xvfb is started |
@@ -350,16 +350,16 @@ creates `output/` at import) and checks the mounted routes (`test_routes_mounted
 
 ## 12. Extension transport (beta)
 
-A third transport for what neither curl nor the box can read: the search.shopping listing, which needs a
-one-time bot-defence token per call that only the page mints. The owner's own Chrome runs a thin adapter
-(`extension/`), `ext_bridge.py` drives it over a local WebSocket, `ext_listing.py` walks naver.com -> 쇼핑 -> search
-like a person, sorts it by 리뷰 많은순 with a click (the owner 2026-11-21) and lets the page load the batches. The API
-serves it as listing jobs (`listing_jobs.py`, `POST /listings`); `run.py` starts the bridge. A second use: a
-product page's 상품정보 rows (`ext_product.py`, `GET /products/specs`), reached by a click from the search and parsed
-in Python (`naver_shopping/pdp.py`); it shares one adapter lock with the listing jobs (`listing_jobs.with_adapter`).
-A third (2026-11-14): a held listing tab (`ext_listing_tab.py`, `/listing-tabs`) takes that same lock from its open to
-its close, so nothing else uses the adapter while it is open, and a lock of its own keeps its calls in turn.
-Everything about it: [EXTENSION.md](EXTENSION.md); rules R-EXT-*.
+A third transport for page-dependent data that neither curl nor the box reads: the search.shopping listing. Its
+requests are initiated by the loaded Naver page with page-generated request context. The owner's own Chrome runs a
+thin adapter (`extension/`), `ext_bridge.py` connects to it over a local WebSocket, and `ext_listing.py` follows the
+visible UI path naver.com -> 쇼핑 -> search, selects 리뷰 많은순 with a click (the owner 2026-11-21) and lets the page
+load the batches. The API serves it as listing jobs (`listing_jobs.py`, `POST /listings`); `run.py` starts the bridge.
+A second use: a product page's 상품정보 rows (`ext_product.py`, `GET /products/specs`), reached by a click from the
+search and parsed in Python (`naver_shopping/pdp.py`); it shares one adapter lock with the listing jobs
+(`listing_jobs.with_adapter`). A third (2026-11-14): a held listing tab (`ext_listing_tab.py`, `/listing-tabs`) takes
+that same lock from its open to its close, so nothing else uses the adapter while it is open, and a lock of its own
+keeps its calls in turn. Everything about it: [EXTENSION.md](EXTENSION.md); rules R-EXT-*.
 
 ## 13. Naver specifics
 
@@ -369,8 +369,8 @@ A new upstream fact gets a dated comment at the code that handles it and one
 line here, under its surface (R-NAVER-4).
 
 How to use: find the surface the call or page belongs to below, read its
-lines, then the code comment each one names. Walls and blocks on any surface
-are under "Walls and blocking", with pointers to the lines of the other
+lines, then the code comment each one names. Upstream restrictions on any surface
+are under "Upstream restrictions", with pointers to the lines of the other
 surfaces.
 
 ### 13.1 Search: the ns-portal widget (curl)
@@ -386,9 +386,9 @@ surfaces.
   comment; `api.SEARCH_MAX_CARDS` (a documentation constant, never read).
 - ns-portal answers `{}` when the widget headers are refused.
   -> `fetch._portal_json` comment.
-- Since 2026-10-29 ns-portal answers 418 without a naver.com cookie; one
-  synthetic NNB per session passes; one NNB from several exits was refused.
-  -> `fetch._session` comment, `fetch.nnb_cookie`.
+- Since 2026-10-29 ns-portal answers 418 without a naver.com cookie; one locally generated NNB-format value per
+  session passes; one NNB value shared across several exits was refused. -> `fetch._session` comment,
+  `fetch.nnb_cookie`.
 - ns-portal ignores an open-ended price range. -> `api.OPEN_MAX_PRICE`
   comment (probed 2026-10-29).
 - Category filters take a two-digit depth prefix (`04` + id for a level-4 category). -> `api._category_filter`
@@ -411,8 +411,8 @@ surfaces.
 
 ### 13.3 Store backend `brand.naver.com/n/*` (box): the product record
 
-- Store backend `brand.naver.com/n/*` answers 429 to any plain HTTP client,
-  even with replayed cookies; it answers inside a real brand page, for any
+- Store backend `brand.naver.com/n/*` answers 429 to plain HTTP clients,
+  even with copied browser cookies; it answers inside a real brand page, for any
   store. -> `browser_client` module docstring; `naver_shopping.fetch` module
   docstring (BOX).
 - The store backend answers an empty or unknown entity with 204, 400, 404 or
@@ -426,15 +426,16 @@ surfaces.
 - A seller's regional fee can be text only, `deliveryInfo.differentialFeeByArea` ("제주 도서산간 10,000", "8000"),
   with `area2ExtraFee` / `area3ExtraFee` empty (seen 2026-11-06, 3 of 40 sets). -> `parsers._delivery` comment.
 
-### 13.4 Walls and blocking
+### 13.4 Upstream restrictions
 
-- Naver's own shopping pages (search.shopping/ns, catalog pages, smartstore
-  product page, shopping.naver.com) serve WtmCaptcha 405/490, a login
-  redirect or a 429 page. -> `naver_shopping.fetch` module docstring.
-- Elsewhere: ns-portal's 418 without a naver.com cookie (13.1); the store backend's 429 to plain
-  HTTP and 419 to `validation-products` (13.3, 13.6); a product page opened directly goes to the login page, Naver's
-  internal-error page (K-21) and the login gate reset (13.5); a category page needs a login (13.7). The
-  search.shopping bot defence (token, 418, captcha, ban): [EXTENSION.md](EXTENSION.md#why-an-adapter-at-all).
+- Naver's own shopping pages (search.shopping/ns, catalog pages, smartstore product page, shopping.naver.com) returned
+  interactive verification (WtmCaptcha 405/490), a login redirect or a 429 page in direct-transport probes. ->
+  `naver_shopping.fetch` module docstring.
+- Elsewhere: ns-portal's 418 without a naver.com cookie (13.1); the store backend's 429 to plain HTTP and 419 to
+  `validation-products` (13.3, 13.6); a product page opened directly goes to the login page, Naver's internal-error
+  page (K-21) and the login gate reset (13.5); a category page needs a login (13.7). The search.shopping
+  page-generated request context, HTTP 418, interactive verification and access restrictions:
+  [EXTENSION.md](EXTENSION.md#why-an-adapter-at-all).
 
 ### 13.5 Product page in the owner's Chrome (extension)
 
@@ -534,7 +535,7 @@ surfaces.
   -> `ext_listing.DEFAULT` comment (the `sort=default` read, the owner 2026-12-02).
 - 2026-12-02 08:35-09:28Z, three hours after those refusals: the same query in the page's own order read batch 1 (46
   cards, has_more true) and batch 2 (50). The owner's reading: a 418 batch is the end of what Naver serves that tab
-  for that query, not a ban; the remedy is fewer batches (a wider title screen or query). -> scripts/JOB_AGENT.md "A
+  for that query, not a network-wide restriction; the remedy is fewer batches (a wider title screen or query). -> scripts/JOB_AGENT.md "A
   refused listing batch (HTTP 418)".
 - A category page (`search.shopping.naver.com/ns/category/<display id>`: 10000123 스포츠/레저, 10000404 골프, 10002591 골프클럽;
   display ids, not the 500xxxxx leaves) sends the owner's Chrome without a Naver login to nid.naver.com, by the menu

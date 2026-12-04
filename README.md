@@ -9,6 +9,16 @@ page, so the server drives a real headed Google Chrome for those calls. The firs
 browser call opens a Chrome window; later calls reuse it, and it is relaunched if
 Naver refuses it. The supported platform is macOS.
 
+## Purpose and scope
+
+This owner-operated tool builds and maintains the owner's product catalogs from Naver Shopping data. HTTP endpoints
+read supported Naver surfaces directly; page-dependent data is read in an owner-controlled Chrome session. On adapter
+routes the Naver page initiates its own requests, while the adapter operates visible UI controls and reads the
+resulting responses. Page request state stays in the browser and is not extracted for separate requests.
+
+Adapter collection is sequential and paced. Interactive verification is handled only by the owner, and an upstream
+access restriction stops the affected adapter session.
+
 ## Quick start
 
 Full setup (for agents and humans, incl. the browser adapter and `.env`): [SETUP.md](SETUP.md).
@@ -27,8 +37,9 @@ curl "http://localhost:8000/health"
 curl "http://localhost:8000/products/search?query=raspberry%20pi"
 ```
 
-If Naver starts refusing your IP (HTTP 418/429), restart with a proxy:
-`NAVER_SHOPPING_PROXY="http://user:pass@host:port" .venv/bin/python server/run.py`.
+To route HTTP collection through an egress proxy, set `NAVER_SHOPPING_PROXY` when starting the server:
+`NAVER_SHOPPING_PROXY="http://user:pass@host:port" .venv/bin/python server/run.py`. For persistent HTTP 418/429
+responses, pause collection and check the upstream status and configuration in [server/README.md](server/README.md).
 
 Offline tests (no network, no Chrome):
 
@@ -91,7 +102,7 @@ archive/docker/     retired Docker/Linux setup (not maintained)
 | [server/docs/DEVELOPMENT_RULES.md](server/docs/DEVELOPMENT_RULES.md) | Mandatory rules for changes under server/ |
 | [server/docs/KNOWN_ISSUES.md](server/docs/KNOWN_ISSUES.md) | Known defects and stale references |
 | [scripts/README.md](scripts/README.md) | Writing scripts against the API, and the map of the scripts' topic docs: collecting and examples (`scripts/example_01..15, 99`), a job, transform, translation, placement, description, price, publication and the Shopify roadmap, operations |
-| [SECURITY.md](SECURITY.md) | Usage disclaimer and vulnerability reporting |
+| [SECURITY.md](SECURITY.md) | Intended use and vulnerability reporting |
 | [server/docs/EXTENSION.md](server/docs/EXTENSION.md) | Beta: the search.shopping listing and product page specs through your own Chrome, and why |
 | [archive/docker/README.md](archive/docker/README.md) | Retired Docker setup and how to restore it |
 

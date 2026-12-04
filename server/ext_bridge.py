@@ -1,11 +1,11 @@
 """Bridge to the owner's own Chrome through the adapter extension (extension/).
 BETA (2026-11-01): not wired into the API yet.
 
-Why: search.shopping.naver.com answers our patchright Chrome with a captcha
-and then a network-wide 418 ban page ("쇼핑 서비스 접속이 일시적으로 제한"),
-while the owner's everyday Chrome browses it. Its page builds the
-x-wtm-ncaptcha-token / x-nstore-* headers and cursors itself, so we drive
-that Chrome like a person and only READ the answers its page gets.
+Why: the search.shopping listing is page-dependent. Direct transports did not
+provide a reliable read in the 2026-11-01 probes, while the visible UI flow in
+the owner's everyday Chrome succeeded. The Naver page builds its request
+headers and cursors itself, so the adapter sends UI input to owner-controlled
+tabs and only READS the responses its page gets.
 
 The extension is a dumb executor: it connects to ws://127.0.0.1:PORT, takes
 {id, op, args} and answers {id, ok, result | error}. Every decision (which

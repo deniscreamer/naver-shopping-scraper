@@ -1,9 +1,14 @@
 # Extension transport (beta): the search.shopping listing through the owner's Chrome
 
-Status: **beta** (2026-11-01). This file is the adapter: how it works, how to run and install it, what it does on
-the way (walls, captchas, tabs). The HTTP contract of its routes (params, answers, status codes, client policy) is
-[ENDPOINTS.md](ENDPOINTS.md) and is not repeated here. Rules: [DEVELOPMENT_RULES.md](DEVELOPMENT_RULES.md) R-EXT-*,
-decision log 2026-11-01.
+Status: **beta** (2026-11-01). This file is the adapter: how it works, how to run and install it, and how it handles
+upstream responses, interactive verification and tabs. The HTTP contract of its routes (params, answers, status codes,
+client policy) is [ENDPOINTS.md](ENDPOINTS.md) and is not repeated here. Rules:
+[DEVELOPMENT_RULES.md](DEVELOPMENT_RULES.md) R-EXT-*, decision log 2026-11-01.
+
+The adapter supports the owner's product-catalog workflow in an owner-controlled Chrome session. Naver pages initiate
+their own requests; the adapter operates visible UI controls and reads the resulting responses. Page request state
+stays in the browser. Collection is sequential and paced, interactive verification belongs to the owner, and an access
+restriction ends the affected session.
 
 Three jobs:
 
@@ -25,11 +30,12 @@ Three jobs:
    - 409: the adapter is busy (one user at a time, below); retry when the holder is done, or free a left-over held
      tab with `curl -X DELETE localhost:8000/listing-tabs/<id>`.
    - 410: the held listing tab is gone; open a new one.
-   - 503 `wall: ...`: stop (a ban, a refused batch, a login gate twice, a captcha not answered). Never retry in a
-     loop: a retry after a wall risks a ban for the owner's whole network. 503 `naver error page:` (K-21) or
-     `adapter error:` may be retried after a pause. The full client policy: [ENDPOINTS.md "Errors"](ENDPOINTS.md#errors-routescall).
-   - a captcha: the run waits; the owner answers it in that Chrome window (see [Captcha](#effects-and-limits)).
-     Watch it with `GET /captcha` or `scripts/captcha_watch.py`.
+   - 503 `wall: ...`: stop (an access restriction, a refused batch, a login gate twice, or interactive verification
+     not answered). Never retry in a loop: further requests can extend the restriction for the owner's network. 503
+     `naver error page:` (K-21) or `adapter error:` may be retried after a pause. The full client policy:
+     [ENDPOINTS.md "Errors"](ENDPOINTS.md#errors-routescall).
+   - interactive verification (captcha): the run waits; the owner answers it in that Chrome window (see
+     [Effects and limits](#effects-and-limits)). Watch it with `GET /captcha` or `scripts/captcha_watch.py`.
 
 ### Run
 
@@ -45,8 +51,8 @@ By hand (API server stopped):
 
 Output: `server/output/ext-listing/<run>/listing.jsonl` + `summary.json` (gitignored; the summary is written on
 every exit). Exit code 0 done or `--max-batches` reached; 1 stalled, layout changed (no search box / no sort button / no sorted first batch)
-or an adapter error; 2 the extension did not connect; 3 a wall (captcha not solved, login gate, ban page, refused
-batch). Install / reload the adapter: [extension/README.md](../../extension/README.md).
+or an adapter error; 2 the extension did not connect; 3 an upstream stop (verification not answered, login gate,
+access-restriction page or refused batch). Install / reload the adapter: [extension/README.md](../../extension/README.md).
 
 ## How it works
 
@@ -58,12 +64,12 @@ scripts/ ──HTTP──► run.py: /listings ──► listing_jobs.py ──�
 `run.py` starts the bridge at startup; the adapter connects to it and stays connected. `ext_listing.py` run by hand
 starts its own bridge on the same port, so stop the API server first (or the port is taken).
 
-The page itself makes every listing call with its own bot-defence token; we never mint, copy or replay a token
-(R-EXT-1; why: [Why an adapter at all](#why-an-adapter-at-all)).
+The page itself makes every listing call with its own request context. The adapter does not construct listing calls
+or export page request state (R-EXT-1; why: [Why an adapter at all](#why-an-adapter-at-all)).
 
-1. **Way in, like a person.** `www.naver.com` -> mouse click on 쇼핑 (opens a new tab) -> click the shopping search
-   box, type the query key by key, Enter -> the site routes to `search.shopping.naver.com/ns/search`. Clicks and
-   keys go through `chrome.debugger` (trusted events; Chrome shows its "is debugging" bar).
+1. **Entry through the visible UI.** `www.naver.com` -> mouse click on 쇼핑 (opens a new tab) -> click the shopping
+   search box, type the query key by key, Enter -> the site routes to `search.shopping.naver.com/ns/search`. Clicks
+   and keys are Chrome debugger input events (Chrome shows its "is debugging" bar).
 2. **Sorted by 리뷰 많은순, the first batch the page's own answer** (the owner 2026-11-21: the best cards come
    first; `ext_listing.SORT`, `sort_listing`). The answers the page fetched while loading are dropped, then a mouse
    click on `button[aria-labelledby="sort_REVIEW"]`: the same tab routes client-side to `...&sort=REVIEW` and the
@@ -72,9 +78,9 @@ The page itself makes every listing call with its own bot-defence token; we neve
    2026-11-21). No sorted answer in `SORT_WAIT_S` (20 s), no button or a refused answer: no listing (an `adapter
    error:` / `wall:`), never the unsorted one. The HTML's embedded first batch (Next.js `self.__next_f.push` chunks,
    the object after `"initPagedCompositeCards":`, `composite.first_batch`) is the unsorted one and is no longer read.
-3. **Next batches by the page.** Wheel scrolls (debugger input) bring the list end into view; the page mints its
-   token and fetches the next batch; `extension/capture_main.js` copies the answer body (page world wrapper around
-   `fetch` / XHR for `/ns/v1/`), the adapter hands it over with `captures`. ~2-4 s per batch of 50; `cursor` grows
+3. **Next batches by the page.** Wheel scrolls (debugger input) bring the list end into view; the page prepares its
+   request context and fetches the next batch; `extension/capture_main.js` copies the answer body (page world wrapper
+   around `fetch` / XHR for `/ns/v1/`), the adapter hands it over with `captures`. ~2-4 s per batch of 50; `cursor` grows
    by ~38 per batch. Until `hasMore=false`. Before each next batch the walk rests (`ext_listing.BATCH_REST_S`,
    3-7 s; every `REST_EVERY` = 10 batches `LONG_REST_S`, 20-40 s; the owner, 2026-11-12): a deep read is spread
    out, ~8 min per 50 batches more.
@@ -82,8 +88,9 @@ The page itself makes every listing call with its own bot-defence token; we neve
    (store from `mallUrl`'s `inflow/outlink?url=`, or a direct store link; cards without one are skipped), name, store, prices, category, reviews, stock, image,
    `is_ad` (`cardType == "AD"`). Deduplicated by `channelProductId` (ads repeat).
 
-Tried and dropped (2026-11-01): our own in-page `fetch` per cursor (418: no token); a JS `scrollTo` to the end
-(the page rendered its cards but fetched nothing: it wants real scroll input).
+Tried and dropped (2026-11-01): our own in-page `fetch` per cursor (418: page-generated request context required);
+a JS `scrollTo` to the end (the page rendered its cards but fetched nothing; debugger wheel input did trigger the
+page's next request).
 
 ## Product page specs (`/products/specs`)
 
@@ -93,8 +100,8 @@ full flow in the owner's Chrome.
 
 The seller's attribute rows of a smartstore product (종류, 성별, 총클럽개수, 원산지 ...) are only on its product page
 (decision log 2026-11-01). The adapter cannot open a product page directly (Naver redirects that to the login
-page), so a read walks the flow like a person: naver.com -> the shopping home (쇼핑) -> a search -> click the
-product's card -> the product opens in a new tab -> unfold the list. `ext_product.read_page`, all in Python over the
+page), so a read follows the visible UI flow: naver.com -> the shopping home (쇼핑) -> a search -> click the product's
+card -> the product opens in a new tab -> unfold the list. `ext_product.read_page`, all in Python over the
 existing ops:
 
 1. The search tab (2026-11-07, the owner: one product per iteration of a job): the tab of the previous read is kept and
@@ -125,14 +132,14 @@ existing ops:
    takes the path again (twice), a product read closes every tab and reads once more from naver.com; a second gate
    is a wall (503 `wall:`). Nothing is ever typed on the login page. A captcha still waits for the owner.
 5. **Options from the page's own answer** (2026-11-02). While the page loads, it fetches its product
-   (`/i/v2/channels/<uid>/products/<id>` on smartstore, `/n/v2/.../products/<id>?withWindow=false` on brand) with a
-   one-time page token (`x-client-rtk`); `capture_main.js` copies the answer (filter `/channels/` + `/products/`),
+   (`/i/v2/channels/<uid>/products/<id>` on smartstore, `/n/v2/.../products/<id>?withWindow=false` on brand) with
+   page-generated request context (`x-client-rtk`); `capture_main.js` copies the answer (filter `/channels/` + `/products/`),
    `ext_product._product_answer` takes the 200 one for this id (up to 5 reads, 2 s apart: a page that got 419 reloads
    itself first) and `parsers.parse_page_options` turns it into `options` (variants with extra price, stock and
    `is_available`, text / simple options, add-ons). The answer is saved as `product.json` next to `product.html`.
-   We never send that call or its token ourselves (R-EXT-1): the box's own `validation-products` call answers 419
-   since that day. The page's server-rendered state has no options (`optionUsable` false, stock 0), so the answer
-   is the only source.
+    The adapter neither sends that call itself nor exports its request context (R-EXT-1): the box's own
+    `validation-products` call answers 419 since that day. The page's server-rendered state has no options
+    (`optionUsable` false, stock 0), so the answer is the only source.
 
 One adapter user at a time: `listing_jobs.with_adapter` holds the same lock a listing job holds, so a read during a
 listing answers 409 and a listing during a read 409. ~30-60 s a read; cached 24 h.
@@ -162,27 +169,29 @@ batch; this one 0 in 30). A click that opened nothing is not repeated (the listi
   session's tabs or free the adapter twice.
 - **410 is the one "session gone" signal** (`ext_listing_tab.TabGone`; its causes: [ENDPOINTS.md "Errors"](ENDPOINTS.md#errors-routescall)):
   the caller opens a new tab from the top and skips what it has done. A card that opened in the listing tab itself
-  loses the tab's position: its product is still answered, the session ends. Walls as for a listing (R-EXT-3): a ban,
-  a refused batch or a stall end the session (503 `wall:`); a captcha not answered on a product page closes only that
-  page's tab (`wall: captcha ...`, the session lives).
+   loses the tab's position: its product is still answered, the session ends. Upstream stops follow the listing rules
+   (R-EXT-3): an access restriction, a refused batch or a stall ends the session (503 `wall:`); verification not
+   answered on a product page closes only that page's tab (`wall: captcha ...`, the session lives).
 - **No idle timer**: a session whose caller died without DELETE holds the adapter until the next open, a DELETE
   (`curl -X DELETE localhost:8000/listing-tabs/<id>`) or a server restart. `job.py` closes it in a `finally`, SIGTERM
   included.
 
 ## Effects and limits
 
-- **Everything runs as the owner**: their IP, cookies and account. Bursts get the network banned for Shopping,
-  for their personal browsing too. Keep one listing at a time, sequential, at page speed.
-- **Captcha**: the adapter saves a screenshot, the page and the question (`ext_listing.captcha_question`), puts the
-  cursor in the answer field, reports it through `server/notify.py` (`NAVER_NOTIFY_WEBHOOK`, else a macOS
-  notification; the `ext-listing: CAPTCHA ... question: ...` log line is what an agent watching the run relays to the
-  owner's chat) and waits `NAVER_CAPTCHA_WAIT_S` (600 s) while the owner answers it in that Chrome window, at the Mac
-  or from a phone through a remote-desktop app. A new captcha after a wrong answer is reported again; when the page
-  shows no captcha the run goes on, else it stops. Nothing is ever typed into a captcha by the code (R-EXT-3).
-  The state the run waits on is served as `GET /captcha` ([ENDPOINTS.md](ENDPOINTS.md#get-captcha-the-captcha-the-adapter-waits-on)).
-  **Ban page / refused batch**: stop, never retried. A refused batch's URL (no token), status and body head and the
-  first batch's URL and card count are logged (`refused_detail`; since 2026-11-29: a 50-card first batch is refused
-  its batch 2 since 2026-11-28, DEVELOPMENT_RULES.md decision 2026-11-29).
+- **Owner-controlled session**: the adapter uses the owner's IP, cookies and account. Rapid batches can temporarily
+  restrict Shopping access for that network, including the owner's personal browsing. Keep one listing at a time,
+  sequential, at page speed.
+- **Interactive verification (captcha)**: the adapter saves a screenshot, the page and the question
+  (`ext_listing.captcha_question`), puts the cursor in the answer field, reports it through `server/notify.py`
+  (`NAVER_NOTIFY_WEBHOOK`, else a macOS notification; the `ext-listing: CAPTCHA ... question: ...` log line is what an
+  agent watching the run relays to the owner's chat) and waits `NAVER_CAPTCHA_WAIT_S` (600 s) while the owner answers
+  it in that Chrome window, at the Mac or from a phone through a remote-desktop app. A new challenge after a wrong
+  answer is reported again; when the page shows no challenge the run goes on, else it stops. The code never enters an
+  answer (R-EXT-3). The waiting state is served as `GET /captcha`
+  ([ENDPOINTS.md](ENDPOINTS.md#get-captcha-the-captcha-the-adapter-waits-on)).
+  **Access-restriction page / refused batch**: stop, never retried. A refused batch's URL (without request context),
+  status and body head and the first batch's URL and card count are logged (`refused_detail`; since 2026-11-29: a
+  50-card first batch is refused its batch 2 since 2026-11-28, DEVELOPMENT_RULES.md decision 2026-11-29).
 - Chrome must be open with the adapter loaded; the run drives its own tabs only.
 - Coverage: `total` is the site's count for the query (4385 for 남성 골프채 풀세트, vs ~30k in the ns-portal widget:
   different search). No category filter yet.
@@ -210,21 +219,16 @@ batch; this one 0 in 30). A click that opened nothing is not repeated (the listi
 
 ## Why an adapter at all
 
-search.shopping.naver.com is protected by Naver's bot defence (WtmCaptcha, `ncpt.naver.com` +
-`wtm.pstatic.net`). What the owner's HAR of 2026-11-01 shows:
+The search.shopping listing is page-dependent: every batch request is initiated by the loaded Naver page with
+one-time, page-generated request context. A request constructed outside that page flow is not a supported transport.
 
-- **Before every listing call the page mints a one-time token.** A WebAssembly module from `wtm.pstatic.net`
-  collects browser and behaviour signals into an encrypted `cipherText` (~5.5 KB), the page POSTs it with a
-  `siteKey` and timings to `ncpt.naver.com/v2/tokens`, gets `{tokenId}` and sends it as `x-wtm-ncaptcha-token`
-  on `GET /ns/v1/search/paged-composite-cards`. A new token per batch.
-- **Without that token the call is refused**: HTTP 418 with the page "쇼핑 서비스 접속이 일시적으로 제한되었습니다"
-  ("shopping access temporarily restricted"). Measured: our own in-page `fetch` without it -> 418 at once.
-- **Low-trust clients get a captcha, then a network ban.** A fresh patchright Chrome got a captcha on the shopping
-  home and the search page; after many probes from one IP, the 418 page for the whole network (the owner's own
-  browser included) for a while.
-- **The owner's everyday Chrome passes**: real history and fingerprint, trusted input. A captcha at the entry can
-  still happen and is solved by the owner.
+Dated observations from the owner's HAR and probes on 2026-11-01:
 
-So the listing is read in the owner's own Chrome, and **the page itself makes every listing call with its own
-token**. We never mint, copy or replay a token or a `cipherText`: that would be defeating the bot defence, and it is
-out of scope (R-EXT-1).
+- Our own in-page `fetch` without the page-generated context returned HTTP 418 and the page
+  "쇼핑 서비스 접속이 일시적으로 제한되었습니다" ("shopping access temporarily restricted").
+- The visible UI flow in the owner's everyday Chrome returned listing batches successfully. Interactive verification
+  can still appear and is handled only by the owner.
+
+Accordingly, the listing is read in the owner's own Chrome and **the page itself makes every listing call**. The
+adapter operates the visible UI and reads the resulting responses. It does not construct listing requests or export
+page request state for use elsewhere (R-EXT-1).

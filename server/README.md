@@ -17,7 +17,7 @@ Docs: [docs/ENDPOINTS.md](docs/ENDPOINTS.md) (HTTP contract), [docs/DEVELOPMENT_
 |---|---|
 | Install the venv and the dependencies (a new machine: [../SETUP.md](../SETUP.md)) | [Install](#install) |
 | Start the server, change the port or bind address, check it is up | [Run](#run) |
-| Chrome window, profile, identity, stopping the server on a Mac | [macOS](#macos) |
+| Chrome window, profile, locale and timezone, stopping the server on a Mac | [macOS](#macos) |
 | An env var (`PORT`, `API_HOST`, `NAVER_SHOPPING_PROXY`, `PATCHRIGHT_*`), the `.env` file | [Environment variables](#environment-variables) |
 | The offline suite, the import smoke | [Tests](#tests) |
 | The live smoke after a transport or browser change (`scripts/smoke_endpoints.py`) | [Tests](#tests) |
@@ -69,9 +69,9 @@ The server runs natively on macOS; this is the supported setup (verified on Pyth
   later calls reuse the warmed window and take well under a second. Leave the window alone while the server runs.
 - **No virtual display.** `patchright_driver._ensure_display` starts Xvfb only on Linux without `DISPLAY`;
   on macOS it does nothing. `pyvirtualdisplay` stays in `requirements.txt` but is never imported on a Mac.
-- **Throwaway profile.** Every launch gets a fresh profile under the system temp dir (`tempfile.mkdtemp`, prefix
+- **Temporary profile.** Every launch gets a fresh profile under the system temp dir (`tempfile.mkdtemp`, prefix
   `patchright-profile-`), removed when Chrome closes; your own Chrome profile is never touched.
-- **Identity.** Without a proxy Chrome keeps the Mac's own locale and timezone. With a proxy, the timezone goes to
+- **Locale and timezone.** Without a proxy Chrome keeps the Mac's own settings. With a proxy, the timezone goes to
   the Chrome process as `TZ` and the language as `--accept-lang` (macOS Chrome ignores `--lang` for its UI, which
   does not matter for Naver); see `PatchrightDriver._main`.
 - Stop the server with Ctrl+C. There is no shutdown hook: Chrome exits with the patchright driver process, but
@@ -89,7 +89,7 @@ Set them in the shell or in the repo-root `.env` (copy [../.env.example](../.env
 |---|---|---|
 | `PORT` | `config.PORT` (import time) | Listen port, default 8000. |
 | `API_HOST` | `config.HOST` (import time, `config.listen_host`) | Listen address, default `127.0.0.1` (2026-11-15: the routes have no auth and drive a Chrome). `0.0.0.0` = every interface, the old bind. Restart to change. |
-| `NAVER_SHOPPING_PROXY` | `config.naver_shopping_proxy` (when a per-thread curl session is built, `fetch._session`), `config.naver_shopping_browser_proxy` (when the box mints a Chrome exit, `fetch._EXITS`) | Set before start; restart to change. One proxy URL for both curl and Chrome. Unset = this machine's IP, which Naver normally answers. With it set, Chrome looks up the exit's geo through the proxy (`config.exit_geo`, ip-api.com) and takes its timezone and language from it. Use a sticky proxy. The module constant `config.NAVER_SHOPPING_PROXY` is read but unused. |
+| `NAVER_SHOPPING_PROXY` | `config.naver_shopping_proxy` (when a per-thread curl session is built, `fetch._session`), `config.naver_shopping_browser_proxy` (when the box creates a Chrome egress session, `fetch._EXITS`) | Set before start; restart to change. One proxy URL for both curl and Chrome. Unset = this machine's IP, which Naver normally answers. With it set, Chrome looks up the exit's geo through the proxy (`config.exit_geo`, ip-api.com) and takes its timezone and language from it. Use a sticky proxy. The module constant `config.NAVER_SHOPPING_PROXY` is read but unused. |
 | `PATCHRIGHT_CHANNEL` | `PatchrightDriver._main` | Chrome channel on a host (default `chrome`). Ignored inside a container (`patchright_driver._in_container`), where it is always `chrome`. Empty string opts out of channels (experiments only). |
 | `PATCHRIGHT_EXECUTABLE` | `PatchrightDriver._main`, `patchright_driver.chrome_version` | Browser binary; used for launch only when the channel resolves to empty. |
 | `PATCHRIGHT_LANG` | `PatchrightDriver.__init__` | Chrome language fallback when the exit profile gives none (i.e. no proxy, or a proxy with no known country). |
@@ -101,8 +101,8 @@ flags they set), `LOCALAPPDATA` (Windows browser probe), `DISPLAY` (Linux Xvfb),
 (`hostenv.IS_DOCKER` is always False on darwin). All other settings (retries, Chrome slots, box attempts) are
 constants in `config.py`.
 
-Default identity without a proxy: curl sends `Accept-Language` for the US (`egress.DIRECT_COUNTRY`), and Chrome
-keeps the host's own locale and timezone.
+Default egress and locale without a proxy: curl sends `Accept-Language` for the US (`egress.DIRECT_COUNTRY`), and
+Chrome keeps the host's own locale and timezone.
 
 ## Tests
 

@@ -49,9 +49,10 @@ What a row means (`check_setup.py` prints OK / WARN / FAIL; WARNs never block RE
 - `browser extension connected` FAIL `disconnected`: Chrome closed or adapter not loaded or not reloaded; wait ~30 s.
   `off`, or `bridge port 8765` FAIL: the bridge did not start (port 8765 taken, `lsof -nP -iTCP:8765`, or
   `websockets` missing); the server log says `extension bridge not started`.
-- `Naver over plain HTTP` 418/429/502: this IP is refused: wait, or the operator sets `NAVER_SHOPPING_PROXY`.
-  `Naver through the server Chrome` FAIL: read the status with skill `api-error-triage`; never retry a wall in a loop.
+- `Naver over plain HTTP` 418/429/502: the current egress session is refused: wait and review the upstream and proxy
+  configuration with the operator (`NAVER_SHOPPING_PROXY`). `Naver through the server Chrome` FAIL: read the status
+  with skill `api-error-triage`; never retry a `wall:` response in a loop.
 
 Needs the operator: any password, key or webhook value (they paste it into `.env` or the key file themselves); the
-clicks in `chrome://extensions`; a captcha or a cold Chrome profile (browse naver.com once); repo access. No store
+clicks in `chrome://extensions`; interactive verification or a cold Chrome profile (browse naver.com once); repo access. No store
 action belongs to setup; anything that publishes or changes products waits for the owner (scripts/OWNER_RULES.md).

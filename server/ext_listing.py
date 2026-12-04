@@ -5,19 +5,21 @@ Chrome, and why not a direct fetch: server/docs/EXTENSION.md.
     .venv/bin/python server/ext_listing.py "남성 골프채 풀세트"
     .venv/bin/python server/ext_listing.py "남성 골프채 풀세트" --max-batches 20 --out golf-mens
 
-Path, like a person (2026-11-01): www.naver.com -> mouse click on 쇼핑 (it
-opens a new tab) -> click the shopping search box, type the query key by key,
-Enter -> search.shopping.naver.com/ns/search -> a click on 리뷰 많은순 (SORT,
-the owner 2026-11-21): the first batch is the page's own sorted answer; every next batch is loaded by the PAGE when the wheel
-scrolls to the end of the list, and the adapter copies the page's own
-paged-composite-cards answer. Until hasMore=false or --max-batches.
+Visible UI path (2026-11-01): www.naver.com -> mouse click on 쇼핑 (it opens a
+new tab) -> click the shopping search box, type the query key by key, Enter ->
+search.shopping.naver.com/ns/search -> a click on 리뷰 많은순 (SORT, the owner
+2026-11-21): the first batch is the page's own sorted answer; every next batch
+is loaded by the PAGE when the wheel scrolls to the end of the list, and the
+adapter copies the page's own paged-composite-cards answer. Until hasMore=false
+or --max-batches.
 
-Walls: a captcha is reported (notify.py) and waited for HUMAN_WAIT_S while
-the human solves it in that Chrome window; a ban page ("접속이 일시적으로 제한",
-HTTP 418) or any refused batch stops the run, never retried. A login gate
-(nid.naver.com) is never waited for (the owner 2026-11-07: there is no account;
-the naver.com -> 쇼핑 path again resets the session): check raises LoginGate,
-open_search closes its tabs and takes the path again (LOGIN_RESETS times).
+Upstream stops: interactive verification is reported (notify.py) and waited for
+HUMAN_WAIT_S while the owner answers it in that Chrome window; an
+access-restriction page ("접속이 일시적으로 제한", HTTP 418) or any refused batch
+stops the run, never retried. A login gate (nid.naver.com) is never waited for
+(the owner 2026-11-07: there is no account; the naver.com -> 쇼핑 path again
+resets the session): check raises LoginGate, open_search closes its tabs and
+takes the path again (LOGIN_RESETS times).
 
 Output under server/output/ext-listing/<run>/:
   listing.jsonl  one line per unique Naver store product (composite.listing_row
@@ -25,7 +27,8 @@ Output under server/output/ext-listing/<run>/:
   summary.json   counts, last cursor, total, stop reason
 summary.json is written on every exit. Exit code: 0 done or --max-batches reached;
 1 stalled, layout changed (no search box / no first batch) or an adapter error;
-2 the extension did not connect; 3 a wall (captcha not solved, login gate after the resets, ban page, refused batch).
+2 the extension did not connect; 3 an upstream stop (verification not answered,
+login gate after the resets, access-restriction page or refused batch).
 """
 import argparse
 import base64
@@ -91,8 +94,8 @@ SORT_PARAM = {"REVIEW": "sort=RECOMMEND_REVIEW"}   # the page's own batch reques
 SORT_WAIT_S = 20
 # 2026-11-29 (the Boston bags' scroll): since 2026-11-28 every sorted listing whose first batch had 50 cards was refused
 # its batch 2 (HTTP 418), 6 of 6; every one with 47 cards read on (4 of 4); before, both read on (20 and 30 runs). The
-# refused answer's URL (no token: the token is a request header, never read, R-EXT-1), status and the start of its body
-# are logged and kept (refused_detail) to tell a page-2 refusal from a ban page or a stray request.
+# refused answer's URL (request context is a header and is never read, R-EXT-1), status and the start of its body
+# are logged and kept (refused_detail) to tell a page-2 refusal from an access-restriction page or a stray request.
 BODY_HEAD = 300
 
 
@@ -119,7 +122,7 @@ def first_batch_note(capture, parsed):
 
 
 def sort_listing(bridge, tab, out_dir, sort=SORT):
-    """The search tab re-sorted as a person does (a click on the sort button) -> ([its first batch, ...], None) or
+    """The search tab re-sorted through its visible sort button -> ([its first batch, ...], None) or
     (None, why). The answers the page fetched while loading (the unsorted order) are dropped first; only answers of
     the sorted requests are kept. No sorted answer in SORT_WAIT_S, a missing button or a refused answer: no listing
     (never the unsorted one in its place)."""
@@ -255,8 +258,9 @@ def walls(bridge, tab):
 
 
 def check(bridge, tab, step, out_dir, summary=None):
-    """True to go on. Waits HUMAN_WAIT_S for a human on a captcha; False on a ban; raises LoginGate on a login page.
-    summary["status"] reads "captcha" while it waits (the HTTP job shows it)."""
+    """True to go on. Waits HUMAN_WAIT_S for the owner to answer interactive verification; False on an access
+    restriction; raises LoginGate on a login page. summary["status"] reads "captcha" while it waits (the HTTP job
+    shows it)."""
     summary = summary if summary is not None else {}
     page, hard, human = walls(bridge, tab)
     log(f"[{step}] {page.get('url')} title={page.get('title')!r}")
@@ -389,9 +393,9 @@ def _open_search(bridge, query, out_dir, summary, opened):
 
 
 def search_again(bridge, tab, query, out_dir):
-    """A new search typed into an open search page's own box, as a person does (clear, type, Enter): the same tab
-    shows the results for `query`. -> True, or False when the tab is not a usable search page (gone, another page,
-    no box); a wall raises / returns like check (LoginGate; False on a ban is reported by the caller's check)."""
+    """A new search entered into an open search page's own box (clear, type, Enter): the same tab shows the results
+    for `query`. -> True, or False when the tab is not a usable search page (gone, another page, no box); an upstream
+    stop raises / returns like check (LoginGate; False on an access restriction is reported by the caller's check)."""
     url = next((t.get("url") or "" for t in bridge.call("tabs") or [] if t.get("tabId") == tab), "")
     if "search.shopping.naver.com" not in url:
         return False

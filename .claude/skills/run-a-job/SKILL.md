@@ -14,7 +14,7 @@ for the task, the whole doc only for an unusual stop.
 | Preflight | "1. Before" |
 | Start (scroll; the old mode `new` + `run`) | "2. Start" |
 | Watch: the cadence, `job.py watch` and its exit codes, `job.py report`, a done line | "3. Watch" |
-| A `STOP`, a captcha, a wait, `failed`, `busy` | "What stops, and who acts" |
+| A `STOP`, interactive verification, a wait, `failed`, `busy` | "What stops, and who acts" |
 | Stop, resume, restart after a code change | "4. Stop and resume" |
 | `review due`, drafts, the look after a run | "5. After", "Draft first" |
 | `duplicate_of`, `replaced`, `replace_skipped`, `--dedupe` | `scripts/DEDUPE.md`, "What a job's events mean" |
@@ -43,14 +43,15 @@ Steps:
    query, e.g. `wedge-sets`; the stamp `date -u +%Y%m%dT%H%M%SZ`).
 3. Watch with `.venv/bin/python scripts/job.py watch --job <id> --every 20` in the background (no hand-made polling
    loop; it takes no lock and never restarts the runner). It returns once, with an exit code: 0 the next 20 published
-   (report briefly from `job.py report --job <id>`), 3 STOP, 4 waiting / a long network wait, 5 a captcha not
-   answered, 6 a listing tab reopen, 7 done, 8 no runner, 9 `--timeout`; relay its one line, then run it again with
-   the `--from N` the line ends with (`next --from N`: nothing logged meanwhile is lost; not after 7). A pending
-   captcha is not in the job's log until its 600 s wait expired: run `.venv/bin/python scripts/captcha_watch.py`
-   beside the job (or `--once`) and relay its question to the owner. What each stop means and who acts: JOB_AGENT.md
-   "What stops, and who acts" (the log line: `tail` the log).
-4. Resume: `job.py scroll --job <id>` (`run` for an old-mode job), only after a stop the owner cleared. After a
-   captcha or a ban in the last 24 h: a small count (JOB_AGENT.md "4. Stop and resume").
+   (report briefly from `job.py report --job <id>`), 3 STOP, 4 waiting / a long network wait, 5 interactive
+   verification not answered, 6 a listing tab reopen, 7 done, 8 no runner, 9 `--timeout`; relay its one line, then run
+   it again with the `--from N` the line ends with (`next --from N`: nothing logged meanwhile is lost; not after 7).
+   Pending verification is not in the job's log until its 600 s wait expired: run
+   `.venv/bin/python scripts/captcha_watch.py` beside the job (or `--once`) and relay its question to the owner. What
+   each stop means and who acts: JOB_AGENT.md "What stops, and who acts" (the log line: `tail` the log).
+4. Resume: `job.py scroll --job <id>` (`run` for an old-mode job), only after a stop the owner cleared. After
+   interactive verification or an access restriction in the last 24 h: a small count (JOB_AGENT.md "4. Stop and
+   resume").
 5. `review due` (drafts): skill `visual-review` with the printed commands; activation: skill `store-actions`.
 
 Read: `.venv/bin/python scripts/job.py status [--job <id>] [--json]` (now), `job.py report [--job <id>] [--event E]

@@ -1,15 +1,18 @@
 # Security Policy
 
-## Disclaimer
+## Intended use
 
-By using this software, you agree to comply with all applicable local and international laws related to data scraping, copyright, and privacy. The developers will not be held liable for any misuse of this software. It is the user's sole responsibility to ensure adherence to all relevant laws and to use the software in an ethical and legal manner.
+This software is intended for owner-operated product-data collection and catalog maintenance. Users are responsible
+for complying with applicable laws, copyright and privacy obligations, and for collecting and using data within the
+permissions that apply to them.
 
 ## 1. Reporting a Vulnerability
 
 If you have discovered a security vulnerability, report it privately to the repository maintainers (for example through the hosting platform's private vulnerability reporting). Do not open a public issue for it.
 
-## 2. Use at Your Own Risk
+## 2. Provided as Is
 
-This project is provided for ethical and legal purposes only. It must be used in compliance with all relevant local and international laws and is not intended for unauthorized or illegal use.
+The user is responsible for how they configure and use the project and for assessing the requirements that apply to
+their data sources and catalog workflow. The developers accept no liability for how the software is used.
 
 The information in this `SECURITY.md` is provided "as is," without any kind of warranty.

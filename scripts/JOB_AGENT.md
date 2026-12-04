@@ -218,8 +218,8 @@ macOS notification. Nothing for a refusal (2), Ctrl+C (130) or a run cut by `--i
 
 | Seen | What the job did | You |
 |---|---|---|
-| `STOP ... wall:` (ban page, login gate twice, a captcha not answered 6 times), or `STOP ... 502 ... blocked the request` (after the client's two retries, 10 s and 30 s) | stopped, nothing marked | tell the owner; resume only after they say so, with a small count ([4. Stop and resume](#4-stop-and-resume)) |
-| a pending captcha: `captcha_watch: CAPTCHA #<n> at <step>: <question> ...` (`scripts/captcha_watch.py`, `GET /captcha`, or the server log's `ext-listing: CAPTCHA ...`); nothing in the job's log yet | waits `NAVER_CAPTCHA_WAIT_S` (600 s) for the owner to answer it in Chrome | relay the question to the owner at once; never answer it (server/docs/EXTENSION.md, Effects and limits, Captcha) |
+| `STOP ... wall:` (access-restriction page, login gate twice, interactive verification not answered 6 times), or `STOP ... 502 ... blocked the request` (after the client's two retries, 10 s and 30 s) | stopped, nothing marked | tell the owner; resume only after they say so, with a small count ([4. Stop and resume](#4-stop-and-resume)) |
+| pending interactive verification: `captcha_watch: CAPTCHA #<n> at <step>: <question> ...` (`scripts/captcha_watch.py`, `GET /captcha`, or the server log's `ext-listing: CAPTCHA ...`); nothing in the job's log yet | waits `NAVER_CAPTCHA_WAIT_S` (600 s) for the owner to answer it in Chrome | relay the question to the owner at once; never answer it (server/docs/EXTENSION.md, Effects and limits) |
 | `a captcha was not answered in time` | reads again: the owner is asked again (up to 6 times) | relay it to the owner |
 | `network down (...): try N in S s` (Shopify or every model provider unreachable) | tries the product again after ~30 s, doubled up to 15 min; after 2 h the run stops | nothing; a `STOP` after it: tell the owner, `run` once the network is back |
 | `waiting up to 15 min for the server and the extension` | waits, then goes on by itself | ask the owner to open Chrome / start the server |
@@ -246,7 +246,7 @@ macOS notification. Nothing for a refusal (2), Ctrl+C (130) or a run cut by `--i
 `run` in this table means the resume command of the job's mode: `run` (old mode) or `scroll --job <id>` (scroll),
 section 4.
 
-A captcha is answered by the owner in Chrome while the read waits; a login page is reset by the server
+Interactive verification is answered by the owner in Chrome while the read waits; a login page is reset by the server
 (naver.com again), never waited for. The owner learns of it from the notification (`server/notify.py`); you, from
 `scripts/captcha_watch.py`.
 
@@ -259,7 +259,7 @@ A captcha is answered by the owner in Chrome while the read waits; a login page 
   skipped, ~20-40 s a done batch) after any stop: nothing is lost, done products are not read again. After a `STOP`
   the table above says whether the owner must clear it first. A runner killed without a `STOP` (kill -9, a power
   cut) shows `no runner`, `finished: False` and no new stop event: resume the same way (skill `recover-state`).
-- After a captcha or a ban in the last 24 h: a small count, up to 50 ([Two ways to run a job](#two-ways-to-run-a-job-which-one-when)).
+- After interactive verification or an access restriction in the last 24 h: a small count, up to 50 ([Two ways to run a job](#two-ways-to-run-a-job-which-one-when)).
   `scroll --job <id>` keeps the job's own count (it reads no other flag): with more than 50 left, ask the owner
   first. The old mode: `job.py run --items 50`.
 - Stop a runner: its pid is in `job.py status` (`running (pid N)`: the pid is alive and is the runner that wrote
@@ -387,7 +387,7 @@ copy of a live product and `on` would have closed all 20; the owner said yes, `o
   without a job, one search page load: `curl -X POST "localhost:8000/listing-tabs?query=<urlencoded>"`, read `total`,
   then `curl -X DELETE localhost:8000/listing-tabs/<id>`. A scroll job writes it into `job.json` (`total`). A listing
   whose top is already in the shop is scrolled past at ~10 s a batch (the pilot: 12 batches with 0-3 new products).
-- **After a captcha or a ban in the last 24 h**: either mode, only with a small `--count` (up to 50).
+- **After interactive verification or an access restriction in the last 24 h**: either mode, only with a small `--count` (up to 50).
 
 ### The query: what a listing holds (2026-11-14, 50002788)
 
@@ -405,10 +405,10 @@ ways to run a job; pick by what the run is for:
   and ~13% real sets with no gender: lefty, unisex), 1 non-set published (a club cover). More review after the run.
 - Anything doubtful that was published: `review_suspects.py` lists it (see "After").
 
-### A refused listing batch (HTTP 418): the listing's end, not a ban (the owner, 2026-12-02)
+### A refused listing batch (HTTP 418): the listing's end, not a network-wide restriction (the owner, 2026-12-02)
 
 The owner's rule: a listing batch Naver answers HTTP 418 (the page "쇼핑 서비스 접속이 일시적으로 제한되었습니다") is
-how the server ends the list it serves this tab for this query, not a ban of the machine. The job takes it as the
+how the server ends the list it serves this tab for this query, not a restriction of the whole machine. The job takes it as the
 query's end (the rows read are kept, nothing retried), and the fix is on our side: need fewer batches, or read
 another list. The listing's `total` (4,322 for 캐릭터 골프 헤드커버) is not what Naver will serve: it can end after one
 batch. Twice it was solved by widening, not by waiting:
@@ -428,9 +428,11 @@ What to do, in order (a scroll job prints the 418 as `page 2 refused` / `batch N
    run again; done products are skipped.
 2. **The sorted first batch refused** (리뷰 많은순, nothing read): `--unsorted` (the page's own order; `sort=default`).
 3. **The first batch of the page's own order refused too, or every query refused at once**: the whole network is
-   restricted (server/docs/EXTENSION.md "Without that token"); every new probe keeps it so. Stop reading listings, tell
-   the owner, try one query again after some hours (on 2026-12-02 the same query read on three hours later).
-4. **A ban page, a captcha, a login gate twice**: not this rule: a STOP as before ("What stops, and who acts").
+   restricted (server/docs/EXTENSION.md "Why an adapter at all"); further probes can prolong the restriction. Stop
+   reading listings, tell the owner, try one query again after some hours (on 2026-12-02 the same query read on three
+   hours later).
+4. **An access-restriction page, interactive verification, a login gate twice**: not this rule: a STOP as before
+   ("What stops, and who acts").
 Never: retry a refused batch, probe many queries in a row to find one that reads, or scroll by hand on Naver.
 
 ## Never

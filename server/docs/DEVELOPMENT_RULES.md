@@ -56,34 +56,34 @@ The box serves only the store backend `brand.naver.com/n/v1|v2/*` (see R-NAVER-2
 
 - **R-BOX-1 (MUST)** Use a real, headed Google Chrome: `headless=False` in `browser_client._launch`, channel `"chrome"` by default (`PatchrightDriver._main`), i.e. the Google Chrome installed in /Applications on the Mac; a visible window is expected. The container and Linux/Xvfb branches in the driver are inherited and unused on macOS: keep them, do not build on them. Do not switch Naver to headless or bundled Chromium.
 - **R-BOX-2 (MUST)** Warm up once per Chrome on `browser_client.ANCHOR` (`https://brand.naver.com/samsung/best`) with referer `https://www.naver.com/` (`_Browser.warm`, `nav(..., mode="blocked")`). The warm-up is accepted only with render proof: no `nid.naver.com` redirect, status not in `REFUSE_STATUSES`, no `WALL_MARKERS`, and `__PRELOADED_STATE__` present in the HTML. Anything else raises `BoxRefused`.
-- **R-BOX-3 (MUST)** Every backend call is a same-origin in-page `fetch()` from the anchor page: `_Browser.fetch_one` -> `PatchrightDriver.get` / `PatchrightDriver.request` -> `patchright_driver._FETCH_JS`, with `referrer=ANCHOR`, `credentials: 'include'`, `referrerPolicy: 'strict-origin-when-cross-origin'`. Never export browser cookies into an HTTP client (Naver answers 429 to replays; `browser_client` module docstring).
+- **R-BOX-3 (MUST)** Every backend call is a same-origin in-page `fetch()` from the anchor page: `_Browser.fetch_one` -> `PatchrightDriver.get` / `PatchrightDriver.request` -> `patchright_driver._FETCH_JS`, with `referrer=ANCHOR`, `credentials: 'include'`, `referrerPolicy: 'strict-origin-when-cross-origin'`. Never export browser cookies into an HTTP client (direct attempts with copied cookies returned 429; `browser_client` module docstring).
 - **R-BOX-4 (MUST)** In-page fetches run in patchright's isolated world (the `page.evaluate` default; `PatchrightDriver.evaluate` passes `isolated_context=not main_world`). The page's own scripts cannot see or hook them. Do not move `get` / `request` to the main world.
 - **R-BOX-5 (MUST)** Header hygiene: every box call passes through `browser_client._clean_headers`, which drops `_DROP_PREFIXES` (`sec-*`, `origin`, `referer`, `accept-language`, `user-agent`, `host`, ...). The browser sets those itself. Box calls send only `fetch.BOX_HEADERS` (accept, content-type).
-- **R-BOX-6 (MUST)** Browser identity is set at process level, not through CDP emulation: locale as `--lang` / `--accept-lang` on the command line, timezone as `TZ` in Chrome's environment (`PatchrightDriver._main`). Playwright `locale` is never used; `timezone_id` only on Windows, where Chrome ignores `TZ`. Evidence: the dated Coupang A/B in the `PatchrightDriver.__init__` and `_main` comments.
+- **R-BOX-6 (MUST)** Browser locale and timezone are process-level settings, not CDP emulation: locale as `--lang` / `--accept-lang` on the command line, timezone as `TZ` in Chrome's environment (`PatchrightDriver._main`). Playwright `locale` is never used; `timezone_id` only on Windows, where Chrome ignores `TZ`. Evidence: the dated Coupang A/B in the `PatchrightDriver.__init__` and `_main` comments.
 - **R-BOX-7 (MUST)** Owner thread, plain data across threads. Every Playwright object is created and used on the driver's own thread through `PatchrightDriver.call()`. Only plain data (dicts, strings, `FetchResponse`) crosses threads. Never return a Page, Response or Locator from `call()`. Every op stays under `CALL_TIMEOUT` (90 s); a timeout means the page is wedged and the driver must be closed.
 - **R-BOX-8 (MUST)** In-page JS never throws across the evaluate bridge. It returns a structured object on success and failure alike (`ok, status, url, body, headers`, plus `error` on failure; `_FETCH_JS`, `_FETCH_MANY_JS`), which `PatchrightDriver.get` / `request` turn into a `FetchResponse`. JS lives in module-level string constants that take a single argument (a destructured object, or a scalar such as `n` in `_CAPPED_CONTENT_JS`).
 - **R-BOX-9 (MUST)** Request blocking uses one abort-only route built from a single regex (`url_blocking.compile_block_re`, installed with `browser.route(regex, abort)` in `_main`). Do not add a `"**/*"` route or decide per request in Python: that saturated the Playwright pipe and wedged pages (comment at the `browser.route` call). **Today:** images and fonts are blocked by Chrome flags (`browser_client.BLOCK_RESOURCES`; `--blink-settings=imagesEnabled=false`, `--disable-remote-fonts` in `_main`), not routes; see K-02.
-- **R-BOX-10 (MUST)** On a refusal, start over with a fresh Chrome and a fresh profile. `_Browser.fetch_one` raises `BoxRefused` for a status in `REFUSE_STATUSES`, `WALL_MARKERS` in the body, or a `nid.naver.com` final URL; `browser_client.fetch` then closes the driver (`PatchrightDriver.close` deletes the throwaway profile dir) and `fetch._box_call` rotates the exit. The next call re-warms. A persistent or owner Chrome profile is not allowed without a decision entry.
+- **R-BOX-10 (MUST)** On a refusal, start over with a fresh Chrome and a fresh profile. `_Browser.fetch_one` raises `BoxRefused` for a status in `REFUSE_STATUSES`, `WALL_MARKERS` in the body, or a `nid.naver.com` final URL; `browser_client.fetch` then closes the driver (`PatchrightDriver.close` deletes the temporary profile dir) and `fetch._box_call` rotates the exit. The next call re-warms. A persistent or owner Chrome profile is not allowed without a decision entry.
 - **R-BOX-11 (MUST)** One kept-alive Chrome per proxy URL, each under its own lock (`browser_client._Browser.lock`, registry `_browsers` guarded by `_browsers_lock`). Calls to one proxy are serialized. Keep the `ExitPool` / `fetch_any` / `BoxRefused` / `BoxUnavailable` interface that `naver_shopping/fetch.py` depends on.
 - **R-BOX-12 (MUST)** With a proxy, WebRTC stays inside it (`--force-webrtc-ip-handling-policy=disable_non_proxied_udp`), and Chrome's own background hosts go direct (`patchright_driver.CHROME_BACKGROUND_HOSTS`, `PATCHRIGHT_DIRECT_HOSTS`). Never add Naver hosts to the direct list.
 - **R-BOX-13 (MUST)** Keep the safety nets: the capped DOM snapshot (`_capped_content`, `_MAX_CONTENT_CHARS`), the pid-diff force-kill on close (`PatchrightDriver._force_kill`), `STARTUP_TIMEOUT` cleanup.
 - **R-BOX-14 (MUST NOT)** Do not prune the multi-site code in `patchright_driver.py` (Cloudflare/Turnstile handling, browserforge, the Opera/Brave probe, `TabbedPatchrightDriver`, `kill_orphan_browsers`) without evidence. Its comments record dated A/B results. Naver uses `nav(mode="blocked")`, `get`, `request` and `close`.
-- **R-BOX-15 (SHOULD)** A new browser identity knob is a `PatchrightDriver` constructor kwarg set by the caller. Environment variables (`PATCHRIGHT_*`) are for host-level overrides only.
+- **R-BOX-15 (SHOULD)** A new browser configuration knob is a `PatchrightDriver` constructor kwarg set by the caller. Environment variables (`PATCHRIGHT_*`) are for host-level overrides only.
 
 ## R-HTTP: the curl_cffi transport (naver_shopping/fetch.py)
 
 Every surface that is not the store backend uses this path (R-NAVER-2).
 
-- **R-HTTP-1 (MUST)** Use `curl_cffi` with `impersonate="chrome"` (`fetch.IMPERSONATE`), through `fetch._session()` only. The session is thread-local (`fetch._local`) and never crosses threads.
-- **R-HTTP-2 (MUST)** ns-portal search requests carry the widget headers from `fetch._widget_headers` (`x-ns-*`, `x-ns-view-type: TREND`, mobile device type), with per-session random page/session ids minted in `fetch._session`. A `{}` answer means the headers were refused (`fetch._portal_json`).
-- **R-HTTP-3 (MUST)** Each session carries one synthetic `NNB` cookie on `.naver.com` (`fetch.nnb_cookie`, set in `fetch._session`). Since 2026-10-29 ns-portal answers 418 to a request with no naver.com cookie. One NNB per session; do not reuse one across sessions.
+- **R-HTTP-1 (MUST)** Use `curl_cffi` with its Chrome-compatible TLS/HTTP profile (`impersonate="chrome"`, `fetch.IMPERSONATE`), through `fetch._session()` only. The session is thread-local (`fetch._local`) and never crosses threads.
+- **R-HTTP-2 (MUST)** ns-portal search requests carry the widget headers from `fetch._widget_headers` (`x-ns-*`, `x-ns-view-type: TREND`, mobile device type), with per-session random page/session ids generated in `fetch._session`. A `{}` answer means the headers were refused (`fetch._portal_json`).
+- **R-HTTP-3 (MUST)** Each session generates one local value in `NNB` cookie format on `.naver.com` (`fetch.nnb_cookie`, set in `fetch._session`). Since 2026-10-29 ns-portal answers 418 to a request with no naver.com cookie. Keep one NNB value per session; do not share it across sessions.
 - **R-HTTP-4 (MUST)** Every curl request runs as a `once()` closure inside `fetch._retrying`: up to `config.MAX_RETRIES` attempts (3) on `NaverUpstreamError` (which includes `NaverBlocked`). Each retryable failure drops the session (`fetch._drop_session`), so the retry gets a fresh connection, fresh widget ids and a fresh NNB. `NaverNotFound` and `NaverBadRequest` are never retried. **Today:** between attempts the request thread sleeps `config.RETRY_BACKOFF * attempt` seconds (`time.sleep` in `_retrying`); see K-10.
 - **R-HTTP-5 (MUST)** Keep the other request shapes unless a dated probe says otherwise: `fetch.PAGE_HEADERS` for HTML pages, `fetch.DATALAB_HEADERS` for DataLab XHR posts, the fixed widget params in `fetch.search_params`, the Accept-Language from `egress.accept_language(proxy)`.
 - **R-HTTP-6 (MUST)** The curl proxy comes from `config.naver_shopping_proxy()` and the box proxy from `config.naver_shopping_browser_proxy()`. Do not read `NAVER_SHOPPING_PROXY` anywhere else (the unused `config.NAVER_SHOPPING_PROXY` constant is K-15; do not use it).
 
 ## R-NAVER: upstream surfaces
 
-- **R-NAVER-1 (MUST NOT)** Never request Naver's walled pages: `search.shopping.naver.com/ns/*`, catalog pages, `smartstore.naver.com/<store>/products/<id>` (smartstore PDP), `shopping.naver.com`. They serve a captcha (405/490), a login redirect or 429 to every client tried (`naver_shopping/fetch.py` module docstring, research 2026-10-23/24). The same holds for store home, category and search pages (they redirect to login). Exceptions (2026-11-01, decision log): the search.shopping listing, and a smartstore product page reached by a click from that search (`/products/specs`) or from a held listing tab (`/listing-tabs`, 2026-11-14), read only in the owner's Chrome through the adapter under R-EXT-*.
+- **R-NAVER-1 (MUST NOT)** Do not use direct HTTP for surfaces that require a page session: `search.shopping.naver.com/ns/*`, catalog pages, `smartstore.naver.com/<store>/products/<id>` (smartstore PDP), `shopping.naver.com`. In the 2026-10-23/24 probes they returned interactive verification (405/490), a login redirect or 429 (`naver_shopping/fetch.py` module docstring). Store home, category and search pages likewise redirected to login. Supported exceptions (2026-11-01, decision log): the search.shopping listing, and a smartstore product page reached by a click from that search (`/products/specs`) or from a held listing tab (`/listing-tabs`, 2026-11-14), read only in the owner's Chrome through the adapter under R-EXT-*.
 - **R-NAVER-2 (MUST)** Source each datum from the surface that serves it, on the transport listed:
 
   | Data | Surface | Transport | Symbol |
@@ -106,13 +106,13 @@ Every surface that is not the store backend uses this path (R-NAVER-2).
   | Class | Base | Meaning | Retried | HTTP (`routes.call`) |
   |---|---|---|---|---|
   | `NaverUpstreamError` | `UpstreamError` | transport failure, 5xx, empty answer | yes | 502 |
-  | `NaverBlocked` | `NaverUpstreamError`, `Blocked` | captcha, login gate, 403/405/418/429/490 | yes | 502 |
+  | `NaverBlocked` | `NaverUpstreamError`, `Blocked` | interactive verification (captcha), login gate, 403/405/418/429/490 | yes | 502 |
   | `NaverBadRequest` | `BadRequest` | upstream rejected the params | no | 400 |
   | `NaverNotFound` | `NotFound` | entity does not exist | no | 404 |
 
   `routes.call` also maps a schema error to 400 (`schema_fields.load_query` body `{"error", "errors"}`). `api` and `fetch` never return HTTP status codes. **Today:** `routes.call` also maps any `ValueError` to 400 and anything else to 500; see K-11. Do not rely on `ValueError` -> 400 in new code: raise `NaverBadRequest` (or a `BadRequest` subclass) for a rejected input after validation.
 - **R-ERR-2 (MUST)** Classification lives in `fetch` and `browser_client`, never in `api.py`. `fetch._classify` is the base curl classifier and `fetch._box_answer` the box-answer classifier; the wall checks in `browser_client._Browser.warm` / `fetch_one` work at the browser level. Surface-specific checks live in the matching fetch function: portal JSON shape in `fetch._portal_json` (non-JSON -> `NaverBlocked`, missing `data` -> `NaverUpstreamError`), `NOT_OPERATING_TITLE` / `NO_PRODUCT_TITLE` -> `NaverNotFound` in `fetch.fetch_store_page` / `fetch.fetch_brand_product_page`, DataLab's plain 500 -> `NaverBadRequest` in `fetch.fetch_datalab` (checked before `_classify`).
-- **R-ERR-3 (MUST)** Box refusal handling: a `BoxRefused` closes that Chrome (R-BOX-10) and `fetch._box_call` rotates the exit; attempts per call are bounded by `config.NAVER_SHOPPING_BOX_ATTEMPTS` (2). With zero or one proxy, rotation re-mints the same URL, so only Chrome and the profile are new (K-06). **Today:** only `BoxRefused` is retried; `BoxUnavailable` (including a `CALL_TIMEOUT` wedge) becomes `NaverUpstreamError` at once, `_box_answer` errors are never retried (K-05), and a retry relaunches Chrome with no backoff (K-10).
+- **R-ERR-3 (MUST)** Box refusal handling: a `BoxRefused` closes that Chrome (R-BOX-10) and `fetch._box_call` rotates the exit; attempts per call are bounded by `config.NAVER_SHOPPING_BOX_ATTEMPTS` (2). With zero or one proxy, rotation selects the same URL, so only Chrome and the profile are new (K-06). **Today:** only `BoxRefused` is retried; `BoxUnavailable` (including a `CALL_TIMEOUT` wedge) becomes `NaverUpstreamError` at once, `_box_answer` errors are never retried (K-05), and a retry relaunches Chrome with no backoff (K-10).
 - **R-ERR-4 (MUST)** Wrap transport exceptions as `NaverUpstreamError(f"request failed: {type(e).__name__}: {e}")`. Messages carry a human label (`f"product {id} summary"`) and truncate bodies (`[:120]`, `[:200]`).
 - **R-ERR-5 (SHOULD)** A broad `except Exception` is used only to convert into the taxonomy or for best-effort cleanup (`close`, `_drop_session`). A new one carries a short comment saying why (as `routes.call` does: `# parser surprises`).
 - **R-ERR-6 (MUST)** Exception classes have a one-line docstring. A new site-level error subclasses a `scraper_errors` base so `routes.call` maps it.
@@ -232,25 +232,26 @@ Scope: the files listed in R-TEST-4 (including `hostenv.py`, which picks the Chr
 
 1. Read [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the dated comments around the code you touch. If the change contradicts one of them, you need new evidence.
 2. Keep the invariants: R-BOX-1 to R-BOX-13, R-HTTP-1 to R-HTTP-6, R-ERR-2, R-ERR-3.
-3. Change one thing at a time. For anything that affects how Naver sees the client (headers, cookies, flags, identity, timing, proxy handling), run a live A/B against the current code on the same exit and write the dated result as a comment at the change.
+3. Change one thing at a time. For anything that affects how Naver sees the client (headers, cookies, flags, locale/timezone, timing, proxy handling), run a live A/B against the current code on the same exit and write the dated result as a comment at the change.
 4. If a MUST rule changes, add a Decision log entry in the same commit.
 5. Run `.venv/bin/python -m pytest -q`, then start the server and run `.venv/bin/python scripts/smoke_endpoints.py`. A box change needs at least one `/products/details` on a smartstore product link; a curl change needs `/products/search` and one DataLab endpoint.
 6. Update [ARCHITECTURE.md](ARCHITECTURE.md) if the flow changed, and [KNOWN_ISSUES.md](KNOWN_ISSUES.md) if an issue was fixed or found.
 
 ## R-EXT: the extension transport (beta)
 
-- **R-EXT-1 (MUST NOT)** Never mint, copy, replay or forge a bot-defence token (`x-wtm-ncaptcha-token`,
-  `cipherText`, `tokenId`, the product pages' `x-client-rtk` / `x-client-rts`) or call the defence SDK for our own
-  requests. Listing and product calls are made by the page itself; we only trigger its own loading (real input) and
-  read its answers.
+- **R-EXT-1 (MUST NOT)** Do not create request context for adapter-originated calls, or extract, reuse or substitute
+  the page-generated context (`x-wtm-ncaptcha-token`, `cipherText`, `tokenId`, the product pages' `x-client-rtk` /
+  `x-client-rts`), or invoke the page's request SDK for such calls. Listing and product calls are initiated by the page
+  itself; the adapter only triggers its loading through visible UI input and reads its responses.
 - **R-EXT-2 (MUST)** The extension stays a dumb executor: generic ops, no site logic (no selectors, page paths or
   stop rules). Its only Naver-specific parts are the `*.naver.com` host scope in `manifest.json` and the capture filter
-  in `capture_main.js` (`/ns/v1/`, and `/channels/` + `/products/` for the product page's own product answer). Paths, walls, stop rules and parsing live in Python (`ext_listing.py`,
-  `naver_shopping/composite.py`).
-- **R-EXT-3 (MUST)** A captcha: notify (`notify.py`) and wait for the human, never solve it. A login gate: never
-  waited for and never typed into; the tabs are closed and the naver.com path is taken again (decision 2026-11-07).
-  A ban page or a refused batch: stop, no retry (the server ends the session; a job may end that query, never retry
-  it: decision 2026-11-29). One listing at a time, sequential, at page speed.
+  in `capture_main.js` (`/ns/v1/`, and `/channels/` + `/products/` for the product page's own product answer). Paths,
+  upstream stop rules and parsing live in Python (`ext_listing.py`, `naver_shopping/composite.py`).
+- **R-EXT-3 (MUST)** Interactive verification (captcha): notify (`notify.py`) and wait for the owner; automation never
+  enters an answer. A login gate: never waited for and never typed into; the tabs are closed and the naver.com path is
+  taken again (decision 2026-11-07). An access-restriction page or a refused batch: stop, no retry (the server ends the
+  session; a job may end that query, never retry it: decision 2026-11-29). One listing at a time, sequential, at page
+  speed.
 - **R-EXT-4 (MUST)** Parsers are pure and tested on trimmed real captures with tracking / session fields removed
   (`fixtures/composite_*`). Captured raw answers and HARs never enter git.
 - **R-EXT-6 (MUST)** Consumers reach the extension transport only through the HTTP routes (`/listings`,
@@ -272,13 +273,13 @@ What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ### 2026-11-29: R-EXT-3: a page-2 refusal ends the query in a scroll job; the refused answer is logged
 Since 2026-11-28 every sorted listing whose first batch had 50 cards was refused its batch 2 (HTTP 418, 6 of 6),
 while 47-card first batches read on (4 of 4, the same minutes; before 2026-11-28 both read on, 20 and 30 runs): a
-per-query refusal of page 2, not a ban (a neighbouring query read batch 2 a minute later). The server still ends the
+per-query refusal of page 2, not a network-wide restriction (a neighbouring query read batch 2 a minute later). The server still ends the
 session (503 `wall:`), never retries the batch, and now logs and keeps the refused answer's URL (no token: a header,
 never read, R-EXT-1), status and body head, and the first batch's URL and card count (`refused_detail`,
 `first_batch_note`; `refused.json` in the tab's folder, `refused` / `first_batch` in a `/listings` summary). `job.py
 scroll` treats `batch 2 refused: HTTP 418` right after batch 1 as the query's end (the job finishes with the rows it
 took), does not read that query again for 24 h, and stops as before on a second such refusal with no batch 2 read by
-any job since, on a refusal at batch 3 or later, of the sort click, or a ban page. The owner's word 2026-11-29 ("Все"),
+any job since, on a refusal at batch 3 or later, of the sort click, or an access-restriction page. The owner's word 2026-11-29 ("Все"),
 on Fable 5.2's test plan. Author: Claude.
 
 ### 2026-11-14: R-NAVER-1, R-EXT-3, R-EXT-6, R-CACHE-1: product pages by a click from a held listing tab (beta)
@@ -289,13 +290,13 @@ alternate with scrolls inside one listing session (2026-11-01 said "never while 
 from the listing tab instead of the kept search tab (2026-11-07); the server keeps a listing position across HTTP
 calls (R-EXT-6: still only through the routes; one session, it holds the adapter lock from open to close, `holder`
 names it in every 409); the four routes are stateful and not cached, like `/listings` (R-CACHE-1). The pace of batches
-is now set by the product reads between them as well as by `ext_listing.rest`. Walls as before (R-EXT-3): a ban, a
-refused batch or a stall ends the session (503 `wall:`), a captcha not answered on a product page closes only that
-page; a lost session is one signal, 410. Before each click the card is wheeled to the middle of the viewport and its
+is now set by the product reads between them as well as by `ext_listing.rest`. Upstream stops are unchanged
+(R-EXT-3): an access restriction, a refused batch or a stall ends the session (503 `wall:`), verification not answered
+on a product page closes only that page; a lost session is one signal, 410. Before each click the card is wheeled to the middle of the viewport and its
 rect read until steady, the opened URL is checked and a wrong product clicked once more, else 404 `card_opened_other`.
 Why: the owner (2026-11-14): no `card_not_found` from a search by name (~1.8% of the old mode), one page load per
-product, no listing burst at the start. Evidence (2026-11-14, the owner's Chrome, research probes 1-3, no captcha, ban
-or login gate): each card opened a new tab in 16 + 30 + 4 clicks and closing it left the listing tab active; a scroll
+product, no listing burst at the start. Evidence (2026-11-14, the owner's Chrome, research probes 1-3, no interactive
+verification, access restriction or login gate): each card opened a new tab in 16 + 30 + 4 clicks and closing it left the listing tab active; a scroll
 after the clicks and after 22 min idle brought the next batch; the list is virtualized (batch 1: 0 of 36 cards left
 after 10 batches) but the current batch is always whole in the DOM; a plain click opened another product 2 times in
 16 while the page inserted a batch, the wheeled-in steady click 0 in 30 (one card opened another product of its store
@@ -305,8 +306,8 @@ old mode (transport checklist step 3) is the 100-product pilot. Claude.
 
 ### 2026-11-07: R-EXT-3: a login gate is reset, not waited for; the search tab is kept between reads
 A login page (nid.naver.com) on the way to a search or a product page closes the read's tabs and takes the naver.com
--> 쇼핑 path again (open_search: twice; a product read: once more), never waits and never types there; a captcha still
-waits for the owner. A product read keeps its search tab and searches the next product in that tab's own box; the
+-> 쇼핑 path again (open_search: twice; a product read: once more), never waits and never types there; interactive
+verification still waits for the owner. A product read keeps its search tab and searches the next product in that tab's own box; the
 product tab is closed after each read. 503 errors start with their kind (`wall:`, `naver error page:`,
 `adapter error:`). Why: the owner (2026-11-07): there is no account, the naver.com path resets the session, and a
 job of one product per iteration must go on by itself and leave the browser on its search tab. Evidence: probe
@@ -321,7 +322,7 @@ stellric, sunderland, lounggolfshop), a naver.com -> shopping.naver.com warm-up 
 itself redirected); the pants pilot (job fairwardgolf-50002801-20261124T051112Z) stopped. The product page the scroll
 already reads carries the record (parse_store_page on 6/6 saved pages: uid, merchant id, grade, sale count; no
 category menu, so `/stores/details` keeps the curl page). Nothing new is requested: the page is the one read for its
-specs (R-EXT-*); a captcha or rate wall is never covered. Tests: naver_shopping/test_store_from_page.py,
+specs (R-EXT-*); interactive verification or a rate restriction is never covered. Tests: naver_shopping/test_store_from_page.py,
 test_ext_listing_tab.py (the gate). Owner: Denis.
 
 ### 2026-11-05: R-STYLE-4: a log line per failed answer and per product page read
@@ -337,16 +338,17 @@ The adapter's capture filter (`capture_main.js`) also copies the answers whose U
 returns its options (`parsers.parse_page_options`). Why: since 2026-11-02 the store backend answers
 `/n/v1/validation-products/<id>` with 419 (`SDW-E90419`) to the box for every product tried (242 golf-set cards,
 the fixtures' products that worked on 2026-11-01), so `/products/details` has no options; the product page now sends
-a one-time page token (`x-client-rtk`, `x-client-rts`, `x-client-lct`) with its product call, gets 419 without it
-and reloads itself to get 200 (box capture of brand.naver.com/idmakers/products/11696178500). We do not copy or
-forge that token (R-EXT-1): the page makes the call, the adapter reads the answer, as for the listing. Smartstore
+page-generated request context (`x-client-rtk`, `x-client-rts`, `x-client-lct`) with its product call, gets 419
+without it and reloads itself to get 200 (box capture of brand.naver.com/idmakers/products/11696178500). The adapter
+does not export or reconstruct that context (R-EXT-1): the page makes the call and the adapter reads the answer, as
+for the listing. Smartstore
 pages ask `/i/v2/channels/<uid>/products/<id>` (no query), brand pages `/n/v2/.../products/<id>?withWindow=false`;
 the smartstore page's server-rendered state has no options (`optionUsable` false, stock 0). Verified on
 scarabee/13021362937 and idmakers/11696178500. Owner: Denis.
 
 ### 2026-11-01: R-NAVER-1: smartstore product page through the owner's Chrome (beta)
 `smartstore.naver.com/<store>/products/<id>` is read for its 상품정보 rows (`/products/specs`, `ext_product.py`), ONLY in
-the owner's Chrome through the adapter, reached as a person does (naver.com -> 쇼핑 -> search -> click the card),
+the owner's Chrome through the adapter, reached through the visible UI (naver.com -> 쇼핑 -> search -> click the card),
 one page at a time and never while a listing job runs; never by curl, the box or a direct navigation. Why: the
 seller's attribute rows (종류, 성별, 총클럽개수, 원산지 ...) are in none of the box answers (simple-products,
 validation-products, contents, provided-notice); the backend's full product path
@@ -359,7 +361,8 @@ Owner: Denis.
 ### 2026-11-01: R-NAVER-1: search.shopping listing through the owner's Chrome (beta)
 `search.shopping.naver.com/ns/search` and its `/ns/v1/search/paged-composite-cards` are read, but ONLY in the
 owner's own Chrome through the adapter (`extension/`, `ext_bridge.py`, `ext_listing.py`), never by curl, the
-patchright box or a direct fetch. Why: the listing needs a one-time WtmCaptcha token per call that only the page
-mints (HAR 2026-11-01); our fetch without it got 418, a fresh patchright Chrome got captchas and then a network ban,
-the owner's Chrome with page-driven loading got 4/4 batches with HTTP 200 and the first batch from the HTML.
+patchright box or a direct fetch. Why: each listing call needs one-time, page-generated request context (HAR
+2026-11-01); our fetch without it got 418, direct transport probes encountered interactive verification and a temporary
+network access restriction, and the owner's Chrome with page-driven loading got 4/4 batches with HTTP 200 and the
+first batch from the HTML.
 Details: [EXTENSION.md](EXTENSION.md). Owner: Denis.

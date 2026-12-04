@@ -11,7 +11,7 @@ this file in the same commit.
 Typed shapes of every answer below: `scripts/naver_types.py` (TypedDicts, checked against real captured answers by
 `scripts/test_naver_types.py`). A change to an answer's shape updates that type and its fixture in the same commit.
 
-How the routes that run in the owner's Chrome work (the adapter, its walk, tabs, captchas, install):
+How the routes that run in the owner's Chrome work (the adapter, its visible UI flow, tabs, interactive verification, install):
 [EXTENSION.md](EXTENSION.md). This file holds only what a caller sees of them.
 
 ## How to use
@@ -89,11 +89,11 @@ Every error body is JSON with an `error` string. `<label>` is the path without t
 | 400 | a `ValueError` raised while serving | `{"error": "<message>"}` |
 | 400 | Naver rejected the params (`BadRequest`, e.g. DataLab answering 500 to an impossible window) | `{"error": "naver-shopping rejected the request: <detail>"}` |
 | 404 | product / store / catalog / category does not exist (`NotFound`) | `{"error": "<message>"}` (or `"not found"`) |
-| 502 | blocked by Naver: captcha, login gate, 403/405/418/429/490 (`Blocked`) | `{"error": "naver-shopping blocked the request, retry later: <detail>"}` |
+| 502 | upstream verification or refusal: captcha, login gate, 403/405/418/429/490 (`Blocked`) | `{"error": "naver-shopping blocked the request, retry later: <detail>"}` |
 | 502 | transport failure, upstream 5xx, empty answer, Chrome could not start (`UpstreamError`) | `{"error": "naver-shopping <label> failed: <detail>"}` |
 | 409 | the extension routes (`/products/specs`, `/listing-tabs`): the adapter is busy (a listing job runs, a held listing tab, another read), or a listing tab's own call runs (`ext_product.AdapterBusy`) | `{"error": "the adapter is busy (<job id> \| listing tab <id> (since <at>); free it with DELETE /listing-tabs/<id>), retry when it is done"}`; `{"error": "listing tab <id> is busy with another call, retry when it is done"}` |
 | 410 | `/listing-tabs/<id>/next` and `/specs`: the session is gone (unknown id, closed, replaced, the server restarted; its tab closed or no longer a search page; an adapter error on it; a login gate; a card that opened in the listing tab itself) (`ext_listing_tab.TabGone`) | `{"error": "listing tab <id>: <why>; open a new one"}` |
-| 503 | the extension routes: extension not connected, a wall on the way (captcha not solved, login gate again after the reset, ban page; a listing tab's refused batch or stall), the page not rendered, an adapter error (`ext_product.AdapterError`) | `{"error": "<detail>"}`; a read's error starts with its kind (2026-11-07): `wall: ...` (stop; `wall: captcha ...` from a listing tab: not answered in time, the tab kept), `naver error page: ...` (K-21, passes in minutes), `adapter error: ...` (a failed read) |
+| 503 | the extension routes: extension not connected, an upstream stop (interactive verification not answered, login gate again after the reset, access-restriction page; a listing tab's refused batch or stall), the page not rendered, an adapter error (`ext_product.AdapterError`) | `{"error": "<detail>"}`; a read's error starts with its kind (2026-11-07): `wall: ...` (stop; `wall: captcha ...` from a listing tab: not answered in time, the tab kept), `naver error page: ...` (K-21, passes in minutes), `adapter error: ...` (a failed read) |
 | 500 | anything else (parser surprise) | `{"error": "naver-shopping <label> failed: <ExceptionType>: <detail>"}` |
 
 Validation examples (verified against the schemas):
@@ -106,16 +106,20 @@ field."]}}
 /keywords/rank?category=0      -> 400 errors.category = ["DataLab needs a category: ..."]
 ```
 
-Client policy: 400 and 404 are final, do not retry. 502 is retryable after a pause. 409 / 503 from
-`/products/specs` and `/listing-tabs` come from the owner's Chrome, where a retry after a wall risks a ban (R-EXT-3): a 503 whose
-error starts with `wall:` (or has no kind, e.g. the extension not connected) is final (scripts/job.py waits for the
-extension up to 15 min, polling `/health`, instead of retrying the call); one starting with
-`naver error page:` or `adapter error:` may be retried after ~120 s, at most twice (scripts/job.py); retry a 409
-once the listing is done. A listing tab's `wall: captcha` may be read again (the tab is kept; scripts/job.py: up to
-6 times); a 410 is final for that tab: open a new one. If a 502 that says
-`blocked the request` persists, Naver is refusing this machine's IP (set `NAVER_SHOPPING_PROXY`, see
-`server/README.md`). If a 502 that says `failed: ... browser box unavailable` persists, Chrome cannot start on the
-host; a proxy does not help. 500 is a server bug.
+Client policy: 400 and 404 are final, do not retry. 502 is retryable after a pause. For 409 / 503 from
+`/products/specs` and `/listing-tabs` in the owner's Chrome:
+
+- A 503 whose error starts with `wall:` is final for that read: another request can extend the access restriction
+  (R-EXT-3). The one exception is a held tab's `wall: captcha`: the tab is kept and may be read again (scripts/job.py:
+  up to 6 times).
+- A 503 with no kind (e.g. the extension not connected) means the adapter or server is unavailable. scripts/job.py
+  polls `/health` for up to 15 min and resumes after reconnection instead of immediately retrying the read.
+- `naver error page:` or `adapter error:` may be retried after ~120 s, at most twice (scripts/job.py). Retry a 409 once
+  its holder is done. A 410 is final for that tab: open a new one.
+
+If a 502 that says `blocked the request` persists, pause collection and review the upstream and egress configuration
+(`NAVER_SHOPPING_PROXY`, see `server/README.md`). If a 502 that says `failed: ... browser box unavailable` persists,
+Chrome cannot start on the host; a proxy does not help. 500 is a server bug.
 
 Outside the JSON contract: an unknown path gets bottle's own 404 HTML page, and a non-`GET` method on a known path
 gets bottle's 405 HTML page.
@@ -160,8 +164,8 @@ cheaper. Errors are never cached.
 
 ## Transports
 
-- **curl**: plain HTTPS with a Chrome TLS fingerprint (curl_cffi); a block or transport error gets up to 3 attempts in
-  all.
+- **curl**: plain HTTPS with curl_cffi's Chrome-compatible TLS/HTTP profile; a block or transport error gets up to 3
+  attempts in all.
 - **box**: an in-page `fetch()` inside a real, headed Google Chrome parked on a brand.naver.com page. Needs Google
   Chrome
   installed on the Mac. Slower; calls on one Chrome run one at a time. Up to 2 attempts
@@ -243,8 +247,8 @@ record shared with `/products/reviews`; store record 24 h).
 A login-gated store page (`502 ... login gate on store <slug>`, the curl store page since 2026-11-24): the store
 record a product page of that store left when it was read in the owner's Chrome (`/products/specs` after a details
 answer, `/listing-tabs/<id>/specs` also on the gate itself: it clicks first; 24 h, `STORE_SEEN_CACHE`) is used
-instead, and no gated request is sent for a store already seen; none read yet: the 502 stands. A captcha or rate wall
-is never covered. `/products/specs` itself reads the details first (the name to search): a gated store with no page
+instead, and no gated request is sent for a store already seen; none read yet: the 502 stands. Interactive
+verification or a rate restriction is never covered. `/products/specs` itself reads the details first (the name to search): a gated store with no page
 read yet answers it 502.
 Output: the product record (`id`, `origin_product_id`, `name`, `link`, `catalog_id`, `catalog_link`, `status`,
 `pricing`, `stock_quantity`, `images`, `category`, `brand`, `delivery`, flags, ...) plus `option_groups`, `variants`,
@@ -593,8 +597,9 @@ default `sort=review` is 리뷰 많은순 as before.
 | `GET /listings/<job_id>` | - | job: `{id, query, status, max_batches, batches, kept, ads, total, cursor, has_more, stop, started_at, finished_at, sort, default_total, filters}` (2026-11-22: `sort` the order read, `default_total` the default order's size, `filters` the page's own `{categories: [{id, name, path, depth}], attributes: [{id, group, name}], price: [{start, end, weight}], facets}`: the query's adjacent categories and the sellers' attributes, for `scripts/listing_probe.py`); `404` unknown |
 | `GET /listings/<job_id>/products` | `page` (1-1000) | rows, 50 a page, the usual pagination shape (works while the job runs: rows so far) |
 
-`status`: `running`; `captcha` (the owner is asked to solve one in Chrome; waits `NAVER_CAPTCHA_WAIT_S`, 600 s); `done` (`hasMore=false` or
-`max_batches` reached); `stopped` (`stop` says why: a wall, a refused batch, a stall, an adapter error). Since
+`status`: `running`; `captcha` (the owner is asked to answer interactive verification in Chrome; waits
+`NAVER_CAPTCHA_WAIT_S`, 600 s); `done` (`hasMore=false` or `max_batches` reached); `stopped` (`stop` says why: an
+upstream restriction, a refused batch, a stall, an adapter error). Since
 2026-11-29 the summary also has `first_batch` `{url, cards, cursor, total}` (the sorted first batch's request path, no
 host) and, after a refused batch, `refused` `{url, status, body_len, body_head, at, captures: [{url, status}], batch}`.
 `/health` adds `extension: connected | disconnected | off`.
@@ -626,8 +631,8 @@ meanwhile, naming it. Stateful, never cached.
 | Route | Params | Answer |
 |---|---|---|
 | `POST /listing-tabs` | `query` (1-100 chars, required), `sort` (`review` the default, `default`, 2026-12-02) as query params | `200` ListingTab, batch 1 (a previous session is closed first); `409` the adapter is busy (a listing job or a read); `503` not connected / `wall:` / `adapter error:`; `400` bad params |
-| `POST /listing-tabs/<id>/next` | - | `200` ListingTab, the next batch (one already loaded, else a scroll for it); after the last batch `has_more` false and `results` `[]`, no scroll; `409` another call of the tab runs; `410`; `503` `wall:` (a stall, a refused batch, a ban: the session is closed; a refused batch reads `batch <n> refused: HTTP <status> (first batch <cards> cards)` since 2026-11-29, its answer kept in `refused.json` of the tab's folder) |
-| `GET /listing-tabs/<id>/specs` | `product` (product ref, required: a row of a batch) | `200` the `/products/specs` answer, `query` the tab's; `404` no card in the tab (`... has no card in the listing tab ...`) or its card opened another product (`card_opened_other`) or nothing (`card_opened_nothing`) or Naver's error page: the session lives (a card that opened another product in the listing tab itself ends it: the next call is `410`); `409`; `410`; `502` the product's store page login-gated and its page carried no store record (2026-11-24: on such a gate the card is clicked first and the product's details read after the page, from the store record it carries; the tab kept); `503` `wall: captcha ...` (the tab kept), `wall: ...` (a ban: the tab closed), `naver error page:`, `adapter error:` |
+| `POST /listing-tabs/<id>/next` | - | `200` ListingTab, the next batch (one already loaded, else a scroll for it); after the last batch `has_more` false and `results` `[]`, no scroll; `409` another call of the tab runs; `410`; `503` `wall:` (a stall, a refused batch, an access restriction: the session is closed; a refused batch reads `batch <n> refused: HTTP <status> (first batch <cards> cards)` since 2026-11-29, its answer kept in `refused.json` of the tab's folder) |
+| `GET /listing-tabs/<id>/specs` | `product` (product ref, required: a row of a batch) | `200` the `/products/specs` answer, `query` the tab's; `404` no card in the tab (`... has no card in the listing tab ...`) or its card opened another product (`card_opened_other`) or nothing (`card_opened_nothing`) or Naver's error page: the session lives (a card that opened another product in the listing tab itself ends it: the next call is `410`); `409`; `410`; `502` the product's store page login-gated and its page carried no store record (2026-11-24: on such a gate the card is clicked first and the product's details read after the page, from the store record it carries; the tab kept); `503` `wall: captcha ...` (the tab kept), `wall: ...` (an access restriction: the tab closed), `naver error page:`, `adapter error:` |
 | `DELETE /listing-tabs/<id>` | - | `200 {id, closed: true}`; idempotent (an unknown id too); waits for a running call of the tab |
 
 `<id>` is `YYYYMMDD-HHMMSS-xxxx` (else `400`). ListingTab: `{id, query, batch, has_more, total, results: [row]}`;
@@ -651,12 +656,12 @@ Client: `NaverApiClient.listing_tab_open / listing_tab_next / listing_tab_specs 
 
 ### `GET /captcha`: the captcha the adapter waits on
 
-`{status, at, ...}` (`ext_listing.captcha_state`): `none` until the first captcha; `waiting` with `step` (naver,
-shopping-home, search, product), `attempt` (2+ after a wrong answer), `question` (the text the captcha asks, or
-null), `screenshot` (a local path on the server's machine), `url`, `wait_s`; then `solved`, `timed_out` or
-`blocked` with `step`, `attempt`, `after_s`. A listing or product read only waits (`NAVER_CAPTCHA_WAIT_S`, 600 s)
-and goes on when the page shows no captcha; reporting is separate: `scripts/captcha_watch.py` reads this and
-prints one line per event. The human answers in Chrome (R-EXT-3).
+`{status, at, ...}` (`ext_listing.captcha_state`): `none` until the first interactive verification; `waiting` with
+`step` (naver, shopping-home, search, product), `attempt` (2+ after a wrong answer), `question` (the challenge text or
+null), `screenshot` (a local path on the server's machine), `url`, `wait_s`; then `solved`, `timed_out` or `blocked`
+with `step`, `attempt`, `after_s`. A listing or product read only waits (`NAVER_CAPTCHA_WAIT_S`, 600 s) and goes on
+when the page shows no challenge; reporting is separate: `scripts/captcha_watch.py` reads this and prints one line
+per event. The owner answers in Chrome (R-EXT-3).
 
 ## Search card links
 

@@ -6,14 +6,15 @@ description: The owner's Chrome adapter (extension/, the bridge ws://127.0.0.1:8
 # The Chrome adapter (extension)
 
 The adapter is a dumb executor in the owner's everyday Chrome; every decision is in `server/ext_*.py` (R-EXT-2).
-It runs as the owner (their IP and cookies): a burst or a retried wall can ban their whole network.
+It runs as the owner (their IP and cookies): rapid bursts or retries after `wall:` can temporarily restrict Shopping
+access across their network.
 
 | Task | Doc "Section" |
 |---|---|
 | Install once, reload after a change in `extension/`, the ops, what Chrome shows | `extension/README.md` "Install (once)", "Ops", "Safety" |
 | Connect, call, read an answer | `server/docs/EXTENSION.md` "How to use", "Run" |
 | The listing walk, the product page read, the held tab | EXTENSION.md "How it works", "Product page specs (`/products/specs`)", "Held listing tab (`/listing-tabs`)" |
-| Captcha, ban page, the worker restarted, fragile points | EXTENSION.md "Effects and limits" (**Captcha**) |
+| Interactive verification, access-restriction page, the worker restarted, fragile points | EXTENSION.md "Effects and limits" |
 | Routes, params, status codes, client policy | `server/docs/ENDPOINTS.md` "Errors (`routes.call`)", "Held listing tabs (beta): `/listing-tabs`", "`GET /captcha`: the captcha the adapter waits on" |
 | A job's lines about the extension or the tab | `scripts/JOB_AGENT.md` "What stops, and who acts", "4. Stop and resume" |
 | Any error body | skill `api-error-triage` |
@@ -33,8 +34,8 @@ It runs as the owner (their IP and cookies): a burst or a retried wall can ban t
    a tab left by a dead scroll (its `job.json` `tab`): `curl -X DELETE localhost:8000/listing-tabs/<id>`
    (idempotent), or restart the server. A job printing `waiting up to 15 min` still runs: never DELETE its tab or
    restart the server under it unless `extension` is `off` (a reopen costs one of its few allowed reopens).
-3. A pending captcha: `.venv/bin/python scripts/captcha_watch.py --once` (or `GET /captcha`): relay the question to
-   the owner at once; never answer, screenshot or type into it (OWNER_RULES "3. Never").
+3. Pending interactive verification: `.venv/bin/python scripts/captcha_watch.py --once` (or `GET /captcha`): relay
+   the question to the owner at once; never answer, capture or type into it (OWNER_RULES "3. Never").
 
 ## What a job does when the extension drops (`scripts/job.py`)
 
@@ -50,6 +51,7 @@ It runs as the owner (their IP and cookies): a burst or a retried wall can ban t
 
 ## Needs the owner's word
 
-Resume after any `wall:` (ban page, refused batch, stall, login gate twice) or a `STOP` the JOB_AGENT table hands
-to them, with a small count after a captcha or ban in 24 h; installing, reloading or closing anything in their
-Chrome (they do it). During a job: no browser, extension or computer-use tools on Naver, no code edits.
+Resume after any `wall:` (access-restriction page, refused batch, stall, login gate twice) or a `STOP` the JOB_AGENT
+table hands to them, with a small count after interactive verification or an access restriction in 24 h; installing,
+reloading or closing anything in their Chrome (they do it). During a job: no browser, extension or computer-use tools
+on Naver, no code edits.

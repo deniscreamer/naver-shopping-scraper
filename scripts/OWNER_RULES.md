@@ -67,8 +67,9 @@ lists the same-UPC, same-brand-and-sets and same-item candidates already in the 
 
 ## 3. Never
 
-- Solve, answer or screenshot a captcha; type into a login page; open a product URL directly; forge or copy page
-  tokens.
+- Interactive Naver verification is owner-only: do not answer it, capture its contents or type into it; never type
+  into a login page. Reach product pages through the supported listing-card flow, not a direct product URL. Keep
+  page-generated request context in the browser; do not extract or reuse it.
 - Use browser, extension or computer-use tools on Naver or Shopify pages during a job; write to Shopify by any
   other way than the publish stage (`job.py new --publish`, `publish.py`; `reprice.py --apply` on the owner's word).
 - Read `.env*` or credential files; print secrets.

@@ -1,9 +1,9 @@
 """products/specs (BETA): a product page's 상품정보 rows (label -> value),
-read in the owner's Chrome through the adapter (extension/), the way a person
-opens a product: naver.com -> 쇼핑 -> typed search -> click the product's card
--> "상품정보 펼쳐보기" when the list is folded -> the rendered page's HTML. All
-decisions (path, selectors, walls) are here and in ext_listing; all parsing
-is pure Python (naver_shopping/pdp.py, parsers.product_facts).
+read in the owner's Chrome through the adapter (extension/) via the visible UI:
+naver.com -> 쇼핑 -> typed search -> click the product's card -> "상품정보
+펼쳐보기" when the list is folded -> the rendered page's HTML. All decisions
+(path, selectors, upstream stops) are here and in ext_listing; all parsing is
+pure Python (naver_shopping/pdp.py, parsers.product_facts).
 
 Why the page and why this way (probed 2026-11-01, PING G440K set
 smartstore.naver.com/scarabee/products/13021362937):
@@ -31,11 +31,11 @@ listing tab kept instead of the search tab; _specs_tail is the answer for both.
 
 Products/details stays on the box; this route only adds what the page has.
 One adapter user at a time (listing_jobs.with_adapter): a running listing
-job or a held listing tab makes a read busy (409). Walls are handled like the listing's
-(ext_listing.check: a captcha is reported and waited for, a ban page stops)
+job or a held listing tab makes a read busy (409). Upstream stops are handled like the listing's
+(ext_listing.check: interactive verification is reported and waited for, an access-restriction page stops)
 and answer 503; only a `wall:` one is final. A 503's error starts with its kind
-(the owner 2026-11-07, for a job that goes on by itself): "wall:" (captcha not
-answered, ban page, login gate after the reset: stop), "naver error page:"
+(the owner 2026-11-07, for a job that goes on by itself): "wall:" (verification not
+answered, access-restriction page, login gate after the reset: stop), "naver error page:"
 (K-21: Naver's maintenance page, passes in minutes: wait and retry),
 "adapter error:" (a read that failed mid-way: retry).
 """
@@ -83,7 +83,7 @@ class AdapterBusy(AdapterError):
 
 
 class PageBlocked(AdapterError):
-    """A captcha not solved in time, a ban page, or a login gate again after the reset."""
+    """Interactive verification not answered in time, an access-restriction page, or a repeated login gate."""
 
 
 _home = {}          # the search tab kept between reads: {"tab": id}; one adapter user at a time (with_adapter)

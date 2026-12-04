@@ -47,7 +47,7 @@ Find what the crash left, say it, and touch nothing. A state file is deleted, ed
    before its rename; after a kill the file beside it is whole, a leftover is never read): list them for the owner. A scroll job killed with `-9` may leave its listing tab: JOB_AGENT
    table, `adapter busy` row.
 5. **Mid-product**: resume picks up from the files (done stages are not repeated): `job.py run --job <id>` (old mode)
-   or `job.py scroll --job <id>` (scroll); after a wall or captcha only on the owner's word with a small count
+   or `job.py scroll --job <id>` (scroll); after a `wall:` response or interactive verification only on the owner's word with a small count
    (JOB_AGENT "4. Stop and resume"). A kill after Shopify took the product but before its ledger row: the next send
    finds it by its source key or handle and updates it, no second copy (`publish.py`, step 3); check with
    `.venv/bin/python scripts/store_diff.py <shop> --only <key>` (read only).

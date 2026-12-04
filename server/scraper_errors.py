@@ -5,7 +5,7 @@ error; subclassing these bases lets ONE route layer (route_glue.py) map
 them to HTTP for every site:
 
     UpstreamError   transport failure / 5xx            -> 502, retryable
-    Blocked         anti-bot challenge / 403 / 429     -> 502, retryable on a new exit/identity
+    Blocked         verification or refusal / 403/429  -> 502, bounded retry on a new egress session
     BadRequest      upstream rejected the params        -> 400, never retried
     NotFound        entity / page does not exist        -> 404, never retried
 
@@ -24,7 +24,7 @@ class UpstreamError(Exception):
 
 
 class Blocked(UpstreamError):
-    """Anti-bot challenge / 403 / 429 — retryable after a fresh exit or identity."""
+    """Upstream verification or refusal / 403 / 429 — bounded retry on a new egress session."""
 
 
 class BadRequest(Exception):

@@ -2,17 +2,17 @@
 Chrome (patchright) on this machine.
 
 Naver's store backend (brand.naver.com/n/...) serves every store's product
-records, options, descriptions, reviews and best-seller lists, but answers
-HTTP 429 to any plain HTTP client, even one replaying a browser's cookies.
-Inside a real brand.naver.com page the same calls are answered. So
-naver_shopping/fetch.py asks this module for them (`ExitPool.fetch_any`):
-one Chrome per proxy opens a brand store page once, then runs each requested
-call as a same-origin fetch() inside that page and returns the raw JSON —
-naver_shopping/ parses it. The Chrome is kept open between requests, closed
-after BROWSER_IDLE seconds unused, and relaunched when Naver refuses it.
+records, options, descriptions, reviews and best-seller lists through a
+same-origin page session. Direct HTTP attempts returned 429, even with copied
+browser cookies. So naver_shopping/fetch.py asks this module for them
+(`ExitPool.fetch_any`): one Chrome per proxy opens a brand store page once,
+then runs each requested call as a same-origin fetch() inside that page and
+returns the raw JSON — naver_shopping/ parses it. The Chrome is kept open
+between requests, closed after BROWSER_IDLE seconds unused, and relaunched when
+Naver refuses it.
 
-Needs Google Chrome installed (patchright drives it); a window opens. If
-Naver starts refusing your IP, set NAVER_SHOPPING_PROXY (see config.py).
+Needs Google Chrome installed (patchright drives it); a window opens.
+NAVER_SHOPPING_PROXY selects the configured egress session (see config.py).
 
 Same interface as the hosted service's client for its browser servers:
 ExitPool, fetch_any() and the exception classes, so naver_shopping/ runs
@@ -41,7 +41,7 @@ class BoxUnavailable(Exception):
 
 
 class BoxRefused(Exception):
-    """Naver refused this exit (captcha, login gate or 429 inside the page)."""
+    """Naver refused this session (interactive verification, login gate or 429 inside the page)."""
 
     def __init__(self, message="", candidate=None):
         super().__init__(message)

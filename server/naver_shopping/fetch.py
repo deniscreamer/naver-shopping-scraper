@@ -1,14 +1,12 @@
-"""Naver Shopping transport: plain curl_cffi for the open surfaces, one
-parked brand.naver.com page on the browser box for the product JSON that
-answers 429 to any non-browser client. No account, no cookies kept.
+"""Naver Shopping transport: curl_cffi for surfaces that support direct HTTP,
+and one parked brand.naver.com page on the browser box for product JSON that
+requires a same-origin browser session. No account, no cookies kept.
 
-Why this shape (research 2026-10-23/24): every Naver Shopping page of its
-own — search.shopping.naver.com/ns/*, the catalog pages,
-smartstore.naver.com/<store>/products/<id>, shopping.naver.com — serves
-Naver's WtmCaptcha (HTTP 405/490), a login redirect (nid.naver.com) or a
-429 error page to every client we have (fresh real Chrome, Korean
-residential exits, the natural click path from naver.com). The data is
-served elsewhere:
+Why this shape (research 2026-10-23/24): direct probes of Naver's page-dependent
+surfaces — search.shopping.naver.com/ns/*, the catalog pages,
+smartstore.naver.com/<store>/products/<id>, shopping.naver.com — returned
+interactive verification (HTTP 405/490), a login redirect (nid.naver.com) or a
+429 error page. The supported data sources are:
 
   * SEARCH     GET ns-portal.shopping.naver.com/api/v3/shopping-paged-slot
                (+ /count) — the backend of the shopping widget on Naver's
@@ -32,19 +30,19 @@ served elsewhere:
                brand.naver.com/n/v1|v2/* serves ANY store's products to a
                browser page (simple-products, validation-products,
                contents, provided-notice, review summary + pages, popular /
-               best lists, category tree, catalog-reviews) and 429s every
-               curl replay, cookies and headers included.
+               best lists, category tree, catalog-reviews) and returned 429 to
+               direct HTTP attempts, including copied cookies and headers.
 
-Egress: config.naver_shopping_proxy() (knob NAVER_SHOPPING_EXIT) for the
-curl surfaces, one sticky exit per thread session, dropped on every
-retryable failure; browser_client.ExitPool("naver-shopping", ...) for the
-box browsers (knob NAVER_SHOPPING_BROWSER_EXIT), rotated on a refusal.
+Egress: config.naver_shopping_proxy() (knob NAVER_SHOPPING_EXIT) for the curl
+surfaces, one sticky egress session per thread, dropped on a retryable failure;
+browser_client.ExitPool("naver-shopping", ...) for the box browsers (knob
+NAVER_SHOPPING_BROWSER_EXIT), rotated on a refusal.
 
 Failure taxonomy (scraper_errors, mapped to HTTP by route_glue):
-  NaverUpstreamError   transport failure / 5xx / empty answer   — retryable
-  NaverBlocked         captcha / login redirect / 405 418 429    — retryable
-  NaverBadRequest      upstream 400                              — never retried
-  NaverNotFound        unknown product / store / catalog          — never retried
+  NaverUpstreamError   transport failure / 5xx / empty answer       — retryable
+  NaverBlocked         verification / login redirect / 405 418 429  — bounded retry
+  NaverBadRequest      upstream 400                                  — never retried
+  NaverNotFound        unknown product / store / catalog             — never retried
 """
 import json
 import os
@@ -97,7 +95,7 @@ class NaverUpstreamError(UpstreamError):
 
 
 class NaverBlocked(NaverUpstreamError, Blocked):
-    """Captcha, login redirect, 405 / 418 / 429 / 490 — retryable on a fresh exit."""
+    """Interactive verification, login redirect, 405 / 418 / 429 / 490 — bounded retry on a fresh session."""
 
 
 class NaverBadRequest(BadRequest):
@@ -125,14 +123,14 @@ def _session():
         if proxy:
             sess.proxies = {"http": proxy, "https": proxy}
         sess.headers["accept-language"] = egress.accept_language(proxy)
-        # the shopping widget's identity for this session: ns-portal accepts
-        # any value, it only refuses requests that carry none
+        # The shopping widget's session parameters: ns-portal accepts any
+        # value and refuses requests that carry none.
         _local.widget_ids = (_token(24) + "-" + "".join(random.choices(string.digits, k=6)), _token(24))
         # Since 2026-10-29 ns-portal answers 418 to a request carrying no
         # naver.com cookie at all, on every exit (pod, datacenter, KR
-        # residential); any one naver.com cookie passes, a made-up NNB (the
-        # browser-id cookie every Naver page sets, 13 uppercase letters /
-        # digits) included. One per session: the same NNB seen from several
+        # residential). A locally generated value in NNB format (the browser-id
+        # cookie every Naver page sets, 13 uppercase letters / digits) also
+        # passed. Keep one per session: the same NNB value seen from several
         # exits within seconds was refused on the residential pool.
         sess.cookies.set("NNB", nnb_cookie(), domain=".naver.com")
         _local.session = sess

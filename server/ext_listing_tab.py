@@ -30,8 +30,9 @@ without DELETE holds the adapter until the next open, a DELETE or a server resta
 410 (TabGone) is the one "the session is gone" signal: unknown id (closed, replaced, the server restarted), the
 listing tab closed or no longer a search page, an adapter error on it, a login gate, a card that opened in the
 listing tab itself (its product is still answered 200; the next call is 410). A caller opens a new tab and skips
-what it has done. Walls as elsewhere (R-EXT-3): a ban, a refused batch or a stall end the session, 503 `wall:`; a
-captcha not answered on a product page closes only that page's tab, 503 `wall: captcha ...`, the session lives.
+what it has done. Upstream stops follow R-EXT-3: an access restriction, a refused batch or a stall ends the session,
+503 `wall:`; verification not answered on a product page closes only that page's tab, 503 `wall: captcha ...`, the
+session lives.
 """
 import os
 import secrets

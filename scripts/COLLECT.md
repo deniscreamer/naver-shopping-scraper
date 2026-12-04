@@ -47,7 +47,7 @@ What a call can answer, and what to do (`ApiError(status, error, errors)`; full 
 | `ApiError` 500 | a server parser bug | report it (skill `api-error-triage`) |
 | `ApiError` 502 | blocked / upstream failure; the client already retried twice (10 s, then 30 s) | KNOWN_ISSUES.md; skill `api-error-triage` |
 | `ApiError` 410 | a held listing tab is gone (`/listing-tabs/<id>/next` or `/specs`: closed, replaced, the server restarted, ...) | final for that tab: never retry it, open a new one |
-| `ApiError` 503, error `wall: ...` or no kind (the extension not connected) | a wall in the owner's Chrome (captcha, login gate, ban page, a refused batch or stall), or no adapter | final: stop, never retry (a retry after a wall risks a ban, R-EXT-3; [ENDPOINTS.md](../server/docs/ENDPOINTS.md#errors-routescall) "Errors" client policy); not connected: `example_01`, tell the owner; a listing tab's `wall: captcha ...` only: the tab is kept and may be read again |
+| `ApiError` 503, error `wall: ...` or no kind (the extension not connected) | an upstream stop in the owner's Chrome (interactive verification, login gate, access-restriction page, a refused batch or stall), or no adapter | final: stop, never retry (another request can extend the restriction, R-EXT-3; [ENDPOINTS.md](../server/docs/ENDPOINTS.md#errors-routescall) "Errors" client policy); not connected: `example_01`, tell the owner; a listing tab's `wall: captcha ...` only: the tab is kept and may be read again |
 | `ApiError` 503, error `naver error page: ...` or `adapter error: ...` | Naver's internal-error page (K-21, passes in minutes) or a failed read (e.g. the page did not render) | wait ~120 s and retry, at most twice, then skip and read it again at the end |
 | `harvest_listing.py` exit 0 / 3 | done / paused with ranges pending | 3: run again with the same `--out` |
 | `ShopNotConfigured`, `CatalogError` | the shop check cannot answer (no store values or credentials; another shop, a bad or doubled key) | ask the operator; never treat it as "not there" |
@@ -108,7 +108,7 @@ Two ways to get a product's details:
 | Flexible | fixed set of backend answers; no attribute rows exist there | anything rendered on the page can be read later the same way (Python parses the page HTML) |
 
 The catch of way 2 is the path. The adapter cannot open a product page directly (Naver redirects that to the
-login page), so a read walks the flow like a person: naver.com -> the shopping home (쇼핑) -> a search -> click the
+login page), so a read follows the visible UI flow: naver.com -> the shopping home (쇼핑) -> a search -> click the
 product's card -> the product opens in a new tab -> unfold the list. The search tab is kept (2026-11-07): the next
 read types its search into that tab's box and skips naver.com; the product tab is closed after each read. Two ways in:
 

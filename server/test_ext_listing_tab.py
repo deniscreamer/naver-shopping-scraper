@@ -270,7 +270,8 @@ def test_a_stall_or_a_refused_batch_ends_the_session(chrome):
 
 def test_a_refused_batch_keeps_its_url_and_body_head_and_names_the_first_batch(chrome):
     # 2026-11-29: since 2026-11-28 a sorted first batch of 50 cards was refused its batch 2 (418); the refused
-    # answer's URL (no token), status and body head are kept to tell a page-2 refusal from a ban page
+    # answer's URL (without request context), status and body head
+    # distinguish a page-2 refusal from an access restriction
     tab = opened(chrome)
     refused = answer(status=418)
     refused["body"] = "<html><title>x</title><body>쇼핑 서비스 접속이 일시적으로   제한되었습니다</body></html>"

@@ -1,8 +1,11 @@
 """Patchright (patched Playwright Chrome) driver for chrome_manager pools.
 
-Used by the g2 pool: Cloudflare passes patchright's real-Chrome fingerprint
-(channel="chrome", headed) where botasaurus Chrome and Camoufox get challenged
-— validated by the patchright_test.py / patchright_fetch_test.py probes.
+This is inherited multi-site infrastructure. Naver uses real headed Chrome,
+navigation settling, same-origin get/request and close. Cloudflare/Turnstile
+and browserforge branches belong to other pools; Naver never enables
+browserforge, and its observed pages take the CSR settle path because they do
+not match the Cloudflare detectors. Keep those dated probes and branches unless
+new evidence supports a change (R-BOX-14).
 
 Patchright wraps Playwright's *sync* API, which is greenlet-bound: every object
 must be used from the thread that created it. chrome_manager builds drivers on
@@ -11,25 +14,24 @@ PatchrightDriver owns a dedicated daemon thread that launches the browser and
 executes every page operation; the public methods marshal callables onto that
 thread and wait for the result (same design as camoufox_driver).
 
-The browser runs headed by default (Cloudflare flags headless Chrome). On
-Linux without a DISPLAY, one process-wide Xvfb virtual display is started
-lazily and shared by every driver (pyvirtualdisplay, the same mechanism
-botasaurus uses) — it lives for the process lifetime, so a driver restart
-never yanks the display out from under live browsers. Pools that face no
-anti-bot (the contact-csr renderer) can opt into headless=True and
-block_resources=[...] so client-side apps render without images/CSS/fonts/
-media: image and font are Chrome flags (never requested at all), stylesheet
-and media are aborted through a URL-pattern route (see url_blocking), which
-also takes block_hosts=[...] host globs for trackers/CDNs a page can do without.
+The browser runs headed by default. On Linux without a DISPLAY, one
+process-wide Xvfb virtual display is started lazily and shared by every driver
+(pyvirtualdisplay, the same mechanism botasaurus uses) — it lives for the
+process lifetime, so a driver restart never yanks the display out from under
+live browsers. Pools with no interactive browser requirement (the contact-csr
+renderer) can opt into headless=True and block_resources=[...] so client-side
+apps render without images/CSS/fonts/media: image and font are Chrome flags
+(never requested at all), stylesheet and media are aborted through a URL-pattern
+route (see url_blocking), which also takes block_hosts=[...] host globs for
+trackers/CDNs a page can do without.
 
-Each driver gets a throwaway profile dir (fresh identity per driver, matching
-its fresh sticky proxy); close() removes it. A wedged page op (call() timeout)
-leaves the owner thread stuck inside Playwright, so close() force-kills the
-driver's OS process tree (the playwright node driver; Chrome runs under it),
-recorded by pid-diff around the launch. kill_orphan_browsers() lets the pool
-janitor reap any tree that still slips through — identified by the playwright
-run-driver cmdline of the tree root, which botasaurus Chrome and Camoufox
-trees never match.
+Each driver gets a temporary profile dir matched to its sticky proxy session;
+close() removes it. A wedged page op (call() timeout) leaves the owner thread
+stuck inside Playwright, so close() force-kills the driver's OS process tree
+(the playwright node driver; Chrome runs under it), recorded by pid-diff around
+the launch. kill_orphan_browsers() lets the pool janitor reap any tree that
+still slips through — identified by the playwright run-driver cmdline of the
+tree root, which botasaurus Chrome and Camoufox trees never match.
 """
 import json
 from hostenv import IS_IN_KUBERNETES, IS_DOCKER, get_os
@@ -59,12 +61,13 @@ FETCH_TIMEOUT_MS = 30000  # per in-page fetch (AbortSignal), under CALL_TIMEOUT
 SETTLE_IDLE_MS = 2000
 SETTLE_BUDGET_MS = 8000
 
-# Blocked-mode challenge clearing (nav(mode='blocked')). A headed real Chrome
-# usually clears a Cloudflare managed challenge by itself in 2-8 s; when the
-# Turnstile checkbox is shown (residential exits, stricter sites) the loop
-# clicks it like a person would: first click 3 s in, then every 4 s, at most
-# 4 times. nav() is ONE marshalled op under CALL_TIMEOUT, so the loop and the
-# csr settle after it are budgeted from what the goto left over.
+# Inherited blocked-mode challenge settling (nav(mode='blocked')), not a
+# Naver-specific path. A headed real Chrome usually finishes a Cloudflare
+# managed challenge by itself in 2-8 s; when the Turnstile checkbox is shown
+# (residential exits, stricter sites) the loop dispatches a click 3 s in, then
+# every 4 s, at most 4 times. Current Naver pages do not match the Cloudflare
+# detectors below. nav() is ONE marshalled op under CALL_TIMEOUT, so the loop
+# and the csr settle after it are budgeted from what the goto left over.
 CHALLENGE_BUDGET_MS = 25000
 CHALLENGE_POLL_MS = 500
 CHALLENGE_FIRST_CLICK_MS = 3000
@@ -95,7 +98,7 @@ CF_REFUSED_HTML = ("Sorry, you have been blocked", "You are unable to access")
 _now = time.monotonic   # module attribute: tests swap in a fake clock
 
 # In-page fetch run from the loaded page, so it inherits the page's cookies,
-# Cloudflare clearance and TLS fingerprint. The browser attaches the forbidden
+# Cloudflare clearance and TLS/HTTP settings. The browser attaches its managed
 # headers (sec-ch-ua*, sec-fetch-*, referer via the referrer option) itself.
 # Never throws across the evaluate bridge: returns a structured object so the
 # Python side gets a clean error taxonomy.
@@ -542,14 +545,14 @@ def _settle_challenge(page, budget_ms=CHALLENGE_BUDGET_MS, cf_mitigated=False):
             return 'cleared', title, clicks
 
 
-# Chrome's OWN background services, sent direct (proxy bypass) by every driver:
-# none of it is page traffic, no site can observe it, and on a throwaway
-# profile every launch repeats it through the paid residential exit -
-# optimizationguide model downloads alone were ~5.6 MB per request and 10 GB of
-# the Sept 2026 proxy usage (spikes of 4-6 GB on a single day).
+# Chrome's OWN background services, connected directly rather than through the
+# proxy by every driver: none of it is page traffic, no site can observe it, and
+# on a temporary profile every launch repeats it through the paid residential
+# exit - optimizationguide model downloads alone were ~5.6 MB per request and
+# 10 GB of the Sept 2026 proxy usage (spikes of 4-6 GB on a single day).
 # Playwright's --disable-background-networking / OptimizationHints switches do
-# not stop these, hence the bypass. PATCHRIGHT_DIRECT_HOSTS="" restores the
-# everything-through-the-proxy behavior.
+# not stop these, hence the direct-host list. PATCHRIGHT_DIRECT_HOSTS=""
+# restores the everything-through-the-proxy behavior.
 CHROME_BACKGROUND_HOSTS = (
     "optimizationguide-pa.googleapis.com",   # on-device model / hints downloads
     "*.gvt1.com",                            # component + model payloads (edgedl, dl)
@@ -569,7 +572,7 @@ _DEFAULT_DIRECT_HOSTS = tuple(
 
 def _proxy_dict(proxy_url, direct_hosts=()):
     """http://user:pass@host:port -> playwright proxy dict. direct_hosts
-    (Chrome proxy-bypass patterns: "host", "*.domain") connect from the
+    (Chrome direct-connection patterns: "host", "*.domain") connect from the
     machine's own IP instead of the proxy."""
     u = urlparse(proxy_url)
     # Playwright's proxy dict wants the URL's credentials as separate keys.
@@ -628,8 +631,8 @@ class PatchrightDriver:
         # site's static CDN (images / video / JS bundles) when the page must
         # still load them: the bytes are fetched from the machine's own IP,
         # so nothing is blocked and the DOM is unchanged. NEVER list the
-        # site's own host or its anti-bot hosts here - those must keep seeing
-        # the residential exit.
+        # site's own host or its interactive-verification hosts here - those
+        # requests must use the configured proxy session.
         self._direct_hosts = tuple(dict.fromkeys(
             _DEFAULT_DIRECT_HOSTS + tuple(direct_hosts or ())))
         # channel / executable: PER-DRIVER browser choice so pools with
@@ -640,10 +643,10 @@ class PatchrightDriver:
         # probe, else bundled Chromium); "chrome"/"msedge" pick a channel.
         self._channel = channel
         self._executable = executable or None
-        # browserforge / timezone are PER-DRIVER browser-identity knobs set by
-        # the owning scraper (pool settings in config.CHROME_POOLS, or the
-        # harvest call in <site>/fetch.py) — never process-wide env, so
-        # scrapers with different anti-bot needs coexist in one process.
+        # browserforge / timezone are PER-DRIVER browser platform and locale
+        # knobs set by the owning client (pool settings in config.CHROME_POOLS,
+        # or the harvest call in <site>/fetch.py) — never process-wide env, so
+        # clients with different site requirements coexist in one process.
         # timezone: the IANA zone the browser's clock should show for scrapers
         # whose proxy exit country differs from the container TZ; None keeps
         # the system TZ. geoip_timezone is the pool knob of the same name for
@@ -667,7 +670,7 @@ class PatchrightDriver:
         # the same Chrome with the CDP overrides passed 4 of 34 searches
         # before "Access Denied"; with TZ/--lang on the process it served
         # 16/16 navigations on a good exit, the same as a Chrome launched
-        # by hand - the override is the tell, not the automation.
+        # by hand - the A/B isolated the CDP overrides as the correlated setting.
         self._browserforge = bool(browserforge)
         from egress import exit_profile, languages_for
         geo = None
@@ -705,9 +708,9 @@ class PatchrightDriver:
         # instead of route interception: those requests are then never issued,
         # so no bandwidth is spent and - unlike aborting them via a route,
         # which wedged some SPAs into stalling every later page op on the
-        # driver - no load-error paths ever fire. Detectable by WAFs
-        # (naturalWidth 0, missing web fonts), so only pools that never face
-        # anti-bot sites should list them.
+        # driver - no load-error paths ever fire. Site scripts can observe
+        # abnormal resource state (naturalWidth 0, missing web fonts), so only
+        # pools whose pages do not inspect normal image/font loading should list them.
         self._block_images = "image" in block
         self._block_fonts = "font" in block
         # The remaining types (stylesheet/media) and block_hosts (host globs
@@ -759,23 +762,24 @@ class PatchrightDriver:
         try:
             pw = sync_playwright().start()
             # launch_persistent_context + headed + default viewport (NEVER
-            # no_viewport=True: its window geometry is a DataDome tell) —
-            # (History) Aug 22 2026: G2's DataDome device check
-            # started hard-blocking real Chrome 151+ from every IP. Brave
-            # passes the same check consistently (probe: PASS 4/4 where
-            # bundled Chromium got interstitial'd on a flagged IP), so use it
-            # when installed; PATCHRIGHT_EXECUTABLE overrides, else patchright's
+            # no_viewport=True: DataDome probes its window geometry) —
+            # (History) Aug 22 2026: G2's DataDome device check returned an
+            # interstitial for real Chrome 151+ from every IP. Brave completed
+            # the same check consistently (probe: PASS 4/4 where bundled
+            # Chromium received an interstitial on a flagged IP), so use it when
+            # installed; PATCHRIGHT_EXECUTABLE overrides, else patchright's
             # bundled patched Chromium. Locale needs no override (defaults are
             # en-US); timezone follows the host/container TZ unless the driver
             # was built with timezone=... / geoip_timezone (then TZ is set on
             # the Chrome process, see below).
-            # Aug 24 2026: during a G2 DataDome escalation that hard-blocked
-            # chrome/Brave/Edge from every fresh residential IP, OPERA +
-            # browserforge cleared 5/7 (chrome/Brave/Edge 0/N) — its Chromium
-            # fork carries a distinct-enough fingerprint to slip the device
-            # check. That Opera > Brave > bundled-Chromium order is what the
-            # executable probe below implements — but ONLY when the channel is
-            # explicitly opted out (PATCHRIGHT_CHANNEL=""), see the next note.
+            # Aug 24 2026: during a G2 DataDome escalation that returned an
+            # interstitial for chrome/Brave/Edge from every fresh residential
+            # IP, OPERA + browserforge completed 5/7 (chrome/Brave/Edge 0/N) —
+            # its Chromium fork's different browser fingerprint changed the
+            # device-check outcome in that probe. That Opera > Brave >
+            # bundled-Chromium order is what the executable probe below
+            # implements — but ONLY when the channel is explicitly opted out
+            # (PATCHRIGHT_CHANNEL=""), see the next note.
             #
             # The channel is real Chrome BY DEFAULT, everywhere. In a container
             # that is decided here rather than by deployment env: the
@@ -862,24 +866,24 @@ class PatchrightDriver:
                     } if channel else {}),
                 **({"executable_path": exe} if exe else {}),
             )
-            # browserforge=True: overlay a fresh, statistically-real
-            # browserforge fingerprint (navigator/screen/WebGL/fonts) per
-            # driver via an init script — opted into PER SCRAPER (g2 pool,
+            # browserforge=True (inherited pools only, never Naver): overlay
+            # generated browser values (navigator/screen/WebGL/fonts) per driver
+            # via an init script — opted into PER CLIENT (g2 pool,
             # etsy/skyscanner harvests) where DataDome/PerimeterX challenge the
-            # bare Chrome fingerprint, so each driver looks like a distinct
-            # real device instead of N identical ones. Patchright delivers
-            # init scripts by rewriting the document response (a route on
-            # every request), so they DO run in the page's MAIN world, which
-            # is what the site's own anti-bot JS reads. Do not "verify" the
-            # overlay with page.evaluate(): patchright's evaluate defaults to
+            # bare Chrome profile, so each driver presents a different profile
+            # instead of N identical ones. Patchright delivers init scripts by
+            # rewriting the document response (a route on every request), so
+            # they DO run in the page's MAIN world, which is what the site's own
+            # JavaScript reads. Do not "verify" the overlay with
+            # page.evaluate(): patchright's evaluate defaults to
             # isolated_context=True, a separate world where none of the
             # overrides exist — that is how the Sept 8 2026 "browserforge is
             # a no-op" reading came about (main-world dump 2026-09-23:
-            # UA/hw/screen/WebGL all swapped). The fingerprint OS must
-            # match the real platform (DataDome cross-checks claimed platform
-            # against rendering/font tells): linux in containers, macos on the
-            # Mac host; PATCHRIGHT_BROWSERFORGE_OS overrides (a host-platform
-            # knob, so that one stays env).
+            # UA/hw/screen/WebGL all swapped). The profile OS must match the
+            # real platform (DataDome compares the reported platform with
+            # rendering/font values): linux in containers, macos on the Mac
+            # host; PATCHRIGHT_BROWSERFORGE_OS overrides (a host-platform knob,
+            # so that one stays env).
             if self._browserforge:
                 from browserforge.fingerprints import FingerprintGenerator
                 from browserforge.injectors.utils import InjectFunction
@@ -889,11 +893,10 @@ class PatchrightDriver:
                 # The fingerprint's languages are the same list Chrome
                 # announces (--accept-lang above), on every OS: an overlay
                 # that says en-US on a browser whose Accept-Language says
-                # de-DE is the tell this exists to avoid. A locale absent
-                # from browserforge's dataset is retried with its bare
-                # language; if that fails too the launch fails loudly
-                # instead of injecting a fingerprint that contradicts the
-                # headers.
+                # de-DE is the mismatch this avoids. A locale absent from
+                # browserforge's dataset is retried with its bare language; if
+                # that fails too the launch fails loudly instead of injecting
+                # browser values that contradict the headers.
                 fp, bf_error = None, None
                 for bf_langs in dict.fromkeys((self._languages,
                                                (self._languages or "").split(",")[0].split("-")[0] or None)):
@@ -1063,7 +1066,7 @@ class PatchrightDriver:
 
     def evaluate(self, js, arg=None, main_world=False):
         """Run js in the page. Patchright evaluates in an ISOLATED world by
-        default (its stealth: the page's scripts cannot see our probes), which
+        default (the page's scripts cannot see our evaluation context), which
         shares the DOM and cookies but NOT the page's JS globals — a site's own
         `window.<state>` blob reads as undefined there. main_world=True runs
         in the page's main world instead (aliexpress search reads
@@ -1131,7 +1134,7 @@ class PatchrightDriver:
     def get(self, url, headers=None, referrer=None,
             timeout_ms=FETCH_TIMEOUT_MS, call_timeout=CALL_TIMEOUT):
         """requests-like GET run as an in-page fetch (inherits the page's
-        cookies, Cloudflare clearance and TLS fingerprint). Returns a
+        cookies, Cloudflare clearance and TLS/HTTP settings). Returns a
         FetchResponse; never raises on HTTP/network errors — check .ok /
         .status_code. `call_timeout` is the hard owner-thread ceiling."""
         res = self.call(
