@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "naver-scrap adapter",
-  "version": "0.4.6",
+  "version": "0.4.7",
   "description": "Thin command adapter between server/ext_bridge.py (ws://127.0.0.1:8765) and this Chrome. No site logic.",
   "permissions": ["tabs", "scripting", "debugger", "alarms"],
   "host_permissions": ["*://*.naver.com/*"],
@@ -9,7 +9,7 @@
   "content_scripts": [
     {
       "matches": ["https://www.google.com/url?*", "https://google.com/url?*",
-        "https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/htmlview*",
+        "https://docs.google.com/spreadsheets/d/*/htmlview*",
         "*://*.naver.com/*"],
       "js": ["follow_link.js"],
       "run_at": "document_end"

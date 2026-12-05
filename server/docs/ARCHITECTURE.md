@@ -307,6 +307,11 @@ what the code is run with today.
 
 ## 10. Config and environment
 
+`config.store_sheet_url()` reads `NAVER_STORE_SHEET_URL` for each live store read; an unset/empty value uses the
+original list. HTTPS Google Sheets edit/HTML-view URLs are normalized to `htmlview`, keeping query/fragment `gid`.
+The URL is part of the live-category cache key. Set it before start; editing `.env` requires a server restart.
+Adapter 0.4.7 supports any Google Sheets HTML view, without a document ID in its manifest.
+
 | Variable | Read in | Effect |
 |---|---|---|
 | `PORT` | `config.PORT` (import) | listen port, default 8000 |

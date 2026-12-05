@@ -82,6 +82,11 @@ Docker/Linux deployment is archived in [../archive/docker/](../archive/docker/RE
 
 ## Environment variables
 
+`NAVER_STORE_SHEET_URL`: Google Sheet used to check live store-entry links. Accepts an ordinary edit link
+(including the selected `gid`); empty/unset keeps the original store list. Set in the repo-root `.env` or shell,
+then restart the server. With adapter 0.4.7+, changing the Sheet needs no extension edit/reload. See SETUP.md.
+
+
 Set them in the shell or in the repo-root `.env` (copy [../.env.example](../.env.example); read by
 `config.load_env_file`, the shell wins).
 

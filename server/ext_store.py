@@ -17,6 +17,7 @@ from urllib.parse import parse_qs, urlparse
 
 import ext_listing
 import ext_product
+import config
 from cache import cached_call, forget
 from ext_bridge import ExtError
 from naver_shopping import api, parsers
@@ -29,8 +30,13 @@ OUTPUT_ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output",
 FULL_HTML = 8_000_000      # chars, as for a product page (ext_product)
 RENDER_TRIES = 8           # page reads, RENDER_WAIT_S apart, until the store state is there
 RENDER_WAIT_S = 2
-STORE_SHEET = ("https://docs.google.com/spreadsheets/d/"
-               "1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/htmlview?gid=0")
+
+
+def _sheet_url():
+    try:
+        return config.store_sheet_url()
+    except ValueError as e:
+        raise ext_product.AdapterError(f"adapter error: {e}") from e
 
 
 def _entry_link(href):
@@ -122,19 +128,20 @@ def _read_store(bridge, tab, store, out_dir):
                                    "rendered, or the page layout changed")
 
 
-def read_page(bridge, store, out_dir):
+def read_page(bridge, store, out_dir, sheet=None):
     """Open the store's link in a tab of its own, read it (_read_store) and close that tab, whatever happened."""
     os.makedirs(out_dir, exist_ok=True)
+    sheet = sheet or _sheet_url()
     what = f"store {split_store_link(store)['slug']}"
     tab = None
     try:
         # 2026-12-05: the owner's sheet has visible store links in its htmlview's same-origin frame.
         # Read it afresh, check the exact host/slug, then click the anchor already on that page.
-        tab = bridge.call("tab_open", url=STORE_SHEET)["tabId"]
-        entry = _find_link(_links(bridge, tab, STORE_SHEET), store)
+        tab = bridge.call("tab_open", url=sheet)["tabId"]
+        entry = _find_link(_links(bridge, tab, sheet), store)
         if entry is None:
             raise NotFound(f"{what} is not in the store list")
-        _follow(bridge, tab, STORE_SHEET, entry["href"])
+        _follow(bridge, tab, sheet, entry["href"])
         landed = next((t.get("url") or "" for t in bridge.call("tabs") or [] if t.get("tabId") == tab), "")
         parsed = urlparse(landed)
         if parsed.hostname in ("google.com", "www.google.com") and parsed.path == "/url":
@@ -161,10 +168,10 @@ def read_page(bridge, store, out_dir):
                 pass
 
 
-def _read(store):
+def _read(store, sheet=None):
     slug = split_store_link(store)["slug"]
     out_dir = os.path.join(OUTPUT_ROOT, datetime.now().strftime("%Y%m%d-%H%M%S") + f"-{slug}")
-    page = ext_product.use_adapter(lambda bridge: read_page(bridge, store, out_dir))
+    page = ext_product.use_adapter(lambda bridge: read_page(bridge, store, out_dir, sheet))
     return {**page, "saved_to": out_dir, "read_at": _now()}
 
 
@@ -179,8 +186,8 @@ def store_page(store):
             "html": page["html"], "saved_to": page["saved_to"], "read_at": page["read_at"]}
 
 
-def _live_categories(store):
-    page = _read(store)
+def _live_categories(store, sheet):
+    page = _read(store, sheet)
     record = page["record"]
     return {"store": record["store"], "saved_at": None, "read_at": page["read_at"],
             "count": record["count"], "results": record["results"]}
@@ -190,7 +197,7 @@ def store_categories(store, live=False):
     """/stores/categories: the page the owner saved (no request to Naver), or with live=true the store's page now."""
     if not live:
         return api.store_categories(store)
-    key = {"store": store}
+    key = {"store": store, "sheet": _sheet_url()}
     result = cached_call("naver_shopping.store_categories_live", key, _live_categories, ttl.STORE_CATEGORIES_CACHE)
     if not result["count"]:                        # a page without its menu: answered, but the next call reads again
         forget("naver_shopping.store_categories_live", key)

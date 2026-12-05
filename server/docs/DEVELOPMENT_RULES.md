@@ -263,6 +263,16 @@ One entry per MUST exception or rule change, newest first. Format:
 What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ```
 
+### 2026-12-05: R-SETUP-1, R-EXT-2: configurable store-entry Sheet
+`NAVER_STORE_SHEET_URL` selects the Google Sheet and tab (`gid`), with the original list as the default.
+Adapter 0.4.7 matches Sheets HTML-view paths without a fixed document ID; operations still require the unchanged
+source URL and an owned tab, and contain no site decisions. Changing lists needs an env edit and server restart.
+The live-category cache includes the normalized source URL. Tests cover a second Sheet/tab, malformed sources,
+and refusing an unlisted store rather than reusing a result from the prior Sheet. Live: adapter 0.4.7 with an explicit
+edit URL in the server environment opened cellardoor (HTTP 200, 9 menu entries, 12 homepage products).
+The general smoke passed /health and /categories/list, then was stopped on /products/search HTTP 502
+(upstream HTTP 418); no complete smoke result is claimed. Author: Codex, requested by Denis.
+
 ### 2026-12-05: R-NAVER-1, R-EXT-2: store entry through the owner's spreadsheet
 The owner's requested store list is checked afresh before each live store opening; the exact matching host/slug
 anchor is clicked from that sheet's read-only HTML view. Absent stores are not visited. The sheet uses a same-origin

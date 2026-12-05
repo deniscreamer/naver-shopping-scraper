@@ -21,6 +21,8 @@ already set in the environment. Everything else below is a plain constant
 with a working default — edit it here if you need to.
 """
 import os
+import re
+from urllib.parse import parse_qs, urlencode, urlparse
 
 ENV_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env")
 
@@ -60,6 +62,22 @@ def listen_host(env=None):
 
 
 HOST = listen_host()
+
+DEFAULT_STORE_SHEET_URL = ("https://docs.google.com/spreadsheets/d/"
+                           "1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0")
+
+
+def store_sheet_url(env=None):
+    """The configured store list as a read-only HTML view; accept the owner's ordinary edit link and gid."""
+    value = ((os.environ if env is None else env).get("NAVER_STORE_SHEET_URL") or "").strip()
+    parsed = urlparse(value or DEFAULT_STORE_SHEET_URL)
+    match = re.fullmatch(r"/spreadsheets/d/([A-Za-z0-9_-]+)(?:/(?:edit|htmlview))?/?", parsed.path)
+    if (parsed.scheme != "https" or parsed.netloc != "docs.google.com" or not match):
+        raise ValueError("NAVER_STORE_SHEET_URL must be an https://docs.google.com/spreadsheets/d/<id>/edit link")
+    gid = parse_qs(parsed.fragment).get("gid", parse_qs(parsed.query).get("gid", ["0"]))[0]
+    if not re.fullmatch(r"[0-9]+", gid):
+        raise ValueError("NAVER_STORE_SHEET_URL gid must be a non-negative integer")
+    return f"https://docs.google.com/spreadsheets/d/{match.group(1)}/htmlview?{urlencode({'gid': gid})}"
 
 # The release version, from /VERSION at the repo root (shown by /health).
 _VERSION_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "VERSION")

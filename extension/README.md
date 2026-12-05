@@ -35,9 +35,12 @@ the server log prints `ext-bridge: extension connected (v<version>)` once it con
 
 ## Safety
 
-- Host permission covers `*.naver.com`. A separate generic content script reads/clicks links on Google redirect notices, this one owner's spreadsheet HTML view (exact document ID in `manifest.json`), and Naver. Other Google documents are outside its scope; only tabs it opened can be driven.
+- Host permission covers `*.naver.com`. A separate generic content script reads/clicks links on Google redirect notices, Google Sheets HTML views (`/spreadsheets/d/*/htmlview*`; the server selects `NAVER_STORE_SHEET_URL`), and Naver. Google editors and other document types are outside its scope; only tabs it opened can be driven.
 - The bridge listens on 127.0.0.1 and accepts `chrome-extension://` origins only.
 - While a tab is driven Chrome shows "naver-scrap adapter started debugging this browser": expected; closing it
   stops the input.
 
 Offline link-operation checks: `node --test extension/test_follow_link.cjs`.
+
+Version 0.4.7 removes the fixed spreadsheet ID: after this one upgrade/reload, changing
+`NAVER_STORE_SHEET_URL` only requires a server restart. No extension changes for a new Sheet.

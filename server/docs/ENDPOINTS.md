@@ -377,7 +377,7 @@ Transport: none by default. It then never reaches Naver: the owner opens the sto
 (`STORE_CATEGORIES_CACHE`); a new save is read at once.
 With `live=true` Chrome opens the resolved store homepage through the same entry link as `/stores/page` on a cache miss, the answer is cached 24 h on its own and the errors are `/stores/page`'s.
 Output: `{store: {id, uid, name, slug, link}, saved_at, count, results: [category]}`, `count` the top-level categories;
-`live=true`: `saved_at` null, plus `read_at`.
+`live=true`: `saved_at` null, plus `read_at`. Its cache key includes the normalized `NAVER_STORE_SHEET_URL`.
 A category: `{id, parent_id, name, level, is_all_products, link, product_count, products: [{id, link}],
 naver_category_ids, children: [category]}`. `products` is the category's whole list when the seller picked its products
 by hand; null when the category is a Naver category (`naver_category_ids`), all products, or below level 1 (the page does not
@@ -394,9 +394,9 @@ curl "http://localhost:8000/stores/categories?store=https://smartstore.naver.com
 |---|---|---|---|
 | `store` | store ref, required | | a slug (smartstore), a store link, or a link to one of its categories: `<store link>/category/<id>?cp=1` (`cp`: its page) |
 
-Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)), adapter 0.4.6+.
-Before a live store read, the tab opens the owner's [store list](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0)
-in its read-only HTML view. It reads the actual anchors, matches the validated Naver host and store slug, and
+Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)), adapter 0.4.7+.
+Before a live store read, the tab opens the Sheet from `NAVER_STORE_SHEET_URL` (unset/empty: the original [store list](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0))
+in its read-only HTML view. Ordinary edit links are accepted; the selected `gid` is preserved. It reads the actual anchors, matches the validated Naver host and store slug, and
 clicks the matching link in that document (including its same-origin table frame). A Google redirect notice, if
 shown, is followed once using its actual destination link. A requested category/home page different from the listed
 entry is reached by a matching link on the store page; no direct-navigation fallback is used.

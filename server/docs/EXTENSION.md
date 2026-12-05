@@ -147,7 +147,7 @@ listing answers 409 and a listing during a read 409. ~30-60 s a read; cached 24 
 
 ## Store page (`/stores/page`)
 
-For `/stores/page` and `/stores/categories?live=true`, adapter 0.4.6 opens the owner's
+For `/stores/page` and `/stores/categories?live=true`, adapter 0.4.7 opens the owner's
 [Google Sheet](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0)
 in its read-only `htmlview?gid=0` representation. The generic `links` operation reads visible anchors, including
 same-origin frames. Python matches the Naver host and slug against the requested store, then `follow_link` clicks
@@ -158,8 +158,12 @@ page is reached through its matching store-page link; missing link: 404. The she
 
 Each read owns one tab and closes it on success or error. Store state is read up to 8 times, 2 s apart. The HTML
 is saved under `server/output/ext-store/<run>/store.html`. Existing Naver wall/verification handling applies.
-Reload the adapter after upgrading to 0.4.6; the content script is scoped to this one spreadsheet's HTML view,
-Google redirect notices and the existing Naver hosts, not other Google documents.
+`NAVER_STORE_SHEET_URL` selects the Sheet (ordinary edit link or HTML-view link, including `gid`);
+unset/empty uses the original list above. The server validates and converts it to the HTML view.
+Reload once after upgrading to 0.4.7. The generic content script matches Google Sheets HTML views,
+Google redirect notices and existing Naver hosts; it reads/clicks only on commands in tabs the adapter owns.
+Changing the Sheet later needs an env edit and server restart, not an extension edit/reload.
+The live category cache includes the normalized Sheet URL, so results from another list are not reused.
 
 ## Held listing tab (`/listing-tabs`)
 

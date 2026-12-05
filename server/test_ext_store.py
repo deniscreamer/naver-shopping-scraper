@@ -5,6 +5,7 @@ import os
 import pytest
 
 import cache
+import config
 import ext_listing
 import ext_store
 import listing_jobs
@@ -21,7 +22,7 @@ EMPTY = (BAUATO, "<html></html>")
 
 
 def sheet_link(store):
-    return ext_store.STORE_SHEET
+    return config.store_sheet_url({})
 
 
 def page(name):
@@ -37,6 +38,7 @@ class StoreBridge:
         self.opened, self.closed, self.ops, self.tab_url = [], [], set(), BAUATO
         first = self.pages[0]
         self.entry = first[0] if isinstance(first, tuple) and "naver.com" in first[0] and "nid.naver" not in first[0] else BAUATO
+        self.sheet = config.store_sheet_url()
         self.sheet_links = [{"href": self.entry}]
         self.followed = []
 
@@ -50,7 +52,7 @@ class StoreBridge:
             self.tab_url = args["url"]
             return {"tabId": len(self.opened)}
         if op == "links":
-            return {"url": self.tab_url, "links": self.sheet_links if self.tab_url == ext_store.STORE_SHEET
+            return {"url": self.tab_url, "links": self.sheet_links if self.tab_url == self.sheet
                     else [{"href": BAUATO}]}
         if op == "follow_link":
             self.followed.append(args)
@@ -73,6 +75,7 @@ class StoreBridge:
 
 @pytest.fixture
 def use(tmp_path, monkeypatch):
+    monkeypatch.delenv("NAVER_STORE_SHEET_URL", raising=False)
     monkeypatch.setattr(ext_store, "OUTPUT_ROOT", str(tmp_path / "out"))
     monkeypatch.setattr(cache, "_store", {})
     monkeypatch.setattr(ext_store.time, "sleep", lambda _: None)
@@ -170,7 +173,7 @@ def test_sheet_link_and_optional_google_notice_are_clicked_once(use, monkeypatch
     monkeypatch.setattr(bridge, "call", handle)
     assert call("GET", "/stores/categories", store="bauato", live="true")[0] == status
     assert bridge.followed == [
-        {"tabId": 1, "sourceUrl": ext_store.STORE_SHEET, "url": notice},
+        {"tabId": 1, "sourceUrl": config.store_sheet_url({}), "url": notice},
         {"tabId": 1, "sourceUrl": notice, "url": BAUATO}]
     assert bridge.closed == [1]
 
@@ -348,3 +351,31 @@ def test_store_parsers_never_raise(state):
     html = "window.__PRELOADED_STATE__=" + state
     parsers.parse_store_categories(html)
     assert parsers.parse_store_page_listing(html)["products"] == []
+
+
+def test_store_entry_uses_configured_sheet(use, monkeypatch):
+    monkeypatch.setenv("NAVER_STORE_SHEET_URL", "https://docs.google.com/spreadsheets/d/another-sheet/edit#gid=42")
+    bridge = use((BAUATO, page("store_best_bauato.html")))
+    status, body = call("GET", "/stores/page", store="bauato")
+    assert status == 200, body
+    assert bridge.opened == ["https://docs.google.com/spreadsheets/d/another-sheet/htmlview?gid=42"]
+    assert bridge.followed[0]["sourceUrl"] == bridge.opened[0]
+
+
+def test_live_category_cache_does_not_authorize_store_from_previous_sheet(use, monkeypatch):
+    bridge = use((BAUATO, page("store_best_bauato.html")))
+    assert call("GET", "/stores/categories", store="bauato", live="true")[0] == 200
+    monkeypatch.setenv("NAVER_STORE_SHEET_URL", "https://docs.google.com/spreadsheets/d/another-sheet/edit?gid=7")
+    bridge.sheet = config.store_sheet_url()
+    bridge.sheet_links = [{"href": "https://smartstore.naver.com/cellardoor"}]
+    status, body = call("GET", "/stores/categories", store="bauato", live="true")
+    assert status == 404 and "not in the store list" in body["error"]
+    assert len(bridge.opened) == 2 and len(bridge.followed) == 1
+
+
+def test_invalid_sheet_setting_stops_before_a_tab_opens(use, monkeypatch):
+    bridge = use(EMPTY)
+    monkeypatch.setenv("NAVER_STORE_SHEET_URL", "https://example.com/list")
+    status, body = call("GET", "/stores/page", store="bauato")
+    assert status == 503 and "NAVER_STORE_SHEET_URL" in body["error"]
+    assert not bridge.opened

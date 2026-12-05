@@ -15,8 +15,10 @@ import importlib.metadata
 import importlib.util
 import json
 import os
+import re
 import socket
 import sys
+from urllib.parse import parse_qs, urlparse
 
 import requests
 
@@ -69,13 +71,26 @@ def check_local():
     if os.path.isfile(manifest_path):
         with open(manifest_path, encoding="utf-8") as source:
             manifest = json.load(source)
-        expected = ("https://docs.google.com/spreadsheets/d/"
-                    "1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/htmlview*")
+        expected = "https://docs.google.com/spreadsheets/d/*/htmlview*"
         scoped = any(expected in entry.get("matches", []) and "follow_link.js" in entry.get("js", [])
                      for entry in manifest.get("content_scripts", []))
         report("OK" if scoped else "FAIL", "store-list link script",
-               "scoped to the owner's Sheet; live access checked by /stores/page" if scoped
-               else "update and reload extension/ (0.4.6+)")
+               "Google Sheets HTML views; server selects NAVER_STORE_SHEET_URL" if scoped
+               else "update and reload extension/ (0.4.7+)")
+    sheet = os.environ.get("NAVER_STORE_SHEET_URL", "").strip()
+    if sheet:
+        try:
+            parsed = urlparse(sheet)
+            path_ok = re.fullmatch(r"/spreadsheets/d/[A-Za-z0-9_-]+(?:/(?:edit|htmlview))?/?", parsed.path)
+            gid = parse_qs(parsed.fragment).get("gid", parse_qs(parsed.query).get("gid", ["0"]))[0]
+            valid = (parsed.scheme == "https" and parsed.netloc == "docs.google.com" and path_ok is not None
+                     and re.fullmatch(r"[0-9]+", gid) is not None)
+        except ValueError:
+            valid = False
+        report("OK" if valid else "FAIL", "NAVER_STORE_SHEET_URL",
+               "configured; access checked by /stores/page" if valid else "must be a Google Sheets https link with numeric gid")
+    else:
+        report("OK", "NAVER_STORE_SHEET_URL", "unset: the default store list")
 
 
 def check_ocr():

@@ -187,10 +187,13 @@ Read [AGENTS.md](AGENTS.md), then the binding rules [server/docs/DEVELOPMENT_RUL
 a service, a port, a file the code needs, a new Chrome/extension condition) adds its check there **and** its line
 to `.env.example` / this file, in the same commit (DEVELOPMENT_RULES R-SETUP-1).
 
-## Store-list entry (adapter 0.4.6+)
+## Store-list entry (adapter 0.4.7+)
 
-Live `/stores/page` and `/stores/categories?live=true` require the owner's Chrome to read
-[the store list](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0).
-Open it once to verify access. The adapter opens its read-only HTML view and clicks a listed store link;
-other stores return 404. Reload `extension/` after updating to 0.4.6. `check_setup.py` checks the local
-manifest's scoped link script; a live store read verifies access and the click. No new key or environment value.
+`NAVER_STORE_SHEET_URL` selects the Google Sheet used by live `/stores/page` and `/stores/categories?live=true`.
+Set it in the repo-root `.env` or the server's environment, using an ordinary `.../edit?gid=0#gid=0` link.
+The server converts it to a read-only HTML view and preserves the selected `gid`. Unset/empty keeps
+[the original store list](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0).
+Open the selected Sheet in the owner's Chrome once to verify access. The adapter clicks a listed store link;
+other stores return 404. Upgrade/reload `extension/` once to 0.4.7. Subsequent Sheet changes need only an env edit
+and a server restart, with no extension edit/reload. The script runs only in Google Sheets HTML views, not editors.
+`check_setup.py` checks the setting and manifest; a live store read verifies access and the click. No Google API key.
