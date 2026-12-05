@@ -394,8 +394,14 @@ curl "http://localhost:8000/stores/categories?store=https://smartstore.naver.com
 |---|---|---|---|
 | `store` | store ref, required | | a slug (smartstore), a store link, or a link to one of its categories: `<store link>/category/<id>?cp=1` (`cp`: its page) |
 
-Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)). The tab opens the owner's entry link carrying the validated
-store or category URL. If a redirect notice is shown, the adapter follows the matching destination link once. The response's `link` holds that Naver destination.
+Transport: the owner's Chrome ([EXTENSION.md](EXTENSION.md#store-page-storespage)), adapter 0.4.6+.
+Before a live store read, the tab opens the owner's [store list](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0)
+in its read-only HTML view. It reads the actual anchors, matches the validated Naver host and store slug, and
+clicks the matching link in that document (including its same-origin table frame). A Google redirect notice, if
+shown, is followed once using its actual destination link. A requested category/home page different from the listed
+entry is reached by a matching link on the store page; no direct-navigation fallback is used.
+404: the store is absent from the list, or the requested page has no matching store link. An unreadable list is
+503 `adapter error:`, not a missing store. Nothing is added to the sheet. The response's `link` remains the requested Naver destination.
 Never cached: every call reads the page.
 Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], pagination, html
 (the rendered DOM, up to 8 M chars), saved_to (the server's local evidence folder), read_at}`. A category is as in

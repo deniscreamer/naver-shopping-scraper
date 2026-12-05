@@ -3,7 +3,7 @@ in the owner's Chrome through the adapter (extension/).
 
 Why (2026-12-04): the owner reads store pages in his own Chrome;
 /stores/categories can also use a page the owner saved by hand. Both routes use the validated Naver
-destination and open it through the owner's entry link, his usual way into the store; the page is served
+destination and open it through a matching link in the owner's Google Sheet; the page is served
 to his session as to any human visitor. A login gate ends the read;
 interactive verification waits for the owner. DEVELOPMENT_RULES.md decision 2026-12-04.
 
@@ -13,7 +13,7 @@ The page's server-rendered state holds the store record, the category menu and s
 import os
 import time
 from datetime import datetime, timezone
-from urllib.parse import urlencode
+from urllib.parse import parse_qs, urlparse
 
 import ext_listing
 import ext_product
@@ -22,13 +22,64 @@ from ext_bridge import ExtError
 from naver_shopping import api, parsers
 from naver_shopping import cache_config as ttl
 from naver_shopping.fetch import NOT_OPERATING_TITLE
-from naver_shopping.refs import split_store_link
+from naver_shopping.refs import resolve_store, resolve_store_page, split_store_link
 from scraper_errors import NotFound
 
 OUTPUT_ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", "ext-store")
 FULL_HTML = 8_000_000      # chars, as for a product page (ext_product)
 RENDER_TRIES = 8           # page reads, RENDER_WAIT_S apart, until the store state is there
 RENDER_WAIT_S = 2
+STORE_SHEET = ("https://docs.google.com/spreadsheets/d/"
+               "1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/htmlview?gid=0")
+
+
+def _entry_link(href):
+    """Resolve an actual sheet anchor, never manufacture Google's signed redirect parameters."""
+    if not isinstance(href, str):
+        return None
+    try:
+        parsed = urlparse(href)
+        if (parsed.scheme == "https" and parsed.hostname in ("www.google.com", "google.com")
+                and parsed.path == "/url"):
+            href = parse_qs(parsed.query).get("q", [""])[0]
+            parsed = urlparse(href)
+        if parsed.scheme != "https" or parsed.username or parsed.password or parsed.port:
+            return None
+        link = resolve_store_page(href)
+    except ValueError:
+        return None
+    # A product link or arbitrary subpath must not authorize its whole store.
+    if parsed.path.rstrip("/") != urlparse(link).path:
+        return None
+    return link
+
+
+def _find_link(links, store, exact=False):
+    for row in links if isinstance(links, list) else []:
+        href = row.get("href") if isinstance(row, dict) else None
+        link = _entry_link(href)
+        if link and (link == store if exact else resolve_store(link) == resolve_store(store)):
+            return {"href": href, "link": link}
+    return None
+
+
+def _links(bridge, tab, source):
+    """Wait for the sheet's same-origin frame; an unreadable list is never treated as permission to visit."""
+    for attempt in range(RENDER_TRIES):
+        if attempt:
+            time.sleep(RENDER_WAIT_S)
+        page = bridge.call("links", tabId=tab, sourceUrl=source) or {}
+        if page.get("url") != source:
+            raise ext_product.AdapterError("adapter error: store list unavailable (redirect or sign-in required)")
+        links = page.get("links")
+        if isinstance(links, list) and any(_entry_link(row.get("href")) for row in links if isinstance(row, dict)):
+            return links
+    raise ext_product.AdapterError("adapter error: store list unavailable or empty")
+
+
+def _follow(bridge, tab, source, href):
+    if not bridge.call("follow_link", tabId=tab, sourceUrl=source, url=href):
+        raise ext_product.AdapterError("adapter error: the listed link was not followed")
 
 
 def _now():
@@ -75,16 +126,29 @@ def read_page(bridge, store, out_dir):
     """Open the store's link in a tab of its own, read it (_read_store) and close that tab, whatever happened."""
     os.makedirs(out_dir, exist_ok=True)
     what = f"store {split_store_link(store)['slug']}"
-    query = urlencode({"q": store, "sa": "D", "source": "editors", "ust": "1796391601675086",
-                       "usg": "AOvVaw0g1MmamsT1BETAFEzSfX0_"})
     tab = None
     try:
-        notice = "https://www.google.com/url?" + query
-        tab = bridge.call("tab_open", url=notice)["tabId"]
-        # 2026-12-04: Google displayed a redirect notice for cellardoor on the owner's second machine.
-        if any(t.get("tabId") == tab and t.get("url") == notice for t in bridge.call("tabs") or []):
-            bridge.call("follow_link", tabId=tab, sourceUrl=notice, url=store)
-        return _read_store(bridge, tab, store, out_dir)
+        # 2026-12-05: the owner's sheet has visible store links in its htmlview's same-origin frame.
+        # Read it afresh, check the exact host/slug, then click the anchor already on that page.
+        tab = bridge.call("tab_open", url=STORE_SHEET)["tabId"]
+        entry = _find_link(_links(bridge, tab, STORE_SHEET), store)
+        if entry is None:
+            raise NotFound(f"{what} is not in the store list")
+        _follow(bridge, tab, STORE_SHEET, entry["href"])
+        landed = next((t.get("url") or "" for t in bridge.call("tabs") or [] if t.get("tabId") == tab), "")
+        parsed = urlparse(landed)
+        if parsed.hostname in ("google.com", "www.google.com") and parsed.path == "/url":
+            _follow(bridge, tab, landed, entry["link"])
+        page = _read_store(bridge, tab, store, out_dir)
+        if resolve_store_page(page["url"]) != store:
+            target = _find_link(_links(bridge, tab, page["url"]), store, exact=True)
+            if target is None:
+                raise NotFound(f"{what}: requested page has no matching link on the listed store page")
+            _follow(bridge, tab, page["url"], target["href"])
+            page = _read_store(bridge, tab, store, out_dir)
+            if resolve_store_page(page["url"]) != store:
+                raise ext_product.AdapterError(f"adapter error: {what}: the requested category did not open")
+        return page
     except ext_listing.LoginGate as e:
         raise ext_product.PageBlocked(f"wall: {what}: a login gate ({e})")
     except ExtError as e:

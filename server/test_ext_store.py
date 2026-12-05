@@ -1,7 +1,6 @@
 """Offline tests for /stores/page and /stores/categories?live=true: a fake adapter serves saved store pages."""
 import json
 import os
-from urllib.parse import quote_plus
 
 import pytest
 
@@ -21,9 +20,8 @@ CAPTCHA = (BAUATO, '<html><img title="captcha"></html>')
 EMPTY = (BAUATO, "<html></html>")
 
 
-def google_link(store):
-    return (f"https://www.google.com/url?q={quote_plus(store)}&sa=D&source=editors"
-            "&ust=1796391601675086&usg=AOvVaw0g1MmamsT1BETAFEzSfX0_")
+def sheet_link(store):
+    return ext_store.STORE_SHEET
 
 
 def page(name):
@@ -37,6 +35,10 @@ class StoreBridge:
     def __init__(self, *pages, title="Store"):
         self.pages, self.title = list(pages), title
         self.opened, self.closed, self.ops, self.tab_url = [], [], set(), BAUATO
+        first = self.pages[0]
+        self.entry = first[0] if isinstance(first, tuple) and "naver.com" in first[0] and "nid.naver" not in first[0] else BAUATO
+        self.sheet_links = [{"href": self.entry}]
+        self.followed = []
 
     def wait_connected(self, timeout=None):
         return True
@@ -45,7 +47,15 @@ class StoreBridge:
         self.ops.add(op)
         if op == "tab_open":
             self.opened.append(args["url"])
+            self.tab_url = args["url"]
             return {"tabId": len(self.opened)}
+        if op == "links":
+            return {"url": self.tab_url, "links": self.sheet_links if self.tab_url == ext_store.STORE_SHEET
+                    else [{"href": BAUATO}]}
+        if op == "follow_link":
+            self.followed.append(args)
+            self.tab_url = args["url"]
+            return True
         if op == "page":
             got = self.pages.pop(0) if len(self.pages) > 1 else self.pages[0]
             if isinstance(got, Exception):
@@ -87,14 +97,14 @@ def test_the_page_its_categories_and_products_never_cached(use):
         assert body["products"][0]["link"] == "https://brand.naver.com/bauato/products/10254169211"   # a brand store
         assert body["html"] == page("store_best_bauato.html") and body["read_at"].endswith("Z")
         assert os.path.exists(os.path.join(body["saved_to"], "store.html"))
-    assert bridge.opened == [google_link(BAUATO)] * 2 and bridge.closed == [1, 2]
-    assert bridge.ops == {"tab_open", "tabs", "page", "tab_close"}
+    assert bridge.opened == [sheet_link(BAUATO)] * 2 and bridge.closed == [1, 2]
+    assert bridge.ops == {"tab_open", "links", "follow_link", "tabs", "page", "tab_close"}
 
 
 def test_a_brand_store_is_opened_on_its_host(use):
     bridge = use((DRBRIAN, page("brand_best_drbrian.html")))
     status, body = call("GET", "/stores/page", store=DRBRIAN)
-    assert status == 200 and body["store"]["link"] == DRBRIAN and bridge.opened == [google_link(DRBRIAN)]
+    assert status == 200 and body["store"]["link"] == DRBRIAN and bridge.opened == [sheet_link(DRBRIAN)]
     assert len(body["products"]) == 51 and body["products"][0]["link"].startswith(DRBRIAN + "/products/")
 
 
@@ -102,11 +112,11 @@ def test_a_category_link_opens_that_category(use):
     link = BAUATO + "/category/21f196d5fa454e69b5a649dfad406f64?cp=1"
     bridge = use((link, page("store_best_bauato.html")))
     status, body = call("GET", "/stores/page", store=link)
-    assert status == 200 and body["link"] == link and bridge.opened == [google_link(link)]
+    assert status == 200 and body["link"] == link and bridge.opened == [sheet_link(link)]
     assert body["products"] == []  # the saved page carries an empty listing and populated best-product widgets
     assert body["pagination"] == {"page": 1, "page_size": 20, "total_count": 0}
     call("GET", "/stores/categories", store=link, live="1")      # the whole store's tree: its own link
-    assert bridge.opened == [google_link(link), google_link(BAUATO)]
+    assert bridge.opened == [sheet_link(link), sheet_link(BAUATO)]
 
 
 @pytest.mark.parametrize("empty", [False, True])
@@ -138,30 +148,82 @@ def test_live_categories_are_cached(use):
     status, body = call("GET", "/stores/categories", store="bauato", live="true")
     assert status == 200 and body["saved_at"] is None and body["read_at"].endswith("Z") and body["count"] == 10
     assert call("GET", "/naver-shopping/stores/categories", store=BAUATO, live="1") == (200, body)
-    assert bridge.opened == [google_link(BAUATO)]
+    assert bridge.opened == [sheet_link(BAUATO)]
 
 
 @pytest.mark.parametrize("landing,status", [(BAUATO, 200), (LOGIN[0], 503)])
-def test_google_notice_follows_store_once_before_reading(use, monkeypatch, landing, status):
-    """2026-12-04: cellardoor stayed on the Google notice in the owner's Chrome."""
+def test_sheet_link_and_optional_google_notice_are_clicked_once(use, monkeypatch, landing, status):
+    """2026-12-05: htmlview carries real Google redirects, not a reusable made-up signature."""
     bridge = use((landing, LOGIN[1] if status == 503 else page("store_best_bauato.html")))
-    bridge.tab_url = google_link(BAUATO)
+    notice = "https://www.google.com/url?q=" + BAUATO
+    bridge.sheet_links = [{"href": notice}]
     original = bridge.call
-    clicks = []
 
     def handle(op, **args):
         if op == "follow_link":
-            clicks.append(args)
-            bridge.tab_url = landing
-            return True
-        if op == "page":
-            assert bridge.tab_url == landing
+            result = original(op, **args)
+            if args["url"] == BAUATO:
+                bridge.tab_url = landing
+            return result
         return original(op, **args)
 
     monkeypatch.setattr(bridge, "call", handle)
     assert call("GET", "/stores/categories", store="bauato", live="true")[0] == status
-    assert clicks == [{"tabId": 1, "sourceUrl": google_link(BAUATO), "url": BAUATO}]
+    assert bridge.followed == [
+        {"tabId": 1, "sourceUrl": ext_store.STORE_SHEET, "url": notice},
+        {"tabId": 1, "sourceUrl": notice, "url": BAUATO}]
     assert bridge.closed == [1]
+
+
+def test_missing_store_never_opens_naver(use):
+    bridge = use(EMPTY)
+    bridge.sheet_links = [{"href": "https://smartstore.naver.com/cellardoor"}]
+    status, body = call("GET", "/stores/page", store="bauato")
+    assert status == 404 and "not in the store list" in body["error"]
+    assert bridge.followed == [] and bridge.closed == [1]
+    assert bridge.ops == {"tab_open", "links", "tab_close"}
+
+
+def test_unreadable_sheet_is_not_a_missing_store_or_a_direct_visit(use):
+    bridge = use(EMPTY)
+    bridge.sheet_links = []
+    status, body = call("GET", "/stores/page", store="bauato")
+    assert status == 503 and "store list unavailable" in body["error"]
+    assert not bridge.followed and bridge.closed == [1]
+
+
+@pytest.mark.parametrize("href", ["https://evil.example/bauato", "https://smartstore.naver.com/bauato-other",
+    "https://smartstore.naver.com/bauato/products/1234567890", "https://smartstore.naver.com@evil.example/bauato",
+    "https://www.google.com/url?q=https%3A%2F%2Fevil.example%2Fbauato",
+    "https://[broken", "https://smartstore.naver.com:broken/bauato", None, 42])
+def test_sheet_matches_destination_identity_not_label_or_substring(href):
+    assert ext_store._find_link([{"href": href, "text": BAUATO}], BAUATO) is None
+
+
+def test_real_sheet_links_keep_categories_and_do_not_mix_hosts():
+    """2026-12-05: Cellarmoon has a home link; Wiggle Wiggle has a category link in the sheet."""
+    rows = json.loads(page("store_sheet_links.json"))["links"]
+    assert ext_store._find_link(rows, "https://smartstore.naver.com/cellardoor")["link"] == "https://smartstore.naver.com/cellardoor"
+    found = ext_store._find_link(rows, "https://brand.naver.com/wigglewiggle")
+    assert "/category/9dbd65c6b0bb4337b26928cdaa2d8895?cp=1" in found["link"]
+    assert ext_store._find_link(rows, "https://smartstore.naver.com/wigglewiggle") is None
+
+
+def test_requested_category_is_clicked_only_after_sheet_membership(use, monkeypatch):
+    bridge = use((BAUATO, page("store_best_bauato.html")))
+    target = BAUATO + "/category/abc?cp=1"
+    original = bridge.call
+
+    def handle(op, **args):
+        if op == "links" and bridge.tab_url == BAUATO:
+            return {"url": BAUATO, "links": [{"href": target}]}
+        if op == "page" and bridge.tab_url == target:
+            return {"url": target, "html": page("store_best_bauato.html"), "title": "Store"}
+        return original(op, **args)
+
+    monkeypatch.setattr(bridge, "call", handle)
+    assert call("GET", "/stores/page", store=target)[0] == 200
+    assert [x["url"] for x in bridge.followed] == [BAUATO, target]
 
 
 def test_the_saved_page_stays_the_default(use, monkeypatch):
@@ -174,7 +236,7 @@ def test_the_saved_page_stays_the_default(use, monkeypatch):
 
 def test_a_page_that_renders_late_is_waited_for(use):
     bridge = use(EMPTY, EMPTY, (BAUATO, page("store_best_bauato.html")))
-    assert call("GET", "/stores/page", store="bauato")[0] == 200 and bridge.opened == [google_link(BAUATO)]
+    assert call("GET", "/stores/page", store="bauato")[0] == 200 and bridge.opened == [sheet_link(BAUATO)]
 
 
 @pytest.mark.parametrize("pages", [[LOGIN], [EMPTY, LOGIN], [EMPTY, EMPTY, LOGIN]])
@@ -183,7 +245,7 @@ def test_a_login_gate_ends_the_read(use, pages):
     bridge = use(*pages)
     status, body = call("GET", "/stores/page", store="bauato")
     assert status == 503 and body["error"].startswith("wall: store bauato: a login gate")
-    assert bridge.opened == [google_link(BAUATO)] and bridge.closed == [1] and bridge.ops == {"tab_open", "tabs", "page", "tab_close"}
+    assert bridge.opened == [sheet_link(BAUATO)] and bridge.closed == [1] and bridge.ops == {"tab_open", "links", "follow_link", "tabs", "page", "tab_close"}
 
 
 @pytest.mark.parametrize("before", [0, 2, 15])
@@ -225,7 +287,16 @@ def test_a_failed_read_says_its_kind_and_is_not_cached(use, last, kind):
 
 def test_naver_s_readable_error_page_is_not_a_wall(use):
     bridge = use((BAUATO, "<html>에러페이지</html>"))
-    bridge.tab_url = "https://shopv.pstatic.net/web/maintenance/internal-error.html"
+    bridge.entry = "https://shopv.pstatic.net/web/maintenance/internal-error.html"
+    original = bridge.call
+
+    def handle(op, **args):
+        result = original(op, **args)
+        if op == "follow_link":
+            bridge.tab_url = bridge.entry
+        return result
+
+    bridge.call = handle
     status, body = call("GET", "/stores/page", store="bauato")
     assert status == 503 and body["error"].startswith("naver error page: store bauato") and bridge.closed == [1]
 

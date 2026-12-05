@@ -263,6 +263,17 @@ One entry per MUST exception or rule change, newest first. Format:
 What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ```
 
+### 2026-12-05: R-NAVER-1, R-EXT-2: store entry through the owner's spreadsheet
+The owner's requested store list is checked afresh before each live store opening; the exact matching host/slug
+anchor is clicked from that sheet's read-only HTML view. Absent stores are not visited. The sheet uses a same-origin
+frame and real Google redirect anchors (observed in Chrome, Cellarmoon B2 and Wiggle Wiggle B3). Generic `links`
+and `follow_link` operations traverse same-origin frames; the content script additionally matches only this exact
+spreadsheet's HTML-view path. Site decisions stay in Python. Offline coverage: `test_ext_store.py` and
+`node --test extension/test_follow_link.cjs`. Live check after reloading adapter 0.4.6 (2026-12-05):
+`/stores/page` returned 200 for cellardoor (9 menu entries, 12 homepage products) and the Wiggle Wiggle category
+linked in the sheet (10 top-level menu entries, page 1, total 5, all 5 listing products read).
+Author: Codex, requested by Denis.
+
 ### 2026-12-04: R-EXT-1, R-EXT-3: retire the captcha / login / request-context prohibitions
 R-EXT-1 is removed. R-EXT-3 keeps only its pacing (one listing at a time, sequential, at page speed); the
 captcha-owner-only, login-never-waited and access-restriction-stop clauses are cut, as are the matching

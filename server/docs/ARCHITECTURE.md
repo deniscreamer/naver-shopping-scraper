@@ -401,7 +401,7 @@ surfaces.
 ### 13.2 Store pages and brand product pages (curl)
 
 - 2026-12-04 (adapter): the owner's store entry link showed a redirect notice for cellardoor. Adapter 0.4.5 follows the exact store link on that notice.
-- The `/stores/page` entry link is the owner's usual way into his store, opened in his own Chrome.
+- 2026-12-05: live store reads first check the owner's Google Sheet HTML view (same-origin table frame), then click its actual store anchor; absent stores are 404, without direct navigation. Adapter 0.4.6 (`ext_store`).
 
 - `/<slug>/best` is the server-rendered store page that carries the store
   record without a login redirect (until 2026-11-24: then login-gated to curl for every store, a naver.com /

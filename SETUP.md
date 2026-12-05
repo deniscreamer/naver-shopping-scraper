@@ -186,3 +186,11 @@ Read [AGENTS.md](AGENTS.md), then the binding rules [server/docs/DEVELOPMENT_RUL
 `scripts/check_setup.py` is the definition of "ready". Any change that adds a requirement (an env var, a package,
 a service, a port, a file the code needs, a new Chrome/extension condition) adds its check there **and** its line
 to `.env.example` / this file, in the same commit (DEVELOPMENT_RULES R-SETUP-1).
+
+## Store-list entry (adapter 0.4.6+)
+
+Live `/stores/page` and `/stores/categories?live=true` require the owner's Chrome to read
+[the store list](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0).
+Open it once to verify access. The adapter opens its read-only HTML view and clicks a listed store link;
+other stores return 404. Reload `extension/` after updating to 0.4.6. `check_setup.py` checks the local
+manifest's scoped link script; a live store read verifies access and the click. No new key or environment value.

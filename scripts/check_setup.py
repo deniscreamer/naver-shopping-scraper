@@ -13,6 +13,7 @@ check here in the same commit (SETUP.md "Keep the checklist current").
 import argparse
 import importlib.metadata
 import importlib.util
+import json
 import os
 import socket
 import sys
@@ -64,6 +65,17 @@ def check_local():
     check_photos()
     report("OK" if os.path.exists(os.path.join(ROOT, "extension", "manifest.json")) else "FAIL",
            "extension/ folder", os.path.join(ROOT, "extension"))
+    manifest_path = os.path.join(ROOT, "extension", "manifest.json")
+    if os.path.isfile(manifest_path):
+        with open(manifest_path, encoding="utf-8") as source:
+            manifest = json.load(source)
+        expected = ("https://docs.google.com/spreadsheets/d/"
+                    "1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/htmlview*")
+        scoped = any(expected in entry.get("matches", []) and "follow_link.js" in entry.get("js", [])
+                     for entry in manifest.get("content_scripts", []))
+        report("OK" if scoped else "FAIL", "store-list link script",
+               "scoped to the owner's Sheet; live access checked by /stores/page" if scoped
+               else "update and reload extension/ (0.4.6+)")
 
 
 def check_ocr():

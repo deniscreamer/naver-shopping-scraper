@@ -9,7 +9,7 @@
 // Only tabs this extension opened (or that they opened) can be driven.
 
 const BRIDGE_URL = "ws://127.0.0.1:8765";
-const VERSION = "0.4.5";
+const VERSION = "0.4.6";
 const KEEPALIVE_MS = 20000;          // an active WebSocket keeps the MV3 worker alive
 const MAX_CAPTURES = 300;            // per tab
 
@@ -125,11 +125,16 @@ const OPS = {
     return { tabId: tab.id };
   },
 
+  async links({ tabId, sourceUrl }) {
+    if ((await chrome.tabs.get(tabId)).url !== sourceUrl) throw new Error("source page changed");
+    return await chrome.tabs.sendMessage(tabId, { op: "links", from: sourceUrl }, { frameId: 0 });
+  },
+
   async follow_link({ tabId, sourceUrl, url }) {
-    if ((await chrome.tabs.get(tabId)).url !== sourceUrl) return;
+    if ((await chrome.tabs.get(tabId)).url !== sourceUrl) throw new Error("source page changed");
     try {
       const clicked = await chrome.tabs.sendMessage(tabId, { op: "follow_link", from: sourceUrl, url }, { frameId: 0 });
-      if (!clicked) throw new Error("redirect notice has no matching destination link");
+      if (!clicked) throw new Error("source page has no matching visible link");
     } catch (error) {
       if ((await chrome.tabs.get(tabId)).url === sourceUrl) throw error;
     }
@@ -141,7 +146,7 @@ const OPS = {
       }
       await sleep(250);
     }
-    throw new Error("redirect notice did not navigate after the click");
+    throw new Error("source page did not navigate after the click");
   },
 
   async tab_close({ tabId }) {
