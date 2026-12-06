@@ -693,6 +693,10 @@ def test_a_set_rows_pack_ships_n_boxes():
     assert (a.price, b.price) == (2099, 2899) and b.cost == a.cost       # $742.90 a box (the tariff of the day)
 
 
-def test_choux_candles_is_priced_for_its_candles_only():
-    """2026-12-04, the owner's rule: another leaf of the shop stops at job.py's preflight (A5)."""
-    assert shop_pricing.priced("chouxcandles", "50003353") and not shop_pricing.priced("chouxcandles", "50003354")
+def test_choux_candles_is_priced_for_its_candles_home_scents_and_accessories_only():
+    """2026-12-04 candles, 2026-12-06 home scents and accessories (the owner's rule): another leaf of the shop stops at
+    job.py's preflight (A5)."""
+    for leaf in ("50003353", "50003356", "50003357", "50002677", "50002682", "50000968", "50006997", "50003354"):
+        assert shop_pricing.priced("chouxcandles", leaf), leaf
+    for leaf in ("50000314", "50001069", "50014980"):
+        assert not shop_pricing.priced("chouxcandles", leaf), leaf

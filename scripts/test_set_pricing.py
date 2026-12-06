@@ -14,7 +14,7 @@ import pytest
 import set_pricing as S
 import shopify_payload as sp
 import sweep
-from shop_pricing import PriceError, policy, pretty, set_rule
+from shop_pricing import CHOUX_HOME_SCENTS, PriceError, policy, pretty, set_rule
 from test_publish import _product
 
 PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "sets", "candles.json")
@@ -52,19 +52,21 @@ def test_the_owners_examples(name):
     assert got == c["expected"]
 
 
-def test_every_set_earns_and_a_bigger_one_is_cheaper_a_piece():
+@pytest.mark.parametrize("leaf", [LEAF, *CHOUX_HOME_SCENTS, "50003354"])
+def test_every_set_earns_and_a_bigger_one_is_cheaper_a_piece(leaf):
     """The owner: no order under 30 USD, also when the parcel is one step of the tariff heavier (9.59 USD at most up
-    to 8.5 kg, 10.39 over it)."""
+    to 8.5 kg, 10.39 over it). Every Choux leaf sold in sets: candles, home scents (a 50 g sachet too), accessories
+    (their goods' floor of 8 %)."""
     for krw in range(3000, 80000, 3500):
-        for grams, box in ((100, (80, 70, 70)), (450, (120, 110, 110)), (1000, (170, 130, 130))):
+        for grams, box in ((50, (100, 70, 10)), (100, (80, 70, 70)), (450, (120, 110, 110)), (1000, (170, 130, 130))):
             try:
-                product = S.expand(candle(krw, grams, box), SHOP, LEAF)
+                product = S.expand(candle(krw, grams, box), SHOP, leaf)
             except PriceError as e:
                 assert "the owner decides" in str(e)
                 continue
             each = []
             for v in product["variants"]:
-                b = SHOP.quote(v, product, LEAF).breakdown
+                b = SHOP.quote(v, product, leaf).breakdown
                 left = b["priceUsd"] * Decimal("0.97") - Decimal(b["costUsd"]) - Decimal(b["dutyUsd"]) - Decimal(b["gridUsd"])
                 assert left >= 30 + Decimal("10.39")
                 each.append(b["priceUsd"] / (v.get("set") or {"count": 1})["count"])
@@ -135,6 +137,25 @@ def test_the_transform_keeps_the_limits_only_where_sets_are_sold(monkeypatch):
     product = transform.prepare(line, rules_for("fairwardgolf"), "r", 1)["product"]
     assert product["buy_max"] == 5 and all(v["stock"] == 18 for v in product["variants"])
     assert "buy_max" not in plain and "stock" not in plain["variants"][0]
+
+
+def test_home_scents_and_accessories_have_their_own_ladders_beside_the_candles():
+    """The owner, 2026-12-06: home scents start at 10/20/30, accessories are one or two; the candles keep theirs."""
+    sachet = candle(3000, 50, (100, 70, 10))
+    assert [n for n, _ in sold(sachet)] == [6, 12, 18]
+    scents = [(n, p) for n, p in (((v.get("set") or {"count": 1})["count"], SHOP.quote(v, x, "50003356").price)
+                                  for x in [S.expand(sachet, SHOP, "50003356")] for v in x["variants"])]
+    assert [n for n, _ in scents] == [10, 20, 30]
+    tablets = S.expand(candle(7000, 150, (90, 90, 25)), SHOP, "50003357")
+    assert [v["set"]["count"] for v in tablets["variants"]] == [6, 12, 24]
+    holder = S.expand(candle(15000, 450, (120, 110, 110)), SHOP, "50003354")
+    assert [v["set"]["count"] for v in holder["variants"]] == [1, 2]
+    with pytest.raises(PriceError, match="the owner decides"):
+        S.expand(candle(6000, 300, (100, 100, 100)), SHOP, "50003354")      # a $6 holder would sell at $104
+    dear = S.expand(candle(150000, 1500, (250, 200, 200)), SHOP, "50003354")
+    assert [v.get("set") for v in dear["variants"]] == [None]                  # $185 for one is passed: as listed
+    assert set_rule("chouxcandles", "50003356") is set_rule("chouxcandles", "50000968")
+    assert set_rule("chouxcandles", "50014980") is None and RULE.ladders[0] == (6, 12, 18)
 
 
 def test_goods_too_small_a_part_of_the_price_wait_for_the_owner():

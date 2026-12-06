@@ -298,8 +298,17 @@ not change is skipped). The rule "ask the owner before touching published produc
 ## Sets (`set_pricing.py`, the owner 2026-12-04)
 
 A shop with free delivery may sell a product in sets we make: n pieces in one carton, so FedEx is paid once. On for a
-Naver leaf with a `SetRule` in the shop's `Delivered.sets` (chouxcandles: 50003353, candles); off everywhere else, where
-nothing changes.
+Naver leaf with a `SetRule` in the shop's `Delivered.sets`; off everywhere else, where nothing changes. Chouxcandles
+(the owner 2026-12-04 candles, 2026-12-06 home scents and accessories, the same price rule and caps):
+
+| Section | Naver leaves | Ladders, tried in order | Goods' least share |
+|---|---|---|---|
+| Candles | 50003353 | 6/12/18, 4/8/12, 3/6/9, 2/4/6, 1/2/3, 1/2 | 15 % |
+| Home scents (wax tablets, sachets, solid concentrates) | 50003356, 50003357, 50002677, 50002682, 50000968, 50006997 (`CHOUX_HOME_SCENTS`) | 10/20/30, 6/12/24, 3/6/9, 2/4/6, 1/2/3, 1/2 | 15 % |
+| Accessories (holders, trays) | 50003354 | 1/2 | 8 %: holds a single piece under ~10,000 KRW |
+
+Left out on purpose, so job.py's preflight stops them: 50000314 (perfume, a liquid), 50001069 (dolls), 50014980 (car
+fresheners, mostly liquid). The table below shows the candles' numbers.
 
 | Step | Rule (chouxcandles) |
 |---|---|
