@@ -67,17 +67,33 @@ DEFAULT_STORE_SHEET_URL = ("https://docs.google.com/spreadsheets/d/"
                            "1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0")
 
 
+# 2026-12-06: the owner's taxonomy tab ("Таксономия v2") in the same spreadsheet: one row per menu section and
+# seller category, with the category's own listing link.
+DEFAULT_CATEGORY_SHEET_URL = ("https://docs.google.com/spreadsheets/d/"
+                              "1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=618180734")
+
+
+def _sheet_html_view(name, value, default):
+    parsed = urlparse(value or default)
+    match = re.fullmatch(r"/spreadsheets/d/([A-Za-z0-9_-]+)(?:/(?:edit|htmlview))?/?", parsed.path)
+    if (parsed.scheme != "https" or parsed.netloc != "docs.google.com" or not match):
+        raise ValueError(f"{name} must be an https://docs.google.com/spreadsheets/d/<id>/edit link")
+    gid = parse_qs(parsed.fragment).get("gid", parse_qs(parsed.query).get("gid", ["0"]))[0]
+    if not re.fullmatch(r"[0-9]+", gid):
+        raise ValueError(f"{name} gid must be a non-negative integer")
+    return f"https://docs.google.com/spreadsheets/d/{match.group(1)}/htmlview?{urlencode({'gid': gid})}"
+
+
 def store_sheet_url(env=None):
     """The configured store list as a read-only HTML view; accept the owner's ordinary edit link and gid."""
     value = ((os.environ if env is None else env).get("NAVER_STORE_SHEET_URL") or "").strip()
-    parsed = urlparse(value or DEFAULT_STORE_SHEET_URL)
-    match = re.fullmatch(r"/spreadsheets/d/([A-Za-z0-9_-]+)(?:/(?:edit|htmlview))?/?", parsed.path)
-    if (parsed.scheme != "https" or parsed.netloc != "docs.google.com" or not match):
-        raise ValueError("NAVER_STORE_SHEET_URL must be an https://docs.google.com/spreadsheets/d/<id>/edit link")
-    gid = parse_qs(parsed.fragment).get("gid", parse_qs(parsed.query).get("gid", ["0"]))[0]
-    if not re.fullmatch(r"[0-9]+", gid):
-        raise ValueError("NAVER_STORE_SHEET_URL gid must be a non-negative integer")
-    return f"https://docs.google.com/spreadsheets/d/{match.group(1)}/htmlview?{urlencode({'gid': gid})}"
+    return _sheet_html_view("NAVER_STORE_SHEET_URL", value, DEFAULT_STORE_SHEET_URL)
+
+
+def category_sheet_url(env=None):
+    """The configured category taxonomy tab (seller category listing links) as a read-only HTML view."""
+    value = ((os.environ if env is None else env).get("NAVER_CATEGORY_SHEET_URL") or "").strip()
+    return _sheet_html_view("NAVER_CATEGORY_SHEET_URL", value, DEFAULT_CATEGORY_SHEET_URL)
 
 # The release version, from /VERSION at the repo root (shown by /health).
 _VERSION_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "VERSION")

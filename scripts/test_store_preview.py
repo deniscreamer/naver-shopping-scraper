@@ -19,7 +19,7 @@ def test_reads_only_the_supplied_page(url, selected):
     root = dict(node, id="root", parent_id=None, level=1, children=[node])
     api = Mock()
     api.store_page.return_value = {"url": url, "store": {}, "pagination": None, "products": [],
-                                   "saved_to": "saved", "categories": [root]}
+                                   "saved_to": "saved", "categories": [root], "opened_via": "store_sheet"}
     result = preview(api, url)
     api.store_page.assert_called_once_with(url)
     if selected:
@@ -41,7 +41,7 @@ def test_collect_category_pages(second, complete, reason, count):
     base = f"https://brand.naver.com/wigglewiggle/category/{CATEGORY}"
 
     def response(n, ids):
-        return {"url": f"{base}?cp={n}", "store": {}, "categories": [], "saved_to": str(n),
+        return {"url": f"{base}?cp={n}", "store": {}, "categories": [], "saved_to": str(n), "opened_via": "category_sheet",
                 "pagination": {"page": n, "page_size": 2, "total_count": 3}, "products": [{"id": x} for x in ids]}
 
     api = Mock()
@@ -50,7 +50,7 @@ def test_collect_category_pages(second, complete, reason, count):
     assert [c.args[0] for c in api.store_page.call_args_list] == [f"{base}?cp=1", f"{base}?cp=2"]
     assert (report["complete"], report["stop_reason"], report["unique_product_count"]) == (complete, reason, count)
     assert len(report["products"]) == count
-    assert report["pages"][0]["new_ids"] == 2
+    assert report["pages"][0]["new_ids"] == 2 and report["opened_via"] == "category_sheet"
 
 
 def test_all_pages_refuses_homepage_before_read():

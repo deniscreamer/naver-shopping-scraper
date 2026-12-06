@@ -4,7 +4,9 @@ in the owner's Chrome through the adapter (extension/).
 Why (2026-12-04): the owner reads store pages in his own Chrome;
 /stores/categories can also use a page the owner saved by hand. Both routes use the validated Naver
 destination and open it through a matching link in the owner's Google Sheet; the page is served
-to his session as to any human visitor. A login gate ends the read;
+to his session as to any human visitor. A seller category (2026-12-06) is first looked up by its exact link in the
+owner's taxonomy tab (NAVER_CATEGORY_SHEET_URL) and opened from there; a category not listed there is reached from
+its store's link and the store page's menu, as before. A login gate ends the read;
 interactive verification waits for the owner. DEVELOPMENT_RULES.md decision 2026-12-04.
 
 The page's server-rendered state holds the store record, the category menu and some products
@@ -32,9 +34,9 @@ RENDER_TRIES = 8           # page reads, RENDER_WAIT_S apart, until the store st
 RENDER_WAIT_S = 2
 
 
-def _sheet_url():
+def _sheet_url(read=config.store_sheet_url):
     try:
-        return config.store_sheet_url()
+        return read()
     except ValueError as e:
         raise ext_product.AdapterError(f"adapter error: {e}") from e
 
@@ -128,17 +130,31 @@ def _read_store(bridge, tab, store, out_dir):
                                    "rendered, or the page layout changed")
 
 
+def _sources(store, sheet):
+    """(sheet, exact, via) to try in order. A category link looks for its own row in the taxonomy tab first."""
+    out = [(sheet or _sheet_url(), False, "store_sheet")]
+    if "/category/" in store and sheet is None:
+        out.insert(0, (_sheet_url(config.category_sheet_url), True, "category_sheet"))
+    return out
+
+
 def read_page(bridge, store, out_dir, sheet=None):
     """Open the store's link in a tab of its own, read it (_read_store) and close that tab, whatever happened."""
     os.makedirs(out_dir, exist_ok=True)
-    sheet = sheet or _sheet_url()
     what = f"store {split_store_link(store)['slug']}"
-    tab = None
+    tab = entry = None
     try:
         # 2026-12-05: the owner's sheet has visible store links in its htmlview's same-origin frame.
         # Read it afresh, check the exact host/slug, then click the anchor already on that page.
-        tab = bridge.call("tab_open", url=sheet)["tabId"]
-        entry = _find_link(_links(bridge, tab, sheet), store)
+        # 2026-12-06: the taxonomy tab lists category links (…/category/<id>, no cp: read as cp=1).
+        for source, exact, via in _sources(store, sheet):
+            tab = bridge.call("tab_open", url=source)["tabId"]
+            entry = _find_link(_links(bridge, tab, source), store, exact)
+            if entry is not None:
+                sheet = source
+                break
+            bridge.call("tab_close", tabId=tab)
+            tab = None
         if entry is None:
             raise NotFound(f"{what} is not in the store list")
         _follow(bridge, tab, sheet, entry["href"])
@@ -155,7 +171,7 @@ def read_page(bridge, store, out_dir, sheet=None):
             page = _read_store(bridge, tab, store, out_dir)
             if resolve_store_page(page["url"]) != store:
                 raise ext_product.AdapterError(f"adapter error: {what}: the requested category did not open")
-        return page
+        return {**page, "opened_via": via}
     except ext_listing.LoginGate as e:
         raise ext_product.PageBlocked(f"wall: {what}: a login gate ({e})")
     except ExtError as e:
@@ -182,7 +198,7 @@ def store_page(store):
     record = page["record"]
     listing = parsers.parse_store_page_listing(page["html"], is_category="/category/" in store)
     return {"store": record["store"], "link": store, "url": page["url"], "title": page["title"],
-            "categories": record["results"], **listing,
+            "categories": record["results"], **listing, "opened_via": page["opened_via"],
             "html": page["html"], "saved_to": page["saved_to"], "read_at": page["read_at"]}
 
 

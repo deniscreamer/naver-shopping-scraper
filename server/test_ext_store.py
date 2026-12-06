@@ -40,6 +40,8 @@ class StoreBridge:
         self.entry = first[0] if isinstance(first, tuple) and "naver.com" in first[0] and "nid.naver" not in first[0] else BAUATO
         self.sheet = config.store_sheet_url()
         self.sheet_links = [{"href": self.entry}]
+        self.category_sheet = config.category_sheet_url()
+        self.category_links = [{"href": BAUATO + "/category/another"}]   # the taxonomy tab: other categories only
         self.followed = []
 
     def wait_connected(self, timeout=None):
@@ -53,7 +55,7 @@ class StoreBridge:
             return {"tabId": len(self.opened)}
         if op == "links":
             return {"url": self.tab_url, "links": self.sheet_links if self.tab_url == self.sheet
-                    else [{"href": BAUATO}]}
+                    else self.category_links if self.tab_url == self.category_sheet else [{"href": BAUATO}]}
         if op == "follow_link":
             self.followed.append(args)
             self.tab_url = args["url"]
@@ -76,6 +78,7 @@ class StoreBridge:
 @pytest.fixture
 def use(tmp_path, monkeypatch):
     monkeypatch.delenv("NAVER_STORE_SHEET_URL", raising=False)
+    monkeypatch.delenv("NAVER_CATEGORY_SHEET_URL", raising=False)
     monkeypatch.setattr(ext_store, "OUTPUT_ROOT", str(tmp_path / "out"))
     monkeypatch.setattr(cache, "_store", {})
     monkeypatch.setattr(ext_store.time, "sleep", lambda _: None)
@@ -115,11 +118,39 @@ def test_a_category_link_opens_that_category(use):
     link = BAUATO + "/category/21f196d5fa454e69b5a649dfad406f64?cp=1"
     bridge = use((link, page("store_best_bauato.html")))
     status, body = call("GET", "/stores/page", store=link)
-    assert status == 200 and body["link"] == link and bridge.opened == [sheet_link(link)]
+    # not in the taxonomy tab: that tab is closed, the store list and the store page's menu are used as before
+    assert status == 200 and body["link"] == link and bridge.opened == [config.category_sheet_url(), sheet_link(link)]
+    assert bridge.closed == [1, 2] and body["opened_via"] == "store_sheet"
     assert body["products"] == []  # the saved page carries an empty listing and populated best-product widgets
     assert body["pagination"] == {"page": 1, "page_size": 20, "total_count": 0}
     call("GET", "/stores/categories", store=link, live="1")      # the whole store's tree: its own link
-    assert bridge.opened == [sheet_link(link), sheet_link(BAUATO)]
+    assert bridge.opened == [config.category_sheet_url(), sheet_link(link), sheet_link(BAUATO)]
+
+
+def test_a_category_in_the_taxonomy_tab_is_opened_from_its_own_row(use):
+    """2026-12-06: the taxonomy tab carries the category's listing link without cp; it is clicked directly."""
+    link = BAUATO + "/category/21f196d5fa454e69b5a649dfad406f64?cp=1"
+    bridge = use((link, page("store_best_bauato.html")))
+    row = "https://www.google.com/url?q=" + BAUATO + "/category/21f196d5fa454e69b5a649dfad406f64&sa=D"
+    bridge.category_links = [{"href": BAUATO}, {"href": BAUATO + "/category/another"}, {"href": row}]
+    status, body = call("GET", "/stores/page", store=link)
+    assert status == 200 and body["opened_via"] == "category_sheet" and body["url"] == link
+    assert bridge.opened == [config.category_sheet_url()] and bridge.closed == [1]
+    assert bridge.followed[0] == {"tabId": 1, "sourceUrl": config.category_sheet_url(), "url": row}
+
+
+def test_a_store_link_never_uses_the_taxonomy_tab(use):
+    bridge = use((BAUATO, page("store_best_bauato.html")))
+    bridge.category_links = [{"href": BAUATO}]
+    status, body = call("GET", "/stores/page", store=BAUATO)
+    assert status == 200 and body["opened_via"] == "store_sheet" and bridge.opened == [sheet_link(BAUATO)]
+
+
+def test_a_broken_taxonomy_setting_is_an_adapter_error(use, monkeypatch):
+    use((BAUATO, page("store_best_bauato.html")))
+    monkeypatch.setenv("NAVER_CATEGORY_SHEET_URL", "https://example.com/spreadsheets/d/x/edit")
+    status, body = call("GET", "/stores/page", store=BAUATO + "/category/21f196d5fa454e69b5a649dfad406f64")
+    assert status == 503 and "NAVER_CATEGORY_SHEET_URL" in body["error"]
 
 
 @pytest.mark.parametrize("empty", [False, True])

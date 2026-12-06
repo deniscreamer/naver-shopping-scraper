@@ -23,6 +23,7 @@ section of `scripts/COLLECT.md` the task needs (it opens with "How to use"); the
 | The answer types (`naver_types.py`) | "Response types" |
 | Check a run against product pages, replay offline | "Checking a run against product pages" |
 | How long a collection takes | "Measurements" |
+| A seller category from the taxonomy tab; the listing lens (`listing_lens.py`) and how to read it | "Seller categories from the taxonomy tab, and the listing lens" |
 | An error from a call | skill `api-error-triage` |
 
 Commands (repo root, server running for anything networked):

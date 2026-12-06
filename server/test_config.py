@@ -58,3 +58,13 @@ def test_store_sheet_normalizes_edit_links_and_selected_tab(tail, gid):
 def test_store_sheet_rejects_bad_source_or_tab(value):
     with pytest.raises(ValueError):
         config.store_sheet_url({"NAVER_STORE_SHEET_URL": value})
+
+
+def test_category_sheet_defaults_to_the_taxonomy_tab_and_takes_its_own_setting():
+    assert config.category_sheet_url({}).endswith("1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/htmlview?gid=618180734")
+    assert config.category_sheet_url({"NAVER_CATEGORY_SHEET_URL": " "}) == config.category_sheet_url({})
+    assert config.category_sheet_url({"NAVER_CATEGORY_SHEET_URL": "https://docs.google.com/spreadsheets/d/x/edit#gid=5",
+                                      "NAVER_STORE_SHEET_URL": "https://docs.google.com/spreadsheets/d/y/edit"}) \
+        == "https://docs.google.com/spreadsheets/d/x/htmlview?gid=5"
+    with pytest.raises(ValueError, match="NAVER_CATEGORY_SHEET_URL"):
+        config.category_sheet_url({"NAVER_CATEGORY_SHEET_URL": "https://example.com/spreadsheets/d/id/edit"})

@@ -311,6 +311,8 @@ what the code is run with today.
 original list. HTTPS Google Sheets edit/HTML-view URLs are normalized to `htmlview`, keeping query/fragment `gid`.
 The URL is part of the live-category cache key. Set it before start; editing `.env` requires a server restart.
 Adapter 0.4.7 supports any Google Sheets HTML view, without a document ID in its manifest.
+`config.category_sheet_url()` reads `NAVER_CATEGORY_SHEET_URL` the same way (default: the owner's taxonomy tab,
+gid 618180734 of the same spreadsheet); a category read tries that tab's exact category link first (2026-12-06).
 
 | Variable | Read in | Effect |
 |---|---|---|

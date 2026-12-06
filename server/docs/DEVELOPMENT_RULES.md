@@ -263,6 +263,14 @@ One entry per MUST exception or rule change, newest first. Format:
 What changes. Why. Evidence (A/B numbers, probe, test). Author.
 ```
 
+### 2026-12-06: R-SETUP-1, R-EXT-2: seller categories from the owner's taxonomy tab
+`NAVER_CATEGORY_SHEET_URL` (default: the «Таксономия v2» tab, gid 618180734) lists one row per menu section and
+seller category with the category's listing link. `/stores/page` with a category link clicks that exact row's link
+(same adapter ops: `tab_open`, `links`, `follow_link`, `page`, `tab_close`; no new adapter version) and reports
+`opened_via`; a category not listed there keeps the store-list route. Tests: the row is clicked, a missing row
+falls back with the taxonomy tab closed, a store link never uses it, a malformed setting is a 503. Live trial
+2026-12-06: cellardoor, mercinco categories opened from the tab. Claude, for the owner.
+
 ### 2026-12-05: R-SETUP-1, R-EXT-2: configurable store-entry Sheet
 `NAVER_STORE_SHEET_URL` selects the Google Sheet and tab (`gid`), with the original list as the default.
 Adapter 0.4.7 matches Sheets HTML-view paths without a fixed document ID; operations still require the unchanged

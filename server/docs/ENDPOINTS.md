@@ -403,7 +403,13 @@ entry is reached by a matching link on the store page; no direct-navigation fall
 404: the store is absent from the list, or the requested page has no matching store link. An unreadable list is
 503 `adapter error:`, not a missing store. Nothing is added to the sheet. The response's `link` remains the requested Naver destination.
 Never cached: every call reads the page.
-Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], pagination, html
+A category link (2026-12-06) is first looked up by its exact link (`cp` absent = 1) in the taxonomy tab from
+`NAVER_CATEGORY_SHEET_URL` (unset/empty: the owner's [«Таксономия v2»](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=618180734)
+tab) and that row's link is clicked; that tab is closed and the store-list route above is used only when the
+taxonomy tab has no row for it. A store (home page) link never uses the taxonomy tab. A malformed
+`NAVER_CATEGORY_SHEET_URL` is a 503 `adapter error:`.
+Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], pagination,
+opened_via (`category_sheet`: the taxonomy tab's row; `store_sheet`: the store list), html
 (the rendered DOM, up to 8 M chars), saved_to (the server's local evidence folder), read_at}`. A category is as in
 `/stores/categories`. Each product extends the `/stores/products` record with `store_category_ids`, the seller's
 category IDs from `categoryNavigations` in source order. A missing navigation list gives null, an empty list gives [].

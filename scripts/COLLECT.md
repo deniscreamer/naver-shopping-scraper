@@ -405,3 +405,29 @@ harvest's cost ([Listing harvest](#listing-harvest-harvest_listingpy), 2026-11-0
 ## History
 
 - 2026-11-16: split from scripts/README.md (history before: `git log --follow scripts/README.md`).
+## Seller categories from the taxonomy tab, and the listing lens
+
+The owner's taxonomy tab (`NAVER_CATEGORY_SHEET_URL`, default «Таксономия v2» of the store-list Sheet, 2026-12-06)
+lists each menu section with the seller categories that feed it and their listing links. `/stores/page` opens a
+category link from its own row in that tab when it is listed there (a new tab, the listing read, the tab closed),
+else through the store list and the store page's menu; the answer's `opened_via` (`category_sheet` /
+`store_sheet`) says which, and `store_preview.py` copies it into its report. Take category links from that tab,
+never build them; one listing read at a time, with pauses; listing only, no product details.
+
+To judge a collection by eye before going on, build the listing lens from the saved reports (no API call):
+
+```bash
+.venv/bin/python scripts/store_preview.py "<category link from the tab>" > <dir>/01.json
+.venv/bin/python scripts/listing_lens.py <dir>/*.json [--taxonomy <the tab saved as TSV>]
+```
+
+`--taxonomy`: the tab saved with File > Download > TSV, to show each category's menu sections. The page is written
+outside git, `scripts/output/listing-lens/<YYYYmmdd-HHMMSS>/lens.html` (or `--out <dir>`); the command prints one
+summary line per category and the page path. Open it in a browser (thumbnails load from Naver's image CDN). Read:
+
+- the table: received vs total (`нет (страница N)` means more pages: `store_preview.py --all-pages`), `opened_via`
+  (`store_sheet` for a category means it is missing from the tab), the count of shipping flags;
+- red flags (`доставка: …`): liquids, diffusers, sprays, matches, lighters, prohibited by ShopNShip, never take;
+- amber: used or B-grade (`б/у или уценка`), a status other than SALE, a Naver category with no price rule;
+- blue: a set or N-pack (sold as is, title the count), a product filed under another seller category too.
+

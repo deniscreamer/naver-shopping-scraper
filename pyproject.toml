@@ -9,6 +9,6 @@ pythonpath = ["server"]
 # Tests are left out; the server is not typed (R-STYLE-3).
 [tool.mypy]
 files = ["scripts"]
-exclude = ['(^|/)test_[^/]*\.py$', '(^|/)conftest\.py$']
+exclude = ['(^|/)test_[^/]*\.py$', '(^|/)conftest\.py$', '^scripts/output/']   # output/: gitignored run artifacts
 ignore_missing_imports = true
 check_untyped_defs = true

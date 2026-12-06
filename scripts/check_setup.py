@@ -77,8 +77,12 @@ def check_local():
         report("OK" if scoped else "FAIL", "store-list link script",
                "Google Sheets HTML views; server selects NAVER_STORE_SHEET_URL" if scoped
                else "update and reload extension/ (0.4.7+)")
-    sheet = os.environ.get("NAVER_STORE_SHEET_URL", "").strip()
-    if sheet:
+    for name, default in (("NAVER_STORE_SHEET_URL", "the default store list"),
+                          ("NAVER_CATEGORY_SHEET_URL", "the default taxonomy tab")):
+        sheet = os.environ.get(name, "").strip()
+        if not sheet:
+            report("OK", name, f"unset: {default}")
+            continue
         try:
             parsed = urlparse(sheet)
             path_ok = re.fullmatch(r"/spreadsheets/d/[A-Za-z0-9_-]+(?:/(?:edit|htmlview))?/?", parsed.path)
@@ -87,10 +91,8 @@ def check_local():
                      and re.fullmatch(r"[0-9]+", gid) is not None)
         except ValueError:
             valid = False
-        report("OK" if valid else "FAIL", "NAVER_STORE_SHEET_URL",
+        report("OK" if valid else "FAIL", name,
                "configured; access checked by /stores/page" if valid else "must be a Google Sheets https link with numeric gid")
-    else:
-        report("OK", "NAVER_STORE_SHEET_URL", "unset: the default store list")
 
 
 def check_ocr():

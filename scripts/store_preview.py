@@ -37,7 +37,7 @@ def preview(api: NaverApiClient, url: str) -> dict:
     products = page["products"]
     result = {"scope": "category" if selected else "homepage", "url": page["url"], "store": page["store"],
               "pagination": page["pagination"], "product_count_on_page": len(products),
-              "products": products, "saved_to": page["saved_to"]}
+              "products": products, "opened_via": page["opened_via"], "saved_to": page["saved_to"]}
     if selected:
         result["category_id"] = selected
         result["category"] = next((row for row in rows if row["id"] == selected), None)
@@ -72,7 +72,8 @@ def category_listing(api: NaverApiClient, url: str) -> dict:
                  "new_ids": 0, "saved_to": page["saved_to"]}
         pages.append(entry)
         if requested == 1:
-            report.update(store=page["store"], category=page["category"], total_count=total)
+            report.update(store=page["store"], category=page["category"], total_count=total,
+                          opened_via=page["opened_via"])
         if actual is None or total is None or total < 0 or not size or size < 1:
             reason = "missing_or_invalid_pagination"
             break

@@ -164,6 +164,9 @@ Reload once after upgrading to 0.4.7. The generic content script matches Google 
 Google redirect notices and existing Naver hosts; it reads/clicks only on commands in tabs the adapter owns.
 Changing the Sheet later needs an env edit and server restart, not an extension edit/reload.
 The live category cache includes the normalized Sheet URL, so results from another list are not reused.
+A category link is first looked up in the taxonomy tab (`NAVER_CATEGORY_SHEET_URL`, default the owner's
+«Таксономия v2» tab): its row's own listing link is clicked in the tab, read and the tab closed; with no row there
+the taxonomy tab is closed and the store list + store-page menu route is used. The answer's `opened_via` says which.
 
 ## Held listing tab (`/listing-tabs`)
 

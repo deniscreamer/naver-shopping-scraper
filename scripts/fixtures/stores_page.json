@@ -664,5 +664,6 @@
  "html": "\n<!DOCTYPE html>\n<html lang=\"ko\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"Cache-Control\" content=\"no-cache, no-store, must-revalidate\" >\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta nam",
  "saved_to": "server/output/ext-store/20261204-211720-bauato",
  "read_at": "2026-12-04T14:17:20Z",
- "pagination": null
+ "pagination": null,
+ "opened_via": "store_sheet"
 }

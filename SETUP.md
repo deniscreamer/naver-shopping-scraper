@@ -193,6 +193,8 @@ to `.env.example` / this file, in the same commit (DEVELOPMENT_RULES R-SETUP-1).
 Set it in the repo-root `.env` or the server's environment, using an ordinary `.../edit?gid=0#gid=0` link.
 The server converts it to a read-only HTML view and preserves the selected `gid`. Unset/empty keeps
 [the original store list](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=0).
+`NAVER_CATEGORY_SHEET_URL` selects the category taxonomy tab (same link forms; unset/empty keeps the owner's
+«Таксономия v2» tab, `gid=618180734`). A category read clicks its own row there first.
 Open the selected Sheet in the owner's Chrome once to verify access. The adapter clicks a listed store link;
 other stores return 404. Upgrade/reload `extension/` once to 0.4.7. Subsequent Sheet changes need only an env edit
 and a server restart, with no extension edit/reload. The script runs only in Google Sheets HTML views, not editors.

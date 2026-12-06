@@ -86,6 +86,9 @@ Docker/Linux deployment is archived in [../archive/docker/](../archive/docker/RE
 (including the selected `gid`); empty/unset keeps the original store list. Set in the repo-root `.env` or shell,
 then restart the server. With adapter 0.4.7+, changing the Sheet needs no extension edit/reload. See SETUP.md.
 
+`NAVER_CATEGORY_SHEET_URL`: the category taxonomy tab whose rows' listing links a category read clicks first
+(unset/empty: the owner's «Таксономия v2» tab). Same link forms; restart the server after a change.
+
 
 Set them in the shell or in the repo-root `.env` (copy [../.env.example](../.env.example); read by
 `config.load_env_file`, the shell wins).

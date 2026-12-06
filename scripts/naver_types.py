@@ -849,6 +849,7 @@ class StorePage(TypedDict):
     categories: list[StoreMenuCategory]
     products: list[StorePageProduct]
     pagination: StorePagePagination | None
+    opened_via: Literal["category_sheet", "store_sheet"]   # the taxonomy tab's category row, or the store list
     html: str
     saved_to: str
     read_at: str
