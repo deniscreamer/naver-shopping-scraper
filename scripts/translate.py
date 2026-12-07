@@ -56,6 +56,7 @@ import time
 from dataclasses import dataclass, field
 from typing import Any, Collection, Protocol
 
+import fire_starters
 import shop_stores
 from description_measures import OTHER_ITEMS
 from keep_run import SHOPS_ROOT
@@ -591,6 +592,27 @@ def title_gift(item: dict[str, Any], category: str) -> None:
             _say(item, f"{g} is a free gift beside the device: leave it out of the title")
 
 
+# Matches or a lighter in a title's part (2026-12-07, the Christmas pilot of 30): the category brief keeps them out of
+# a title (they are taken out before shipping, fire_starters.py), but verify wanted their numbers, so the answer that
+# obeyed failed: 7738693152 "PRESH 소이캔들 X-MAS 캔들매치세트 (향초 60g 2개+성냥 180개비)" stayed untranslated
+# ("numbers changed: missing 180"). A part between "+", "(", ")", "," or "/" that names them goes whole: its numbers
+# freed, the model told. Never the first part: the product itself ("... 캔들매치세트", a candle and match set, keeps
+# its brand and numbers checked).
+TITLE_PART_SPLIT = re.compile(r"(?<!\d)\+|\+(?!\d)|[(),/\[\]]")
+
+
+def title_fire_starters(item: dict[str, Any]) -> None:
+    """A title's parts naming matches or a lighter (fire_starters.items_in): dropped from the check, told to the
+    model."""
+    parts = [p.strip() for p in TITLE_PART_SPLIT.split(item["source"])][1:]     # the first part is the product
+    parts = [p for p in parts if p and fire_starters.items_in(p)]
+    if parts:
+        item["drop"] = [*(item.get("drop") or []), *parts]
+        item["free_numbers"] = [*(item.get("free_numbers") or []), *(n for p in parts for n in numbers(p))]
+        for p in parts:
+            _say(item, f"{p}: matches or a lighter, taken out before shipping: leave them out of the title")
+
+
 # A store's own tag at the end of its titles, never the product's (the review of the 92 published rangefinders,
 # 2026-11-30): 셀포유골프 (channel 500042006) ends every title with "SF" ("보이스캐디 레이저핏 2  동반자측정가능   SF"
 # 10824468028 went out "Voice Caddie 2 SF Golf Rangefinder ...", 12459501112 "Bushnell A1 Slope Golf Rangefinder SF";
@@ -858,6 +880,7 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
         if kind == "title":
             title_store_tag(item, key)              # a store's tag at the end ("SF", 2026-11-30), before the gift
             title_gift(item, str(category))         # a gift after "+" (50002814, 2026-11-30)
+            title_fire_starters(item)               # "+성냥 180개비" (2026-12-07)
             title_other_brand(item, str(category), product.get("brand_ko") or "")   # 보이스캐디 as a search word
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])

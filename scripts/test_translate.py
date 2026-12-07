@@ -1465,6 +1465,20 @@ def test_a_rangefinders_gift_after_plus_leaves_the_title(ko, gift, en):
     assert lost and "codes lost" in " ".join(lost[0]["problems"])           # the model code still must survive
 
 
+def test_matches_in_a_title_leave_its_check():
+    """2026-12-07, the Christmas pilot of 30: 7738693152 stayed untranslated ("numbers changed: missing 180") over the
+    answer that left the matches out, as the brief says; the candles' own numbers stay checked."""
+    item = {"id": "t", "kind": "title", "source": "PRESH 소이캔들 X-MAS 캔들매치세트 (향초 60g 2개+성냥 180개비)"}
+    T.title_fire_starters(item)
+    assert item["drop"] == ["성냥 180개비"] and "180" in item["free_numbers"] and "leave them out" in item["context"]
+    assert T.verify([item], json.dumps({"items": [{"id": "t", "en": "PRESH Christmas Soy Candle Set, 2 x 60g"}]}))[1] == []
+    lost = T.verify([item], json.dumps({"items": [{"id": "t", "en": "PRESH Christmas Soy Candle Set"}]}))[1]
+    assert lost and "missing 2, 60" in " ".join(lost[0]["problems"])
+    plain = {"id": "p", "kind": "title", "source": "크리스마스 캔들 2개 세트 + 우드심지"}
+    T.title_fire_starters(plain)
+    assert "drop" not in plain
+
+
 def test_a_gift_only_in_the_rangefinders_and_never_a_pack_or_the_device():
     plus = {"id": "c", "kind": "title", "source": "보이스캐디 레이저핏2 골프거리측정기 + 컬러키트"}    # 12895318812
     T.title_gift(plus, "50002814")
