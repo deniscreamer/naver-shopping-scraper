@@ -72,6 +72,13 @@ class CategoryPlacement:
     stated_only: tuple[str, ...] = ()    # sections a value that implies several (unisex) does not reach: only a product
                                          # stated so goes there (50002796 men's, 2026-11-22: a unisex top keeps the
                                          # women's sizes; the men's section is the men's own, until the owner decides)
+    source_leaves: dict[str, Leaf] = field(default_factory=dict)   # a theme section of the taxonomy tab the
+                                         # product was collected for (Prepared.source.section, job --section) -> a
+                                         # section it goes to as well (chouxcandles, 2026-12-06: a Christmas tree
+                                         # figure is in Sculptural and in Christmas). A tab section that is one of
+                                         # `leaves` (by handle) is no theme: it decides only a value the attribute
+                                         # left unknown (the kind otherwise: a jar read from a sculptural category
+                                         # is a jar)
 
 
 @dataclass(frozen=True)
@@ -152,6 +159,16 @@ GOLF_PANTS = Leaf("golf-pants", "Golf Pants")                      # 2026-11-23,
                                                                    # pants, tag fairwardgolf:leaf:golf-pants, men's and
                                                                    # women's trousers together
 
+# chouxcandles (B5 + A3, 2026-12-06, the owner's yes on the agent's draft): the seven-section menu of taxonomy v3
+# (research/candle-catalog/final-20261206-v3; skinsli-website docs/reference/tenants/chouxcandles.md), one smart
+# collection chouxcandles-<key> per section with one rule TAG EQUALS chouxcandles:leaf:<key>; no parent tags in v3.
+# The product type is the section's menu title.
+CC_JAR = Leaf("jar-candles", "Jar Candles")
+CC_SCULPTURAL = Leaf("sculptural-candles", "Sculptural Candles")
+CC_PILLAR_TAPER = Leaf("pillar-taper-candles", "Tapers, Pillars & Tealights")
+CC_CHRISTMAS = Leaf("christmas", "Christmas & Holiday")
+CC_GIFTS = Leaf("gifts", "Gifts")
+
 PROFILES = {
     StoreId.FAIRWARDGOLF: PlacementProfile(
         StoreId.FAIRWARDGOLF,
@@ -198,6 +215,25 @@ PROFILES = {
                                           # (2026-12-01, the owner): one section, no split; plain covers of the
                                           # leaf left out by the title screen
         }),
+    StoreId.CHOUXCANDLES: PlacementProfile(
+        StoreId.CHOUXCANDLES,
+        categories={
+            # 초/향초 (2026-12-06, the owner's yes on the agent's draft): the candle's kind (transform kind_attribute, the measures row's
+            # kinds the owner approved in A1) decides its form section: a container is a jar, a taper or a pillar the
+            # tapers', a mini a sculptural (the probe of 2026-12-06: 미니 눈사람 9441646283, a set of mini figures
+            # 6016596545), a seller's set (2종, 세트, a candle with its holder) a gift. A candle no kind names (a
+            # figure, the row's own fields) goes to sculptural; the section it was collected for decides first when it
+            # is a form section. The tab's christmas and gifts sections are added to the form section (the seller's
+            # X-mas category, or a general one's titles with a Christmas word: taxonomy_tab). Tealights and votives
+            # name no kind yet (no 티라이트 in the measures row): they fall to sculptural, unless collected for
+            # pillar-taper-candles.
+            "50003353": CategoryPlacement(
+                parent="candles", split_by="kind", unresolved=CC_SCULPTURAL.handle,
+                leaves={"container": CC_JAR, "taper": CC_PILLAR_TAPER, "pillar": CC_PILLAR_TAPER,
+                        "mini": CC_SCULPTURAL, "seller_set": CC_GIFTS},
+                source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS}),
+        },
+        tags=("{shop}:leaf:{leaf}", "{shop}:showcase")),
 }
 
 

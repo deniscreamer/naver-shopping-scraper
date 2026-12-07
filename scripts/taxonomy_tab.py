@@ -1,0 +1,103 @@
+"""The owner's taxonomy tab (NAVER_CATEGORY_SHEET_URL, «Таксономия v2»): which seller categories feed a shop's menu
+section, for `job.py new --section` (the owner, 2026-12-06: every source of the section, from the tab's own links).
+
+One row per section and seller category: the section's Shopify tag (`<shop>:leaf:<section>`), the store, the seller's
+category name and its listing link, whether it is ready to collect and why not. A seller category may feed several
+sections, and a section has many sources: every ready row is a source, the others are said, never dropped silently.
+
+A source whose category is the section's own (its name has a section word, e.g. "X-mas") is taken whole; a general
+category that feeds the section with a few products ("Candles", "SEASON") gives only the titles with a section word
+(`SECTION_WORDS`). A section without words takes every product of every source.
+"""
+from __future__ import annotations
+
+import csv
+import io
+import os
+import re
+import unicodedata
+from typing import Any, Callable
+from urllib.parse import parse_qs, urlparse
+
+DEFAULT_TAB = "https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=618180734"
+
+COLUMNS = {"section": "Раздел", "tag": "Shopify тег", "store": "Магазин", "name": "Категория продавца (оригинал)",
+           "link": "Ссылка на листинг категории", "ready": "Готово к сбору", "why": "Почему не готово"}
+NAVER_HOSTS = ("smartstore.naver.com", "brand.naver.com")
+
+# the words of a section whose sources mix it with other goods (the probe of 2026-12-06: the SEASON categories hold
+# Valentine's, Parents' Day and fish-bread candles; the X-mas categories' titles nearly all say a word below)
+SECTION_WORDS: dict[tuple[str, str], str] = {
+    ("chouxcandles", "christmas"): r"크리스마스|성탄|산타|트리|눈사람|루돌프|진저|홀리데이|노엘|스노우|눈꽃|겨울|윈터"
+                                   r"|x-?mas|christmas|holiday|noel|santa|snowman|winter|(?<![a-z])merry(?![a-z])",
+}
+
+
+class SectionMissing(ValueError):
+    """The tab has no row tagged for the section."""
+
+
+def export_url(edit_url: str) -> str:
+    """The tab's TSV export link from the owner's ordinary edit link (the sheet is readable by its link)."""
+    parsed = urlparse(edit_url)
+    match = re.fullmatch(r"/spreadsheets/d/([A-Za-z0-9_-]+)(?:/(?:edit|htmlview))?/?", parsed.path)
+    if parsed.scheme != "https" or parsed.netloc != "docs.google.com" or not match:
+        raise ValueError("NAVER_CATEGORY_SHEET_URL must be an https://docs.google.com/spreadsheets/d/<id>/edit link")
+    gid = parse_qs(parsed.fragment).get("gid", parse_qs(parsed.query).get("gid", ["0"]))[0]
+    if not gid.isdigit():
+        raise ValueError("NAVER_CATEGORY_SHEET_URL gid must be a non-negative integer")
+    return f"https://docs.google.com/spreadsheets/d/{match.group(1)}/export?format=tsv&gid={gid}"
+
+
+def parse(tsv: str) -> list[dict[str, str]]:
+    """The tab's rows, the fields named as COLUMNS' keys, stripped."""
+    out = []
+    for row in csv.DictReader(io.StringIO(tsv), delimiter="\t"):
+        out.append({key: (row.get(column) or "").strip() for key, column in COLUMNS.items()})
+    return out
+
+
+def load(fetch: Callable[[str], str] | None = None) -> list[dict[str, str]]:
+    """The live tab (one GET of its export)."""
+    if fetch is None:
+        import requests
+
+        def fetch(url: str) -> str:
+            answer = requests.get(url, timeout=30)
+            answer.raise_for_status()
+            answer.encoding = "utf-8"
+            return answer.text
+    return parse(fetch(export_url(os.environ.get("NAVER_CATEGORY_SHEET_URL", "").strip() or DEFAULT_TAB)))
+
+
+def fits(shop: str, section: str, text: str) -> bool:
+    """The text (a title, a category name) names the section; True for a section without words."""
+    words = SECTION_WORDS.get((shop, section))
+    plain = unicodedata.normalize("NFKC", text or "")       # a styled name: "𝑯𝒐𝒍𝒊𝒅𝒂𝒚" is "Holiday"
+    return words is None or re.search(words, plain, re.IGNORECASE) is not None
+
+
+def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """(the ready sources, the rows left with their reason) of `<shop>:leaf:<section>`, in the tab's order, one per
+    link. A source: link, store, name, whole (taken whole, or only the titles with a section word)."""
+    prefix = f"{shop}:leaf:"
+    mine = [r for r in rows if r["tag"] == prefix + section]
+    if not mine:
+        known = sorted({r["tag"][len(prefix):] for r in rows if r["tag"].startswith(prefix)})
+        raise SectionMissing(f"no row of the taxonomy tab is tagged {prefix}{section} (known: {', '.join(known)})")
+    ready: list[dict[str, Any]] = []
+    left: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for r in mine:
+        if r["link"] in seen:
+            continue
+        seen.add(r["link"])
+        source = {"link": r["link"], "store": r["store"], "name": r["name"]}
+        if urlparse(r["link"]).hostname not in NAVER_HOSTS:
+            left.append({**source, "why": "not a Naver store link"})
+        elif r["ready"].lower() not in ("да", "yes"):
+            left.append({**source, "why": r["why"] or f"not ready ({r['ready'] or 'empty'})"})
+        else:
+            ready.append({**source, "whole": SECTION_WORDS.get((shop, section)) is None
+                          or fits(shop, section, r["name"])})
+    return ready, left

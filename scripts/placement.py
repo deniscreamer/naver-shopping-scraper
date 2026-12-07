@@ -16,6 +16,9 @@ Per product, by its Naver category's placement:
     collection the men's variant opens), never a removal of the other variants. An unknown value is not unisex;
   * the attribute unknown or in conflict: `unresolved` (the profile's "hold": not placed, the reason and the evidence
     listed for the owner / the agent; or its fallback section);
+  * the taxonomy tab's section the product was collected for (source.section; chouxcandles 2026-12-06): a theme of
+    the profile's `source_leaves` is added to the sections above; a section of the attribute's own (`leaves`, by its
+    handle) decides only a value the attribute left unknown, before `unresolved` does;
   * a held product (transform) is not placed; a category with no placement: `no_profile`.
 
     .venv/bin/python scripts/placement.py fairwardgolf [--shops-root DIR]
@@ -37,15 +40,15 @@ from typing import Any
 
 import attributes as A
 from keep_run import SHOPS_ROOT
-from placement_rules import CategoryPlacement, PlacementProfile, PlacementRulesMissing, profile_for
+from placement_rules import CategoryPlacement, Leaf, PlacementProfile, PlacementRulesMissing, profile_for
 from shop_files import locked, write_atomic
 
 FORMAT = "placement/1"
 
 
 def _leaf(profile: PlacementProfile, cat: CategoryPlacement, value: str | None, fit: list[str],
-          every: list[str]) -> dict[str, Any]:
-    leaf = cat.leaves[value]
+          every: list[str], leaf: Leaf | None = None) -> dict[str, Any]:
+    leaf = leaf or cat.leaves[value]
     shop = profile.shop.value
     return {"leaf": leaf.handle, "product_type": leaf.product_type,
             "tags": [t.format(shop=shop, leaf=leaf.handle, parent=cat.parent) for t in profile.tags],
@@ -74,8 +77,18 @@ def place(prepared: dict[str, Any], profile: PlacementProfile) -> dict[str, Any]
         cat = profile.category((prepared.get("source") or {}).get("category_id"))
     except PlacementRulesMissing as e:
         return {**out, "status": "no_profile", "reason": str(e)}
+    section = (prepared.get("source") or {}).get("section")
+    theme = cat.source_leaves.get(section) if section else None           # always added
+    own = next((x for x in cat.leaves.values() if section and x.handle == section), None)   # decides an unknown
+
+    def with_source(leaves: list[dict[str, Any]], **more: Any) -> dict[str, Any]:
+        """The tab's section the product was collected for, added (source_leaves): one product, all its sections."""
+        if theme and theme.handle not in {x["leaf"] for x in leaves}:
+            leaves = [*leaves, _leaf(profile, cat, None, skus, skus, theme)]
+        return _placed(out, leaves, **more)
+
     if cat.split_by is None:
-        return _placed(out, [_leaf(profile, cat, None, skus, skus)])
+        return with_source([_leaf(profile, cat, None, skus, skus)])
     attr = A.ATTRIBUTES[cat.split_by]
     stated = (product.get("attributes") or {}).get(cat.split_by) or {"value": "unknown", "variants": {},
                                                                     "evidence": [], "flags": []}
@@ -88,9 +101,12 @@ def place(prepared: dict[str, Any], profile: PlacementProfile) -> dict[str, Any]
         return [x for x in implied if x and x in cat.leaves and not (len(implied) > 1 and x in cat.stated_only)]
 
     if value in ("unknown", "conflict") or not (value == "mixed" or sections(value)):
+        if own:                                            # the section it was collected for is a value's own
+            return with_source([_leaf(profile, cat, None, skus, skus, own)],
+                               reason=f"{cat.split_by} {value}: the source section {section}")
         if cat.unresolved != "hold":
             fallback = next(k for k, leaf in cat.leaves.items() if leaf.handle == cat.unresolved)
-            return _placed(out, [_leaf(profile, cat, fallback, skus, skus)], reason=f"fallback: {value}")
+            return with_source([_leaf(profile, cat, fallback, skus, skus)], reason=f"fallback: {value}")
         return {**out, "status": "unresolved", "reason": f"{cat.split_by} {value}"}
     per_variant = stated.get("variants") or {}
     leaves = []
@@ -105,7 +121,7 @@ def place(prepared: dict[str, Any], profile: PlacementProfile) -> dict[str, Any]
             leaves.append(_leaf(profile, cat, key, fit, skus))
     if not leaves:
         return {**out, "status": "unresolved", "reason": f"{cat.split_by} {value}: no variant fits a section"}
-    return _placed(out, leaves)
+    return with_source(leaves)
 
 
 def run(shop: str, shops_root: str = SHOPS_ROOT) -> dict[str, Any]:

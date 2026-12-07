@@ -217,6 +217,7 @@ published, SKUs and prices equal on 201 of 201 variants):
   `made_to_order`; a knock-off's word holds `knock_off` (Held codes). The variant cap and the package rows were
   computed before the leave-out, as for the shoes' seconds.
 - **Power, every category** (the owner 2026-11-28): "Power: batteries, lasers, radio, mains" below.
+- **Matches and lighters, every category** (the owner 2026-12-07): "Matches and lighters" below.
 - **SKU**: the shop's prefix + 24 hex of sha256({schemaVersion, sourceId, tenantOfferKey}) (the harvester's recipe).
 - **The owner's spec row** (run-level, `run_transform.apply_specs_by_owner`, after the brand fallback; never in the
   prepare cache; 2026-11-18, LABOUM 12748958315): `<shop>/specs_by_owner.json` (`{entries: {key: {rows: {label_ko:
@@ -766,6 +767,24 @@ product in `prepare()`:
   The review fixes (2026-11-28: label and value together, gifts by clause, feature words, battery_only's tail and
   sets, 220 V only when explicit, the one-line rows) re-measured on the same 5,064: 0 products' `power`, holds or
   notes change; `rows()` now reads 10036548809's "배터리 포함 : 아니요" (live), still nothing.
+
+### Matches and lighters (`fire_starters.py`)
+
+The owner (2026-12-07): matches and lighters are never shipped abroad (ShopNShip's prohibited list, read 2026-12-06);
+"если это отдельный товар, то просто не добавлять, а пропускать; а если в составе другого продукта, то в описании
+добавить, что они не включены в набор (по аналогии с батарейками)". Every shop.
+
+- **The product is one**: the category's title screen leaves it out before its page is read (`listing_title_rules.json`
+  code `fire_starter`; 50003353: 성냥 / matches with no candle word, 점화기, a long or gas lighter). Matches sold beside
+  a candle in its title ("캔들 성냥 세트") are a set, not this.
+- **It comes with the product**: `fire_starters.screen` reads the title, the option values and the spec and notice
+  rows whose label names the content or the product (구성, 포함, 내용물, 세트, 품목, 품명, 제품명, 상품명, 모델명; never a caution
+  row: a candle's says to light it with a lighter or matches). Found: `product.fire_starters` ({items: matches |
+  lighter, evidence}), note `fire_starters_removed`; describe's hint never lets the model say they are included; the
+  payload appends `FIRE_STARTER_NOTE` (PUBLISH.md). A variant whose option value adds them (성냥 추가, 캔들+성냥) is left
+  out when another remains, note `fire_starter_variants_left_out`.
+- Not a lighter: 티라이터 (a tealight misspelt, "캔들 티라이터 홀더"), 하이라이터; the English "lighter" only as a candle, gas,
+  arc, electric or USB lighter.
 
 ### Character IP: licensed characters only (`character_ip.py`)
 

@@ -322,7 +322,8 @@ fresheners, mostly liquid). The table below shows the candles' numbers.
 
 Shopify gets the option "Set Size", the SKU `<unit SKU>-S<n>`, the title's ", Set of 3, 6 or 9" and the description's
 first line; the variant's `source` metafield says what to buy: `setCount` pieces of `optionsKo`. The category's package
-row (ONBOARDING.md A1) is one piece as packed for a shared carton, without a carton of its own. With sets the shop's
+row (ONBOARDING.md A1) is one piece as packed for a shared carton, without a carton of its own. Each set variant keeps that piece in `set.unit_package` (the
+owner 2026-12-06): the piece is the source, the set's box, weight and price are computed from it again. With sets the shop's
 `variant_cap` is 100 / 3 = 33 (Shopify's 100 variants).
 
 Another shop: a `SetRule` with its own numbers in its `Delivered.sets`. Tests and the owner's examples:

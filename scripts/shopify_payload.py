@@ -21,7 +21,8 @@ The owner's rules:
 - A seller's "1+1" listing repeats one option (two sets, one flex each): an option with the same English name and
   the same values as an earlier one, which no price depends on, is one option (the owner, 2026-11-09).
 - The description from describe.py when there is one, then BATTERY_NOTE when the batteries are taken out (power.py,
-  the owner 2026-11-28: removable or of a kind no text tells), then an apparel size chart; no HS / origin codes, no delivery data as such (the delivery
+  the owner 2026-11-28: removable or of a kind no text tells), then FIRE_STARTER_NOTE when matches or a lighter
+  come with it (fire_starters.py, the owner 2026-12-07), then an apparel size chart; no HS / origin codes, no delivery data as such (the delivery
   is inside the price; the variant's fairwardgolf.price says how), no facts, no gender metafield
   (the gender places the product: tags and type come from placement.py).
 - Photos: the product's gallery, alt "<brand> <title> - photo N" (the brand once when the title starts with it); a
@@ -40,6 +41,7 @@ from typing import Any
 
 import apparel_sizes
 import set_pricing
+from fire_starters import removed as fire_removed
 from power import batteries_removed as power_removed
 from review_clean import cut_english
 from shop_pricing import Policy, PriceError, money
@@ -65,6 +67,10 @@ GALLERY_MAX_GREEN = 0.15                      # share of grass-green pixels: ove
 # вскрыта перед доставкой"); no product published with the note before (0 of the store's, read 2026-11-29)
 BATTERY_NOTE = ("<p><strong>Batteries not included.</strong> The batteries are taken out before international "
                 "shipping, so the package is opened before it ships; fit new ones of the type the product takes.</p>")
+# matches and lighters never ship abroad (the owner 2026-12-07; ShopNShip; fire_starters.py): one that comes with the
+# product is taken out at the warehouse and the description says so, built by code as BATTERY_NOTE
+FIRE_STARTER_NOTE = ("<p><strong>Matches and lighters not included.</strong> Matches and lighters cannot be shipped "
+                     "internationally, so any that come with this set are taken out before it ships.</p>")
 PURCHASE_TOPICS = {"seller", "packing", "shipping", "gift"}   # review_clean's cut topics that tell of the delivery
 # the text of a review that is photos only (or whose every sentence was cut): one of these, picked by the review's id
 # (the owner, 2026-11-09: the photo is worth showing, a row needs words); none says more than that there are photos
@@ -869,6 +875,8 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
             "evidence": power.get("evidence") or []})})
     if power_removed(power):
         description_html += BATTERY_NOTE
+    if fire_removed(product.get("fire_starters")):
+        description_html += FIRE_STARTER_NOTE
     sizes = product.get("sizes")
     if sizes and (sizes.get("values") or sizes.get("chart") or sizes.get("fact")):   # apparel: US -> the Korean value
                                                                                        # on Naver, and the chart

@@ -1,0 +1,416 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 252472,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_263/1637939142547AUSdh_JPEG/KakaoTalk_20211127_000339337_11.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 161694,
+   "height": 943,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_133/16379391423393DKJG_JPEG/KakaoTalk_20211127_000339337_17.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 943
+    }
+   ],
+   "status": "read",
+   "width": 943
+  },
+  {
+   "bytes": 267043,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_118/1637939142624iGGrJ_JPEG/KakaoTalk_20211127_000339337_15.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 222003,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_268/1637939142653qJHX6_JPEG/KakaoTalk_20211127_000339337_16.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.702,
+       "text": "2",
+       "y": 576
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/aGV5YnV0dGVyLmNvbS93ZWIvdXBsb2FkL05ORWRpdG9yLzIwMjAwOTIzL2FlNzAzMzhkYzdjNjk4OGZkMzZiNDdjOTYzZTgwNTdhLmpwZw==?token=7c782d24c470aa0edb173ab0286c6691",
+   "status": "gone"
+  },
+  {
+   "bytes": 261968,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_261/1637939179164ym2sO_JPEG/KakaoTalk_20211127_000339337_01.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 246549,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_180/1637939179398d4ffk_JPEG/KakaoTalk_20211127_000339337_04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.889,
+       "text": "HI OFF IOW",
+       "y": 678
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 151856,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_223/16379391793052j0eO_JPEG/KakaoTalk_20211127_000339337_05.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 135253,
+   "height": 984,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_198/1637939179240rT8FF_JPEG/KakaoTalk_20211127_000339337_06.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 984
+    }
+   ],
+   "status": "read",
+   "width": 984
+  },
+  {
+   "bytes": 257040,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_56/1637939179400uid3k_JPEG/KakaoTalk_20211127_000339337_08.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 147518,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_163/163793917952556P8w_JPEG/KakaoTalk_20211127_000339337_09.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 258796,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_140/1637939179582vSuJ8_JPEG/KakaoTalk_20211127_000339337_10.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 252472,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_255/163793917972511xEs_JPEG/KakaoTalk_20211127_000339337_11.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "error": "as_given: HTTP 302",
+   "host": "seller",
+   "link": "https://proxy-smartstore.naver.net/img/aGV5YnV0dGVyLmNvbS93ZWIvdXBsb2FkL05ORWRpdG9yLzIwMjAwOTIzLzYxODdmMmQ5ODEyMWZiMjcyODgyMGQ1ZDkwZWZmYjcwLmpwZw==?token=210d0f0b8d43b2f2967c2a5c881d5946",
+   "status": "gone"
+  },
+  {
+   "bytes": 110101,
+   "height": 675,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_178/1637939233622iD4Sm_JPEG/KakaoTalk_20211127_000339337_02.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 675
+    }
+   ],
+   "status": "read",
+   "width": 675
+  },
+  {
+   "bytes": 345372,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_92/1637939234070YlQu2_JPEG/KakaoTalk_20211127_000339337_14.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 267043,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_100/1637939234118qOjJ5_JPEG/KakaoTalk_20211127_000339337_15.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 222003,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211127_83/1637939234107HU1ys_JPEG/KakaoTalk_20211127_000339337_16.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.702,
+       "text": "2",
+       "y": 576
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 289448,
+   "height": 1204,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201101_11/1604220469436QDvhI_JPEG/KakaoTalk_20201101_174220320.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.737,
+       "text": "uh",
+       "y": 209
+      },
+      {
+       "conf": 0.942,
+       "text": "향기류 제품은 가급적 서늘하고 직사광선이 없는 그늘진 곳에 보관해 주시면",
+       "y": 368
+      },
+      {
+       "conf": 0.945,
+       "text": "변색이나 변향, 변형 없이 오래 즐기실 수 있습니다:",
+       "y": 386
+      },
+      {
+       "conf": 0.991,
+       "text": "*연소시 꼭 불에 타거나 녹지 않는 받침을 사용하여 태워주세요",
+       "y": 435
+      },
+      {
+       "conf": 0.871,
+       "text": "초를 끌때는 심진를 총동에 적션 꺼추시는 것인 연기 발생 혹은 초놓인 튀는 현상을 방진 할 중 있습니다",
+       "y": 452
+      },
+      {
+       "conf": 0.936,
+       "text": "재사용시에는 심지길이를 5mm정도 남도록 잘라추신후 심치를 잘 세워 사용해 주세요:)",
+       "y": 467
+      },
+      {
+       "conf": 0.92,
+       "text": "*확스간 반닥면으록 분턱 1m 남짓 남은 신점에선는 산용을 중진해 준세요",
+       "y": 518
+      },
+      {
+       "conf": 0.969,
+       "text": "끝까지 태우실 경우 불꽃 열이 직접적으로 받침이나 용기 바닥에 닿아 파손될 수 있습니다",
+       "y": 537
+      },
+      {
+       "conf": 0.972,
+       "text": "필라 오브제 캔들의 경우 연소 시간이 길지 않을 수 있습니다",
+       "y": 552
+      },
+      {
+       "conf": 0.942,
+       "text": "오브제로 중분히 사용하시다가연소해추세요",
+       "y": 567
+      },
+      {
+       "conf": 0.986,
+       "text": "간혹 초의 표면이 고르지 못하거나,작은 기포나 갈라짐 현상이 생길 수 있습니다",
+       "y": 621
+      },
+      {
+       "conf": 0.97,
+       "text": "이런 현상은 모두 천연재료인 소이확스와 밀랍의 자연적인 특성으로",
+       "y": 638
+      },
+      {
+       "conf": 0.982,
+       "text": "수축방지제등 화학성분을 이용하지 않았기 때문에 일어나는 자연스러운 현상입니다",
+       "y": 653
+      },
+      {
+       "conf": 0.958,
+       "text": "불량이 아니니 걱정하지 마시고 사용해추세요",
+       "y": 671
+      },
+      {
+       "conf": 0.996,
+       "text": "Instagram @heybutter_na",
+       "y": 756
+      },
+      {
+       "conf": 0.991,
+       "text": "@_unbutter",
+       "y": 772
+      },
+      {
+       "conf": 0.993,
+       "text": "인스타그램을 팔로우하시면 헤어버터&언버터의",
+       "y": 821
+      },
+      {
+       "conf": 0.976,
+       "text": "뉴 아이템과 이벤트 소식을 빠르게 받아 보실 수 있습니다",
+       "y": 837
+      },
+      {
+       "conf": 0.999,
+       "text": "위해우려자가검사번호:CB19-26-0250",
+       "y": 953
+      },
+      {
+       "conf": 0.995,
+       "text": "언버터가 생산하는 모든 캔들은",
+       "y": 1006
+      },
+      {
+       "conf": 0.96,
+       "text": "생활화학제품 및살생물제의 안전 관리에 관한 법률에 의거하여",
+       "y": 1020
+      },
+      {
+       "conf": 0.954,
+       "text": "신고를 마친 안전한 제품들입니다:)",
+       "y": 1036
+      }
+     ],
+     "y0": 0,
+     "y1": 1204
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:6044778046",
+ "links_sha256": "925cb7f34cc662f5c3eef22b5a7c46e0e5945dd4a5d7ba449faea0fb65ac9e3f",
+ "product_id": "6044778046",
+ "seconds": 20.9,
+ "skipped": []
+}

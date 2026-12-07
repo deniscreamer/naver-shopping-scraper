@@ -165,6 +165,13 @@ class PreparedPower(TypedDict, total=False):
     evidence: list[PreparedPowerEvidence]
 
 
+class PreparedFireStarters(TypedDict):
+    """product.fire_starters: fire_starters.screen's answer (2026-12-07), only when a text names matches or a lighter
+    that come with the product: the warehouse takes them out, the description says so."""
+    items: list[str]                   # matches | lighter
+    evidence: list[PreparedPowerEvidence]   # where: title | option | spec | notice
+
+
 class PreparedProduct(TypedDict, total=False):
     """Prepared.product: every key for a product built (ready or held), {} for collect_incomplete.
     reviews: review_clean.clean_reviews' rows; attributes: attributes.extract; delivery: the delivery answer's
@@ -198,6 +205,8 @@ class PreparedProduct(TypedDict, total=False):
     pack: PreparedPack                           # every variant one count (2026-11-28, transform.product_pack)
     power: PreparedPower                         # every category, when a text speaks of power (power.screen,
                                                  # 2026-11-28): the payload's battery note and fairwardgolf.power
+    fire_starters: PreparedFireStarters          # every category, when matches or a lighter come with it
+                                                 # (fire_starters.screen, 2026-12-07): the payload's note
 
 
 class PreparedSource(TypedDict):
@@ -208,6 +217,8 @@ class PreparedSource(TypedDict):
     channel_no: str
     product_id: str
     category_id: str | None
+    section: NotRequired[str]          # the taxonomy tab's menu section the product was collected for (job --section,
+                                       # its listing row; 2026-12-06): placement adds the section (source_leaves)
 
 
 # ==== the publication ledger (publish.py, <shop>/publish/published.jsonl) ===============================
@@ -277,6 +288,9 @@ class JobMeta(TypedDict):
     describe: NotRequired[bool]
     draft: NotRequired[bool]           # --draft: the job's new products DRAFT in any category
     leaf: NotRequired[str]             # --leaf: the shop section of a category that feeds several (2026-11-21)
+    seller_categories: NotRequired[list[str]]        # --seller-category: the taxonomy tab's links (2026-12-06)
+    section: NotRequired[str]          # --section: the menu section whose tab sources were read (2026-12-06)
+    sources_left: NotRequired[list[dict[str, Any]]]  # --section: the tab's rows not read, with why
     dedupe: NotRequired[str]           # log | on; absent: off
     unsorted: NotRequired[bool]        # scroll --unsorted: the page's own order, no 리뷰 많은순 click (2026-12-02)
     refreshes: NotRequired[list[dict[str, Any]]]     # new: each deeper read (at, batches, added, ...)

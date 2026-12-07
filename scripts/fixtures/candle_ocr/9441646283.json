@@ -1,0 +1,1388 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 1294698,
+   "height": 418,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251125_105/17640525032873gHyD_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.957,
+       "text": "hristmas\"",
+       "y": 92
+      },
+      {
+       "conf": 0.922,
+       "text": "\"Merry",
+       "y": 111
+      },
+      {
+       "conf": 0.992,
+       "text": "ristmas\"",
+       "y": 132
+      },
+      {
+       "conf": 0.639,
+       "text": "aterry / \"Merry cfristmas\"",
+       "y": 203
+      },
+      {
+       "conf": 0.657,
+       "text": "hrlstmas",
+       "y": 231
+      },
+      {
+       "conf": 0.85,
+       "text": "\"Merry / \"Merry ciristmas\"",
+       "y": 242
+      },
+      {
+       "conf": 0.84,
+       "text": "Sristmas",
+       "y": 325
+      },
+      {
+       "conf": 0.845,
+       "text": "\"Merry",
+       "y": 347
+      },
+      {
+       "conf": 0.991,
+       "text": "ristmas\"",
+       "y": 387
+      }
+     ],
+     "y0": 0,
+     "y1": 418
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 485427,
+   "height": 1596,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241204_113/1733276357469Lb56i_JPEG/65674293000021_1987599951.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.872,
+       "text": "0",
+       "y": 1064
+      }
+     ],
+     "y0": 0,
+     "y1": 1596
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 584836,
+   "height": 1606,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241204_293/1733276372628pKJTx_JPEG/65673847980701_647454190.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.857,
+       "text": "K",
+       "y": 704
+      }
+     ],
+     "y0": 0,
+     "y1": 1606
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1630225,
+   "height": 1281,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251127_154/1764218801843pty4T_JPEG/KakaoTalk_20251127_134008548.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.779,
+       "text": "Cellarmoon candle / Fom Bie ispiraion af yaur daly Epe",
+       "y": 294
+      },
+      {
+       "conf": 0.964,
+       "text": "stmas'",
+       "y": 568
+      },
+      {
+       "conf": 0.996,
+       "text": "Merry",
+       "y": 654
+      },
+      {
+       "conf": 0.957,
+       "text": "Merry / Christmas / nd Happy",
+       "y": 1065
+      },
+      {
+       "conf": 0.997,
+       "text": "year!",
+       "y": 1152
+      },
+      {
+       "conf": 0.889,
+       "text": "s season.",
+       "y": 1201
+      }
+     ],
+     "y0": 0,
+     "y1": 1281
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1847736,
+   "height": 1525,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251127_293/1764218820143NXuV6_JPEG/KakaoTalk_20251127_134008548_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.985,
+       "text": "Cellarmoon candle",
+       "y": 189
+      },
+      {
+       "conf": 0.618,
+       "text": "on candle / For te ispiraon of rallylpe",
+       "y": 230
+      },
+      {
+       "conf": 0.746,
+       "text": "irationof yor dally lpe / \"Merry ch",
+       "y": 245
+      },
+      {
+       "conf": 0.993,
+       "text": "ristmas\"",
+       "y": 323
+      },
+      {
+       "conf": 0.995,
+       "text": "Cellarmoon candle",
+       "y": 514
+      },
+      {
+       "conf": 0.78,
+       "text": "For te inspiraton of yo dally le",
+       "y": 554
+      },
+      {
+       "conf": 0.947,
+       "text": "Cellarmoon c",
+       "y": 625
+      },
+      {
+       "conf": 0.509,
+       "text": "DBN",
+       "y": 938
+      },
+      {
+       "conf": 0.724,
+       "text": "Cellarmoon cancdle / From thia Inspiration of yo",
+       "y": 992
+      }
+     ],
+     "y0": 0,
+     "y1": 1525
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 961855,
+   "height": 1281,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251125_91/17640521607773cecP_JPEG/KakaoTalk_20251125_151258203_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.824,
+       "text": "\"Merry etristmag\" / \"Merryefristmag\" / \"Merryghrlstmag\" / uMerry qristmas\"",
+       "y": 157
+      },
+      {
+       "conf": 0.878,
+       "text": "\"Merry ciristmas\" / \"Merry c ristmas\" / \"Merry cristmas\" / \"Morry aurlstmas\" / \"Morry o ristmas\"",
+       "y": 307
+      },
+      {
+       "conf": 0.806,
+       "text": "\"Merry ghristmas\" / \"Merry g ristmas\" / \"Merry ghrlstmas\" / \"Morry cnristmas\" / \"Morry ghristmas\"",
+       "y": 478
+      }
+     ],
+     "y0": 0,
+     "y1": 1281
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 896933,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251125_70/17640521607738MgR1_JPEG/KakaoTalk_20251125_151258203.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.878,
+       "text": "\"Merry iaristmas\" / \"Morry on",
+       "y": 25
+      },
+      {
+       "conf": 0.885,
+       "text": "\"Merry strlistmas\"",
+       "y": 37
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 689634,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251125_256/1764052160776loUER_JPEG/KakaoTalk_20251125_151258203_02.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 398211,
+   "height": 1601,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231203_40/1701539414514AVl4U_JPEG/28841946488198483_873524927.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.827,
+       "text": "Merl",
+       "y": 268
+      },
+      {
+       "conf": 0.951,
+       "text": "Chrisema",
+       "y": 291
+      },
+      {
+       "conf": 0.96,
+       "text": "and Happy",
+       "y": 318
+      },
+      {
+       "conf": 0.933,
+       "text": "arry ch Istmas\" / Newyear!",
+       "y": 347
+      },
+      {
+       "conf": 0.997,
+       "text": "stmas\"",
+       "y": 513
+      }
+     ],
+     "y0": 0,
+     "y1": 1601
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 541791,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251127_57/1764218844660WmMqA_JPEG/KakaoTalk_20251127_134008548_03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.798,
+       "text": "-35",
+       "y": 344
+      },
+      {
+       "conf": 0.953,
+       "text": "\"Merry cf ristmas\"",
+       "y": 452
+      }
+     ],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 343155,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251127_257/1764218852784ejCC7_JPEG/KakaoTalk_20251127_134008548_02.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 553252,
+   "height": 1584,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241204_87/1733276406976XDFHc_JPEG/65673251369313_577237868.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1584
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 600230,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251127_233/1764218888167AEbqr_JPEG/KakaoTalk_20251127_134013740.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.886,
+       "text": "\"Merry cln",
+       "y": 0
+      },
+      {
+       "conf": 0.661,
+       "text": "as\" / \"Mer",
+       "y": 83
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 566854,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251127_54/17642188920569Dk3L_JPEG/KakaoTalk_20251127_134013740_01.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1666959,
+   "height": 1828,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251127_154/1764218900398NeEH1_JPEG/KakaoTalk_20251127_134010054.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.532,
+       "text": "34",
+       "y": 1112
+      },
+      {
+       "conf": 0.541,
+       "text": "2",
+       "y": 1514
+      }
+     ],
+     "y0": 0,
+     "y1": 1828
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1483646,
+   "height": 1554,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231028_4/1698461355169kMX5t_JPEG/5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.89,
+       "text": "\"Merry chreimas\"",
+       "y": 511
+      },
+      {
+       "conf": 0.745,
+       "text": "Collarmoon / aHdle",
+       "y": 596
+      },
+      {
+       "conf": 0.882,
+       "text": "N0.117",
+       "y": 666
+      },
+      {
+       "conf": 0.794,
+       "text": "Cellarmoon Candle Is made / 1eet pure nuture",
+       "y": 679
+      },
+      {
+       "conf": 0.783,
+       "text": "toy vax and prenlum fragrance / Me comvey the scent to / wr dally Life",
+       "y": 692
+      },
+      {
+       "conf": 0.895,
+       "text": "\"Merry cNyis",
+       "y": 759
+      },
+      {
+       "conf": 0.882,
+       "text": "Collarmooyeand",
+       "y": 839
+      },
+      {
+       "conf": 0.984,
+       "text": "41",
+       "y": 927
+      },
+      {
+       "conf": 0.807,
+       "text": "Cellarmoon candle 10",
+       "y": 925
+      },
+      {
+       "conf": 0.708,
+       "text": "4a1",
+       "y": 944
+      },
+      {
+       "conf": 0.544,
+       "text": "10y vae / comrry / the Icent",
+       "y": 943
+      }
+     ],
+     "y0": 0,
+     "y1": 1554
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1546702,
+   "height": 1554,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231028_82/1698461375773RpjyK_JPEG/7.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.842,
+       "text": "SANTAS TREASORE / Christmas",
+       "y": 4
+      },
+      {
+       "conf": 0.979,
+       "text": "MERRY / and Happy",
+       "y": 46
+      },
+      {
+       "conf": 0.956,
+       "text": "chrisimas / New year!",
+       "y": 97
+      },
+      {
+       "conf": 0.615,
+       "text": "Wgsea  Mey Chrs weh allm",
+       "y": 195
+      },
+      {
+       "conf": 0.505,
+       "text": "Tam so glsd bs ped",
+       "y": 212
+      },
+      {
+       "conf": 0.685,
+       "text": "May roar Chm te e Mey Che",
+       "y": 234
+      },
+      {
+       "conf": 0.81,
+       "text": "RM",
+       "y": 300
+      },
+      {
+       "conf": 0.987,
+       "text": "DECEMBER",
+       "y": 460
+      },
+      {
+       "conf": 0.548,
+       "text": "OUN / MON / TUE / WED / THU / 7RU' / BAT",
+       "y": 499
+      },
+      {
+       "conf": 0.622,
+       "text": "1 / 2",
+       "y": 516
+      },
+      {
+       "conf": 0.712,
+       "text": "3 / 4 / 5 / 6 / 7 / 8 / 9",
+       "y": 547
+      },
+      {
+       "conf": 0.997,
+       "text": "10 / 11 / 12 / 13 / 14 / 15 / 16",
+       "y": 578
+      },
+      {
+       "conf": 0.789,
+       "text": "1 / 18 / 19 / 20 / 21 / 22 / 23",
+       "y": 610
+      },
+      {
+       "conf": 0.864,
+       "text": "24 / 26 / 26 / 27 / 28 / 29 / 30",
+       "y": 643
+      },
+      {
+       "conf": 0.831,
+       "text": "X FOR TRAVBLERA",
+       "y": 739
+      }
+     ],
+     "y0": 0,
+     "y1": 1554
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 132063,
+   "height": 246,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261012_290/1791737916504YuJWS_JPEG/%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8_%EB%91%90%EA%B0%80%EC%A7%80_%ED%83%80%EC%9E%85_%ED%83%80%EC%9D%B4%ED%8B%80.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "선물 세트,2가지 type",
+       "y": 139
+      }
+     ],
+     "y0": 0,
+     "y1": 246
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1538314,
+   "height": 1607,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231203_151/1701581093600zVQwN_JPEG/SE-d84e9404-5079-4484-8c69-447165e46acc.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "\"Merry christmas",
+       "y": 82
+      }
+     ],
+     "y0": 0,
+     "y1": 1607
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 588025,
+   "height": 1596,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241204_129/17332764331658MCQA_JPEG/65673572721725_262174150.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "\"Merry cristmas\"",
+       "y": 185
+      },
+      {
+       "conf": 0.965,
+       "text": "\"Morry chrstmas\"",
+       "y": 218
+      },
+      {
+       "conf": 0.882,
+       "text": "\"Merry curlstmas\" / \"Morry cf ristmas\"",
+       "y": 295
+      },
+      {
+       "conf": 0.765,
+       "text": "\"Ma / ris",
+       "y": 398
+      },
+      {
+       "conf": 0.817,
+       "text": "\"Merry cristmas\" / \"Merry ch",
+       "y": 406
+      },
+      {
+       "conf": 0.84,
+       "text": "\"Merry curlstmas / \"Merry ch stmas\"",
+       "y": 421
+      },
+      {
+       "conf": 0.861,
+       "text": "rry ch istmas\"",
+       "y": 537
+      },
+      {
+       "conf": 0.967,
+       "text": "\"M",
+       "y": 594
+      },
+      {
+       "conf": 0.73,
+       "text": "C / rlstmas",
+       "y": 631
+      },
+      {
+       "conf": 0.956,
+       "text": "\"Merry",
+       "y": 684
+      },
+      {
+       "conf": 0.972,
+       "text": "\"Merry cl",
+       "y": 766
+      },
+      {
+       "conf": 0.955,
+       "text": "christmas\"",
+       "y": 958
+      },
+      {
+       "conf": 0.921,
+       "text": "lerry chrlstmas\"",
+       "y": 1017
+      },
+      {
+       "conf": 0.94,
+       "text": "lorry christm",
+       "y": 1079
+      },
+      {
+       "conf": 0.966,
+       "text": "\"Merry chris",
+       "y": 1236
+      },
+      {
+       "conf": 0.956,
+       "text": "-Morry christmas\"",
+       "y": 1307
+      },
+      {
+       "conf": 0.948,
+       "text": "\"Merry christmas'",
+       "y": 1386
+      }
+     ],
+     "y0": 0,
+     "y1": 1596
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 120258,
+   "height": 246,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261012_279/1791738043285pOBCz_JPEG/%ED%96%A5_%ED%83%80%EC%9E%85_%ED%83%80%EC%9D%B4%ED%8B%80.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "향type",
+       "y": 143
+      }
+     ],
+     "y0": 0,
+     "y1": 246
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1122805,
+   "height": 1554,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231028_176/1698461125879Tg6DK_JPEG/9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "Merry",
+       "y": 405
+      },
+      {
+       "conf": 0.951,
+       "text": "Christmas",
+       "y": 436
+      },
+      {
+       "conf": 0.953,
+       "text": "and Happy / Merry",
+       "y": 480
+      },
+      {
+       "conf": 0.957,
+       "text": "New year! / Christmas",
+       "y": 521
+      },
+      {
+       "conf": 0.932,
+       "text": "and Happy",
+       "y": 566
+      },
+      {
+       "conf": 0.683,
+       "text": "Today isour chrstmasday Imsoldt / Wishingyoua Mery Chrisms withal / Newyear!",
+       "y": 613
+      },
+      {
+       "conf": 0.755,
+       "text": "May the gifs oflove ad happiness beyo / May your Christmas be white Merm",
+       "y": 640
+      },
+      {
+       "conf": 0.987,
+       "text": "LOVEYOU",
+       "y": 694
+      },
+      {
+       "conf": 0.534,
+       "text": "Mthe seasn / Wihing you a MeryChristmas withallmy hears.",
+       "y": 704
+      },
+      {
+       "conf": 0.899,
+       "text": "Mayyour Christmas be white. Mery Christma!",
+       "y": 743
+      },
+      {
+       "conf": 0.932,
+       "text": "LOVE YOU",
+       "y": 806
+      },
+      {
+       "conf": 0.938,
+       "text": "y-istmas\"",
+       "y": 1050
+      },
+      {
+       "conf": 0.946,
+       "text": "\"Merry c",
+       "y": 1090
+      }
+     ],
+     "y0": 0,
+     "y1": 1554
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 602829,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231203_264/17015395031645bK39_JPEG/28841946807606016_1448754023.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.814,
+       "text": "Mert",
+       "y": 2
+      },
+      {
+       "conf": 0.922,
+       "text": "Merry",
+       "y": 18
+      },
+      {
+       "conf": 0.951,
+       "text": "Christmas",
+       "y": 36
+      },
+      {
+       "conf": 0.711,
+       "text": "Merry / andHanm",
+       "y": 53
+      },
+      {
+       "conf": 0.965,
+       "text": "Christmas / Merry",
+       "y": 90
+      },
+      {
+       "conf": 0.883,
+       "text": "andH. / Christmas",
+       "y": 112
+      },
+      {
+       "conf": 0.908,
+       "text": "Merry / Merry",
+       "y": 143
+      },
+      {
+       "conf": 0.892,
+       "text": "Christr / Christmas / Merry",
+       "y": 167
+      },
+      {
+       "conf": 0.618,
+       "text": "andLla / andHann / Christmas",
+       "y": 188
+      },
+      {
+       "conf": 0.88,
+       "text": "Merry / and Happy",
+       "y": 220
+      },
+      {
+       "conf": 0.555,
+       "text": "Christmas / Merry / le / Merry",
+       "y": 244
+      },
+      {
+       "conf": 0.983,
+       "text": "Christmas / Christmas",
+       "y": 268
+      },
+      {
+       "conf": 0.912,
+       "text": "andH / and Happy / and Happy",
+       "y": 291
+      },
+      {
+       "conf": 0.928,
+       "text": "Merry / wyear!",
+       "y": 324
+      },
+      {
+       "conf": 0.883,
+       "text": "lerry / Merry",
+       "y": 347
+      },
+      {
+       "conf": 0.974,
+       "text": "nristmas / Christmas / Christmas",
+       "y": 369
+      },
+      {
+       "conf": 0.92,
+       "text": "and Ha / and Happy / Newvear!",
+       "y": 396
+      },
+      {
+       "conf": 0.789,
+       "text": "Merry / Merry / Meny",
+       "y": 448
+      },
+      {
+       "conf": 0.952,
+       "text": "Christmas / Christmas / Christmas / and Happy",
+       "y": 467
+      },
+      {
+       "conf": 0.705,
+       "text": "and Ipy / and Happy / Newyear! / Newyear!",
+       "y": 504
+      },
+      {
+       "conf": 0.894,
+       "text": "Merry / Merry",
+       "y": 596
+      },
+      {
+       "conf": 0.986,
+       "text": "Christmas / Christmas",
+       "y": 621
+      },
+      {
+       "conf": 0.94,
+       "text": "and Happy / and Happy / Newyear!",
+       "y": 651
+      },
+      {
+       "conf": 0.997,
+       "text": "Newye",
+       "y": 696
+      },
+      {
+       "conf": 0.582,
+       "text": "Merry / Wlahingys / Merry",
+       "y": 791
+      },
+      {
+       "conf": 0.964,
+       "text": "and Happy / Christmas / Christmas",
+       "y": 799
+      },
+      {
+       "conf": 0.917,
+       "text": "New / and Happy / New year!",
+       "y": 847
+      },
+      {
+       "conf": 0.998,
+       "text": "Merry",
+       "y": 977
+      },
+      {
+       "conf": 0.796,
+       "text": "Christmas / and Happy / LOVE rOU",
+       "y": 999
+      },
+      {
+       "conf": 0.961,
+       "text": "New year!",
+       "y": 1081
+      },
+      {
+       "conf": 0.599,
+       "text": "VOU",
+       "y": 1265
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 930372,
+   "height": 1554,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231028_74/1698461370606wmneh_JPEG/6.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.944,
+       "text": "\"Merrychristmas\"",
+       "y": 458
+      },
+      {
+       "conf": 0.947,
+       "text": "Cellarmos / candle",
+       "y": 537
+      }
+     ],
+     "y0": 0,
+     "y1": 1554
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 253921,
+   "height": 1094,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261104_243/17937281340534Mh1S_JPEG/Untitled-1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.907,
+       "text": "옵션 선택 (필수)*",
+       "y": 46
+      },
+      {
+       "conf": 0.998,
+       "text": "캔들선택",
+       "y": 105
+      },
+      {
+       "conf": 0.998,
+       "text": "1.미니눈사람 / 선택",
+       "y": 160
+      },
+      {
+       "conf": 0.988,
+       "text": "2.미니 눈사람+미니트리 세트(+3,400원)",
+       "y": 243
+      },
+      {
+       "conf": 0.994,
+       "text": "추가옵션",
+       "y": 300
+      },
+      {
+       "conf": 0.96,
+       "text": "여러개할인/미니 눈사람",
+       "y": 358
+      },
+      {
+       "conf": 0.762,
+       "text": "29개 추가(3%할인)(+120,950원) / 선택·",
+       "y": 420
+      },
+      {
+       "conf": 0.969,
+       "text": "49개 추가(5%할인)(+200,160원)",
+       "y": 490
+      },
+      {
+       "conf": 0.957,
+       "text": "69개 추가(7%할인)(+275,930원)",
+       "y": 560
+      },
+      {
+       "conf": 0.963,
+       "text": "99개 추가(10%할인) (+383,130원)",
+       "y": 629
+      },
+      {
+       "conf": 0.945,
+       "text": "29개 추가(3%할인) / ×",
+       "y": 724
+      },
+      {
+       "conf": 0.995,
+       "text": "1 / + / 120,950원",
+       "y": 780
+      },
+      {
+       "conf": 0.944,
+       "text": "1.미니 눈사람 / ×",
+       "y": 860
+      },
+      {
+       "conf": 0.997,
+       "text": "1 / + / 4,300원",
+       "y": 919
+      },
+      {
+       "conf": 0.763,
+       "text": "총2개 / 확인이 / 총금액i125,250원",
+       "y": 976
+      }
+     ],
+     "y0": 0,
+     "y1": 1094
+    }
+   ],
+   "status": "read",
+   "width": 958
+  },
+  {
+   "bytes": 263673,
+   "height": 1094,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261104_192/1793728902143CP2Bo_JPEG/Untitled-2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.907,
+       "text": "옵션 선택 (필수)*",
+       "y": 46
+      },
+      {
+       "conf": 0.98,
+       "text": "캔들선택 / ^",
+       "y": 108
+      },
+      {
+       "conf": 0.975,
+       "text": "1.미니 눈사람",
+       "y": 177
+      },
+      {
+       "conf": 0.991,
+       "text": "2.미니 눈사람+미니트리 세트(+3,400원)",
+       "y": 246
+      },
+      {
+       "conf": 0.994,
+       "text": "추가옵션",
+       "y": 300
+      },
+      {
+       "conf": 0.973,
+       "text": "여러개 할인/미니 눈사람+트리 세트",
+       "y": 357
+      },
+      {
+       "conf": 0.935,
+       "text": "29개 추가(3%할인) (+216,600원)",
+       "y": 425
+      },
+      {
+       "conf": 0.755,
+       "text": "49개 추가(5%할인)(+358,430원) / 선택'",
+       "y": 481
+      },
+      {
+       "conf": 0.961,
+       "text": "69개 추가(7%할인)(+494,100원)",
+       "y": 563
+      },
+      {
+       "conf": 0.967,
+       "text": "99개 추가(10%할인)(+686,070원)",
+       "y": 630
+      },
+      {
+       "conf": 0.925,
+       "text": "49개 추가(5%할인) / ×",
+       "y": 722
+      },
+      {
+       "conf": 0.992,
+       "text": "1 / + / 358,430원",
+       "y": 782
+      },
+      {
+       "conf": 0.943,
+       "text": "2.미니 눈사람+미니트리 세트 / ×",
+       "y": 862
+      },
+      {
+       "conf": 0.994,
+       "text": "6 / + / 46,200원",
+       "y": 921
+      },
+      {
+       "conf": 0.982,
+       "text": "총7개 / 확인 / 총금액①404,630원",
+       "y": 983
+      }
+     ],
+     "y0": 0,
+     "y1": 1094
+    }
+   ],
+   "status": "read",
+   "width": 958
+  },
+  {
+   "bytes": 443792,
+   "height": 1546,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230819_21/1692399217362gSNup_PNG/_%ED%95%98%EB%8B%A8%EC%84%A4%EB%AA%85_%EB%84%A4%EC%9D%B4%EB%B2%84%EC%8A%A4%ED%86%A0%EC%96%B4.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "Q.가장 빠른 배송일이 궁금해요",
+       "y": 81
+      },
+      {
+       "conf": 0.991,
+       "text": "주문 주신 날짜부터 최소 3~4일 이후(주말,공휴일 제외)",
+       "y": 150
+      },
+      {
+       "conf": 0.985,
+       "text": "에 받아 보실 수 있습니다.주문량에 따라 변동이 있을 수 있습니다",
+       "y": 198
+      },
+      {
+       "conf": 0.988,
+       "text": "Q.주문 하기전 체크해야 하는게 있을까요?",
+       "y": 321
+      },
+      {
+       "conf": 0.995,
+       "text": "선택해주신 컬러와 선물 포장 옵션으로 주문 주신 후 바로 오더 메이드 제작되는 향초입니다.",
+       "y": 377
+      },
+      {
+       "conf": 0.984,
+       "text": "상품 개봉 후 포장이 웨손되어 상품가치가 상실된 경우,반품 요청 기간이 지난 경우,고객 주문",
+       "y": 419
+      },
+      {
+       "conf": 0.982,
+       "text": "확인 후 상품제작에 들어가는 주문제작 상품일 경우,구매자의 사용 또는 일부 소비에 의해",
+       "y": 465
+      },
+      {
+       "conf": 0.993,
+       "text": "상품 가치가 감소된 경우,반품/교환이 불가능 할 수있습니다.",
+       "y": 509
+      },
+      {
+       "conf": 0.987,
+       "text": "Q.캔들 사용시, 주의사항이 있을까요?",
+       "y": 604
+      },
+      {
+       "conf": 0.995,
+       "text": "1.직사광선을 피해 보관해주시면 좀 더 깨끗한 발색의 상태로 오래 유지됩니다",
+       "y": 675
+      },
+      {
+       "conf": 0.992,
+       "text": "2.캔들에 장식되어 있는 리본,실,네임 텍,데코 등을 떼어내고 연소시켜주세요",
+       "y": 721
+      },
+      {
+       "conf": 0.973,
+       "text": "4.연소 시,불에 타지 않는 받침대를 놓고 심지를 5mm로 잘라",
+       "y": 764
+      },
+      {
+       "conf": 0.979,
+       "text": "불을 붙여주세요",
+       "y": 808
+      },
+      {
+       "conf": 0.995,
+       "text": "5.심지가 긴 상태로 연소가 지속되면 검은 그을음이 생깁니다",
+       "y": 851
+      },
+      {
+       "conf": 0.992,
+       "text": "연소를 잠시 멈추시고 심지를 다시 5mm로 잘라 연소시켜주세요",
+       "y": 895
+      },
+      {
+       "conf": 0.976,
+       "text": "Q.추가 상담을 원해요.어디로 문의해야 하나요?",
+       "y": 997
+      },
+      {
+       "conf": 0.982,
+       "text": "배송일 문의,향 문의,오배송 또는 제품 불량 및 하자 기타 등등 문의는",
+       "y": 1066
+      },
+      {
+       "conf": 0.963,
+       "text": "네이버 톡톡 or 문의 게시판을 이용해주세요",
+       "y": 1111
+      },
+      {
+       "conf": 0.978,
+       "text": "*셀라문 캔들은 100% 콩에서 추출한 순 식물성 소이확스와 프리미엄 프래그런스 오일을 사용하여 제작됩니다*",
+       "y": 1221
+      },
+      {
+       "conf": 0.975,
+       "text": "소이 캔들은,천연 왁스의 특성상 온도,습도 환경등의 영향에 따라 표면이 매끄럽지 못하거나",
+       "y": 1268
+      },
+      {
+       "conf": 0.998,
+       "text": "수축현상,작은크랙,이슬맺침 현상 등이 생길 수 있습니다.이는 불량이 아니며 환불의 사유가 되지 않습니다",
+       "y": 1316
+      },
+      {
+       "conf": 0.986,
+       "text": "셀라문캔들은 생활화학 관리시스템에서 안전인증을 받은 제품만을 사용합니다",
+       "y": 1365
+      },
+      {
+       "conf": 0.998,
+       "text": "Cellarmoon candle",
+       "y": 1456
+      }
+     ],
+     "y0": 0,
+     "y1": 1546
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:9441646283",
+ "links_sha256": "9005bc7c0469499c286e128bf6ebb6fc4988aeffdba4611b5636a4435ece4878",
+ "product_id": "9441646283",
+ "seconds": 43.4,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20250101_31/1735664475733Nfwgb_JPEG/%EA%B5%AC%EB%A7%A4%EA%B8%88%EC%95%A1%EB%8D%A4%EC%BA%94%EB%93%A4%EC%9D%B4%EB%B2%A4%ED%8A%B82.jpg?type=w848",
+   "rule": "boilerplate_name"
+  }
+ ]
+}

@@ -349,7 +349,9 @@ _GLUED_RE = re.compile(r"(\.\d{2,3}?)(?=1?\d{2}\.\d)")   # two cells read as one
 _LABEL_CELL = re.compile(r"[가-힣]{2}|[A-Za-z]{3}")        # a cell of words, not of values: "토크(°)", "라이각"
 # not "풀세트 패키지" / "세트 패키지": the set itself (2026-11-11); "Gross Weight 465g" of one club is under any band
 # "패킹사이즈 / 40cm x 29cm x 99cm": the carton, not the bag's body (the stand-bag 100 review, 2026-11-27, 9145583325)
-_PACKED_WORD = re.compile(r"박스|포장|택배\s*(?:무게|중량|사이즈|크기)|(?<!세트)(?<!세트\s)패키지|패킹|package|packing|gross", re.I)
+_PACKED_WORD = re.compile(r"박스|포장|택배\s*(?:무게|중량|사이즈|크기)|(?<!세트)(?<!세트\s)패키지|패킹|package|packing|gross"
+                          r"|(?<![a-z])box\s*(?:size|사이즈|dimensions?)", re.I)
+# "BOX SIZE 17cm X 11cm X 7cm" (Dear my candle 6016596545, 2026-12-06): the seller's box in English
 # and the notice's "크기,중량 1230mm/10kg" (상품정보고시: the product's; 2026-11-11)
 _SET_WORD = re.compile(r"(?:풀\s*세트|세트|본품|제품|상품)\s*(?:총\s*)?(?:무게|중량)|(?:set|product|item|net)\s*weight|"
                        r"크기\s*[,·/]\s*중량", re.I)
@@ -551,6 +553,43 @@ _G_AFTER_SIZE = re.compile(r"^\s*[/,]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + _G_LES
 _G_LIGHT = re.compile(r"경\s*량\s*[(（]\s*(?:약\s*)?" + _G_NUM + _G_UNIT + r"\s*[)）]", re.I)
 _G_COMPARE = re.compile(r"대비|보다|기존|타사|줄였|감소|차이")
 G_HEADER_ROWS = 3
+# ---- one piece's weight (2026-12-06, the candles of 50003353, the owner: the piece's weight and box are the source
+# of the sets made of it, set_pricing.carton). A candle page writes its piece's weight in grams: under a label
+# ("무게-80g", "용량 / 약53g", "VOLUME / 9.50z | 270g", "Weight / 425/518 g": two values, "용량 / 60g x 2": 120 g),
+# by its size ("S size 45g / 폭5.5cm높이8cm", "SIZE 5.5cm X 8cm X 5.5cm/110g", "5cm X 5cm /55g"), or before its sizes
+# ("150g / 폭5cm / 높이9.5cm"). Not a range ("중량 1~1000g", the notice's template), a label's own net weight
+# ("ET WT 0.95 oz (27g)", no label of ours), a wick's 5 mm. Several weights a page does not bind to the variants are
+# parts of a set, shapes or the brand's other sizes: one_piece_weight drops them, the default stands. By Naver leaf
+# category id -> the piece's band in grams.
+PIECE_G: dict[str, tuple[float, float]] = {"50003353": (20, 3000)}
+_PIECE_LABEL = re.compile(r"무\s*게|중\s*량|용\s*량|(?<![a-z])(?:weight|volume)(?![a-z])", re.I)
+_PIECE_VALUES = re.compile(r"(?<![\d.~])(\d{1,4}(?:\.\d)?(?:\s*/\s*\d{1,4}(?:\.\d)?)*)\s*(?:g|그램)(?![a-z])"
+                           r"(?:\s*[x×*]\s*(\d{1,2})(?!\s*(?:\d|cm|mm|g)))?", re.I)
+_PIECE_BY_SIZE = re.compile(r"(?:(?<![a-z])(?:[sml]\s*)?size\s*|(?:cm|mm)\s*/\s*)(\d{1,4}(?:\.\d)?)\s*g(?![a-z])", re.I)
+_PIECE_BEFORE_SIZE = re.compile(r"^\s*(\d{1,4}(?:\.\d)?)\s*g\s*/\s*(?:폭|높이|지름|직경|가로|세로|size)", re.I)
+
+
+def _piece_grams(row: str, band: tuple[float, float]) -> list[float]:
+    """One piece's weights a row states, in grams, inside the band (see PIECE_G)."""
+    label = _PIECE_LABEL.search(row)
+    found: list[float] = []
+    if label:
+        for m in _PIECE_VALUES.finditer(row[label.end():]):
+            times = int(m.group(2)) if m.group(2) else 1
+            found += [_num(v) * times for v in m.group(1).split("/")]
+    if not found:
+        found = [_num(m.group(1)) for m in _PIECE_BY_SIZE.finditer(row)]
+    if not found and (before := _PIECE_BEFORE_SIZE.match(row)):
+        found = [_num(before.group(1))]
+    return [g for g in found if _in(g, band)]
+
+
+def one_piece_weight(facts: dict[str, Any]) -> dict[str, Any]:
+    """The facts without their product weights when they are more than one weight (SAME_WEIGHT apart): a piece
+    category's page that does not bind them to the variants (PIECE_G)."""
+    return {**facts, "product_weights": []} if len(distinct_weights(facts)) > 1 else facts
+
+
 OWN_ITEM: dict[str, tuple[float, float]] = {"50002793": (300, 6000), "50002790": (400, 3500),   # Naver leaf
                                              "50002814": (40, 600)}   # category id -> the item's band
 # Another item's words per category (the owner 2026-11-28: yes): a row naming one, or one of the OTHER_ROWS rows above
@@ -723,6 +762,7 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
               typed: list[str] | None = None, long_units: bool = False,
               own_g: tuple[float, float] | None = None,
               own_item_g: tuple[float, float] | None = None,
+              piece_g: tuple[float, float] | None = None,
               other_item: re.Pattern[str] | None = None) -> dict[str, Any]:
     """Facts from the OCR rows of each image (the core's, plus the profile's parts when one is given). A row is its
     text, or (text, OCR confidence): a row read below NUMBER_CONF gives no single value (a box, a set / product
@@ -813,6 +853,8 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                 facts["product_weights"] += _weight_facts(where, row, kgs, long_units, own_g)   # "무게 / 4.2kg"
             elif own_g and sure and (gs := _own_weights(row, rows[i - 1] if i else "", own_g)):
                 facts["product_weights"] += _weight_facts(where, row, gs, long_units, own_g)
+            elif piece_g and sure and (gs := _piece_grams(row, piece_g)):
+                facts["product_weights"] += [{**where, "g": g} for g in gs]     # a candle's "용량 / 약53g"
             elif own_item_g and sure \
                     and (gs := [g for g in _labelled_grams(rows, i, triple) if _in(g, own_item_g)]):
                 # a travel cover's "무게:약624g"

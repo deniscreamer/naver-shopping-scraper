@@ -7354,7 +7354,7 @@
   "50003353": [
    {
     "code": "not_a_candle",
-    "why": "2026-12-03 (Choux Candles, the probe 50003353-default-20261204T071458Z of 4 queries, 342 distinct titles read): diffusers, LED candles, warmers and warmer sets (mains lamps), holders, incense, dyes; '워머전용' / '워머용' candles stay, a taper's '촛대캔들' too.",
+    "why": "2026-12-03 (Choux Candles, the probe 50003353-default-20261204T071458Z of 4 queries, 342 distinct titles read): diffusers, LED candles, warmers and warmer sets (mains lamps), holders, incense, dyes; '워머전용' / '워머용' candles stay, a taper's '촛대캔들' too. 2026-12-06 (the Christmas section's 28 seller categories): a bare '촛대' no longer rejects: in this leaf 19 of 20 titles with it were candles (tapers named for the holder they fit, candle + holder sets, candlestick-shaped candles); holders sit in 50003354 (category_mismatch). Only a tealight holder ('촛대 티라이트') stays out.",
     "tokens": [
      {
       "text": "디퓨저",
@@ -7391,11 +7391,13 @@
       "notPrecededBy": []
      },
      {
-      "text": "촛대",
-      "notFollowedBy": [
-       "캔들",
-       "초"
-      ],
+      "text": "촛대티라이트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "티라이트촛대",
+      "notFollowedBy": [],
       "notPrecededBy": []
      }
     ]
@@ -7439,6 +7441,120 @@
       "text": "맞춤라벨",
       "notFollowedBy": [],
       "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-07 (the owner: matches and lighters are never shipped abroad, ShopNShip; a product that is one is not taken, one that comes with them is sold with a note, fire_starters.py, TRANSFORM.md \"Matches and lighters\"; the Christmas probe chouxcandles-christmas-20261206): matches sold alone (허니플라밍고 미니성냥, 프레쉬 Well-Matched Matches 성냥): a title naming matches and no candle; matches beside a candle (\"캔들 성냥 세트\", \"향초 60g 2개+성냥 180개비\") are a set, kept.",
+    "unless": [
+     "캔들",
+     "향초",
+     "양초",
+     "candle",
+     "티라이트"
+    ],
+    "tokens": [
+     {
+      "text": "성냥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "matches",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-07 (the owner: matches and lighters are never shipped abroad, ShopNShip; a product that is one is not taken, one that comes with them is sold with a note, fire_starters.py, TRANSFORM.md \"Matches and lighters\"; the Christmas probe chouxcandles-christmas-20261206): a lighter sold alone (\"캔들라이터 향초 양초 점화기 긴 라이터\": its candle words are the buyer's search words): an igniter, a long, gas, electric, arc or USB lighter, a lighter on its own.",
+    "tokens": [
+     {
+      "text": "점화기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "긴라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "롱라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "가스라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전기라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "아크라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "usb라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "라이터usb",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "충전식라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "라이터충전식",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "라이터단품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-07 (the owner: matches and lighters are never shipped abroad, ShopNShip; a product that is one is not taken, one that comes with them is sold with a note, fire_starters.py, TRANSFORM.md \"Matches and lighters\"; the Christmas probe chouxcandles-christmas-20261206): a title whose only product is a lighter (\"캔들라이터\", \"캔들 라이터\", \"보틀 캔들 성냥개비 라이터 케이스\"): 라이터 (never 티라이터, 하이라이터, 드라이터치) with no word of a candle sold beside it; a candle's title that names the lighter among its search words (\"THANK YOU 캔들라이터 소이캔들\", \"캔들+키링 세트 / ... 캔들라이터\") is kept.",
+    "unless": [
+     "향초",
+     "양초",
+     "소이캔들",
+     "세트",
+     "우드심지",
+     "왁스",
+     "티라이트",
+     "필라",
+     "테이퍼",
+     "컨테이너",
+     "캐니스터",
+     "candle"
+    ],
+    "tokens": [
+     {
+      "text": "라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "티",
+       "하이",
+       "드"
+      ]
      }
     ]
    }

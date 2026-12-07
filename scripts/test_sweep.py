@@ -1367,6 +1367,12 @@ def test_the_battery_note_is_no_model_text():
     assert S.text_of(body) == ["A swing trainer."] and S.description_patterns(S.text_of(body)) == []
 
 
+def test_the_fire_starter_note_is_no_model_text():
+    """shopify_payload.FIRE_STARTER_NOTE (2026-12-07) is code's words, as the battery note."""
+    body = "<p>A candle set.</p>" + sp.FIRE_STARTER_NOTE
+    assert S.text_of(body) == ["A candle set."] and S.description_patterns(S.text_of(body)) == []
+
+
 def test_a_decided_country_makes_imported_a_finding_again():
     """describe.settle lets "Imported." through only when no country is decided: sweep judges it the same way."""
     knit = {"source": {"category_id": "50002797"}}

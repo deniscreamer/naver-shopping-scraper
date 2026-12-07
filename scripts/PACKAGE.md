@@ -760,6 +760,26 @@ $10 lower: 13227297211 (live, 43 variants $169 -> $159, 10 -> 8 cm), 13331021498
 5627070774 (live, 20 -> 18 cm, $179 kept) and 13094035472 (live, 12 -> 10 cm, $169 kept); no other product, pack
 count or dedupe group moves (7825655039's "1+1기획" now counts 2: withdrawn and held, no variants).
 
+## One piece, the source of the sets (2026-12-06, candles 50003353)
+
+A shop that makes sets of one Naver product (PRICE.md "Sets", Choux Candles) prices them from one piece: the row of
+`category_measures.json` is one piece as packed for a shared carton, and `set_pricing.carton` makes the set's box and
+weight of n pieces from it; each set variant keeps that piece in `set.unit_package`. What gives the piece:
+
+- **the seller's statement**: the notice's net weight ("생활화학제품 ... 표시사항(중량·용량·매수·크기): 1000g") is the
+  product's when the variants differ only in colour, design or scent (`measures.COSMETIC_GROUP` 향 / scent; a number
+  that only numbers a value, "1.화이트", "특대필라 01-후레시에어", counts nothing: `VALUE_INDEX`);
+- **the description images**: `description_measures.PIECE_G` (Naver leaf -> the piece's band in grams) reads a gram
+  weight under 무게 / 중량 / 용량 / weight / volume, by a size ("S size 45g", "SIZE ...cm/110g") or before the sizes
+  ("150g / 폭5cm"); several weights the page does not bind to the variants (a set's parts, shapes, the brand's other
+  sizes) give none (`one_piece_weight`); "BOX SIZE a X b X c" is the package in any category;
+- **the kind's default**: a kind is also read from the product's spec rows (a kind's `spec` {label: pattern}: 형태:
+  컨테이너형 says a jar its title may not);
+- a buy-n offer ("2+1 ... 2개구매시1개더드림") is no pack (`PACK_OFFER`): one order is one piece.
+
+Another shop or category with sets: a `SetRule`, a piece row with its kinds, and its leaf in `PIECE_G` when its pages
+write the piece's weight in grams.
+
 ## Known limits
 
 Left as they are (2026-11-10). A table is not bound to a variant: of several whole tables the lightest

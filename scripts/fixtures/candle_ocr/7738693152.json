@@ -1,0 +1,1394 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 3553350,
+   "height": 23907,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221212_67/1670830000465EO732_JPEG/xmaset_Templet.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "PRESH",
+       "y": 132
+      },
+      {
+       "conf": 0.997,
+       "text": "MERRY",
+       "y": 586
+      },
+      {
+       "conf": 0.998,
+       "text": "CHRISTMAS",
+       "y": 613
+      },
+      {
+       "conf": 0.502,
+       "text": "+ / ④",
+       "y": 820
+      },
+      {
+       "conf": 0.985,
+       "text": "X-MAS CANDLE MATCH SET",
+       "y": 1223
+      },
+      {
+       "conf": 1.0,
+       "text": "GIFT",
+       "y": 1452
+      }
+     ],
+     "y0": 0,
+     "y1": 1527
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "MERRY",
+       "y": 130
+      },
+      {
+       "conf": 0.996,
+       "text": "CHRISTMAS",
+       "y": 145
+      },
+      {
+       "conf": 0.994,
+       "text": "PRESH",
+       "y": 215
+      },
+      {
+       "conf": 0.999,
+       "text": "기프트백 / 패키지",
+       "y": 337
+      },
+      {
+       "conf": 0.998,
+       "text": "Can.dle",
+       "y": 422
+      },
+      {
+       "conf": 0.916,
+       "text": "CHERRY & CO / CEDAR & STROI",
+       "y": 559
+      },
+      {
+       "conf": 0.865,
+       "text": "CHERRY & CO 체리앤코 / CEDAR & STRONG 시더앤스트롱",
+       "y": 644
+      },
+      {
+       "conf": 0.607,
+       "text": "CHERRY & CO / CEDAR & STRONG / 크리스마스 날 것어 영g에 아있을 것 같은데디의 / 시덕우드,피오니주니리 등프하고",
+       "y": 651
+      },
+      {
+       "conf": 0.695,
+       "text": "공존하여",
+       "y": 668
+      },
+      {
+       "conf": 0.739,
+       "text": "렉베리가에우러지 달정한 겨용의 느정을선사합니다",
+       "y": 683
+      },
+      {
+       "conf": 0.966,
+       "text": "SMALL CANDLE 2P / 향기설명서",
+       "y": 729
+      },
+      {
+       "conf": 0.999,
+       "text": "MATCHES",
+       "y": 921
+      },
+      {
+       "conf": 0.99,
+       "text": "X-MAS MATCH",
+       "y": 1051
+      },
+      {
+       "conf": 0.959,
+       "text": "PRESH.",
+       "y": 1180
+      },
+      {
+       "conf": 0.952,
+       "text": "X-MAS MATCH 성냥 / 성냥 180개입",
+       "y": 1247
+      }
+     ],
+     "y0": 1527,
+     "y1": 3205
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "MERRY",
+       "y": 146
+      },
+      {
+       "conf": 0.997,
+       "text": "CHRISTMAS",
+       "y": 161
+      },
+      {
+       "conf": 0.953,
+       "text": "X-MAS MATCH",
+       "y": 342
+      },
+      {
+       "conf": 0.9,
+       "text": "CHERRY & CO / CEDAR &STRONG / PRESH'.",
+       "y": 460
+      },
+      {
+       "conf": 0.959,
+       "text": "CEDAR& STRONG",
+       "y": 1134
+      },
+      {
+       "conf": 0.993,
+       "text": "ABOUT PRESH",
+       "y": 1464
+      },
+      {
+       "conf": 0.986,
+       "text": "PRESH(프레쉬I)는\"신선함\"을 모토로 2013년 서울에서 시작하였습니다.",
+       "y": 1543
+      },
+      {
+       "conf": 0.912,
+       "text": "\"신선함\"이란 제품의 품질, 참신함, 유니크한 디자인 등모든 게",
+       "y": 1576
+      },
+      {
+       "conf": 0.952,
+       "text": "새롭다는 느낌을 받을 수 있어야 한다고 생각합니다.",
+       "y": 1620
+      },
+      {
+       "conf": 0.99,
+       "text": "우리는 이러한 시리즈를 매년 2-4개 출시하는 라이프스타일.패션.리빙 브랜드입니다.",
+       "y": 1662
+      },
+      {
+       "conf": 0.966,
+       "text": "시즌에 구애받지 않으면서 가치 있는 물건을 만들고,가치 있는 소비를 지향합니다.",
+       "y": 1702
+      },
+      {
+       "conf": 0.976,
+       "text": "PRESH is a designer brand launched in Seoul in 2013 with the motto of \"freshness\".",
+       "y": 1779
+      },
+      {
+       "conf": 0.959,
+       "text": "We think that \"freshness\" means that the quality of the product, the novelty,",
+       "y": 1820
+      },
+      {
+       "conf": 0.981,
+       "text": "and the unique design should make you feel new.",
+       "y": 1864
+      },
+      {
+       "conf": 0.958,
+       "text": "We are a lifestyle, fashion and living brand that releases",
+       "y": 1899
+      },
+      {
+       "conf": 0.962,
+       "text": "2-4 of these series every year.",
+       "y": 1941
+      },
+      {
+       "conf": 0.99,
+       "text": "We make valuable objects and pursue valuable consumption",
+       "y": 1980
+      },
+      {
+       "conf": 0.994,
+       "text": "regardless of the season.",
+       "y": 2020
+      }
+     ],
+     "y0": 3205,
+     "y1": 5326
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.934,
+       "text": "CHERRY& CO",
+       "y": 875
+      },
+      {
+       "conf": 0.834,
+       "text": "double bern",
+       "y": 896
+      },
+      {
+       "conf": 0.992,
+       "text": "CEDAR&STRONG",
+       "y": 990
+      }
+     ],
+     "y0": 5326,
+     "y1": 6803
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.567,
+       "text": "sadd",
+       "y": 367
+      },
+      {
+       "conf": 0.996,
+       "text": "MERRY",
+       "y": 458
+      },
+      {
+       "conf": 0.997,
+       "text": "CHRISTMAS",
+       "y": 473
+      },
+      {
+       "conf": 0.963,
+       "text": "X-MAS MATCH",
+       "y": 620
+      },
+      {
+       "conf": 0.893,
+       "text": "CHERRY S CO",
+       "y": 664
+      },
+      {
+       "conf": 0.786,
+       "text": "PRESH'",
+       "y": 763
+      },
+      {
+       "conf": 0.986,
+       "text": "PRESH X-MAS CANDLE MATCH SET",
+       "y": 1340
+      }
+     ],
+     "y0": 6803,
+     "y1": 8262
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "100% 천연 소이왁스",
+       "y": 59
+      },
+      {
+       "conf": 0.994,
+       "text": "1등급 프리미엄 프레그런스 오일",
+       "y": 130
+      },
+      {
+       "conf": 0.985,
+       "text": "스틸캔으로 제작된 작은 사이즈의 휴대용 캔들로 가벼운 선물이나",
+       "y": 249
+      },
+      {
+       "conf": 0.998,
+       "text": "여행용으로 좋습니다.",
+       "y": 308
+      },
+      {
+       "conf": 0.982,
+       "text": "스모크리스 코튼 심지를 사용하여 그을음이 적으며 불꺼짐 없이",
+       "y": 370
+      },
+      {
+       "conf": 0.978,
+       "text": "안정적으로 사용하실 수 있습니다.",
+       "y": 428
+      },
+      {
+       "conf": 0.982,
+       "text": "크리스마스 파티에 적합한 스몰 캔들 2개와 성냥 1통으로 구성된",
+       "y": 550
+      },
+      {
+       "conf": 0.992,
+       "text": "크리스마스 세트입니다.",
+       "y": 610
+      },
+      {
+       "conf": 0.937,
+       "text": "CHERRY & CO",
+       "y": 1086
+      },
+      {
+       "conf": 0.985,
+       "text": "cherry, double berry",
+       "y": 1119
+      },
+      {
+       "conf": 0.928,
+       "text": "CANDLE 1 / CHERRY& CO 체리앤 코",
+       "y": 1238
+      },
+      {
+       "conf": 0.945,
+       "text": "Type : fruits",
+       "y": 1312
+      },
+      {
+       "conf": 0.966,
+       "text": "크리스마스 날 걸어둔 양말에 들어있을 것만",
+       "y": 1348
+      },
+      {
+       "conf": 0.977,
+       "text": "같은 캔디의 느낌.갓 수확한 블랙체리가",
+       "y": 1383
+      },
+      {
+       "conf": 0.958,
+       "text": "생각나는 상큼하지만 따듯하고도 스위티 한 향과",
+       "y": 1418
+      },
+      {
+       "conf": 0.987,
+       "text": "생기발랄한 블루베리,블랙베리가 어우러져",
+       "y": 1451
+      },
+      {
+       "conf": 0.994,
+       "text": "달콤한 겨울의 느낌을 선사합니다.",
+       "y": 1488
+      }
+     ],
+     "y0": 8262,
+     "y1": 9824
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.939,
+       "text": "CEDAR& STRONG",
+       "y": 204
+      },
+      {
+       "conf": 0.958,
+       "text": "cedar. / peony. / juniper",
+       "y": 244
+      },
+      {
+       "conf": 0.946,
+       "text": "CANDLE 2 / CEDAR& STRONG 시더 앤 스트롱",
+       "y": 385
+      },
+      {
+       "conf": 0.997,
+       "text": "Type:wood",
+       "y": 461
+      },
+      {
+       "conf": 0.978,
+       "text": "시더우드,피오니,주니퍼베리 등 프루티하고",
+       "y": 497
+      },
+      {
+       "conf": 0.976,
+       "text": "시원한 바람을 머금은 꽃향기와 파우더리함이",
+       "y": 530
+      },
+      {
+       "conf": 0.989,
+       "text": "공존하여 풍부한 향을 내며,촉촉한 우드의 향이",
+       "y": 565
+      },
+      {
+       "conf": 0.94,
+       "text": "함께 어우러져 마치 린넨이 나를 감싸는 듯",
+       "y": 598
+      },
+      {
+       "conf": 0.997,
+       "text": "센슈얼한 느낌을 선사해 줍니다.",
+       "y": 635
+      },
+      {
+       "conf": 0.994,
+       "text": "X-MAS MATCH",
+       "y": 921
+      },
+      {
+       "conf": 0.994,
+       "text": "safety matches",
+       "y": 980
+      },
+      {
+       "conf": 0.987,
+       "text": "PRESH",
+       "y": 1224
+      },
+      {
+       "conf": 0.982,
+       "text": "SCENT",
+       "y": 1259
+      },
+      {
+       "conf": 0.864,
+       "text": "PRESH\" / Nutrition Facts",
+       "y": 1458
+      },
+      {
+       "conf": 0.951,
+       "text": "*180 sevings per container",
+       "y": 1495
+      },
+      {
+       "conf": 0.972,
+       "text": "Serving size",
+       "y": 1512
+      },
+      {
+       "conf": 0.95,
+       "text": "Amount per serving",
+       "y": 1534
+      },
+      {
+       "conf": 0.999,
+       "text": "Calories",
+       "y": 1547
+      },
+      {
+       "conf": 0.991,
+       "text": "Calories from Fat",
+       "y": 1559
+      },
+      {
+       "conf": 0.926,
+       "text": "Approx., 180 matches per can",
+       "y": 1573
+      },
+      {
+       "conf": 0.986,
+       "text": "Color of match head",
+       "y": 1591
+      },
+      {
+       "conf": 0.937,
+       "text": "Length of a matchstick",
+       "y": 1604
+      },
+      {
+       "conf": 0.861,
+       "text": "PRESH'",
+       "y": 1626
+      },
+      {
+       "conf": 0.925,
+       "text": "COPYRIGHTO PRESH ALL RIOHTS RESERVED- PRODUCED IN",
+       "y": 1532
+      },
+      {
+       "conf": 0.982,
+       "text": "BARCODE",
+       "y": 1767
+      },
+      {
+       "conf": 0.992,
+       "text": "KORE",
+       "y": 1815
+      },
+      {
+       "conf": 0.976,
+       "text": "MATCH / X-MAS MATCH 성냥",
+       "y": 1937
+      },
+      {
+       "conf": 0.998,
+       "text": "Color:red",
+       "y": 2011
+      },
+      {
+       "conf": 0.963,
+       "text": "약 180여개의 빨간색 성냥으로 다양한",
+       "y": 2043
+      },
+      {
+       "conf": 0.997,
+       "text": "곳에 활용이 가능합니다.",
+       "y": 2082
+      }
+     ],
+     "y0": 9824,
+     "y1": 11979
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.605,
+       "text": "1",
+       "y": 460
+      },
+      {
+       "conf": 0.973,
+       "text": "X-MAS MATCH",
+       "y": 588
+      },
+      {
+       "conf": 0.935,
+       "text": "ERRY & CO",
+       "y": 1463
+      }
+     ],
+     "y0": 11979,
+     "y1": 13751
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.96,
+       "text": "X-MAS MATCH",
+       "y": 466
+      },
+      {
+       "conf": 0.972,
+       "text": "PRESH",
+       "y": 571
+      },
+      {
+       "conf": 0.91,
+       "text": "CEDARG STA",
+       "y": 605
+      }
+     ],
+     "y0": 13751,
+     "y1": 15616
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "K-MAS MATCH",
+       "y": 190
+      },
+      {
+       "conf": 0.899,
+       "text": "PRESH'",
+       "y": 346
+      },
+      {
+       "conf": 0.675,
+       "text": "AAAA",
+       "y": 515
+      },
+      {
+       "conf": 0.564,
+       "text": "AAEA",
+       "y": 658
+      },
+      {
+       "conf": 0.649,
+       "text": "AA / :",
+       "y": 829
+      },
+      {
+       "conf": 0.57,
+       "text": "ywwt",
+       "y": 887
+      },
+      {
+       "conf": 0.946,
+       "text": "X-MAS MATCH",
+       "y": 967
+      },
+      {
+       "conf": 0.905,
+       "text": "safety natches",
+       "y": 1004
+      },
+      {
+       "conf": 0.914,
+       "text": "PRESH.",
+       "y": 1158
+      },
+      {
+       "conf": 0.734,
+       "text": "SCENI",
+       "y": 1183
+      },
+      {
+       "conf": 0.935,
+       "text": "CEDAR & STRONG",
+       "y": 1659
+      },
+      {
+       "conf": 0.96,
+       "text": "cedar / unipe",
+       "y": 1692
+      },
+      {
+       "conf": 0.909,
+       "text": "E / eslhetique",
+       "y": 1791
+      },
+      {
+       "conf": 0.897,
+       "text": "CHERRY & CO",
+       "y": 1880
+      },
+      {
+       "conf": 0.779,
+       "text": "cherry, double berry / 008",
+       "y": 1915
+      }
+     ],
+     "y0": 15616,
+     "y1": 17767
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "MERRY",
+       "y": 170
+      },
+      {
+       "conf": 0.998,
+       "text": "CHRISTMAS",
+       "y": 188
+      },
+      {
+       "conf": 0.944,
+       "text": "X-MAS MATCH",
+       "y": 305
+      },
+      {
+       "conf": 0.849,
+       "text": "safety",
+       "y": 346
+      },
+      {
+       "conf": 0.909,
+       "text": "CHERRY & CO",
+       "y": 407
+      },
+      {
+       "conf": 0.827,
+       "text": "PRESH'",
+       "y": 436
+      },
+      {
+       "conf": 0.979,
+       "text": "상세 크기 & 연소 시간 비교",
+       "y": 929
+      },
+      {
+       "conf": 0.994,
+       "text": "LARGE",
+       "y": 1202
+      },
+      {
+       "conf": 0.741,
+       "text": "VO/0009",
+       "y": 1209
+      },
+      {
+       "conf": 0.812,
+       "text": "Large / candle 600g",
+       "y": 1243
+      },
+      {
+       "conf": 0.989,
+       "text": "MEDIUM",
+       "y": 1307
+      },
+      {
+       "conf": 0.974,
+       "text": "14.5cm",
+       "y": 1334
+      },
+      {
+       "conf": 0.995,
+       "text": "10.5cm",
+       "y": 1365
+      },
+      {
+       "conf": 0.995,
+       "text": "4.5cm",
+       "y": 1450
+      },
+      {
+       "conf": 0.865,
+       "text": "SMALL / PRESH / PRESHo",
+       "y": 1475
+      },
+      {
+       "conf": 0.955,
+       "text": "SCENT",
+       "y": 1505
+      },
+      {
+       "conf": 0.958,
+       "text": "6.3cm / 7cm / 9cm",
+       "y": 1554
+      },
+      {
+       "conf": 0.997,
+       "text": "SMALL / MEDIUM / LARGE",
+       "y": 1630
+      },
+      {
+       "conf": 0.899,
+       "text": "용량 / 60g / 220g / 600g",
+       "y": 1682
+      },
+      {
+       "conf": 0.995,
+       "text": "연소시간 / 12h / 45h / 120h",
+       "y": 1726
+      }
+     ],
+     "y0": 17767,
+     "y1": 19593
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.862,
+       "text": "* SMALL기준 / D-LIVE OHLIVE",
+       "y": 444
+      },
+      {
+       "conf": 0.976,
+       "text": "높이 4.5cm이상의 캔들워머를 사용하세요.",
+       "y": 490
+      },
+      {
+       "conf": 1.0,
+       "text": "사용방법",
+       "y": 670
+      },
+      {
+       "conf": 0.972,
+       "text": "심지가 길면 그을음 발생의 주요 원인이 되므로 심지는 항상 5mm",
+       "y": 842
+      },
+      {
+       "conf": 0.989,
+       "text": "정도로 잘라 사용하세요.면 심지의 경우 워 트리머(전용가위)를 사용해",
+       "y": 878
+      },
+      {
+       "conf": 0.968,
+       "text": "주세요.",
+       "y": 913
+      },
+      {
+       "conf": 0.998,
+       "text": "2hr / 표면이 완전히 녹을 때까지 2시간 이상 켜 두셔야 합니다.",
+       "y": 1030
+      },
+      {
+       "conf": 0.965,
+       "text": "향초를 끄실 때에는 뭐 디퍼를 사용하여 심지를 촛농에 담가 꺼주신 후",
+       "y": 1193
+      },
+      {
+       "conf": 0.98,
+       "text": "심지를 다시 바르게 세워주세요.",
+       "y": 1227
+      },
+      {
+       "conf": 0.98,
+       "text": "향초를 끄고 난 후 왁스가 다시 응고되면서 더욱더 깊은 향기를",
+       "y": 1264
+      },
+      {
+       "conf": 0.999,
+       "text": "발산합니다.",
+       "y": 1299
+      },
+      {
+       "conf": 0.984,
+       "text": "용기가 깊으니 캔들 전용 라이터를 사용해 주세요.",
+       "y": 1398
+      }
+     ],
+     "y0": 19593,
+     "y1": 21140
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "사용상 주의사항",
+       "y": 66
+      },
+      {
+       "conf": 0.992,
+       "text": "1.영유아 및 애완동물의 손이 닿지 않는 장소에 보관하십시오.",
+       "y": 183
+      },
+      {
+       "conf": 0.941,
+       "text": "2.캔들의 장시간 사용은 피하십시오.",
+       "y": 217
+      },
+      {
+       "conf": 0.959,
+       "text": "3.외출 시,취침 시 캔들을 반드시 꺼 주십시오.",
+       "y": 252
+      },
+      {
+       "conf": 0.986,
+       "text": "4.화재 발생 위험이 있는 물건 가까이에서 사용하지 마십시오.",
+       "y": 285
+      },
+      {
+       "conf": 0.957,
+       "text": "5.캔들 사용 직후 캔을 만지지 말아주십시오.",
+       "y": 321
+      },
+      {
+       "conf": 0.985,
+       "text": "6.사용 시 용기가 매우 뜨거워지니 주의하십시오.",
+       "y": 356
+      },
+      {
+       "conf": 0.976,
+       "text": "7.물에 닿거나 습기에 노출될 경우 녹이 슬 수 있습니다.",
+       "y": 390
+      },
+      {
+       "conf": 0.989,
+       "text": "8.서늘한 곳에 보관하는 것이 좋습니다.",
+       "y": 425
+      },
+      {
+       "conf": 0.965,
+       "text": "9.피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.",
+       "y": 457
+      },
+      {
+       "conf": 0.903,
+       "text": "10.불에 타지 않는 초 받침대를 사용하시오.",
+       "y": 494
+      },
+      {
+       "conf": 0.939,
+       "text": "캔들 표면에 갈라짐이나 물방울 맺힘 현상이 생길 수 있습니다.",
+       "y": 527
+      },
+      {
+       "conf": 0.985,
+       "text": "온도와 습도에 민감한 천연 왁스 특성 때문에 생기는 현상이나 안심하고 사용하십시오.",
+       "y": 561
+      },
+      {
+       "conf": 0.998,
+       "text": "응급처치",
+       "y": 627
+      },
+      {
+       "conf": 0.98,
+       "text": "피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 665
+      },
+      {
+       "conf": 1.0,
+       "text": "상품정보제공고시",
+       "y": 832
+      },
+      {
+       "conf": 0.964,
+       "text": "제품명 / PRESH 캔들 향초",
+       "y": 936
+      },
+      {
+       "conf": 0.875,
+       "text": "용량 / 60g x 2",
+       "y": 1007
+      },
+      {
+       "conf": 1.0,
+       "text": "유통기한 / 해당없음",
+       "y": 1078
+      },
+      {
+       "conf": 1.0,
+       "text": "제조국 / 대한민국",
+       "y": 1150
+      },
+      {
+       "conf": 0.996,
+       "text": "판매원 / PRESH",
+       "y": 1227
+      },
+      {
+       "conf": 0.996,
+       "text": "제조원 / PRESH",
+       "y": 1295
+      },
+      {
+       "conf": 1.0,
+       "text": "전성분",
+       "y": 1465
+      }
+     ],
+     "y0": 21140,
+     "y1": 22702
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.94,
+       "text": "[체리 앤 코] 주요물질:소이확스,향료(3,7-다이메틸-",
+       "y": 54
+      },
+      {
+       "conf": 0.949,
+       "text": "3-옥탄올 등),향료(시트랄 등),향료(신남알 등)",
+       "y": 95
+      },
+      {
+       "conf": 0.99,
+       "text": "알레르기물질:리모넨,시트로넬롤,신남알,유제놀,",
+       "y": 129
+      },
+      {
+       "conf": 0.999,
+       "text": "제라니올",
+       "y": 164
+      },
+      {
+       "conf": 0.985,
+       "text": "기타물질:1,3,4,6,7,8-헥사하이드로 -4,6,6,7,8,8-",
+       "y": 200
+      },
+      {
+       "conf": 0.991,
+       "text": "헥사메틸사이클로펜타 [g]-2-벤조피란",
+       "y": 238
+      },
+      {
+       "conf": 0.956,
+       "text": "[시더 앤 스트롱] 주요물질:소이왁스,향료(리날로올",
+       "y": 362
+      },
+      {
+       "conf": 0.99,
+       "text": "등),향료(에틸렌브라실레이트 등),향료(헥실신남알 등)",
+       "y": 398
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질:리날로올,벤질벤조에이트,시트로넬롤,",
+       "y": 436
+      },
+      {
+       "conf": 0.999,
+       "text": "알파-이소메칠이오논,유제놀,하이드록시시트로넬알,",
+       "y": 473
+      },
+      {
+       "conf": 1.0,
+       "text": "헥실신남알",
+       "y": 506
+      },
+      {
+       "conf": 0.971,
+       "text": "기타물질:1,3,4,6,7,8-헥사하이드로 -4,6,6,7,8,8-",
+       "y": 544
+      },
+      {
+       "conf": 0.987,
+       "text": "헥사메틸사이클로펜타 [g]-2-벤조피란",
+       "y": 580
+      },
+      {
+       "conf": 0.999,
+       "text": "신고번호 / HB21-26-0608",
+       "y": 834
+      },
+      {
+       "conf": 0.999,
+       "text": "PRESH",
+       "y": 1004
+      }
+     ],
+     "y0": 22702,
+     "y1": 23907
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 377887,
+   "height": 8302,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221212_279/1670825961637NCeGL_JPEG/MATCH_TRIMMER_Templet.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.981,
+       "text": "추가 상품",
+       "y": 244
+      },
+      {
+       "conf": 0.965,
+       "text": "1.PRESH MATCHES 성냥",
+       "y": 614
+      },
+      {
+       "conf": 0.998,
+       "text": "원하시는 성냥을 선택하세요",
+       "y": 750
+      },
+      {
+       "conf": 0.948,
+       "text": "Well-Matched",
+       "y": 1031
+      },
+      {
+       "conf": 0.964,
+       "text": "Matches,",
+       "y": 1080
+      },
+      {
+       "conf": 0.97,
+       "text": "WE ARE",
+       "y": 1214
+      },
+      {
+       "conf": 0.955,
+       "text": "A PERFECT MATCH",
+       "y": 1221
+      },
+      {
+       "conf": 0.803,
+       "text": "PRESH\" / 1 / WELL-MATCHED MATCHES",
+       "y": 1283
+      },
+      {
+       "conf": 0.994,
+       "text": "Color:grey",
+       "y": 1342
+      },
+      {
+       "conf": 0.967,
+       "text": "8cm성냥 약180개비",
+       "y": 1382
+      }
+     ],
+     "y0": 0,
+     "y1": 1462
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "Bean Sprout",
+       "y": 218
+      },
+      {
+       "conf": 0.97,
+       "text": "Matches",
+       "y": 256
+      },
+      {
+       "conf": 0.988,
+       "text": "2 / BEAN SPROUT MATCHES",
+       "y": 420
+      },
+      {
+       "conf": 0.902,
+       "text": "PRESH*",
+       "y": 438
+      },
+      {
+       "conf": 0.927,
+       "text": "ICENT",
+       "y": 465
+      },
+      {
+       "conf": 0.97,
+       "text": "Color:yellow",
+       "y": 485
+      },
+      {
+       "conf": 0.931,
+       "text": "8cm 성냥 약180개비",
+       "y": 523
+      },
+      {
+       "conf": 0.975,
+       "text": "RED MATCH",
+       "y": 788
+      },
+      {
+       "conf": 0.989,
+       "text": "safety matches",
+       "y": 839
+      },
+      {
+       "conf": 0.937,
+       "text": "PRESH / 3 RED MATCH MATCHES",
+       "y": 1020
+      },
+      {
+       "conf": 0.998,
+       "text": "Color:red",
+       "y": 1095
+      },
+      {
+       "conf": 0.992,
+       "text": "8cm성냥약180개비",
+       "y": 1128
+      },
+      {
+       "conf": 0.917,
+       "text": "•사용시 화재에 유의하세요",
+       "y": 1551
+      },
+      {
+       "conf": 0.922,
+       "text": "·성냥의 불씨가완전히꺼진후버려주세요",
+       "y": 1580
+      },
+      {
+       "conf": 0.891,
+       "text": "·어린이의손이 닿지 않는 곳에 보관해주세요",
+       "y": 1606
+      },
+      {
+       "conf": 0.898,
+       "text": "•화기나 직사광선이 없는 곳에 보관해주세요",
+       "y": 1636
+      }
+     ],
+     "y0": 1462,
+     "y1": 3331
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "Matched",
+       "y": 150
+      },
+      {
+       "conf": 0.977,
+       "text": "well- / -Ma / tches",
+       "y": 183
+      },
+      {
+       "conf": 0.882,
+       "text": "atcl",
+       "y": 213
+      },
+      {
+       "conf": 0.625,
+       "text": "ME",
+       "y": 221
+      },
+      {
+       "conf": 0.587,
+       "text": "Hsdd",
+       "y": 242
+      },
+      {
+       "conf": 0.821,
+       "text": "'RESH\"",
+       "y": 328
+      },
+      {
+       "conf": 0.989,
+       "text": "PRESH",
+       "y": 339
+      },
+      {
+       "conf": 0.822,
+       "text": "P",
+       "y": 363
+      },
+      {
+       "conf": 0.996,
+       "text": "Matches",
+       "y": 363
+      },
+      {
+       "conf": 0.955,
+       "text": "PRESH",
+       "y": 467
+      },
+      {
+       "conf": 0.896,
+       "text": "PRESH'",
+       "y": 509
+      },
+      {
+       "conf": 0.992,
+       "text": "Bean Sprout",
+       "y": 924
+      },
+      {
+       "conf": 0.998,
+       "text": "Matches",
+       "y": 968
+      },
+      {
+       "conf": 0.992,
+       "text": "well-Matched / PRESH",
+       "y": 1174
+      },
+      {
+       "conf": 0.871,
+       "text": "SCENT",
+       "y": 1210
+      },
+      {
+       "conf": 0.999,
+       "text": "Matches",
+       "y": 1157
+      },
+      {
+       "conf": 0.928,
+       "text": "A PERFECT / WE",
+       "y": 1306
+      },
+      {
+       "conf": 0.994,
+       "text": "MATCH",
+       "y": 1341
+      },
+      {
+       "conf": 0.902,
+       "text": "PRESH*",
+       "y": 1360
+      },
+      {
+       "conf": 0.985,
+       "text": "RED MATCH",
+       "y": 1405
+      }
+     ],
+     "y0": 3331,
+     "y1": 5055
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.956,
+       "text": "2.WICK TRIMMER AND WICK DIPPER",
+       "y": 182
+      },
+      {
+       "conf": 0.979,
+       "text": "캔들 가위와 불끄개",
+       "y": 240
+      },
+      {
+       "conf": 0.908,
+       "text": "AND / TRIMMER / WICK",
+       "y": 480
+      },
+      {
+       "conf": 0.991,
+       "text": "DIPPER",
+       "y": 516
+      },
+      {
+       "conf": 0.851,
+       "text": "캔들 심지용 전용 가위 워트리머, 향초를 끄거나 면 심지를 세울 때 사용하는 워디퍼입니다.",
+       "y": 1144
+      },
+      {
+       "conf": 0.906,
+       "text": "향초의 심지가 길어지면 그을음이 발생하며 주변에 그을음이 묻어나게 되고불꽃이 너무 많이 타오르게 됩니다",
+       "y": 1203
+      },
+      {
+       "conf": 0.891,
+       "text": "워트리머는가위 의커팅 부분이 그자로급어져 캔들의 입구와 심지간의 거리가멀어도 편리하게 사용하실 수있습니다.",
+       "y": 1231
+      },
+      {
+       "conf": 0.907,
+       "text": "심지를 잘라즘으로써 불꽃의 모양이 안정되고그을음이 발생하지 않게 합니다",
+       "y": 1259
+      },
+      {
+       "conf": 0.994,
+       "text": "WICK",
+       "y": 1563
+      },
+      {
+       "conf": 0.998,
+       "text": "TRIMMER",
+       "y": 1587
+      },
+      {
+       "conf": 0.993,
+       "text": "AND",
+       "y": 1611
+      },
+      {
+       "conf": 0.978,
+       "text": "WICK",
+       "y": 1636
+      },
+      {
+       "conf": 0.998,
+       "text": "DIPPER",
+       "y": 1662
+      }
+     ],
+     "y0": 5055,
+     "y1": 7174
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.514,
+       "text": "e",
+       "y": 432
+      },
+      {
+       "conf": 0.897,
+       "text": "PRESH•",
+       "y": 812
+      }
+     ],
+     "y0": 7174,
+     "y1": 8302
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:7738693152",
+ "links_sha256": "53e91eaa9d13f9034f5fbaf11ce7018c236f0365c64c18c1ca5cbabf398be66d",
+ "product_id": "7738693152",
+ "seconds": 10.8,
+ "skipped": []
+}

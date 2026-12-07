@@ -1,0 +1,502 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 3221704,
+   "height": 11514,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230625_47/16876748926067tLu5_PNG/Tomato.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.972,
+       "text": "“갓 으깬 듯한 토마토 잎과 바질,",
+       "y": 166
+      },
+      {
+       "conf": 0.996,
+       "text": "이끼의 향이 어우러져 독특하면서도 사실적인,",
+       "y": 212
+      },
+      {
+       "conf": 0.943,
+       "text": "마치 토마토 농장에 온 듯한 향”",
+       "y": 256
+      },
+      {
+       "conf": 0.94,
+       "text": "TOMATO LEAF & BASIL",
+       "y": 647
+      },
+      {
+       "conf": 0.994,
+       "text": "Classy and Lively Experiences",
+       "y": 734
+      },
+      {
+       "conf": 0.981,
+       "text": "Seren",
+       "y": 1129
+      },
+      {
+       "conf": 0.766,
+       "text": "247CandLB",
+       "y": 1154
+      },
+      {
+       "conf": 0.948,
+       "text": "SCETED SOY CANDLS",
+       "y": 1221
+      },
+      {
+       "conf": 0.552,
+       "text": "OTZAEOS",
+       "y": 1240
+      },
+      {
+       "conf": 0.978,
+       "text": "[247CandLE] TOMATO LEAF & BASIL",
+       "y": 1550
+      },
+      {
+       "conf": 0.965,
+       "text": "토마토 리프 & 바질 캔들",
+       "y": 1608
+      },
+      {
+       "conf": 0.989,
+       "text": "TWENTY-FOUR SEVEN",
+       "y": 1787
+      },
+      {
+       "conf": 0.967,
+       "text": "CLASSY AND LIVELY EXPERIENCES",
+       "y": 1823
+      },
+      {
+       "conf": 0.961,
+       "text": "“매 순간 향기로 세련되고 활기 넘치는 경험을 하다.\"",
+       "y": 1881
+      }
+     ],
+     "y0": 0,
+     "y1": 2102
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.935,
+       "text": "Seren",
+       "y": 302
+      },
+      {
+       "conf": 0.731,
+       "text": "247CandLB",
+       "y": 329
+      },
+      {
+       "conf": 0.826,
+       "text": "tenty-four / Seren",
+       "y": 1079
+      },
+      {
+       "conf": 0.788,
+       "text": "247CandLE",
+       "y": 1116
+      }
+     ],
+     "y0": 2102,
+     "y1": 3771
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "TOMATO LEAF / LEMON PEEL",
+       "y": 477
+      },
+      {
+       "conf": 0.973,
+       "text": "LEMONGRASS / BASIL / MOSS",
+       "y": 873
+      },
+      {
+       "conf": 0.997,
+       "text": "FRAGRANCE",
+       "y": 1074
+      },
+      {
+       "conf": 0.936,
+       "text": "NAME / TOMATO LEAF& BASIL (토마토 리프 & 바질)",
+       "y": 1144
+      },
+      {
+       "conf": 0.97,
+       "text": "NOTES / Tomato Leaf, Lemon Peel, Lemongrass, Thyme, Basil,",
+       "y": 1198
+      },
+      {
+       "conf": 0.989,
+       "text": "Moss, Green Leaves",
+       "y": 1237
+      },
+      {
+       "conf": 0.986,
+       "text": "독특한 바질의 향이 갓 으깬 듯한 토마토 잎의 향기에 생명을 불어넣어 주고,",
+       "y": 1316
+      },
+      {
+       "conf": 0.981,
+       "text": "이끼의 향은 흙내음을 더하여 신선한 토마토가 가득 찬 공간으로 만들어 드리는,",
+       "y": 1352
+      },
+      {
+       "conf": 0.995,
+       "text": "놀랍도록 친숙하면서도 사실적인 그린&허브 향입니다.",
+       "y": 1394
+      }
+     ],
+     "y0": 3771,
+     "y1": 5348
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.842,
+       "text": "Tenty-tour Seven / 247candLE",
+       "y": 159
+      },
+      {
+       "conf": 0.794,
+       "text": "Bxperiences / Classy & Lively",
+       "y": 206
+      },
+      {
+       "conf": 0.791,
+       "text": "vegetable",
+       "y": 299
+      },
+      {
+       "conf": 0.846,
+       "text": "and",
+       "y": 334
+      },
+      {
+       "conf": 0.567,
+       "text": "9.502 / keless cotton Hok / tragranoo o",
+       "y": 333
+      },
+      {
+       "conf": 0.985,
+       "text": "2708",
+       "y": 378
+      },
+      {
+       "conf": 0.712,
+       "text": "and / made / tor",
+       "y": 414
+      },
+      {
+       "conf": 0.703,
+       "text": "by 27Cand8",
+       "y": 434
+      },
+      {
+       "conf": 0.998,
+       "text": "SPECIFICATIONS",
+       "y": 575
+      },
+      {
+       "conf": 0.908,
+       "text": "DIMENSIONS / 8.5X 7.3 cm",
+       "y": 635
+      },
+      {
+       "conf": 0.888,
+       "text": "VOLUME / 9.50z | 270g",
+       "y": 693
+      },
+      {
+       "conf": 0.984,
+       "text": "EST. BURN TIME / 약64-72시간",
+       "y": 745
+      },
+      {
+       "conf": 0.946,
+       "text": "PRODUCED IN / 대한민국 (Hand poured in Seoul by 247CandLE)",
+       "y": 805
+      },
+      {
+       "conf": 0.999,
+       "text": "SAFETY / 안전확인대상 생화학제품 인증 완료된 안전한 제품",
+       "y": 864
+      },
+      {
+       "conf": 0.845,
+       "text": "A7CandLE",
+       "y": 1732
+      },
+      {
+       "conf": 0.927,
+       "text": "247CandLE",
+       "y": 1800
+      },
+      {
+       "conf": 0.769,
+       "text": "247CA4LS",
+       "y": 1855
+      },
+      {
+       "conf": 0.966,
+       "text": "SEA SALT & ORCHID",
+       "y": 1882
+      },
+      {
+       "conf": 0.616,
+       "text": "HCETES BOT CARELE / 247Ca04I8",
+       "y": 1903
+      },
+      {
+       "conf": 0.778,
+       "text": "Taeaty-four Seres",
+       "y": 1918
+      },
+      {
+       "conf": 0.526,
+       "text": "elasEsvely",
+       "y": 1925
+      },
+      {
+       "conf": 0.755,
+       "text": "EperLedces",
+       "y": 1936
+      },
+      {
+       "conf": 0.919,
+       "text": "SCRNTED SOY CANDLS",
+       "y": 1945
+      }
+     ],
+     "y0": 5348,
+     "y1": 7446
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "PACKAGING",
+       "y": 102
+      },
+      {
+       "conf": 0.956,
+       "text": "캔들 본품과 선물포장 패키지 구성",
+       "y": 170
+      },
+      {
+       "conf": 0.977,
+       "text": "247CandLE은 핸드메이드란 브랜드 고유의 가치를 위해 제품의 제조부터 포장에 이르는",
+       "y": 240
+      },
+      {
+       "conf": 0.978,
+       "text": "전 과정에 직접 참여하였으며, 최소한의 종이 패키징으로 환경을 생각하는 미니멀리즘을",
+       "y": 278
+      },
+      {
+       "conf": 0.953,
+       "text": "추구 합니다",
+       "y": 318
+      },
+      {
+       "conf": 0.927,
+       "text": "ING R EDIENTS",
+       "y": 834
+      },
+      {
+       "conf": 0.935,
+       "text": "SOY WAX",
+       "y": 924
+      },
+      {
+       "conf": 0.995,
+       "text": "CONTAINER",
+       "y": 973
+      },
+      {
+       "conf": 0.96,
+       "text": "FRAGRANCE OILS",
+       "y": 1021
+      },
+      {
+       "conf": 0.977,
+       "text": "COTTON WICK",
+       "y": 1067
+      },
+      {
+       "conf": 0.97,
+       "text": "FRAGRANCE OIL",
+       "y": 1394
+      }
+     ],
+     "y0": 7446,
+     "y1": 9033
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "INGREDIENTS",
+       "y": 133
+      },
+      {
+       "conf": 0.953,
+       "text": "SOY WAX / 100%천연 식물성 Made inUSA소이왁스",
+       "y": 200
+      },
+      {
+       "conf": 0.968,
+       "text": "WICK / 천연 스모크리스 코튼 심지",
+       "y": 257
+      },
+      {
+       "conf": 0.959,
+       "text": "CONTAINER / 메탈 컨테이너",
+       "y": 315
+      },
+      {
+       "conf": 0.983,
+       "text": "FRAGRANCE OILS / 천연에센셜오일함유",
+       "y": 373
+      },
+      {
+       "conf": 0.951,
+       "text": "IFRA 국제향료협회 기준의 프리미엄 향료 사용",
+       "y": 407
+      },
+      {
+       "conf": 0.965,
+       "text": "PHTHALATE FREE, VANILLIN CONTENT (O%)",
+       "y": 446
+      },
+      {
+       "conf": 0.639,
+       "text": "TTNTT TT",
+       "y": 986
+      },
+      {
+       "conf": 0.684,
+       "text": "Twnty-tour Serag",
+       "y": 1017
+      },
+      {
+       "conf": 0.546,
+       "text": "emAzve2y",
+       "y": 1046
+      },
+      {
+       "conf": 0.978,
+       "text": "HOW TO USE",
+       "y": 1092
+      },
+      {
+       "conf": 0.995,
+       "text": "OPENER",
+       "y": 1165
+      },
+      {
+       "conf": 0.966,
+       "text": "HOW TO OPEN",
+       "y": 1340
+      },
+      {
+       "conf": 0.967,
+       "text": "①동봉된 오프너를 확인해주세요.",
+       "y": 1421
+      },
+      {
+       "conf": 0.98,
+       "text": "②뚜껑의 끝부분에 오프너를 위 이미지와 같이 넣고 돌려가며 열어줍니다.",
+       "y": 1460
+      },
+      {
+       "conf": 0.982,
+       "text": "※한번에 오픈하지 마시고 여러 번 돌려가면서 천천히 열어주세요.",
+       "y": 1499
+      }
+     ],
+     "y0": 9033,
+     "y1": 10698
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "NOTICE",
+       "y": 128
+      },
+      {
+       "conf": 0.995,
+       "text": "사용시 주의사항",
+       "y": 235
+      },
+      {
+       "conf": 0.966,
+       "text": "심지는 항상 5-10mm의 길이로 잘라 사용하세요.(그을음 및 터널링 방지)",
+       "y": 287
+      },
+      {
+       "conf": 0.978,
+       "text": "동굴 현상(터널링) 방지를 위해 초의 윗표면이 균일하게 녹을 정도의",
+       "y": 326
+      },
+      {
+       "conf": 0.986,
+       "text": "시간 동안 사용합니다.(2-3 시간 사용 권장)",
+       "y": 364
+      },
+      {
+       "conf": 0.961,
+       "text": "·캔들은 바닥까지 태우는 것 보다 1cm미만으로 남겨야 안전 합니다.",
+       "y": 402
+      },
+      {
+       "conf": 0.998,
+       "text": "화재의 위험이 있는 곳에서는 사용하지 말아주세요.",
+       "y": 439
+      },
+      {
+       "conf": 0.956,
+       "text": "· 애완동물과 어린이의 손이 닿지 않는 곳에서 사용 및 보관해주세요.",
+       "y": 477
+      },
+      {
+       "conf": 0.954,
+       "text": "· 촛불을 끌 때는 워 디퍼나 막대기를 사용하여 심지를 촛농에 담가주세요.",
+       "y": 517
+      }
+     ],
+     "y0": 10698,
+     "y1": 11514
+    }
+   ],
+   "status": "read",
+   "width": 860
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:5325038294",
+ "links_sha256": "222cb3a0835c69c2e9ae6ce47422e6771091670056e1695123faf417a8cf0f7b",
+ "product_id": "5325038294",
+ "seconds": 5.6,
+ "skipped": []
+}

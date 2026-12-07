@@ -187,6 +187,10 @@ The owner's rules (`shopify_payload.py`):
   ("Batteries not included. The batteries are taken out before international shipping, so the package is opened
   before it ships; fit new ones of the type the product takes."; the opened package the owner's, 2026-11-29), English in every shop, built here, never by the model; a product with no describe row gets the
   note alone. An accumulator in the device (`built_in`, `rechargeable`) ships with it: no note (2026-11-28). Nothing else changes for a product without `power`: no resend (`VERSION` unchanged).
+- **Matches and lighters** (every shop, the owner 2026-12-07; `fire_starters.py`, TRANSFORM.md "Matches and
+  lighters"): a product with `fire_starters` (they come with it: a candle set "성냥 포함") gets `FIRE_STARTER_NOTE` after
+  the battery note ("Matches and lighters not included. Matches and lighters cannot be shipped internationally, so any
+  that come with this set are taken out before it ships."), built here, never by the model. No product had it before.
 - **Title clean-up** (`clean_title`): "(Parallel Import)", a word written twice in a row (a short name the Korean
   doubles stays, not the brand's word: "Choo Choo Cat" of 츄츄, 2026-12-02), a model code written twice. SEO title = the title (the site's page `<title>`), cut at a whole word within 70 characters.
 - **Title length** (`fit_title`): at most 150 characters, Google Merchant Center's limit for `title` (a longer one

@@ -187,6 +187,20 @@ move a product's section or sizes: the owner's word first.
 - `unresolved="<a section handle of leaves>"` places unknown and conflict products in that section instead. Use
   this only where a wrong section costs little, for example a general section.
 
+## 6. A shop fed by the taxonomy tab's sections
+
+Choux Candles (2026-12-06) collects by menu section (`job.py new --section <section>`): the listing row and the
+prepared product's `source.section` keep the section the product was collected for. A profile reads it two ways.
+
+- **A theme section** (`source_leaves`, e.g. `christmas`, `gifts`) is added to the product's other sections: one
+  Shopify product with both leaf tags.
+- **A section of the split's own** (one of `leaves`, by handle) decides only a value the attribute left unknown:
+  a candle no kind word names, collected for `jar-candles`, is a jar. A value the attribute states wins.
+
+The candles split by `kind`, the measures row's kind (`package_measures.default_kind`, the words the owner approved
+for the measures), written by the transform where `CategoryRules.kind_attribute` asks. `attributes.KIND` has no
+words, so no other category states it.
+
 ## Tests to add
 
 All tests are offline and fast, in `test_placement.py`.

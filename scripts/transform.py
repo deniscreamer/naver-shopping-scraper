@@ -46,6 +46,8 @@ naver-harvester published, and its 60 published products):
     axes_repeated / slot_rows_merged (rows left out: an echoed axis, a picker's repeats and orders; 2026-11-17),
     no_choice_dropped (a "선택안함" / "없음" value is no version, an axis of it at +0 and the rest paid an add-on left
     out: CategoryRules.no_choice_out, 2026-11-19 / 2026-11-20),
+    fire_starters_removed / fire_starter_variants_left_out (matches or a lighter come with the product / a variant
+    adds them: taken out, the description says so; every shop, fire_starters.py, 2026-12-07),
     hand_from_description (Amazon's "Hand Orientation: Left": spec row 사용방향 왼손용),
     specs_by_owner / specs_by_owner_unused (run-level, run_transform.apply_specs_by_owner: the owner's row of one
     product from <shop>/specs_by_owner.json, 2026-11-18),
@@ -76,18 +78,20 @@ import attributes
 import brand_fallback
 import character_ip
 import listing_filter
+import fire_starters
 import power
 import shoe_sizes
 from description_clean import body_notes, clean, clean_images, decode_line, picked_switches
 from description_images import current, image_rows
-from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CONF, OTHER_ITEMS, OWN_ITEM, SOURCE,
+from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CONF, OTHER_ITEMS, OWN_ITEM, PIECE_G,
+                                  SOURCE, one_piece_weight,
                                   bands, bind_weights, check_pair_of, compose_by_count, composition_count, container_in,
                                   container_listed, distinct_weights, joined_lines, package_for, pair_weight,
                                   product_over_package, profile_for, read_rows)
 from naver_variants import choose_variants
 from package_measures import (CategoryDefaultsInvalid, count_band, count_kind, current_bands, current_defaults,
-                              default_field, load_table, lofts, off_count, on_scale, pack_count, pack_of, package_kind,
-                              row_unit, row_version, PACK_MAX)
+                              default_field, default_kind, load_table, lofts, off_count, on_scale, pack_count, pack_of,
+                              package_kind, row_unit, row_version, PACK_MAX)
 from spec_variants import (check_specs, hide_title_model_rows, title_cut, title_lofts_not_sold, title_one_variant,
                            title_variant_tail, title_word_unproven)
 from review_clean import clean_reviews, cut_battery_in_box
@@ -357,7 +361,7 @@ def _drop_promo_axes(names: list[str], rows: list[dict[str, Any]]) -> tuple[list
 # (CategoryRules.gift_axis_out: chippers) the axis is left out, one row per remaining tuple. The axis's name says gift
 # (사은품 / 증정) and names no product choice (옵션 / 구성: "옵션+사은품 하프백" offers the set itself), or every value
 # starts with the gift word; a gift priced apart is a choice and stays.
-_GIFT_AXIS_RE = re.compile(r"사은품|증정")
+_GIFT_AXIS_RE = re.compile(r"사은품|증정|리뷰\s*이벤트")   # 리뷰이벤트: a review event's gift (7460229681, 2026-12-06)
 _GIFT_VALUE_RE = re.compile(r"^\W*(?:\d+\s*[.)]\s*)?(?:사은품|증정)")
 _PRODUCT_AXIS_RE = re.compile(r"옵션|구성")
 
@@ -491,6 +495,18 @@ def _split_gift_values(names: list[str], keep: list[int], rows: list[dict[str, A
 # variants were published at 77,800 KRW, the cardigan alone 45,900). Paid add-ons off (knit cardigans): the
 # no-choice rows stay and the axis goes, the product at its base price; on: the axis stays whole, "none" a choice.
 _NO_CHOICE_RE = re.compile(r"^\W*(?:\d+\s*[.)]\s*)?(?:선택\s*안\s*함|선택\s*없음|미\s*선택|필요\s*없음|없음)\W*$")
+
+
+def _drop_fire_starter_rows(keep: list[int], rows: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], str | None]:
+    """The rows left once a variant whose value adds matches or a lighter ("성냥 추가", "캔들+성냥") is gone, and what
+    went (note fire_starter_variants_left_out); every row so: all kept, the note of fire_starters.screen says they are
+    taken out (the owner 2026-12-07, every shop: they never ship)."""
+    fire = [r for r in rows if any(fire_starters.items_in(str(r["options"][i] or "")) for i in keep)]
+    if not fire or len(fire) == len(rows):
+        return rows, None
+    values = list(dict.fromkeys(_tidy(r["options"][i]) for r in fire for i in keep
+                                if fire_starters.items_in(str(r["options"][i] or ""))))
+    return [r for r in rows if r not in fire], f"{len(fire)} variants: {', '.join(values)}"[:200]
 
 
 def _paid_addon_axis(keep: list[int], i: int, rows: list[dict[str, Any]], empty: list[dict[str, Any]]) -> bool:
@@ -1449,6 +1465,7 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
     gifts = "; ".join(x for x in (wrapped, crossed, gifts) if x) or None
     keep, rows, no_choice = _drop_no_choice(names, keep, rows, cat.paid_addons) if cat.no_choice_out \
         else (keep, rows, None)
+    rows, fire_rows = _drop_fire_starter_rows(keep, rows)   # every shop: they never ship (2026-12-07)
     rows = _spacing_merged(rows, keep)
     slots: str | None = None
     slot_axes: list[int] = []
@@ -1544,6 +1561,7 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
                         for i in axes], "facts": facts,
             "variants": variants, "held": held, "skipped_paid": skipped, "duplicate_values": duplicate,
             "capped": capped, "axes_repeated": repeated, "slot_rows": slots, "gift_axes": gifts, "no_choice": no_choice,
+            "fire_rows": fire_rows,
             "slot_axes": [k for k, i in enumerate(axes) if i in slot_axes], "left_out": left_out,
             "left_out_values": left_out_values,
             "mixed_garments": mixed, "model_left_out": model_left_out, "by_owner": by_owner}
@@ -1870,6 +1888,19 @@ def _measures_table() -> dict[str, Any]:
     return table
 
 
+def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """The product's kind by its measures row (package_measures.default_kind: the title's and the spec rows' words
+    the owner approved for the measures, 2026-12-06), as a neutral attribute for placement (CategoryRules
+    .kind_attribute: candles 50003353, the kind decides the menu section). None: no kind named (the row's own
+    fields), the placement's `unresolved` decides."""
+    row = next((r for r in _measures_table().get("rows", []) if str(r.get("category_id")) == category_id), None)
+    kind = default_kind(row, title, None, spec_rows=spec_rows) if row else None
+    if not kind:
+        return None
+    return {"value": kind["kind"], "variants": {}, "flags": [],
+            "evidence": [{"source": "measures_kind", "value": kind["kind"], "text": (title or "")[:80]}]}
+
+
 def check_pair_row(row: Mapping[str, Any]) -> None:
     """A row's `pair_of` block (a pair of shoes): whole (check_pair_of), alone of the composing blocks."""
     if row.get("pair_of") is None:
@@ -2056,6 +2087,8 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
                                       # a travel cover's own weight in grams ("910g (±0.3g)" under "항공커버 중량":
                                       # 10613233219, the pilot of 30's review, 2026-11-28)
                                       own_item_g=OWN_ITEM.get(str(category_id)),
+                                      # one piece's grams (a candle, 2026-12-06: the source of its sets)
+                                      piece_g=PIECE_G.get(str(category_id)),
                                       # another item's rows: not this product's (2026-11-28, the owner's yes)
                                       other_item=OTHER_ITEMS.get(str(category_id)))
     pair = row.get("pair_of")                        # a pair of shoes: its pair's weight alone (2026-11-27)
@@ -2114,6 +2147,8 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
         facts_v = facts if not b or b["g"] is None else \
             {**facts, "product_weights": [{**b["fact"], "g": b["g"]}],
              "bound": {key: b[key] for key in ("by", "label", "weights", "confidence")}}
+        if str(category_id) in PIECE_G and facts_v is facts:
+            facts_v = one_piece_weight(facts)        # several weights not bound: parts, shapes, other sizes
         weight_band = count_band(row, counts.get(id(v)))
         text = " ".join(v["options_ko"])
         own = [int(m.group(1)) for m in _PIECES_RE.finditer(text) if band[0] <= int(m.group(1)) <= band[1]]
@@ -3005,6 +3040,8 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     source: PreparedSource = {"run": run, "line": line_no, "link": (details or {}).get("link"),
               "channel_no": key.split(":")[2], "product_id": key.split(":")[3],
               "category_id": ((specs or {}).get("category") or {}).get("id")}
+    if (section := (collected.get("listing") or {}).get("section")):   # 2026-12-06: the tab's section (placement)
+        source["section"] = str(section)
     if not details or not specs or specs.get("options") is None:
         return {"format": FORMAT, "key": key, "shop": rules.shop.value, "status": "held",
                 "held": [{"code": "collect_incomplete", "detail": "no details / specs / options answer"}],
@@ -3065,6 +3102,9 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                                 specs.get("specs") or [], details.get("name"),
                                 (line.get("listing") or {}).get("query"),
                                 title_unisex_over_row=str(category.get("id")) in _UNISEX_TITLE_OVER_ROW)
+    if cat.kind_attribute and (kind := _measures_kind(str(category.get("id")), details.get("name"),
+                                                      specs.get("specs") or [])):
+        stated["kind"] = kind
     if details["pricing"].get("discounted_price") is None:
         held.append({"code": "price_unknown", "detail": "no product price"})
     facts = specs.get("facts") or {}
@@ -3152,6 +3192,8 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         notes.append({"code": "gift_axis_dropped", "detail": ov["gift_axes"]})
     if ov.get("no_choice"):                         # "선택안함" / "없음" values were not versions (2026-11-19)
         notes.append({"code": "no_choice_dropped", "detail": ov["no_choice"]})
+    if ov.get("fire_rows"):                         # a variant adding matches or a lighter (fire_starters.py)
+        notes.append({"code": "fire_starter_variants_left_out", "detail": ov["fire_rows"]})
     if ov.get("slot_rows"):                         # a picker's "56+56" and reorderings left out (C01)
         notes.append({"code": "slot_rows_merged", "detail": ov["slot_rows"]})
     if ov["capped"]:                                # combinations past the shop's cap are not offered
@@ -3298,6 +3340,14 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
             held.append({"code": code, "detail": f"{what} ({why})"[:200]})
     if cat.battery_required and not (pw or {}).get("batteries"):     # 50002814 (2026-11-29): which one, unknown
         held.append({"code": "battery_unknown", "detail": f"no text states the battery ({why or 'no power words'})"[:200]})
+    # every shop (the owner 2026-12-07): matches and a lighter never ship abroad (ShopNShip); a product that is one
+    # never reaches here (the title screen's fire_starter), one that comes with them is sold, they are taken out and
+    # the description says so (fire_starters.py; the title, options, the content and name rows)
+    fire = fire_starters.screen(details["name"], [v for o in ov["options"] for v in o["values_ko"]],
+                                specs.get("specs") or [], (details.get("notice") or {}).get("items") or [])
+    if fire:
+        notes.append({"code": "fire_starters_removed", "detail": "; ".join(
+            f"{e['where']}: {e['text']}" for e in fire["evidence"])[:200]})
     if power.batteries_removed(pw):
         notes.append({"code": "batteries_removed", "detail": f"{(pw or {}).get('batteries')} ({why})"[:200]})
         picked = cut_battery_in_box(picked)         # a review saying they come in the box (2026-11-29, 5540324002)
@@ -3454,5 +3504,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         product["pack"] = pack
     if pw is not None:                              # power.screen's answer: the payload's note and metafield
         product["power"] = pw                       # (shopify_payload), only when a text said something of power
+    if fire:                                        # fire_starters.screen's answer: the payload's note (2026-12-07)
+        product["fire_starters"] = fire
     return {"format": FORMAT, "key": key, "shop": rules.shop.value, "status": "held" if held else "ready",
             "held": held, "notes": notes, "source": source, "product": product, "texts": _texts(product)}

@@ -1,0 +1,1937 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 562219,
+   "height": 1933,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_137/1620276702411KXFQg_PNG/pillar_01.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.854,
+       "text": "A ROM A T HER AP Y / CANDLE",
+       "y": 43
+      },
+      {
+       "conf": 0.916,
+       "text": "LLMIE",
+       "y": 126
+      },
+      {
+       "conf": 0.949,
+       "text": "lumie pillar candle",
+       "y": 204
+      },
+      {
+       "conf": 0.992,
+       "text": "AROMA CANDLE",
+       "y": 244
+      },
+      {
+       "conf": 0.97,
+       "text": "It' s better to light a candle than to curse the darkness",
+       "y": 338
+      },
+      {
+       "conf": 0.95,
+       "text": "르미에 필라 캔들",
+       "y": 360
+      },
+      {
+       "conf": 0.729,
+       "text": "N",
+       "y": 598
+      },
+      {
+       "conf": 0.986,
+       "text": "UMIE",
+       "y": 775
+      },
+      {
+       "conf": 0.998,
+       "text": "JASMINE",
+       "y": 894
+      },
+      {
+       "conf": 0.958,
+       "text": "han to curse the dar",
+       "y": 942
+      },
+      {
+       "conf": 0.961,
+       "text": "LUMIE\" CANDLE",
+       "y": 1226
+      },
+      {
+       "conf": 0.989,
+       "text": "It's made using pure essential and premium fragrance oils.",
+       "y": 1282
+      },
+      {
+       "conf": 0.53,
+       "text": "O",
+       "y": 1443
+      },
+      {
+       "conf": 0.993,
+       "text": "탈취 / 제습 / 냄새제거 / 방향제 / 인테리어",
+       "y": 1498
+      },
+      {
+       "conf": 0.994,
+       "text": "AROMA THERAPY CANDLE",
+       "y": 1699
+      },
+      {
+       "conf": 0.948,
+       "text": "IT' S BETTER TO LIGHT A OANDLE",
+       "y": 1750
+      },
+      {
+       "conf": 0.913,
+       "text": "THAN TO CURSE THE DARKNESS",
+       "y": 1778
+      },
+      {
+       "conf": 0.649,
+       "text": "*",
+       "y": 1806
+      },
+      {
+       "conf": 0.976,
+       "text": "pure fragrance in france",
+       "y": 1902
+      }
+     ],
+     "y0": 0,
+     "y1": 1933
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 305455,
+   "height": 1091,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210830_42/1630290218061sMl8b_PNG/pillar_02.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.972,
+       "text": "SINCERELY & HONESTLY",
+       "y": 91
+      },
+      {
+       "conf": 1.0,
+       "text": "르미에캔들은",
+       "y": 154
+      },
+      {
+       "conf": 0.996,
+       "text": "정성껏,정직하게 생산합니다.",
+       "y": 203
+      },
+      {
+       "conf": 1.0,
+       "text": "풍부한",
+       "y": 435
+      },
+      {
+       "conf": 1.0,
+       "text": "발향력",
+       "y": 468
+      },
+      {
+       "conf": 0.971,
+       "text": "CANDL",
+       "y": 593
+      },
+      {
+       "conf": 0.939,
+       "text": "RRESH",
+       "y": 653
+      },
+      {
+       "conf": 0.986,
+       "text": "안전한 / 100%",
+       "y": 702
+      },
+      {
+       "conf": 0.999,
+       "text": "원료사용 / 국내생산",
+       "y": 741
+      },
+      {
+       "conf": 0.967,
+       "text": "환경부 안전확인대상 생활화학제품",
+       "y": 896
+      },
+      {
+       "conf": 0.973,
+       "text": "신고번호 제CB21-26-1543호",
+       "y": 935
+      }
+     ],
+     "y0": 0,
+     "y1": 1091
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 1361224,
+   "height": 1136,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_195/1620276702423bzRhV_PNG/pillar_03.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.561,
+       "text": "ITUNVT",
+       "y": 323
+      }
+     ],
+     "y0": 0,
+     "y1": 1136
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 531653,
+   "height": 1006,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_46/1620276702386RxevY_PNG/pillar_04.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.895,
+       "text": "A R O M A T H E R A P Y C A N D L E",
+       "y": 135
+      },
+      {
+       "conf": 1.0,
+       "text": "100%국내생산",
+       "y": 176
+      },
+      {
+       "conf": 0.995,
+       "text": "고품질 아로마 향초",
+       "y": 268
+      },
+      {
+       "conf": 0.986,
+       "text": "고급 프로그런스 오일을 사용하여 고급스러운",
+       "y": 388
+      },
+      {
+       "conf": 0.982,
+       "text": "은은한 향을 즐기실 수 있습니다.",
+       "y": 424
+      },
+      {
+       "conf": 0.995,
+       "text": "AROMA",
+       "y": 526
+      },
+      {
+       "conf": 0.996,
+       "text": "PILLAR",
+       "y": 544
+      },
+      {
+       "conf": 0.995,
+       "text": "CANDLE",
+       "y": 562
+      }
+     ],
+     "y0": 0,
+     "y1": 1006
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 327513,
+   "height": 980,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_217/1620276702709YfT1s_PNG/pillar_05.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.896,
+       "text": "A R O M A T H E R A P Y  C A N D L E",
+       "y": 144
+      },
+      {
+       "conf": 1.0,
+       "text": "완벽한연소력",
+       "y": 188
+      },
+      {
+       "conf": 0.999,
+       "text": "그을음최소화",
+       "y": 279
+      },
+      {
+       "conf": 0.981,
+       "text": "불순물 없는 완전 정제된 파라핀 왁스",
+       "y": 398
+      },
+      {
+       "conf": 0.991,
+       "text": "사용으로 그을음을 최소화 하였으며",
+       "y": 434
+      },
+      {
+       "conf": 0.988,
+       "text": "깨끗하고 고급스럽게 연소합니다.",
+       "y": 468
+      },
+      {
+       "conf": 0.994,
+       "text": "AROMA",
+       "y": 801
+      },
+      {
+       "conf": 0.997,
+       "text": "PILLAR",
+       "y": 822
+      },
+      {
+       "conf": 0.991,
+       "text": "CANDLE",
+       "y": 839
+      }
+     ],
+     "y0": 0,
+     "y1": 980
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 492422,
+   "height": 535,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_77/1620276702395eOiNr_PNG/pillar_06.png",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 535
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 861846,
+   "height": 2321,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220412_197/1649745949141X7962_PNG/pillar_07_2.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.88,
+       "text": "A R O M A / T H E R A P Y / C A N D L E",
+       "y": 130
+      },
+      {
+       "conf": 1.0,
+       "text": "공인기관",
+       "y": 172
+      },
+      {
+       "conf": 0.705,
+       "text": "N",
+       "y": 230
+      },
+      {
+       "conf": 0.982,
+       "text": "m",
+       "y": 244
+      },
+      {
+       "conf": 0.996,
+       "text": "D",
+       "y": 284
+      },
+      {
+       "conf": 0.999,
+       "text": "안전검사인증",
+       "y": 258
+      },
+      {
+       "conf": 0.991,
+       "text": "CMIT / (5-클로로메틸이소티아졸리논) / 불검출",
+       "y": 404
+      },
+      {
+       "conf": 0.575,
+       "text": "MIT / (메틸이소티아졸리논) / 5",
+       "y": 489
+      },
+      {
+       "conf": 0.633,
+       "text": "납,폼알데하이드,글리옥살,함유금지물질 / 불검출 / 5",
+       "y": 578
+      },
+      {
+       "conf": 0.621,
+       "text": "KCL",
+       "y": 852
+      },
+      {
+       "conf": 0.975,
+       "text": "안전확인대상생활화학제품 확인결과서",
+       "y": 874
+      },
+      {
+       "conf": 0.636,
+       "text": "신2번표 제 c801-28–1540 #",
+       "y": 890
+      },
+      {
+       "conf": 0.939,
+       "text": "안전기준 적합확인 신고증명서",
+       "y": 911
+      },
+      {
+       "conf": 0.606,
+       "text": "606-870183",
+       "y": 936
+      },
+      {
+       "conf": 0.553,
+       "text": "H담자력처",
+       "y": 952
+      },
+      {
+       "conf": 0.604,
+       "text": "18 / ANAN)",
+       "y": 964
+      },
+      {
+       "conf": 0.503,
+       "text": "×00 / 101N114",
+       "y": 981
+      },
+      {
+       "conf": 0.737,
+       "text": "(21630)천시구  351 (동)3",
+       "y": 988
+      },
+      {
+       "conf": 0.615,
+       "text": "85 / (09) / 0",
+       "y": 1017
+      },
+      {
+       "conf": 0.524,
+       "text": "방향용",
+       "y": 1032
+      },
+      {
+       "conf": 0.907,
+       "text": "600 g",
+       "y": 1054
+      },
+      {
+       "conf": 0.54,
+       "text": "부북방사항 / M2 / 8508",
+       "y": 1070
+      },
+      {
+       "conf": 0.612,
+       "text": "고지방",
+       "y": 1080
+      },
+      {
+       "conf": 0.525,
+       "text": "기페시당참교 / 기제시항분고 / 10111",
+       "y": 1089
+      },
+      {
+       "conf": 0.621,
+       "text": "1",
+       "y": 1119
+      },
+      {
+       "conf": 0.528,
+       "text": "시자2연인대생 를 니",
+       "y": 1127
+      },
+      {
+       "conf": 0.888,
+       "text": "2021년0729일",
+       "y": 1135
+      },
+      {
+       "conf": 0.917,
+       "text": "한국건설성활환경시험연구원장",
+       "y": 1154
+      },
+      {
+       "conf": 0.824,
+       "text": "2021 년0 월 1일",
+       "y": 1170
+      },
+      {
+       "conf": 0.961,
+       "text": "한국한경산업기술원장",
+       "y": 1194
+      },
+      {
+       "conf": 0.646,
+       "text": "KCL / {CL",
+       "y": 1420
+      },
+      {
+       "conf": 0.822,
+       "text": "1.과",
+       "y": 1445
+      },
+      {
+       "conf": 0.923,
+       "text": "M2 / 시험성적서",
+       "y": 1450
+      },
+      {
+       "conf": 0.505,
+       "text": "000 0 / (",
+       "y": 1466
+      },
+      {
+       "conf": 0.643,
+       "text": "12이까 / 940 / 1.",
+       "y": 1477
+      },
+      {
+       "conf": 0.637,
+       "text": "C122-2X",
+       "y": 1480
+      },
+      {
+       "conf": 0.923,
+       "text": "2.자",
+       "y": 1486
+      },
+      {
+       "conf": 0.573,
+       "text": "13()",
+       "y": 1501
+      },
+      {
+       "conf": 0.589,
+       "text": "202년 04%X",
+       "y": 1512
+      },
+      {
+       "conf": 0.582,
+       "text": "확인항목 / 확인결과 / 6.A / 5.N",
+       "y": 1526
+      },
+      {
+       "conf": 0.836,
+       "text": "7.시",
+       "y": 1558
+      },
+      {
+       "conf": 0.603,
+       "text": "날 / 물검굴",
+       "y": 1564
+      },
+      {
+       "conf": 0.605,
+       "text": "시 / ARa2",
+       "y": 1577
+      },
+      {
+       "conf": 0.862,
+       "text": "품알데하이드 / 불검출",
+       "y": 1591
+      },
+      {
+       "conf": 0.764,
+       "text": "글리옥살 / 불김출",
+       "y": 1625
+      },
+      {
+       "conf": 0.819,
+       "text": "함유금지물질 / 비항유 / 시험항목 / 시험결과",
+       "y": 1650
+      },
+      {
+       "conf": 0.963,
+       "text": "메틸이소티아졸리논(MIT) / 불검출",
+       "y": 1688
+      },
+      {
+       "conf": 0.988,
+       "text": "(정량한계 / 1)",
+       "y": 1705
+      },
+      {
+       "conf": 0.926,
+       "text": "5-클로로에틸이소티아졸리논(에IT) / 불검출",
+       "y": 1724
+      },
+      {
+       "conf": 0.93,
+       "text": "(정량한계 / 1",
+       "y": 1744
+      },
+      {
+       "conf": 0.64,
+       "text": "22시구 ()(4",
+       "y": 1768
+      }
+     ],
+     "y0": 0,
+     "y1": 1944
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "유해성분 불검출검사합격",
+       "y": 59
+      },
+      {
+       "conf": 0.954,
+       "text": "안전기준 적합확인 신고",
+       "y": 109
+      },
+      {
+       "conf": 0.982,
+       "text": "안전확인대상 생활화학제품 표시사항 준수",
+       "y": 158
+      },
+      {
+       "conf": 0.965,
+       "text": "화학물질의 등록 및 평가 등에 관한 법률에 의한 위해우려제품 안전기준에 적합함",
+       "y": 260
+      },
+      {
+       "conf": 0.968,
+       "text": "안전기준 적합확인 신고번호 제CB21-26-1543호",
+       "y": 285
+      }
+     ],
+     "y0": 1944,
+     "y1": 2321
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 277109,
+   "height": 979,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_16/1620276702554MofFJ_PNG/pillar_08.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.925,
+       "text": "A R O M A T H E R A P Y C A N D L E",
+       "y": 149
+      },
+      {
+       "conf": 1.0,
+       "text": "파손방지를위해",
+       "y": 191
+      },
+      {
+       "conf": 0.947,
+       "text": "개별 포장",
+       "y": 281
+      },
+      {
+       "conf": 0.984,
+       "text": "캔들 제품의 특성상 배송중 파손을 최소화",
+       "y": 401
+      },
+      {
+       "conf": 0.967,
+       "text": "하기 위해 개별 박스를 이용해 별도 포장",
+       "y": 435
+      },
+      {
+       "conf": 0.982,
+       "text": "LUMIE / 박스에 담아 안전하게 배송합니다.",
+       "y": 464
+      },
+      {
+       "conf": 0.928,
+       "text": "CANDIE",
+       "y": 482
+      },
+      {
+       "conf": 0.926,
+       "text": "made in KOREA / 캔들 보호용",
+       "y": 607
+      },
+      {
+       "conf": 0.934,
+       "text": "상하 완충 PE폼 사용",
+       "y": 636
+      },
+      {
+       "conf": 0.98,
+       "text": "1.5cm",
+       "y": 686
+      },
+      {
+       "conf": 0.996,
+       "text": "AROMA",
+       "y": 782
+      },
+      {
+       "conf": 0.996,
+       "text": "PILLAR",
+       "y": 799
+      },
+      {
+       "conf": 0.992,
+       "text": "CANDLE",
+       "y": 818
+      }
+     ],
+     "y0": 0,
+     "y1": 979
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 479226,
+   "height": 1501,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_215/16202767025931DnzE_PNG/pillar_09.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "AROMA / THERAPY / CANDLE",
+       "y": 86
+      },
+      {
+       "conf": 0.934,
+       "text": "LLMIE",
+       "y": 169
+      },
+      {
+       "conf": 0.948,
+       "text": "AROMACANDLE",
+       "y": 596
+      },
+      {
+       "conf": 0.944,
+       "text": "NDER",
+       "y": 720
+      },
+      {
+       "conf": 0.965,
+       "text": "르미에 필라 캔들",
+       "y": 1135
+      },
+      {
+       "conf": 0.991,
+       "text": "AROMA THERAPY / CANDLE",
+       "y": 1203
+      },
+      {
+       "conf": 0.94,
+       "text": "I s better to light a candle than to curse the darkness",
+       "y": 1240
+      },
+      {
+       "conf": 0.976,
+       "text": "pure fragrance in france",
+       "y": 1259
+      },
+      {
+       "conf": 0.944,
+       "text": "LUMIE' CANDLE",
+       "y": 1357
+      }
+     ],
+     "y0": 0,
+     "y1": 1501
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 747469,
+   "height": 1169,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_112/1620276702663xC6s2_PNG/pillar_10.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "s better to light a ",
+       "y": 351
+      },
+      {
+       "conf": 0.976,
+       "text": "candle / AROMA CANDLE",
+       "y": 447
+      },
+      {
+       "conf": 0.998,
+       "text": "than",
+       "y": 489
+      },
+      {
+       "conf": 0.996,
+       "text": "to curse",
+       "y": 518
+      },
+      {
+       "conf": 0.983,
+       "text": "the d arkness",
+       "y": 566
+      },
+      {
+       "conf": 0.964,
+       "text": "-",
+       "y": 604
+      },
+      {
+       "conf": 0.97,
+       "text": "FRESH",
+       "y": 862
+      }
+     ],
+     "y0": 0,
+     "y1": 1169
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 1188723,
+   "height": 3655,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_107/1620276702781Ir1cT_PNG/pillar_11.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.876,
+       "text": "A R O M A / T H E R A P Y / CAN DL E",
+       "y": 105
+      },
+      {
+       "conf": 0.889,
+       "text": "LLMIE",
+       "y": 188
+      },
+      {
+       "conf": 0.991,
+       "text": "lumie pillar candle",
+       "y": 267
+      },
+      {
+       "conf": 0.977,
+       "text": "AROMA CANDLE",
+       "y": 306
+      },
+      {
+       "conf": 0.953,
+       "text": "It' s better to light a candle than to curse the darkne ss",
+       "y": 402
+      },
+      {
+       "conf": 0.952,
+       "text": "르미에 필라 캔들",
+       "y": 424
+      },
+      {
+       "conf": 0.999,
+       "text": "01 / 02 / 03",
+       "y": 615
+      },
+      {
+       "conf": 0.571,
+       "text": "LIVA",
+       "y": 834
+      },
+      {
+       "conf": 0.973,
+       "text": "AROMA CANDLE / AROMA CANDLE",
+       "y": 857
+      },
+      {
+       "conf": 0.957,
+       "text": "RRESH / LAVENDER / DOWNY",
+       "y": 920
+      },
+      {
+       "conf": 0.964,
+       "text": "Bestselle / Bestselle",
+       "y": 1069
+      },
+      {
+       "conf": 0.949,
+       "text": "FRESH / LAVENDER / DOWNY",
+       "y": 1107
+      },
+      {
+       "conf": 0.998,
+       "text": "후레시 / 라벤더 / 다우니",
+       "y": 1142
+      },
+      {
+       "conf": 0.979,
+       "text": "담배냄새제거에 효과적인 향으 / 라벤더는 허브의 여왕으로 보라 / 다우니 섬유유연제의 기본적인",
+       "y": 1201
+      },
+      {
+       "conf": 0.979,
+       "text": "로 라벤더 이후 가장 많이 구매 / 빛이 가득한 프로방스의 시골길 / 향으로 4월의 봄에 만발하는",
+       "y": 1226
+      },
+      {
+       "conf": 0.939,
+       "text": "하시는 검증받은 향입니다. / 을 산책하듯 라벤더의향기를느 / 봄꽃의 향기같은 향입니다.",
+       "y": 1250
+      },
+      {
+       "conf": 0.936,
+       "text": "낄수있습니다",
+       "y": 1277
+      },
+      {
+       "conf": 0.999,
+       "text": "04 / 05 / 06",
+       "y": 1363
+      },
+      {
+       "conf": 0.964,
+       "text": "LUMIE",
+       "y": 1586
+      },
+      {
+       "conf": 0.948,
+       "text": "AROMA CANDLE / ROMA CANDLE",
+       "y": 1609
+      },
+      {
+       "conf": 0.541,
+       "text": "2",
+       "y": 1667
+      },
+      {
+       "conf": 0.964,
+       "text": "BLACK CHERRY / KITCHEN CARE / JASMINE",
+       "y": 1670
+      },
+      {
+       "conf": 0.697,
+       "text": "Is bemer to light cunde",
+       "y": 1692
+      },
+      {
+       "conf": 0.75,
+       "text": "thav to case the drises",
+       "y": 1705
+      },
+      {
+       "conf": 0.778,
+       "text": "Pete fragrne in frnoe",
+       "y": 1728
+      },
+      {
+       "conf": 0.984,
+       "text": "BLACK CHERRY / KITCEN CARE / JASMINE",
+       "y": 1857
+      },
+      {
+       "conf": 0.996,
+       "text": "블랙체리 / 키친케어 / 자스민",
+       "y": 1889
+      },
+      {
+       "conf": 0.91,
+       "text": "따사로운 봄 햇살을 듬뿐 머금고 / 주방에서 나는 음식냄새를 제거 / 밤에 피는 자스민처럼 신비하고",
+       "y": 1951
+      },
+      {
+       "conf": 0.928,
+       "text": "자라는 블랙체리를 한데 모아둔 / 하기 위한 최상의 향조합입니다. / 은은한 향으로 맑은 정신과 편안",
+       "y": 1976
+      },
+      {
+       "conf": 0.962,
+       "text": "풍부한 향으로 달콤하고 진한 / 한분위기를 연출합니다.",
+       "y": 2000
+      },
+      {
+       "conf": 0.98,
+       "text": "향기를 좋아하시는 분께 추천",
+       "y": 2025
+      },
+      {
+       "conf": 0.968,
+       "text": "합니다.",
+       "y": 2050
+      }
+     ],
+     "y0": 0,
+     "y1": 2102
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.906,
+       "text": "07 / 08 / 09",
+       "y": 32
+      },
+      {
+       "conf": 0.968,
+       "text": "UME",
+       "y": 260
+      },
+      {
+       "conf": 0.974,
+       "text": "AROMA CANDLE / AROMA CANDLE / AROMA CANDLE",
+       "y": 280
+      },
+      {
+       "conf": 0.984,
+       "text": "LEMONLAVENDER / ACASIA / LILAC",
+       "y": 344
+      },
+      {
+       "conf": 0.985,
+       "text": "LEMON LAVENDER / ACASIA / LILAC",
+       "y": 525
+      },
+      {
+       "conf": 0.946,
+       "text": "레몬 라벤더 / 아카시아 / 라일락",
+       "y": 557
+      },
+      {
+       "conf": 0.942,
+       "text": "상큼한 레몬과 허브의 라벤더가 / 따뜻한 봄바람에 아카시아 꽃이 / 여성스럽고 사랑스러운 라일락",
+       "y": 620
+      },
+      {
+       "conf": 0.964,
+       "text": "아름답게 블랜딩되어 활력과 / 만발한 듯한 은은하고 달콤한 / 의 향기로 기분까지 화사 하게",
+       "y": 644
+      },
+      {
+       "conf": 0.971,
+       "text": "편안함을 동시에 연출합니다. / 향을선사합니다 / 만들어드립니다",
+       "y": 667
+      },
+      {
+       "conf": 0.999,
+       "text": "10 / 11 / 12",
+       "y": 761
+      },
+      {
+       "conf": 0.842,
+       "text": "UMIE",
+       "y": 983
+      },
+      {
+       "conf": 0.757,
+       "text": "ANDAE",
+       "y": 1013
+      },
+      {
+       "conf": 0.941,
+       "text": "FREESIA / FRESH ROSE",
+       "y": 1072
+      },
+      {
+       "conf": 0.995,
+       "text": "HAZELNUT",
+       "y": 1085
+      },
+      {
+       "conf": 0.721,
+       "text": "fa io carre ie dolao",
+       "y": 1119
+      },
+      {
+       "conf": 0.763,
+       "text": "pare fragmatce ie frose",
+       "y": 1140
+      },
+      {
+       "conf": 0.967,
+       "text": "FREESIA / FRESH ROSE / HAZELNUT",
+       "y": 1253
+      },
+      {
+       "conf": 0.948,
+       "text": "후리지아 / 프레쉬로즈 / 헤이질넛",
+       "y": 1289
+      },
+      {
+       "conf": 0.975,
+       "text": "사랑이 가득한 4월 모든 시작을 / 우울하고 스트레스로 지쳐있을 / 갓 볶은 헤이즐넛 커피향기는",
+       "y": 1349
+      },
+      {
+       "conf": 0.964,
+       "text": "응원하는 노란 후리지아로 싱그 / 때 활력은 되찾고 힘이되는 장미 / 뉴욕 카페에 온 듯한 느낌으로",
+       "y": 1373
+      },
+      {
+       "conf": 0.913,
+       "text": "런분위기를연출합니다. / 생화의 신선한 향입니다. / 남녀노소 가리지 않고 좋아하는",
+       "y": 1396
+      },
+      {
+       "conf": 0.944,
+       "text": "향입니다.",
+       "y": 1422
+      }
+     ],
+     "y0": 2102,
+     "y1": 3655
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 430143,
+   "height": 519,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_103/16202767031354xqkD_PNG/pillar_12.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "INTERIOR / INTERIOR",
+       "y": 60
+      },
+      {
+       "conf": 0.998,
+       "text": "AROMA / AROMA",
+       "y": 73
+      },
+      {
+       "conf": 0.997,
+       "text": "PILLAR / PILLAR",
+       "y": 87
+      },
+      {
+       "conf": 0.998,
+       "text": "CANDLE / CANDLE",
+       "y": 102
+      }
+     ],
+     "y0": 0,
+     "y1": 519
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 282539,
+   "height": 1595,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250127_40/1737956895665Cyzjo_JPEG/pillar_13.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "A ROMA THERAPY CANDLE",
+       "y": 136
+      },
+      {
+       "conf": 0.877,
+       "text": "LUMIE",
+       "y": 219
+      },
+      {
+       "conf": 0.995,
+       "text": "lumie pillar candle",
+       "y": 299
+      },
+      {
+       "conf": 0.988,
+       "text": "AROMA CANDLE",
+       "y": 338
+      },
+      {
+       "conf": 0.969,
+       "text": "It's better to light a candle than to curse the darkness",
+       "y": 431
+      },
+      {
+       "conf": 1.0,
+       "text": "제품정보",
+       "y": 451
+      },
+      {
+       "conf": 0.983,
+       "text": "신고번호 / CB21-26-1543",
+       "y": 602
+      },
+      {
+       "conf": 0.92,
+       "text": "품목 / 초",
+       "y": 655
+      },
+      {
+       "conf": 0.916,
+       "text": "제품명 / 르미에 필라캔들",
+       "y": 710
+      },
+      {
+       "conf": 0.995,
+       "text": "용도및제형 / 방향용(연소형)",
+       "y": 764
+      },
+      {
+       "conf": 0.903,
+       "text": "사이즈 / 지름7.5cm,높015cm",
+       "y": 817
+      },
+      {
+       "conf": 0.972,
+       "text": "중량 / 약600g",
+       "y": 872
+      },
+      {
+       "conf": 0.999,
+       "text": "제조연월 / 별도표기",
+       "y": 925
+      },
+      {
+       "conf": 0.999,
+       "text": "제조국 / 대한민국",
+       "y": 979
+      },
+      {
+       "conf": 0.944,
+       "text": "제조자 / (주)아이엠캔들/인천 남동구 남동서로 236번길 13 1층,5층",
+       "y": 1035
+      },
+      {
+       "conf": 0.999,
+       "text": "고객센터 / 032-817-4537",
+       "y": 1089
+      },
+      {
+       "conf": 0.94,
+       "text": "사용물질 / -주요물질:파라핀왁스,향료(벤즈알데하이드 등)",
+       "y": 1144
+      },
+      {
+       "conf": 0.927,
+       "text": "-알레르기물질:리날로올,벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 1168
+      },
+      {
+       "conf": 0.91,
+       "text": "-기타물질:1,3,46,7,8-헥사하이드로-4,6,6,7,8,8-",
+       "y": 1194
+      },
+      {
+       "conf": 0.901,
+       "text": "헥사메틸사이클로펜타[g]-2-벤조피란",
+       "y": 1216
+      },
+      {
+       "conf": 0.993,
+       "text": "사용방법 / 심지를세운후사용하시오",
+       "y": 1274
+      },
+      {
+       "conf": 0.979,
+       "text": "사용상 / -불에타지않는초받침대를사용하시오",
+       "y": 1331
+      },
+      {
+       "conf": 0.961,
+       "text": "주의사항 / -피부가민감하거나손상된사람은제품을장기간접촉하지않도록",
+       "y": 1357
+      },
+      {
+       "conf": 0.997,
+       "text": "주의하시오",
+       "y": 1379
+      },
+      {
+       "conf": 0.902,
+       "text": "응급처치 / 피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 1438
+      }
+     ],
+     "y0": 0,
+     "y1": 1595
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 43037,
+   "height": 561,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210802_20/16278960979603N5k9_PNG/pillar_14.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "Notice",
+       "y": 108
+      },
+      {
+       "conf": 1.0,
+       "text": "구매시참고해주세요!",
+       "y": 168
+      },
+      {
+       "conf": 0.968,
+       "text": "1.캔들의 향취는 주관적이므로 개인의 취향 차이가 있을 수 있습니다.",
+       "y": 280
+      },
+      {
+       "conf": 0.974,
+       "text": "2.자연유래성분 블랜딩과 향오일을 기존보다 많이 첨가하여 기포현상 및 오일이 베어나올 수 있습니다.",
+       "y": 322
+      },
+      {
+       "conf": 0.969,
+       "text": "3.기온이 낮은곳에서 사용하시거나 자주 끄고 켜기를 반복해서 생기는 터널링 현상과 약간의 그을름",
+       "y": 361
+      },
+      {
+       "conf": 0.972,
+       "text": "현상은 캔들 사용시에 일어날 수 있는 자연스러운 현상입니다.",
+       "y": 402
+      },
+      {
+       "conf": 0.974,
+       "text": "4.르미에 캔들은 블랜딩 된 제품으로 생산 및 공정에 따른 색상 차이 및 질감의 차이가 있을 수 있습니다.",
+       "y": 441
+      },
+      {
+       "conf": 0.972,
+       "text": "이는 제품의 하자가 아님을 알려드립니다.",
+       "y": 482
+      }
+     ],
+     "y0": 0,
+     "y1": 561
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 81979,
+   "height": 1119,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_115/1620276702846szWCp_PNG/pillar_15.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "How to use",
+       "y": 111
+      },
+      {
+       "conf": 0.973,
+       "text": "올바른 향초 사용 및 관리방법",
+       "y": 168
+      },
+      {
+       "conf": 0.932,
+       "text": "심지는 항상 1~0.5cm미만으로 잘라 사용해 주세요.",
+       "y": 308
+      },
+      {
+       "conf": 0.633,
+       "text": "-",
+       "y": 313
+      },
+      {
+       "conf": 0.965,
+       "text": "심지가 길 경우에는 촛불이 흔들려 그을음 발생의 원인이 됩니다.",
+       "y": 348
+      },
+      {
+       "conf": 0.971,
+       "text": "그을음이 심하거나 심지끝이 뭉쳐 있으면 심지가위를 사용해",
+       "y": 378
+      },
+      {
+       "conf": 0.964,
+       "text": "적당히 잘라주세요.",
+       "y": 408
+      },
+      {
+       "conf": 0.941,
+       "text": "향초의 표면이 녹을 때 까지 지속적으로 사용해 주세요.",
+       "y": 546
+      },
+      {
+       "conf": 0.983,
+       "text": "표면이 골고루 녹지 않은 채 향초를 자주 켜고 끄게 되면 항상",
+       "y": 582
+      },
+      {
+       "conf": 0.973,
+       "text": "그 부분만 터널 모양으로 타 들어가고,심지가 녹은 왁스에 묻혀",
+       "y": 613
+      },
+      {
+       "conf": 0.964,
+       "text": "불꽃이 작아지거나 꺼질 수 있습니다.",
+       "y": 645
+      },
+      {
+       "conf": 0.921,
+       "text": "향초를 입으로 불어 끄지 마세요",
+       "y": 780
+      },
+      {
+       "conf": 0.953,
+       "text": "만약 촛불을 불어서 끌 경우,완전히 연소되지 못한 왁스가 불완전",
+       "y": 820
+      },
+      {
+       "conf": 0.955,
+       "text": "연소를 하면서 하얀색 연기와 특유의 왁스 냉새가 날 수 있습니다.",
+       "y": 847
+      },
+      {
+       "conf": 0.965,
+       "text": "향초를 잘 관리하시려면,전용 디퍼 등을 이용해서 촛불을 녹은",
+       "y": 880
+      },
+      {
+       "conf": 0.968,
+       "text": "왁스에 밀어 담가서 꺼주세요.향초의 변색 방지를 위해서",
+       "y": 907
+      },
+      {
+       "conf": 0.978,
+       "text": "직사광선이 들지 않는 서늘한 곳에 보관해 주세요.",
+       "y": 937
+      }
+     ],
+     "y0": 0,
+     "y1": 1119
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 57423,
+   "height": 775,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210830_275/1630303720059Gz5R1_PNG/pillar_16.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Caution",
+       "y": 111
+      },
+      {
+       "conf": 1.0,
+       "text": "주의사항",
+       "y": 164
+      },
+      {
+       "conf": 0.969,
+       "text": "1.애완동물 이나 어린이의 손에 닿지 않는 곳에 보관해 주세요.",
+       "y": 281
+      },
+      {
+       "conf": 0.982,
+       "text": "2.가연성 제품의 상단이나 근처에서 사용하지 마시고,사용자의 주의가 필요합니다.",
+       "y": 320
+      },
+      {
+       "conf": 0.978,
+       "text": "3.향초를 켜놓은 채로 잠을 자거나 자리를 비우지 마세요.",
+       "y": 360
+      },
+      {
+       "conf": 0.975,
+       "text": "4.과열을 방지할 수 있는 전용 받침을 사용하시고,바닥에서 1cm미만 남았을때 사용을 중단해 주세요.",
+       "y": 400
+      },
+      {
+       "conf": 0.975,
+       "text": "5.향초 사용 시 또는 사용 후,유리병 및 촛불 보호캡이 뜨거울 수 있으니 손으로 만지지 마세요.",
+       "y": 440
+      },
+      {
+       "conf": 0.978,
+       "text": "6.밀폐된 곳이나 협소한 곳에서 사용하지 마시고,사용 후 꼭 환기를 시켜주세요.",
+       "y": 481
+      },
+      {
+       "conf": 0.967,
+       "text": "7.사용 전 꼭 제품 바닥면에 주의사항을 다시 확인 해 주세요.",
+       "y": 521
+      },
+      {
+       "conf": 0.968,
+       "text": "8.심지 길이가 길거나 벽면에 가깝거나 바람이 부는 곳에 두시면 그을음이 발생할 수 있으니,",
+       "y": 561
+      },
+      {
+       "conf": 0.972,
+       "text": "사용에 유의하시고 심지 길이를 길게 사용하지 마세요.",
+       "y": 601
+      }
+     ],
+     "y0": 0,
+     "y1": 775
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 209786,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210708_37/162574438775899RrE_PNG/%EC%8B%AC%EC%A7%80%EA%B0%80%EC%9C%84.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.876,
+       "text": "01",
+       "y": 7
+      },
+      {
+       "conf": 1.0,
+       "text": "추가",
+       "y": 48
+      },
+      {
+       "conf": 1.0,
+       "text": "르미에캔들",
+       "y": 125
+      },
+      {
+       "conf": 0.916,
+       "text": "LUMIE' / CANDLE",
+       "y": 183
+      },
+      {
+       "conf": 0.981,
+       "text": "It's made using pure essential and premium fragrance oils.",
+       "y": 235
+      },
+      {
+       "conf": 1.0,
+       "text": "심지가위",
+       "y": 288
+      },
+      {
+       "conf": 0.998,
+       "text": "사이즈:지름17~18cm",
+       "y": 439
+      },
+      {
+       "conf": 0.994,
+       "text": "색상:블랙/실버",
+       "y": 479
+      },
+      {
+       "conf": 0.96,
+       "text": "재질:스테인레스 스틸",
+       "y": 521
+      },
+      {
+       "conf": 1.0,
+       "text": "제조원:중국",
+       "y": 557
+      },
+      {
+       "conf": 0.548,
+       "text": "o0",
+       "y": 1000
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 110457,
+   "height": 1120,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210708_63/1625744400532l27GW_PNG/%ED%99%94%EC%9D%B4%EC%96%B4%EA%B1%B4.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "02",
+       "y": 7
+      },
+      {
+       "conf": 1.0,
+       "text": "추가",
+       "y": 48
+      },
+      {
+       "conf": 1.0,
+       "text": "르미에캔들",
+       "y": 125
+      },
+      {
+       "conf": 0.86,
+       "text": "LUMIE∞ / CANDLE",
+       "y": 179
+      },
+      {
+       "conf": 0.984,
+       "text": "It's made using pure essential and premium fragrance oils.",
+       "y": 234
+      },
+      {
+       "conf": 0.991,
+       "text": "화이어건",
+       "y": 288
+      },
+      {
+       "conf": 0.997,
+       "text": "사이즈:길이약22cm",
+       "y": 438
+      },
+      {
+       "conf": 0.999,
+       "text": "색상:랜덤",
+       "y": 477
+      },
+      {
+       "conf": 0.962,
+       "text": "재질:플라스틱 외",
+       "y": 521
+      },
+      {
+       "conf": 0.999,
+       "text": "제조원:중국",
+       "y": 560
+      },
+      {
+       "conf": 0.999,
+       "text": "KC안전인증:M051R016-4001",
+       "y": 602
+      },
+      {
+       "conf": 0.582,
+       "text": "O-",
+       "y": 732
+      }
+     ],
+     "y0": 0,
+     "y1": 1120
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 166718,
+   "height": 1120,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210708_234/1625744411343one4C_PNG/smartstore29.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "03",
+       "y": 9
+      },
+      {
+       "conf": 1.0,
+       "text": "추가",
+       "y": 48
+      },
+      {
+       "conf": 1.0,
+       "text": "르미에캔들",
+       "y": 124
+      },
+      {
+       "conf": 0.861,
+       "text": "LUMIEs  / CANDLE",
+       "y": 181
+      },
+      {
+       "conf": 0.981,
+       "text": "It's made using pure essential and premium fragrance oils.",
+       "y": 235
+      },
+      {
+       "conf": 0.978,
+       "text": "심지디퍼",
+       "y": 287
+      },
+      {
+       "conf": 0.999,
+       "text": "길이약18.5cm/재질:금속",
+       "y": 441
+      },
+      {
+       "conf": 0.972,
+       "text": "촛불을 입으로 끄면 왁스가 다 연소하지 못하고",
+       "y": 917
+      },
+      {
+       "conf": 0.96,
+       "text": "하얀 연기와 함께 특유의 냄새가 날 수 있습니다.",
+       "y": 957
+      },
+      {
+       "conf": 0.966,
+       "text": "이를 방지하기 위해 디퍼를 사용하여 왁스에 담궈 끄시면",
+       "y": 998
+      },
+      {
+       "conf": 0.966,
+       "text": "캔들을 더욱 오래오래 사용할 수 있습니다.",
+       "y": 1037
+      }
+     ],
+     "y0": 0,
+     "y1": 1120
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 169875,
+   "height": 1050,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210708_210/1625744421804iMD4C_PNG/smartstore30.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "04",
+       "y": 10
+      },
+      {
+       "conf": 1.0,
+       "text": "추가",
+       "y": 49
+      },
+      {
+       "conf": 0.999,
+       "text": "르미에캔들",
+       "y": 126
+      },
+      {
+       "conf": 0.93,
+       "text": "LUMIE CANDLE",
+       "y": 182
+      },
+      {
+       "conf": 0.982,
+       "text": "It's made using pure essential and premium fragrance oils.",
+       "y": 234
+      },
+      {
+       "conf": 1.0,
+       "text": "집게",
+       "y": 286
+      },
+      {
+       "conf": 1.0,
+       "text": "길이약11cm/재질:금속",
+       "y": 439
+      },
+      {
+       "conf": 0.987,
+       "text": "르미에 라벨이 부착되어 있는 캔들 전용 집게로서",
+       "y": 887
+      },
+      {
+       "conf": 0.976,
+       "text": "캔들 사용시 나오는 이물질들을 손쉽게 제거할 수 있습니다.",
+       "y": 928
+      }
+     ],
+     "y0": 0,
+     "y1": 1050
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 871901,
+   "height": 1884,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210506_99/1620276703956CHAic_PNG/pillar_17.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.883,
+       "text": "PREMIUM S CE N T E D C ANDL E",
+       "y": 153
+      },
+      {
+       "conf": 0.938,
+       "text": "im",
+       "y": 215
+      },
+      {
+       "conf": 0.96,
+       "text": "IMCANDLE / LUMIE",
+       "y": 288
+      },
+      {
+       "conf": 0.971,
+       "text": "정성껏,정직하게",
+       "y": 343
+      },
+      {
+       "conf": 0.969,
+       "text": "르미에 아로마캔들은 캔들 제조 전문기업 (주)아이엠캔들이",
+       "y": 483
+      },
+      {
+       "conf": 0.976,
+       "text": "오랜 기술력과 최상의 원료로 정성껏,정직하게 생산하는",
+       "y": 525
+      },
+      {
+       "conf": 0.979,
+       "text": "자랑스러운대한민국캔들입니다.",
+       "y": 563
+      },
+      {
+       "conf": 0.951,
+       "text": "LUMIE CANDLE",
+       "y": 951
+      },
+      {
+       "conf": 0.848,
+       "text": "FRESR",
+       "y": 1006
+      },
+      {
+       "conf": 0.989,
+       "text": "AIR",
+       "y": 1022
+      },
+      {
+       "conf": 0.917,
+       "text": "LUMIE' CANDLE",
+       "y": 1441
+      },
+      {
+       "conf": 0.968,
+       "text": "It'sangdle using pure essential and premium fragrance oils.",
+       "y": 1478
+      },
+      {
+       "conf": 0.991,
+       "text": "CANDLE",
+       "y": 1641
+      },
+      {
+       "conf": 0.989,
+       "text": "DIFFUSER",
+       "y": 1654
+      },
+      {
+       "conf": 0.979,
+       "text": "ROOMSPRAY",
+       "y": 1668
+      },
+      {
+       "conf": 0.994,
+       "text": "TEALIGHT",
+       "y": 1683
+      },
+      {
+       "conf": 0.985,
+       "text": "HOLDER",
+       "y": 1696
+      },
+      {
+       "conf": 0.557,
+       "text": "iM",
+       "y": 1731
+      },
+      {
+       "conf": 0.995,
+       "text": "IMCANDLE",
+       "y": 1773
+      }
+     ],
+     "y0": 0,
+     "y1": 1884
+    }
+   ],
+   "status": "read",
+   "width": 860
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:5569649053",
+ "links_sha256": "a65713728f140000cd7b5a22c58734155d5006b25d9adfa9fddd327168204c14",
+ "product_id": "5569649053",
+ "seconds": 34.6,
+ "skipped": []
+}

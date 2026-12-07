@@ -514,6 +514,102 @@ def read_listings(api: Any, store: Any, queries: list[str], category: str, batch
     return mixed, listings, dict(screen.counts)
 
 
+# the owner, 2026-12-06: these shops take products only from a seller's category opened through its link in the
+# taxonomy tab (NAVER_CATEGORY_SHEET_URL), never from a search query: the tab says which sellers feed which section
+SELLER_CATEGORY_ONLY = frozenset({"chouxcandles"})
+SELLER_CATEGORY_PAUSE = 20                  # seconds between two categories' listings (COLLECT.md: one at a time)
+
+
+def category_listing(api: Any, link: str) -> dict:
+    """Every page of a seller's category (store_preview.category_listing, through /stores/page)."""
+    from store_preview import category_listing as read
+    return read(api, link)
+
+
+def seller_row(product: dict, report: dict, namespace: str) -> dict:
+    """A product of a seller's category page as a listing row (the search row's fields: the store's id is its
+    channel number), with the category it was read from (`seller_category`, for the placement)."""
+    from listing_filter import source_key
+    store = product.get("store") or {}
+    category = report.get("category") or {}
+    row = {"product_id": str(product.get("id") or ""), "link": product.get("link"), "name": product.get("name"),
+           "store": {"name": store.get("name"), "slug": store.get("slug"), "link": store.get("link"),
+                     "channel_no": str(store.get("id") or "")},
+           "pricing": product.get("pricing"), "category_id": str((product.get("category") or {}).get("id") or ""),
+           "reviews": product.get("reviews"), "stock_quantity": product.get("stock_quantity"),
+           "image": (product.get("images") or [None])[0], "is_ad": False, "query": None,
+           "seller_category": {"link": category.get("link") or report.get("url"), "id": report.get("category_id"),
+                               "name": category.get("name"), "store": store.get("slug")}}
+    return {**row, "key": source_key(row, namespace) or ""}
+
+
+def read_seller_categories(api: Any, store: Any, links: list[Any], category: str, skip: set[str], known: set[str],
+                           leaf: str | None = None, pause: float | None = None, section: str | None = None
+                           ) -> tuple[list[dict], list[dict], dict]:
+    """Every seller category's whole listing, one at a time with a pause, screened as read_listings does; a link the
+    server did not open from the taxonomy tab (`opened_via` other than category_sheet) gives no row. A link is a
+    string (taken whole) or a taxonomy_tab source ({link, whole, ...}): a source not taken whole gives only the titles
+    with the section's word (`not_section` otherwise). The categories alternated. -> (rows, listings, screen counts)."""
+    import taxonomy_tab
+    from deferred_log import DeferredLog
+    from listing_filter import Screen
+    from shopify_catalog import ShopCatalog
+    screen = Screen(category, store.shopify.namespace, ShopCatalog(store).keys(), DeferredLog(store.id.value).blocked(),
+                    leaf=leaf)
+    wait = SELLER_CATEGORY_PAUSE if pause is None else pause
+    by_link: list[list[dict]] = []
+    seen, listings = set(skip), []
+    for n, given in enumerate(links):
+        source = given if isinstance(given, dict) else {"link": given, "whole": True}
+        link, whole = source["link"], bool(source.get("whole", True))
+        if n and wait:
+            time.sleep(wait)
+        report = category_listing(api, link)
+        products = report.get("products") or []
+        entry = {"seller_category": link, "status": "done" if report.get("complete") else "stopped",
+                 "has_more": False, "products": len(products),
+                 "stop": None if report.get("complete") else report.get("stop_reason")}
+        if isinstance(given, dict):
+            entry.update(store=source.get("store"), name=source.get("name"), whole=whole)
+        rows: list[dict] = []
+        if report.get("opened_via") != "category_sheet":
+            entry.update(status="stopped", stop=f"opened via {report.get('opened_via')}, not the taxonomy tab: add "
+                         "the category's row to the tab (NAVER_CATEGORY_SHEET_URL)")
+            print(f"warning: {link}: {entry['stop']}; none of its products taken")
+            products = []
+        elif entry["stop"]:
+            print(f"warning: the seller category {link} stopped: {entry['stop']} (its products so far kept)")
+        for product in products:
+            row = seller_row(product, report, store.shopify.namespace)
+            if section:
+                row["section"] = section
+            if not whole and not taxonomy_tab.fits(store.id.value, section or "", row["name"] or ""):
+                screen.counts["not_section"] += 1
+                continue
+            key = row["key"]
+            if key and screen.reason(row) is None and row["product_id"] not in known and key not in seen:
+                seen.add(key)
+                rows.append(row)
+        listings.append(entry)
+        by_link.append(rows)
+    mixed = [r for group in zip(*by_link) for r in group] + [r for g in by_link for r in g[min(map(len, by_link), default=0):]]
+    return mixed, listings, dict(screen.counts)
+
+
+def _source_stop(shop: str, queries: list[str] | None, seller_categories: list[str] | None,
+                 section: str | None = None) -> str | None:
+    """Why the job's source is refused before any call, or None."""
+    if sum(map(bool, (queries, seller_categories, section))) > 1:
+        return "stop: --section, --seller-category and --query: one source, one or the other"
+    if shop in SELLER_CATEGORY_ONLY and queries:
+        return (f"stop: {shop} takes products only from seller categories of the taxonomy tab (the owner "
+                "2026-12-06): --section <section> (every source of the tab) or --seller-category <the tab's link>, "
+                "no --query")
+    if not (queries or seller_categories or section):
+        return "stop: a source: --section, --seller-category or --query"
+    return None
+
+
 def more_batches(listings: list[dict], batches: int, cap: int = MAX_BATCHES) -> int | None:
     """The next listing depth to try when there are too few rows: double, while any listing has more; else None."""
     if batches >= cap or not any(x.get("has_more") and x.get("status") == "done" for x in listings):
@@ -558,10 +654,25 @@ def cmd_new(args: argparse.Namespace) -> int:
         print("stop: --all and --count: one or the other")
         return 2
     store = get_store()
-    stop = _preflight(store.id.value, args.category, getattr(args, "leaf", None))   # before any call or file
+    section = getattr(args, "section", None)
+    stop = (_source_stop(store.id.value, args.query, args.seller_category, section)
+            or _preflight(store.id.value, args.category, getattr(args, "leaf", None)))   # before any call or file
     if stop:
         print(stop)
         return 2
+    picked: list[Any] = list(args.seller_category or [])
+    left: list[dict] = []
+    if section:                                           # 2026-12-06: every source of the section, from the tab
+        import taxonomy_tab
+        try:
+            picked, left = taxonomy_tab.sources(taxonomy_tab.load(), store.id.value, section)
+        except taxonomy_tab.SectionMissing as e:
+            print(f"stop: {e}")
+            return 2
+        print(f"section {section}: {len(picked)} sources from the taxonomy tab "
+              f"({sum(not s['whole'] for s in picked)} general: only the section's titles)")
+        for s in left:
+            print(f"  left: {s['store']} / {s['name']}: {s['why']} ({s['link']})")
     api = NaverApiClient()
     if not _leaf_ok(args):
         return 2
@@ -570,6 +681,10 @@ def cmd_new(args: argparse.Namespace) -> int:
     known = known_ids() if args.exclude_known else set()
     batches = args.batches
     while True:
+        if picked or section:                             # read whole: no deeper batches
+            rows, listings, counts = read_seller_categories(api, store, picked, args.category, set(), known,
+                                                            getattr(args, "leaf", None), section=section)
+            break
         rows, listings, counts = read_listings(api, store, args.query, args.category, batches, set(), known,
                                                getattr(args, "leaf", None))
         nxt = more_batches(listings, batches) if args.count and len(rows) < args.count else None
@@ -581,7 +696,7 @@ def cmd_new(args: argparse.Namespace) -> int:
     job_id = f"{store.id.value}-{args.category}-{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}"
     folder = os.path.join(JOBS_ROOT, job_id)
     os.makedirs(folder)
-    meta: JobMeta = {"shop": store.id.value, "category": args.category, "queries": args.query,
+    meta: JobMeta = {"shop": store.id.value, "category": args.category, "queries": args.query or [],
             "paid": args.paid or args.paid_variants, "paid_variants": args.paid_variants,
             "reviews": args.reviews, "shops_root": shops_root, "created_at": _now(), "count": args.count,
             "batches": batches, "listings": listings, "screen": counts, "excluded_known": len(known),
@@ -594,11 +709,17 @@ def cmd_new(args: argparse.Namespace) -> int:
         meta["draft"] = True
     if getattr(args, "leaf", None):                       # 2026-11-22: one section of a category with several
         meta["leaf"] = args.leaf
+    if picked or section:                                 # 2026-12-06: the taxonomy tab's links (chouxcandles)
+        meta["seller_categories"] = [x["link"] if isinstance(x, dict) else x for x in picked]
+    if section:
+        meta["section"] = section
+        meta["sources_left"] = left
     if args.dedupe != "off":                              # 2026-11-15: off writes no key (job.json as before)
         meta["dedupe"] = args.dedupe
     write_atomic(os.path.join(folder, "job.json"), json.dumps(meta, ensure_ascii=False, indent=1))
     write_atomic(os.path.join(folder, "listing.jsonl"), "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
-    print(f"job {job_id}: {len(rows)} products ({batches} batches a query; screen: {counts}; known left out: "
+    source = (f"{len(picked)} seller categories" if picked or section else f"{batches} batches a query")
+    print(f"job {job_id}: {len(rows)} products ({source}; screen: {counts}; known left out: "
           f"{len(known)})")
     _draft_first_line(args.publish, store.id.value, args.category, getattr(args, "draft", False))
     return 0
@@ -606,7 +727,10 @@ def cmd_new(args: argparse.Namespace) -> int:
 
 def refresh(job: Job, api: Any, store: Any, need: int) -> int:
     """`need` more products for the job (0: all there are): the listings again, deeper (more_batches), rows not in
-    the job appended. -> how many were added (0: the listings have no more)."""
+    the job appended. -> how many were added (0: the listings have no more; a job of seller categories read them
+    whole at `new`)."""
+    if job.meta.get("seller_categories"):
+        return 0
     batches = more_batches(job.meta.get("listings") or [], job.meta.get("batches") or 2, batch_cap(job.meta))
     if batches is None:
         return 0
@@ -1724,7 +1848,8 @@ def cmd_scroll(args: argparse.Namespace) -> int:
             print("stop: --describe needs --publish (a job without publication: describe.py <shop> after it)")
             return 2
         shop = get_store().id.value
-        stop = _preflight(shop, args.category, getattr(args, "leaf", None))   # before the lock and the job folder
+        stop = (_source_stop(shop, [args.query], None) if shop in SELLER_CATEGORY_ONLY   # a query-only command
+                else _preflight(shop, args.category, getattr(args, "leaf", None)))   # before the lock and the folder
         if stop:
             print(stop)
             return 2
@@ -2161,7 +2286,13 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="A job: one listing, one product at a time to prepared.")
     sub = p.add_subparsers(dest="cmd", required=True)
     n = sub.add_parser("new")
-    n.add_argument("--query", action="append", required=True, help="a listing query; twice for two (alternated)")
+    n.add_argument("--query", action="append", help="a listing query; twice for two (alternated)")
+    n.add_argument("--section", help="a menu section of the shop (its tag <shop>:leaf:<section>): every ready "
+                   "source of it in the taxonomy tab, read whole, a general category's titles with the section's "
+                   "word only (taxonomy_tab.py; the owner 2026-12-06)")
+    n.add_argument("--seller-category", action="append", help="a seller's category link from the taxonomy tab "
+                   "(NAVER_CATEGORY_SHEET_URL), read whole; several alternated; instead of --query (chouxcandles: "
+                   "the only source, the owner 2026-12-06)")
     n.add_argument("--category", required=True)
     n.add_argument("--count", type=int, default=0, help="keep the first N screened products (0: all of the "
                    "first read)")

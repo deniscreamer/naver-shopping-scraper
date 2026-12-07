@@ -103,7 +103,9 @@ the answer needs the sources compared and the clubs added up ("Which model" belo
   only when it is about the batteries, the review of 2026-11-28: "Not waterproof; includes two AAA batteries" is cut;
   "Batteries not included", "without batteries", "batteries sold separately", "runs on two AAA batteries",
   "battery-free" pass; one battery item hides the whole included list; a product with the note `batteries_removed`
-  also gets the hint "The batteries are taken out before shipping: never say they are included."; the payload adds
+  also gets the hint "The batteries are taken out before shipping: never say they are included." (one with
+  `fire_starters_removed`, 2026-12-07: "Matches and lighters are taken out before shipping: never say they are
+  included or list them among the contents."); the payload adds
   the battery note itself, PUBLISH.md), never a battery against the product's own power (`power.batteries`;
   `describe.battery_contradiction`, the review of the 92 published rangefinders, 2026-11-30: 5826453998 Mileseey
   PF260 is rechargeable but said "Takes one CR2 3V battery (not included)", read from a comparison table's other

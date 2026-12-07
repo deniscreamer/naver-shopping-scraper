@@ -1,6 +1,6 @@
 {
- "about": "Package weight and size averages per leaf category, given by the operator (never made up). A row: category_id, category_name, fields (low / central / high of product_weight_g, package_weight_g, package_length_mm, package_width_mm, package_height_mm), approved_by, approved_at (YYYY-MM-DD), reliability (estimated_average: the weakest level), basis. Optional per row: plausible ({field: {min, max}}: a value outside is not taken); baselines, the operator's amounts for the parts of a set of like items in a container, all of them or no block: item_g (one item), container_g (the container), carton_g (the box and its packing), longest_item_mm (the longest item), length_margin_mm (the box's length over the longest item), sides_mm and sides_with_container_mm (the box's [width, height] without the container and with it), approved_by, approved_at, basis (where each amount comes from). With the block a field the seller does not state is composed from the set's parts, each part from the product's own data when it is there and from the baseline when it is not (product weight = items + container; package weight = product weight + carton_g; package length = longest item + length_margin_mm; width and height = the sides), and the fields' flat averages are the last resort, used when the number of items or the container's state cannot be told; without the block a field is the seller's statement or the flat average. A new or changed row raises version. Optional too: kinds ([{kind, match, alone, always, unless, strong, lofts, fields, basis}]: a kind of product with its own low / central / high, package_measures.default_kind; lofts [min, max]: the variant's own value names that many distinct lofts); compose_by_count (50002783, 2026-11-17: a set's product weight = the clubs' labelled weights summed, or one labelled club weight x the set's count; item_g, writes, confidence, count_from, skip, approved_by, approved_at, basis; description_measures.compose_by_count). Version 7 (2026-11-17): plausible bands of 50002783 and 50002787, kinds two_wedges and four_plus and compose_by_count of 50002783. Version 8 (2026-11-18): the row of 50002784 (chippers, one club in a box), and defaults_version on every row: the version a default of the row carries (table_version, package_measures.row_version), raised only with the row's own fields or kinds; the four rows before carry 7, the version their restamped defaults had, so a new row moves no other product. Version 9 (2026-11-18, the chipper review): row 50002784 measured (product weight 380 / 470 / 560, length low 920, plausible product weight 300-650) and its defaults_version 9; the other rows keep 7. Version 10 (2026-11-18, the review of the 100-chipper scroll): bands only for 50002784 (product weight 350-600, package weight 350-5000, length 850-1500); its defaults_version stays 9, so no default is restamped. Version 11 (2026-11-19): the row of 50002797 (women's golf knit cardigans, a folded garment in a mailer; the owner's values), its defaults_version 11; the other rows keep theirs. Version 12 (2026-11-20): kind insulated of 50002797 (a windproof-lined, down or padded knit: 0.7 kg, 30 x 24 x 6 cm), its defaults_version 12; the other rows keep theirs. Version 13 (2026-11-20): the row of 50002798 (women's golf windbreakers, a folded jumper in a mailer; the knit's values on the owner's delegation) with its kind insulated, its defaults_version 13; the other rows keep theirs. Version 14 (2026-11-21): the row of 50002799 (재킷, the same section as 50002798: its values and kind insulated), its defaults_version 14; the other rows keep theirs. Version 15 (2026-11-21): the row of 50002796 (women's long-sleeve golf tops, a folded top in the knit's mailer: product 120 / 250 / 600 g, package 300 / 350 / 800 g, the windbreakers' box and kind insulated), its defaults_version 15; the other rows keep theirs. Version 16 (2026-11-22): the row of 50002802 (women's golf skirts and culottes, a folded skirt in the tops' mailer: product 120 / 200 / 500 g, the tops' package and kind insulated), its defaults_version 16; the other rows keep theirs. Version 17 (2026-11-23): the row of 50002801 (golf trousers, men's and women's, a folded pair in the tops' mailer: product 250 / 380 / 700 g, package 350 / 480 / 900 g, the skirts' kind insulated), its defaults_version 17; the other rows keep theirs. Version 18 (2026-11-24): the row of 50002816 (golf rainwear: a rain coat in a mailer, kinds suit and light), its defaults_version 18. Version 19 (2026-11-25, the pilot review): its values reviewed, defaults_version 19. Version 20 (2026-11-25, the owner: 'Все рекомендации'): 50002816's kind suit no longer taken from a seller's search keyword (레인슈트 beside one coat or cape, 선물세트, 웨이스트백 세트, a variant '레인슈트 미선택'): a kind's words only, no number moved, so its defaults_version stays 19 as version 10's bands kept 9 (a raise would restamp 37 rainwear products' defaults 19 -> 20 with no number changed, and the stamp travels in the package metafield); a variant whose kind changes carries the version-19 numbers of its new kind. The other rows keep theirs. Version 23 (2026-11-27, the review of 223 live golf shoes): the optional `pair_of` block of 50001740 (item, carton_g, one_g, pair_g, approved_by, approved_at, basis; description_measures.pair_weight, checked by check_pair_of): the item is sold as a pair, its stated weight one item's (x2) or the pair's by its words, else by its band (one_g one item, pair_g a pair, between them nothing), read for the whole product; the package weight the pair + carton_g. No number moved: the row's defaults_version stays 21. Version 24 (2026-11-27): 50001740's box from retail package sizes, 37 x 23 x 14 cm (was 34 x 23 x 13), its defaults_version 24; the other rows keep theirs. Version 25 (2026-11-28): the row of 50002793 (golf travel covers: a soft cover folded in a mailer, kind wheeled), its defaults_version 25; the other rows keep theirs. Version 26 (2026-11-28, the travel covers' pilot of 5): 50002793's soft cover restamped from the covers' stated weights and package, a 38 x 28 x 8 cm mailer, 850 g; its defaults_version 26. Version 27 (2026-11-28, the travel covers' pilot of 30): 50002793's kind wheeled restamped from the Korean wheeled covers' stated weights (PISTOP 6476278408 1,280 g, Cutter & Buck 7820920688 1.5 kg, on a 35 x 20-21 cm wheel base: 40 x 25 x 25 cm, 1.8 kg; was a padded cover's 56 x 46 x 24 cm, 4 kg) and the new kind wheeled_padded, read first, keeping the padded box for Bag Boy's T-series (백보이 / 백 보이 / Bag Boy as a word and a T model code: T500 6255992132, whose title never names its wheels, T750 7640257416 of the probe); its defaults_version 27, the soft numbers unmoved. Version 28 (2026-11-28, the owner: ShopNShip ships in a box, 'отправляет в коробке'): a soft item's default is a box trimmed to the item as folded, about 1 cm of wall, never a mailer. ShopNShip repacks 'by minimising the height of the package' and 'trimming the existing box', a box or a polybag only on consolidation (https://shopnship.co.kr/en/service/method.php), and accepts no customer packing instructions (https://shopnship.co.kr/en/help/faq.php?cate=3); FedEx bills the volume at the divisor 5000 per kg (https://www.fedex.com/en-vn/customer-support/faq/invoices-and-payments/fees-and-charges/calculate-dimensional-weight.html); all read 2026-11-28. The central boxes: 50002797, 50002798, 50002799 31 x 26 x 8 cm; 50002796, 50002802 31 x 26 x 5 cm; 50002801 31 x 26 x 6 cm; kind insulated on every apparel row 33 x 27 x 10 cm; 50002816 31 x 26 x 6 cm, suit 33 x 27 x 10 cm, light 26 x 21 x 5 cm; low and high moved by the same amounts; the package weight + 150 g of carton (low, central and high), the product weight unchanged; these rows' defaults_version 28. 50001740 and 50002791 are boxes already; 50002793 keeps its numbers and its defaults_version 27, only the word 'mailer' in its basis is now 'box'. Estimates, not measured: to restamp from the first apparel invoices. Version 29 (2026-11-28, the owner: a multi-pack, 1+1 or N pieces, is sold as listed): the optional row key `unit`, \"piece\" (the default, every row without it) or \"set\" (50002788, 50002670, 50002783, 50002787: a set or a club, whose 'N개 / N팩 / N개입' count clubs, so only an a+b token such as 1+1 counts a pack there); package_measures.pack_count reads it, pack_of gives a piece row's n pieces one carton (the product weight x n, the package + (n - 1) x the product, the shortest side x n), a set row ships n boxes (shop_pricing.quote). No number moved: every row keeps its defaults_version. Version 30 (2026-11-28, the review of version 28): the folded-garment rows (50002797, 50002798, 50002799, 50002796, 50002802, 50002801) take a stated package weight up to 1350 g, the heaviest box each prices (the insulated kind's high), not 1500 g: a cross-sold golf-ball box's \"1.4kg\" on three tops' pages (13762280030, 9177463189, 5561386140) and two trousers' (11017948766, 5815131892) was taken as the garment's package. A band only: every row keeps its defaults_version. Version 31 (2026-11-29): the row of 50002790 (golf Boston bags with a shoe compartment: a semi-rigid bag in a carton trimmed to it, 50 x 30 x 22 cm, 1.7 kg; the agent's), its defaults_version 31; the other rows keep theirs. Version 32 (2026-11-29, the Boston bags' pilot of 5): 50002790's default box 52 x 32 x 27 cm (was 50 x 30 x 22) from the four bags whose pages state the body, and its own_box block (the body + 3 cm in length + 2 cm a side, the bag + 0.5 kg of carton); its defaults_version 32; the other rows keep theirs. Version 34 (2026-12-01): the row of 50002819 (character and novelty golf head covers: one plush or knit driver cover in a box trimmed to it, 27 x 18 x 10 cm, 350 g, kinds iron_set and set, unit set; the agent's on the owner's delegation, no page read: a captcha stopped the probe), its defaults_version 34; the other rows keep theirs. Version 36 (2026-12-02, the character headcovers' pilot of 30): 50002819's kind iron_set no longer takes a single cover (낱개, 단품, 1개, 1pcs: 5892317060, a 3,500 KRW wedge cover billed at the iron set's 1.5 kg step), small_cover takes an iron or wedge cover too and a variant that names only a wood, hybrid or putter cover of a driver listing (`alone`: 11751741734's 유틸커버 option), and the new kind plush, read last: a plush or doll driver cover, 30 x 22 x 15 cm, 450 g (6242738961's stated 26 x 20 x 20 cm); its defaults_version 36; the other rows keep theirs.",
- "version": 37,
+ "about": "Package weight and size averages per leaf category, given by the operator (never made up). A row: category_id, category_name, fields (low / central / high of product_weight_g, package_weight_g, package_length_mm, package_width_mm, package_height_mm), approved_by, approved_at (YYYY-MM-DD), reliability (estimated_average: the weakest level), basis. Optional per row: plausible ({field: {min, max}}: a value outside is not taken); baselines, the operator's amounts for the parts of a set of like items in a container, all of them or no block: item_g (one item), container_g (the container), carton_g (the box and its packing), longest_item_mm (the longest item), length_margin_mm (the box's length over the longest item), sides_mm and sides_with_container_mm (the box's [width, height] without the container and with it), approved_by, approved_at, basis (where each amount comes from). With the block a field the seller does not state is composed from the set's parts, each part from the product's own data when it is there and from the baseline when it is not (product weight = items + container; package weight = product weight + carton_g; package length = longest item + length_margin_mm; width and height = the sides), and the fields' flat averages are the last resort, used when the number of items or the container's state cannot be told; without the block a field is the seller's statement or the flat average. A new or changed row raises version. Optional too: kinds ([{kind, match, alone, always, unless, strong, lofts, fields, basis}]: a kind of product with its own low / central / high, package_measures.default_kind; lofts [min, max]: the variant's own value names that many distinct lofts); compose_by_count (50002783, 2026-11-17: a set's product weight = the clubs' labelled weights summed, or one labelled club weight x the set's count; item_g, writes, confidence, count_from, skip, approved_by, approved_at, basis; description_measures.compose_by_count). Version 7 (2026-11-17): plausible bands of 50002783 and 50002787, kinds two_wedges and four_plus and compose_by_count of 50002783. Version 8 (2026-11-18): the row of 50002784 (chippers, one club in a box), and defaults_version on every row: the version a default of the row carries (table_version, package_measures.row_version), raised only with the row's own fields or kinds; the four rows before carry 7, the version their restamped defaults had, so a new row moves no other product. Version 9 (2026-11-18, the chipper review): row 50002784 measured (product weight 380 / 470 / 560, length low 920, plausible product weight 300-650) and its defaults_version 9; the other rows keep 7. Version 10 (2026-11-18, the review of the 100-chipper scroll): bands only for 50002784 (product weight 350-600, package weight 350-5000, length 850-1500); its defaults_version stays 9, so no default is restamped. Version 11 (2026-11-19): the row of 50002797 (women's golf knit cardigans, a folded garment in a mailer; the owner's values), its defaults_version 11; the other rows keep theirs. Version 12 (2026-11-20): kind insulated of 50002797 (a windproof-lined, down or padded knit: 0.7 kg, 30 x 24 x 6 cm), its defaults_version 12; the other rows keep theirs. Version 13 (2026-11-20): the row of 50002798 (women's golf windbreakers, a folded jumper in a mailer; the knit's values on the owner's delegation) with its kind insulated, its defaults_version 13; the other rows keep theirs. Version 14 (2026-11-21): the row of 50002799 (재킷, the same section as 50002798: its values and kind insulated), its defaults_version 14; the other rows keep theirs. Version 15 (2026-11-21): the row of 50002796 (women's long-sleeve golf tops, a folded top in the knit's mailer: product 120 / 250 / 600 g, package 300 / 350 / 800 g, the windbreakers' box and kind insulated), its defaults_version 15; the other rows keep theirs. Version 16 (2026-11-22): the row of 50002802 (women's golf skirts and culottes, a folded skirt in the tops' mailer: product 120 / 200 / 500 g, the tops' package and kind insulated), its defaults_version 16; the other rows keep theirs. Version 17 (2026-11-23): the row of 50002801 (golf trousers, men's and women's, a folded pair in the tops' mailer: product 250 / 380 / 700 g, package 350 / 480 / 900 g, the skirts' kind insulated), its defaults_version 17; the other rows keep theirs. Version 18 (2026-11-24): the row of 50002816 (golf rainwear: a rain coat in a mailer, kinds suit and light), its defaults_version 18. Version 19 (2026-11-25, the pilot review): its values reviewed, defaults_version 19. Version 20 (2026-11-25, the owner: 'Все рекомендации'): 50002816's kind suit no longer taken from a seller's search keyword (레인슈트 beside one coat or cape, 선물세트, 웨이스트백 세트, a variant '레인슈트 미선택'): a kind's words only, no number moved, so its defaults_version stays 19 as version 10's bands kept 9 (a raise would restamp 37 rainwear products' defaults 19 -> 20 with no number changed, and the stamp travels in the package metafield); a variant whose kind changes carries the version-19 numbers of its new kind. The other rows keep theirs. Version 23 (2026-11-27, the review of 223 live golf shoes): the optional `pair_of` block of 50001740 (item, carton_g, one_g, pair_g, approved_by, approved_at, basis; description_measures.pair_weight, checked by check_pair_of): the item is sold as a pair, its stated weight one item's (x2) or the pair's by its words, else by its band (one_g one item, pair_g a pair, between them nothing), read for the whole product; the package weight the pair + carton_g. No number moved: the row's defaults_version stays 21. Version 24 (2026-11-27): 50001740's box from retail package sizes, 37 x 23 x 14 cm (was 34 x 23 x 13), its defaults_version 24; the other rows keep theirs. Version 25 (2026-11-28): the row of 50002793 (golf travel covers: a soft cover folded in a mailer, kind wheeled), its defaults_version 25; the other rows keep theirs. Version 26 (2026-11-28, the travel covers' pilot of 5): 50002793's soft cover restamped from the covers' stated weights and package, a 38 x 28 x 8 cm mailer, 850 g; its defaults_version 26. Version 27 (2026-11-28, the travel covers' pilot of 30): 50002793's kind wheeled restamped from the Korean wheeled covers' stated weights (PISTOP 6476278408 1,280 g, Cutter & Buck 7820920688 1.5 kg, on a 35 x 20-21 cm wheel base: 40 x 25 x 25 cm, 1.8 kg; was a padded cover's 56 x 46 x 24 cm, 4 kg) and the new kind wheeled_padded, read first, keeping the padded box for Bag Boy's T-series (백보이 / 백 보이 / Bag Boy as a word and a T model code: T500 6255992132, whose title never names its wheels, T750 7640257416 of the probe); its defaults_version 27, the soft numbers unmoved. Version 28 (2026-11-28, the owner: ShopNShip ships in a box, 'отправляет в коробке'): a soft item's default is a box trimmed to the item as folded, about 1 cm of wall, never a mailer. ShopNShip repacks 'by minimising the height of the package' and 'trimming the existing box', a box or a polybag only on consolidation (https://shopnship.co.kr/en/service/method.php), and accepts no customer packing instructions (https://shopnship.co.kr/en/help/faq.php?cate=3); FedEx bills the volume at the divisor 5000 per kg (https://www.fedex.com/en-vn/customer-support/faq/invoices-and-payments/fees-and-charges/calculate-dimensional-weight.html); all read 2026-11-28. The central boxes: 50002797, 50002798, 50002799 31 x 26 x 8 cm; 50002796, 50002802 31 x 26 x 5 cm; 50002801 31 x 26 x 6 cm; kind insulated on every apparel row 33 x 27 x 10 cm; 50002816 31 x 26 x 6 cm, suit 33 x 27 x 10 cm, light 26 x 21 x 5 cm; low and high moved by the same amounts; the package weight + 150 g of carton (low, central and high), the product weight unchanged; these rows' defaults_version 28. 50001740 and 50002791 are boxes already; 50002793 keeps its numbers and its defaults_version 27, only the word 'mailer' in its basis is now 'box'. Estimates, not measured: to restamp from the first apparel invoices. Version 29 (2026-11-28, the owner: a multi-pack, 1+1 or N pieces, is sold as listed): the optional row key `unit`, \"piece\" (the default, every row without it) or \"set\" (50002788, 50002670, 50002783, 50002787: a set or a club, whose 'N개 / N팩 / N개입' count clubs, so only an a+b token such as 1+1 counts a pack there); package_measures.pack_count reads it, pack_of gives a piece row's n pieces one carton (the product weight x n, the package + (n - 1) x the product, the shortest side x n), a set row ships n boxes (shop_pricing.quote). No number moved: every row keeps its defaults_version. Version 30 (2026-11-28, the review of version 28): the folded-garment rows (50002797, 50002798, 50002799, 50002796, 50002802, 50002801) take a stated package weight up to 1350 g, the heaviest box each prices (the insulated kind's high), not 1500 g: a cross-sold golf-ball box's \"1.4kg\" on three tops' pages (13762280030, 9177463189, 5561386140) and two trousers' (11017948766, 5815131892) was taken as the garment's package. A band only: every row keeps its defaults_version. Version 31 (2026-11-29): the row of 50002790 (golf Boston bags with a shoe compartment: a semi-rigid bag in a carton trimmed to it, 50 x 30 x 22 cm, 1.7 kg; the agent's), its defaults_version 31; the other rows keep theirs. Version 32 (2026-11-29, the Boston bags' pilot of 5): 50002790's default box 52 x 32 x 27 cm (was 50 x 30 x 22) from the four bags whose pages state the body, and its own_box block (the body + 3 cm in length + 2 cm a side, the bag + 0.5 kg of carton); its defaults_version 32; the other rows keep theirs. Version 34 (2026-12-01): the row of 50002819 (character and novelty golf head covers: one plush or knit driver cover in a box trimmed to it, 27 x 18 x 10 cm, 350 g, kinds iron_set and set, unit set; the agent's on the owner's delegation, no page read: a captcha stopped the probe), its defaults_version 34; the other rows keep theirs. Version 36 (2026-12-02, the character headcovers' pilot of 30): 50002819's kind iron_set no longer takes a single cover (낱개, 단품, 1개, 1pcs: 5892317060, a 3,500 KRW wedge cover billed at the iron set's 1.5 kg step), small_cover takes an iron or wedge cover too and a variant that names only a wood, hybrid or putter cover of a driver listing (`alone`: 11751741734's 유틸커버 option), and the new kind plush, read last: a plush or doll driver cover, 30 x 22 x 15 cm, 450 g (6242738961's stated 26 x 20 x 20 cm); its defaults_version 36; the other rows keep theirs. Version 38 (2026-12-06, the owner: 'Approve, write the row'): the row of 50003353 (candles, Choux Candles), unit piece: one piece as packed for a shared carton, the sets of n made from it by set_pricing.carton; its own fields a figural or tree pillar candle, kinds seller_set (the seller's own set of different candles, the whole set's fields), container (glass, jar, tin), taper, pillar and mini; from the Christmas section's 15 pages read by a click and the OCR of their description images; its defaults_version 38; the other rows keep theirs.",
+ "version": 38,
  "rows": [
   {
    "category_id": "50002788",
@@ -1623,6 +1623,220 @@
     }
    ],
    "basis": "2026-12-01 (Character & Novelty Headcovers, the agent's on the owner's delegation, ONBOARDING.md E1; LOW confidence, no page read: Naver's captcha stopped the probe of 2026-12-01; to review on the pilots of 5 and 30): one character or novelty club cover, mostly a plush or knit driver cover (a putter or utility cover lighter), 180 g, in a box trimmed to it, 27 x 18 x 10 cm, 350 g (0.97 kg by volume: the 1 kg step; 28 cm would bill the 1.5 kg one, W15,000 -> $129 against $119, W59,000 -> $179 against $169). unit set: the leaf's 'N개 세트' / '10p' count the covers of one set (kinds iron_set and set), never N packs; a 1+1 still counts two. 2026-12-02 (the pilot of 5's pages): a driver cover is 32 x 15.5 cm (Collys 13268697570's size table), longer than the 27 cm box: 33 x 16 x 9 cm, 350 g (0.95 kg by volume, still the 1 kg step); a wood, hybrid or putter cover alone is kind small_cover. Table and row 35. 2026-12-03 (the pilot of 100's review, the agent's): a character driver cover is mostly plush: 16 of the pilot's 100 drafts and every reviewer's photo check found a plush or stuffed driver cover in the 33 x 16 x 9 box (its title names no 인형 / 봉제: 13807921358 bear 26.9 x 24.9 cm, 13805562976 wolf, 13912750243 goose, 5682857855 LITE H-353), its delivery under-billed one weight step; of the leaf's 54 drafts in that box, 36 name no material anywhere, 7 a knit / leather one. In doubt the larger box (the owner, 2026-11-11): the row's own fields are now the plush box 30 x 22 x 15 cm, 450 g; a knit, crocheted, leather or neoprene driver cover named so keeps 33 x 16 x 9 cm (kind flat_driver). Table and row 37."
+  },
+  {
+   "category_id": "50003353",
+   "category_name": "가구/인테리어 > 인테리어소품 > 아로마/캔들용품 > 초/향초",
+   "unit": "piece",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 140,
+     "high": 250
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 200,
+     "high": 350
+    },
+    "package_length_mm": {
+     "low": 90,
+     "central": 130,
+     "high": 180
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110
+    }
+   },
+   "reliability": "estimated_average",
+   "defaults_version": 38,
+   "approved_by": "owner",
+   "approved_at": "2026-12-06",
+   "basis": "Choux Candles (the owner, 2026-12-06, 'Approve, write the row'): ONE piece as packed for a shared carton, without a carton of its own (PRICE.md 'Sets': set_pricing.carton makes the set's box and weight of n pieces from it, adding the wrap, the walls and the carton). The row's own fields are a figural or tree pillar candle, read by a click from the Christmas section's seller categories and the OCR of their description images (probe chouxcandles-christmas-20261206, 15 pages): Pepe Mood 4566936876's 15 shapes 110-205 g (cube 140 g, 6 x 6 x 6 cm; most 5-8 x 7.5-14 cm), Ohzeti 7460229681 snowman 150 g 5 x 9.5 cm, Yeseoldam 12641124305 tree 80 g 5.5 x 5.5 x 9 cm, Dear my candle 9455177194's figures 100-110 g 5.5 x 8 x 5.5 cm and 7.5 x 12.5 cm. Sides: the candle or its own gift box (13 x 8 x 8 cm central). The package weight is the candle with what it is sold in (its glass or tin, its own gift box or bag): the gift box's 40-100 g is the agent's estimate, to restamp from the pilot's parcels. Light candles bill by volume (FedEx 5000 cm3 per kg), so the sides weigh more on the price than the weight: 6 of these are a 29 x 20 x 16 cm carton, 1.35 kg, billed 1.86 kg.",
+   "plausible": {
+    "product_weight_g": {
+     "min": 10,
+     "max": 3000
+    },
+    "package_weight_g": {
+     "min": 20,
+     "max": 4000
+    }
+   },
+   "kinds": [
+    {
+     "kind": "seller_set",
+     "match": "(?<!선물)(?<!선물\\s)세트|[2-9]\\s*종|(?i:\\bset\\b)|[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(]|촛대|홀더|(?i:holder)",
+     "unless": "(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)\\b)|\\d\\s*\\+\\s*\\d",
+     "fields": {
+      "product_weight_g": {
+       "low": 100,
+       "central": 250,
+       "high": 600
+      },
+      "package_weight_g": {
+       "low": 200,
+       "central": 400,
+       "high": 900
+      },
+      "package_length_mm": {
+       "low": 120,
+       "central": 170,
+       "high": 270
+      },
+      "package_width_mm": {
+       "low": 100,
+       "central": 150,
+       "high": 200
+      },
+      "package_height_mm": {
+       "low": 70,
+       "central": 100,
+       "high": 150
+      }
+     },
+     "basis": "2026-12-06 (the probe's pages): the seller's own set of different candles (N종, A+B, 세트), sold as listed, never multiplied, its fields the whole set's: Dear my candle 6016596545 100 g in a 17 x 11 x 7 cm box, 9455177194 200 g in 15 x 15 x 10 cm (its S / L boxes 16 x 9 x 18 and 26 x 15 x 27 cm the high), Cellarmoon 7644215491 two bears in a 25 x 32 cm bag. Not a set: '[선물세트]' alone (Cellarmoon's single bear in a gift box: the piece's own box) and a count (N개 세트, 1+1, 2+1: package_measures.pack_count multiplies the piece; the seller's set made of N of one candle). A candle with its holder (촛대, 홀더: '나팔꽃 유리 촛대 + 테이퍼 캔들', '눈사람 허그 홀더 ... 미니 테이퍼 유리 촛대') is such a set too, never the glass kind."
+    },
+    {
+     "kind": "container",
+     "match": "글라스|유리|컨테이너|(?<![가-힣])틴|틴\\s*케이스|자\\s*캔들|병\\s*캔들|(?i:glass|jar|tin\\b|container)",
+     "fields": {
+      "product_weight_g": {
+       "low": 100,
+       "central": 450,
+       "high": 1800
+      },
+      "package_weight_g": {
+       "low": 150,
+       "central": 550,
+       "high": 2200
+      },
+      "package_length_mm": {
+       "low": 70,
+       "central": 110,
+       "high": 160
+      },
+      "package_width_mm": {
+       "low": 70,
+       "central": 100,
+       "high": 140
+      },
+      "package_height_mm": {
+       "low": 50,
+       "central": 100,
+       "high": 140
+      }
+     },
+     "basis": "2026-12-06 (few pages: to add 2-3 by a click before the pilot): a candle in glass, a jar or a tin, its vessel in the weight: Santa Maria Novella 13848399521 250 g of wax in a glass with a lid, Presh 7738693152 a 60 g tin 6.3 cm across (its 220 g and 600 g siblings on the same page), the price fixture's soy jar 450 g in 12 x 11 x 11 cm (fixtures/sets/candles.json). These bill by weight, not by volume. The package weight is the candle with what it is sold in (its glass or tin, its own gift box or bag): the gift box's 40-100 g is the agent's estimate, to restamp from the pilot's parcels. 2026-12-06 (the owner: 'Yes, update the row'; 6 more pages read by a click from the jar and pillar sections): the high raised for a 1000 g jar (Candle Department 4508672223 '1000ml', Ein.D 7053390012 '대왕 캔들 1000g': 1000 g of wax and its glass, about 1.5 kg) to 1800 g, 2200 g with the package; the central unmoved (the 7 vessels' median about 260 g: 247 candle 5325038294 270 g 8.5 x 7.3 cm, Cellarmoon 8294209584 65-70 g 6.5 x 9.5 cm). Its `spec` 형태: 컨테이너: Naver's spec row says a vessel the title may not (4508672223, 7053390012, 8294209584 '메리고 카네이션 캔들', 7738693152: all 컨테이너형; the figures 필라형, the tealight trees 보티브형).",
+     "unless": "촛대|홀더|(?i:holder)",
+     "spec": {
+      "형태": "컨테이너"
+     }
+    },
+    {
+     "kind": "taper",
+     "match": "테이퍼|막대\\s*초|롱\\s*캔들|(?i:taper)",
+     "fields": {
+      "product_weight_g": {
+       "low": 30,
+       "central": 55,
+       "high": 90
+      },
+      "package_weight_g": {
+       "low": 40,
+       "central": 70,
+       "high": 120
+      },
+      "package_length_mm": {
+       "low": 180,
+       "central": 230,
+       "high": 300
+      },
+      "package_width_mm": {
+       "low": 20,
+       "central": 30,
+       "high": 45
+      },
+      "package_height_mm": {
+       "low": 20,
+       "central": 30,
+       "high": 45
+      }
+     },
+     "basis": "2026-12-06: one taper candle: Pepe Mood 4745663574 about 2 cm across, 21 cm high, about 53 g (its page); siwol_hyang 4801251021 states only its shopping bags. Length: the candle + its sleeve."
+    },
+    {
+     "kind": "pillar",
+     "match": "필라|(?i:pillar)",
+     "fields": {
+      "product_weight_g": {
+       "low": 200,
+       "central": 450,
+       "high": 800
+      },
+      "package_weight_g": {
+       "low": 250,
+       "central": 550,
+       "high": 950
+      },
+      "package_length_mm": {
+       "low": 150,
+       "central": 200,
+       "high": 280
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 75,
+       "high": 100
+      },
+      "package_height_mm": {
+       "low": 60,
+       "central": 75,
+       "high": 100
+      }
+     },
+     "basis": "2026-12-06 (the owner: 'Yes, update the row'): a pillar candle, never a figure's 140 g: Lumie 5569649053 '600g 대용량 필라' about 600 g, 7.5 cm across, 15 cm high; Vermeer 8581331332 Decor Pillar 425 / 518 g, 7 x 19 and 6.5 x 26 cm (their pages, read by a click). Length: the candle + its sleeve."
+    },
+    {
+     "kind": "mini",
+     "match": "미니|초미니|쁘띠|(?i:mini)",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 50,
+       "high": 80
+      },
+      "package_weight_g": {
+       "low": 40,
+       "central": 80,
+       "high": 130
+      },
+      "package_length_mm": {
+       "low": 50,
+       "central": 80,
+       "high": 110
+      },
+      "package_width_mm": {
+       "low": 40,
+       "central": 70,
+       "high": 90
+      },
+      "package_height_mm": {
+       "low": 30,
+       "central": 60,
+       "high": 80
+      }
+     },
+     "basis": "2026-12-06: a small figure: Cellarmoon 9441646283 mini snowman 3 x 4 cm in a 7.5 x 7.5 x 4.2 cm box, Pepe Mood's mini polygon 45 g and star 66 g, Ohzeti 5224132664 small tree 45 g 5.5 x 8 cm, Dear my candle's minis 45-55 g 5 x 5 and 6 x 8.5 cm; the price fixture's mini bear 100 g in 8 x 7 x 7 cm."
+    }
+   ]
   }
  ]
 }

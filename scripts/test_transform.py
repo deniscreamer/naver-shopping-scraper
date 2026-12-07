@@ -921,6 +921,8 @@ def test_a_free_gifts_sizes_are_not_versions_of_the_chipper():
     # a gift beside the club's own axis: one row per loft, its first row (in stock when any row is)
     (["로프트", "증정 장갑"], [("35도", "S", 100, False), ("35도", "M", 100), ("45도", "S", 110), ("45도", "M", 110)],
      ([0], 2)),
+    # a review event's gift (Ohzeti 7460229681, 2026-12-06: 참여(산타모자 증정) / 미참여(모자 미증정)): goes
+    (["향", "리뷰이벤트"], [("C타입", "참여(산타모자 증정)", 100), ("C타입", "미참여(모자 미증정)", 100)], ([0], 1)),
 ])
 def test_which_gift_axes_go(names, rows, kept):
     rows = [{"options": list(r[:len(names)]), "price": r[len(names)],
@@ -1020,6 +1022,16 @@ def test_which_no_choice_values_go(names, rows, kept, said):
     rows = [{"options": list(r) if isinstance(r, tuple) else [r], "price": 100, "is_available": True} for r in rows]
     keep, left, note = transform._drop_no_choice(names, list(range(len(names))), rows)
     assert (keep, len(left)) == kept and (note is not None) == said
+
+
+def test_a_variant_adding_matches_or_a_lighter_goes_when_another_remains():
+    """The owner 2026-12-07 (fire_starters.py): they never ship; every variant with them stays, the note says so."""
+    rows = [{"options": [v], "price": 100, "is_available": True} for v in ("캔들 단품", "캔들+성냥", "라이터추가")]
+    left, note = transform._drop_fire_starter_rows([0], rows)
+    assert [r["options"][0] for r in left] == ["캔들 단품"] and note == "2 variants: 캔들+성냥, 라이터추가"
+    both = [{"options": [v], "price": 100, "is_available": True} for v in ("성냥 포함 A", "성냥 포함 B")]
+    assert transform._drop_fire_starter_rows([0], both) == (both, None)
+    assert transform._drop_fire_starter_rows([0], rows[:1]) == (rows[:1], None)
 
 
 _DGB_TROUSERS = ["베이지M(55)", "베이지L(66)", "베이지XL(77)", "블랙M(55)", "블랙L(66)", "블랙XL(77)"]
@@ -2106,3 +2118,33 @@ def test_a_head_brand_row_counts_only_when_the_title_names_head():
     assert not _HEAD_NAMED.search("골프용품 캐릭터 헤드 카바 선물용 골프 드라이버 커버 할리퀸")
     assert not _HEAD_NAMED.search("핑크 몬스터 드라이버 헤드커버") and not _HEAD_NAMED.search("헤드스피드 드라이버")
     assert _HEAD_NAMED.search("헤드 골프백 캐디백") and _HEAD_NAMED.search("HEAD 스피드 골프 드라이버")
+
+
+# ---- chouxcandles placement inputs (B5 + A3, 2026-12-06): the candle's kind and the taxonomy tab's section
+
+@pytest.mark.parametrize("title, spec_rows, kind", [
+    ("Ein.D 퍼퓸 캔들 대용량 우드심지 유리병 300g", [], "container"),
+    ("캔들백화점 소이캔들 특 대용량 향초 1000ml", [{"label": "형태", "value": "컨테이너형"}], "container"),
+    ("Vermeer 데코 필라캔들 (Decor Pillar Candle)", [], "pillar"),
+    ("크리스마스 테이퍼 캔들 2개입", [], "taper"),
+    ("미니 트리 캔들", [], "mini"),
+    ("크리스마스 트리 캔들 2종 세트", [], "seller_set"),
+    ("곰돌이 산타 캔들", [], None),                       # a figure: no kind, placement's unresolved decides
+])
+def test_a_candle_states_its_kind_for_placement(title, spec_rows, kind):
+    got = transform._measures_kind("50003353", title, spec_rows)
+    assert (got or {}).get("value") == kind
+    if got:
+        assert got["evidence"][0]["source"] == "measures_kind" and got["variants"] == {}
+
+
+def test_only_categories_that_ask_state_a_kind():
+    assert rules_for("chouxcandles").category("50003353").kind_attribute
+    assert not any(c.kind_attribute for c in rules_for("fairwardgolf").categories.values())
+
+
+def test_the_tabs_section_rides_in_the_prepared_source():
+    line = {"key": "cc:naver:100:200", "listing": {"section": "christmas"}, "details": None, "specs": None}
+    got = prepare(line, rules_for("chouxcandles"), "run", 1)
+    assert got["source"]["section"] == "christmas"
+    assert "section" not in prepare({**line, "listing": {}}, rules_for("chouxcandles"), "run", 1)["source"]

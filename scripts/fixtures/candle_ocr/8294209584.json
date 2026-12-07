@@ -1,0 +1,1442 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 1546167,
+   "height": 1445,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240424_126/1713895375543DlPGW_JPEG/KakaoTalk_20240424_025511524.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "Thank you",
+       "y": 80
+      },
+      {
+       "conf": 0.719,
+       "text": "제나시니다",
+       "y": 189
+      },
+      {
+       "conf": 0.813,
+       "text": "그러고사합니다",
+       "y": 202
+      },
+      {
+       "conf": 0.891,
+       "text": "\"Thank you\"",
+       "y": 230
+      },
+      {
+       "conf": 0.96,
+       "text": "for everything",
+       "y": 252
+      }
+     ],
+     "y0": 0,
+     "y1": 1445
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 515883,
+   "height": 1598,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230511_205/1683771592293dpsIn_JPEG/84906946293153955_725648806.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1598
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1789148,
+   "height": 1445,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240424_279/1713895413577dlEot_JPEG/KakaoTalk_20240424_025511524_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.55,
+       "text": "KO3",
+       "y": 624
+      }
+     ],
+     "y0": 0,
+     "y1": 1445
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1242543,
+   "height": 1631,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250331_167/17433724159735wfUR_JPEG/KakaoTalk_20250331_063804599_03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.961,
+       "text": "Thank",
+       "y": 584
+      },
+      {
+       "conf": 0.946,
+       "text": "forever",
+       "y": 595
+      },
+      {
+       "conf": 0.589,
+       "text": "Meogs kw",
+       "y": 623
+      },
+      {
+       "conf": 0.531,
+       "text": " 니 / for everything / \"Thank you\"",
+       "y": 649
+      },
+      {
+       "conf": 0.936,
+       "text": "\"Thank you\" / for everything",
+       "y": 682
+      },
+      {
+       "conf": 0.888,
+       "text": "for everything / \"Thank you\"",
+       "y": 735
+      },
+      {
+       "conf": 0.575,
+       "text": "as kneyol",
+       "y": 774
+      },
+      {
+       "conf": 0.985,
+       "text": "Likea flower",
+       "y": 1257
+      }
+     ],
+     "y0": 0,
+     "y1": 1631
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1577695,
+   "height": 1631,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250331_69/1743372438738CgvIy_JPEG/KakaoTalk_20250331_063932168.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "Scent;",
+       "y": 2
+      },
+      {
+       "conf": 0.859,
+       "text": "ThanR  / Daisy soy candle, / Blanche.",
+       "y": 8
+      },
+      {
+       "conf": 0.941,
+       "text": "Scent;",
+       "y": 50
+      },
+      {
+       "conf": 0.632,
+       "text": "Cellamon cande ayo",
+       "y": 53
+      }
+     ],
+     "y0": 0,
+     "y1": 1631
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 821112,
+   "height": 1513,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230325_117/1679723561832peMrf_JPEG/SE-ad9ea006-7616-40c1-923e-d833955c4cfb.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "Thank you",
+       "y": 922
+      },
+      {
+       "conf": 0.955,
+       "text": "ALWAYS, ILOVE YOU",
+       "y": 1265
+      }
+     ],
+     "y0": 0,
+     "y1": 1513
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 855679,
+   "height": 1378,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230325_216/1679723461964Lmy1S_JPEG/SE-189d96b8-4af7-4d76-a4e4-14e06303d9e1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "Thank you",
+       "y": 432
+      },
+      {
+       "conf": 0.849,
+       "text": "ALWAISILOVE VOU",
+       "y": 683
+      }
+     ],
+     "y0": 0,
+     "y1": 1378
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 345787,
+   "height": 1480,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230422_48/16821470177047J7Yu_JPEG/1682147012696.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1480
+    }
+   ],
+   "status": "read",
+   "width": 1185
+  },
+  {
+   "bytes": 1948897,
+   "height": 1606,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240125_176/1706184881487OctBC_JPEG/SE-4b1049ff-cd76-4ec0-bc9d-9cce7a080b9b.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.586,
+       "text": "3",
+       "y": 874
+      }
+     ],
+     "y0": 0,
+     "y1": 1606
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 341857,
+   "height": 1575,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230511_10/1683771592267cNy1o_JPEG/84906945977406592_1802494676.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.778,
+       "text": "37°32'24.533\"N",
+       "y": 128
+      },
+      {
+       "conf": 0.918,
+       "text": "03//28.486",
+       "y": 229
+      }
+     ],
+     "y0": 0,
+     "y1": 1575
+    }
+   ],
+   "status": "read",
+   "width": 1259
+  },
+  {
+   "bytes": 1500971,
+   "height": 1630,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240416_55/17132209296011gGij_JPEG/c1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "Thank you",
+       "y": 143
+      },
+      {
+       "conf": 0.884,
+       "text": "ALWAYS, ILOVBYOU",
+       "y": 421
+      }
+     ],
+     "y0": 0,
+     "y1": 1630
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1381489,
+   "height": 1439,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240416_117/1713213874772evgL3_JPEG/KakaoTalk_20240414_060611910_01.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1439
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 9597917,
+   "height": 6861,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260319_285/1773855346103hfvte_JPEG/1_%ED%84%B0%EC%95%95.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "카네이션 캔들 선물 5가지 type",
+       "y": 124
+      },
+      {
+       "conf": 0.943,
+       "text": "1.메리고 카네이션- 레드",
+       "y": 298
+      },
+      {
+       "conf": 0.975,
+       "text": "포장:한개씩 선물 포장됩니다",
+       "y": 353
+      },
+      {
+       "conf": 0.97,
+       "text": "size:지름6.5cm,높이9.5cm",
+       "y": 388
+      },
+      {
+       "conf": 0.964,
+       "text": "향:플로럴 부케",
+       "y": 434
+      },
+      {
+       "conf": 0.975,
+       "text": "향기로운 꽃다발을 받은듯한 느낌의 플로럴 계열의 향",
+       "y": 464
+      }
+     ],
+     "y0": 0,
+     "y1": 1879
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.91,
+       "text": "2.메리고 카네이션- 피치",
+       "y": 58
+      },
+      {
+       "conf": 0.955,
+       "text": "포장:한개씩 선물 포장됩니다",
+       "y": 114
+      },
+      {
+       "conf": 0.996,
+       "text": "size:지름6.5cm,높이9.5cm",
+       "y": 148
+      },
+      {
+       "conf": 0.998,
+       "text": "향:피오니",
+       "y": 193
+      },
+      {
+       "conf": 0.974,
+       "text": "화사하면서도 달달하고 향긋한 꽃향이 진하게 느껴지는 포근하고 파우더리한 향",
+       "y": 222
+      }
+     ],
+     "y0": 1879,
+     "y1": 3508
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "3.메리고 데이지",
+       "y": 63
+      },
+      {
+       "conf": 0.98,
+       "text": "포장:한개씩 선물 포장됩니다",
+       "y": 118
+      },
+      {
+       "conf": 0.995,
+       "text": "size:지름6.5cm,높이9.5cm",
+       "y": 154
+      },
+      {
+       "conf": 0.99,
+       "text": "향:플라워샵",
+       "y": 200
+      },
+      {
+       "conf": 0.985,
+       "text": "꽃시장에 온 듯한 기분좋은 꽃 향기와 풀내음이 조화를 이룬 향",
+       "y": 229
+      },
+      {
+       "conf": 0.959,
+       "text": "4.유리병 카네이션-레드 / 5.유리병 카네이션- 피치",
+       "y": 1703
+      },
+      {
+       "conf": 0.98,
+       "text": "포장:한개씩 개별 포장 또는 다른 캔들과 함께 포장을 선택하실 수 있습니다",
+       "y": 1765
+      },
+      {
+       "conf": 0.996,
+       "text": "size:지름5.1cm,높이6.8cm",
+       "y": 1801
+      },
+      {
+       "conf": 0.976,
+       "text": "레드 컬러 향:플로럴 부케",
+       "y": 1858
+      },
+      {
+       "conf": 0.969,
+       "text": "향기로운 꽃다발을 받은듯한 느낌의 플로럴 계열의 향",
+       "y": 1889
+      },
+      {
+       "conf": 0.989,
+       "text": "피치 컬러 향:피오니",
+       "y": 1935
+      },
+      {
+       "conf": 0.983,
+       "text": "화사하면서도 달달하고 향긋한 꽃향이 진하게 느껴지는 포근하고 파우더리한 향",
+       "y": 1964
+      }
+     ],
+     "y0": 3508,
+     "y1": 5620
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.886,
+       "text": "ILOVE / ILOVE / YOU",
+       "y": 498
+      },
+      {
+       "conf": 0.984,
+       "text": "YOU",
+       "y": 533
+      },
+      {
+       "conf": 0.755,
+       "text": "pUy / And",
+       "y": 592
+      },
+      {
+       "conf": 0.818,
+       "text": "pUy / And",
+       "y": 621
+      },
+      {
+       "conf": 0.606,
+       "text": "X",
+       "y": 654
+      },
+      {
+       "conf": 0.693,
+       "text": "LOn",
+       "y": 683
+      }
+     ],
+     "y0": 5620,
+     "y1": 6861
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 14712852,
+   "height": 6111,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250331_174/1743372336017vyk3p_JPEG/2_%ED%8F%AC%EC%9E%A5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.961,
+       "text": "1.한개씩 선물 포장",
+       "y": 55
+      },
+      {
+       "conf": 0.965,
+       "text": "화이트 box에 1차 포장이 마감된 뒤,",
+       "y": 119
+      },
+      {
+       "conf": 0.996,
+       "text": "손잡이 없는 종이봉투 포장으로 2차 포장됩니다",
+       "y": 156
+      },
+      {
+       "conf": 0.834,
+       "text": "Candle stud / Like",
+       "y": 636
+      },
+      {
+       "conf": 0.743,
+       "text": "cellarroon candit / a f l ower",
+       "y": 658
+      },
+      {
+       "conf": 0.941,
+       "text": "cella",
+       "y": 695
+      },
+      {
+       "conf": 0.726,
+       "text": "zndle / ie small",
+       "y": 736
+      },
+      {
+       "conf": 0.91,
+       "text": "Er / srowsy",
+       "y": 764
+      },
+      {
+       "conf": 0.896,
+       "text": "-n your daily Iife / -pring day",
+       "y": 777
+      },
+      {
+       "conf": 0.992,
+       "text": "Like",
+       "y": 830
+      },
+      {
+       "conf": 0.84,
+       "text": "cellarmoon candle / a fl lower",
+       "y": 848
+      },
+      {
+       "conf": 0.966,
+       "text": "Jwsy",
+       "y": 960
+      },
+      {
+       "conf": 0.947,
+       "text": "your daily / pring day / 1ife",
+       "y": 974
+      },
+      {
+       "conf": 0.505,
+       "text": "20.1173",
+       "y": 1029
+      },
+      {
+       "conf": 0.983,
+       "text": "Thank",
+       "y": 1158
+      },
+      {
+       "conf": 0.828,
+       "text": "항삼권",
+       "y": 1287
+      },
+      {
+       "conf": 0.929,
+       "text": "Carnat",
+       "y": 1321
+      },
+      {
+       "conf": 0.641,
+       "text": "From tie Luplrcion cy uo / Cellarmoon candle / Cellarmoon cadle",
+       "y": 1713
+      },
+      {
+       "conf": 0.81,
+       "text": "교수비사다",
+       "y": 1839
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.603,
+       "text": "nk / Fomtep / Cellarmoon candle / ark / elarmoon cadlle",
+       "y": 6
+      },
+      {
+       "conf": 0.647,
+       "text": "you",
+       "y": 64
+      },
+      {
+       "conf": 0.715,
+       "text": "교수비사입다",
+       "y": 118
+      },
+      {
+       "conf": 0.595,
+       "text": "교감사합니다 / Currurig / soy cendle.",
+       "y": 150
+      },
+      {
+       "conf": 0.552,
+       "text": "Da1sy / soy cansle. / _Cesr",
+       "y": 184
+      },
+      {
+       "conf": 0.542,
+       "text": "Ca",
+       "y": 229
+      },
+      {
+       "conf": 0.539,
+       "text": "nk",
+       "y": 436
+      },
+      {
+       "conf": 0.97,
+       "text": "Like",
+       "y": 592
+      },
+      {
+       "conf": 0.746,
+       "text": "a flower",
+       "y": 606
+      },
+      {
+       "conf": 0.986,
+       "text": "Like",
+       "y": 640
+      },
+      {
+       "conf": 0.771,
+       "text": "a flower / cellarn / Joy the sm3l1",
+       "y": 664
+      },
+      {
+       "conf": 0.856,
+       "text": "Like / spring day / 3drowsy",
+       "y": 683
+      },
+      {
+       "conf": 0.51,
+       "text": "cat1 / p",
+       "y": 705
+      },
+      {
+       "conf": 0.552,
+       "text": "a flower / ow carade / saalI / In your dally Isfe",
+       "y": 703
+      },
+      {
+       "conf": 0.851,
+       "text": "-rowsy",
+       "y": 735
+      },
+      {
+       "conf": 0.748,
+       "text": "Like / Tmoow can / In your dafly 11fe / spring day",
+       "y": 747
+      },
+      {
+       "conf": 0.815,
+       "text": "a flower / ar / Enjoy the smal1 / a drowsy",
+       "y": 762
+      },
+      {
+       "conf": 0.828,
+       "text": "Like / spring day / \"Thankyou\" / for evenything",
+       "y": 787
+      },
+      {
+       "conf": 0.799,
+       "text": "a flower / oy the Sma11 / In your dafly 11fe / \"Thankyou\"",
+       "y": 804
+      },
+      {
+       "conf": 0.518,
+       "text": "-vufle / dlo",
+       "y": 835
+      },
+      {
+       "conf": 0.871,
+       "text": "spring day / a drowsy / for evenything",
+       "y": 837
+      },
+      {
+       "conf": 0.898,
+       "text": "Enjoy the small / in your daily 11fe / \"Thankyou\" / for everything",
+       "y": 865
+      },
+      {
+       "conf": 0.945,
+       "text": "spring day / a drowsy / Likea flower",
+       "y": 891
+      },
+      {
+       "conf": 0.983,
+       "text": "11fe",
+       "y": 914
+      },
+      {
+       "conf": 0.924,
+       "text": "In your daily / \"Thankyou\" / for everything",
+       "y": 917
+      },
+      {
+       "conf": 0.501,
+       "text": "\"Thank you\" / TAinsknny / Likea flower / \"Than",
+       "y": 943
+      },
+      {
+       "conf": 0.858,
+       "text": "jor e",
+       "y": 968
+      },
+      {
+       "conf": 0.922,
+       "text": "for everthing / Like a flower / \"Thankyou\"",
+       "y": 977
+      },
+      {
+       "conf": 0.899,
+       "text": "for everything",
+       "y": 1009
+      },
+      {
+       "conf": 0.676,
+       "text": "Likea flower / \"Thankyou\" / Ahanskneu",
+       "y": 1038
+      },
+      {
+       "conf": 0.912,
+       "text": "for everythina",
+       "y": 1068
+      },
+      {
+       "conf": 0.522,
+       "text": "\"Thank you\" / kar",
+       "y": 1109
+      },
+      {
+       "conf": 0.949,
+       "text": "Like a flower / for everything",
+       "y": 1104
+      },
+      {
+       "conf": 0.954,
+       "text": "\"Thank you\" / Likea flower",
+       "y": 1140
+      },
+      {
+       "conf": 0.941,
+       "text": "for everything / Likea flower",
+       "y": 1186
+      },
+      {
+       "conf": 0.918,
+       "text": "Like a flower",
+       "y": 1262
+      },
+      {
+       "conf": 0.957,
+       "text": "Like a flower",
+       "y": 1339
+      }
+     ],
+     "y0": 1720,
+     "y1": 3194
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.982,
+       "text": "2.두개이상 함께 선물 포장",
+       "y": 42
+      },
+      {
+       "conf": 0.989,
+       "text": "크라프트 box에 1차 포장이 마감된 뒤,",
+       "y": 108
+      },
+      {
+       "conf": 0.992,
+       "text": "손잡이 없는 종이봉투 포장으로 2차 포장됩니다",
+       "y": 144
+      },
+      {
+       "conf": 0.975,
+       "text": "* 다른 캔들과 함께 포장을 원하신다면, 배송메시지에 요청사항을 남겨주세요 *",
+       "y": 216
+      },
+      {
+       "conf": 0.992,
+       "text": "Thank",
+       "y": 318
+      },
+      {
+       "conf": 0.659,
+       "text": "Thanf",
+       "y": 347
+      },
+      {
+       "conf": 0.873,
+       "text": "Ahank you / Thank",
+       "y": 482
+      },
+      {
+       "conf": 0.912,
+       "text": "\"Thank you\" / for evenuthino",
+       "y": 1156
+      },
+      {
+       "conf": 0.956,
+       "text": "Thank you",
+       "y": 1176
+      },
+      {
+       "conf": 0.873,
+       "text": "\"Thank you\" / for everything",
+       "y": 1273
+      },
+      {
+       "conf": 0.975,
+       "text": "Thank",
+       "y": 1332
+      },
+      {
+       "conf": 0.928,
+       "text": "\"Thank you\" / for evenything",
+       "y": 1444
+      },
+      {
+       "conf": 0.983,
+       "text": "Thank",
+       "y": 1487
+      },
+      {
+       "conf": 0.655,
+       "text": "lan / 6",
+       "y": 1560
+      },
+      {
+       "conf": 0.727,
+       "text": "니다",
+       "y": 1552
+      },
+      {
+       "conf": 0.766,
+       "text": "Iou!",
+       "y": 1579
+      },
+      {
+       "conf": 0.873,
+       "text": "\"Thank you\" / for evenything",
+       "y": 1584
+      },
+      {
+       "conf": 0.567,
+       "text": "preall / fregrece eil",
+       "y": 1616
+      },
+      {
+       "conf": 0.603,
+       "text": "Ah / Carmation / ecy bear cardle. / Nedae",
+       "y": 1627
+      },
+      {
+       "conf": 0.598,
+       "text": "Eualgdue / Scent",
+       "y": 1644
+      },
+      {
+       "conf": 0.525,
+       "text": "body/Mace l hemloe / Flower shop.",
+       "y": 1648
+      },
+      {
+       "conf": 0.699,
+       "text": "Dais / soy candle.",
+       "y": 1668
+      },
+      {
+       "conf": 0.594,
+       "text": "1o/Ikite musk / Blanche.",
+       "y": 1685
+      },
+      {
+       "conf": 0.806,
+       "text": "rmoon cardle",
+       "y": 1716
+      }
+     ],
+     "y0": 3194,
+     "y1": 5176
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.967,
+       "text": "* 3개 이상 함께 포장시,손잡이 없는 종이봉투 대신 크라프트 종이로 포장되어집니다 *",
+       "y": 52
+      },
+      {
+       "conf": 0.959,
+       "text": "ThanR",
+       "y": 104
+      }
+     ],
+     "y0": 5176,
+     "y1": 6111
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 6856530,
+   "height": 3725,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240416_297/1713256327261goOOq_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "카네이션 선물 포장은 손잡이 없는 봉투에 한번 더 포장되며,",
+       "y": 171
+      },
+      {
+       "conf": 0.983,
+       "text": "함께 드리는 디자인 영수증에",
+       "y": 227
+      },
+      {
+       "conf": 0.996,
+       "text": "원하시는 메시지 또는 문구 등을 넣어드립니다",
+       "y": 281
+      },
+      {
+       "conf": 0.996,
+       "text": "원하시는 분들께선 배송메시지나,톡톡으로 말씀해주세요",
+       "y": 389
+      },
+      {
+       "conf": 0.97,
+       "text": "(한글/영문 가능,최대5줄)",
+       "y": 444
+      },
+      {
+       "conf": 0.746,
+       "text": "Ma",
+       "y": 813
+      },
+      {
+       "conf": 0.848,
+       "text": "4 / ou.",
+       "y": 857
+      },
+      {
+       "conf": 0.568,
+       "text": "키워주셔서감사라니IC / 감LICFO",
+       "y": 908
+      },
+      {
+       "conf": 0.83,
+       "text": "soy Candle.",
+       "y": 959
+      },
+      {
+       "conf": 0.789,
+       "text": "Carnacl",
+       "y": 972
+      },
+      {
+       "conf": 0.988,
+       "text": "Thank you",
+       "y": 937
+      },
+      {
+       "conf": 0.502,
+       "text": "Cold",
+       "y": 1016
+      },
+      {
+       "conf": 0.758,
+       "text": "ALWAYS, ILOVIYOU / Jhank / you!",
+       "y": 1165
+      },
+      {
+       "conf": 0.9,
+       "text": "항상 건강하고 부자되세용ㅇ",
+       "y": 1238
+      },
+      {
+       "conf": 0.546,
+       "text": "꽃",
+       "y": 1299
+      },
+      {
+       "conf": 0.916,
+       "text": "꽃처럼어 / Scent; Eclat d'arpege. / Carnation soy candle.",
+       "y": 1300
+      },
+      {
+       "conf": 0.695,
+       "text": "스슴의널 / Lilac/ Areen tea / wkite musk",
+       "y": 1325
+      },
+      {
+       "conf": 0.803,
+       "text": "둥르달쳐 / 항상건 / Carnat / Cellarmoon candle",
+       "y": 1358
+      },
+      {
+       "conf": 0.717,
+       "text": "Lilac/a / Scent;",
+       "y": 1398
+      },
+      {
+       "conf": 0.954,
+       "text": "Carnat",
+       "y": 1424
+      },
+      {
+       "conf": 0.851,
+       "text": "Lilac/ar / Scenti",
+       "y": 1444
+      },
+      {
+       "conf": 0.898,
+       "text": "Thank / you!",
+       "y": 1477
+      },
+      {
+       "conf": 0.924,
+       "text": "√건감하시고 행복하세요ㅇ",
+       "y": 1581
+      },
+      {
+       "conf": 0.633,
+       "text": "v건감하 / Carnation soy candle.",
+       "y": 1639
+      },
+      {
+       "conf": 0.825,
+       "text": "Lilac/ Aren tea / White rusk / Scent; Eclat d'arpege.",
+       "y": 1667
+      },
+      {
+       "conf": 0.777,
+       "text": "Car",
+       "y": 1710
+      },
+      {
+       "conf": 0.95,
+       "text": "scen",
+       "y": 1726
+      },
+      {
+       "conf": 0.557,
+       "text": "Lllac / Fh Che lth ydallyue / Cellarmoon candle",
+       "y": 1730
+      },
+      {
+       "conf": 0.714,
+       "text": "tintienal",
+       "y": 1800
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.659,
+       "text": "Cal",
+       "y": 0
+      },
+      {
+       "conf": 0.663,
+       "text": "scen / LilacTa",
+       "y": 0
+      },
+      {
+       "conf": 0.513,
+       "text": "Lilac / Fhe rth y daly ue / Cellarmoon candle",
+       "y": 10
+      },
+      {
+       "conf": 0.565,
+       "text": "Ahu",
+       "y": 78
+      },
+      {
+       "conf": 0.66,
+       "text": "Unntintienal",
+       "y": 80
+      },
+      {
+       "conf": 0.935,
+       "text": "Ihank you",
+       "y": 572
+      },
+      {
+       "conf": 0.61,
+       "text": "Than",
+       "y": 982
+      },
+      {
+       "conf": 0.901,
+       "text": "키워주셔서갈사합니다ㅇ / 엄마,사를합니다",
+       "y": 1121
+      },
+      {
+       "conf": 0.898,
+       "text": "Scent; Eclt d'arpege. / Carnation soy candle. / Thank",
+       "y": 1216
+      },
+      {
+       "conf": 0.831,
+       "text": "Lilac/ Green? ta / Whito musk / you!",
+       "y": 1250
+      },
+      {
+       "conf": 0.621,
+       "text": "Froun Cho lnspirm / Cellarm / on candle",
+       "y": 1307
+      },
+      {
+       "conf": 0.631,
+       "text": "wofyourdally ljo / √건강하시고 행복하세요",
+       "y": 1341
+      },
+      {
+       "conf": 0.903,
+       "text": "Scenti Eclat d'arpege. / Carnation soy candle.",
+       "y": 1416
+      },
+      {
+       "conf": 0.738,
+       "text": "Lllac/ Crsan toa/white iusk",
+       "y": 1441
+      },
+      {
+       "conf": 0.701,
+       "text": "Cellarnoon candle",
+       "y": 1480
+      },
+      {
+       "conf": 0.512,
+       "text": "fallye",
+       "y": 1517
+      }
+     ],
+     "y0": 1720,
+     "y1": 3725
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 828118,
+   "height": 1313,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230325_58/1679724521531BIeWz_JPEG/SE-61e98568-5e2d-40fc-b9b5-6c3c7d548c56.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "Thank you",
+       "y": 406
+      },
+      {
+       "conf": 0.899,
+       "text": "24",
+       "y": 570
+      }
+     ],
+     "y0": 0,
+     "y1": 1313
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1117529,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240416_275/1713256393335L98xO_JPEG/%60111.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "Thar / Thank you",
+       "y": 339
+      },
+      {
+       "conf": 0.99,
+       "text": "Thank",
+       "y": 489
+      },
+      {
+       "conf": 0.977,
+       "text": "Thank you for",
+       "y": 650
+      },
+      {
+       "conf": 0.958,
+       "text": "ALWAYS, ILOVE YOU",
+       "y": 667
+      },
+      {
+       "conf": 0.991,
+       "text": "Thank you for raising me with love.",
+       "y": 820
+      },
+      {
+       "conf": 0.96,
+       "text": "ALWAYS, I LOVE YOU",
+       "y": 841
+      },
+      {
+       "conf": 0.952,
+       "text": "Thank / ALWAYS,T",
+       "y": 870
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 342375,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230325_124/1679724773191J2PIz_JPEG/78087155639250827_745122456.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 443792,
+   "height": 1546,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240125_159/1706184934978LYJUq_PNG/_%ED%95%98%EB%8B%A8%EC%84%A4%EB%AA%85_%EB%84%A4%EC%9D%B4%EB%B2%84%EC%8A%A4%ED%86%A0%EC%96%B4.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "Q.가장 빠른 배송일이 궁금해요",
+       "y": 81
+      },
+      {
+       "conf": 0.991,
+       "text": "주문 주신 날짜부터 최소 3~4일 이후(주말,공휴일 제외)",
+       "y": 150
+      },
+      {
+       "conf": 0.985,
+       "text": "에 받아 보실 수 있습니다.주문량에 따라 변동이 있을 수 있습니다",
+       "y": 198
+      },
+      {
+       "conf": 0.988,
+       "text": "Q.주문 하기전 체크해야 하는게 있을까요?",
+       "y": 321
+      },
+      {
+       "conf": 0.995,
+       "text": "선택해주신 컬러와 선물 포장 옵션으로 주문 주신 후 바로 오더 메이드 제작되는 향초입니다.",
+       "y": 377
+      },
+      {
+       "conf": 0.984,
+       "text": "상품 개봉 후 포장이 웨손되어 상품가치가 상실된 경우,반품 요청 기간이 지난 경우,고객 주문",
+       "y": 419
+      },
+      {
+       "conf": 0.982,
+       "text": "확인 후 상품제작에 들어가는 주문제작 상품일 경우,구매자의 사용 또는 일부 소비에 의해",
+       "y": 465
+      },
+      {
+       "conf": 0.993,
+       "text": "상품 가치가 감소된 경우,반품/교환이 불가능 할 수있습니다.",
+       "y": 509
+      },
+      {
+       "conf": 0.987,
+       "text": "Q.캔들 사용시, 주의사항이 있을까요?",
+       "y": 604
+      },
+      {
+       "conf": 0.995,
+       "text": "1.직사광선을 피해 보관해주시면 좀 더 깨끗한 발색의 상태로 오래 유지됩니다",
+       "y": 675
+      },
+      {
+       "conf": 0.992,
+       "text": "2.캔들에 장식되어 있는 리본,실,네임 텍,데코 등을 떼어내고 연소시켜주세요",
+       "y": 721
+      },
+      {
+       "conf": 0.973,
+       "text": "4.연소 시,불에 타지 않는 받침대를 놓고 심지를 5mm로 잘라",
+       "y": 764
+      },
+      {
+       "conf": 0.979,
+       "text": "불을 붙여주세요",
+       "y": 808
+      },
+      {
+       "conf": 0.995,
+       "text": "5.심지가 긴 상태로 연소가 지속되면 검은 그을음이 생깁니다",
+       "y": 851
+      },
+      {
+       "conf": 0.992,
+       "text": "연소를 잠시 멈추시고 심지를 다시 5mm로 잘라 연소시켜주세요",
+       "y": 895
+      },
+      {
+       "conf": 0.976,
+       "text": "Q.추가 상담을 원해요.어디로 문의해야 하나요?",
+       "y": 997
+      },
+      {
+       "conf": 0.982,
+       "text": "배송일 문의,향 문의,오배송 또는 제품 불량 및 하자 기타 등등 문의는",
+       "y": 1066
+      },
+      {
+       "conf": 0.963,
+       "text": "네이버 톡톡 or 문의 게시판을 이용해주세요",
+       "y": 1111
+      },
+      {
+       "conf": 0.978,
+       "text": "*셀라문 캔들은 100% 콩에서 추출한 순 식물성 소이확스와 프리미엄 프래그런스 오일을 사용하여 제작됩니다*",
+       "y": 1221
+      },
+      {
+       "conf": 0.975,
+       "text": "소이 캔들은,천연 왁스의 특성상 온도,습도 환경등의 영향에 따라 표면이 매끄럽지 못하거나",
+       "y": 1268
+      },
+      {
+       "conf": 0.998,
+       "text": "수축현상,작은크랙,이슬맺침 현상 등이 생길 수 있습니다.이는 불량이 아니며 환불의 사유가 되지 않습니다",
+       "y": 1316
+      },
+      {
+       "conf": 0.986,
+       "text": "셀라문캔들은 생활화학 관리시스템에서 안전인증을 받은 제품만을 사용합니다",
+       "y": 1365
+      },
+      {
+       "conf": 0.998,
+       "text": "Cellarmoon candle",
+       "y": 1456
+      }
+     ],
+     "y0": 0,
+     "y1": 1546
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:8294209584",
+ "links_sha256": "bf659908a7a4aa9aa21878a2258603b7215ea8e2cec55652011bbe1b8a7e6d95",
+ "product_id": "8294209584",
+ "seconds": 49.2,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20250101_31/1735664475733Nfwgb_JPEG/%EA%B5%AC%EB%A7%A4%EA%B8%88%EC%95%A1%EB%8D%A4%EC%BA%94%EB%93%A4%EC%9D%B4%EB%B2%A4%ED%8A%B82.jpg?type=w848",
+   "rule": "boilerplate_name"
+  }
+ ]
+}

@@ -2029,3 +2029,70 @@ def test_a_garment_rows_band_holds_its_heaviest_box(category_id):
     highs = [row["fields"]["package_weight_g"]["high"]] + [k["fields"]["package_weight_g"]["high"]
                                                             for k in row.get("kinds") or []]
     assert row["plausible"]["package_weight_g"] == {"min": 300, "max": max(highs)} and max(highs) == 1350
+
+
+# ---- candles, one piece (50003353, Choux Candles; the owner 2026-12-06: the piece's weight is the source of its sets)
+CANDLE_FIXTURES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "candle_ocr")   # sidecars of
+# the candles read by a click (no collected line yet: kept apart from fixtures/description_images)
+
+
+def candle(product_id):
+    """The real sidecar of a candle read by a click (probe chouxcandles-christmas-20261206), with its confidences."""
+    from description_images import image_rows
+    with open(os.path.join(CANDLE_FIXTURES, f"{product_id}.json"), encoding="utf-8") as f:
+        return D.read_rows(image_rows(json.load(f), with_conf=True), piece_g=D.PIECE_G["50003353"])
+
+
+@pytest.mark.parametrize("product_id, grams, row", [
+    ("12641124305", 80, "무게-80g"),                                    # Yeseoldam tree
+    ("4508672223", 1000, None),                                         # Candle Department 1000 g jar
+    ("4745663574", 53, "용량 / 약53g"),                                  # Pepe Mood taper
+    ("5224132664", 45, "S size 45g / 폭5.5cm높이8cm / 30min"),            # Ohzeti small tree
+    ("5569649053", 600, None),                                          # Lumie pillar
+    ("7053390012", 1000, None),                                         # Ein.D jar
+    ("7460229681", 150, "150g / 폭5cm / 높이9.5cm / 3h"),                 # Ohzeti snowman
+])
+def test_a_candles_own_weight_is_read_from_its_images(product_id, grams, row):
+    facts = candle(product_id)
+    assert D.distinct_weights(facts) == [grams]
+    assert values(D.guess(facts))["product_weight_g"] == grams
+    if row:
+        assert row in [f["quote"] for f in facts["product_weights"]]
+
+
+@pytest.mark.parametrize("product_id, many", [
+    ("9455177194", True),       # a set's figures, "SIZE 5.5cm X 8cm X 5.5cm/110g" ... /45g: parts, never the set
+    ("6016596545", True),       # its two minis "5cm X 5cm /55g", "6cm X 8.5cm /45g"
+    ("8581331332", True),       # "Weight / 425/518 g": two pillars
+    ("7738693152", False),      # "용량 / 60g / 220g / 600g" (the brand's sizes), "용량 / 60g x 2": read at 0.899 and
+                                # 0.875, under NUMBER_CONF: no value (the notice's "60g x 2p" is the server's)
+    ("5325038294", False),      # "VOLUME / 9.50z | 270g" read at 0.888 ("9.50z" for 9.5oz): no value
+    ("4801251021", False),      # its shopping bags "12*22*6cm 18*23*9cm", the notice's "중량:상세페이지참고"
+    ("6044778046", False), ("7522456471", False), ("7644215491", False), ("9441646283", False), ("5958752195", False),
+])
+def test_a_candle_page_of_several_weights_or_none_gives_no_piece_weight(product_id, many):
+    """Several weights a page does not bind to the variants are parts or other products: the piece keeps its
+    default (D.one_piece_weight); none read is none (the notice's "중량 1~1000g" range, a wick's 5mm)."""
+    facts = candle(product_id)
+    assert (len(D.distinct_weights(facts)) > 1) is many
+    assert "product_weight_g" not in D.guess(D.one_piece_weight(facts))
+
+
+def test_the_ohzeti_notice_range_and_a_label_weight_are_no_piece():
+    rows = [["중량 1~1000g 제조년월 별도표기 제조원 및 제조국 오제티캔들,대한민국", "Marmalade / ET WT 0.95 02(27g)",
+             "별도표기 중량:상세페이지참고 제조자,주소,연락처:시월향"]]
+    assert D.read_rows(rows, piece_g=D.PIECE_G["50003353"])["product_weights"] == []
+
+
+@pytest.mark.parametrize("product_id, box", [("6016596545", [170, 110, 70]), ("9455177194", [150, 150, 100])])
+def test_a_box_size_in_english_is_the_package(product_id, box):
+    """'BOX SIZE 17cm X 11cm X 7cm' (Dear my candle): the seller's box, any category (the core's packed words)."""
+    facts = candle(product_id)
+    assert facts["packed_boxes"][0]["mm"] == box
+    assert [values(D.guess(facts))[n] for n in D.FIELDS[2:]] == box
+
+
+def test_a_weight_times_its_count_and_a_list_of_weights():
+    assert [f["g"] for f in D.read_rows([["용량 / 60g x 2"]], piece_g=(20, 3000))["product_weights"]] == [120]
+    assert D.distinct_weights(D.read_rows([["용량 / 60g / 220g / 600g"]], piece_g=(20, 3000))) == [60, 220, 600]
+    assert D.distinct_weights(D.read_rows([["VOLUME / 9.5oz | 270g"]], piece_g=(20, 3000))) == [270]

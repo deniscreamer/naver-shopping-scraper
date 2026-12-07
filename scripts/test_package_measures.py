@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 37 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 38 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -331,13 +331,14 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     50002814 (laser rangefinders) to 33, its own defaults_version 33. 2026-12-01: the row of 50002819 (character
     head covers) to 34, its own defaults_version 34; 2026-12-02 its pilot of 5: the driver box and kind small_cover,
     to 35; its pilot of 30: single iron covers, the alone small cover and kind plush, to 36; 2026-12-03 its pilot of
-    100: the row's own box the plush one, kind flat_driver, to 37."""
+    100: the row's own box the plush one, kind flat_driver, to 37. 2026-12-06: the row of 50003353 (candles, one piece
+    for a shared carton) to 38, its own defaults_version 38."""
     table = load_table()
-    assert table["version"] == 37 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 38 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 37}
+        "50002814": 33, "50002819": 37, "50003353": 38}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -656,9 +657,10 @@ def test_the_windbreaker_row_is_the_knits_values():
                    "package_height_mm": (70, 80, 120)}
     assert row["plausible"] == {"package_weight_g": {"min": 300, "max": 1350}}
     assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("owner", "2026-11-20", 28)
-    assert [r["category_id"] for r in load_table()["rows"]][-12:] == ["50002798", "50002799", "50002796", "50002802",
+    assert [r["category_id"] for r in load_table()["rows"]][-13:] == ["50002798", "50002799", "50002796", "50002802",
                                                                       "50002801", "50002816", "50001740", "50002791",
-                                                                      "50002793", "50002790", "50002814", "50002819"]
+                                                                      "50002793", "50002790", "50002814", "50002819",
+                                                                      "50003353"]
     assert (default_kind(row, "여성 골프 기모 방한 바람막이 점퍼", "블랙 / M") or {}).get("kind") == "insulated"
     assert default_kind(row, "여성 골프 바람막이 경량 아노락", "블랙 / M") is None
 
@@ -689,7 +691,7 @@ def test_the_jacket_row_is_the_windbreakers():
     check_row(row)
     assert row["fields"] == wind["fields"] and row["plausible"] == wind["plausible"] and row["kinds"] == wind["kinds"]
     assert (row["approved_at"], row["defaults_version"]) == ("2026-11-21", 28)
-    assert load_table()["rows"][-11]["category_id"] == "50002799"
+    assert load_table()["rows"][-12]["category_id"] == "50002799"
 
 
 def test_the_long_sleeve_top_row_is_a_lighter_windbreakers():
@@ -705,7 +707,7 @@ def test_the_long_sleeve_top_row_is_a_lighter_windbreakers():
     assert {f: v for f, v in got.items() if "weight" not in f} == {
         "package_length_mm": (280, 310, 380), "package_width_mm": (240, 260, 290), "package_height_mm": (40, 50, 90)}
     assert row["kinds"] == wind["kinds"] and (row["approved_at"], row["defaults_version"]) == ("2026-11-21", 28)
-    assert load_table()["rows"][-10]["category_id"] == "50002796"
+    assert load_table()["rows"][-11]["category_id"] == "50002796"
 
 
 def test_the_skirt_row_is_the_tops_box_with_a_lighter_garment():
@@ -717,7 +719,7 @@ def test_the_skirt_row_is_the_tops_box_with_a_lighter_garment():
     assert {k: v for k, v in row["fields"].items() if k != "product_weight_g"} == \
         {k: v for k, v in top["fields"].items() if k != "product_weight_g"}
     assert row["kinds"][0]["fields"] == top["kinds"][0]["fields"] and row["defaults_version"] == 28
-    assert load_table()["rows"][-9]["category_id"] == "50002802"
+    assert load_table()["rows"][-10]["category_id"] == "50002802"
 
 
 def test_the_pants_row_is_the_skirts_box_with_a_heavier_pair():
@@ -733,7 +735,7 @@ def test_the_pants_row_is_the_skirts_box_with_a_heavier_pair():
         310, 260, 60]
     assert row["kinds"][0]["fields"] == skirt["kinds"][0]["fields"] and row["defaults_version"] == 28
     assert (default_kind(row, "남성 골프 기모 바지 겨울", "블랙 / 32") or {}).get("kind") == "insulated"
-    assert load_table()["rows"][-8]["category_id"] == "50002801"
+    assert load_table()["rows"][-9]["category_id"] == "50002801"
 
 
 def test_the_rainwear_row_and_its_suit_and_light_kinds():
@@ -755,7 +757,7 @@ def test_the_rainwear_row_and_its_suit_and_light_kinds():
     assert (default_kind(row, "골프비옷 여성골프우비 판초 캐디우비", "카키 / FREE") or {}).get("kind") == "light"
     assert (default_kind(row, "레인스커트 비치마 방수", None) or {}).get("kind") == "light"
     assert default_kind(row, "여성 골프 레인코트 롱 후드", "네이비 / M") is None
-    assert load_table()["rows"][-7]["category_id"] == "50002816"
+    assert load_table()["rows"][-8]["category_id"] == "50002816"
 
 
 @pytest.mark.parametrize("title, variant, kind", [
@@ -800,7 +802,7 @@ def test_the_golf_shoes_row():
     """50001740 (2026-11-25, BOA spikeless golf shoes; the owner: yes to the agent's box, reviewed after the pilot): one
     pair in the maker's shoe box, 1.3 kg with the box. Appended last (ONBOARDING A1). The box 2026-11-27 from six retail
     package sizes (the owner had none to measure): 37 x 23 x 14 cm, was 34 x 23 x 13."""
-    row = load_table()["rows"][-6]
+    row = load_table()["rows"][-7]
     assert row["category_id"] == "50001740"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -814,7 +816,7 @@ def test_the_golf_shoes_row():
 def test_the_lightweight_stand_bags_row():
     """50002791 (2026-11-26, the agent's, ONBOARDING.md E1): one stand bag in a carton fitted to its body, 95 x 35 x 30
     cm, 3.3 kg; the bag 2.3 kg (the OCR of 7 sellers' images: 1.4-2.7 kg, body 87-88 cm). Appended last."""
-    row = load_table()["rows"][-5]
+    row = load_table()["rows"][-6]
     assert row["category_id"] == "50002791"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -830,7 +832,7 @@ def test_the_golf_travel_covers_row_and_its_wheeled_kind():
     The pilot of 30: the Korean wheeled covers state 1.28 kg (6476278408) and 1.5 kg (7820920688) on a 35 x 20-21 cm
     wheel base, so the kind wheeled is 40 x 25 x 25 cm, 1.8 kg (was a padded cover's 56 x 46 x 24 cm, 4 kg, billed
     12.36 kg); the padded box stays for Bag Boy's T-series (kind wheeled_padded, read first). Appended last."""
-    row = load_table()["rows"][-4]
+    row = load_table()["rows"][-5]
     assert row["category_id"] == "50002793"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -1092,7 +1094,7 @@ def test_the_laser_rangefinders_row():
     """50002814 (2026-11-29, the agent's, ONBOARDING.md E1; to review on the pilots of 5 and 30): one laser
     rangefinder in its retail box with a case, 18 x 13 x 8 cm, 450 g (the device about 170 g; 0.37 kg by volume, the
     first 0.5 kg step); its own weight read in grams (OWN_ITEM 40-600 g). Appended last."""
-    row = load_table()["rows"][-2]
+    row = load_table()["rows"][-3]
     assert row["category_id"] == "50002814"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -1108,7 +1110,7 @@ def test_the_character_headcovers_row_and_its_set_kinds():
     it, 27 x 18 x 10 cm, 350 g (0.97 kg by volume, the 1 kg step); unit set (a '10p' or 'N개 세트' counts the covers of
     one set); kinds iron_set (9-12 small iron covers) read first, then set (2-4 covers, 3종 / 세트), a variant naming
     one club of a set listing keeps one cover. Appended last."""
-    row = load_table()["rows"][-1]
+    row = load_table()["rows"][-2]
     assert row["category_id"] == "50002819"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -1168,3 +1170,35 @@ def test_the_character_headcovers_row_and_its_set_kinds():
         == "small_cover"
     assert (default_kind(row, "캐릭터 가죽 골프 헤드커버 페어웨이, 페어웨이", None) or {}).get("kind") == "small_cover"
     assert (default_kind(row, "캐릭터 헤드커버 드라이버 우드 유틸 3종 세트", None) or {}).get("kind") == "set"
+
+
+def test_a_kind_is_read_from_the_products_spec_row_too():
+    """2026-12-06 (50003353, the jar and pillar probe): a jar titled with no vessel word ('소이캔들 특 대용량 1000ml',
+    4508672223; '대왕 캔들 1000g', 7053390012) says it in Naver's spec row 형태: 컨테이너형. A kind's `spec` {label:
+    pattern} is matched against the product's spec rows; `unless` still blocks it, and a kind before it still wins."""
+    row = [r for r in load_table()["rows"] if r["category_id"] == "50003353"][0]
+    jar = [{"label": "형태", "value": "컨테이너형"}, {"label": "소재", "value": "소이왁스"}]
+    pillar = [{"label": "형태", "value": "필라형"}]
+    kind = lambda title, rows=None, variant=None: (default_kind(row, title, variant, spec_rows=rows) or {}).get("kind")
+    assert kind("캔들백화점 소이캔들 특 대용량 향초 선물 라벤더 1000ml 캔디 캔들", jar) == "container"
+    assert kind("캔들백화점 소이캔들 특 대용량 향초 선물 라벤더 1000ml 캔디 캔들") is None
+    assert kind("크리스마스 곰돌이캔들 블랑쉬 오브제", pillar) is None
+    assert kind("크리스마스 트리캔들+산타캔들 세트", jar) == "seller_set"          # an earlier kind wins
+    assert kind("나팔꽃 유리 촛대 + 테이퍼 캔들", jar) == "seller_set"
+    with pytest.raises(CategoryDefaultsInvalid):
+        check_row({**row, "kinds": [{**row["kinds"][0], "spec": {"형태": 3}}]})
+    specs = {"name": "수제 핸드메이드 특 대왕 캔들 베이 1000g 대용량 향초", "category": {"id": "50003353"},
+             "specs": jar, "measures": {}, "options": {}}
+    got = variant_measures(specs, load_table())[0]["fields"]["package_length_mm"]
+    assert got["kind"] == "container" and got["central"] == 110
+
+
+def test_a_buy_n_get_one_promotion_is_no_pack():
+    """2026-12-06 (Dear my candle 6008038510 '크리스마스 2+1 미니 트리 ... 2개구매시1개더드림'): '2+1' with 'buy 2 and
+    one more is given' is an offer on two orders, one order is one tree; a plain 1+1 is still two in one order."""
+    row = [r for r in load_table()["rows"] if r["category_id"] == "50003353"][0]
+    title = "크리스마스 2+1 미니 트리 연말 캔들 선물 답례품 클린코튼 2개구매시1개더드림"
+    assert pack_count(row, title, None) is None
+    assert pack_count(row, "크리스마스 2+1 미니 트리 2개 구매 시 1개 증정", None) is None
+    assert pack_count(row, "1+1 크리스마스 연말 눈사람 캔들 향초", None) == (2, "title 1+1")
+    assert pack_count(row, title, "3개") == (3, "variant 3개")

@@ -1,0 +1,1446 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 2180298,
+   "height": 1523,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231022_295/1697902460645Mj7T5_JPEG/SE-9a20c6b1-f158-45d6-98f1-f5543af4d029.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.882,
+       "text": "Lhtough the hell.Weat and tear on the blt Is minlmal",
+       "y": 0
+      },
+      {
+       "conf": 0.778,
+       "text": "Itos ate hatder thancaboncomposlte)Youcancut",
+       "y": 14
+      },
+      {
+       "conf": 0.767,
+       "text": "holes Inaline, then chIsel cut the Temlnlg thunks",
+       "y": 28
+      },
+      {
+       "conf": 0.974,
+       "text": "belween them.",
+       "y": 46
+      },
+      {
+       "conf": 0.769,
+       "text": "Lhope you 1lte dtiling.The dtil bit Is 1cmwldt.",
+       "y": 59
+      },
+      {
+       "conf": 0.82,
+       "text": "the holes wllbe0.5tm apatt, and the lengthol the 1otal",
+       "y": 73
+      },
+      {
+       "conf": 0.732,
+       "text": "ut Is114m.Tht's760 hles.Andeachone 1ates 160",
+       "y": 88
+      },
+      {
+       "conf": 0.88,
+       "text": "seconds to dtill.",
+       "y": 107
+      },
+      {
+       "conf": 0.728,
+       "text": "Problem; The dtll weten't designd tot consu",
+       "y": 117
+      },
+      {
+       "conf": 0.593,
+       "text": "poesThewteIntendlQulctmple",
+       "y": 132
+      },
+      {
+       "conf": 0.887,
+       "text": "baltetles only last 240 seconds. You do have 1wo-",
+       "y": 150
+      },
+      {
+       "conf": 0.904,
+       "text": "but you'd stll only get 3 holes done belote ne",
+       "y": 164
+      },
+      {
+       "conf": 0.856,
+       "text": "Techarge. And recharglng tates 41 mlnutes.",
+       "y": 179
+      },
+      {
+       "conf": 0.831,
+       "text": "That's 173 houts ot wot, UmIted 1o 8 EVA",
+       "y": 193
+      },
+      {
+       "conf": 0.773,
+       "text": "day. That's 21 days of dtllng, and tbe",
+       "y": 208
+      },
+      {
+       "conf": 0.9,
+       "text": "All out othet Ideas hinge on thls",
+       "y": 223
+      },
+      {
+       "conf": 0.866,
+       "text": "Yt. we need time to come p wlt",
+       "y": 238
+      },
+      {
+       "conf": 0.763,
+       "text": "we want you to wite a dril dit",
+       "y": 252
+      },
+      {
+       "conf": 0.836,
+       "text": "dtill expecis 28.8 V and pullss",
+       "y": 267
+      },
+      {
+       "conf": 0.873,
+       "text": "at can handle that are th / es.",
+       "y": 283
+      },
+      {
+       "conf": 0.518,
+       "text": "DMJeypSEM / 35V,10 anp m2L, SInr",
+       "y": 293
+      },
+      {
+       "conf": 0.837,
+       "text": "ble with you modityl",
+       "y": 308
+      },
+      {
+       "conf": 0.828,
+       "text": "end you Instructlon / p down the",
+       "y": 324
+      },
+      {
+       "conf": 0.563,
+       "text": " put a new breal- / II'n sote",
+       "y": 337
+      },
+      {
+       "conf": 0.953,
+       "text": "Can't",
+       "y": 385
+      },
+      {
+       "conf": 0.804,
+       "text": "cellarmoon candle",
+       "y": 462
+      }
+     ],
+     "y0": 0,
+     "y1": 1523
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 717468,
+   "height": 1600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230928_283/1695844703767h8hbn_JPEG/96980540419653567_1936898632.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "KANINE",
+       "y": 624
+      },
+      {
+       "conf": 0.938,
+       "text": "KRUNCHIES",
+       "y": 687
+      },
+      {
+       "conf": 0.632,
+       "text": "cellarmom candle",
+       "y": 759
+      },
+      {
+       "conf": 0.972,
+       "text": "cellarmoon candle",
+       "y": 917
+      },
+      {
+       "conf": 0.928,
+       "text": "cellarmoonc",
+       "y": 981
+      },
+      {
+       "conf": 0.976,
+       "text": "TASTE / SOME",
+       "y": 1125
+      },
+      {
+       "conf": 0.673,
+       "text": "wool candle I Milk eray. / lthite preesla/ Baugiet",
+       "y": 1192
+      },
+      {
+       "conf": 0.646,
+       "text": "prealun trer / wool candle /Beige. / Sent; Blanche.",
+       "y": 1235
+      },
+      {
+       "conf": 0.585,
+       "text": "St",
+       "y": 1264
+      },
+      {
+       "conf": 0.725,
+       "text": "Teddy bear can / Aldahyde/Ilkite musk",
+       "y": 1262
+      },
+      {
+       "conf": 0.648,
+       "text": "cy",
+       "y": 1295
+      },
+      {
+       "conf": 0.834,
+       "text": "Teddy bear can / Cllarmoon cardle",
+       "y": 1290
+      },
+      {
+       "conf": 0.758,
+       "text": "Wedding / Scent; Page(k / 11111",
+       "y": 1333
+      },
+      {
+       "conf": 0.643,
+       "text": "Bride aurd oroe / Gium trco/ Uod / Frenlun irigrance all",
+       "y": 1342
+      },
+      {
+       "conf": 0.776,
+       "text": "CyclameN/ Tilip / Scent:La / Teddy bear candle / white.",
+       "y": 1370
+      },
+      {
+       "conf": 0.536,
+       "text": "Pol Che lapuli / Collarmoo / Wool candle / Red & Green.",
+       "y": 1394
+      },
+      {
+       "conf": 0.781,
+       "text": "Collarod / Teddy bear cand / Wool candle / Scent; Lavencer. / Eucalyptus/ Bergamot",
+       "y": 1426
+      },
+      {
+       "conf": 0.613,
+       "text": "Fron the lusprat",
+       "y": 1457
+      },
+      {
+       "conf": 0.658,
+       "text": "olive green/ / Scent; English Pe / HRite proasla / Fon the luspratin y yor daly 1ye / Cellarmoon cardle",
+       "y": 1480
+      },
+      {
+       "conf": 0.964,
+       "text": "Midnight blu / Ash sky",
+       "y": 1510
+      },
+      {
+       "conf": 0.793,
+       "text": "white/ / 1111",
+       "y": 1535
+      },
+      {
+       "conf": 0.534,
+       "text": "S",
+       "y": 1555
+      },
+      {
+       "conf": 0.938,
+       "text": "yellow/ / pink / Cellarmoon",
+       "y": 1553
+      }
+     ],
+     "y0": 0,
+     "y1": 1600
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1980861,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230928_146/1695844585689MF9HI_JPEG/SE-2e491cec-e56f-4131-b6cc-6fb54dfbaead.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.755,
+       "text": "Celay",
+       "y": 0
+      },
+      {
+       "conf": 0.846,
+       "text": "Fom thie inspiralicn",
+       "y": 33
+      },
+      {
+       "conf": 0.995,
+       "text": "as",
+       "y": 1178
+      },
+      {
+       "conf": 0.901,
+       "text": "RUN AND COLORUL DESSERI",
+       "y": 1546
+      },
+      {
+       "conf": 0.875,
+       "text": "LST FOR YOU / AND VOUR LOVED ONESI",
+       "y": 1583
+      },
+      {
+       "conf": 0.91,
+       "text": "ENJOY YOUR SWEET TIME",
+       "y": 1607
+      },
+      {
+       "conf": 0.998,
+       "text": "UNEED",
+       "y": 1647
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2066778,
+   "height": 1278,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231127_212/1701049003720FUhPX_JPEG/SE-0fe402f1-41e6-45f8-8a0c-ec86ee3902e8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.885,
+       "text": "Cellarmioon candle",
+       "y": 81
+      },
+      {
+       "conf": 0.975,
+       "text": "Cellarmoon ca",
+       "y": 135
+      },
+      {
+       "conf": 0.996,
+       "text": "Mer",
+       "y": 271
+      },
+      {
+       "conf": 0.972,
+       "text": "Christr",
+       "y": 294
+      },
+      {
+       "conf": 0.845,
+       "text": "and Hap",
+       "y": 314
+      },
+      {
+       "conf": 0.531,
+       "text": "Merry / Chrses! / Newye",
+       "y": 338
+      },
+      {
+       "conf": 0.995,
+       "text": "Christma",
+       "y": 361
+      },
+      {
+       "conf": 0.893,
+       "text": "and HapP / New yeau",
+       "y": 384
+      }
+     ],
+     "y0": 0,
+     "y1": 1278
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2025370,
+   "height": 1517,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231127_228/1701048450393yLPr9_JPEG/SE-2de6bfbe-f416-45cf-a780-cf556a696366.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.617,
+       "text": "ipyM / nas",
+       "y": 252
+      },
+      {
+       "conf": 0.518,
+       "text": "u! uI / 3",
+       "y": 342
+      },
+      {
+       "conf": 0.829,
+       "text": "s of love an",
+       "y": 564
+      },
+      {
+       "conf": 0.555,
+       "text": "Hayppy Floidays / YunLIp",
+       "y": 580
+      },
+      {
+       "conf": 0.692,
+       "text": "TD",
+       "y": 742
+      }
+     ],
+     "y0": 0,
+     "y1": 1517
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 828179,
+   "height": 1046,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231127_187/1701048462212BHhHP_JPEG/KakaoTalk_20231127_102600394.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.848,
+       "text": "andle",
+       "y": 0
+      },
+      {
+       "conf": 0.912,
+       "text": "November",
+       "y": 48
+      },
+      {
+       "conf": 0.924,
+       "text": "Christmas! / Merry",
+       "y": 172
+      },
+      {
+       "conf": 0.964,
+       "text": "languid spring day / Enjoy a",
+       "y": 273
+      },
+      {
+       "conf": 0.876,
+       "text": "Prenlun fragrance o1l / in your / Merry",
+       "y": 300
+      },
+      {
+       "conf": 0.968,
+       "text": "candle / daily life",
+       "y": 343
+      },
+      {
+       "conf": 0.753,
+       "text": "Scywax / Pruppy / Imini Piuppy/Christ / Snowman puppy",
+       "y": 370
+      },
+      {
+       "conf": 0.81,
+       "text": "Cyclamen/Tulip/ Wite / La tulid / Christmas",
+       "y": 362
+      },
+      {
+       "conf": 0.941,
+       "text": "Scent; / and Happy",
+       "y": 421
+      },
+      {
+       "conf": 0.611,
+       "text": "Fom th inspiratin  your / Cellarmoon cand / New year!",
+       "y": 463
+      },
+      {
+       "conf": 0.79,
+       "text": "/",
+       "y": 513
+      },
+      {
+       "conf": 0.879,
+       "text": "/",
+       "y": 529
+      },
+      {
+       "conf": 0.853,
+       "text": "Cellar / Wishing you a Merry Christmas with all my hears.",
+       "y": 586
+      },
+      {
+       "conf": 0.674,
+       "text": "024857- u0 J000 / May the gifts of love and happiness be yours this season. / Today is your christmas day.I am soglad to spend it with you. / May your Christmas be white. Merry Christmas!",
+       "y": 581
+      },
+      {
+       "conf": 0.944,
+       "text": "9",
+       "y": 697
+      },
+      {
+       "conf": 0.976,
+       "text": "LOVE YOU",
+       "y": 714
+      },
+      {
+       "conf": 0.64,
+       "text": "Cel1",
+       "y": 752
+      },
+      {
+       "conf": 0.802,
+       "text": "soy wax ano / we",
+       "y": 756
+      }
+     ],
+     "y0": 0,
+     "y1": 1046
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 964941,
+   "height": 1382,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231127_2/1701048588851Qg3Lt_JPEG/SE-6ca8b47c-1f7a-48cc-8afb-1cdae78dba45.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "32'24",
+       "y": 210
+      }
+     ],
+     "y0": 0,
+     "y1": 1382
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1211713,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231127_3/1701048964600uPywC_JPEG/SE-141c53af-5feb-467e-bce7-b30da9776997.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "CANDY SHOP",
+       "y": 99
+      },
+      {
+       "conf": 0.89,
+       "text": "Santa MopiCA 2019.",
+       "y": 289
+      },
+      {
+       "conf": 0.955,
+       "text": "Jpon a Time.",
+       "y": 312
+      },
+      {
+       "conf": 0.999,
+       "text": "ywood",
+       "y": 360
+      },
+      {
+       "conf": 0.93,
+       "text": "Cellarmoow candle",
+       "y": 471
+      },
+      {
+       "conf": 0.729,
+       "text": "2m December",
+       "y": 512
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4540776,
+   "height": 2761,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231108_64/1699379520958EzALs_PNG/SE-1554b65a-9d55-462f-a2cb-c835ee102f21.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.911,
+       "text": "The dtill expects 28.8V and pulls9 amps. The only",
+       "y": 31
+      },
+      {
+       "conf": 0.919,
+       "text": "Hnes that can handle that ate the rovet techarge lines.",
+       "y": 52
+      },
+      {
+       "conf": 0.932,
+       "text": "They'te 36V,10 amp mat. Since you have two, we'te",
+       "y": 73
+      },
+      {
+       "conf": 0.921,
+       "text": "comlorlable with you moditylng one.",
+       "y": 94
+      },
+      {
+       "conf": 0.96,
+       "text": "We'l send you Insttuctlons on how to step down the",
+       "y": 118
+      },
+      {
+       "conf": 0.96,
+       "text": "voltage and put a new breatet In the ne, but 'n sute",
+       "y": 138
+      },
+      {
+       "conf": 0.925,
+       "text": "you already know how.",
+       "y": 156
+      },
+      {
+       "conf": 0.725,
+       "text": "I'll be playing with high-voltage  / er ta / orrow, Can't im",
+       "y": 201
+      },
+      {
+       "conf": 0.951,
+       "text": "anything going wrong with thatl",
+       "y": 220
+      },
+      {
+       "conf": 0.867,
+       "text": "218  ANDYWER",
+       "y": 251
+      },
+      {
+       "conf": 0.947,
+       "text": "cellarmoon candle / cellarmoon candle",
+       "y": 285
+      },
+      {
+       "conf": 0.993,
+       "text": "1·화이트 / 2·베이지",
+       "y": 819
+      },
+      {
+       "conf": 0.969,
+       "text": "cellarmoon candle",
+       "y": 1278
+      },
+      {
+       "conf": 0.94,
+       "text": "3·바닐라 / 4·버터",
+       "y": 1699
+      }
+     ],
+     "y0": 0,
+     "y1": 1835
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.917,
+       "text": "NO.1 ITEM IC",
+       "y": 135
+      },
+      {
+       "conf": 0.962,
+       "text": "cellarmoon candle",
+       "y": 317
+      },
+      {
+       "conf": 0.755,
+       "text": "196' / EF / CONE",
+       "y": 407
+      },
+      {
+       "conf": 0.956,
+       "text": "5·핑크 / 6·브라운",
+       "y": 791
+      }
+     ],
+     "y0": 1835,
+     "y1": 2761
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1431820,
+   "height": 1177,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231108_148/1699379687315Tqs2G_JPEG/SE-42247d1b-6614-4e40-b0c7-7b5a097394b5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.839,
+       "text": "cts are",
+       "y": 2
+      },
+      {
+       "conf": 0.861,
+       "text": "les inal",
+       "y": 17
+      },
+      {
+       "conf": 0.895,
+       "text": "Iween th",
+       "y": 33
+      },
+      {
+       "conf": 0.803,
+       "text": "1hopey",
+       "y": 50
+      },
+      {
+       "conf": 0.899,
+       "text": "e holesw",
+       "y": 67
+      },
+      {
+       "conf": 0.729,
+       "text": "tIs 11.4",
+       "y": 83
+      },
+      {
+       "conf": 0.917,
+       "text": "econds 1o",
+       "y": 99
+      },
+      {
+       "conf": 0.893,
+       "text": "Problem",
+       "y": 115
+      },
+      {
+       "conf": 0.71,
+       "text": "polects.T",
+       "y": 131
+      },
+      {
+       "conf": 0.718,
+       "text": "paltetleso",
+       "y": 148
+      },
+      {
+       "conf": 0.914,
+       "text": "butyou'ds",
+       "y": 163
+      },
+      {
+       "conf": 0.876,
+       "text": "Techarge.A",
+       "y": 181
+      },
+      {
+       "conf": 0.809,
+       "text": "Thalt's 1",
+       "y": 196
+      },
+      {
+       "conf": 0.9,
+       "text": "pet day. Th",
+       "y": 211
+      },
+      {
+       "conf": 0.812,
+       "text": "long. All ou",
+       "y": 227
+      },
+      {
+       "conf": 0.905,
+       "text": "doesn't. we",
+       "y": 245
+      },
+      {
+       "conf": 0.914,
+       "text": "So we w",
+       "y": 260
+      },
+      {
+       "conf": 0.878,
+       "text": "The dtl",
+       "y": 275
+      },
+      {
+       "conf": 0.858,
+       "text": "lines thate",
+       "y": 291
+      },
+      {
+       "conf": 0.946,
+       "text": "They're 36",
+       "y": 307
+      },
+      {
+       "conf": 0.801,
+       "text": "comlotiabl",
+       "y": 323
+      },
+      {
+       "conf": 0.795,
+       "text": "wellse",
+       "y": 335
+      },
+      {
+       "conf": 0.93,
+       "text": "voltage ane",
+       "y": 354
+      },
+      {
+       "conf": 0.901,
+       "text": "you altead",
+       "y": 370
+      },
+      {
+       "conf": 0.876,
+       "text": "r'll be playing",
+       "y": 399
+      },
+      {
+       "conf": 0.926,
+       "text": "ything soing",
+       "y": 412
+      },
+      {
+       "conf": 0.892,
+       "text": "ANOYWUIR",
+       "y": 439
+      },
+      {
+       "conf": 0.949,
+       "text": "cellarmoon candle",
+       "y": 512
+      }
+     ],
+     "y0": 0,
+     "y1": 1177
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 488072,
+   "height": 1922,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261204_190/17963652826581spf7_PNG/%ED%96%A5_7%EA%B0%80%EC%A7%80_%ED%99%94%EC%9D%B4%ED%8A%B8_%EB%AA%A8%EB%91%90_%EC%82%AC%EC%9A%A9.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "• / • / • / • / • / • / •",
+       "y": 64
+      },
+      {
+       "conf": 0.973,
+       "text": "향,7가지 type",
+       "y": 142
+      },
+      {
+       "conf": 0.999,
+       "text": "1.블랑쉬",
+       "y": 330
+      },
+      {
+       "conf": 0.893,
+       "text": "Musk / #파우더리/화이트 로즈/알데하이드I향의 강도··O지속력·OO",
+       "y": 365
+      },
+      {
+       "conf": 0.987,
+       "text": "type / 은은하게 퍼지는 순수하고 고급스러운 비누향으로,알데하이드의 깨끗한",
+       "y": 414
+      },
+      {
+       "conf": 0.977,
+       "text": "비누노트와 화이트 머스크 향이 조화를 이루는 향",
+       "y": 467
+      },
+      {
+       "conf": 0.99,
+       "text": "2.페이지(교보문고 향)",
+       "y": 590
+      },
+      {
+       "conf": 0.921,
+       "text": "#우디/유칼립투스/종이향/편백나무I향의 강도√·O지속력√OO",
+       "y": 639
+      },
+      {
+       "conf": 0.998,
+       "text": "정신을 고양시키는'유칼립투스'와 치유와 위로의'편백나무'기반으로 조향",
+       "y": 675
+      },
+      {
+       "conf": 0.984,
+       "text": "된 향.실제 책을 읽는 집중력을 고양시키기 위해 만들어진 향으로 새 책에서",
+       "y": 722
+      },
+      {
+       "conf": 0.976,
+       "text": "Woody / 느껴지는 잔잔하면서 시원한 느낌의 나무 향",
+       "y": 749
+      },
+      {
+       "conf": 1.0,
+       "text": "type",
+       "y": 802
+      },
+      {
+       "conf": 0.978,
+       "text": "3.우드 세이지 &씨 솔트",
+       "y": 837
+      },
+      {
+       "conf": 0.897,
+       "text": "#우디 머스크/앰버/바이올렛I향의 강도···지속력···",
+       "y": 887
+      },
+      {
+       "conf": 0.984,
+       "text": "소금기를 머금은 신선한 바다 공기와 우디한 흙내음이 어우러지는 자유롭고",
+       "y": 926
+      },
+      {
+       "conf": 0.91,
+       "text": "활기찬 향",
+       "y": 968
+      },
+      {
+       "conf": 0.938,
+       "text": "4.피오니 & 블러쉬스웨이드",
+       "y": 1063
+      },
+      {
+       "conf": 0.913,
+       "text": "#로즈&일랑일랑/바닐라/머스크|향의 강도···지속력·O",
+       "y": 1114
+      },
+      {
+       "conf": 0.976,
+       "text": "화사하면서도 달달하고 향긋한 꽃향이 진하게 느껴지는 포근하고",
+       "y": 1152
+      },
+      {
+       "conf": 0.93,
+       "text": "파우더리한 향",
+       "y": 1193
+      },
+      {
+       "conf": 1.0,
+       "text": "5.수선화",
+       "y": 1265
+      },
+      {
+       "conf": 0.898,
+       "text": "Floral / #수선화/로즈&자스민I향의 강도·O지속력·O",
+       "y": 1306
+      },
+      {
+       "conf": 0.99,
+       "text": "type / 수선화,로즈,자스민,오렌지 등의 향이 블랜딩된 플로럴 계열의 싱그러운 향",
+       "y": 1357
+      },
+      {
+       "conf": 0.876,
+       "text": "6.플라워 샵",
+       "y": 1433
+      },
+      {
+       "conf": 0.909,
+       "text": "#유칼립투스/로즈&자스민/우디I향의 강도···지속력··C",
+       "y": 1483
+      },
+      {
+       "conf": 0.994,
+       "text": "꽃시장에 온 듯한 기분좋은 꽃 향기와 풀내음이 조화를 이룬 향",
+       "y": 1521
+      },
+      {
+       "conf": 0.994,
+       "text": "집들이 선물용으로도 좋은 발향이 진한 그린 허브 계열의 생화 향",
+       "y": 1565
+      },
+      {
+       "conf": 1.0,
+       "text": "7.러브스펠",
+       "y": 1675
+      },
+      {
+       "conf": 0.903,
+       "text": "Fruity / #프루티/레드애플/자스민/보랫빛|향의 강도···지속력··O",
+       "y": 1710
+      },
+      {
+       "conf": 0.997,
+       "text": "type / 빅토리아 시크릿 type으로,매혹적이면서 신비로운 느낌으로 사랑받",
+       "y": 1765
+      },
+      {
+       "conf": 0.995,
+       "text": "는 향으로,체리블라섬과 레드 애플의 조화로 시원하고 상콤달콤한 향",
+       "y": 1815
+      }
+     ],
+     "y0": 0,
+     "y1": 1922
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 20055,
+   "height": 238,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261012_297/1791739482961RXqRw_PNG/%EC%B6%94%EA%B0%80%EC%83%81%ED%92%88.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.928,
+       "text": "추가 상품 Add-ons",
+       "y": 143
+      }
+     ],
+     "y0": 0,
+     "y1": 238
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 342375,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230520_72/1684557553978dvmDk_JPEG/78087155639250827_745122456.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2200489,
+   "height": 1282,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230930_176/1696006565979wacrm_JPEG/SE-7b0dbab8-fb46-4e73-98d5-e7e523a54d63.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.933,
+       "text": "shes were the marshes, the river the river,and so / INTRODUCTION / 'upon",
+       "y": 197
+      },
+      {
+       "conf": 0.971,
+       "text": "shirt-",
+       "y": 217
+      },
+      {
+       "conf": 0.906,
+       "text": "it altogether a new thing, but rather a thing peeled / landscape Pip has inhabited since birth. 'A / ed in water, and smothered in mud, and / yfints, and stung by netles, and torn by / rava-",
+       "y": 188
+      },
+      {
+       "conf": 0.973,
+       "text": "ants,",
+       "y": 256
+      },
+      {
+       "conf": 0.889,
+       "text": "sis), that / vered, and glared and growled; and whose / 246)",
+       "y": 260
+      },
+      {
+       "conf": 0.757,
+       "text": "i as he seized me by the chin' (p. 4). / 1ld",
+       "y": 307
+      },
+      {
+       "conf": 0.936,
+       "text": "a condition, not a moral dilemma. He / ne. By the river stands a gibbet, with / which had once held a pirate. Pip's last / he",
+       "y": 297
+      },
+      {
+       "conf": 0.911,
+       "text": "1g",
+       "y": 354
+      },
+      {
+       "conf": 0.907,
+       "text": "bottom of the basin thrust with a force that left no doubt / frst encounter, is of him imping on / pre the pirate come to life, and come / f",
+       "y": 355
+      },
+      {
+       "conf": 0.808,
+       "text": "416  Dan Brown / Langdon instinctively spun Iike a torpedo. Break the / himself up again' (p. 7). / Pip's sister, Mrs Joe Gargery, who, / nvincing of his abori-",
+       "y": 411
+      },
+      {
+       "conf": 0.847,
+       "text": "that it intended to kill. / ',neer / to be a blacksmith's / 's mother (p. 9).",
+       "y": 445
+      },
+      {
+       "conf": 0.797,
+       "text": ".but nonetheless, his gip held firm. / suaded him that / 'y reawakened",
+       "y": 483
+      },
+      {
+       "conf": 0.995,
+       "text": "no",
+       "y": 509
+      },
+      {
+       "conf": 0.861,
+       "text": "an advantage  / own feet beneath him.\" / ard butterly / 'oppressed' / Tapter II.",
+       "y": 518
+      },
+      {
+       "conf": 0.928,
+       "text": "This damn / seem inter / the last of his strength, Langdon dolphin-kicked his legs / ake the / been a / re",
+       "y": 533
+      },
+      {
+       "conf": 0.823,
+       "text": "d his / rent",
+       "y": 575
+      },
+      {
+       "conf": 0.529,
+       "text": "playing La / Waiting / The / hhn",
+       "y": 606
+      },
+      {
+       "conf": 0.897,
+       "text": "and pulled his arms beneath him in ap / INTR",
+       "y": 607
+      },
+      {
+       "conf": 0.809,
+       "text": "directir / in hn. / orecognize",
+       "y": 633
+      },
+      {
+       "conf": 0.597,
+       "text": "stroke. His body Iurched forward. / 21",
+       "y": 653
+      },
+      {
+       "conf": 0.586,
+       "text": "suddenly / for. He's / sudden switch in  / appue aes / gh slee / dually",
+       "y": 659
+      },
+      {
+       "conf": 0.696,
+       "text": "by a sur / enough / Hassassin off guard. Langdon's an / The / on el lke a towline had snapped.Suden / kas Pip's",
+       "y": 642
+      },
+      {
+       "conf": 0.989,
+       "text": "move. / The",
+       "y": 729
+      },
+      {
+       "conf": 0.826,
+       "text": "was s / bled to plant his feet beneath him but the Hassassin / uble. Dickens knew /  fulilment of",
+       "y": 737
+      },
+      {
+       "conf": 0.555,
+       "text": "torchl / swung out, cutting Langdon down. / Langdon's muscles burned as he twisted beneath the / t / of",
+       "y": 806
+      },
+      {
+       "conf": 0.819,
+       "text": "1",
+       "y": 839
+      },
+      {
+       "conf": 0.857,
+       "text": "the / i vers.",
+       "y": 842
+      },
+      {
+       "conf": 0.891,
+       "text": "table / He went under again.",
+       "y": 846
+      },
+      {
+       "conf": 0.895,
+       "text": "the / instig / bubbling water, Langdon scanned the bottom, looking for",
+       "y": 873
+      },
+      {
+       "conf": 0.948,
+       "text": "dong / here. A blinding light flashed in his face as the killer wres-",
+       "y": 898
+      },
+      {
+       "conf": 0.875,
+       "text": "tled him deeper, toward a submerged spotlight bolted on / the floor of the fountain. Langdon reached out, grabbing / the canister.It was hot, Langdon tried to pull imself free,",
+       "y": 856
+      }
+     ],
+     "y0": 0,
+     "y1": 1282
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1367252,
+   "height": 1281,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231022_300/1697902520919dF0Yf_JPEG/25202359131394896_1435805396.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "TASTE",
+       "y": 269
+      },
+      {
+       "conf": 0.999,
+       "text": "SOME",
+       "y": 337
+      },
+      {
+       "conf": 0.937,
+       "text": "SWEE / HAPp / HAPPYE",
+       "y": 401
+      },
+      {
+       "conf": 0.983,
+       "text": "IT'S FOR YOU!",
+       "y": 869
+      },
+      {
+       "conf": 0.963,
+       "text": "YOU ALL THAT YOUR HEART DESIRES! / HOPE YOUR SPECLAL DAY BRINGS",
+       "y": 912
+      },
+      {
+       "conf": 0.976,
+       "text": "FULL OF PLEASANT SURPRISES! / HERE'S WISHING YOU A DAY",
+       "y": 961
+      }
+     ],
+     "y0": 0,
+     "y1": 1281
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 443792,
+   "height": 1546,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230819_21/1692399217362gSNup_PNG/_%ED%95%98%EB%8B%A8%EC%84%A4%EB%AA%85_%EB%84%A4%EC%9D%B4%EB%B2%84%EC%8A%A4%ED%86%A0%EC%96%B4.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "Q.가장 빠른 배송일이 궁금해요",
+       "y": 81
+      },
+      {
+       "conf": 0.991,
+       "text": "주문 주신 날짜부터 최소 3~4일 이후(주말,공휴일 제외)",
+       "y": 150
+      },
+      {
+       "conf": 0.985,
+       "text": "에 받아 보실 수 있습니다.주문량에 따라 변동이 있을 수 있습니다",
+       "y": 198
+      },
+      {
+       "conf": 0.988,
+       "text": "Q.주문 하기전 체크해야 하는게 있을까요?",
+       "y": 321
+      },
+      {
+       "conf": 0.995,
+       "text": "선택해주신 컬러와 선물 포장 옵션으로 주문 주신 후 바로 오더 메이드 제작되는 향초입니다.",
+       "y": 377
+      },
+      {
+       "conf": 0.984,
+       "text": "상품 개봉 후 포장이 웨손되어 상품가치가 상실된 경우,반품 요청 기간이 지난 경우,고객 주문",
+       "y": 419
+      },
+      {
+       "conf": 0.982,
+       "text": "확인 후 상품제작에 들어가는 주문제작 상품일 경우,구매자의 사용 또는 일부 소비에 의해",
+       "y": 465
+      },
+      {
+       "conf": 0.993,
+       "text": "상품 가치가 감소된 경우,반품/교환이 불가능 할 수있습니다.",
+       "y": 509
+      },
+      {
+       "conf": 0.987,
+       "text": "Q.캔들 사용시, 주의사항이 있을까요?",
+       "y": 604
+      },
+      {
+       "conf": 0.995,
+       "text": "1.직사광선을 피해 보관해주시면 좀 더 깨끗한 발색의 상태로 오래 유지됩니다",
+       "y": 675
+      },
+      {
+       "conf": 0.992,
+       "text": "2.캔들에 장식되어 있는 리본,실,네임 텍,데코 등을 떼어내고 연소시켜주세요",
+       "y": 721
+      },
+      {
+       "conf": 0.973,
+       "text": "4.연소 시,불에 타지 않는 받침대를 놓고 심지를 5mm로 잘라",
+       "y": 764
+      },
+      {
+       "conf": 0.979,
+       "text": "불을 붙여주세요",
+       "y": 808
+      },
+      {
+       "conf": 0.995,
+       "text": "5.심지가 긴 상태로 연소가 지속되면 검은 그을음이 생깁니다",
+       "y": 851
+      },
+      {
+       "conf": 0.992,
+       "text": "연소를 잠시 멈추시고 심지를 다시 5mm로 잘라 연소시켜주세요",
+       "y": 895
+      },
+      {
+       "conf": 0.976,
+       "text": "Q.추가 상담을 원해요.어디로 문의해야 하나요?",
+       "y": 997
+      },
+      {
+       "conf": 0.982,
+       "text": "배송일 문의,향 문의,오배송 또는 제품 불량 및 하자 기타 등등 문의는",
+       "y": 1066
+      },
+      {
+       "conf": 0.963,
+       "text": "네이버 톡톡 or 문의 게시판을 이용해주세요",
+       "y": 1111
+      },
+      {
+       "conf": 0.978,
+       "text": "*셀라문 캔들은 100% 콩에서 추출한 순 식물성 소이확스와 프리미엄 프래그런스 오일을 사용하여 제작됩니다*",
+       "y": 1221
+      },
+      {
+       "conf": 0.975,
+       "text": "소이 캔들은,천연 왁스의 특성상 온도,습도 환경등의 영향에 따라 표면이 매끄럽지 못하거나",
+       "y": 1268
+      },
+      {
+       "conf": 0.998,
+       "text": "수축현상,작은크랙,이슬맺침 현상 등이 생길 수 있습니다.이는 불량이 아니며 환불의 사유가 되지 않습니다",
+       "y": 1316
+      },
+      {
+       "conf": 0.986,
+       "text": "셀라문캔들은 생활화학 관리시스템에서 안전인증을 받은 제품만을 사용합니다",
+       "y": 1365
+      },
+      {
+       "conf": 0.998,
+       "text": "Cellarmoon candle",
+       "y": 1456
+      }
+     ],
+     "y0": 0,
+     "y1": 1546
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:7644215491",
+ "links_sha256": "3a5f0bdc4cc4dfa93936a7c8bc3ff1a470abc43b37d5ab57e0c3f305ef66e90d",
+ "product_id": "7644215491",
+ "seconds": 34.0,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20250101_31/1735664475733Nfwgb_JPEG/%EA%B5%AC%EB%A7%A4%EA%B8%88%EC%95%A1%EB%8D%A4%EC%BA%94%EB%93%A4%EC%9D%B4%EB%B2%A4%ED%8A%B82.jpg?type=w848",
+   "rule": "boilerplate_name"
+  }
+ ]
+}

@@ -1,0 +1,2544 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 943646,
+   "height": 2380,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_87/1793180558866NyGQh_JPEG/%EC%84%A0%EB%AC%BC%ED%95%98%EA%B8%B0_%ED%95%98%EB%8B%A8%EC%A0%95%EB%B3%B4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.983,
+       "text": "주문시 주의사항 및 배송 공지",
+       "y": 200
+      },
+      {
+       "conf": 0.974,
+       "text": "① 주문 즉시 제작에 들어가는 핸드메이드 오더 생산 방식으로 제작 기간(1~5일)이 소요됩니다.",
+       "y": 260
+      },
+      {
+       "conf": 0.98,
+       "text": "2 상품준비중 및 배송준비중 단계로 넘어가면 핸드메이드 제작 방식 특성상 주문 취소가",
+       "y": 295
+      },
+      {
+       "conf": 0.95,
+       "text": "불가능합니다.",
+       "y": 319
+      },
+      {
+       "conf": 0.944,
+       "text": "③ 저희 디어마이캔들은 100% 소이왁스를 사용하여 제작됩니다.",
+       "y": 355
+      },
+      {
+       "conf": 0.968,
+       "text": "소이왁스 캔들의 특성상 온도,습도 등에 아주 예민하여,시간에 지남에 따라서 겉면이 허옇게",
+       "y": 381
+      },
+      {
+       "conf": 0.983,
+       "text": "되는\"프로스팅 현상\"이 발생됩니다.이 점은 매우 자연스러운 현상으로 제품의 하자가 아니며",
+       "y": 409
+      },
+      {
+       "conf": 0.975,
+       "text": "이로인한 교환 및 환불은 어렵습니다.",
+       "y": 435
+      },
+      {
+       "conf": 0.988,
+       "text": "* 프로스팅 현상은 캔들의 색상이 어둡고 진할수록 더욱 도드라지게 나타나며,색상이 연할",
+       "y": 486
+      },
+      {
+       "conf": 0.982,
+       "text": "수록 덜 보여집니다.또한 프로스팅 현상은 물기가 있는 물티슈로 가볍에 닦아주면 많이 해결",
+       "y": 513
+      },
+      {
+       "conf": 0.973,
+       "text": "됩니다.",
+       "y": 537
+      },
+      {
+       "conf": 1.0,
+       "text": "사용물질",
+       "y": 669
+      },
+      {
+       "conf": 0.928,
+       "text": "① 클린코튼",
+       "y": 732
+      },
+      {
+       "conf": 0.98,
+       "text": "[주요물질] 베이스(수소화된 소이빈 오일 등),향료(헥실신남알 등)",
+       "y": 761
+      },
+      {
+       "conf": 0.984,
+       "text": "[알레르기물질] 리모넨,벤질알코올,알파-이소메칠이오논,하이드록시시트로넬알,헥실신남알",
+       "y": 787
+      },
+      {
+       "conf": 0.978,
+       "text": "[기타물질]페놀,2-(2H-벤조트라이아졸-2-일)-4,6-비스(1,1-다이메틸프로필)-",
+       "y": 814
+      },
+      {
+       "conf": 0.873,
+       "text": "② 베이",
+       "y": 861
+      },
+      {
+       "conf": 0.98,
+       "text": "[주요물질] 베이스(수소화된 소이빈 오일 등),향료(헥실신남알 등)",
+       "y": 890
+      },
+      {
+       "conf": 0.999,
+       "text": "[알레르기물질]리날로올,시트로넬롤,유제놀,헥실신남알",
+       "y": 917
+      },
+      {
+       "conf": 0.985,
+       "text": "[기타물질]페놀,2-(2H-벤조트라이아졸-2-일)-4,6-비스(1,1-다이메틸프로필)-",
+       "y": 944
+      },
+      {
+       "conf": 0.996,
+       "text": "③프리지아",
+       "y": 1000
+      },
+      {
+       "conf": 0.967,
+       "text": "[주요물질] 베이스(수소화된 소이빈 오일 등),향료(헥실신남알 등)",
+       "y": 1026
+      },
+      {
+       "conf": 0.999,
+       "text": "[알레르기물질]리날로올,벤질살리실레이트,부틸페닐메칠프로피오날,시트로넬롤,신나밀알코올,",
+       "y": 1054
+      },
+      {
+       "conf": 0.999,
+       "text": "알파-이소메칠이오논",
+       "y": 1081
+      },
+      {
+       "conf": 0.974,
+       "text": "[기타물질] 무수 아세트산과 1,5,10-트리메틸-1,5,9-사이클로도데카트리엔의 반응생성물,페놀,",
+       "y": 1107
+      },
+      {
+       "conf": 0.993,
+       "text": "2-(2H-벤조트라이아졸-2-일)-4,6-비스(1,1-다이메틸프로필)-",
+       "y": 1134
+      },
+      {
+       "conf": 0.981,
+       "text": "⑤상탈",
+       "y": 1191
+      },
+      {
+       "conf": 0.985,
+       "text": "[주요물질]베이스(수소화된 소이빈 오일 등),향료(베타-이오논 등)",
+       "y": 1219
+      },
+      {
+       "conf": 0.977,
+       "text": "[기타물질]페놀,2-(2H-벤조트라이아졸-2-일)-4,6-비스(1,1-다이메틸프로필)-",
+       "y": 1246
+      },
+      {
+       "conf": 0.992,
+       "text": "⑥플레르드뽀",
+       "y": 1307
+      },
+      {
+       "conf": 0.952,
+       "text": "[주요물질]베이스(수소화된 소이빈 오일 등), 향료(리날로을 등)",
+       "y": 1333
+      },
+      {
+       "conf": 0.967,
+       "text": "[알레르기물질]리날로올,리모넷",
+       "y": 1361
+      },
+      {
+       "conf": 0.989,
+       "text": "[기타물질]1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타 [g]-2-벤조피란,페놀,",
+       "y": 1387
+      },
+      {
+       "conf": 0.994,
+       "text": "2-(2H-벤조트라이아졸-2-일)-4,6-비스(1,1-다이메틸프로필)-",
+       "y": 1415
+      },
+      {
+       "conf": 0.994,
+       "text": "⑦어나더13",
+       "y": 1468
+      },
+      {
+       "conf": 0.968,
+       "text": "[주요물질]베이스(수소화된 소이빈 오일 등), 향료(파네솔 등)",
+       "y": 1494
+      },
+      {
+       "conf": 0.988,
+       "text": "[기타물질]페놀,2-(2H-벤조트라이아졸-2-일)-4,6-비스(1,1-다이메틸프로필)-",
+       "y": 1522
+      },
+      {
+       "conf": 0.951,
+       "text": "⑧떼누아29",
+       "y": 1578
+      },
+      {
+       "conf": 0.954,
+       "text": "[주요물질]베이스(수소화된 소이빈 오일 등),향료(펜에틸 알코을 등)",
+       "y": 1604
+      },
+      {
+       "conf": 0.999,
+       "text": "[알레르기물질]리날로올,벤질벤조에이트,시트로넬롤,유제놀",
+       "y": 1631
+      },
+      {
+       "conf": 0.984,
+       "text": "[기타물질]페놀,2-(2H-벤조트라이아졸-2-일)-4,6-비스(1,1-다이메틸프로필)-",
+       "y": 1658
+      }
+     ],
+     "y0": 0,
+     "y1": 1755
+    },
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "인증사항",
+       "y": 65
+      },
+      {
+       "conf": 0.999,
+       "text": "안전확인대상생활화학제품 표시사항",
+       "y": 135
+      },
+      {
+       "conf": 0.995,
+       "text": "확인",
+       "y": 157
+      },
+      {
+       "conf": 0.997,
+       "text": "신고번호:HB21-26-0499",
+       "y": 161
+      },
+      {
+       "conf": 0.993,
+       "text": "품목:초 제품명:디어마이캔들 용도:방향용 제형:연소형",
+       "y": 205
+      },
+      {
+       "conf": 0.99,
+       "text": "제조연월:별도표기 유통기한:해당없음 중량:별도표기",
+       "y": 232
+      },
+      {
+       "conf": 0.977,
+       "text": "제조자,주소,연락처:디어마이캔들,(14745)경기도 부천시 소사구",
+       "y": 256
+      },
+      {
+       "conf": 0.99,
+       "text": "성주로68번가길15 502호(송내동,메이채아파트)010-9046-4195",
+       "y": 285
+      },
+      {
+       "conf": 0.99,
+       "text": "사용상 주의사항:",
+       "y": 311
+      },
+      {
+       "conf": 0.984,
+       "text": "피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록",
+       "y": 334
+      },
+      {
+       "conf": 0.99,
+       "text": "주의하시오.",
+       "y": 363
+      },
+      {
+       "conf": 0.987,
+       "text": "물에 타지 않는 초 받침대를 사용하시오.",
+       "y": 390
+      },
+      {
+       "conf": 0.985,
+       "text": "피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 415
+      }
+     ],
+     "y0": 1755,
+     "y1": 2380
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 5867380,
+   "height": 11968,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_33/1793180587965FCFlo_JPEG/2025_new_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "DEAR MY CANDLE",
+       "y": 143
+      },
+      {
+       "conf": 0.993,
+       "text": "CHRiSTMAS SERiES!",
+       "y": 233
+      },
+      {
+       "conf": 0.975,
+       "text": "Holly Jolly Holidays",
+       "y": 552
+      },
+      {
+       "conf": 0.956,
+       "text": "Warmest Thoughts And Best Wishes",
+       "y": 586
+      },
+      {
+       "conf": 0.894,
+       "text": "IRISTMAS! / RYMERR",
+       "y": 864
+      },
+      {
+       "conf": 0.957,
+       "text": "HAPPY",
+       "y": 888
+      },
+      {
+       "conf": 0.867,
+       "text": "NEW-",
+       "y": 903
+      },
+      {
+       "conf": 0.791,
+       "text": "Selingyou the wmest wishes lor the boldy sosc",
+       "y": 919
+      },
+      {
+       "conf": 0.768,
+       "text": "Merry Chrismas and a New Yar!",
+       "y": 932
+      },
+      {
+       "conf": 0.504,
+       "text": "Anetnas",
+       "y": 1168
+      },
+      {
+       "conf": 0.75,
+       "text": "ONNO",
+       "y": 1174
+      },
+      {
+       "conf": 0.915,
+       "text": "YCHRISTN",
+       "y": 1209
+      },
+      {
+       "conf": 0.915,
+       "text": "SMOWMAN SET",
+       "y": 1422
+      }
+     ],
+     "y0": 0,
+     "y1": 1810
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "00",
+       "y": 36
+      },
+      {
+       "conf": 0.989,
+       "text": "'SWEETHOME'",
+       "y": 29
+      },
+      {
+       "conf": 0.961,
+       "text": "Christmas 2p SET.",
+       "y": 116
+      },
+      {
+       "conf": 0.982,
+       "text": "\"선물할땐 역시 센스가 중요하지!\"",
+       "y": 280
+      },
+      {
+       "conf": 0.985,
+       "text": "크리스마스,연말처럼 마음을 전하고 싶어지는 날에는",
+       "y": 332
+      },
+      {
+       "conf": 0.949,
+       "text": "역시캔들 선물 세트만한게 없잖아요",
+       "y": 357
+      },
+      {
+       "conf": 0.986,
+       "text": "특히나 선물은 패키지에서 오는 감동이 중요하기 때문에",
+       "y": 385
+      },
+      {
+       "conf": 0.959,
+       "text": "실속있는 캔들 구성과 센스있는 포장을 한번에 갖춘 선물 세트입니다.",
+       "y": 411
+      },
+      {
+       "conf": 0.999,
+       "text": "기분 좋은 크리스마스,연말 선물 되시기를 바래요!",
+       "y": 439
+      },
+      {
+       "conf": 0.595,
+       "text": "amotas",
+       "y": 1398
+      },
+      {
+       "conf": 0.608,
+       "text": "and happy new year / ny",
+       "y": 1420
+      },
+      {
+       "conf": 0.683,
+       "text": "Tope yoe are baypy",
+       "y": 1588
+      },
+      {
+       "conf": 0.819,
+       "text": "will be dedivered",
+       "y": 1611
+      }
+     ],
+     "y0": 1810,
+     "y1": 3913
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "CHRiSTMAS",
+       "y": 289
+      },
+      {
+       "conf": 0.916,
+       "text": "GiFT 2p SET LiST!",
+       "y": 396
+      },
+      {
+       "conf": 0.755,
+       "text": "A / MZ눈사람 / B. / MZ눈사람",
+       "y": 630
+      },
+      {
+       "conf": 0.966,
+       "text": "'+로맨틱트리(그린레드) / +리본미니트리",
+       "y": 659
+      },
+      {
+       "conf": 0.967,
+       "text": "We wish",
+       "y": 729
+      },
+      {
+       "conf": 0.69,
+       "text": "mohy",
+       "y": 1153
+      },
+      {
+       "conf": 0.995,
+       "text": "MZ산타 / MZ산타",
+       "y": 1186
+      },
+      {
+       "conf": 1.0,
+       "text": "+리본미니트리",
+       "y": 1213
+      },
+      {
+       "conf": 0.993,
+       "text": "MERRY",
+       "y": 1250
+      },
+      {
+       "conf": 0.995,
+       "text": "CHRISTMAS",
+       "y": 1262
+      },
+      {
+       "conf": 0.828,
+       "text": "1YEAR",
+       "y": 1285
+      },
+      {
+       "conf": 0.756,
+       "text": "chrstmast",
+       "y": 1342
+      }
+     ],
+     "y0": 3913,
+     "y1": 5616
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "E. / 론리산타+폼폼트리(S)",
+       "y": 34
+      },
+      {
+       "conf": 1.0,
+       "text": "그린레드 / 그린레드",
+       "y": 81
+      },
+      {
+       "conf": 0.964,
+       "text": "MERRY CHR STM",
+       "y": 209
+      },
+      {
+       "conf": 0.995,
+       "text": "rry",
+       "y": 1351
+      },
+      {
+       "conf": 0.98,
+       "text": "mas!",
+       "y": 1377
+      },
+      {
+       "conf": 0.91,
+       "text": "7",
+       "y": 1421
+      },
+      {
+       "conf": 0.738,
+       "text": "New / year.",
+       "y": 1445
+      },
+      {
+       "conf": 0.953,
+       "text": "Merry / y Christmas!",
+       "y": 1848
+      },
+      {
+       "conf": 0.999,
+       "text": "HAHAHA",
+       "y": 1949
+      }
+     ],
+     "y0": 5616,
+     "y1": 7681
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "크리스마스 프리미엄 기프트박스",
+       "y": 42
+      },
+      {
+       "conf": 0.937,
+       "text": "BOX SIZE 15cm X 15cm X 10cm",
+       "y": 70
+      },
+      {
+       "conf": 0.974,
+       "text": "“스위트홈 세트는 귀여운 산타베어 박스로 포장되어 발송됩니다!“",
+       "y": 119
+      },
+      {
+       "conf": 0.99,
+       "text": "∗∗∗",
+       "y": 152
+      },
+      {
+       "conf": 0.996,
+       "text": "탄탄하고 고급스러운 선물용 박스",
+       "y": 171
+      },
+      {
+       "conf": 0.821,
+       "text": "BABY'S",
+       "y": 750
+      },
+      {
+       "conf": 0.999,
+       "text": "Merry",
+       "y": 869
+      },
+      {
+       "conf": 0.977,
+       "text": "Christmas! / Dear.",
+       "y": 914
+      },
+      {
+       "conf": 0.914,
+       "text": "My Candle",
+       "y": 923
+      },
+      {
+       "conf": 0.978,
+       "text": "and",
+       "y": 944
+      },
+      {
+       "conf": 0.885,
+       "text": "HaPPy",
+       "y": 976
+      },
+      {
+       "conf": 0.973,
+       "text": "New Year.",
+       "y": 1012
+      },
+      {
+       "conf": 0.538,
+       "text": "2크리스드이",
+       "y": 1077
+      },
+      {
+       "conf": 0.96,
+       "text": "간단한 메시지를 남겨보세요.",
+       "y": 1352
+      },
+      {
+       "conf": 0.962,
+       "text": "\"디어마이캔들 미니 카드 증정\"",
+       "y": 1378
+      },
+      {
+       "conf": 0.997,
+       "text": "SIZE",
+       "y": 1432
+      },
+      {
+       "conf": 0.962,
+       "text": "9cm X 9cm",
+       "y": 1460
+      }
+     ],
+     "y0": 7681,
+     "y1": 9388
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "MZ / SNOWMAN.",
+       "y": 344
+      },
+      {
+       "conf": 0.953,
+       "text": "SIZE 5.5cm X 8cm X 5.5cm/110g",
+       "y": 457
+      },
+      {
+       "conf": 0.987,
+       "text": "COLOR/cream",
+       "y": 498
+      },
+      {
+       "conf": 0.826,
+       "text": "christmas! / merry",
+       "y": 684
+      },
+      {
+       "conf": 0.915,
+       "text": "we are all / susustudio,",
+       "y": 779
+      },
+      {
+       "conf": 0.778,
+       "text": "life wll be fu. / growing.you",
+       "y": 812
+      },
+      {
+       "conf": 0.996,
+       "text": "oflove.",
+       "y": 848
+      },
+      {
+       "conf": 0.656,
+       "text": "그래, / !asimarara",
+       "y": 1749
+      },
+      {
+       "conf": 0.957,
+       "text": "나 T야.뭐!",
+       "y": 1791
+      },
+      {
+       "conf": 1.0,
+       "text": "dear",
+       "y": 1840
+      }
+     ],
+     "y0": 9388,
+     "y1": 11268
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.672,
+       "text": "그래, / !2simjaiarla",
+       "y": 30
+      },
+      {
+       "conf": 0.959,
+       "text": "나 T야.뭐!",
+       "y": 71
+      },
+      {
+       "conf": 0.953,
+       "text": "dear.",
+       "y": 117
+      },
+      {
+       "conf": 0.981,
+       "text": "mycandle",
+       "y": 137
+      }
+     ],
+     "y0": 11108,
+     "y1": 11968
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 922345,
+   "height": 2608,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_228/1793180603546UMgeD_JPEG/2025_new_02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.957,
+       "text": "MZ SANTA.",
+       "y": 411
+      },
+      {
+       "conf": 0.991,
+       "text": "SIZE 6cm X 10.5cm X 5cm/105g",
+       "y": 524
+      },
+      {
+       "conf": 0.975,
+       "text": "COLOR /cream butter",
+       "y": 569
+      },
+      {
+       "conf": 0.998,
+       "text": "MERRY",
+       "y": 1000
+      },
+      {
+       "conf": 0.999,
+       "text": "CHRISTMAS",
+       "y": 1035
+      },
+      {
+       "conf": 0.961,
+       "text": "AND A HAPPY NEW YEAR",
+       "y": 1081
+      },
+      {
+       "conf": 0.914,
+       "text": "be happy / Always",
+       "y": 1202
+      }
+     ],
+     "y0": 0,
+     "y1": 1965
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.657,
+       "text": "Fomwrtbeg yo",
+       "y": 24
+      },
+      {
+       "conf": 0.749,
+       "text": "Tedd",
+       "y": 57
+      },
+      {
+       "conf": 0.993,
+       "text": "MERRY",
+       "y": 75
+      },
+      {
+       "conf": 0.997,
+       "text": "CHRISTMAS",
+       "y": 91
+      },
+      {
+       "conf": 0.965,
+       "text": "AND A HAPPY NEW YEAR",
+       "y": 111
+      },
+      {
+       "conf": 0.703,
+       "text": "Murry",
+       "y": 244
+      },
+      {
+       "conf": 0.797,
+       "text": "Tam wnting yo",
+       "y": 271
+      },
+      {
+       "conf": 0.861,
+       "text": "MAS / Beude a frepla",
+       "y": 289
+      },
+      {
+       "conf": 0.831,
+       "text": "You rudol wtho",
+       "y": 349
+      },
+      {
+       "conf": 0.817,
+       "text": "Looking or",
+       "y": 370
+      },
+      {
+       "conf": 0.765,
+       "text": "ou 100n",
+       "y": 395
+      },
+      {
+       "conf": 0.823,
+       "text": "Abo is looking forwa!",
+       "y": 411
+      },
+      {
+       "conf": 0.858,
+       "text": "Steng you very much1",
+       "y": 431
+      },
+      {
+       "conf": 0.791,
+       "text": "To be alwsy",
+       "y": 449
+      },
+      {
+       "conf": 0.868,
+       "text": "Prese",
+       "y": 530
+      }
+     ],
+     "y0": 1965,
+     "y1": 2608
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 1001343,
+   "height": 2608,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_285/1793180615433QPxiE_JPEG/2025_new_03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "KiTSCH / MINI / TREE",
+       "y": 417
+      },
+      {
+       "conf": 0.98,
+       "text": "SIZE 5cm X 6cm/45g",
+       "y": 521
+      },
+      {
+       "conf": 0.993,
+       "text": "COLOR/green",
+       "y": 565
+      },
+      {
+       "conf": 0.51,
+       "text": "chmet",
+       "y": 803
+      },
+      {
+       "conf": 0.506,
+       "text": "chrstra",
+       "y": 959
+      },
+      {
+       "conf": 0.991,
+       "text": "6",
+       "y": 1461
+      },
+      {
+       "conf": 0.871,
+       "text": "X",
+       "y": 1512
+      },
+      {
+       "conf": 0.624,
+       "text": "ChrSEast",
+       "y": 1783
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "as!",
+       "y": 0
+      },
+      {
+       "conf": 0.518,
+       "text": "chrSEmas:",
+       "y": 64
+      },
+      {
+       "conf": 0.981,
+       "text": "christmas! / merry",
+       "y": 172
+      }
+     ],
+     "y0": 1720,
+     "y1": 2608
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 1502713,
+   "height": 2448,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_174/1793180623778drmoJ_JPEG/2025_new_04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "ROMANTIC / TREE.",
+       "y": 197
+      },
+      {
+       "conf": 0.958,
+       "text": "SIZE 7.5cm X 12.5cm /100g",
+       "y": 300
+      },
+      {
+       "conf": 0.993,
+       "text": "COLOR/green",
+       "y": 347
+      },
+      {
+       "conf": 0.862,
+       "text": "Sendingyou th",
+       "y": 842
+      },
+      {
+       "conf": 0.786,
+       "text": "Mkr",
+       "y": 878
+      },
+      {
+       "conf": 0.844,
+       "text": "wictovia",
+       "y": 1615
+      },
+      {
+       "conf": 0.94,
+       "text": "bakery",
+       "y": 1692
+      }
+     ],
+     "y0": 0,
+     "y1": 1795
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "CHRISTMAS / MERRY",
+       "y": 82
+      },
+      {
+       "conf": 0.962,
+       "text": "AND A HAPPY NEW YEAR",
+       "y": 109
+      },
+      {
+       "conf": 0.883,
+       "text": "Xlet's wisht",
+       "y": 354
+      },
+      {
+       "conf": 0.802,
+       "text": "STRIDES ANEAD in M",
+       "y": 401
+      }
+     ],
+     "y0": 1795,
+     "y1": 2448
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 4743968,
+   "height": 8896,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_296/17931806330325lA66_JPEG/2025_new_05.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "A",
+       "y": 268
+      },
+      {
+       "conf": 0.984,
+       "text": "set",
+       "y": 430
+      },
+      {
+       "conf": 0.926,
+       "text": "MZ Snowman + ROMANTIC TREE",
+       "y": 561
+      },
+      {
+       "conf": 0.928,
+       "text": "Werry",
+       "y": 1371
+      },
+      {
+       "conf": 0.679,
+       "text": "lyer Nas at bonne anne! / Cestenin Na!",
+       "y": 1439
+      },
+      {
+       "conf": 0.663,
+       "text": "- / V",
+       "y": 1544
+      },
+      {
+       "conf": 0.579,
+       "text": "(-tk.",
+       "y": 1549
+      },
+      {
+       "conf": 0.57,
+       "text": "10",
+       "y": 1564
+      },
+      {
+       "conf": 0.525,
+       "text": "(/.",
+       "y": 1584
+      }
+     ],
+     "y0": 0,
+     "y1": 2133
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.535,
+       "text": "pheiy Ry",
+       "y": 311
+      },
+      {
+       "conf": 0.705,
+       "text": "Nl.",
+       "y": 1270
+      },
+      {
+       "conf": 0.872,
+       "text": "Werry / HRISTMAS",
+       "y": 1294
+      },
+      {
+       "conf": 0.839,
+       "text": "tenfin Nodl!",
+       "y": 1360
+      },
+      {
+       "conf": 0.878,
+       "text": "Noel et bonne",
+       "y": 1371
+      },
+      {
+       "conf": 0.56,
+       "text": "VIESIA / chrsmast",
+       "y": 1371
+      }
+     ],
+     "y0": 2133,
+     "y1": 4056
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.748,
+       "text": ".",
+       "y": 229
+      },
+      {
+       "conf": 0.727,
+       "text": "Verry / RISTMASN",
+       "y": 248
+      },
+      {
+       "conf": 0.583,
+       "text": "lyea Noda boe anne",
+       "y": 302
+      },
+      {
+       "conf": 0.5,
+       "text": "The lafcao",
+       "y": 663
+      },
+      {
+       "conf": 0.998,
+       "text": "B",
+       "y": 1279
+      },
+      {
+       "conf": 0.995,
+       "text": "set",
+       "y": 1435
+      },
+      {
+       "conf": 0.956,
+       "text": "MZ snowman + mini TREE",
+       "y": 1563
+      }
+     ],
+     "y0": 4056,
+     "y1": 5743
+    },
+    {
+     "rows": [],
+     "y0": 5743,
+     "y1": 7194
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "Holly Jolly Holidays",
+       "y": 67
+      },
+      {
+       "conf": 0.922,
+       "text": "Wamest Thoughts And Best Wishes",
+       "y": 93
+      },
+      {
+       "conf": 0.892,
+       "text": "MERRYMERI / CIRISTMAS",
+       "y": 425
+      },
+      {
+       "conf": 0.831,
+       "text": "NdHAPPY",
+       "y": 449
+      },
+      {
+       "conf": 0.825,
+       "text": "NEW-",
+       "y": 466
+      },
+      {
+       "conf": 0.919,
+       "text": "ONNO",
+       "y": 747
+      },
+      {
+       "conf": 0.813,
+       "text": "erryCHy",
+       "y": 779
+      },
+      {
+       "conf": 0.966,
+       "text": "MERRY CHRiSTMAS MZ SET",
+       "y": 997
+      }
+     ],
+     "y0": 7194,
+     "y1": 8896
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 5492008,
+   "height": 10472,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_241/1793180647747qvqVV_JPEG/2025_new_06.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "set",
+       "y": 336
+      },
+      {
+       "conf": 0.964,
+       "text": "MZ Santa + mini TREE",
+       "y": 465
+      },
+      {
+       "conf": 0.852,
+       "text": "Menny Chistmas / lam writing you a letter",
+       "y": 710
+      },
+      {
+       "conf": 0.911,
+       "text": "Beside a fireplace little and cute / Are making presents or / Teddy bear who help me",
+       "y": 800
+      },
+      {
+       "conf": 0.961,
+       "text": "AND A HAPPY NEW YEAR / CHRISTMAS / MERRY / ou rudolf who pull a sleigh is",
+       "y": 857
+      },
+      {
+       "conf": 0.918,
+       "text": "I wll aso increase your health, / ward o seeing",
+       "y": 955
+      },
+      {
+       "conf": 0.912,
+       "text": "happines, and luck / santa claus",
+       "y": 1012
+      },
+      {
+       "conf": 0.913,
+       "text": "You soon I",
+       "y": 1065
+      },
+      {
+       "conf": 0.594,
+       "text": "MRKSY / good and get",
+       "y": 1109
+      },
+      {
+       "conf": 0.985,
+       "text": "with your family an",
+       "y": 1133
+      },
+      {
+       "conf": 0.993,
+       "text": "be always",
+       "y": 1181
+      },
+      {
+       "conf": 0.949,
+       "text": "Along / Help then, i will come t",
+       "y": 1196
+      },
+      {
+       "conf": 0.937,
+       "text": "Presents agai",
+       "y": 1251
+      },
+      {
+       "conf": 0.99,
+       "text": "merry / Christmas",
+       "y": 1282
+      },
+      {
+       "conf": 0.997,
+       "text": "christmas!",
+       "y": 1312
+      }
+     ],
+     "y0": 0,
+     "y1": 2004
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.881,
+       "text": "CHILDREN: I wish you al a Mery After- / smas Dayl I wish that you will go to bod",
+       "y": 80
+      },
+      {
+       "conf": 0.929,
+       "text": "Christmas Eve. I wish that you will cat a / reakfast before you touch a piece of candy",
+       "y": 102
+      },
+      {
+       "conf": 0.867,
+       "text": "D",
+       "y": 131
+      },
+      {
+       "conf": 0.951,
+       "text": "Christmas dinnd",
+       "y": 149
+      },
+      {
+       "conf": 0.595,
+       "text": "Christm / noh mou hddry o pr",
+       "y": 163
+      },
+      {
+       "conf": 0.541,
+       "text": "omohysmaM",
+       "y": 200
+      },
+      {
+       "conf": 0.997,
+       "text": "MERRY",
+       "y": 329
+      },
+      {
+       "conf": 0.995,
+       "text": "CHRISTMAS",
+       "y": 346
+      },
+      {
+       "conf": 0.835,
+       "text": "y diod / VYEAR",
+       "y": 377
+      },
+      {
+       "conf": 0.744,
+       "text": "35",
+       "y": 441
+      },
+      {
+       "conf": 0.998,
+       "text": "A",
+       "y": 478
+      },
+      {
+       "conf": 0.707,
+       "text": "MER",
+       "y": 483
+      },
+      {
+       "conf": 0.624,
+       "text": "iS",
+       "y": 497
+      },
+      {
+       "conf": 0.999,
+       "text": "D",
+       "y": 1272
+      },
+      {
+       "conf": 0.994,
+       "text": "set",
+       "y": 1415
+      },
+      {
+       "conf": 0.967,
+       "text": "MZ santa + ROMANTIC TREE",
+       "y": 1545
+      }
+     ],
+     "y0": 2004,
+     "y1": 3660
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.712,
+       "text": "oyeix Nel / Jugeux Nel",
+       "y": 255
+      },
+      {
+       "conf": 0.516,
+       "text": "*",
+       "y": 417
+      }
+     ],
+     "y0": 3660,
+     "y1": 5140
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.832,
+       "text": "uaearly Christmas night. / 1wish",
+       "y": 54
+      },
+      {
+       "conf": 0.934,
+       "text": "ish: A Merry After-Christmas / those wishes of mine come true",
+       "y": 56
+      },
+      {
+       "conf": 0.955,
+       "text": "Your loving editor,",
+       "y": 84
+      },
+      {
+       "conf": 0.658,
+       "text": "HARRIE / woh mou hddoy opu",
+       "y": 61
+      },
+      {
+       "conf": 0.678,
+       "text": "A",
+       "y": 140
+      },
+      {
+       "conf": 0.974,
+       "text": "Chrism",
+       "y": 153
+      },
+      {
+       "conf": 0.885,
+       "text": "nighe",
+       "y": 167
+      },
+      {
+       "conf": 0.599,
+       "text": "dear. / aza / C",
+       "y": 180
+      },
+      {
+       "conf": 0.944,
+       "text": "mycandle",
+       "y": 193
+      },
+      {
+       "conf": 0.539,
+       "text": "F7",
+       "y": 203
+      },
+      {
+       "conf": 0.843,
+       "text": "ANDA HAP / CHRISTA / MERRY",
+       "y": 271
+      },
+      {
+       "conf": 0.578,
+       "text": "VS",
+       "y": 473
+      },
+      {
+       "conf": 0.849,
+       "text": "IR",
+       "y": 537
+      },
+      {
+       "conf": 0.999,
+       "text": "E",
+       "y": 1423
+      },
+      {
+       "conf": 0.994,
+       "text": "set",
+       "y": 1577
+      },
+      {
+       "conf": 0.948,
+       "text": "LONELY santa + pompom TREE(S)",
+       "y": 1703
+      }
+     ],
+     "y0": 5140,
+     "y1": 6941
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.676,
+       "text": "MECANICIEN PLASI / DOOENCNNDUO",
+       "y": 82
+      },
+      {
+       "conf": 0.962,
+       "text": "Pauls / IAN",
+       "y": 883
+      },
+      {
+       "conf": 0.918,
+       "text": "!",
+       "y": 1027
+      },
+      {
+       "conf": 0.874,
+       "text": "Merr",
+       "y": 1224
+      },
+      {
+       "conf": 0.874,
+       "text": "and / HAPPY",
+       "y": 1269
+      },
+      {
+       "conf": 0.536,
+       "text": "EAR",
+       "y": 1291
+      }
+     ],
+     "y0": 6941,
+     "y1": 8404
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "이주란",
+       "y": 670
+      },
+      {
+       "conf": 0.85,
+       "text": "[겨운정원]",
+       "y": 681
+      },
+      {
+       "conf": 0.996,
+       "text": "김성중",
+       "y": 700
+      },
+      {
+       "conf": 0.762,
+       "text": "김연수 / 첫",
+       "y": 732
+      },
+      {
+       "conf": 0.964,
+       "text": "김유정문학상 / 조금뒤의세계",
+       "y": 747
+      },
+      {
+       "conf": 0.997,
+       "text": "서장원",
+       "y": 764
+      },
+      {
+       "conf": 0.825,
+       "text": "[히데오]",
+       "y": 779
+      },
+      {
+       "conf": 0.998,
+       "text": "임선우 / 년",
+       "y": 794
+      },
+      {
+       "conf": 0.904,
+       "text": "[사랑 접인 병원]",
+       "y": 813
+      },
+      {
+       "conf": 0.71,
+       "text": "er / 최예솔",
+       "y": 836
+      },
+      {
+       "conf": 0.973,
+       "text": "[그동안의 정의]",
+       "y": 854
+      },
+      {
+       "conf": 0.886,
+       "text": "MERRY CHRISTMAS to you / ~ir Christmas Day",
+       "y": 1121
+      },
+      {
+       "conf": 0.774,
+       "text": "\"today is",
+       "y": 1161
+      },
+      {
+       "conf": 1.0,
+       "text": "Merry",
+       "y": 1168
+      },
+      {
+       "conf": 0.998,
+       "text": "Christmas!",
+       "y": 1200
+      },
+      {
+       "conf": 0.981,
+       "text": "and",
+       "y": 1238
+      },
+      {
+       "conf": 0.905,
+       "text": "HapPy",
+       "y": 1269
+      },
+      {
+       "conf": 0.955,
+       "text": "New Year. / SPICTURES.",
+       "y": 1311
+      },
+      {
+       "conf": 0.925,
+       "text": "ID PERSONAL",
+       "y": 1325
+      },
+      {
+       "conf": 0.941,
+       "text": "ITHE CITY",
+       "y": 1341
+      },
+      {
+       "conf": 0.911,
+       "text": "TME ATMDSPHERE",
+       "y": 1354
+      },
+      {
+       "conf": 0.776,
+       "text": "1VE",
+       "y": 1373
+      },
+      {
+       "conf": 0.95,
+       "text": "CHRISIMAS!",
+       "y": 1398
+      },
+      {
+       "conf": 0.996,
+       "text": "MERRY",
+       "y": 1648
+      },
+      {
+       "conf": 0.991,
+       "text": "CHRISTMAS",
+       "y": 1664
+      },
+      {
+       "conf": 0.974,
+       "text": "AND A HAPPY NEW YEAR",
+       "y": 1685
+      }
+     ],
+     "y0": 8404,
+     "y1": 10472
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 3523502,
+   "height": 6766,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_255/1793180660175FyvpQ_JPEG/2025_new_07.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "F",
+       "y": 127
+      },
+      {
+       "conf": 0.998,
+       "text": "set",
+       "y": 281
+      },
+      {
+       "conf": 0.968,
+       "text": "LONELY santa + pompom TREE(L)",
+       "y": 405
+      },
+      {
+       "conf": 0.961,
+       "text": "THIS",
+       "y": 648
+      },
+      {
+       "conf": 0.894,
+       "text": "MERRY CHR / STM",
+       "y": 995
+      },
+      {
+       "conf": 0.574,
+       "text": "yncsse",
+       "y": 1006
+      },
+      {
+       "conf": 0.71,
+       "text": "4",
+       "y": 1345
+      },
+      {
+       "conf": 0.916,
+       "text": "레모",
+       "y": 1665
+      }
+     ],
+     "y0": 0,
+     "y1": 1974
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.559,
+       "text": "R.icBicISt",
+       "y": 303
+      },
+      {
+       "conf": 0.578,
+       "text": "ShurrditckEI",
+       "y": 315
+      },
+      {
+       "conf": 0.716,
+       "text": "Hackay E",
+       "y": 325
+      },
+      {
+       "conf": 0.946,
+       "text": "Cachee",
+       "y": 425
+      },
+      {
+       "conf": 0.658,
+       "text": "00",
+       "y": 456
+      },
+      {
+       "conf": 0.964,
+       "text": "Bagel",
+       "y": 950
+      },
+      {
+       "conf": 0.96,
+       "text": "Museum",
+       "y": 970
+      },
+      {
+       "conf": 0.831,
+       "text": "K",
+       "y": 993
+      },
+      {
+       "conf": 0.784,
+       "text": "ICDC",
+       "y": 1078
+      },
+      {
+       "conf": 0.746,
+       "text": "SEQUIL",
+       "y": 1128
+      },
+      {
+       "conf": 0.723,
+       "text": "STUDIO NO DMATON OIRECTINO SHEN KO GRASHIC O / LCOC DOERMON PUANNO KAN SONGIE JUNG SUAE / WRLOLOMRY RYO ARTIST KYO ARTIST ASSISTANT JUNG",
+       "y": 1188
+      },
+      {
+       "conf": 0.818,
+       "text": "THAOSTO DOOSUNG PAER YOUMWON",
+       "y": 1220
+      },
+      {
+       "conf": 0.537,
+       "text": "R",
+       "y": 1283
+      }
+     ],
+     "y0": 1974,
+     "y1": 3986
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "LONELY / SANTA.",
+       "y": 532
+      },
+      {
+       "conf": 0.978,
+       "text": "SIZE 5.5cm X 6.5cm X 7.5cm /110g",
+       "y": 635
+      },
+      {
+       "conf": 0.984,
+       "text": "COLOR/cream / butter",
+       "y": 683
+      },
+      {
+       "conf": 0.733,
+       "text": "Roher thon noxicing soxethiug / PURE FUL / CREAM",
+       "y": 814
+      },
+      {
+       "conf": 0.906,
+       "text": "STIER",
+       "y": 838
+      },
+      {
+       "conf": 0.584,
+       "text": "le",
+       "y": 861
+      },
+      {
+       "conf": 0.585,
+       "text": "clos / tg1d,",
+       "y": 882
+      },
+      {
+       "conf": 0.886,
+       "text": "STMAS!",
+       "y": 1030
+      },
+      {
+       "conf": 0.642,
+       "text": "HANKTO",
+       "y": 1063
+      },
+      {
+       "conf": 0.987,
+       "text": "LONELY / SANTA",
+       "y": 1278
+      }
+     ],
+     "y0": 3986,
+     "y1": 5866
+    },
+    {
+     "rows": [],
+     "y0": 5706,
+     "y1": 6766
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 2017406,
+   "height": 3197,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_80/1793180671652AAYhx_JPEG/2025_new_08.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "POMPOM / TREE(S)",
+       "y": 315
+      },
+      {
+       "conf": 0.954,
+       "text": "SIZE 5.5cm X 6cm X 8.5cm /45g",
+       "y": 419
+      },
+      {
+       "conf": 0.996,
+       "text": "COLOR/green",
+       "y": 464
+      },
+      {
+       "conf": 0.684,
+       "text": "IUMA / 2019 og.? -contempe",
+       "y": 617
+      },
+      {
+       "conf": 0.863,
+       "text": "Schneider / 2020 / 1021 / Arr Galler",
+       "y": 656
+      },
+      {
+       "conf": 0.912,
+       "text": "Eve. / Happy",
+       "y": 1161
+      },
+      {
+       "conf": 0.91,
+       "text": "Newyear",
+       "y": 1219
+      }
+     ],
+     "y0": 0,
+     "y1": 1744
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "ME",
+       "y": 471
+      },
+      {
+       "conf": 0.992,
+       "text": "CHRISTMAS!",
+       "y": 480
+      },
+      {
+       "conf": 0.686,
+       "text": "Merny Chistrua / Tam wnting you a lelter / vyour memomier.",
+       "y": 732
+      },
+      {
+       "conf": 0.77,
+       "text": "Beuide a freplace lile andcule-",
+       "y": 765
+      },
+      {
+       "conf": 0.717,
+       "text": " iooling fer",
+       "y": 831
+      },
+      {
+       "conf": 0.955,
+       "text": "Ward to",
+       "y": 874
+      },
+      {
+       "conf": 0.513,
+       "text": "lngfeteyh / Help then1wll come to gouwth",
+       "y": 867
+      },
+      {
+       "conf": 0.906,
+       "text": "Iwanl you to be",
+       "y": 916
+      },
+      {
+       "conf": 0.944,
+       "text": "Along",
+       "y": 942
+      }
+     ],
+     "y0": 1744,
+     "y1": 3197
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 1998988,
+   "height": 3197,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_11/1793180682742RfTKA_JPEG/2025_new_09.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "POMPOM / TREE(L)",
+       "y": 361
+      },
+      {
+       "conf": 0.964,
+       "text": "SIZE 7cm X 12cm /100g",
+       "y": 463
+      },
+      {
+       "conf": 0.956,
+       "text": "COLOR /green pink",
+       "y": 509
+      },
+      {
+       "conf": 0.996,
+       "text": "이주란",
+       "y": 1561
+      },
+      {
+       "conf": 0.977,
+       "text": "[겨울정원] / 김성중",
+       "y": 1576
+      },
+      {
+       "conf": 0.958,
+       "text": "[새로운남편]",
+       "y": 1613
+      },
+      {
+       "conf": 1.0,
+       "text": "김연수 / 이천",
+       "y": 1648
+      },
+      {
+       "conf": 0.964,
+       "text": "조금뒤의세계 / 서장원",
+       "y": 1654
+      },
+      {
+       "conf": 0.689,
+       "text": "$1",
+       "y": 1701
+      },
+      {
+       "conf": 0.838,
+       "text": "[히데오] / 십오",
+       "y": 1712
+      },
+      {
+       "conf": 0.814,
+       "text": "사 / 임선우 / 년",
+       "y": 1738
+      }
+     ],
+     "y0": 0,
+     "y1": 1790
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.565,
+       "text": "STRN",
+       "y": 562
+      },
+      {
+       "conf": 0.84,
+       "text": "MAS",
+       "y": 636
+      }
+     ],
+     "y0": 1790,
+     "y1": 3197
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 3082856,
+   "height": 5416,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261028_83/1793180692103hxI1f_JPEG/2025_new_10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.788,
+       "text": "but the diligence and accum / \"It is not jost the crereal f",
+       "y": 265
+      },
+      {
+       "conf": 0.825,
+       "text": "senousyand cared ito ac",
+       "y": 297
+      },
+      {
+       "conf": 0.759,
+       "text": "London Ba",
+       "y": 328
+      },
+      {
+       "conf": 0.839,
+       "text": "Fy",
+       "y": 869
+      },
+      {
+       "conf": 0.857,
+       "text": "mas!",
+       "y": 885
+      },
+      {
+       "conf": 0.604,
+       "text": "New / RY",
+       "y": 936
+      },
+      {
+       "conf": 0.533,
+       "text": "SerryCHRSIMR / ONNOe.",
+       "y": 1142
+      },
+      {
+       "conf": 0.594,
+       "text": "lyoa Noit bee anke",
+       "y": 1206
+      },
+      {
+       "conf": 0.565,
+       "text": "boea Nota bone arne / Cotcfin Nol",
+       "y": 1246
+      },
+      {
+       "conf": 0.543,
+       "text": "OOP",
+       "y": 1383
+      }
+     ],
+     "y0": 0,
+     "y1": 1683
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.723,
+       "text": "s",
+       "y": 213
+      },
+      {
+       "conf": 0.65,
+       "text": "erryCIRSTMC",
+       "y": 384
+      },
+      {
+       "conf": 0.596,
+       "text": "Ines vaton too / Eve.",
+       "y": 413
+      },
+      {
+       "conf": 0.843,
+       "text": "VACATIO",
+       "y": 1024
+      },
+      {
+       "conf": 0.872,
+       "text": "CAI",
+       "y": 1054
+      },
+      {
+       "conf": 0.974,
+       "text": "AN",
+       "y": 1077
+      },
+      {
+       "conf": 0.919,
+       "text": "JA",
+       "y": 1103
+      }
+     ],
+     "y0": 1683,
+     "y1": 3228
+    },
+    {
+     "rows": [],
+     "y0": 3228,
+     "y1": 5103
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "추가구매 옵션",
+       "y": 31
+      },
+      {
+       "conf": 0.99,
+       "text": "산타 쇼핑백",
+       "y": 60
+      },
+      {
+       "conf": 0.938,
+       "text": "25cm X 25cm X 14cm",
+       "y": 124
+      }
+     ],
+     "y0": 5103,
+     "y1": 5416
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 16662,
+   "height": 80,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210616_275/1623773021347UiavJ_JPEG/information.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "INFORMATION",
+       "y": 13
+      }
+     ],
+     "y0": 0,
+     "y1": 80
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 610158,
+   "height": 2200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_6/1763884838466WqlDH_JPEG/2024new%ED%96%A5%EB%A6%AC%EC%8A%A4%ED%8A%B8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "fragrance.",
+       "y": 105
+      },
+      {
+       "conf": 0.959,
+       "text": "CLEAN COTTON/ 클린코튼 *BEST",
+       "y": 316
+      },
+      {
+       "conf": 0.986,
+       "text": "세탁물을 햇살에 말렸을 때 느껴지는 은은한 향기라고 생각하시면 좋습니다.",
+       "y": 369
+      },
+      {
+       "conf": 0.996,
+       "text": "섬유 유연제처럼 과하지않게 일상에서 맡으면 좋을만한 향입니다.",
+       "y": 395
+      },
+      {
+       "conf": 0.97,
+       "text": "뽀송뿐송하고 파우더리한 타올 향 같은 향으로 양*캔들의 클린코튼을 떠올리시면 됩니다.",
+       "y": 422
+      },
+      {
+       "conf": 0.981,
+       "text": "선물용으로 향을 고르기가 어려우시다거나 머리가 아픈 진한 향은 부담스러운 분이시라면",
+       "y": 448
+      },
+      {
+       "conf": 0.984,
+       "text": "클린코튼 향을 적극 추천 드리고 싶습니다.",
+       "y": 475
+      },
+      {
+       "conf": 0.968,
+       "text": "*향이 아주 은은하기 때문에 발향이 약하게 느껴지실 수 있습니다.",
+       "y": 524
+      },
+      {
+       "conf": 0.975,
+       "text": "답하고 진한 향을 원하시는 분께는 추천하지 않아요!",
+       "y": 555
+      },
+      {
+       "conf": 0.927,
+       "text": "BAIES /베이",
+       "y": 646
+      },
+      {
+       "conf": 0.971,
+       "text": "유명 브랜드 딥티*의 베이 향기와 아주 흡사합니다.",
+       "y": 700
+      },
+      {
+       "conf": 0.962,
+       "text": "진한 장미향 같은 플라워 향에 달달함이 더해진 향입니다.",
+       "y": 728
+      },
+      {
+       "conf": 0.993,
+       "text": "클린코튼 향만큼이나 대중적이고 무난하지만",
+       "y": 754
+      },
+      {
+       "conf": 0.986,
+       "text": "달달한 향으로 호불호가 갈릴 수 있으며,코튼 향보다는 진한 편입니다.",
+       "y": 781
+      },
+      {
+       "conf": 0.975,
+       "text": "FREESIA/ 프리지아 *BEST",
+       "y": 876
+      },
+      {
+       "conf": 0.963,
+       "text": "유명 브랜드 산타마리아**의 프리지아 타입의 향기와 거의 흡사합니다.",
+       "y": 929
+      },
+      {
+       "conf": 0.992,
+       "text": "화사하고 밝은 핑크 플로럴 향으로 은은하면서 우아함이 느껴지는 향입니다.",
+       "y": 956
+      },
+      {
+       "conf": 0.998,
+       "text": "과하지 않고,달달함보다는 은은하고 부담스럽지 않아서",
+       "y": 981
+      },
+      {
+       "conf": 0.984,
+       "text": "꽃향을 좋아하시는 분께 적극 추천드리고 싶은 향입니다.",
+       "y": 1007
+      },
+      {
+       "conf": 0.991,
+       "text": "클린코튼 향만큼이나 호불호없이 좋아하실만한 무난한 플라워 향입니다.",
+       "y": 1035
+      },
+      {
+       "conf": 0.996,
+       "text": "SANTAL/상탈",
+       "y": 1133
+      },
+      {
+       "conf": 0.986,
+       "text": "샌달 우드를 마치 린넨이나 코튼처럼 얇고 부드럽게 만들어서",
+       "y": 1187
+      },
+      {
+       "conf": 0.982,
+       "text": "사람의 피부에 살며시 입혀 놓은듯한 센슈얼한 향기입니다.",
+       "y": 1214
+      },
+      {
+       "conf": 0.967,
+       "text": "우드함과 시원한 풀 향이 더해진듯한 향으로 계속 맡고싶은 향입니다.",
+       "y": 1240
+      },
+      {
+       "conf": 0.983,
+       "text": "클린코튼의 파우더리함과 샌달 우드의 밀키한 잔향이 더해진듯합니다.",
+       "y": 1267
+      },
+      {
+       "conf": 0.969,
+       "text": "은은하지만 적당히 딥해서 향이 잘 느껴집니다.",
+       "y": 1292
+      },
+      {
+       "conf": 0.952,
+       "text": "르라*의 상탈33 향기와 흡사합니다.",
+       "y": 1317
+      },
+      {
+       "conf": 0.969,
+       "text": "THE NOIR/떼누아",
+       "y": 1421
+      },
+      {
+       "conf": 0.96,
+       "text": "오랫동안 숙성시킨 홍차와 베르가못,무화과 향이 어우러진",
+       "y": 1475
+      },
+      {
+       "conf": 0.999,
+       "text": "진중하고 고급스러운 느낌의 향입니다.",
+       "y": 1502
+      },
+      {
+       "conf": 0.976,
+       "text": "중성적이면서도 색시함을 느낄 수 있는 지속력 좋은 향입니다.",
+       "y": 1526
+      },
+      {
+       "conf": 0.975,
+       "text": "시크하지만 달달함이 더해져있고 오묘한 분위기마져 느껴집니다.",
+       "y": 1552
+      },
+      {
+       "conf": 0.982,
+       "text": "르라*브랜드의 떼누아29 향기와 흡사하게 제작된 향입니다.",
+       "y": 1581
+      }
+     ],
+     "y0": 0,
+     "y1": 1646
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.905,
+       "text": "FLEUR DE PEAU/플레르 드뽀",
+       "y": 38
+      },
+      {
+       "conf": 0.963,
+       "text": "유명 브랜드 딥디*의 플레르드뽀 향을 모티브로 제작된 향입니다.",
+       "y": 91
+      },
+      {
+       "conf": 0.994,
+       "text": "머스크와 아이리스가 어우러진 포근한 살내음을 연상시컵니다.",
+       "y": 119
+      },
+      {
+       "conf": 0.987,
+       "text": "아이리스와 터키산 로즈 향이 우아하고 고급스럽게 어우러진 향입니다.",
+       "y": 145
+      },
+      {
+       "conf": 0.995,
+       "text": "은근히 진하고,지속력도 좋은 편이지만",
+       "y": 171
+      },
+      {
+       "conf": 0.991,
+       "text": "부담스럽거나 과하지 않아서 향에 예민하신 분도 꽤나 좋아하실 향입니다.",
+       "y": 198
+      },
+      {
+       "conf": 0.987,
+       "text": "ANOTHER/어나더",
+       "y": 297
+      },
+      {
+       "conf": 0.959,
+       "text": "앨버-머스크를 메인으로 은은하고 달큼하면서도 포근한 우디 베이스의",
+       "y": 350
+      },
+      {
+       "conf": 0.979,
+       "text": "암브레트 향기를 느낄 수 있는 르라* 브랜드의 어나더13 향과 흡사합니다.",
+       "y": 376
+      },
+      {
+       "conf": 0.963,
+       "text": "머스크 느낌이 너무 가볍지 않도록 중심을 잡아주는 앨버와",
+       "y": 401
+      },
+      {
+       "conf": 0.99,
+       "text": "시더우드 향취에 부드러운 자스민과 모스의 섬세한 터치로 센슈얼한 느낌입니다.",
+       "y": 428
+      },
+      {
+       "conf": 0.983,
+       "text": "은은한 향으로 향에 예민하시거나 진한 향이 싫은 분께 추천드립니다.",
+       "y": 456
+      }
+     ],
+     "y0": 1646,
+     "y1": 2200
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 148479,
+   "height": 512,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251123_156/1763884899453EGcrc_JPEG/%EC%95%88%EC%A0%84%EC%9D%B8%EC%A6%9D.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.983,
+       "text": "[생활화학제품]안전확인/승인/신고-한국건설생활환경시",
+       "y": 51
+      },
+      {
+       "conf": 0.835,
+       "text": "확인 / 험연구원",
+       "y": 69
+      },
+      {
+       "conf": 0.962,
+       "text": "HB21-26-0499",
+       "y": 86
+      },
+      {
+       "conf": 0.913,
+       "text": "핸드메이드 제품의 특성상 제품의 컬러가일정하지 않을 수있습니다",
+       "y": 152
+      },
+      {
+       "conf": 0.973,
+       "text": "모니터의 해상도에따라실제색상과달라보일수있습니다",
+       "y": 170
+      },
+      {
+       "conf": 0.932,
+       "text": "사용전심지를0.5cm 정도로자른후사용해 주세요(심지가 너무짧으면자주꺼지고너무길면 그을음이생길수있습니다.)",
+       "y": 206
+      },
+      {
+       "conf": 0.928,
+       "text": "촛농이흘러내리는 디자인의캔들로연소시꼭 받침대를사용해주세요",
+       "y": 225
+      },
+      {
+       "conf": 0.956,
+       "text": "형틀자국이나기포자국이있을수있으나이것은제작과정에서 자연스럽게생기는현상으로불량이아닙니다",
+       "y": 259
+      },
+      {
+       "conf": 0.967,
+       "text": "어린이와반려동물이닿지않는안전한곳에서캔들을사용해 주세요",
+       "y": 294
+      },
+      {
+       "conf": 0.962,
+       "text": "외출혹은취침시에는 반드시캔들을꺼주세요",
+       "y": 314
+      },
+      {
+       "conf": 0.987,
+       "text": "장시간사용을피하고캔들을사용한후에는환기를시켜공기를순환시켜주세요",
+       "y": 333
+      },
+      {
+       "conf": 0.975,
+       "text": "디어마이캔들의모든캔들은수작업으로제작됩니다",
+       "y": 367
+      },
+      {
+       "conf": 0.96,
+       "text": "따라서 제작기간은최소2일부터최대7일까지소요될수있습니다(자세한발송기간은문의주세요)",
+       "y": 385
+      },
+      {
+       "conf": 0.949,
+       "text": "상품에이상이 있을 경우에는교환이나 환불을도와드리고있으니먼저 저희쪽으로문의주세요",
+       "y": 405
+      }
+     ],
+     "y0": 0,
+     "y1": 512
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:9455177194",
+ "links_sha256": "c3237409f57cb375acf6848e5ee9ae9c5fed92ff3c6a6945dfe1506ca514d826",
+ "product_id": "9455177194",
+ "seconds": 29.2,
+ "skipped": []
+}

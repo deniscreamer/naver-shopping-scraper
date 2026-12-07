@@ -434,3 +434,55 @@ def test_long_sleeve_tops_go_to_their_womens_section_under_apparel():
     assert men["tags"][:2] == ["fairwardgolf:leaf:mens-fall-long-sleeve-tops", "fairwardgolf:parent:apparel"]
     uni = PL.place(product("unisex", category="50002796"), PROFILE)   # unisex: the women's only (stated_only, 11-22)
     assert {x["leaf"] for x in uni["leaves"]} == {"womens-fall-long-sleeve-tops"}
+
+
+# ---- chouxcandles (B5 + A3, 2026-12-06): the candle's kind decides its form section, the taxonomy tab's section is
+# added (christmas, gifts) or decides a kind nothing names
+
+def candle(kind=None, section=None):
+    attrs = {"kind": {"value": kind, "variants": {}, "evidence": [], "flags": []}} if kind else {}
+    source = {"category_id": "50003353", **({"section": section} if section else {})}
+    return {"status": "ready", "key": "cc:naver:1:2", "source": source,
+            "product": {"variants": [{"sku": "a"}, {"sku": "b"}], "attributes": attrs}}
+
+
+@pytest.mark.parametrize("kind, section, leaves, product_type", [
+    ("container", None, ["jar-candles"], "Jar Candles"),
+    ("container", "christmas", ["jar-candles", "christmas"], "Jar Candles"),
+    ("taper", None, ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),
+    ("pillar", "gifts", ["pillar-taper-candles", "gifts"], "Tapers, Pillars & Tealights"),
+    ("mini", "christmas", ["sculptural-candles", "christmas"], "Sculptural Candles"),   # mini figures (the probe)
+    ("seller_set", "gifts", ["gifts"], "Gifts"),
+    ("seller_set", "christmas", ["gifts", "christmas"], "Gifts"),
+    ("taper", "sculptural-candles", ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),   # the kind decides
+    ("container", "jar-candles", ["jar-candles"], "Jar Candles"),
+    (None, "jar-candles", ["jar-candles"], "Jar Candles"),           # no kind word: the form section it came from
+    (None, "christmas", ["sculptural-candles", "christmas"], "Sculptural Candles"),   # a figure, the fallback
+    (None, None, ["sculptural-candles"], "Sculptural Candles"),
+])
+def test_candles_go_to_their_kinds_section_and_the_tabs_theme(kind, section, leaves, product_type):
+    got = PL.place(candle(kind, section), profile_for("chouxcandles"))
+    assert got["status"] == "placed"
+    assert [x["leaf"] for x in got["leaves"]] == leaves and got["product_type"] == product_type
+    assert got["tags"] == [*(f"chouxcandles:leaf:{leaves[0]}", "chouxcandles:showcase"),
+                           *(f"chouxcandles:leaf:{x}" for x in leaves[1:])]   # v3: no parent tag
+    assert got["start_variants"] == {}                                        # every section shows the whole card
+
+
+def test_a_candle_no_kind_names_is_placed_with_its_reason():
+    assert PL.place(candle(None, "jar-candles"), profile_for("chouxcandles"))["reason"] == \
+        "kind unknown: the source section jar-candles"
+    assert PL.place(candle(None, "christmas"), profile_for("chouxcandles"))["reason"] == "fallback: unknown"
+
+
+def test_a_section_of_the_tab_is_added_in_a_category_without_a_split():
+    theme = Leaf("theme", "Theme")
+    profile = PlacementProfile(StoreId.CHOUXCANDLES, categories={"50003353": CategoryPlacement(
+        parent="p", leaves={None: Leaf("all", "All")}, source_leaves={"theme": theme})})
+    got = PL.place(candle(None, "theme"), profile)
+    assert [x["leaf"] for x in got["leaves"]] == ["all", "theme"]
+    assert [x["leaf"] for x in PL.place(candle(None, "other"), profile)["leaves"]] == ["all"]
+
+
+def test_the_kind_attribute_is_never_stated_by_words():
+    assert "kind" not in A.extract([("a", ["유리 컨테이너"])], [{"label": "형태", "value": "컨테이너형"}], "글라스 캔들")

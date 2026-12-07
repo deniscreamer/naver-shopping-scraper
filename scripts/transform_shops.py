@@ -52,6 +52,9 @@ class CategoryRules:
                                          # chippers, 2026-11-18: Missile 10421264752 was 7 variants of one club). Off
                                          # elsewhere: on the sets' 11 such listings (9 live) the gift is a bag set, a
                                          # putter or a club the buyer picks; leaving it out there is the owner's word
+    kind_attribute: bool = False         # the product's kind by its measures row (package_measures.default_kind) as
+                                         # the attribute `kind` for placement (candles 50003353, 2026-12-06: the
+                                         # kind decides the menu section)
     no_choice_out: bool = False          # an option value that says "no choice" (선택안함, 선택 안함, 없음, 필요없음,
                                          # 선택없음) is not a version: its rows go, an axis of nothing else goes
                                          # (transform._drop_no_choice; knit cardigans, the owner 2026-11-19). Off for
@@ -339,6 +342,27 @@ RULES = {
                 character_ip=True,
                 reviewed=True),       # the owner 2026-12-02 ('Да активируй'): 25 drafts of the pilots of 5 and 30
                                       # activated after the pilot of 30's review
+        }),
+    StoreId.CHOUXCANDLES: ShopRules(
+        # 2026-12-06 (B4, the owner's yes on the agent's draft): prices in USD at 1000 KRW (shop_pricing's Choux
+        # policy); 33 variants, Shopify's 100 over the three set sizes a variant is sold in (PRICE.md "Sets")
+        StoreId.CHOUXCANDLES, sku_prefix="CC-", krw_per_usd=1000, variant_cap=33,
+        categories={
+            "50003353": CategoryRules(        # 초/향초, candles (A2, 2026-12-06, the owner's yes on the agent's draft)
+                                      # a dearer variant is a bigger candle or jar (5224132664's 스몰 / 라지): a
+                                      # version with its own price; the paid add-ons (a holder, a warmer, a bag)
+                                      # are other goods, not sold
+                                      paid_variants=True,
+                                      # the piece's weight and box are in the description images (PACKAGE.md "One
+                                      # piece, the source of the sets"; description_measures.PIECE_G)
+                                      description_images=True,
+                                      # a review event's free gift ("리뷰이벤트": 참여(산타모자 증정) / 미참여,
+                                      # 7460229681) and a "선택안함" are no versions
+                                      gift_axis_out=True, no_choice_out=True,
+                                      # the candle's kind (container, taper, pillar, mini, seller_set) for its
+                                      # menu section (B5 + A3, 2026-12-06: placement_rules chouxcandles)
+                                      kind_attribute=True),
+                                      # reviewed False: DRAFT until the pilot's lens review and the owner's word
         }),
 }
 

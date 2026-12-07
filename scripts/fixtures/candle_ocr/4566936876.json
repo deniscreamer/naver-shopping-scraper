@@ -1,0 +1,3322 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 655099,
+   "height": 2363,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_98/1773784113034IjguE_JPEG/%EC%98%A4%EB%B8%8C%EC%A0%9C_%EC%BA%94%EB%93%A4_%EC%83%81%EB%8B%A8_%EB%A9%94%EC%9D%B8_(%ED%99%8D%EB%B3%B4).jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.959,
+       "text": "WHITE OBJECT CANDLE",
+       "y": 149
+      },
+      {
+       "conf": 0.976,
+       "text": "화이트 오브제 캔들의 시작",
+       "y": 225
+      },
+      {
+       "conf": 0.998,
+       "text": "10,100+ / 80,000+ / TV",
+       "y": 398
+      },
+      {
+       "conf": 0.899,
+       "text": "REVIEWS / SOLD / F EAT URE D",
+       "y": 472
+      },
+      {
+       "conf": 0.961,
+       "text": "MEDIA FEATURE",
+       "y": 626
+      },
+      {
+       "conf": 0.998,
+       "text": "많은 분들의 선택으로",
+       "y": 745
+      },
+      {
+       "conf": 0.964,
+       "text": "추천템 소개 방송에 소개되었습니다.",
+       "y": 781
+      },
+      {
+       "conf": 0.999,
+       "text": "프리한마켓19SNS대란템10선정",
+       "y": 845
+      },
+      {
+       "conf": 0.766,
+       "text": "프리한마켓 / 아직도 몰라?SNS 대란템 3번째 / O li ve",
+       "y": 989
+      },
+      {
+       "conf": 0.964,
+       "text": "우리집 분위기의치트키 / #착한_거리두기",
+       "y": 1021
+      },
+      {
+       "conf": 0.871,
+       "text": "가격:1만 원대 (제품에따라상이)",
+       "y": 1337
+      },
+      {
+       "conf": 0.961,
+       "text": "P사 모브제 캔들",
+       "y": 1361
+      },
+      {
+       "conf": 0.963,
+       "text": "협찬·유료 광고가 아닌 추천 방송입니다.",
+       "y": 1496
+      }
+     ],
+     "y0": 0,
+     "y1": 1589
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.936,
+       "text": "SINCE 2019",
+       "y": 62
+      },
+      {
+       "conf": 0.998,
+       "text": "화이트 오브제 캔들의 시작은",
+       "y": 199
+      },
+      {
+       "conf": 0.999,
+       "text": "2019년,페페무드에서부터였습니다.",
+       "y": 247
+      },
+      {
+       "conf": 0.948,
+       "text": "이렇게 하얀 오브제 캔들을",
+       "y": 359
+      },
+      {
+       "conf": 0.991,
+       "text": "모음으로 선보인 초기 브랜드 중 하나로,",
+       "y": 403
+      },
+      {
+       "conf": 0.973,
+       "text": "7년간 꾸준히 사랑받아온 캔들 브랜드입니다.",
+       "y": 448
+      },
+      {
+       "conf": 0.999,
+       "text": "유행처럼 사라지는 제품이 아닌,",
+       "y": 532
+      },
+      {
+       "conf": 0.959,
+       "text": "공간에 오래 남는 오브제를 만듭니다.",
+       "y": 576
+      }
+     ],
+     "y0": 1589,
+     "y1": 2363
+    }
+   ],
+   "status": "read",
+   "width": 1125
+  },
+  {
+   "bytes": 1634832,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_186/1773784377378GqYDP_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.9,
+       "text": "불을 켜기 전부터 예뿐 캔들",
+       "y": 122
+      },
+      {
+       "conf": 0.996,
+       "text": "Objet / Candles",
+       "y": 187
+      },
+      {
+       "conf": 0.996,
+       "text": "오브제처럼 두는 향초",
+       "y": 451
+      },
+      {
+       "conf": 0.97,
+       "text": "페페무드 오브제 캔들 컬렉션",
+       "y": 499
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 439033,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_264/1773784376985Oz6Ow_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.974,
+       "text": "공간에 놓이는 이유가 있어요",
+       "y": 160
+      },
+      {
+       "conf": 0.996,
+       "text": "Check Point",
+       "y": 243
+      },
+      {
+       "conf": 0.999,
+       "text": "01 / 02",
+       "y": 556
+      },
+      {
+       "conf": 0.976,
+       "text": "※",
+       "y": 687
+      },
+      {
+       "conf": 0.982,
+       "text": "화이트 컬러 베이스 / 은은하게 퍼지는 향",
+       "y": 805
+      },
+      {
+       "conf": 0.958,
+       "text": "켜지 않아도 예쁜 오브제 디자인 / 취향에 맞는 향으로",
+       "y": 871
+      },
+      {
+       "conf": 0.997,
+       "text": "어떤 공간에도 자연스럽게 / 선택 가능",
+       "y": 911
+      },
+      {
+       "conf": 1.0,
+       "text": "03 / 04",
+       "y": 1114
+      },
+      {
+       "conf": 0.968,
+       "text": "선물포장 옵션 / 국내 핸드메이드 제작",
+       "y": 1362
+      },
+      {
+       "conf": 0.997,
+       "text": "선물포장과 쇼핑백을 / 페페무드에서 직접",
+       "y": 1432
+      },
+      {
+       "conf": 0.993,
+       "text": "추가 옵션에서 구매 가능 / 정성 담은 제작",
+       "y": 1472
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1319380,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_200/17737843774171uWYy_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "01",
+       "y": 156
+      },
+      {
+       "conf": 0.988,
+       "text": "켜지 않아도 완성되는 오브제 무드",
+       "y": 218
+      },
+      {
+       "conf": 0.994,
+       "text": "공간을 채우는 오브제 디자인",
+       "y": 309
+      },
+      {
+       "conf": 0.991,
+       "text": "어떤 공간에도 자연스럽게 스며드는",
+       "y": 468
+      },
+      {
+       "conf": 0.991,
+       "text": "화이트 컬러",
+       "y": 513
+      },
+      {
+       "conf": 0.986,
+       "text": "불을 켜지 않아도 공간의 무드를 만들어주는 오브제 캔들입니다.",
+       "y": 751
+      },
+      {
+       "conf": 1.0,
+       "text": "부드러운 화이트 컬러와 입체적인 형태감으로",
+       "y": 802
+      },
+      {
+       "conf": 0.991,
+       "text": "어떤 인테리어에도 자연스럽게 어울립니다.",
+       "y": 847
+      },
+      {
+       "conf": 0.971,
+       "text": "단독으로도,여러 개 함께 연출해도 조화롭게 어우러집니다.",
+       "y": 893
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 891578,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_232/177378437753356NEf_JPEG/4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "02",
+       "y": 154
+      },
+      {
+       "conf": 0.948,
+       "text": "은은하지만 공간에 오래 남는 발향",
+       "y": 216
+      },
+      {
+       "conf": 0.982,
+       "text": "향으로 완성되는 공간 무드",
+       "y": 310
+      },
+      {
+       "conf": 0.992,
+       "text": "높은 부향률로 깊이 있는 향",
+       "y": 605
+      },
+      {
+       "conf": 0.995,
+       "text": "타사 대비 높은 최고 부향률로 블렌딩하여",
+       "y": 712
+      },
+      {
+       "conf": 0.96,
+       "text": "켜지 않아도 은은한 향이 느껴지도록",
+       "y": 751
+      },
+      {
+       "conf": 0.999,
+       "text": "제작했습니다.",
+       "y": 791
+      },
+      {
+       "conf": 0.993,
+       "text": "본 이미지는 A로 생성되었습니다.",
+       "y": 896
+      },
+      {
+       "conf": 0.999,
+       "text": "안정적이고 편안한 발향",
+       "y": 1066
+      },
+      {
+       "conf": 0.951,
+       "text": "향이 과하지 않도록 밸런스를 맞춰",
+       "y": 1170
+      },
+      {
+       "conf": 0.978,
+       "text": "공간에 자연스럽게 스며드는",
+       "y": 1211
+      },
+      {
+       "conf": 0.995,
+       "text": "발향을 지향합니다.",
+       "y": 1254
+      },
+      {
+       "conf": 0.978,
+       "text": "일상 공간에서도 부담 없이 사용하기 좋습니다.",
+       "y": 1295
+      },
+      {
+       "conf": 0.968,
+       "text": "이미지는 A로생성되었습니다",
+       "y": 1352
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 711814,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200603_30/1591146500183Dsspr_JPEG/20200531_072213.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.785,
+       "text": "7",
+       "y": 455
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 932149,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200603_277/1591146543349z3bEY_JPEG/20200531_073403.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 731034,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240620_146/1718893122075azvAw_JPEG/20240116_122223.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "Always together\"",
+       "y": 606
+      },
+      {
+       "conf": 0.935,
+       "text": "I nope our products wil melt togethe: / we always want to be with you.",
+       "y": 656
+      },
+      {
+       "conf": 0.952,
+       "text": "in your daily lives.",
+       "y": 715
+      },
+      {
+       "conf": 0.919,
+       "text": "I hope you will always find me if ",
+       "y": 763
+      },
+      {
+       "conf": 0.919,
+       "text": "we always waít for you",
+       "y": 800
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 1732428,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240620_210/1718893203585YNCKm_JPEG/20230108_112335.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "raveling / together",
+       "y": 68
+      },
+      {
+       "conf": 0.999,
+       "text": "rough",
+       "y": 162
+      },
+      {
+       "conf": 0.964,
+       "text": "ne / together,",
+       "y": 252
+      },
+      {
+       "conf": 0.962,
+       "text": "ery / day of",
+       "y": 322
+      },
+      {
+       "conf": 0.994,
+       "text": "r / lives.",
+       "y": 412
+      },
+      {
+       "conf": 0.938,
+       "text": "ve / can / do is",
+       "y": 582
+      },
+      {
+       "conf": 0.99,
+       "text": "our / best to relish",
+       "y": 669
+      },
+      {
+       "conf": 0.874,
+       "text": "IS / remarkor",
+       "y": 750
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 620357,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_246/1773784353219XoTkb_JPEG/5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.983,
+       "text": "내 취향에 맞는 디자인을 골라 보세요",
+       "y": 137
+      },
+      {
+       "conf": 0.98,
+       "text": "디자인 LIST",
+       "y": 229
+      },
+      {
+       "conf": 0.924,
+       "text": "01 큐브 / 02회오리 / 03태양",
+       "y": 787
+      },
+      {
+       "conf": 0.926,
+       "text": "6*6*6cm / 4.7* 7.2cm / 4.7* 9cm",
+       "y": 849
+      },
+      {
+       "conf": 0.951,
+       "text": "04 계단 / 05오각뿔 / 06향수병",
+       "y": 1356
+      },
+      {
+       "conf": 0.921,
+       "text": "6* 3.8 * 11cm / 8* 14cm / 5.5 * 12.5cm",
+       "y": 1419
+      },
+      {
+       "conf": 0.976,
+       "text": "세로줄의 몰드",
+       "y": 1455
+      },
+      {
+       "conf": 0.995,
+       "text": "절개선이 있어요",
+       "y": 1508
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 826231,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_98/1773784353323MchtT_JPEG/6.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.905,
+       "text": "07 스트라이프 / 08엘레강스 / 09 진주",
+       "y": 316
+      },
+      {
+       "conf": 0.941,
+       "text": "5*5*8cm / 가로줄의 몰드 / 7.5 * 7.5cm / 가로줄의 몰드 / 7.5* 7.5cm",
+       "y": 377
+      },
+      {
+       "conf": 0.988,
+       "text": "절개선이 있어요 / 절개선이 있어요",
+       "y": 441
+      },
+      {
+       "conf": 0.927,
+       "text": "10별 / 11다각형빅 / 12 다각형 미니",
+       "y": 882
+      },
+      {
+       "conf": 0.89,
+       "text": "6* 12cm / 7*6cm / 4.5 * 4cm",
+       "y": 944
+      },
+      {
+       "conf": 0.976,
+       "text": "미니 사이즈",
+       "y": 986
+      },
+      {
+       "conf": 0.904,
+       "text": "13 육각 슬림 / 14 육각 뚱 / 15 원기둥",
+       "y": 1453
+      },
+      {
+       "conf": 0.975,
+       "text": "4.7* 11.3cm / 5.7* 10cm / 5*7.5cm",
+       "y": 1512
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 358959,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_58/1773784353140M8An4_JPEG/7.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.945,
+       "text": "16클래식 돔 / 17 크레용 / 18직사각",
+       "y": 315
+      },
+      {
+       "conf": 0.937,
+       "text": "4.4 * 15cm / 3.1* 12cm / 5*7.5cm",
+       "y": 378
+      },
+      {
+       "conf": 0.916,
+       "text": "19 원뿔",
+       "y": 881
+      },
+      {
+       "conf": 0.985,
+       "text": "6.5* 14cm",
+       "y": 946
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1601804,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_137/1773784529808UXUMi_JPEG/8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.961,
+       "text": "내 취향에 맞는 향을 골라 보세요",
+       "y": 140
+      },
+      {
+       "conf": 0.938,
+       "text": "향 리스트",
+       "y": 230
+      },
+      {
+       "conf": 0.946,
+       "text": "01 블랙베리 & 베이(BEST) / 02 다우니 후레쉬 (연노란 빛 캔들)",
+       "y": 694
+      },
+      {
+       "conf": 0.957,
+       "text": "상큼한 블랙베리 과즙과 은은한 베이 리 / 막 세탁한 패브릭처럼 깨끗하고 포근한",
+       "y": 754
+      },
+      {
+       "conf": 0.919,
+       "text": "프가 어우러진 향입니다. / 향입니다.",
+       "y": 794
+      },
+      {
+       "conf": 0.993,
+       "text": "달콤함과 우디함이 균형 잡힌 분위기 있 / 부드럽고 편안한 잔향이 공간에 은은하",
+       "y": 839
+      },
+      {
+       "conf": 0.937,
+       "text": "는 무드의 향입니다. / 게 머웁니다.",
+       "y": 878
+      },
+      {
+       "conf": 0.939,
+       "text": "03 우드세이지 & 씨솔트 / 04 뉴잉페 New English pear & freesia",
+       "y": 1314
+      },
+      {
+       "conf": 0.97,
+       "text": "시원한 바다 공기와 우디함이 함께 느꺼 / 잘 익은 배의 달콤함과 플로럴이 어우",
+       "y": 1370
+      },
+      {
+       "conf": 0.958,
+       "text": "지는 향입니다. / 러진 향입니다.",
+       "y": 1413
+      },
+      {
+       "conf": 0.98,
+       "text": "깨끗하고 차분한 공간 무드를 만들어줍 / 밝고 우아한 분위기를 연출해줍니다.",
+       "y": 1454
+      },
+      {
+       "conf": 0.988,
+       "text": "니다.",
+       "y": 1495
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 616574,
+   "height": 1375,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_221/1773784249830EglRo_JPEG/6.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "03",
+       "y": 131
+      },
+      {
+       "conf": 0.978,
+       "text": "소중한 마음을 정성스럽게 담아 전해보세요",
+       "y": 171
+      },
+      {
+       "conf": 0.999,
+       "text": "선물 포장 옵션 안내",
+       "y": 259
+      },
+      {
+       "conf": 0.985,
+       "text": "기본 포장 / 선물 포장(유료) / 쇼핑백(유료)",
+       "y": 844
+      },
+      {
+       "conf": 0.986,
+       "text": "기본 포장은 크라프트 봉투에 주문하신 캔들을 합포장하여 발송됩니다.",
+       "y": 948
+      },
+      {
+       "conf": 0.975,
+       "text": "추가 옵션(유료)선택 시 상자 선물 포장과 쇼핑백 구성이 가능합니다.",
+       "y": 988
+      },
+      {
+       "conf": 0.975,
+       "text": "함께 포장할 제품이 따로 있을 경우 배송메세지에 제품명을 꼭 기재해 주세요.",
+       "y": 1070
+      },
+      {
+       "conf": 0.985,
+       "text": "미기재 시 전 상품 합포장되며,포장 불가 제품은 제외됩니다.",
+       "y": 1108
+      },
+      {
+       "conf": 0.998,
+       "text": "쇼핑백은 포장 사이즈에 맞는 사이즈로 출고 됩니다.",
+       "y": 1150
+      },
+      {
+       "conf": 0.979,
+       "text": "※포장 스티커나 디자인은 상황에 따라 변경될 수 있습니다.",
+       "y": 1230
+      }
+     ],
+     "y0": 0,
+     "y1": 1375
+    }
+   ],
+   "status": "read",
+   "width": 1075
+  },
+  {
+   "bytes": 586135,
+   "height": 1375,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_291/17737842552857Uxao_JPEG/7.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.978,
+       "text": "함께 드리는 카드로 멋스러운 연출이 가능해요",
+       "y": 125
+      },
+      {
+       "conf": 0.997,
+       "text": "Don't",
+       "y": 368
+      },
+      {
+       "conf": 0.998,
+       "text": "forget to",
+       "y": 405
+      },
+      {
+       "conf": 0.904,
+       "text": "fall in love",
+       "y": 443
+      },
+      {
+       "conf": 0.885,
+       "text": "edadg vLSNI / with yourself",
+       "y": 457
+      },
+      {
+       "conf": 0.986,
+       "text": "first.",
+       "y": 518
+      },
+      {
+       "conf": 0.875,
+       "text": "pepe mo / 인태리어 소품과 감성 오브제",
+       "y": 561
+      },
+      {
+       "conf": 0.932,
+       "text": "EST. 2019",
+       "y": 588
+      },
+      {
+       "conf": 0.849,
+       "text": "opepe.mood",
+       "y": 601
+      },
+      {
+       "conf": 0.652,
+       "text": "www.pepemood,com / Bpe.mod",
+       "y": 617
+      },
+      {
+       "conf": 0.985,
+       "text": "캔들 설명서/감성 카드(앞면)/감성 카드(뒷면)",
+       "y": 687
+      },
+      {
+       "conf": 0.994,
+       "text": "페페무드의 모든 캔들 제품에는",
+       "y": 809
+      },
+      {
+       "conf": 0.986,
+       "text": "캔들 사용 설명서 +페페무드 감성 카드가 함께 동봉됩니다.",
+       "y": 851
+      },
+      {
+       "conf": 0.997,
+       "text": "해당 구성은 제품 1개당이 아닌,주문 1건당 1세트로 제공됩니다.",
+       "y": 893
+      },
+      {
+       "conf": 0.979,
+       "text": "선물 등으로 개별 동봉이 필요한 경우",
+       "y": 972
+      },
+      {
+       "conf": 0.995,
+       "text": "주문 전 문의 또는 배송 메세지에 남겨주세요.",
+       "y": 1013
+      },
+      {
+       "conf": 0.996,
+       "text": "감성 카드는 벽면에 붙여 연출하거나,",
+       "y": 1092
+      },
+      {
+       "conf": 0.984,
+       "text": "캔들 옆에 살포시 두어 데코해 보세요.",
+       "y": 1132
+      },
+      {
+       "conf": 0.988,
+       "text": "공간이 한층 더 분위기 있게 완성됩니다.",
+       "y": 1170
+      },
+      {
+       "conf": 0.977,
+       "text": "※카드 이미지 및 문구는 제작 시기에 따라 변경될 수 있습니다.",
+       "y": 1250
+      }
+     ],
+     "y0": 0,
+     "y1": 1375
+    }
+   ],
+   "status": "read",
+   "width": 1075
+  },
+  {
+   "bytes": 280523,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_70/101368327_1561356987129xkSib_JPEG/20190622_105050.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 244004,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_269/1569396175886qPnQx_JPEG/20190924_110411.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 171317,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_272/15693961758180E4Mg_JPEG/20190924_110442.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 252631,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_61/101368327_1561356987729eAB6t_JPEG/20190622_105306.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 267833,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_149/101368327_15613569877273nKJM_JPEG/20190622_105313.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 137732,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_101/101368327_15613569894209fufq_JPEG/20190622_111243.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1362492,
+   "height": 1259,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200121_50/1579605607893qHapt_JPEG/image_7744296731579605564766.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1259
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 313965,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_77/101368327_1561181799682bGRhK_JPEG/20190622_111146.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 131312,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_70/101368327_1561356989521eUblU_JPEG/20190622_111321.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 94983,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_168/101368327_1561356988648rUI5d_JPEG/20190622_111333.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 136265,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_73/101368327_1561356988288hnwyU_JPEG/20190622_111021.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 92410,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_136/101368327_1561356988379Q8DOn_JPEG/20190622_111223.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 174957,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_101/101368327_15613569880074fyDa_JPEG/20190622_110710.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1613745,
+   "height": 1339,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190830_264/1567176446529DPQcB_JPEG/image_7700698511567176330637.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1339
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 104981,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_92/101368327_15613569886363wpcX_JPEG/20190622_111303.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 129973,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_153/101368327_1561356988607HoLtR_JPEG/20190622_111108.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 117196,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_247/101368327_1561356988307ipdvj_JPEG/20190622_110732.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1404273,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190830_148/1567176657192vafB4_JPEG/image_6254021131567176568748.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 353238,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190830_183/1567176742754IgpoH_JPEG/20190829_113444.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 201854,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_225/1569396799574owAwQ_JPEG/20190622_110801.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2131959,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_33/1569396703345YK20W_JPEG/image_7310142711569396178297.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2479747,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_216/1569396711022j1zgd_JPEG/image_9571550141569396178255.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2583765,
+   "height": 1301,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_269/1569396722773EXYQW_JPEG/image_9096080891569396178253.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1301
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1682445,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_48/1569396728843dUOY0_JPEG/image_4816605341569396178264.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2387832,
+   "height": 1255,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_90/1569396735206Vi80L_JPEG/image_8922275271569396178261.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1255
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1420316,
+   "height": 1288,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_234/15693967416281eQ1m_JPEG/image_8553766331569396178266.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1288
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3009945,
+   "height": 1284,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_88/1569396747564P5HNj_JPEG/image_1807198501569396178275.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.503,
+       "text": "-",
+       "y": 589
+      }
+     ],
+     "y0": 0,
+     "y1": 1284
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 145585,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_71/15693961758013Yd9Y_JPEG/20190924_110622.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.764,
+       "text": "→ / ×",
+       "y": 717
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 201340,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_88/1569396176404FAKn0_JPEG/20190924_110647.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 129355,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_173/15693961765386Ynbd_JPEG/20190924_110723.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.959,
+       "text": "Trust yourself. / Then, / You'll always",
+       "y": 615
+      },
+      {
+       "conf": 0.997,
+       "text": "shine.",
+       "y": 709
+      },
+      {
+       "conf": 0.872,
+       "text": "@pepecardle",
+       "y": 764
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 358989,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_169/1569396176603t6y2i_JPEG/20190924_110931.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "Trust yourself",
+       "y": 618
+      },
+      {
+       "conf": 0.967,
+       "text": "Love yourselt.",
+       "y": 642
+      },
+      {
+       "conf": 0.932,
+       "text": "rhen,",
+       "y": 691
+      },
+      {
+       "conf": 0.935,
+       "text": "You'll always",
+       "y": 705
+      },
+      {
+       "conf": 0.997,
+       "text": "shine.",
+       "y": 738
+      },
+      {
+       "conf": 0.594,
+       "text": "0s1",
+       "y": 790
+      },
+      {
+       "conf": 0.694,
+       "text": "ndle",
+       "y": 837
+      },
+      {
+       "conf": 0.859,
+       "text": "%",
+       "y": 866
+      },
+      {
+       "conf": 0.577,
+       "text": "au jo",
+       "y": 942
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 244405,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_260/1569396176994fqAVj_JPEG/20190924_111311.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "Then",
+       "y": 741
+      },
+      {
+       "conf": 0.908,
+       "text": "You'y",
+       "y": 783
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 296327,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_92/1569396176844YDv5m_JPEG/20190924_111002.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.568,
+       "text": "asnola",
+       "y": 775
+      },
+      {
+       "conf": 0.507,
+       "text": "am / uo / Joy / Mor",
+       "y": 926
+      },
+      {
+       "conf": 0.521,
+       "text": "ino / PIJE",
+       "y": 945
+      },
+      {
+       "conf": 0.681,
+       "text": "paunooo / Jsy",
+       "y": 960
+      },
+      {
+       "conf": 0.535,
+       "text": "paranoo / Ino",
+       "y": 991
+      },
+      {
+       "conf": 0.621,
+       "text": "Auappns / →",
+       "y": 1019
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 213467,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_202/1569396176972KstOP_JPEG/20190924_111324.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "Trust yourself. / Love yourself.",
+       "y": 582
+      },
+      {
+       "conf": 0.78,
+       "text": "Then / iway",
+       "y": 692
+      },
+      {
+       "conf": 0.951,
+       "text": "You'",
+       "y": 748
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3011107,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210213_285/1613195737576iSzHm_JPEG/20210205_152952.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.715,
+       "text": "ay pue",
+       "y": 750
+      },
+      {
+       "conf": 0.883,
+       "text": "knowin / Balls at most places",
+       "y": 811
+      },
+      {
+       "conf": 0.647,
+       "text": "MOu",
+       "y": 843
+      },
+      {
+       "conf": 0.775,
+       "text": "incetration",
+       "y": 853
+      },
+      {
+       "conf": 0.98,
+       "text": "Trust yourself. / Love yourself.",
+       "y": 1005
+      },
+      {
+       "conf": 0.998,
+       "text": "Then,",
+       "y": 1114
+      },
+      {
+       "conf": 0.948,
+       "text": "you'll alwar",
+       "y": 1125
+      },
+      {
+       "conf": 0.969,
+       "text": "shi",
+       "y": 1191
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4229608,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210213_89/161319573750587Dli_JPEG/20210205_154815.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.953,
+       "text": "Love / Trust yourself",
+       "y": 964
+      },
+      {
+       "conf": 0.996,
+       "text": "yourse",
+       "y": 982
+      },
+      {
+       "conf": 0.957,
+       "text": "you'll alw / Then,",
+       "y": 1000
+      },
+      {
+       "conf": 0.993,
+       "text": "shine.",
+       "y": 1026
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1172263,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200603_284/1591146638537XgG8K_JPEG/20200109_101507.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 319586,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200603_241/1591146684165nhDBN_JPEG/IMG_20200110_154825_622.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1350698,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200603_208/1591146638542PW2kH_JPEG/20200109_110616.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1867087,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201003_64/16017238582874ERer_JPEG/20200925_145505.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.839,
+       "text": "Lovevou / THe / you are.",
+       "y": 857
+      },
+      {
+       "conf": 0.856,
+       "text": "L",
+       "y": 878
+      },
+      {
+       "conf": 0.7,
+       "text": "JusT / war",
+       "y": 877
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 895832,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201003_170/16017238581945azaJ_JPEG/20200925_150511.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1460304,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201003_133/1601723857910wEkkf_JPEG/20200925_150627.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2220785,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201003_91/1601723857986VBI9p_JPEG/20200925_153828.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "LOVINC PERSON",
+       "y": 737
+      },
+      {
+       "conf": 0.96,
+       "text": "AND YOUR LFE",
+       "y": 746
+      },
+      {
+       "conf": 0.912,
+       "text": "WULL BE FULLED",
+       "y": 756
+      },
+      {
+       "conf": 0.92,
+       "text": "WITH ROMANCE",
+       "y": 767
+      },
+      {
+       "conf": 0.91,
+       "text": "ONDAY'S DAIL",
+       "y": 1101
+      },
+      {
+       "conf": 0.943,
+       "text": "Mauris Nev",
+       "y": 1094
+      },
+      {
+       "conf": 0.929,
+       "text": "Blog / TEMP",
+       "y": 1163
+      },
+      {
+       "conf": 0.964,
+       "text": "NEWS / ADIPISING ATORA / NAM",
+       "y": 1177
+      },
+      {
+       "conf": 0.999,
+       "text": "news",
+       "y": 1185
+      },
+      {
+       "conf": 0.995,
+       "text": "HEADLINE",
+       "y": 1219
+      },
+      {
+       "conf": 0.979,
+       "text": "DURS",
+       "y": 1234
+      },
+      {
+       "conf": 0.992,
+       "text": "ISING",
+       "y": 1248
+      },
+      {
+       "conf": 0.996,
+       "text": "ATORASA",
+       "y": 1262
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4348540,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201003_272/1601723858051BgNit_JPEG/20200925_160058.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.958,
+       "text": "Everyday isn't / always happy, / but happy things / are always here!",
+       "y": 720
+      },
+      {
+       "conf": 0.937,
+       "text": "[luvAlice]",
+       "y": 910
+      },
+      {
+       "conf": 0.585,
+       "text": "ttettttt",
+       "y": 1169
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1561688,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201003_78/1601723857976N3pF2_JPEG/20200925_160336.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.675,
+       "text": "0",
+       "y": 990
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1411594,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201003_224/1601723858606nt4JW_JPEG/20200925_160632.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1355742,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201003_19/1601723858587miueO_JPEG/20200925_160642.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 270790,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_254/101368327_15613569865753WdiI_JPEG/20190618_094031.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 408715,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_1/101368327_1561356986659Wy45w_JPEG/20190622_105643.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 658667,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_28/101368327_1561356987609eta65_JPEG/20190622_110012.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 407521,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_102/101368327_1561356987703tSw11_JPEG/20190622_110129.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 411868,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_113/101368327_1561356987340P2Lxo_JPEG/20190619_100641.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.752,
+       "text": "PPe Ca",
+       "y": 418
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 690760,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190830_12/1567176840176Czp14_JPEG/20190829_113350.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 147770,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190830_114/15671768400695WUUX_JPEG/20190830_105914.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 148971,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190830_256/1567176839973netAL_JPEG/20190829_113129.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 203409,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190830_95/1567176840091QGF1H_JPEG/20190830_110135.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.885,
+       "text": "Then, / You'll always / shinie.",
+       "y": 659
+      },
+      {
+       "conf": 0.541,
+       "text": "@pepr",
+       "y": 787
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 309167,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_299/101368327_1561356989666zgblt_JPEG/IMG_20190615_105818_394.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2526120,
+   "height": 1297,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_225/1569396697395gWceH_JPEG/image_1573107451569396178249.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1297
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 287690,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_239/101368327_15611817996695JYRk_JPEG/20190619_100659.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.753,
+       "text": "PPeC / PeCue",
+       "y": 521
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 207202,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_28/101368327_1561181799598yK5DF_JPEG/20190618_094351.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 196856,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200121_120/1579605759784M5iLt_JPEG/20200110_155459.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 367411,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_243/101368327_1561181799932f40gf_JPEG/20190622_112321.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.812,
+       "text": "Inatagram, pepe_cande",
+       "y": 675
+      },
+      {
+       "conf": 0.961,
+       "text": "www.pepecandle.com",
+       "y": 689
+      },
+      {
+       "conf": 0.601,
+       "text": "4",
+       "y": 926
+      },
+      {
+       "conf": 0.883,
+       "text": "THE ASPERN PAPERS",
+       "y": 925
+      },
+      {
+       "conf": 0.527,
+       "text": "STUDIO / v25",
+       "y": 969
+      },
+      {
+       "conf": 0.51,
+       "text": "e / en at legth the / rotemeat 2s t / wshe / ther / doobtess",
+       "y": 979
+      },
+      {
+       "conf": 0.68,
+       "text": "cave / Prest",
+       "y": 997
+      },
+      {
+       "conf": 0.562,
+       "text": "ET",
+       "y": 1013
+      },
+      {
+       "conf": 0.617,
+       "text": "RRRB",
+       "y": 1022
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 409902,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_134/101368327_1561181878527ubsQG_JPEG/20190529_145127.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.53,
+       "text": "e",
+       "y": 884
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 352322,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_16/101368327_15611818785315jzmu_JPEG/20190529_145205.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.603,
+       "text": "I",
+       "y": 26
+      },
+      {
+       "conf": 0.731,
+       "text": "STVAIA",
+       "y": 922
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 200837,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_4/101368327_1561356989499XtqzL_JPEG/IMG_20190618_115216_013.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.898,
+       "text": "페페캔들",
+       "y": 1016
+      },
+      {
+       "conf": 0.809,
+       "text": "애완동과 / 때는 / 오일로",
+       "y": 1054
+      },
+      {
+       "conf": 0.897,
+       "text": "5mm / 향기가나는",
+       "y": 1083
+      },
+      {
+       "conf": 0.625,
+       "text": "외출",
+       "y": 1101
+      },
+      {
+       "conf": 0.896,
+       "text": "시에는 / 제품입니다",
+       "y": 1111
+      },
+      {
+       "conf": 0.85,
+       "text": "온라인스보어: 네이버에서 / 젠들이 마음에 드셨다면 따뜻한 후기 부타드릴계요 / Instagram: / 1양초를",
+       "y": 1111
+      },
+      {
+       "conf": 0.969,
+       "text": "pepe",
+       "y": 1156
+      },
+      {
+       "conf": 0.943,
+       "text": "_candle",
+       "y": 1175
+      },
+      {
+       "conf": 0.647,
+       "text": "“페들'을 검색해주세요:",
+       "y": 1168
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 248940,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200821_73/1597965026895pQ76n_JPEG/20200819_071439.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 354027,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200821_7/1597965026896L4lHm_JPEG/20200819_073022.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 263426,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200821_104/1597965026885IHI1T_JPEG/20200819_073300.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 203267,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200821_43/1597965026852VLRO4_JPEG/20200819_073338.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.894,
+       "text": "pepe mood",
+       "y": 676
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 517509,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200821_167/1597965026922clFav_JPEG/20200819_073621.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 381767,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200821_274/1597965026920yvtEL_JPEG/20200819_073747.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 289085,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200821_104/1597965027292qz0tR_JPEG/20200820_084508.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 296067,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190925_75/1569396176715KD5Kt_JPEG/20190924_110816.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.922,
+       "text": "You'll always",
+       "y": 351
+      },
+      {
+       "conf": 0.535,
+       "text": "43oue / 7003",
+       "y": 679
+      },
+      {
+       "conf": 0.787,
+       "text": "A / D",
+       "y": 732
+      },
+      {
+       "conf": 0.707,
+       "text": "pue / Mou",
+       "y": 836
+      },
+      {
+       "conf": 0.711,
+       "text": "9",
+       "y": 878
+      },
+      {
+       "conf": 0.751,
+       "text": "'Moq",
+       "y": 879
+      },
+      {
+       "conf": 0.566,
+       "text": "AHL",
+       "y": 919
+      },
+      {
+       "conf": 0.55,
+       "text": "105 / paao / 1no",
+       "y": 945
+      },
+      {
+       "conf": 0.701,
+       "text": "Au pey",
+       "y": 954
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2053189,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210327_148/1616825231581VtlVr_JPEG/20210310_153017.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "THE FASHON BOOK",
+       "y": 313
+      },
+      {
+       "conf": 0.986,
+       "text": "Drop Shasow",
+       "y": 353
+      },
+      {
+       "conf": 0.998,
+       "text": "CHANEL",
+       "y": 423
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 176421,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190624_299/101368327_1561356989366039jz_JPEG/IMG_20190618_214749_476.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.653,
+       "text": "농이내 / 이로만든 핸트메이드 캔을",
+       "y": 916
+      },
+      {
+       "conf": 0.618,
+       "text": "화재의위",
+       "y": 940
+      },
+      {
+       "conf": 0.718,
+       "text": "땐들이 마음에 / 아시고 / 사요",
+       "y": 978
+      },
+      {
+       "conf": 0.772,
+       "text": "따한후기부 / 주세요 / 보관해 / 주세요",
+       "y": 998
+      },
+      {
+       "conf": 0.863,
+       "text": "온라인스토어: 이버에서 / 4gram",
+       "y": 1014
+      },
+      {
+       "conf": 0.525,
+       "text": "une",
+       "y": 1027
+      },
+      {
+       "conf": 0.841,
+       "text": "일게요",
+       "y": 1029
+      },
+      {
+       "conf": 0.781,
+       "text": "집색해 주세요)",
+       "y": 1042
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 780933,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_74/17737845790819Fa0T_JPEG/52.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "상세정보 / 소재 / 식물왁스 & 파라핀 블랜디드 왁스,프래그런스 오일",
+       "y": 284
+      },
+      {
+       "conf": 0.946,
+       "text": "원산지 / 대한민국 (페페무드 제조)",
+       "y": 364
+      },
+      {
+       "conf": 0.986,
+       "text": "중량 / 큐브 140g 회오리 110g 태양130g 계단 135g",
+       "y": 444
+      },
+      {
+       "conf": 0.964,
+       "text": "오각빨 160g 향수병 160g 스트라이프 170g",
+       "y": 487
+      },
+      {
+       "conf": 0.954,
+       "text": "엘레강스 200g 진주 205g 별 66g 다각형 빅 140g",
+       "y": 534
+      },
+      {
+       "conf": 0.95,
+       "text": "다각형 미니 45g 육각 슬림 165g 육각 뚱 185g",
+       "y": 582
+      },
+      {
+       "conf": 0.986,
+       "text": "원기둥 130g 클래식 돔 185g 크레용 66g",
+       "y": 628
+      },
+      {
+       "conf": 0.953,
+       "text": "직사각 170g 원빨 140g",
+       "y": 673
+      },
+      {
+       "conf": 0.984,
+       "text": "연소시간 / 큐브 4시간 회오리 3시간 태양 4시간 계단 3시간",
+       "y": 768
+      },
+      {
+       "conf": 0.983,
+       "text": "(~시간 이내) / 오각뿔 3시간 향수병 3시간 스트라이프 4시간 엘",
+       "y": 814
+      },
+      {
+       "conf": 0.956,
+       "text": "레강스 5시간 진주 5시간 별 1시간 다각형 빅 3시",
+       "y": 863
+      },
+      {
+       "conf": 0.974,
+       "text": "간 다각형 미니 30분 육각 슬림 3시간 육각 뚱3",
+       "y": 909
+      },
+      {
+       "conf": 0.976,
+       "text": "시간 원기둥 3시간 클래식 돔 6시간 크레용 1시",
+       "y": 956
+      },
+      {
+       "conf": 0.964,
+       "text": "간 직사각 4시간 원뿔 3시간",
+       "y": 1003
+      },
+      {
+       "conf": 0.998,
+       "text": "해당 캔들 제품은 주문 제작 상품입니다.",
+       "y": 1196
+      },
+      {
+       "conf": 1.0,
+       "text": "배송안내",
+       "y": 1218
+      },
+      {
+       "conf": 0.985,
+       "text": "정성스럽게 제작 후 출고되므로 아래 일정을 참고해 주세요.",
+       "y": 1244
+      },
+      {
+       "conf": 0.951,
+       "text": "·주문 마감 시간:낮 12시",
+       "y": 1292
+      },
+      {
+       "conf": 0.978,
+       "text": "·낮 12시 이전 주문 건은 당일 제작 후 다음날 출고됩니다.",
+       "y": 1339
+      },
+      {
+       "conf": 0.996,
+       "text": "·주말 및 공휴일은 제작·출고 일정에서 제외됩니다.",
+       "y": 1385
+      },
+      {
+       "conf": 0.984,
+       "text": "※단,여유 재고가 있는 경우에는 당일 출고가 가능할 수 있습니다.",
+       "y": 1483
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 457006,
+   "height": 1375,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_96/1773784255451stPeJ_JPEG/20.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "페페무드 캔들 사용 안내",
+       "y": 144
+      },
+      {
+       "conf": 0.984,
+       "text": "CANDLE CARE GUIDE",
+       "y": 243
+      },
+      {
+       "conf": 0.996,
+       "text": "페페무드의 캔들은 향과 공간의 분위기를 함께 디자인합니다.",
+       "y": 335
+      },
+      {
+       "conf": 0.986,
+       "text": "더 안전하고 아름답게 즐기실 수 있도록 아래의 안내를 확인해 주세요.",
+       "y": 379
+      },
+      {
+       "conf": 0.999,
+       "text": "태우지 않아도 은은한 향이 퍼지는 디자인 캔들은",
+       "y": 515
+      },
+      {
+       "conf": 0.998,
+       "text": "DESIGN / 연소보다는 인테리어 소품으로 사용하시기를 권장드립니다.",
+       "y": 534
+      },
+      {
+       "conf": 0.978,
+       "text": "CANDLE / 형태 특성상 연소 시 촛농이 많이 흐를 수 있습니다.",
+       "y": 580
+      },
+      {
+       "conf": 0.973,
+       "text": "캔들을 태우실 때에는 아래 사항을 꼭 지켜주세요.",
+       "y": 691
+      },
+      {
+       "conf": 0.998,
+       "text": "BURNING",
+       "y": 711
+      },
+      {
+       "conf": 0.978,
+       "text": "·반드시 오목한 받침대 또는 접시 위에서 사용해 주세요.",
+       "y": 733
+      },
+      {
+       "conf": 0.972,
+       "text": "GUIDE / ·사용 전 심지를 약 5mm정도로 정리해 주세요.",
+       "y": 757
+      },
+      {
+       "conf": 0.994,
+       "text": "·캔들 전용 라이터 사용을 권장드립니다.",
+       "y": 810
+      },
+      {
+       "conf": 0.976,
+       "text": "·첫 사용 시에는 표면이 고르게 녹을 때까지 연소해 주시면 터널",
+       "y": 851
+      },
+      {
+       "conf": 0.985,
+       "text": "현상을 방지할 수 있습니다.",
+       "y": 893
+      },
+      {
+       "conf": 0.969,
+       "text": "소이왁스가 함유된 캔들은 원료의 특성상 표면의 미세한 크랙,",
+       "y": 996
+      },
+      {
+       "conf": 0.998,
+       "text": "NATURAL",
+       "y": 1015
+      },
+      {
+       "conf": 0.979,
+       "text": "수축 현상,이슬 맺힘,기포,하얗게 변하는 프로스팅 현상이 나타",
+       "y": 1037
+      },
+      {
+       "conf": 0.942,
+       "text": "CHARACTE / 날 수 있습니다.",
+       "y": 1063
+      },
+      {
+       "conf": 0.992,
+       "text": "RISTIC / 이는 자연스러운 특성이며 불량이 아닙니다.",
+       "y": 1108
+      },
+      {
+       "conf": 0.974,
+       "text": "해당 사유로 인한 교환 및 환불은 어렵습니다.",
+       "y": 1158
+      }
+     ],
+     "y0": 0,
+     "y1": 1375
+    }
+   ],
+   "status": "read",
+   "width": 1075
+  },
+  {
+   "bytes": 1218530,
+   "height": 1637,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_151/1773784623647ar3lO_JPEG/54.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "생활화학제품 안전기준 적합 확인",
+       "y": 170
+      },
+      {
+       "conf": 0.996,
+       "text": "안전기준",
+       "y": 206
+      },
+      {
+       "conf": 1.0,
+       "text": "확인",
+       "y": 223
+      },
+      {
+       "conf": 0.99,
+       "text": "안심하고 사용할 수 있도록 안전 기준을 확인받았습니다.",
+       "y": 280
+      },
+      {
+       "conf": 0.983,
+       "text": "1초를 태우면 용기가 뜨거워질 수 있으니 주의하시오.",
+       "y": 416
+      },
+      {
+       "conf": 0.97,
+       "text": "주의사항 / 2 취침 및 외출 시에는 반드시 불을 꺼주시오.③피부가 민감하거",
+       "y": 433
+      },
+      {
+       "conf": 0.964,
+       "text": "나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.4밀",
+       "y": 500
+      },
+      {
+       "conf": 0.983,
+       "text": "폐된 공간에서 사용시 환기를 충분히 하시오.5화기를 가까이 하지",
+       "y": 540
+      },
+      {
+       "conf": 0.978,
+       "text": "마시오.6용기를 떨어뜨리는 등 충격을 가하지 마시오.7어린이",
+       "y": 583
+      },
+      {
+       "conf": 0.988,
+       "text": "및 반려동물의 손에 닿지 않는 곳에 보관해 주시오.8 불에 타지 않는",
+       "y": 624
+      },
+      {
+       "conf": 0.997,
+       "text": "초 받침대를 사용하시오.",
+       "y": 666
+      },
+      {
+       "conf": 0.976,
+       "text": "1 내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시",
+       "y": 783
+      },
+      {
+       "conf": 0.954,
+       "text": "응급처치 / 오.② 피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으",
+       "y": 802
+      },
+      {
+       "conf": 0.941,
+       "text": "시오.",
+       "y": 863
+      },
+      {
+       "conf": 0.965,
+       "text": "[신고번호]HB21-26-1518 [품목] 초 [용도] 방향용[제형] 연소형",
+       "y": 958
+      },
+      {
+       "conf": 0.968,
+       "text": "[제품명] 블랜딩 블랙베리앤베이 [사용 물질] 주요물질:베이스(수소로 처리된 파라핀 왁스(석유) 등),",
+       "y": 999
+      },
+      {
+       "conf": 0.996,
+       "text": "향료(디옥틸아디페이트 등)알레르기물질:리날로올",
+       "y": 1041
+      },
+      {
+       "conf": 0.987,
+       "text": "[제품명]블랜딩 다우니후레쉬[사용 물질] 주요물질:베이스(수소로 처리된 파라핀 왁스(석유)등),향",
+       "y": 1082
+      },
+      {
+       "conf": 0.993,
+       "text": "료(쿠마린 등)알레르기물질:부틸페닐메칠프로피오날,알파-이소메칠이오논,제라니올,쿠마린 기타물",
+       "y": 1124
+      },
+      {
+       "conf": 0.998,
+       "text": "질:1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타[g]-2-벤조피란",
+       "y": 1166
+      },
+      {
+       "conf": 0.977,
+       "text": "[제품명] 블랜딩 우드세이지앤씨솔트 [사용 물질] 주요물질:베이스(수소로 처리된 파라핀 왁스(석유)",
+       "y": 1208
+      },
+      {
+       "conf": 0.991,
+       "text": "등),향료(3-옥소-2-펜틴사이클로펜탄아세트산 메틸 에스터 등)알레르기물질:리모넷,알파-이소메칠",
+       "y": 1251
+      },
+      {
+       "conf": 0.991,
+       "text": "이오논,제라니올 기타물질:1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타[g]-2-벤조피",
+       "y": 1293
+      },
+      {
+       "conf": 0.999,
+       "text": "란",
+       "y": 1332
+      },
+      {
+       "conf": 0.974,
+       "text": "[제품명] 블랜딩 뉴잉페[사용 물질] 주요물질:베이스(수소로 처리된 파라핀 왁스(석유)등),향료(헥실",
+       "y": 1376
+      },
+      {
+       "conf": 0.989,
+       "text": "신남알 등)알레르기물질:리날로올,리모넨,벤질벤조에이트,부틸페닐메칠프로피오날,시트랄,제라니",
+       "y": 1418
+      },
+      {
+       "conf": 0.984,
+       "text": "올,헥실신남알 기타물질:1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타 [g]-2-벤조피",
+       "y": 1457
+      },
+      {
+       "conf": 0.943,
+       "text": "란,3,7,7-트리메틸바이사이클로[4.1.0]헨-3-텐",
+       "y": 1500
+      }
+     ],
+     "y0": 0,
+     "y1": 1637
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 731702,
+   "height": 1375,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_206/1773784263627SWt3p_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "함께 두면 더 예쁜 연출이 됩니다",
+       "y": 59
+      },
+      {
+       "conf": 0.986,
+       "text": "어울리는 상품도 같이 만나보세요",
+       "y": 114
+      },
+      {
+       "conf": 0.958,
+       "text": "추가 상품",
+       "y": 193
+      },
+      {
+       "conf": 0.931,
+       "text": "01 뭐 디퍼(Wick Dipper) / 02 뭐 트리머(Wick Trimmer)",
+       "y": 582
+      },
+      {
+       "conf": 0.972,
+       "text": "심지를 눌러 불을 끄는 전용 도구입니다. / 캔들 심지를 적정 길이로 정리하는 전용 가",
+       "y": 633
+      },
+      {
+       "conf": 0.961,
+       "text": "연기와 그을음을 줄이고 향을 깔끔하게 마무 / 위입니다.그을음과 터널링을 줄여 안정적",
+       "y": 671
+      },
+      {
+       "conf": 0.961,
+       "text": "리할 수 있습니다. / 인 연소를 도와줍니다.",
+       "y": 702
+      },
+      {
+       "conf": 0.98,
+       "text": "캔들 사용 후 관리에 추천드립니다. / 캔들 사용 전 관리용으로 좋습니다.",
+       "y": 739
+      },
+      {
+       "conf": 0.925,
+       "text": "03빈티지 영문 페이퍼 2p / 04 캔들 라이터",
+       "y": 1099
+      },
+      {
+       "conf": 0.975,
+       "text": "연출과 포장에 활용하기 좋은 빈티지 무드 페 / 캔들 점화에 편리한 롱타입 라이터입니다.",
+       "y": 1153
+      },
+      {
+       "conf": 0.994,
+       "text": "이퍼입니다. / 깊은 용기나 몰드 캔들도 안전하게 사용할",
+       "y": 1187
+      },
+      {
+       "conf": 0.951,
+       "text": "캔들과 함께 스타일링하면 분위기가 살아납니 / 수 있습니다.",
+       "y": 1220
+      },
+      {
+       "conf": 0.966,
+       "text": "다.선물 포장 데코용으로도 잘 어울립니다. / 컬러는 랜덤으로 보내 드립니다.",
+       "y": 1257
+      },
+      {
+       "conf": 0.999,
+       "text": "KC안전인증번호M051R016-4001",
+       "y": 1292
+      }
+     ],
+     "y0": 0,
+     "y1": 1375
+    }
+   ],
+   "status": "read",
+   "width": 1075
+  },
+  {
+   "bytes": 799614,
+   "height": 1375,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_251/17737842636786u1b2_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.941,
+       "text": "phsvo",
+       "y": 0
+      },
+      {
+       "conf": 0.792,
+       "text": "ath",
+       "y": 55
+      },
+      {
+       "conf": 0.962,
+       "text": "05 리얼 우드 코스터 / 06 골드라인 캔들 받침",
+       "y": 273
+      },
+      {
+       "conf": 0.966,
+       "text": "따뜻한 느낌의 실제 소나무로 제작한 코스터 / 테두리가 골드라인인 꽃잎 디자인 유리받침",
+       "y": 323
+      },
+      {
+       "conf": 0.998,
+       "text": "지름약8~9cm두께약1.5cm / 지름9.5높이1.5cm",
+       "y": 359
+      },
+      {
+       "conf": 0.979,
+       "text": "apertur",
+       "y": 463
+      },
+      {
+       "conf": 0.957,
+       "text": "07 로얄 트레이(실버/골드) / 08 비정형 트레이",
+       "y": 728
+      },
+      {
+       "conf": 0.99,
+       "text": "메탈 재질의 고급스럽고 화려한 트레이 / 석고 재질의 유니크한 다용도 트레이",
+       "y": 780
+      },
+      {
+       "conf": 0.953,
+       "text": "바깥 지름10.5안지름 7cm / 가로13.3세로11높이0.3cm",
+       "y": 814
+      },
+      {
+       "conf": 0.916,
+       "text": "09 화이트 물방울 캔들 받침 / 10 베이직 글라스",
+       "y": 1180
+      },
+      {
+       "conf": 0.976,
+       "text": "우유 방울이 똑똑 떨어진 듯한 디자인의 화이 / 심플한 디자인의 유리 글라스 받침",
+       "y": 1233
+      },
+      {
+       "conf": 0.936,
+       "text": "트 세라믹 받침 / 지름 13.3높이 2",
+       "y": 1266
+      },
+      {
+       "conf": 0.978,
+       "text": "지름14.8높이 1.9cm",
+       "y": 1301
+      }
+     ],
+     "y0": 0,
+     "y1": 1375
+    }
+   ],
+   "status": "read",
+   "width": 1075
+  },
+  {
+   "bytes": 773734,
+   "height": 1375,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_254/1773784263939sPOku_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.926,
+       "text": "11 다알리아 캔들받침 / 12크리스탈 캔들받침",
+       "y": 273
+      },
+      {
+       "conf": 0.968,
+       "text": "다알리아 꽃을 연상시키는 유리 받침 / 적당한 두께감의 고급스러운 받침",
+       "y": 322
+      },
+      {
+       "conf": 0.959,
+       "text": "바깥지름9안지름8.2높이 1.2cm / 바깥지름8.5안지름7.8높이 1.9cm",
+       "y": 359
+      },
+      {
+       "conf": 0.961,
+       "text": "13 우드 필라 캔들 홀더 / 14 다이아몬드 캔들 받침",
+       "y": 731
+      },
+      {
+       "conf": 0.965,
+       "text": "아카시아 나무로 제작한 캔들 받침.제품마다 / 넓적해서 캔들 태우기에도 적합한 받침",
+       "y": 781
+      },
+      {
+       "conf": 0.92,
+       "text": "컬러의 진하기와 무늬가 조금씩 다릅니다. / 바깥지름15 안지름 6.2 높이 2",
+       "y": 814
+      },
+      {
+       "conf": 0.999,
+       "text": "지름15높이2.5cm",
+       "y": 849
+      },
+      {
+       "conf": 0.943,
+       "text": "15 라운드 유리 캔들 받침 / 16 유리 구슬 캔들 받침",
+       "y": 1181
+      },
+      {
+       "conf": 0.974,
+       "text": "군더더기 없이 심플한 디자인의 유리 받침 / 동글동글한 디자인이 귀여운 유리 받침",
+       "y": 1233
+      },
+      {
+       "conf": 0.947,
+       "text": "지름10높이1.1cm / 지름9.2안지름7 높이 1.3cm",
+       "y": 1266
+      }
+     ],
+     "y0": 0,
+     "y1": 1375
+    }
+   ],
+   "status": "read",
+   "width": 1075
+  },
+  {
+   "bytes": 1089851,
+   "height": 1375,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260318_277/1773784263985Gid44_JPEG/4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "are",
+       "y": 227
+      },
+      {
+       "conf": 0.902,
+       "text": "17 라탄 코스터(베이직 M) / 18 라탄 코스터 (바구니)",
+       "y": 274
+      },
+      {
+       "conf": 0.952,
+       "text": "네츄럴한 감성을 연출하기 좋은 라탄 코스터 / 바구니 쉐입의 라탄 코스터",
+       "y": 325
+      },
+      {
+       "conf": 0.985,
+       "text": "지름10cm / 안지름7 총지름11높이3cm",
+       "y": 358
+      },
+      {
+       "conf": 0.898,
+       "text": "19 라탄 코스터 (작은 체크무늬) / 20 라탄 코스터 (큰 체크 무늬)",
+       "y": 730
+      },
+      {
+       "conf": 0.972,
+       "text": "해바라기 디자인의 라탄 코스터 / 해바라기 디자인의 라탄 코스터",
+       "y": 780
+      },
+      {
+       "conf": 0.941,
+       "text": "안지름 7 총지름11높이 1.5cm / 안지름 7 총지름11높이 1.5cm",
+       "y": 815
+      },
+      {
+       "conf": 0.893,
+       "text": "21 라지 글라스 촛대 / 22 부드러운 레이스 자수 매트",
+       "y": 1182
+      },
+      {
+       "conf": 0.971,
+       "text": "가운데가 오목하게 들어간 유리 글라스 촛대 / 다용도로 연출하기 좋은 레이스 매트",
+       "y": 1233
+      },
+      {
+       "conf": 0.97,
+       "text": "지름14.9높이1.5오목한 곳지름5cm / 30* 18cm",
+       "y": 1267
+      }
+     ],
+     "y0": 0,
+     "y1": 1375
+    }
+   ],
+   "status": "read",
+   "width": 1075
+  },
+  {
+   "bytes": 4016001,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_164/101368327_1561182210842OFkOF_JPEG/image_399127251561180017802.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "dretec",
+       "y": 1197
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:4566936876",
+ "links_sha256": "1baed2377d859a90eec4a348e0ca56085d398bd746c3664e4b36406a14914ba1",
+ "product_id": "4566936876",
+ "seconds": 145.3,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20260515_19/1778793509471GjXif_PNG/%EB%B0%B0%EC%86%A1%EC%95%88%EB%82%B4_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD.png?type=w848",
+   "rule": "boilerplate_name"
+  }
+ ]
+}

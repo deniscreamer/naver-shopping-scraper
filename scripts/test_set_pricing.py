@@ -206,3 +206,15 @@ def test_a_product_without_options_sells_the_set_size_alone():
     out = _payload(options=False, available=(True,), extras=False)
     assert [o["name"] for o in out["productOptions"]] == ["Set Size"] and len(out["variants"]) == 3
     assert json.loads(out["variants"][0]["metafields"][0]["value"])["optionsKo"] == []
+
+
+def test_each_set_keeps_the_piece_it_was_made_from():
+    """The owner, 2026-12-06: the piece's weight and box are the source; the set's carton is computed from them and
+    the piece travels with the set, so a new ladder or a corrected piece is priced again from it."""
+    product = candle(15000, 200, (130, 80, 80))
+    piece = product["variants"][0]["package"]
+    sets = [v for v in S.expand(product, SHOP, LEAF)["variants"] if v.get("set")]
+    assert sets and all(v["set"]["unit_package"] == piece for v in sets)
+    for v in sets:
+        assert v["package"]["package_weight_g"]["central"] == 200 * v["set"]["count"] + RULE.carton_g
+        assert S.carton(v["set"]["unit_package"], v["set"]["count"], RULE) == v["package"]

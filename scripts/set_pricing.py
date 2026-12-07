@@ -134,7 +134,9 @@ def cheapest(n: int, prices: Mapping[int, int]) -> int | None:
 def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
            keep: Sequence[int] | None = None) -> dict[str, Any]:
     """The product with its sets as variants, and the option that names them; the same object in a category without
-    a SetRule. Each variant carries `set`: {count, unit_krw, compare_at}; compare_at is what the same number of pieces
+    a SetRule. Each variant carries `set`: {count, unit_krw, unit_package, compare_at}; unit_package is the one piece's
+    five fields the set's carton was made from (the source, the owner 2026-12-06: a set's weight, box and price come from
+    the piece; kept so a new ladder or a corrected piece is computed again from it); compare_at is what the same number of pieces
     costs as the smaller sets on the page, None for the smallest. PriceError: no price, or the goods are too small a
     part of it (the owner decides)."""
     rule = pricing.delivered.sets.get(str(category_id)) if pricing.delivered else None
@@ -158,7 +160,7 @@ def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
             rows.append({**made, "sku": f"{v['sku']}-S{n}", "options_ko": [value(n), *(v.get("options_ko") or [])],
                          "naver_options_ko": v.get("naver_options_ko") or v.get("options_ko") or [],
                          "available": bool(v.get("available")) and (v.get("stock") is None or v["stock"] >= n),
-                         "set": {"count": n, "unit_krw": int(v["price_krw"]),
+                         "set": {"count": n, "unit_krw": int(v["price_krw"]), "unit_package": v.get("package"),
                                  "compare_at": compare if compare and compare > price else None}})
     if len(rows) > SHOPIFY_VARIANTS:
         raise PriceError(f"{len(rows)} variants with the sets, over Shopify's {SHOPIFY_VARIANTS}: a lower variant_cap")

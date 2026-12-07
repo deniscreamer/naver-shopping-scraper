@@ -56,7 +56,11 @@ GENDER = Attribute(
     implies={"unisex": ("mens", "womens")},
     opposite={"mens": "womens", "womens": "mens"},
 )
-ATTRIBUTES = {a.name: a for a in (GENDER,)}
+# the product's kind by its Naver category's measures row (package_measures.default_kind: the words the owner approved
+# for the measures), written by the transform where the category asks (CategoryRules.kind_attribute: candles
+# 50003353, 2026-12-06); no words here, so extract() never states it for another category
+KIND = Attribute("kind", words={})
+ATTRIBUTES = {a.name: a for a in (GENDER, KIND)}
 
 
 def _compiled(attr: Attribute) -> list[tuple[re.Pattern[str], str]]:

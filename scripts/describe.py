@@ -284,7 +284,10 @@ HINTS = {"paid_addons_left_out": "The seller's texts also offer paid extras: the
          "title_names_one_variant": "The title names one configuration; the buyer's choices are under \"What is "
                                     "sold\".",
          # the warehouse takes the batteries out (power.py, the owner 2026-11-28); the payload adds the note itself
-         "batteries_removed": "The batteries are taken out before shipping: never say they are included."}
+         "batteries_removed": "The batteries are taken out before shipping: never say they are included.",
+         # matches and lighters never ship (fire_starters.py, the owner 2026-12-07); the payload adds the note itself
+         "fire_starters_removed": "Matches and lighters are taken out before shipping: never say they are included "
+                                  "or list them among the contents."}
 # an accumulator ships inside the device (power.battery_ships, the owner 2026-11-28): a sentence saying the product
 # comes with its battery is true then (packet's "battery_ships")
 

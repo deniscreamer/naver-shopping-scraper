@@ -161,9 +161,13 @@ def check_row(row: dict[str, Any]) -> None:
         named = f"{where} kind {kind.get('kind')}"
         if not kind.get("kind") or not kind.get("basis") or set(kind) - {"kind", "match", "alone", "unless",
                                                                           "strong", "always", "lofts", "fields",
-                                                                          "basis"}:
+                                                                          "basis", "spec"}:
             raise CategoryDefaultsInvalid(f"{named}: needs kind, match, fields and basis (alone, unless, strong, "
-                                          "always, lofts optional)")
+                                          "always, lofts, spec optional)")
+        spec = kind.get("spec")
+        if spec is not None and not (isinstance(spec, dict) and spec and all(
+                isinstance(k, str) and isinstance(v, str) for k, v in spec.items())):
+            raise CategoryDefaultsInvalid(f"{named}: spec must be {{spec row label: regular expression}}")
         span = kind.get("lofts")
         if span is not None and not (isinstance(span, list) and len(span) == 2
                                      and all(type(n) is int for n in span) and 2 <= span[0] <= span[1]):
@@ -172,6 +176,8 @@ def check_row(row: dict[str, Any]) -> None:
             for key in ("match", "alone", "unless", "strong", "always"):
                 if kind.get(key) is not None:
                     re.compile(kind[key])
+            for pattern in (kind.get("spec") or {}).values():
+                re.compile(pattern)
             re.compile(kind["match"])
         except (KeyError, TypeError, re.error) as e:
             raise CategoryDefaultsInvalid(f"{named}: match / alone / unless must be regular expressions: {e}") \
@@ -258,7 +264,8 @@ def lofts(text: str | None) -> int:
 
 
 def default_kind(row: Mapping[str, Any], title: str | None, variant_name: str | None,
-                 siblings: Sequence[str | None] | None = None) -> dict[str, Any] | None:
+                 siblings: Sequence[str | None] | None = None,
+                 spec_rows: Sequence[Mapping[str, Any]] | None = None) -> dict[str, Any] | None:
     """The row's kind of product (`kinds`) a variant is, for its defaults; None: the row's own fields. The title and
     the variant's words are read apart (glued, "...클럽" + "6~8세" read as "클럽 6", a count). A kind is taken when
 `always` is in the variant's own words (단품: sold alone, whatever the title says); when
@@ -272,7 +279,10 @@ def default_kind(row: Mapping[str, Any], title: str | None, variant_name: str | 
     variant (`siblings`: all the variants' values; None: not known) names as many lofts. `unless` in either blocks.
     2026-11-25 (the owner, 50002816 rainwear): `unless` is searched in the title and in the variant apart, so a `^`
     look-ahead reads one whole text ("names one coat or cape and no second garment": 레인슈트 typed as a search keyword
-    on a coat is no suit), and a `match` may refuse a word by what stands before it (선물세트, 웨이스트백 세트)."""
+    on a coat is no suit), and a `match` may refuse a word by what stands before it (선물세트, 웨이스트백 세트).
+    2026-12-06 (50003353, the owner's yes): a kind's `spec` {label: pattern} takes it as `match` does, from the
+    product's spec rows (`spec_rows`, /products/specs `specs`): a jar titled '소이캔들 특 대용량 1000ml' says
+    형태: 컨테이너형 there only; `unless` still blocks it."""
     t, v = _measure_words(title), _measure_words(variant_name)
     own_lofts = lofts(variant_name)
 
@@ -292,9 +302,16 @@ def default_kind(row: Mapping[str, Any], title: str | None, variant_name: str | 
             if has("match", t) and own_lofts < 2 and alike:
                 return dict(kind)
             continue
-        if (has("match", t) or has("match", v)) and not blocked:
+        if (has("match", t) or has("match", v) or _spec_says(kind, spec_rows)) and not blocked:
             return dict(kind)
     return None
+
+
+def _spec_says(kind: Mapping[str, Any], spec_rows: Sequence[Mapping[str, Any]] | None) -> bool:
+    """One of the kind's `spec` patterns found in the value of the product's spec row of its label."""
+    wanted = kind.get("spec") or {}
+    return any(r.get("label") in wanted and re.search(wanted[r["label"]], str(r.get("value") or "")) is not None
+               for r in spec_rows or [])
 
 
 def current_defaults(fields: dict[str, Any], specs: Mapping[str, Any], variant_id: str | None,
@@ -309,7 +326,7 @@ def current_defaults(fields: dict[str, Any], specs: Mapping[str, Any], variant_i
     if row is None:
         return fields
     name_of = {v.get("id"): v.get("name") for v in ((specs.get("options") or {}).get("variants") or [])}
-    kind = default_kind(row, specs.get("name"), name_of.get(variant_id), list(name_of.values()))
+    kind = default_kind(row, specs.get("name"), name_of.get(variant_id), list(name_of.values()), specs.get("specs"))
     defaults = kind["fields"] if kind else row["fields"]
     out = dict(fields)
     for name, f in fields.items():
@@ -344,7 +361,7 @@ def current_bands(fields: dict[str, Any], specs: Mapping[str, Any], variant_id: 
         reasons.update({name: "box_not_whole" for name in SIDES if name not in reasons
                         and (fields.get(name) or {}).get("source") == "source_stated"})
     name_of = {v.get("id"): v.get("name") for v in ((specs.get("options") or {}).get("variants") or [])}
-    kind = default_kind(row, specs.get("name"), name_of.get(variant_id), list(name_of.values()))
+    kind = default_kind(row, specs.get("name"), name_of.get(variant_id), list(name_of.values()), specs.get("specs"))
     out = dict(fields)
     for name, reason in reasons.items():
         out[name] = {**default_field(row, kind, row_version(table, row), name),
@@ -436,6 +453,9 @@ PACK_PLUS = re.compile(r"(?<![\dA-Za-z가-힣.+])([1-9])\s*\+\s*([1-9])(?![\dA-Z
 PROMO_MAX = 4                       # a piece row's a+b reads as a promotion up to 4+4 (b <= a)
 PACK_WORD = re.compile(r"(?<![\d.])(\d{1,3})\s*(?:개입|팩|packs?|개\s*(?:세트|묶음|구성)|장|매|벌|켤레|족)"
                        r"(?![가-힣A-Za-z])", re.I)
+# a buy-n offer: "2+1 ... 2개구매시1개더드림", "2개 구매 시 1개 증정" (Dear my candle 6008038510, 2026-12-06): one order
+# is one piece, the offer is on several orders; the title's a+b is no pack then
+PACK_OFFER = re.compile(r"\d+\s*개\s*(?:이상\s*)?구매\s*시\s*\d+\s*개\s*(?:더|추가|증정|무료|서비스)")
 PACK_BARE = re.compile(r"(?<![\d.])(\d{1,3})\s*개(?![가-힣A-Za-z])")        # a variant's value only
 PACK_ONE = re.compile(r"(?<![\d.])1\s*(?:개입|개|장|매|벌|켤레|족|팩)(?![가-힣A-Za-z])|단품|낱개")
 PACK_MAX = 10                       # above it the package is not multiplied (a note multi_pack_large for the review)
@@ -477,6 +497,8 @@ def pack_count(row: Mapping[str, Any] | None, title: str | None,
     if own:
         return own[0], f"variant {own[1]}"
     if unit == "set" and (_own_count(variant_name) or lofts(variant_name) >= 2):
+        return None
+    if PACK_OFFER.search(title or ""):
         return None
     said = _pack_in(title or "", unit, False)
     return (said[0], f"title {said[1]}") if said and said[0] >= 2 else None
@@ -653,7 +675,8 @@ def variant_measures(specs: Mapping[str, Any], table: dict[str, Any]) -> list[di
     out = []
     names = {v.get("id"): v.get("name") for v in ((specs.get("options") or {}).get("variants") or [])}
     for variant_id in variants:
-        kind = default_kind(row, specs.get("name"), names.get(variant_id), list(names.values())) if row else None
+        kind = default_kind(row, specs.get("name"), names.get(variant_id), list(names.values()),
+                            specs.get("specs")) if row else None
         fields: dict[str, Any] = stated(measures, variant_id)
         for name, band in ((row or {}).get("plausible") or {}).items():
             f = fields.get(name)

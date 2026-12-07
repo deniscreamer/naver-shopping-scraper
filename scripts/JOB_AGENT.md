@@ -367,6 +367,31 @@ copy of a live product and `on` would have closed all 20; the owner said yes, `o
   choice is in the collected line, `reviews.picked`. The per-product collect is `collect_product.collect`, shared
   with example_99.
 
+### A section's sources from the taxonomy tab (`new --section`, the owner 2026-12-06)
+
+A shop in `job.SELLER_CATEGORY_ONLY` (chouxcandles) takes products only from sellers' categories opened through their
+links in the owner's taxonomy tab (`NAVER_CATEGORY_SHEET_URL`, «Таксономия v2»); `--query` and `scroll` stop for it
+(exit 2). The usual way is a whole menu section:
+
+```sh
+SHOP_STORE=chouxcandles .venv/bin/python scripts/job.py new --section christmas --category 50003353 --count 5
+```
+
+- `--section <key>`: the tab's rows tagged `<shop>:leaf:<key>` (`taxonomy_tab.py`, one GET of the tab's TSV export).
+  Every ready row («Готово к сбору» да, a Naver store link) is a source, one per link; the others are printed with
+  their reason and kept in `job.json` (`sources_left`), never dropped silently. A new row in the tab is in the next job.
+- A source whose category name has the section's word (`taxonomy_tab.SECTION_WORDS`: "X-mas", "크리스마스", ...) is
+  taken whole; a general one ("Candles", "SEASON", "vintage") gives only the titles with the word (`not_section` in the
+  screen counts). A section without words takes every product.
+- Each category is read whole, every page (`store_preview.category_listing`, `/stores/page`), one at a time with a
+  20 s pause (`SELLER_CATEGORY_PAUSE`); the categories are alternated, then screened as a query's rows (`--category`
+  is the Naver leaf: a product of another leaf is `category_mismatch`). A product in two sources is taken once.
+- A link the server did not open from the tab (`opened_via` other than `category_sheet`) gives no product. A category
+  whose pages stopped keeps the products read (`listings[].stop`).
+- Each row carries `seller_category` (link, id, name, store) and `section`; `job.json` keeps `section` and the links
+  (`seller_categories`). `refresh` adds nothing: the categories were read whole; new products are a new job.
+- `--seller-category <the tab's link>` (repeatable) reads given categories whole instead, for a one-off.
+
 ## Two ways to run a job: which one when
 
 `scroll` is faster to collect and has almost no `card_not_found` (the measurements: History, below; 1 of 107 in the headcover pilot of 100, 2026-12-03: a row seen in batch 4 was clicked 30 minutes later, its card gone).

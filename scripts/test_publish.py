@@ -182,6 +182,17 @@ def test_a_split_value_orders_the_sellers_whole_value():
     assert (second["optionsKo"], second["sizeKo"]) == (["빨강", "여성 M(66)"], "여성 M(66)")
 
 
+def test_matches_and_lighters_taken_out_add_their_note():
+    """The owner 2026-12-07 (fire_starters.py): a set with matches is sold, they are taken out; code's words."""
+    prepared, translated, placement = _product()
+    prepared["product"]["fire_starters"] = {"items": ["matches"], "evidence": [{"where": "title", "text": "성냥 포함"}]}
+    out = _build(prepared, translated, placement, description_html="<p>A snowman candle set.</p>")
+    assert out["descriptionHtml"] == "<p>A snowman candle set.</p>" + sp.FIRE_STARTER_NOTE
+    assert sp.FIRE_STARTER_NOTE.startswith("<p><strong>Matches and lighters not included.</strong>")
+    del prepared["product"]["fire_starters"]
+    assert _build(prepared, translated, placement, description_html="<p>A.</p>")["descriptionHtml"] == "<p>A.</p>"
+
+
 @pytest.mark.parametrize("batteries", ["removable"])
 def test_batteries_taken_out_add_the_note_and_the_power_field(batteries):
     """The owner 2026-11-28 (power.py): the warehouse takes the batteries out; the description says so in code's

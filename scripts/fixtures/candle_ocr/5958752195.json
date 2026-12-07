@@ -1,0 +1,1883 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 287656,
+   "height": 2956,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250923_230/1758614591520adeoK_JPEG/%ED%86%B5%ED%95%A9%EC%83%81%ED%8E%981.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.972,
+       "text": "HAPPY CHRISTMIAS",
+       "y": 83
+      },
+      {
+       "conf": 0.675,
+       "text": "he / 05",
+       "y": 279
+      },
+      {
+       "conf": 0.92,
+       "text": "onely / MAKE YOUR",
+       "y": 321
+      },
+      {
+       "conf": 0.969,
+       "text": "Jnes",
+       "y": 391
+      },
+      {
+       "conf": 0.513,
+       "text": "us",
+       "y": 510
+      },
+      {
+       "conf": 0.98,
+       "text": "CHRIST / CHRISTMAS FANTASY",
+       "y": 610
+      },
+      {
+       "conf": 0.981,
+       "text": "COLOR YOUR LIFE / WITH US!",
+       "y": 981
+      },
+      {
+       "conf": 0.999,
+       "text": "Ones",
+       "y": 982
+      },
+      {
+       "conf": 0.832,
+       "text": "ANJ",
+       "y": 1057
+      },
+      {
+       "conf": 0.951,
+       "text": "make my mood, AnJ",
+       "y": 1085
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.927,
+       "text": "7sachots",
+       "y": 260
+      },
+      {
+       "conf": 0.966,
+       "text": "devie",
+       "y": 334
+      },
+      {
+       "conf": 0.916,
+       "text": "ventia",
+       "y": 332
+      },
+      {
+       "conf": 0.962,
+       "text": "NI BISCUITS",
+       "y": 398
+      },
+      {
+       "conf": 0.973,
+       "text": "res de chocolat noir",
+       "y": 425
+      },
+      {
+       "conf": 0.964,
+       "text": "cao ot bleuets sauvagos",
+       "y": 440
+      },
+      {
+       "conf": 0.964,
+       "text": "CHRISTMAS",
+       "y": 572
+      },
+      {
+       "conf": 0.932,
+       "text": "2109",
+       "y": 680
+      },
+      {
+       "conf": 0.971,
+       "text": "사진속크리스마스캔들/선물세트/소품",
+       "y": 842
+      },
+      {
+       "conf": 0.928,
+       "text": "모두안제이에서만나보세요ㄴ",
+       "y": 906
+      },
+      {
+       "conf": 0.985,
+       "text": "AN.J CANDLE",
+       "y": 1074
+      }
+     ],
+     "y0": 1720,
+     "y1": 2956
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 8715116,
+   "height": 11830,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220818_73/1660788656602aWfzb_JPEG/%EC%83%811.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.944,
+       "text": "CHIRISTMAS",
+       "y": 196
+      },
+      {
+       "conf": 0.991,
+       "text": "GIFT / SET",
+       "y": 307
+      },
+      {
+       "conf": 0.965,
+       "text": "안제이 크리스마스 에디션 눈사람 선물 세트,",
+       "y": 489
+      },
+      {
+       "conf": 0.991,
+       "text": "캔들과 소품이 담긴 4종 데코 기프트 박스!",
+       "y": 566
+      },
+      {
+       "conf": 0.993,
+       "text": "WE HOPE YOU",
+       "y": 843
+      },
+      {
+       "conf": 0.984,
+       "text": "TO BE HAPPY",
+       "y": 875
+      },
+      {
+       "conf": 0.579,
+       "text": "ANO",
+       "y": 924
+      },
+      {
+       "conf": 0.99,
+       "text": "COLOR YOUR LIFE",
+       "y": 961
+      },
+      {
+       "conf": 0.996,
+       "text": "WITH US!",
+       "y": 998
+      },
+      {
+       "conf": 0.992,
+       "text": "AN.J",
+       "y": 1065
+      },
+      {
+       "conf": 0.754,
+       "text": "make my mood, An.j / 1CU",
+       "y": 1123
+      },
+      {
+       "conf": 0.936,
+       "text": "AMERICA'S CHOICE OF PIES",
+       "y": 1245
+      },
+      {
+       "conf": 0.599,
+       "text": ".",
+       "y": 1289
+      },
+      {
+       "conf": 0.989,
+       "text": "se",
+       "y": 1615
+      },
+      {
+       "conf": 0.559,
+       "text": "endeoy ny",
+       "y": 1784
+      },
+      {
+       "conf": 0.862,
+       "text": "what she / weeks / 'o look in /  was dashing / arry and Ron ba",
+       "y": 2023
+      },
+      {
+       "conf": 0.9,
+       "text": "she said, and sh / dragon's blood,",
+       "y": 2035
+      },
+      {
+       "conf": 0.907,
+       "text": "umblede",
+       "y": 2126
+      }
+     ],
+     "y0": 0,
+     "y1": 2193
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "UALI",
+       "y": 177
+      },
+      {
+       "conf": 0.999,
+       "text": "WE",
+       "y": 407
+      },
+      {
+       "conf": 0.928,
+       "text": "TO",
+       "y": 437
+      },
+      {
+       "conf": 0.836,
+       "text": "KOLOF",
+       "y": 521
+      },
+      {
+       "conf": 0.984,
+       "text": "NIASCA",
+       "y": 562
+      },
+      {
+       "conf": 0.992,
+       "text": "PORTOFINO",
+       "y": 577
+      },
+      {
+       "conf": 0.89,
+       "text": "\"Amoro",
+       "y": 628
+      },
+      {
+       "conf": 0.913,
+       "text": "MANDARINA!",
+       "y": 615
+      },
+      {
+       "conf": 0.966,
+       "text": "make m",
+       "y": 670
+      },
+      {
+       "conf": 0.55,
+       "text": "Saluts a",
+       "y": 774
+      },
+      {
+       "conf": 0.794,
+       "text": "8.45F1.02.250mm",
+       "y": 811
+      },
+      {
+       "conf": 0.829,
+       "text": "MADEINNNY",
+       "y": 847
+      },
+      {
+       "conf": 0.923,
+       "text": "V",
+       "y": 951
+      },
+      {
+       "conf": 0.729,
+       "text": "/ustin",
+       "y": 1037
+      },
+      {
+       "conf": 0.639,
+       "text": "3",
+       "y": 1061
+      },
+      {
+       "conf": 0.502,
+       "text": "%",
+       "y": 1120
+      },
+      {
+       "conf": 0.594,
+       "text": "Bums / ads wo / edadeua",
+       "y": 1117
+      },
+      {
+       "conf": 0.566,
+       "text": "gu",
+       "y": 1143
+      },
+      {
+       "conf": 0.773,
+       "text": "13",
+       "y": 1167
+      },
+      {
+       "conf": 0.637,
+       "text": "° / -oqd pue",
+       "y": 1183
+      },
+      {
+       "conf": 0.647,
+       "text": "thome, / about / sunod",
+       "y": 1185
+      },
+      {
+       "conf": 0.618,
+       "text": "\"T've / Mo",
+       "y": 1228
+      },
+      {
+       "conf": 0.642,
+       "text": "055 / om Sursnu",
+       "y": 1266
+      },
+      {
+       "conf": 0.932,
+       "text": "the / her fee",
+       "y": 1266
+      },
+      {
+       "conf": 0.636,
+       "text": "BOUS",
+       "y": 1315
+      },
+      {
+       "conf": 0.924,
+       "text": "bacl / barely",
+       "y": 1355
+      }
+     ],
+     "y0": 2193,
+     "y1": 3880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.813,
+       "text": "CHR종상품구성LAS",
+       "y": 128
+      },
+      {
+       "conf": 1.0,
+       "text": "4종상품구성",
+       "y": 181
+      },
+      {
+       "conf": 0.787,
+       "text": "GIOATET",
+       "y": 208
+      },
+      {
+       "conf": 0.863,
+       "text": "PI",
+       "y": 439
+      },
+      {
+       "conf": 0.921,
+       "text": "ACQUA",
+       "y": 535
+      },
+      {
+       "conf": 0.887,
+       "text": "PANNA",
+       "y": 557
+      },
+      {
+       "conf": 0.994,
+       "text": "SMOOTHTAST",
+       "y": 684
+      },
+      {
+       "conf": 0.99,
+       "text": "TOSCAN",
+       "y": 696
+      },
+      {
+       "conf": 0.98,
+       "text": "Source of Fibre",
+       "y": 914
+      },
+      {
+       "conf": 0.53,
+       "text": "oweu",
+       "y": 1274
+      },
+      {
+       "conf": 0.954,
+       "text": "puno",
+       "y": 1312
+      },
+      {
+       "conf": 0.749,
+       "text": "9",
+       "y": 1331
+      },
+      {
+       "conf": 0.524,
+       "text": "UU / Jo SI",
+       "y": 1358
+      },
+      {
+       "conf": 0.513,
+       "text": "E / ep snomiou: / pue syuUo",
+       "y": 1371
+      },
+      {
+       "conf": 0.833,
+       "text": "-oqd",
+       "y": 1413
+      },
+      {
+       "conf": 0.98,
+       "text": "01.눈내린 트리캔들(초록)",
+       "y": 1544
+      }
+     ],
+     "y0": 3880,
+     "y1": 5558
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.675,
+       "text": "HOMES",
+       "y": 553
+      },
+      {
+       "conf": 0.928,
+       "text": "Hel",
+       "y": 577
+      },
+      {
+       "conf": 0.635,
+       "text": "FILILI",
+       "y": 1004
+      },
+      {
+       "conf": 0.988,
+       "text": "02.미니 눈사람 캔들",
+       "y": 1207
+      }
+     ],
+     "y0": 5558,
+     "y1": 6973
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.945,
+       "text": "ben o.w.b.",
+       "y": 69
+      },
+      {
+       "conf": 0.904,
+       "text": "whose / Was Born",
+       "y": 95
+      },
+      {
+       "conf": 0.981,
+       "text": "hat autumn.",
+       "y": 179
+      },
+      {
+       "conf": 0.822,
+       "text": "mes, bom / hcy named",
+       "y": 203
+      },
+      {
+       "conf": 0.931,
+       "text": "very busy. Holmes / October 20,",
+       "y": 217
+      },
+      {
+       "conf": 0.957,
+       "text": "more verses. The / had established",
+       "y": 244
+      },
+      {
+       "conf": 0.701,
+       "text": "sion. The town / dinner, given / hon",
+       "y": 282
+      },
+      {
+       "conf": 0.903,
+       "text": "pis adulation; / on a chair to",
+       "y": 326
+      },
+      {
+       "conf": 0.625,
+       "text": "at. \"I shan't / y.\"I can't / on",
+       "y": 362
+      },
+      {
+       "conf": 0.602,
+       "text": "'rera mar / Suu",
+       "y": 408
+      },
+      {
+       "conf": 0.942,
+       "text": "ked",
+       "y": 445
+      },
+      {
+       "conf": 0.704,
+       "text": "wroco",
+       "y": 556
+      },
+      {
+       "conf": 0.771,
+       "text": "arves every hour / Place. They ere / soout thy",
+       "y": 566
+      },
+      {
+       "conf": 0.796,
+       "text": "craight fur / huo",
+       "y": 604
+      },
+      {
+       "conf": 0.9,
+       "text": "wind was favon / woboys / path",
+       "y": 613
+      },
+      {
+       "conf": 0.835,
+       "text": "grev",
+       "y": 649
+      },
+      {
+       "conf": 0.978,
+       "text": "and",
+       "y": 679
+      },
+      {
+       "conf": 0.556,
+       "text": "O",
+       "y": 863
+      },
+      {
+       "conf": 0.731,
+       "text": "bo",
+       "y": 894
+      },
+      {
+       "conf": 0.634,
+       "text": "A",
+       "y": 962
+      },
+      {
+       "conf": 0.999,
+       "text": "03.시나몬스틱 한묶음",
+       "y": 1118
+      }
+     ],
+     "y0": 6973,
+     "y1": 8853
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "04.우드코스터",
+       "y": 705
+      },
+      {
+       "conf": 0.9,
+       "text": "An.j",
+       "y": 920
+      },
+      {
+       "conf": 0.907,
+       "text": "IN MY NEW I",
+       "y": 1014
+      },
+      {
+       "conf": 0.979,
+       "text": "RAY THOSE AI",
+       "y": 1052
+      },
+      {
+       "conf": 0.984,
+       "text": "IFICAN NO",
+       "y": 1092
+      },
+      {
+       "conf": 0.957,
+       "text": "EAST IT LIES IN",
+       "y": 1132
+      },
+      {
+       "conf": 0.968,
+       "text": "WE HOP",
+       "y": 1160
+      },
+      {
+       "conf": 0.959,
+       "text": "RIBED-OFT / TO BE H",
+       "y": 1169
+      },
+      {
+       "conf": 0.682,
+       "text": "@N",
+       "y": 1221
+      },
+      {
+       "conf": 0.978,
+       "text": "ACQUA / COLOR YOI",
+       "y": 1259
+      },
+      {
+       "conf": 0.889,
+       "text": "WITHL",
+       "y": 1285
+      },
+      {
+       "conf": 0.948,
+       "text": "PANNA / AN.J",
+       "y": 1261
+      },
+      {
+       "conf": 0.942,
+       "text": "TOSCANA / SMOOTHTASIE",
+       "y": 1400
+      },
+      {
+       "conf": 0.844,
+       "text": "750mle",
+       "y": 1460
+      },
+      {
+       "conf": 0.803,
+       "text": "Full",
+       "y": 1601
+      },
+      {
+       "conf": 0.614,
+       "text": "pdpu / Ard",
+       "y": 1690
+      },
+      {
+       "conf": 0.706,
+       "text": "sald / he",
+       "y": 1738
+      },
+      {
+       "conf": 0.616,
+       "text": "ui1",
+       "y": 1750
+      },
+      {
+       "conf": 0.515,
+       "text": "ILA / thou",
+       "y": 1829
+      },
+      {
+       "conf": 0.973,
+       "text": "bc",
+       "y": 1861
+      },
+      {
+       "conf": 0.911,
+       "text": "well",
+       "y": 1861
+      },
+      {
+       "conf": 0.879,
+       "text": "001",
+       "y": 1884
+      },
+      {
+       "conf": 0.534,
+       "text": "prum / non / Fogs",
+       "y": 1903
+      },
+      {
+       "conf": 0.976,
+       "text": "that",
+       "y": 1917
+      },
+      {
+       "conf": 0.765,
+       "text": "ihem. / even / Justn / ,Charlie\" / the",
+       "y": 1944
+      },
+      {
+       "conf": 0.56,
+       "text": "8 / body,",
+       "y": 1977
+      },
+      {
+       "conf": 0.806,
+       "text": "of dollars / they",
+       "y": 1983
+      },
+      {
+       "conf": 0.996,
+       "text": "may",
+       "y": 2020
+      }
+     ],
+     "y0": 8693,
+     "y1": 10880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "크리스마스 한정 캔들 2가지, / 안제이 / 베스트 셀러 소품 2가지로",
+       "y": 165
+      },
+      {
+       "conf": 0.971,
+       "text": "구성 된 크리스마스 / 에디션 / 선물 세트 / 입니다.",
+       "y": 243
+      },
+      {
+       "conf": 0.941,
+       "text": "4가지: / 소품으로 / 크리스마스의 / 따뜻한 무드 가득 / 데코해보세요!",
+       "y": 321
+      },
+      {
+       "conf": 0.912,
+       "text": "크라프트 박스와 엽서/리본. / ·포장으로 선물용으로 추천드립니다.",
+       "y": 389
+      },
+      {
+       "conf": 0.95,
+       "text": "안제이와 함께 / 행복한 크리스마스 되세요√",
+       "y": 466
+      },
+      {
+       "conf": 0.945,
+       "text": "color your / life / with / us,",
+       "y": 657
+      }
+     ],
+     "y0": 10880,
+     "y1": 11830
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 12805364,
+   "height": 12725,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220818_113/1660788656660ud61V_JPEG/%EC%83%812.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.924,
+       "text": "HAPPY  / CHRISTMAS!",
+       "y": 173
+      },
+      {
+       "conf": 0.887,
+       "text": "NO",
+       "y": 342
+      },
+      {
+       "conf": 0.922,
+       "text": "Hello,",
+       "y": 394
+      },
+      {
+       "conf": 0.797,
+       "text": "Thankyou for chooing An product.",
+       "y": 458
+      },
+      {
+       "conf": 0.83,
+       "text": "see yoo apin soon",
+       "y": 499
+      },
+      {
+       "conf": 0.954,
+       "text": "make my mood, An.j / AIN",
+       "y": 536
+      },
+      {
+       "conf": 0.877,
+       "text": "TION",
+       "y": 556
+      },
+      {
+       "conf": 0.974,
+       "text": "ISNO",
+       "y": 581
+      },
+      {
+       "conf": 0.979,
+       "text": "TO BE HAPPY / WE HOPE YOU",
+       "y": 602
+      },
+      {
+       "conf": 0.515,
+       "text": "⑧N①",
+       "y": 664
+      },
+      {
+       "conf": 0.941,
+       "text": "COLOR YOUR LIFE / WITH US!",
+       "y": 686
+      },
+      {
+       "conf": 0.972,
+       "text": "ANJ",
+       "y": 773
+      },
+      {
+       "conf": 0.981,
+       "text": "make my mood, AnJ",
+       "y": 808
+      },
+      {
+       "conf": 0.716,
+       "text": "ugust / crosyd",
+       "y": 1044
+      },
+      {
+       "conf": 0.501,
+       "text": "5 / ense- / pho-",
+       "y": 1168
+      },
+      {
+       "conf": 0.999,
+       "text": "B",
+       "y": 1466
+      },
+      {
+       "conf": 0.546,
+       "text": "Ro / ,Eixa",
+       "y": 1493
+      },
+      {
+       "conf": 0.521,
+       "text": "PI,GA",
+       "y": 1567
+      }
+     ],
+     "y0": 0,
+     "y1": 1714
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.883,
+       "text": "JELL-O / Puddings",
+       "y": 186
+      },
+      {
+       "conf": 0.966,
+       "text": "AIN AU NATUREL",
+       "y": 216
+      },
+      {
+       "conf": 0.785,
+       "text": "for Jolly  / Birthdays",
+       "y": 220
+      },
+      {
+       "conf": 0.931,
+       "text": "IN PENNIES",
+       "y": 274
+      },
+      {
+       "conf": 0.985,
+       "text": "WE HOPE YOU",
+       "y": 391
+      },
+      {
+       "conf": 0.961,
+       "text": "TO BE HAPPY",
+       "y": 418
+      },
+      {
+       "conf": 0.509,
+       "text": "⑧N0",
+       "y": 457
+      },
+      {
+       "conf": 0.707,
+       "text": "COLOR YOUR LIFE / PUDDINGSS",
+       "y": 490
+      },
+      {
+       "conf": 0.98,
+       "text": "WITH US!",
+       "y": 521
+      },
+      {
+       "conf": 0.779,
+       "text": "ruduc of al",
+       "y": 593
+      },
+      {
+       "conf": 0.963,
+       "text": "750mle",
+       "y": 606
+      },
+      {
+       "conf": 0.931,
+       "text": "make my mood, An,j / ESOURC",
+       "y": 637
+      },
+      {
+       "conf": 0.886,
+       "text": "SOUDLOOK",
+       "y": 1365
+      },
+      {
+       "conf": 0.894,
+       "text": "Retro LP/CD Radio Turntable",
+       "y": 1386
+      },
+      {
+       "conf": 0.9,
+       "text": "7sachets / Praeventia",
+       "y": 1594
+      },
+      {
+       "conf": 0.87,
+       "text": "Leclere",
+       "y": 1605
+      },
+      {
+       "conf": 0.91,
+       "text": "Une bouchée  / de vie",
+       "y": 1669
+      },
+      {
+       "conf": 0.997,
+       "text": "Praeventia",
+       "y": 1675
+      },
+      {
+       "conf": 0.974,
+       "text": "MINI BISCUITS",
+       "y": 1746
+      },
+      {
+       "conf": 0.978,
+       "text": "Brisures de chocolat noir",
+       "y": 1780
+      },
+      {
+       "conf": 0.978,
+       "text": "70 % cacao et bleuets sauvages",
+       "y": 1791
+      }
+     ],
+     "y0": 1714,
+     "y1": 3594
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.6,
+       "text": "JaCvCTTca",
+       "y": 0
+      },
+      {
+       "conf": 0.975,
+       "text": "MINI BISCUITS",
+       "y": 28
+      },
+      {
+       "conf": 0.992,
+       "text": "Brisures de chocolat noir",
+       "y": 62
+      },
+      {
+       "conf": 0.991,
+       "text": "70 % cacao et bleuets sauvages",
+       "y": 73
+      },
+      {
+       "conf": 0.828,
+       "text": "9g de~",
+       "y": 252
+      },
+      {
+       "conf": 0.95,
+       "text": "2109",
+       "y": 332
+      },
+      {
+       "conf": 0.839,
+       "text": "ANI",
+       "y": 483
+      },
+      {
+       "conf": 0.864,
+       "text": "FOR YOU / CANDLE",
+       "y": 491
+      },
+      {
+       "conf": 0.535,
+       "text": "F_UUL",
+       "y": 532
+      },
+      {
+       "conf": 0.763,
+       "text": "CLASSIC / 8010",
+       "y": 702
+      },
+      {
+       "conf": 0.997,
+       "text": "CHRISTMAS",
+       "y": 682
+      },
+      {
+       "conf": 0.937,
+       "text": "GIFT SET",
+       "y": 776
+      },
+      {
+       "conf": 0.657,
+       "text": "AND",
+       "y": 823
+      },
+      {
+       "conf": 0.971,
+       "text": "COLOR YOUR",
+       "y": 848
+      },
+      {
+       "conf": 0.971,
+       "text": "WITH US! / LIFE",
+       "y": 883
+      },
+      {
+       "conf": 0.962,
+       "text": "AN.J",
+       "y": 939
+      },
+      {
+       "conf": 0.954,
+       "text": "make my mood, AnJ",
+       "y": 975
+      },
+      {
+       "conf": 0.996,
+       "text": "SPAIN",
+       "y": 1110
+      },
+      {
+       "conf": 0.992,
+       "text": "Peter",
+       "y": 1237
+      },
+      {
+       "conf": 0.988,
+       "text": "SICO",
+       "y": 1436
+      },
+      {
+       "conf": 0.987,
+       "text": "ino / Para",
+       "y": 1507
+      },
+      {
+       "conf": 0.979,
+       "text": "xample,",
+       "y": 1689
+      },
+      {
+       "conf": 0.991,
+       "text": "and",
+       "y": 1791
+      },
+      {
+       "conf": 0.875,
+       "text": "Gótico / CASTAL",
+       "y": 1771
+      }
+     ],
+     "y0": 3434,
+     "y1": 5572
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.922,
+       "text": "Gala as a birthday cake. and such a",
+       "y": 196
+      },
+      {
+       "conf": 0.9,
+       "text": "wholesoms freat for young party-goers!",
+       "y": 209
+      },
+      {
+       "conf": 0.94,
+       "text": "Prepare Jell-O Butterscotch Pudding",
+       "y": 218
+      },
+      {
+       "conf": 0.931,
+       "text": "as directed on the package. Pour hot",
+       "y": 231
+      },
+      {
+       "conf": 0.874,
+       "text": "pudding into bowl.Cover and chill well",
+       "y": 242
+      },
+      {
+       "conf": 0.959,
+       "text": "Before serving, beat slowly with ro-",
+       "y": 258
+      },
+      {
+       "conf": 0.904,
+       "text": "tary egg beater.Then fold in marshmal-",
+       "y": 268
+      },
+      {
+       "conf": 0.91,
+       "text": "lows. Tun into a pretty serving dish.",
+       "y": 280
+      },
+      {
+       "conf": 0.89,
+       "text": "Gamish with marshmalow halves, in",
+       "y": 291
+      },
+      {
+       "conf": 0.943,
+       "text": "cach of which you've inserted a colored",
+       "y": 306
+      },
+      {
+       "conf": 0.894,
+       "text": "LE PAIN AU NATUREL / birtbday cande. Easyt Thrifty And oh",
+       "y": 314
+      },
+      {
+       "conf": 0.913,
+       "text": "JELL-O / so good: Makes 4 or S servings.",
+       "y": 327
+      },
+      {
+       "conf": 0.75,
+       "text": "Maclaod de bibre",
+       "y": 370
+      },
+      {
+       "conf": 0.907,
+       "text": "JELL:0 Puddings",
+       "y": 425
+      },
+      {
+       "conf": 0.794,
+       "text": "for goeey Birthday / JELL-OS",
+       "y": 468
+      },
+      {
+       "conf": 0.973,
+       "text": "CAND YOU FIGURE THE COST IN PENNIES)",
+       "y": 530
+      },
+      {
+       "conf": 0.996,
+       "text": "TAPIOCA PARTY TREAT",
+       "y": 554
+      },
+      {
+       "conf": 0.893,
+       "text": "Be sure i's real IellO Tapioca Pud. / RIBBON PARFAIT",
+       "y": 574
+      },
+      {
+       "conf": 0.883,
+       "text": "for that matchles vanilla delicacy / Wha's beter than a Jell-O Pudding?",
+       "y": 585
+      },
+      {
+       "conf": 0.823,
+       "text": "1 package Jl-O Vanll Tapioca Poddiag / ? of 'em togethier, of course!",
+       "y": 604
+      },
+      {
+       "conf": 0.866,
+       "text": "2 cups milk",
+       "y": 614
+      },
+      {
+       "conf": 0.9,
+       "text": "Chocolate cookies / Lettering Icing / 1 package Jel-O Chocolate Pudding",
+       "y": 627
+      },
+      {
+       "conf": 0.935,
+       "text": "Tekle the tots with creamy, luscious Jell / I package Jell-O Orange Coconut",
+       "y": 641
+      },
+      {
+       "conf": 0.767,
+       "text": "Vanila Taplosa Puding, aly topped wi / Tapioca Podding / 4 cups milk",
+       "y": 652
+      },
+      {
+       "conf": 0.904,
+       "text": "codky place cardst Decorate each wi / The rich, dark lavor of Jell-O Chocolate",
+       "y": 661
+      },
+      {
+       "conf": 0.898,
+       "text": "childs name in Lettering Ieing, Inexpensiv / Pudding is perfect company for the sunny",
+       "y": 673
+      },
+      {
+       "conf": 0.924,
+       "text": "and casy! / tang of Jeli-O Orange Coconut Tapioca",
+       "y": 687
+      },
+      {
+       "conf": 0.907,
+       "text": "Prepare Jell-O Vania Tapioen Padding a / Prepare both puddings as directed on th",
+       "y": 698
+      },
+      {
+       "conf": 0.912,
+       "text": "directed on the package Turn into sherber / package, Cool. Arrngs puddings alter",
+       "y": 710
+      },
+      {
+       "conf": 0.894,
+       "text": "glasses and chil. To make Lettering Icing / -fait glasses, Garnish wit",
+       "y": 720
+      },
+      {
+       "conf": 0.83,
+       "text": "cream I teaspoons buter with  cup sifted / JEL! / maranchino cherrie",
+       "y": 731
+      },
+      {
+       "conf": 0.809,
+       "text": "confectioner' sugar, Add about I ublespoon / You'l love the be / made goodness c",
+       "y": 742
+      },
+      {
+       "conf": 0.79,
+       "text": "cream, I teaspoon vanilla and dash of salt / alllellO Poddings. / ove the case wit",
+       "y": 755
+      },
+      {
+       "conf": 0.881,
+       "text": "Beat until smooth, Tiot with vegetable color / tich you can trans / rm these thrift",
+       "y": 764
+      },
+      {
+       "conf": 0.874,
+       "text": "ing Spell names on chocolate cookies by foro / uick-and-eaxies into / lly clegant purti",
+       "y": 777
+      },
+      {
+       "conf": 0.812,
+       "text": "WE HOPE YOU / ing icing through a pper cornocopia.Place / harmers! This recipe / ikes 8 seming.",
+       "y": 768
+      },
+      {
+       "conf": 0.568,
+       "text": "cooky on each serving Makes / sserein",
+       "y": 798
+      },
+      {
+       "conf": 0.791,
+       "text": "TO BE HAPPY / fum!",
+       "y": 798
+      },
+      {
+       "conf": 0.639,
+       "text": "ANO / JELL / DINGS / \"Yum / um!",
+       "y": 842
+      },
+      {
+       "conf": 0.958,
+       "text": "COLOR YOUR LIFE / MAND",
+       "y": 875
+      },
+      {
+       "conf": 0.894,
+       "text": "WITH US! / SRARKLINGI",
+       "y": 912
+      },
+      {
+       "conf": 0.968,
+       "text": "AN.J",
+       "y": 976
+      },
+      {
+       "conf": 0.669,
+       "text": "602 G021 / 1'ost",
+       "y": 1003
+      },
+      {
+       "conf": 0.895,
+       "text": "An.j",
+       "y": 1029
+      },
+      {
+       "conf": 0.953,
+       "text": "8.45F",
+       "y": 1074
+      }
+     ],
+     "y0": 5572,
+     "y1": 7243
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LOE",
+       "y": 230
+      },
+      {
+       "conf": 0.93,
+       "text": "rbö",
+       "y": 567
+      }
+     ],
+     "y0": 7243,
+     "y1": 8973
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.671,
+       "text": "Le",
+       "y": 132
+      },
+      {
+       "conf": 0.992,
+       "text": "P",
+       "y": 242
+      },
+      {
+       "conf": 0.98,
+       "text": "ACQUA",
+       "y": 401
+      },
+      {
+       "conf": 0.899,
+       "text": "PANNA",
+       "y": 430
+      },
+      {
+       "conf": 0.993,
+       "text": "SMOOTHTASTE",
+       "y": 581
+      },
+      {
+       "conf": 0.994,
+       "text": "TOSCAN",
+       "y": 598
+      },
+      {
+       "conf": 0.996,
+       "text": "per",
+       "y": 844
+      },
+      {
+       "conf": 0.975,
+       "text": "Source of Fibre",
+       "y": 872
+      },
+      {
+       "conf": 0.72,
+       "text": "Buol",
+       "y": 1284
+      },
+      {
+       "conf": 0.536,
+       "text": "A",
+       "y": 1335
+      },
+      {
+       "conf": 0.564,
+       "text": "9 / puno",
+       "y": 1353
+      },
+      {
+       "conf": 0.792,
+       "text": "JO SI",
+       "y": 1398
+      },
+      {
+       "conf": 0.724,
+       "text": "snomiou:",
+       "y": 1422
+      },
+      {
+       "conf": 0.654,
+       "text": "B",
+       "y": 1444
+      },
+      {
+       "conf": 0.565,
+       "text": "-oud pue syUUra",
+       "y": 1441
+      },
+      {
+       "conf": 0.963,
+       "text": "PIO",
+       "y": 1518
+      }
+     ],
+     "y0": 8973,
+     "y1": 10640
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.85,
+       "text": "AUST SC",
+       "y": 90
+      },
+      {
+       "conf": 0.944,
+       "text": "URVIVED THIS PF",
+       "y": 119
+      },
+      {
+       "conf": 0.951,
+       "text": "AGAINST THE",
+       "y": 173
+      },
+      {
+       "conf": 0.836,
+       "text": "UINMY NEWI",
+       "y": 220
+      },
+      {
+       "conf": 0.94,
+       "text": "RAY THOSE AI",
+       "y": 269
+      },
+      {
+       "conf": 0.986,
+       "text": "IFICAN NO",
+       "y": 314
+      },
+      {
+       "conf": 0.972,
+       "text": "EAST IT LIES IN / WE HOPE",
+       "y": 373
+      },
+      {
+       "conf": 0.913,
+       "text": "TO BE HA",
+       "y": 403
+      },
+      {
+       "conf": 0.992,
+       "text": "RIBED-OFT",
+       "y": 407
+      },
+      {
+       "conf": 0.802,
+       "text": "@NC",
+       "y": 447
+      },
+      {
+       "conf": 0.976,
+       "text": "COLOR YOU",
+       "y": 491
+      },
+      {
+       "conf": 0.954,
+       "text": "ACQUA / WITH U",
+       "y": 523
+      },
+      {
+       "conf": 0.988,
+       "text": "AN.J",
+       "y": 586
+      },
+      {
+       "conf": 0.973,
+       "text": "PANNA",
+       "y": 523
+      },
+      {
+       "conf": 0.718,
+       "text": "TOSCANA / SMOOTH TASTE / 10",
+       "y": 686
+      },
+      {
+       "conf": 0.62,
+       "text": "pn0,toy",
+       "y": 742
+      },
+      {
+       "conf": 0.781,
+       "text": "u of ltaly",
+       "y": 750
+      },
+      {
+       "conf": 0.987,
+       "text": "mle",
+       "y": 771
+      },
+      {
+       "conf": 0.783,
+       "text": "Full",
+       "y": 914
+      },
+      {
+       "conf": 0.638,
+       "text": "ever",
+       "y": 1024
+      },
+      {
+       "conf": 0.508,
+       "text": "BI / WVz",
+       "y": 1050
+      },
+      {
+       "conf": 0.747,
+       "text": "dhe",
+       "y": 1065
+      },
+      {
+       "conf": 0.837,
+       "text": "be / how",
+       "y": 1216
+      },
+      {
+       "conf": 0.949,
+       "text": "Might as",
+       "y": 1239
+      },
+      {
+       "conf": 0.864,
+       "text": "veral",
+       "y": 1291
+      },
+      {
+       "conf": 0.862,
+       "text": "ned / even / Justn / and / Charlie, / one",
+       "y": 1325
+      },
+      {
+       "conf": 0.934,
+       "text": "body,",
+       "y": 1344
+      },
+      {
+       "conf": 0.647,
+       "text": "WOM / they",
+       "y": 1378
+      },
+      {
+       "conf": 0.984,
+       "text": "may / creditors",
+       "y": 1409
+      },
+      {
+       "conf": 0.996,
+       "text": "ETITIA",
+       "y": 1507
+      },
+      {
+       "conf": 0.987,
+       "text": "네가지 소품으로 따뜻한 크리스마스 분위기 연출가능합니다!",
+       "y": 1795
+      },
+      {
+       "conf": 0.972,
+       "text": "향기로운 선물 세트로 사랑 가득한 마음을 표현하세요>",
+       "y": 1867
+      }
+     ],
+     "y0": 10640,
+     "y1": 12725
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 5814839,
+   "height": 10561,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220818_266/1660788656531eJD6Y_JPEG/%EC%83%813.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Happy / Christmas!",
+       "y": 164
+      },
+      {
+       "conf": 0.909,
+       "text": "2천건 이상 리뷰의 / 안제이 크리스마스 한정 츠 / !캔들 세트,",
+       "y": 377
+      },
+      {
+       "conf": 0.976,
+       "text": "안제이 고객님들의 센스 넘치는 디피 후기들",
+       "y": 444
+      },
+      {
+       "conf": 0.704,
+       "text": "NA",
+       "y": 1631
+      },
+      {
+       "conf": 0.867,
+       "text": "Best sellit",
+       "y": 1671
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "Best sell",
+       "y": 0
+      },
+      {
+       "conf": 0.543,
+       "text": "iemEW",
+       "y": 90
+      },
+      {
+       "conf": 0.997,
+       "text": "make",
+       "y": 194
+      }
+     ],
+     "y0": 1720,
+     "y1": 3600
+    },
+    {
+     "rows": [],
+     "y0": 3440,
+     "y1": 5595
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.687,
+       "text": "tmas Mass",
+       "y": 751
+      },
+      {
+       "conf": 0.9,
+       "text": "Clarenea",
+       "y": 940
+      },
+      {
+       "conf": 0.893,
+       "text": "(1831",
+       "y": 965
+      }
+     ],
+     "y0": 5595,
+     "y1": 7197
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.935,
+       "text": "TELEPHONB",
+       "y": 661
+      },
+      {
+       "conf": 0.797,
+       "text": "swissmiss / Chocolate",
+       "y": 1356
+      }
+     ],
+     "y0": 7197,
+     "y1": 8780
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.913,
+       "text": "ipeyque",
+       "y": 899
+      },
+      {
+       "conf": 0.918,
+       "text": "BA",
+       "y": 927
+      },
+      {
+       "conf": 0.891,
+       "text": "ES",
+       "y": 985
+      },
+      {
+       "conf": 0.979,
+       "text": "make my mood, Anj",
+       "y": 1406
+      }
+     ],
+     "y0": 8780,
+     "y1": 10561
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 891950,
+   "height": 2226,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211026_203/1635213686883trPac_JPEG/%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "주문 전 확인해 주세요!",
+       "y": 157
+      },
+      {
+       "conf": 0.998,
+       "text": "NOTICE",
+       "y": 250
+      },
+      {
+       "conf": 0.97,
+       "text": "캔들 사용시 주의사항",
+       "y": 505
+      },
+      {
+       "conf": 0.973,
+       "text": "* 안제이는 천연 소이왁스를 사용하며,이러한 제품의 특성상",
+       "y": 602
+      },
+      {
+       "conf": 0.934,
+       "text": "연소시간이 타 왁스에비해 빠를 수있습니다.",
+       "y": 652
+      },
+      {
+       "conf": 0.974,
+       "text": "* 용기가 따로 없는 오브제 캔들은 꼭 촛농을 받쳐줄 소품위에 올린 후 사용해 주세요.",
+       "y": 746
+      },
+      {
+       "conf": 0.964,
+       "text": "* 캔들을 태우기전,심지를3mm 정도로 짧게 잘라주신 후사용해주세요.",
+       "y": 841
+      },
+      {
+       "conf": 0.987,
+       "text": "*불을 사용하는 캔들의 특성상,취침 혹은 부재중에 절대 사용하지 마세요.",
+       "y": 937
+      },
+      {
+       "conf": 0.988,
+       "text": "* 대용량 캔들 첫 연소시,표면 전체가 고르게 녹을 수 있도록2시간 이상 태워 녹여주세요.",
+       "y": 1035
+      },
+      {
+       "conf": 0.991,
+       "text": "교환/환불 불가사유 안내",
+       "y": 1179
+      },
+      {
+       "conf": 0.967,
+       "text": "* 안제이는 천연왁스를 사용하는 천연캔들입니다.",
+       "y": 1277
+      },
+      {
+       "conf": 0.979,
+       "text": "이러한 원료의 특성상 표면이 다소 매끄럽지 못하거나 작은 갈라짐,",
+       "y": 1327
+      },
+      {
+       "conf": 0.988,
+       "text": "수축현상이 발생할 수 있습니다.",
+       "y": 1377
+      },
+      {
+       "conf": 0.985,
+       "text": "* 주문 후 제작되는 핸드메이드 제품으로,모양 및 사이즈,컬러가 조금씩 차이 날 수 있습니다.",
+       "y": 1472
+      },
+      {
+       "conf": 0.971,
+       "text": "* 주문 제작 제품특성상,단순변심에 의한 교환/환불이 불가하니 신중한 구매 부탁드립니다.",
+       "y": 1567
+      }
+     ],
+     "y0": 0,
+     "y1": 1666
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "제품 누락/파손건",
+       "y": 52
+      },
+      {
+       "conf": 0.991,
+       "text": "택배수령시 상품이 누락,혹은 파손되어 도착한 경우,",
+       "y": 157
+      },
+      {
+       "conf": 0.987,
+       "text": "수령 후 24시간 내에패킹되어온 박스와 제품사진을 첨부하여 기재된 as번호로 문의해주세요.",
+       "y": 207
+      },
+      {
+       "conf": 0.976,
+       "text": "24시간 경과 후 파손/ 누락건은 악용되는 사례를 방지하기 위해 처리가 불가능합니다.",
+       "y": 256
+      }
+     ],
+     "y0": 1666,
+     "y1": 2226
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:probe:50003353:5958752195",
+ "links_sha256": "94a72b39d6fbcb2207001a1397e532bfae6bf68c744be155058e505cfc83a3e6",
+ "product_id": "5958752195",
+ "seconds": 23.4,
+ "skipped": []
+}

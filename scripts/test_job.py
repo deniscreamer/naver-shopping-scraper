@@ -1426,7 +1426,8 @@ def every_category_of_the_shop():
     from listing_filter import together
     from package_measures import load_table
     ids = set(transform_shops.rules_for(SHOP).categories) | set(placement_rules.profile_for(SHOP).categories)
-    ids |= {str(r["category_id"]) for r in load_table()["rows"]}
+    # the table's golf rows (2026-12-06: the table is not one shop's since 50003353, Choux Candles' candles)
+    ids |= {str(r["category_id"]) for r in load_table()["rows"] if r["category_name"].startswith("스포츠/레저 > 골프")}
     return sorted(ids | {t for c in ids for t in together(c)})
 
 
@@ -1557,3 +1558,162 @@ def test_a_refusal_at_batch_3_stays_a_stop(tmp_path, monkeypatch, no_sleep):
     api = TabApi([tab_answer(1, [1]), tab_answer(2, [2])],
                  fail={3: ApiError(503, "wall: listing tab x: batch 3 refused: HTTP 418")})
     assert run_scroll(job, api) == 3 and J.refusals(job)["pending"] is None
+
+
+# ---- seller categories from the owner's taxonomy tab (chouxcandles, the owner 2026-12-06) --------------------------
+
+CHOUX = "chouxcandles"
+TAB_LINK = "https://smartstore.naver.com/cellardoor/category/c3181e1133e54991943e1328feaedbd3"
+
+
+def _page_product(pid, category="50003353", name="크리스마스 눈사람 캔들"):
+    return {"id": pid, "name": name, "link": f"https://smartstore.naver.com/cellardoor/products/{pid}",
+            "status": "SALE", "pricing": {"sale_price": 9000, "discounted_price": 9000, "currency": "KRW"},
+            "category": {"id": category, "name": "초/향초"}, "reviews": {"count": 3, "average_score": 5.0},
+            "stock_quantity": 10, "images": ["https://img/1.jpg"],
+            "store": {"id": "100915662", "name": "셀라문캔들", "slug": "cellardoor",
+                      "link": "https://smartstore.naver.com/cellardoor"}}
+
+
+def _category_report(products, opened_via="category_sheet", complete=True, link=TAB_LINK):
+    return {"scope": "category", "url": link, "category_id": link.rsplit("/", 1)[1], "opened_via": opened_via,
+            "category": {"id": link.rsplit("/", 1)[1], "name": "♥ X-mas ♥", "link": link},
+            "total_count": len(products), "complete": complete, "products": products,
+            "stop_reason": "total_reached" if complete else "read_error"}
+
+
+class _Store:
+    class id:
+        value = CHOUX
+
+    class shopify:
+        namespace = CHOUX
+
+
+def test_a_seller_category_product_becomes_a_listing_row():
+    report = _category_report([_page_product("7644215491")])
+    row = J.seller_row(report["products"][0], report, CHOUX)
+    assert row["key"] == f"{CHOUX}:naver:100915662:7644215491" and row["product_id"] == "7644215491"
+    assert row["store"]["channel_no"] == "100915662" and row["category_id"] == "50003353"
+    assert row["image"] == "https://img/1.jpg" and row["is_ad"] is False and row["query"] is None
+    assert row["seller_category"] == {"link": TAB_LINK, "id": "c3181e1133e54991943e1328feaedbd3",
+                                      "name": "♥ X-mas ♥", "store": "cellardoor"}
+
+
+def test_seller_categories_are_read_from_the_tab_only_and_screened(monkeypatch):
+    import listing_filter
+    import shopify_catalog
+    import deferred_log
+    other = TAB_LINK.replace("cellardoor", "pepecandle").replace("c3181e", "b610f7")
+    reports = {TAB_LINK: _category_report([_page_product("1"), _page_product("2", category="50003767"),
+                                           _page_product("3")]),
+               other: _category_report([_page_product("4")], opened_via="store_sheet", link=other)}
+    monkeypatch.setattr(J, "category_listing", lambda api, link: reports[link])
+    monkeypatch.setattr(shopify_catalog, "ShopCatalog", lambda store: type("C", (), {"keys": lambda self: set()})())
+    monkeypatch.setattr(deferred_log.DeferredLog, "blocked", lambda self: set())
+    monkeypatch.setattr(listing_filter, "title_rules", lambda category, leaf=None: [])
+    monkeypatch.setattr(listing_filter, "together", lambda category, leaf=None: ())
+    rows, listings, counts = J.read_seller_categories(None, _Store, [TAB_LINK, other], "50003353", set(), {"3"},
+                                                      pause=0)
+    assert [r["product_id"] for r in rows] == ["1"]               # 2: another leaf; 3: known; 4: not from the tab
+    assert counts["category_mismatch"] == 1
+    assert listings[0] == {"seller_category": TAB_LINK, "status": "done", "has_more": False, "products": 3,
+                           "stop": None}
+    assert listings[1]["status"] == "stopped" and "taxonomy tab" in listings[1]["stop"]
+
+
+@pytest.mark.parametrize("argv,said", [
+    (["--query", "크리스마스 캔들"], "only from seller categories"),
+    (["--query", "q", "--seller-category", TAB_LINK], "one or the other"),
+    ([], "a source: --section"),
+])
+def test_new_takes_one_source_and_choux_only_seller_categories(argv, said, tmp_path, monkeypatch, capsys):
+    import naver_api_client
+    monkeypatch.setenv("SHOP_STORE", CHOUX)
+    monkeypatch.setattr(J, "JOBS_ROOT", str(tmp_path / "jobs"))
+    monkeypatch.setattr(naver_api_client, "NaverApiClient", lambda: (_ for _ in ()).throw(AssertionError("api")))
+    assert J.main(["new", *argv, "--category", "50003353", "--shops-root", str(tmp_path / "shops")]) == 2
+    assert said in capsys.readouterr().out and not os.path.exists(tmp_path / "jobs")
+
+
+def test_scroll_is_refused_for_a_seller_category_shop(tmp_path, monkeypatch, capsys):
+    monkeypatch.setenv("SHOP_STORE", CHOUX)
+    monkeypatch.setattr(J, "JOBS_ROOT", str(tmp_path / "jobs"))
+    assert J.main(["scroll", "--query", "q", "--category", "50003353", "--shops-root", str(tmp_path / "shops")]) == 2
+    assert "only from seller categories" in capsys.readouterr().out
+
+
+def test_new_from_seller_categories_writes_the_job(tmp_path, monkeypatch, capsys):
+    import naver_api_client
+    monkeypatch.setenv("SHOP_STORE", CHOUX)
+    monkeypatch.setattr(J, "JOBS_ROOT", str(tmp_path / "jobs"))
+    monkeypatch.setattr(naver_api_client, "NaverApiClient", lambda: object())
+    monkeypatch.setattr(J, "_preflight", lambda shop, category, leaf=None: None)
+    report = _category_report([_page_product(str(n)) for n in range(1, 6)])
+    row = [J.seller_row(p, report, CHOUX) for p in report["products"]]
+    seen = {}
+
+    def fake(api, store, links, category, skip, known, leaf=None, pause=None, section=None):
+        seen.update(links=links, category=category)
+        return row, [{"seller_category": TAB_LINK, "status": "done", "has_more": False}], {"category_mismatch": 0}
+    monkeypatch.setattr(J, "read_seller_categories", fake)
+    assert J.main(["new", "--seller-category", TAB_LINK, "--category", "50003353", "--count", "3",
+                   "--shops-root", str(tmp_path / "shops")]) == 0
+    assert seen == {"links": [TAB_LINK], "category": "50003353"}
+    job = J.Job(str(next((tmp_path / "jobs").iterdir())))
+    assert job.meta["seller_categories"] == [TAB_LINK] and job.meta["queries"] == []
+    assert [r["product_id"] for r in job.rows()] == ["1", "2", "3"]
+    assert J.refresh(job, None, _Store, 5) == 0                    # a seller category is read whole: nothing deeper
+
+
+def test_a_general_category_gives_only_the_sections_titles(monkeypatch):
+    import listing_filter
+    import shopify_catalog
+    import deferred_log
+    general = TAB_LINK.replace("c3181e", "5b82c5")
+    reports = {TAB_LINK: _category_report([_page_product("1", name="통통 테이퍼 캔들")]),
+               general: _category_report([_page_product("2", name="빈티지 산타 캔들"),
+                                          _page_product("3", name="카네이션 캔들 어버이날")], link=general)}
+    monkeypatch.setattr(J, "category_listing", lambda api, link: reports[link])
+    monkeypatch.setattr(shopify_catalog, "ShopCatalog", lambda store: type("C", (), {"keys": lambda self: set()})())
+    monkeypatch.setattr(deferred_log.DeferredLog, "blocked", lambda self: set())
+    monkeypatch.setattr(listing_filter, "title_rules", lambda category, leaf=None: [])
+    monkeypatch.setattr(listing_filter, "together", lambda category, leaf=None: ())
+    rows, listings, counts = J.read_seller_categories(
+        None, _Store, [{"link": TAB_LINK, "whole": True}, {"link": general, "whole": False}], "50003353", set(), set(),
+        pause=0, section="christmas")
+    assert [r["product_id"] for r in rows] == ["1", "2"] and counts["not_section"] == 1
+    assert all(r["section"] == "christmas" for r in rows)
+    assert [x["whole"] for x in listings] == [True, False]
+
+
+def test_new_section_reads_every_ready_source_of_the_tab(tmp_path, monkeypatch, capsys):
+    import naver_api_client
+    import taxonomy_tab
+    from test_taxonomy_tab import TSV, A, B
+    monkeypatch.setenv("SHOP_STORE", CHOUX)
+    monkeypatch.setattr(J, "JOBS_ROOT", str(tmp_path / "jobs"))
+    monkeypatch.setattr(naver_api_client, "NaverApiClient", lambda: object())
+    monkeypatch.setattr(J, "_preflight", lambda shop, category, leaf=None: None)
+    monkeypatch.setattr(taxonomy_tab, "load", lambda fetch=None: taxonomy_tab.parse(TSV))
+    seen = {}
+
+    def fake(api, store, links, category, skip, known, leaf=None, pause=None, section=None):
+        seen.update(links=links, section=section)
+        return [], [], {}
+    monkeypatch.setattr(J, "read_seller_categories", fake)
+    assert J.main(["new", "--section", "christmas", "--category", "50003353",
+                   "--shops-root", str(tmp_path / "shops")]) == 0
+    out = capsys.readouterr().out
+    assert [s["link"] for s in seen["links"]] == [A, B] and seen["section"] == "christmas"
+    assert "2 sources" in out and "Offord" in out and "Optatum" in out          # the rows left are said
+    job = J.Job(str(next((tmp_path / "jobs").iterdir())))
+    assert job.meta["section"] == "christmas" and job.meta["seller_categories"] == [A, B]
+    assert [s["store"] for s in job.meta["sources_left"]] == ["Offord", "Optatum"]
+
+
+def test_section_is_one_source_of_three(tmp_path, monkeypatch, capsys):
+    monkeypatch.setenv("SHOP_STORE", CHOUX)
+    monkeypatch.setattr(J, "JOBS_ROOT", str(tmp_path / "jobs"))
+    assert J.main(["new", "--section", "christmas", "--seller-category", TAB_LINK, "--category", "50003353"]) == 2
+    assert "one source" in capsys.readouterr().out

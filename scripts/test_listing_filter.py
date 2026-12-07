@@ -839,10 +839,27 @@ def test_character_headcovers_need_a_character_and_a_cover_word_and_leave_out_un
     ("오브제 캔들 큐브 블랙베리 앤 베이 양초 인테리어 선물", None),
     ("미니안개 디자인 소이캔들 워머전용 베이 300g 선물 답례품", None),          # a candle made for a warmer
     ("테이퍼 캔들 / 테이퍼초 촛대캔들 긴초 인테리어", None),
+    # 2026-12-06, the Christmas sources: a candle that names its holder stays, a tealight holder does not
+    ("나팔꽃 유리 촛대 + 테이퍼 캔들 레드 그린 2종 세트 (선물포장) 연말 선물 크리스마스", None),
+    ("크리스마스 노엘 와인 테이블 홈파티 선물세트 루돌프 와인병 장식 테이퍼 캔들 유리 촛대", None),
+    ("크리스마스 테이퍼 오브제 캔들 2color 인테리어 촛대 향초 실내 방향제 홈파티 집들이", None),
+    ("촛대 캔들 오브제 인테리어 미드센추리 집들이 답레품 선물 크림 클린코튼", None),
+    ("감성 엔틱 클래식 오브제 크리스탈 촛대 티라이트 무드 캔들 인테리어 집들이선물", "title:not_a_candle"),
     ("하모니캔들워머 엔틱미니 양키캔들선물세트 (밝기조절)", "title:not_a_candle"),
     ("글라스 유리 양초 LED 심지 흔들리는 캔들", "title:not_a_candle"),
     ("소이캔들 만들기세트 DIY", "title:craft_kit"),
     ("[한개부터 맞춤라벨]3oz소이캔들 답례품(90ml)", "title:made_to_order"),
+    # 2026-12-07, the owner: matches and lighters never ship; one sold alone is not taken, a candle set with them is
+    ("허니플라밍고 미니성냥", "title:fire_starter"),
+    ("프레쉬 Well-Matched Matches 성냥", "title:fire_starter"),
+    ("캔들라이터 향초 양초 점화기 긴 라이터 캔들 불붙이는 도구 랜덤 컬러", "title:fire_starter"),
+    ("캔들라이터", "title:fire_starter"),
+    ("보틀 캔들 성냥개비 라이터 케이스", "title:fire_starter"),
+    ("PRESH 소이캔들 X-MAS 캔들매치세트 (향초 60g 2개+성냥 180개비)", None),
+    ("눈사람 캔들 세트 (카드,엽서,성냥 포함) / C타입 아메리칸런드리 연말 선물 크리스마스", None),
+    ("프레시 빅 캐니스터 캔들 / 토마토리프 THANK YOU 캔들라이터 소이캔들 우드심지", None),
+    ("베이비 포니 캔들+키링 세트 / 화이트 브라운 베이지 캔들라이터", None),
+    ("[류블류샵] 캔들 티라이터 홀더 빈티지 우드 네츄럴 촛대", None),
 ])
 def test_candles_leave_out_warmers_kits_and_made_to_order(title, code):
     """Choux Candles, the probe of 2026-12-03."""
