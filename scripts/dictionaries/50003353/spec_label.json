@@ -1,0 +1,16 @@
+{
+ "format": "dictionary/1",
+ "kind": "spec_label",
+ "backed_up": "2026-12-07T08:41:35Z",
+ "entries": {
+  "모델명": "Model Name",
+  "브랜드": "Brand",
+  "사용기한 또는 개봉 후 사용기간": "Expiration or Period After Opening",
+  "소재": "Material",
+  "연소시간": "Burn Time",
+  "원산지": "Country of Origin",
+  "유통기한": "Expiration Date",
+  "제조사": "Manufacturer",
+  "형태": "Shape"
+ }
+}
