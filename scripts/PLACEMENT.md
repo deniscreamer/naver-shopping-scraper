@@ -204,7 +204,9 @@ The candles split by `kind`, the measures row's kind (`package_measures.default_
 for the measures), written by the transform where `CategoryRules.kind_attribute` asks. `attributes.KIND` has no
 words, so no other category states it. A seller's set every variant names wins over the title's kind ("크리스마스 미니
 쁘띠세트", each variant "A+B": 6016596545), and a contents line of the typed description that counts two candles makes
-one ("트리 캔들 2ea(레드, 그린) + ...", Pepe Mood 5971861399; `transform._CONTENTS_CANDLES`, 2026-12-07).
+one ("트리 캔들 2ea(레드, 그린) + ...", Pepe Mood 5971861399; `transform._CONTENTS_CANDLES`, 2026-12-07), and so does
+a line after a contents word (구성) joining two different candles, in the typed description or the description images' OCR
+("구성 / 핑쿠베어 캔들+트리 캔들+카드", Pepe Mood 11222645358; never "캔들+캔들 설명서", the leaflet; 2026-12-07).
 
 ## Tests to add
 

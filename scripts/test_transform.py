@@ -2158,6 +2158,17 @@ def test_only_categories_that_ask_state_a_kind():
     assert not any(c.kind_attribute for c in rules_for("fairwardgolf").categories.values())
 
 
+@pytest.mark.parametrize("description, kind", [
+    ("구성\n트리 캔들 2ea(레드, 그린) + 사용설명서 + 크리스마스 카드", "seller_set"),    # 5971861399
+    ("구성\n핑쿠베어 캔들+트리 캔들+크리스마스 카드\n+캔들 설명서+상자포장", "seller_set"),  # 11222645358, an image
+    ("기본구성 로꾸꺼 눈사람 캔들 + 캔들 설명서 + 카드", None),                      # the candle and its leaflet
+    ("크리스마스 캔들 단품 기본 포장\n동글 크림 트리캔들 + 작은 곰돌이캔들 세트", None),  # another listing, no 구성
+])
+def test_a_contents_line_of_two_candles_makes_a_seller_set(description, kind):
+    got = transform._measures_kind("50003353", "크리스마스 캔들", [], (), description)
+    assert (got or {}).get("value") == kind
+
+
 def test_the_tabs_section_rides_in_the_prepared_source():
     line = {"key": "cc:naver:100:200", "listing": {"section": "christmas"}, "details": None, "specs": None}
     got = prepare(line, rules_for("chouxcandles"), "run", 1)

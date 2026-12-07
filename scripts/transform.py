@@ -1388,7 +1388,8 @@ def _choice_in_text(title: str, description: str) -> str | None:
 
 def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: CategoryRules,
                          leave_out_model: str | None = None,
-                         owner_drop: Mapping[str, list[str]] | None = None) -> dict[str, Any]:
+                         owner_drop: Mapping[str, list[str]] | None = None,
+                         contents_kind: str | None = None) -> dict[str, Any]:
     """-> {options, facts, variants, held, skipped_paid, duplicate_values, capped} in Korean. The variant choice is the category's
     (cat.paid_variants), made again from the page's options: the collected line's own choice may differ."""
     specs = line["specs"]
@@ -1466,7 +1467,8 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         left_out_values = list(dict.fromkeys(_tidy(v) for r in all_rows if r not in rows for v in r["options"]))
     package = {p.get("variant_id"): p.get("fields") and current_defaults(
         current_bands(on_scale(p["fields"]), line.get("specs") or {}, p.get("variant_id"), _measures_table()),
-        line.get("specs") or {}, p.get("variant_id"), _measures_table()) for p in line.get("package") or []}
+        line.get("specs") or {}, p.get("variant_id"), _measures_table(), contents_kind)
+        for p in line.get("package") or []}
     product_id = line["details"]["id"]
     skipped = choice.get("skipped_paid") or 0
     facts: list[dict[str, str]] = []
@@ -1915,7 +1917,14 @@ def _measures_table() -> dict[str, Any]:
 # only "선물 세트" (the measures row's seller_set refuses a bare 선물세트, one candle in a gift box). 2026-12-07, the full
 # Christmas job: Pepe Mood 5971861399 "구성 / 트리 캔들 2ea(레드, 그린) + 사용설명서 + ...", 5972841743 "틴케이스 캔들
 # 2ea(레드, 그린) + ..." were counted in pieces ("You receive 2, 4 or 6 pieces": 4, 8 or 12 candles ship)
-_CONTENTS_CANDLES = re.compile(r"(?:캔들|초)\s*[2-9]\s*(?:ea|개|p|pcs)(?![A-Za-z가-힣])\s*(?:\([^)]*\))?\s*\+", re.I)
+_CONTENTS_CANDLES = re.compile(r"(?:캔들|초)\s*[2-9]\s*(?:ea|개|p|pcs)(?![A-Za-z가-힣])\s*(?:\([^)]*\))?\s*\+"
+                               # two different candles joined in one contents line, "핑쿠베어 캔들+트리 캔들+카드"
+                               # (2026-12-07, the review of the full Christmas job: Pepe Mood 11222645358, a bear and
+                               # a tree candle a unit, in the description images only, read 2 pieces where 4 ship)
+                               r"|구성[^+]{0,40}?캔들\s*\+\s*[가-힣A-Za-z ]{1,15}캔들(?!\s*(?:설명|안내|사용|주의))", re.I)
+                               # only under a contents word (구성): "단품 ... 트리캔들 + 곰돌이캔들 세트" names another
+                               # listing (Siwolhyang 9484993479); never "캔들+캔들 설명서" (the candle and its
+                               # leaflet: Pepe Mood 7607664923)
 
 
 def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str, Any]],
@@ -3094,7 +3103,12 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                 "notes": notes, "source": source, "product": {}, "texts": []}
     category = specs.get("category") or {}
     cat = rules.category(category.get("id"), category.get("name"))
-    ov = options_and_variants(line, rules, key, cat, owner_drop=owner_variants)
+    # the typed description and the description images' text: a contents line naming a seller's set (_measures_kind)
+    contents_text = "\n".join([(details.get("description") or {}).get("text") or ""]
+                              + [r for rows in image_rows(images_text if current(images_text, line) else None)
+                                 for r in rows])
+    contents_kind = "seller_set" if cat.kind_attribute and _CONTENTS_CANDLES.search(contents_text) else None
+    ov = options_and_variants(line, rules, key, cat, owner_drop=owner_variants, contents_kind=contents_kind)
     if (ov.get("by_owner") or {}).get("left_out"):
         notes.append({"code": "variants_left_out_by_owner", "detail": ov["by_owner"]["left_out"][:300]})
     if (ov.get("by_owner") or {}).get("unused"):
@@ -3151,7 +3165,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     if cat.kind_attribute and (kind := _measures_kind(str(category.get("id")), details.get("name"),
                                                       specs.get("specs") or [],
                                                       [" ".join(v.get("options_ko") or []) for v in ov["variants"]],
-                                                      ((details.get("description") or {}).get("text")))):
+                                                      contents_text)):
         stated["kind"] = kind
     if details["pricing"].get("discounted_price") is None:
         held.append({"code": "price_unknown", "detail": "no product price"})

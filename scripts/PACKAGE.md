@@ -774,7 +774,10 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
   ("150g / 폭5cm"); several weights the page does not bind to the variants (a set's parts, shapes, the brand's other
   sizes) give none (`one_piece_weight`); "BOX SIZE a X b X c" is the package in any category;
 - **the kind's default**: a kind is also read from the product's spec rows (a kind's `spec` {label: pattern}: 형태:
-  컨테이너형 says a jar its title may not);
+  컨테이너형 says a jar its title may not), and from a contents line naming a seller's set of candles, in the typed
+  description or the description images' text (`transform._CONTENTS_CANDLES`, PLACEMENT.md): its kind seller_set is the
+  package's over the title's and the variant's (`current_defaults(..., contents_kind)`, 2026-12-07: Pepe Mood
+  11222645358, a bear and a tree candle a unit, had been boxed as one figural candle, 200 g a set);
 - a buy-n offer ("2+1 ... 2개구매시1개더드림") is no pack (`PACK_OFFER`): one order is one piece.
 
 Another shop or category with sets: a `SetRule`, a piece row with its kinds, and its leaf in `PIECE_G` when its pages

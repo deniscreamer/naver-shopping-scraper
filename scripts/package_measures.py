@@ -315,18 +315,22 @@ def _spec_says(kind: Mapping[str, Any], spec_rows: Sequence[Mapping[str, Any]] |
 
 
 def current_defaults(fields: dict[str, Any], specs: Mapping[str, Any], variant_id: str | None,
-                     table: dict[str, Any]) -> dict[str, Any]:
+                     table: dict[str, Any], contents_kind: str | None = None) -> dict[str, Any]:
     """A collected variant's fields with each category default as today's table gives it (the transform, 2026-11-11):
     a kept run is never rewritten, so a row changed after the collection (a new `kinds` entry, other low / central /
     high) reaches the product when it is prepared again. A default whose numbers and kind are today's is kept as it
     was collected (its table_version too: nothing changes for a product the change does not touch); a seller's value
-    is never touched."""
+    is never touched. `contents_kind`: the kind the product's contents line names (transform._CONTENTS_CANDLES, a
+    seller's set of two candles), over the title's and the variant's (2026-12-07, the full Christmas job: Pepe Mood
+    11222645358 and 5971861399 were seller sets in their notes but boxed as one figural candle, 200 g a set)."""
     category = specs.get("category") or {}
     row = next((r for r in table.get("rows", []) if str(r["category_id"]) == str(category.get("id"))), None)
     if row is None:
         return fields
     name_of = {v.get("id"): v.get("name") for v in ((specs.get("options") or {}).get("variants") or [])}
     kind = default_kind(row, specs.get("name"), name_of.get(variant_id), list(name_of.values()), specs.get("specs"))
+    if contents_kind and (not kind or kind["kind"] != contents_kind):
+        kind = next((dict(k) for k in row.get("kinds") or [] if k.get("kind") == contents_kind), kind)
     defaults = kind["fields"] if kind else row["fields"]
     out = dict(fields)
     for name, f in fields.items():

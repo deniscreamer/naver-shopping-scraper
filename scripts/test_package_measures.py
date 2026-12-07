@@ -1211,3 +1211,18 @@ def test_a_buy_n_get_one_promotion_is_no_pack():
 def test_a_scent_named_petite_is_no_mini_candle(variant, kind):
     row = next(r for r in load_table()["rows"] if str(r["category_id"]) == "50003353")
     assert (default_kind(row, "크리스마스 트리캔들 오브제", variant) or {}).get("kind") == kind
+
+
+def test_a_contents_line_boxes_a_candle_as_the_sellers_set():
+    """2026-12-07, the full Christmas job: Pepe Mood 11222645358 ("구성 / 핑쿠베어 캔들+트리 캔들+카드", a bear and a tree
+    candle a unit) took the figural default (200 g a set) while its note counted sets; the contents line's kind is the
+    package's too, and nothing changes without one."""
+    table = load_table()
+    row = next(r for r in table["rows"] if r["category_id"] == "50003353")
+    plain = {"package_weight_g": {**row["fields"]["package_weight_g"], "source": "category_default", "confidence": 1}}
+    specs = {"name": "핑쿠 베어 트리 캔들", "category": {"id": "50003353"}, "options": {"variants": []}}
+    got = current_defaults(plain, specs, None, table, "seller_set")["package_weight_g"]
+    seller_set = next(k for k in row["kinds"] if k["kind"] == "seller_set")
+    assert (got["central"], got["kind"]) == (seller_set["fields"]["package_weight_g"]["central"], "seller_set")
+    assert current_defaults(plain, specs, None, table)["package_weight_g"]["central"] == \
+        row["fields"]["package_weight_g"]["central"]
