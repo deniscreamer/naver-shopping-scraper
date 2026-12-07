@@ -7,7 +7,8 @@ sections, and a section has many sources: every ready row is a source, the other
 
 A source whose category is the section's own (its name has a section word, e.g. "X-mas") is taken whole; a general
 category that feeds the section with a few products ("Candles", "SEASON") gives only the titles with a section word
-(`SECTION_WORDS`). A section without words takes every product of every source.
+(`SECTION_WORDS`), never one of `SECTION_NOT` (a birthstone candle with a snowflake). A section without words takes
+every product of every source.
 """
 from __future__ import annotations
 
@@ -30,6 +31,13 @@ NAVER_HOSTS = ("smartstore.naver.com", "brand.naver.com")
 SECTION_WORDS: dict[tuple[str, str], str] = {
     ("chouxcandles", "christmas"): r"크리스마스|성탄|산타|트리|눈사람|루돌프|진저|홀리데이|노엘|스노우|눈꽃|겨울|윈터"
                                    r"|x-?mas|christmas|holiday|noel|santa|snowman|winter|(?<![a-z])merry(?![a-z])",
+}
+
+# a title that names the section's word yet is another kind of product (2026-12-07, the Christmas pilot of 30: Yeseldam
+# 12043695994 "[선물포장] 7월 탄생석 루비 팜캔들 감성 눈꽃 ...", a July birthstone candle of a twelve-month line, its
+# snowflake texture taken for winter): never the section, from a general category
+SECTION_NOT: dict[tuple[str, str], str] = {
+    ("chouxcandles", "christmas"): r"탄생석|birthstone",
 }
 
 
@@ -74,7 +82,12 @@ def fits(shop: str, section: str, text: str) -> bool:
     """The text (a title, a category name) names the section; True for a section without words."""
     words = SECTION_WORDS.get((shop, section))
     plain = unicodedata.normalize("NFKC", text or "")       # a styled name: "𝑯𝒐𝒍𝒊𝒅𝒂𝒚" is "Holiday"
-    return words is None or re.search(words, plain, re.IGNORECASE) is not None
+    if words is None:
+        return True
+    not_it = SECTION_NOT.get((shop, section))
+    if not_it and re.search(not_it, plain, re.IGNORECASE):
+        return False
+    return re.search(words, plain, re.IGNORECASE) is not None
 
 
 def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:

@@ -400,7 +400,10 @@ def _drop_gift_axes(names: list[str], keep: list[int], rows: list[dict[str, Any]
 _WRAP_NAME_RE = re.compile(r"선물\s*포장|^\s*포장\s*(?:선택|여부|유무|방법)?\s*$|쇼핑\s*백")
 _WRAP_VALUE_RE = re.compile(r"선물\s*포장|쇼핑\s*백|^\W*포장\s*[(\[]?\s*(?:O|ㅇ|함|있음)?\s*[)\]]?\W*$", re.I)
 _NO_WRAP_RE = re.compile(r"포장\s*[(\[]?\s*(?:X(?![A-Za-z])|안\s*함|안\s*해|없음|불필요|필요\s*없|미\s*선택)|미\s*포장"
-                         r"|일반\s*(?:배송|포장)|단품|본품\s*만", re.I)
+                         r"|일반\s*(?:배송|포장)|단품|본품\s*만"
+                         # each piece wrapped on its own, the wrap's plain value (2026-12-07, Cellarmoon 9441117909
+                         # "포장: 한개씩 포장 / 두개 함께 선물포장" sold as a Packaging option)
+                         r"|한\s*개\s*씩\s*포장|하나\s*씩\s*포장|개별\s*포장", re.I)
 
 
 def _wrap_kind(name: str, value: str) -> str | None:
@@ -3352,9 +3355,11 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         held.append({"code": "battery_unknown", "detail": f"no text states the battery ({why or 'no power words'})"[:200]})
     # every shop (the owner 2026-12-07): matches and a lighter never ship abroad (ShopNShip); a product that is one
     # never reaches here (the title screen's fire_starter), one that comes with them is sold, they are taken out and
-    # the description says so (fire_starters.py; the title, options, the content and name rows)
+    # the description says so (fire_starters.py; the title, options, the content and name rows, an images' contents line)
     fire = fire_starters.screen(details["name"], [v for o in ov["options"] for v in o["values_ko"]],
-                                specs.get("specs") or [], (details.get("notice") or {}).get("items") or [])
+                                specs.get("specs") or [], (details.get("notice") or {}).get("items") or [],
+                                [r for rows in image_rows(images_text if current(images_text, line) else None)
+                                 for r in rows])
     if fire:
         notes.append({"code": "fire_starters_removed", "detail": "; ".join(
             f"{e['where']}: {e['text']}" for e in fire["evidence"])[:200]})

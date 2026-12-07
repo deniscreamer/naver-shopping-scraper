@@ -207,6 +207,14 @@ def test_the_store_gets_the_sets_and_the_warehouse_what_to_buy():
     assert sweep.text_of(out["descriptionHtml"]) == ["Text."]             # sweep judges the model's text alone
 
 
+def test_a_sellers_own_set_is_counted_in_sets():
+    """2026-12-07, the Christmas pilot of 30: 5958752195, a 4-piece gift set sold 2, 4 or 6, read "2, 4 or 6 pieces"."""
+    assert S.note_html((2, 4, 6), seller_set=True) == ("<p>You receive 2, 4 or 6 of the sets described below, as you "
+                                                       "choose under Set Size.</p>")
+    assert sweep.text_of(S.note_html((2, 4), seller_set=True) + "<p>Text.</p>") == ["Text."]
+    assert S.note_html((), seller_set=True) == ""
+
+
 def test_a_product_without_options_sells_the_set_size_alone():
     out = _payload(options=False, available=(True,), extras=False)
     assert [o["name"] for o in out["productOptions"]] == ["Set Size"] and len(out["variants"]) == 3

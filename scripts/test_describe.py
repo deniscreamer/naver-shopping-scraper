@@ -272,7 +272,10 @@ def test_what_cannot_be_shown(text, why):
 
 
 @pytest.mark.parametrize("text", ["A bear candle gift set in a ribbon-tied gift box.", "Made to give as a gift.",
-                                  "Two gift sets to choose from."])
+                                  "Two gift sets to choose from.",
+                                  # 6040874781 (2026-12-07): the contents line went for "gift-box ornament"
+                                  "Includes 1 pinecone, 1 gift-box ornament and a gift bag.",
+                                  "Each candle comes gift-wrapped."])
 def test_a_products_own_gift_set_is_no_shop_talk(text):
     """2026-12-07, the Choux pilot: "Gift Set" is the product; a free gift the seller adds stays shop talk."""
     assert not [w for w in D.packet_free_problems(text) if w.startswith("shop talk")]

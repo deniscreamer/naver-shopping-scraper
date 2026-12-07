@@ -187,9 +187,15 @@ def title(text: str, chosen: Sequence[int]) -> str:
     return f"{text}, Set of {_counts(chosen)}" if chosen and chosen[0] > 1 else text
 
 
-NOTE_RE = re.compile(rf"^<p>You receive [^<]* pieces, as you choose under {OPTION}\.</p>")      # sweep.py leaves it out
+NOTE_RE = re.compile(rf"^<p>You receive [^<]* (?:pieces|of the sets? described below), as you choose under "
+                     rf"{OPTION}\.</p>")                                                          # sweep.py leaves it out
 
 
-def note_html(chosen: Sequence[int]) -> str:
-    """The description's first line."""
-    return f"<p>You receive {_counts(chosen)} pieces, as you choose under {OPTION}.</p>" if chosen else ""
+def note_html(chosen: Sequence[int], seller_set: bool = False) -> str:
+    """The description's first line. A seller's own set (the kind seller_set) is counted in sets, never pieces
+    (2026-12-07, the Christmas pilot of 30: 5958752195, a 4-piece gift set sold 2, 4 or 6, read "You receive 2, 4 or 6
+    pieces" while 8, 16 or 24 pieces ship)."""
+    if not chosen:
+        return ""
+    what = "of the sets described below" if seller_set else "pieces"
+    return f"<p>You receive {_counts(chosen)} {what}, as you choose under {OPTION}.</p>"

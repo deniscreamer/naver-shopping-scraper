@@ -52,6 +52,7 @@ def test_an_unknown_section_names_the_known_ones():
     ("카네이션 캔들 세트 어버이날", False), ("통통 트위스트 테이퍼 캔들", False),
     ("프레쉬 소이캔들 MERRY 3 캔들 세트 GOLD EDITION", True), ("메리고 데이지 캔들 유리 플라워 향초", False),
     ("뉴이어 캔들 미니 병오년 말띠 연말 새해", False), ("할로윈 유령캔들 고스트 호박바구니", False),
+    ("[선물포장] 7월 탄생석 루비 팜캔들 감성 눈꽃 생일 원석 보석 인테리어 소품 오브제", False),   # 12043695994, 2026-12-07
 ])
 def test_a_general_categorys_product_needs_the_sections_word(title, fits):
     assert T.fits("chouxcandles", "christmas", title) is fits

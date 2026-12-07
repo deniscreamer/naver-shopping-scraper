@@ -1806,7 +1806,7 @@
     },
     {
      "kind": "mini",
-     "match": "미니|초미니|쁘띠|(?i:mini)",
+     "match": "미니|초미니|쁘띠(?!\\s*쉐리)|(?i:mini)",
      "fields": {
       "product_weight_g": {
        "low": 20,
@@ -1834,7 +1834,7 @@
        "high": 80
       }
      },
-     "basis": "2026-12-06: a small figure: Cellarmoon 9441646283 mini snowman 3 x 4 cm in a 7.5 x 7.5 x 4.2 cm box, Pepe Mood's mini polygon 45 g and star 66 g, Ohzeti 5224132664 small tree 45 g 5.5 x 8 cm, Dear my candle's minis 45-55 g 5 x 5 and 6 x 8.5 cm; the price fixture's mini bear 100 g in 8 x 7 x 7 cm."
+     "basis": "2026-12-07: never 쁘띠 of the scent 쁘띠쉐리 (Petite Chérie: 13834456182, 6054104011 had a mini box for that scent alone). 2026-12-06: a small figure: Cellarmoon 9441646283 mini snowman 3 x 4 cm in a 7.5 x 7.5 x 4.2 cm box, Pepe Mood's mini polygon 45 g and star 66 g, Ohzeti 5224132664 small tree 45 g 5.5 x 8 cm, Dear my candle's minis 45-55 g 5 x 5 and 6 x 8.5 cm; the price fixture's mini bear 100 g in 8 x 7 x 7 cm."
     }
    ]
   }

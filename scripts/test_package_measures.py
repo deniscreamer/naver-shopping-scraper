@@ -1202,3 +1202,12 @@ def test_a_buy_n_get_one_promotion_is_no_pack():
     assert pack_count(row, "크리스마스 2+1 미니 트리 2개 구매 시 1개 증정", None) is None
     assert pack_count(row, "1+1 크리스마스 연말 눈사람 캔들 향초", None) == (2, "title 1+1")
     assert pack_count(row, title, "3개") == (3, "variant 3개")
+
+
+@pytest.mark.parametrize("variant, kind", [
+    ("5단트리(방울 종X) / 쁘띠쉐리", None),             # 13834456182 (2026-12-07): the scent Petite Chérie, no mini
+    ("쁘띠 눈사람", "mini"),
+])
+def test_a_scent_named_petite_is_no_mini_candle(variant, kind):
+    row = next(r for r in load_table()["rows"] if str(r["category_id"]) == "50003353")
+    assert (default_kind(row, "크리스마스 트리캔들 오브제", variant) or {}).get("kind") == kind

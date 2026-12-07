@@ -1977,6 +1977,16 @@ def test_gift_wrapping_is_never_an_axis(pid, options, plain):
     assert all(v["price_krw"] == p["product"]["pricing"]["base_krw"] for v in p["product"]["variants"])  # no +1,000
 
 
+def test_each_wrapped_or_two_wrapped_together_is_no_axis():
+    """2026-12-07, the Christmas pilot of 30: Cellarmoon 9441117909 sold "Individually Wrapped" / "Two Gift-Wrapped
+    Together" as a Packaging option, one candle either way."""
+    rows = [{"options": [c, w], "price": 9400, "is_available": True}
+            for c in ("Red", "Green") for w in ("한개씩 포장", "두개 함께 선물포장")]
+    keep, left, said = transform._drop_wrap_axes(["컬러", "포장"], [0, 1], rows)
+    assert keep == [0] and [r["options"] for r in left] == [["Red", "한개씩 포장"], ["Green", "한개씩 포장"]]
+    assert said and "gift wrapping" in said
+
+
 @pytest.mark.parametrize("name, values", [
     ("구성", ["골프거리측정기 단품", "하드케이스 세트"]),            # a case sold with the device: a version
     ("구성", ["선물박스 세트", "단품"]),                           # a ball set's gift box: not wrapping

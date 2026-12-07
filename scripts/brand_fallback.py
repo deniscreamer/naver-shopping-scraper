@@ -45,6 +45,11 @@ order, the first that gives a value (`brand_source` says which):
                                                         texts, or "브랜드 <name>", "<name>의 상표권"; Tee And Golf,
                                                         2026-11-19); transform.prepare keeps a brand row the reseller
                                                         rule dropped the same way (Grehip)
+  5c. the store's one brand                            "store_brand": the brand row of the same Naver store's
+                                                        other products, when STORE_BRAND_MIN of them state one and
+                                                        none another (2026-12-07, the Christmas pilot of 30: An.j's
+                                                        5958752195 had become "COLOR YOUR LIFE", a slogan its images
+                                                        repeat, while its sibling 4722656856 states 안제이(AN.J))
   6. a Latin brand phrase the images repeat            "images_text_latin": two words or more, read MIN_LATIN times
                                                         or more (13425122164: "BEN SAYERS" 24 times)
   7. 노브랜드 (no brand)                                "none": an unbranded product (13464713764: an indoor putter
@@ -726,7 +731,7 @@ def decide(title: str | None, origin: str | None, brands: list[str], rows: list[
            known: list[str] | None = None, description: str | None = None,
            release: str | None = None, store: set[str] | None = None,
            shop: dict[str, Any] | None = None, own_row: bool = False,
-           leads: list[str] | None = None) -> tuple[str, str, list[str]]:
+           leads: list[str] | None = None, store_brand: str | None = None) -> tuple[str, str, list[str]]:
     """-> (brand, source, other candidates) for a product with no brand of its own (steps 3-7; known: the brand
     dictionary's Korean names, for a title that starts with one; release: the notice's 동일 모델의 출시연월 row;
     own_row: its 브랜드 row named the seller's own shop and the reseller rule dropped it, in a category with
@@ -791,6 +796,8 @@ def decide(title: str | None, origin: str | None, brands: list[str], rows: list[
     # ... and when the 브랜드 row named the shop's own label (dropped: "<shop> 협력업체" the maker) and its texts do not
     # show it as above, the slogan is still no brand: none, the house vendor (2026-11-20, the knit cardigan review:
     # 카멜브리즈's "EVER YDAY", 11573884405; 내추럴모드's "WHITE TEE", 11442719270); the owner may name the label
+    if store_brand and not own_row:                 # 5c: the store's one brand before a slogan its images repeat
+        return store_brand, "store_brand", []
     latin = [] if own_row else [(p, n) for p, n in latin_phrases(rows).most_common() if n >= MIN_LATIN]
     if latin:
         return latin[0][0], "images_text_latin", [p for p, _ in latin[1:3]]
@@ -826,6 +833,17 @@ def store_named(brand: str | None, title: str | None, store_names: set[str], kno
     return bool(other) and _norm(other) != n and not _COMPONENT.search(other or "")
 
 
+# measured 2026-12-07 over the shops' prepared products: of the 9 images_text_latin brands only An.j's 5958752195 has a
+# store that states a brand in another product's row (once); the 8 golf ones' stores state none
+STORE_BRAND_MIN = 1
+
+
+def _channel(key: str) -> str:
+    """The Naver store of a key (<shop>:naver:<channel>:<product>)."""
+    parts = key.split(":")
+    return parts[2] if len(parts) > 3 else ""
+
+
 def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
          origins: dict[str, str | None], texts: Callable[[Any], list[dict[str, str]]],
          known: list[str] | None = None, by_owner: dict[str, str] | None = None,
@@ -853,6 +871,16 @@ def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
     # with its brand row is left out: its lead is that brand's other spelling (BURDION / 버디온, 5817400265)
     leads = sorted({lead for p in prepared if (not p["product"].get("brand_ko") or p["key"] in by_owner)
                     and (lead := latin_lead(p["product"].get("title_ko")))})
+    # 5c: a Naver store whose products state one brand in their own row, STORE_BRAND_MIN of them, none another
+    stated: dict[str, set[str]] = {}
+    counts: Counter = Counter()
+    for p in prepared:
+        product = p["product"]
+        if product.get("brand_ko") and str(product.get("brand_source") or "").startswith("specs:"):
+            channel = _channel(p["key"])
+            stated.setdefault(channel, set()).add(product["brand_ko"])
+            counts[channel] += 1
+    store_brand = {c: next(iter(b)) for c, b in stated.items() if len(b) == 1 and counts[c] >= STORE_BRAND_MIN}
     n = 0
     for p in prepared:
         product = p["product"]
@@ -865,7 +893,8 @@ def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
             brand, source, others = decide(product.get("title_ko"), origins.get(p["key"]), brands, rows_of(p["key"]),
                                            known, _description(product.get("description_ko")),
                                            (releases or {}).get(p["key"]), (stores or {}).get(p["key"]),
-                                           (shops or {}).get(p["key"]), p["key"] in (own_rows or set()), leads)
+                                           (shops or {}).get(p["key"]), p["key"] in (own_rows or set()), leads,
+                                           store_brand.get(_channel(p["key"])))
         p["product"]["brand_ko"], p["product"]["brand_source"] = brand, source
         p["notes"] = [x for x in p["notes"] if x["code"] != "brand_fallback"] + [
             {"code": "brand_fallback", "detail": f"{source}: {brand}" + (f"; also {', '.join(others)}" if others else "")

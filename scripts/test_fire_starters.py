@@ -30,3 +30,20 @@ def test_screen_reads_the_title_options_and_content_rows_never_a_caution_row():
     out = fs.screen("소이캔들 300g", ["캔들 단품", "캔들+라이터"], [], [])
     assert out is not None and out["items"] == ["lighter"] and out["evidence"][0]["where"] == "option"
     assert fs.removed(out) and not fs.removed(None)
+
+
+@pytest.mark.parametrize("line,named", [
+    ("누덴 트리캔들1p+테이퍼초(레드)1p+성냥5p+솔방울1p+", True),       # Ryublyu 6040874781 (2026-12-07)
+    ("미니 성냥 1개", True),                                             # Ohzeti 5224132664's 제품 구성
+    ("본 상품을 구매하면 / 엽서+캔들라이터+카드+선물포장 / 을", True),
+    ("성냥이나 라이터로 불을 붙여주세요", False),                        # care text
+    ("미니 성냥의 재고 소진시 캔들라이터 또는 다른 디자인의 성냥으로 대체될 수 있습니다.", False),
+    ("박스8.5 x 3.5cm,성냥길이 7.5cm,성냥 45개", False),                # the seller's own matches, sold apart
+    ("티라이터 1개", False),
+])
+def test_an_images_contents_line_names_them_a_care_line_never(line, named):
+    """2026-12-07, the Christmas pilot of 30: two sets named their matches only in the description images."""
+    out = fs.screen("크리스마스 트리 캔들 세트", [], [], [], [line])
+    assert (out is not None) is named
+    if named:
+        assert out["evidence"][0]["where"] == "image"

@@ -238,7 +238,8 @@ Storefront (`custom.*`, the site reads them, the harvester's formats kept): `rev
 images, verified false, source, createdAt), `reviews_feed_url` (the JSON feed, every row, `date` instead of
 `createdAt`), `personalization_fields` (product-personalization/v1; a field without an English label is left out,
 `maxLength` only when the seller set one), `optional_addons` (product-optional-addons/v1: complimentary choices
-only, `{key, label, priceKrw: 0}` and nothing more). The site reads these through strict schemas (naver-harvester
+only, `{key, label, priceKrw: 0}` and nothing more; never a seller's buy-N-get-one group, "2+1구매시/컬러선택", which
+showed a free candle the shop never gives: 2026-12-07, 7902487729). The site reads these through strict schemas (naver-harvester
 `store-scripts/shared/src/product-*.ts`, `shared/product-configuration/limits.ts`, `shared/reviews/`): an extra key
 or a paid choice hides the whole block (seen on the site 2026-11-08). Ours (`<shop>.*`, here `fairwardgolf.*`; the schemaVersion names say fairwardgolf in every shop, not on the storefront, one JSON per
 concern with a `schemaVersion`; a new value is a new field there, a new concern a new key):

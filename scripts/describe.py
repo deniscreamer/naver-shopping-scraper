@@ -561,7 +561,7 @@ _BANNED_RE = re.compile(
     r"\b(?:warrant\w*|guarantee\w*|refund\w*|coupon\w*|discount\w*|shipping|delivery|customs|import dut\w+|"
     r"authentic\w*|100% genuine|genuine\w*|parallel[- ]import\w*|gr[ae]y[- ](?:import\w*|market)|"
     r"import(?:s|ed|er|ers)?|official\w*|authori[sz]ed|"
-    r"(?<!as a )gifts?(?!\s+(?:sets?|box(?:es)?)\b)|giveaway|buy one|same[- ]day|in stock|sold out|limited[- ]time|on sale|sale price|after[- ]sales?|"
+    r"(?<!as a )gifts?(?![\s-]+(?:sets?|box(?:es)?|bags?|wrap(?:ped|ping)?)\b)|giveaway|buy one|same[- ]day|in stock|sold out|limited[- ]time|on sale|sale price|after[- ]sales?|"
     r"naver|smartstore|kakao\w*|reviews?|reviewers?|contact us|call us)\b|1\s*\+\s*1|(?<![\w/])A/S(?![\w/])", re.I)
 # talk about the listing instead of the product ("per the specifications", "depending on the option chosen")
 _META_RE = re.compile(r"\b(?:listings?|sellers?|the title|specifications? (?:say|list|state|give)s?|per the|according to|"

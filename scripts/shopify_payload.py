@@ -736,6 +736,12 @@ def personalization(prepared: dict[str, Any], en: English) -> dict[str, Any] | N
     return {"schemaVersion": "product-personalization/v1", "fields": fields} if fields else None
 
 
+# a seller's "buy N, get one free" group (2026-12-07, the Christmas pilot of 30: Dear My Candle 7902487729's
+# "2+1구매시/컬러선택" and "2+1구매시/향선택", the third candle's free colour and scent): its choices showed on the site as
+# free extras, a candle the shop never gives (it sells its own sets at set prices)
+_PROMO_GROUP_RE = re.compile(r"\d\s*\+\s*1\s*(?:구매|주문|이벤트|행사)|(?:구매|주문)\s*시\s*(?:1개\s*)?(?:증정|추가\s*증정)")
+
+
 def addons(prepared: dict[str, Any], en: English, pricing: Policy) -> tuple[dict[str, Any] | None,
                                                                              dict[str, Any] | None,
                                                                              dict[str, Any] | None]:
@@ -760,6 +766,8 @@ def addons(prepared: dict[str, Any], en: English, pricing: Policy) -> tuple[dict
     required: list[dict[str, Any]] = []
     one_variant = len(prepared["product"].get("variants") or []) == 1
     for g in every.values():
+        if _PROMO_GROUP_RE.search(g["groupKo"]):
+            continue                                # a buy-N-get-one offer: never on the site (our field keeps it)
         label = _label(_GIFT_EN_RE.sub(" ", g["label"]), ADDON_GROUP_LABEL)
         free = [c for c in g["choices"] if c["free"] and _label(c["label"], ADDON_CHOICE_LABEL)]
         if g["required"] and one_variant:
@@ -819,7 +827,8 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     options, values_en = _options(sold, en)
     variants = _variants({**prepared, "product": sold}, options, values_en, pricing, location_id)
     set_sizes = set_pricing.sizes_of({"variants": variants})
-    description_html = set_pricing.note_html(set_sizes) + description_html
+    kind = ((product.get("attributes") or {}).get("kind") or {}).get("value")
+    description_html = set_pricing.note_html(set_sizes, seller_set=kind == "seller_set") + description_html
     personal, (extra, extra_all, must) = personalization(prepared, en), addons(prepared, en, pricing)
     for r in product.get("reviews") or []:
         en("review", r.get("text_ko"))

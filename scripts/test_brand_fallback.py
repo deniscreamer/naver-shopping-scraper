@@ -66,6 +66,22 @@ def test_fill_adds_the_brand_its_text_and_a_note():
     assert {"kind": "brand", "ko": "혼마"}.items() <= next(t for t in missing["texts"] if t["kind"] == "brand").items()
 
 
+def test_the_stores_one_brand_before_a_slogan_its_images_repeat():
+    """2026-12-07, the Christmas pilot of 30: An.j's 5958752195 went out as "COLOR YOUR LIFE" (its images' slogan)
+    while the same store's 4722656856 states 안제이(AN.J) in its 브랜드 row."""
+    sibling = {"key": "c:naver:100242545:4722656856", "notes": [],
+               "product": {"brand_ko": "안제이(AN.J)", "brand_source": "specs:브랜드"}}
+    product = {"title_ko": "4종 크리스마스 눈사람+소품 SET 인테리어 향초", "brand_ko": None, "brand_source": None,
+               "options": [], "facts": [], "specs": [], "personalization": [], "addons": [], "reviews": []}
+    missing = {"key": "c:naver:100242545:5958752195", "notes": [], "product": product, "texts": []}
+    slogan = ["COLOR YOUR LIFE WITH US!"] * 6
+    assert B.fill([sibling, missing], lambda k: slogan, {}, _texts) == 1
+    assert (product["brand_ko"], product["brand_source"]) == ("안제이(AN.J)", "store_brand")
+    other = {"key": "c:naver:999:1", "notes": [], "product": {**product, "brand_ko": None, "brand_source": None}}
+    B.fill([sibling, other], lambda k: slogan, {}, _texts)                     # another store: the slogan still
+    assert other["product"]["brand_source"] == "images_text_latin"
+
+
 @pytest.mark.parametrize("name, trade", [
     # 2026-11-12, the junior clubs' first 30: a shop's or a supplier's name is no brand
     ("세모물상점", True), ("세모물상점 협력업체", True), ("스퀘어홀딩", True), ("(주)삼양인터내셔날", True),

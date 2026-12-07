@@ -195,7 +195,7 @@ published, SKUs and prices equal on 201 of 201 variants):
   `gift_axis_dropped`; a gift priced apart stays a choice (Missile 10421264752: 7 variants that were the free
   glove's sizes, now one). Under the same `gift_axis_out` (2026-11-30, the review of the 92 published rangefinders):
   gift wrapping is never an axis (`transform._drop_wrap_axes`): every value wraps (선물포장, 쇼핑백, "포장 O", a bare
-  O under a wrapping name) or is the plain one (포장 X / 안함, 미포장, 일반배송, 단품), one wraps at least; the axis goes
+  O under a wrapping name) or is the plain one (포장 X / 안함, 미포장, 일반배송, 단품, 한개씩 포장 / 개별포장: 2026-12-07, 9441117909), one wraps at least; the axis goes
   with the plain value's rows kept (else the cheapest of each remaining tuple), note `gift_axis_dropped` "...: gift
   wrapping (...)" (Voice Caddie L6 10164278170: 8 variants -> 2; A1 Slope 13720124429, Laser FIT 2 13095895709 /
   13076632750 "포장 O / X"; Dormie 11206677153 "고급 쇼핑백+리본" at +1,000 KRW; a PXG Boston bag 11327161910 "일반배송 /
@@ -596,7 +596,9 @@ link. The report says how many were dropped. The step is pure: same products in,
   vendor "Dongdaemun-gu, Seoul", 2026-11-20), the shop's brand most read in the images (`images_text`; the Latin leads
   of the shop's products with no brand of their own count there too: SNDWAY 4 times in 10470206426's images, 2026-11-30;
   a hyphen next to a single letter is no glue, the shop brand UNI-T is not read in "unit M/Y", a unit selector, which
-  had made that SNDWAY UNI-T), a Latin brand phrase the
+  had made that SNDWAY UNI-T), the one brand the same Naver store's other products state in their 브랜드 row
+  (`store_brand`, 2026-12-07: An.j's 5958752195 had become "COLOR YOUR LIFE", its images' slogan, beside its sibling's
+  안제이(AN.J); measured: the only one of the shops' 9 images_text_latin brands whose store states one), a Latin brand phrase the
   images repeat 5+ times (`images_text_latin`: BEN SAYERS on 13425122164) unless, just before it and only in a
   category with `CategoryRules.own_brand_wordmark` (knit cardigans; off for the clubs: 56 club resellers' banners,
   URLs and mails repeat their slugs while they sell Mizuno or Yamaha), the shop shows its own brand: its Latin address (slug) read 3 times in its texts as a word (not in www.x.com, x@mail, x16), or its name right
@@ -779,7 +781,10 @@ The owner (2026-12-07): matches and lighters are never shipped abroad (ShopNShip
   a candle in its title ("캔들 성냥 세트") are a set, not this.
 - **It comes with the product**: `fire_starters.screen` reads the title, the option values and the spec and notice
   rows whose label names the content or the product (구성, 포함, 내용물, 세트, 품목, 품명, 제품명, 상품명, 모델명; never a caution
-  row: a candle's says to light it with a lighter or matches). Found: `product.fire_starters` ({items: matches |
+  row: a candle's says to light it with a lighter or matches), and a description image's OCR line only as a contents
+  line: the word counted ("미니 성냥 1개", "성냥5p") or joined by "+" to another item ("엽서+캔들라이터+카드"), never a
+  care line or the seller's own matches sold apart ("성냥길이 7.5cm, 성냥 45개"; 2026-12-07, the pilot of 30: Ryublyu
+  6040874781 and Ohzeti 5224132664 named theirs only there). Found: `product.fire_starters` ({items: matches |
   lighter, evidence}), note `fire_starters_removed`; describe's hint never lets the model say they are included; the
   payload appends `FIRE_STARTER_NOTE` (PUBLISH.md). A variant whose option value adds them (성냥 추가, 캔들+성냥) is left
   out when another remains, note `fire_starter_variants_left_out`.

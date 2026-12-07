@@ -12,10 +12,13 @@ Two cases, as with the dry cells of power.py (the owner: "по аналогии 
     (transform._drop_fire_starter_rows).
 
 Pure, offline and shop-agnostic: every shop (the ban is the forwarder's). Read in the title, the option values and the
-spec and notice rows of the parcel's content or the product's name (_CONTENT_LABEL_RE), never a caution row, the
-description prose or the images' OCR (a candle's care text says to light it with a lighter or matches).
+spec and notice rows of the parcel's content or the product's name (_CONTENT_LABEL_RE), never a caution row or the
+description prose (a candle's care text says to light it with a lighter or matches). The description images' OCR
+lines only as a contents line (_IMAGE_CONTENT_RE: the word counted, "미니 성냥 1개", "성냥5p", or joined by "+" to
+another item, "엽서+캔들라이터+카드"): 2026-12-07, the Christmas pilot of 30, two sets named their matches only there
+(Ryublyu 6040874781 "...테이퍼초(레드)1p+성냥5p+솔방울1p+...", Ohzeti 5224132664 "제품 구성 ... 미니 성냥 1개").
 
-    screen(title, option_values, spec_rows, notice_rows) -> {"items": ["matches", "lighter"], "evidence": [...]} | None
+    screen(title, option_values, spec_rows, notice_rows, image_lines) -> {"items": [...], "evidence": [...]} | None
 """
 import re
 from typing import Any, Iterable, Mapping
@@ -37,6 +40,18 @@ _LIGHTER_RE = re.compile(r"(?<!티)(?<!하이)(?<!드)라이터|점화기|(?:can
 _CONTENT_LABEL_RE = re.compile(r"구성|포함|내용물|세트|품목|품명|제품명|상품명|모델명")
 
 
+# an OCR line of the description images that lists them as contents: the word with a count after it ("성냥5p", "미니
+# 성냥 1개", "성냥 180개비") or "+" right beside it ("+성냥", "캔들라이터+카드"); a care line ("성냥이나 라이터로 불을
+# 붙여") has neither
+_FIRE_WORD = r"(?:성냥|캔들\s*매치|(?<!티)(?<!하이)(?<!드)라이터|점화기)"
+_IMAGE_CONTENT_RE = re.compile(rf"{_FIRE_WORD}[가-힣]{{0,2}}\s*\d+\s*(?:p|ea|개비|개|입|ps|pcs)?(?![\d])|\+\s*[가-힣 ]{{0,6}}"
+                               rf"{_FIRE_WORD}|{_FIRE_WORD}\s*\+", re.I)
+
+# ... never the matches the seller sells on their own, a spec line of its other goods (Ryublyu 5178380680's images list
+# its coasters, postcards and "애프터글로우 성냥 / 박스8.5 x 3.5cm,성냥길이 7.5cm,성냥 45개")
+_IMAGE_SOLD_ALONE_RE = re.compile(r"성냥\s*길이")
+
+
 def _snippet(text: str, m: "re.Match[str]") -> str:
     return text[max(0, m.start() - 20):m.end() + 40].strip()[:EVIDENCE_MAX]
 
@@ -48,13 +63,15 @@ def items_in(text: str | None) -> list[str]:
 
 
 def screen(title: str | None, option_values: Iterable[str], spec_rows: Iterable[Mapping[str, Any]],
-           notice_rows: Iterable[Mapping[str, Any]]) -> PreparedFireStarters | None:
+           notice_rows: Iterable[Mapping[str, Any]], image_lines: Iterable[str] = ()) -> PreparedFireStarters | None:
     """What fire starters the product comes with ({"items", "evidence"}), None when no text names any."""
     texts = [("title", title or "")] + [("option", str(v)) for v in option_values] \
         + [("spec", f"{r.get('label') or ''}:{r.get('value') or ''}") for r in spec_rows
            if _CONTENT_LABEL_RE.search(str(r.get("label") or ""))] \
         + [("notice", f"{r.get('label') or ''}:{r.get('value') or ''}") for r in notice_rows
-           if _CONTENT_LABEL_RE.search(str(r.get("label") or ""))]
+           if _CONTENT_LABEL_RE.search(str(r.get("label") or ""))] \
+        + [("image", str(line)) for line in image_lines
+           if _IMAGE_CONTENT_RE.search(str(line)) and not _IMAGE_SOLD_ALONE_RE.search(str(line))]
     found: dict[str, PreparedPowerEvidence] = {}
     for kind, rx in (("matches", _MATCHES_RE), ("lighter", _LIGHTER_RE)):
         for where, text in texts:

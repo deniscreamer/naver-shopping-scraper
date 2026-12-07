@@ -473,6 +473,18 @@ def test_only_paid_addons_leave_the_site_field_out_and_mark_it_stale():
     assert ("custom", "optional_addons") in sp.stale(out) and ("custom", "review") not in sp.stale(out)
 
 
+def test_a_buy_two_get_one_group_never_reaches_the_site():
+    """2026-12-07, the Christmas pilot of 30: Dear My Candle 7902487729's free third candle's colour showed as a free
+    extra."""
+    prepared, translated, placement = _product()
+    prepared["product"]["addons"] = [{"group_ko": "2+1구매시/컬러선택", "name_ko": n, "price_krw": 0, "required": False}
+                                     for n in ("M", "L")]
+    translated["en"].update(_en([("addon_group", "2+1구매시/컬러선택", "2+1 Purchase / Color")]))
+    out = _build(prepared, translated, placement)
+    assert _mf(out["metafields"], "custom", "optional_addons") is None
+    assert json.loads(_mf(out["metafields"], "fairwardgolf", "addons")["value"])["groups"][0]["groupKo"] == "2+1구매시/컬러선택"
+
+
 def test_a_retry_after_a_failed_create_updates_the_product_it_made(tmp_path):
     shop = _shop(tmp_path)
     products = FakeProducts()
