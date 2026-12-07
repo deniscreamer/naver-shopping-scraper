@@ -1,10 +1,22 @@
 {
  "format": "dictionary/1",
  "kind": "fact_label",
- "backed_up": "2026-12-07T08:41:35Z",
+ "backed_up": "2026-12-07T14:47:08Z",
  "entries": {
+  "MZ눈사람/컬러선택": "MZ Snowman / Color",
+  "구성": "Contents",
+  "꼬마눈사람 컬러": "Little Snowman Color",
+  "눈사람캔들 컬러": "Snowman Candle Color",
+  "미니눈사람 컬러": "Mini Snowman Color",
   "사이즈": "Size",
+  "이벤트혜택사항확인하기": "Promotion Details",
+  "종류": "Type",
   "초미니눈사람세트/1+1": "Mini Snowman Set / 1+1",
+  "카우보이눈사람/타입선택": "Cowboy Snowman Type",
+  "컬러": "Color",
+  "컬러(향)": "Color (Scent)",
+  "타입/컬러선택": "Type/Color",
+  "품명": "Product Name",
   "향": "Scent"
  }
 }

@@ -205,6 +205,7 @@ BAG_WAYS = re.compile(r"(\d{1,2})\s?(?:분할|구)(?![가-힣])")
 # 11403888620, "- 3 Colors" over one), read on the sanitized source (12종 is "12 pcs" by then: BAG_KINDS on the Korean)
 BAG_COLOURS = re.compile(r"(?<![\dA-Za-z])(?:전\s?)?\d{1,2}\s?(?:색상|컬러|colou?rs?|가지\s?색상?)(?![A-Za-z가-힣])", re.I)
 TITLE_COLOUR_COUNTS = frozenset({"50003353"})     # candles: a colour count in the title (BAG_COLOURS), 2026-12-07
+TITLE_SIZE_COUNT = re.compile(r"(?<![\dA-Za-z])\d{1,2}\s?(?:size|사이즈)s?(?![A-Za-z가-힣])", re.I)
 BAG_KINDS = re.compile(r"(?<![\d.])(\d{1,2})\s?종(?![가-힣])")
 BAG_COUNT_EN = r"\(?(?:All\s)?\d{1,2}[- ]?(?:pcs|pieces?|Colou?rs?|Designs?|Styles?|Types?|Kinds?)\)?"
 # ... a season code with its year after it ("... 9형 47인치 5분할 FW 25JM", Odyssey 12624085525; TITLE_SEASON reads
@@ -613,6 +614,13 @@ def title_colour_count(item: dict[str, Any], category: str) -> None:
         item["drop"] = [*(item.get("drop") or []), *counts]
         item["strip"] = [*(item.get("strip") or []), BAG_COUNT_EN]
         _say(item, " / ".join(counts) + " counts the colours on offer, no pieces: leave it out")
+    # ... and the sizes on offer, "3size" / "2 SIZE" (the full Christmas job, 2026-12-07: Pepe Mood 5972901517 "...
+    # Dome Candle 3SIZE", AN.J 5958706773 "... Candle Set 2 SIZE": the number check kept them)
+    sizes = [m.group(0) for m in TITLE_SIZE_COUNT.finditer(item["source"])] if category in TITLE_COLOUR_COUNTS else []
+    if sizes:
+        item["drop"] = [*(item.get("drop") or []), *sizes]
+        item["strip"] = [*(item.get("strip") or []), r"\d{1,2}\s?Sizes?"]
+        _say(item, " / ".join(sizes) + " counts the sizes on offer (the Size option): leave it out")
 
 
 # A seller's buy-n offer in a title, "2+1 ... 2개구매시1개더드림" (package_measures.PACK_OFFER: one order is one piece,

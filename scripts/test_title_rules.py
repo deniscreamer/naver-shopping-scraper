@@ -708,6 +708,10 @@ def test_a_candle_titles_colour_count_is_left_out(tmp_path):
     assert _answer(item, "Christmas Tree Sculptural Scented Candle") == ("Christmas Tree Sculptural Scented Candle", [])
     assert _answer(item, "Christmas Tree Sculptural Scented Candle 4COLOR")[0] == "Christmas Tree Sculptural Scented Candle"
     assert "colours on offer" in item["context"]
+    title = "[크리스마스] 돔 캔들 3size / 양초 성탄절 디자인"                   # Pepe Mood 5972901517
+    prepared["product"]["title_ko"] = prepared["texts"][0]["ko"] = title
+    item = next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+    assert _answer(item, "Pepe Mood Christmas Dome Candle 3SIZE") == ("Pepe Mood Christmas Dome Candle", [])
 
 
 def test_a_sellers_buy_n_offer_leaves_the_title(tmp_path):
