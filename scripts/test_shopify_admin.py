@@ -162,3 +162,18 @@ def test_activation_publishes_on_every_channel_and_a_draft_is_not_read_for_chann
     assert p.set_status("X", "DRAFT") == "DRAFT" and not any(isinstance(c, tuple) for c in calls[n:])
     assert p.missing_publications() == {"A": ["P2"], "C": ["P1", "P2"]}
     assert p.missing_publications({"A"}) == {"A": ["P2"]}
+
+
+def test_a_channel_the_owner_skips_gets_no_product():
+    """The owner, 2026-12-07: Choux products go on Online Store and the website, not on Point of Sale."""
+    from shop_stores import get_store
+
+    def graphql(query, variables=None, token=None):
+        return {"publications": {"nodes": [{"id": "P1", "name": "Online Store"}, {"id": "P2", "name": "Point of Sale"},
+                                           {"id": "P3", "name": "Choux Candles Website"}]}}
+    p = SA.ProductsAdmin.__new__(SA.ProductsAdmin)
+    p._post, p.shop = graphql, get_store("chouxcandles").shopify
+    assert p.publication_ids() == ["P1", "P3"]
+    p = SA.ProductsAdmin.__new__(SA.ProductsAdmin)
+    p._post, p.shop = graphql, get_store("fairwardgolf").shopify
+    assert p.publication_ids() == ["P1", "P2", "P3"]

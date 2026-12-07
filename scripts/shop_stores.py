@@ -45,6 +45,7 @@ class Shopify:
     api_version: str                     # Admin API version, e.g. 2026-07
     credentials_env: str                 # env variable with the path of the app's client id / secret file
     namespace: str                       # metafield namespace of the source key (<namespace>.source_offer_id)
+    skip_channels: tuple[str, ...] = ()  # sales channels (by name) our products are never published on (the owner)
 
 
 @dataclass(frozen=True)
@@ -70,7 +71,8 @@ STORES = {
     # Dev Dashboard app (Choux Catalog Sync) under both name pairs, every scope publish needs, read-only checked
     StoreId.CHOUXCANDLES: Store(StoreId.CHOUXCANDLES, "Choux Candles", "https://chouxcandles.com",
                                 Shopify("7wcp09-er.myshopify.com", "gid://shopify/Shop/72599208051", "2026-07",
-                                        "SHOPIFY_CREDENTIALS_CHOUXCANDLES", "chouxcandles")),
+                                        "SHOPIFY_CREDENTIALS_CHOUXCANDLES", "chouxcandles",
+                                        ("Point of Sale",))),
 }
 DEFAULT = StoreId.FAIRWARDGOLF
 ENV = "SHOP_STORE"

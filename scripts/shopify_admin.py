@@ -125,6 +125,11 @@ class ProductsAdmin(_Writer):
             nodes = self._post("query { publications(first: 50) { nodes { id name } } }")["publications"]["nodes"]
             if not nodes:
                 raise AdminError("the store has no publication (sales channel)")
+            # a channel the owner keeps our products off (Shopify.skip_channels; Choux, 2026-12-07: Point of Sale)
+            skip = set(getattr(getattr(self, "shop", None), "skip_channels", ()) or ())
+            nodes = [n for n in nodes if n.get("name") not in skip]
+            if not nodes:
+                raise AdminError("the store has no publication (sales channel) besides the skipped ones")
             self._publications = [n["id"] for n in nodes]
         return list(self._publications)
 

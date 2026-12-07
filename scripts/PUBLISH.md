@@ -52,7 +52,8 @@ then this one product; with `--describe` its description is written in between, 
 file, named by its hash, `publish/files.jsonl`), the review rows as a JSON feed file there, the gallery photos as
 staged uploads attached in `productSet` (create, or update the product with its source key; a send cut off after
 `productSet` but before its ledger row finds that product again by its source key or handle, so no second copy), ACTIVE, published
-to every sales channel of the store (the owner, 2026-11-09; the list is read at each run, so a channel added later
+to every sales channel of the store but the shop's `Shopify.skip_channels` (Choux: Point of Sale, the owner
+2026-12-07) (the owner, 2026-11-09; the list is read at each run, so a channel added later
 reaches new sends; 2026-11-24: an activation publishes the product on every channel of that day too, and
 `--channels` puts the live products already in the store onto a channel they miss, data and ledger untouched). Draft first (2026-11-16): a create in a Naver category
 not marked reviewed (`transform_shops.reviewed`) is DRAFT, still published to the channels, so it shows once
