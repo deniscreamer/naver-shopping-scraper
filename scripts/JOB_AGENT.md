@@ -395,7 +395,10 @@ SHOP_STORE=chouxcandles .venv/bin/python scripts/job.py new --section christmas 
   page (`seller_category.page`), the card looked for on the other pages when not there (`card_not_found` when on
   none); a row of another category closes the tab and opens that one. 2026-12-07: the first pilot's first product,
   of a login-gated store (cellardoor), stopped the link read (`/products/details` 502 `login gate on store`); the
-  click leaves the store record, so the details read after it passes.
+  click leaves the store record, so the details read after it passes. A tab gone (410) is opened again once; when
+  the adapter got no answer on it twice for one product (2026-12-07, the pilot of 30: a click that opened another
+  page, then none answered; read by hand 3 minutes later) the product is an `adapter error:` (waited for, tried
+  again, then `failed`, taken again by the next `run`); the next product hanging as well stops the run.
 - `--seller-category <the tab's link>` (repeatable) reads given categories whole instead, for a one-off.
 
 ## Two ways to run a job: which one when

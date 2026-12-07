@@ -1491,6 +1491,9 @@ def progress(job: Job, taken: int, seconds: float) -> str:
 
 # the server's 404 of a card not on the page held (ext_category_tab: "product N has no card in ...", a card that
 # opened another product or nothing, Naver's error page)
+# /category-tabs' 410 when an adapter call on the tab got no answer (ext_category_tab: "the adapter failed on the
+# category tab (click: no answer in 90s)"): CategoryTab tries the product again before it stops the run
+ADAPTER_HUNG = "the adapter failed on the category tab"
 CATEGORY_CARD_404 = ("has no card in", "card_opened_other", "card_opened_nothing", "Naver shows its error page")
 
 
@@ -1508,6 +1511,7 @@ class CategoryTab:
         self.link: str | None = None
         self.page = 1
         self.pages = 1
+        self.failing: str | None = None       # the product whose clicks the adapter last failed on (ADAPTER_HUNG)
 
     def _keep(self, answer: dict) -> None:
         self.id, self.page = answer["id"], int(answer.get("page") or 1)
@@ -1544,15 +1548,28 @@ class CategoryTab:
                             continue
                         self._turn(page)
                         try:
-                            return api.category_tab_specs(self.id, product)
+                            answer = api.category_tab_specs(self.id, product)
+                            self.failing = None
+                            return answer
                         except ApiError as e:
                             if e.status != 404 or not any(w in (e.error or "") for w in CATEGORY_CARD_404):
                                 raise
                     return None
                 except ApiError as e:
-                    if e.status != 410 or again:
+                    if e.status != 410:
                         raise
                     self.id = None
+                    if not again:
+                        continue
+                    if ADAPTER_HUNG not in (e.error or "") or self.failing not in (None, product):
+                        raise
+                    # 2026-12-07, the Christmas pilot of 30: 26 products read, then the 27th card's click (siwol_hyang
+                    # 3828472410) opened another page and the adapter answered no more on that tab, nor on a new
+                    # one; read by hand 3 minutes later in 14 s. One product the adapter hangs on: collect_with_waits'
+                    # "adapter error:" waits and tries (ERROR_TRIES), then marks it failed and goes on (`run` takes
+                    # it again); the next product hanging as well stops the run (the 410 above)
+                    self.failing = product
+                    raise ApiError(503, f"adapter error: {e.error}", path=e.path) from None
             return None
         return read
 

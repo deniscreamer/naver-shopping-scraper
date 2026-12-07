@@ -1625,8 +1625,8 @@ def test_seller_categories_are_read_from_the_tab_only_and_screened(monkeypatch):
 class _CategoryApi:
     """A fake /category-tabs: `cards` {page: [product links]}, 20 products a page."""
 
-    def __init__(self, cards, gone_once=False):
-        self.cards, self.gone_once, self.calls, self.n = cards, gone_once, [], 0
+    def __init__(self, cards, gone_once=False, hung=()):
+        self.cards, self.gone_once, self.calls, self.n, self.hung = cards, gone_once, [], 0, set(hung)
 
     def _tab(self, page):
         self.page = page
@@ -1648,6 +1648,9 @@ class _CategoryApi:
         if self.gone_once:
             self.gone_once = False
             raise ApiError(410, "category tab t1: gone; open a new one", path="/category-tabs")
+        if product in self.hung:
+            raise ApiError(410, f"category tab {tab_id}: the adapter failed on the category tab (click: no answer "
+                                "in 90s); open a new one", path="/category-tabs")
         if product in self.cards.get(self.page, []):
             return {"read": product}
         raise ApiError(404, f"product {product} has no card in the category tab", path="/category-tabs")
@@ -1682,6 +1685,24 @@ def test_a_gone_category_tab_is_opened_again_once():
     tab = J.CategoryTab(None, api)
     assert tab.specs_for(_cat_row("c/A", 1, "p/1"))(api, "p/1", None) == {"read": "p/1"}
     assert [c[0] for c in api.calls] == ["open", "specs", "open", "specs"]
+
+
+def test_a_card_the_adapter_hangs_on_fails_alone_and_the_next_one_hanging_stops():
+    """2026-12-07, the pilot of 30: the 27th card's click got no answer on two tabs and stopped the run; read by hand
+    3 minutes later. One such product is an "adapter error:" (waited for, tried again, then failed); two in a row stop."""
+    from naver_api_client import ApiError
+    api = _CategoryApi({1: ["p/1", "p/2", "p/3"]}, hung={"p/1", "p/2"})
+    tab = J.CategoryTab(None, api)
+    for _ in range(2):                                 # collect_with_waits tries it again: still the same product
+        with pytest.raises(ApiError) as e:
+            tab.specs_for(_cat_row("c/A", 1, "p/1"))(api, "p/1", None)
+        assert e.value.status == 503 and e.value.error.startswith("adapter error: ") and J.RETRYABLE[1] == "adapter error:"
+    assert [c[0] for c in api.calls[:4]] == ["open", "specs", "open", "specs"]
+    with pytest.raises(ApiError) as e:                 # the next product hangs too: the 410, the run stops
+        tab.specs_for(_cat_row("c/A", 1, "p/2"))(api, "p/2", None)
+    assert e.value.status == 410
+    tab.failing = "p/1"
+    assert tab.specs_for(_cat_row("c/A", 1, "p/3"))(api, "p/3", None) == {"read": "p/3"} and tab.failing is None
 
 
 def test_seller_category_rows_alternate_the_stores_then_their_categories():
