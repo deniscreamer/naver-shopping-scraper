@@ -8,7 +8,8 @@ sections, and a section has many sources: every ready row is a source, the other
 A source whose category is the section's own (its name has a section word, e.g. "X-mas") is taken whole; a general
 category that feeds the section with a few products ("Candles", "SEASON") gives only the titles with a section word
 (`SECTION_WORDS`), never one of `SECTION_NOT` (a birthstone candle with a snowflake), a word only in a gift phrase
-(`SECTION_GIFT`, "크리스마스 선물") not counted. A section without words takes
+(`SECTION_GIFT`, "크리스마스 선물") not counted. A section's own category that mixes year-round goods
+(`SECTION_MIXED`, Pepe Mood's "X-mas") is read as a general one. A section without words takes
 every product of every source.
 """
 from __future__ import annotations
@@ -45,8 +46,24 @@ SECTION_NOT: dict[tuple[str, str], str] = {
 # a section word only in a gift phrase is the seller's search keyword, not the product (2026-12-07, the Christmas
 # pilot of 30: Dear My Candle 7902487729 "촛농 미니 답례품 캔들 대량주문 크리스마스 선물 크림 클린코튼", a plain mini
 # drip candle of a vintage category): read without it
+# ... and one in a run of occasion keywords beside 집들이 / 돌상 (2026-12-07, the full Christmas job: Siwolhyang 4794763037
+# "돔캔들 ... 돌상 테이블 집들이 크리스마스 소 피오니", Pepe Mood 4745629864 "미니 테이퍼 캔들 ... 크리스마스 집들이 돌상
+# 막대초": a plain dome and a plain taper)
 SECTION_GIFT: dict[tuple[str, str], str] = {
-    ("chouxcandles", "christmas"): r"(?:크리스마스|x-?mas|christmas|연말)\s*(?:선물|gifts?)(?![가-힣a-z])",
+    ("chouxcandles", "christmas"): r"(?:크리스마스|x-?mas|christmas|연말)\s*(?:선물|gifts?)(?![가-힣a-z])"
+                                   r"|(?<![가-힣])(?:집들이|돌상)\s+(?:크리스마스|x-?mas)(?![가-힣a-z])"
+                                   r"|(?<![가-힣])(?:크리스마스|x-?mas)\s+(?:집들이|돌상)(?![가-힣])",
+}
+
+
+# a seller category named for the section that still mixes it with year-round goods: read as a general one, only the
+# titles with a section word (2026-12-07, the review of the full Christmas job: Pepe Mood's "X-mas" holds its heart,
+# cube, dome, crayon, stairs and pentagonal candles and a plain tealight 6-pack: 4249187731, 4566936876, 5142957966,
+# 4251049694, 4479978225, 4532446959, 4587999717, 4564330932 went into the christmas section on the category alone)
+SECTION_MIXED: dict[tuple[str, str], frozenset[str]] = {
+    ("chouxcandles", "christmas"): frozenset({
+        "https://smartstore.naver.com/pepecandle/category/b610f777715d4ccea4d5746463343efd",   # Pepe Mood "X-mas"
+    }),
 }
 
 
@@ -122,6 +139,7 @@ def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[d
         elif r["ready"].lower() not in ("да", "yes"):
             left.append({**source, "why": r["why"] or f"not ready ({r['ready'] or 'empty'})"})
         else:
+            mixed = r["link"] in SECTION_MIXED.get((shop, section), frozenset())
             ready.append({**source, "whole": SECTION_WORDS.get((shop, section)) is None
-                          or fits(shop, section, r["name"])})
+                          or fits(shop, section, r["name"]) and not mixed})
     return ready, left
