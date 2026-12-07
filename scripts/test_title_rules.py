@@ -693,3 +693,18 @@ def test_a_model_year_and_new_leave_every_title_but_the_clubs(tmp_path):
     assert "season word" not in item["context"]
     assert _answer(item, "New Balance Golf Travel Cover") == ("New Balance Golf Travel Cover", [])
     assert T.TITLE_NEW.findall("NEW BALANCE new era NEW 574") == ["NEW"]
+
+
+def test_a_candle_titles_colour_count_is_left_out(tmp_path):
+    """The Choux Christmas pilot of 30 (2026-12-07): "... 트리캔들 2color" (9441117909, 22 colour variants) went out
+    "... Sculptural Candle 2color", "... 4color ..." (4722656856) "... 4COLOR": the number check kept the count."""
+    import translation_dicts as D
+    title = "크리스마스 트리 오브제 캔들 4color 인테리어 향초"
+    prepared = {"key": "chouxcandles:naver:1:1", "source": {"category_id": "50003353"}, "notes": [],
+                "product": {"title_ko": title, "options": [{"name_ko": "색상", "values_ko": ["화이트", "레드"]}]},
+                "texts": [{"id": "title:t", "kind": "title", "ko": title}]}
+    dicts = D.Dictionaries(str(tmp_path / "live"), str(tmp_path / "none"))
+    item = next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+    assert _answer(item, "Christmas Tree Sculptural Scented Candle") == ("Christmas Tree Sculptural Scented Candle", [])
+    assert _answer(item, "Christmas Tree Sculptural Scented Candle 4COLOR")[0] == "Christmas Tree Sculptural Scented Candle"
+    assert "colours on offer" in item["context"]

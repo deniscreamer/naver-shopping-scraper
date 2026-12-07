@@ -830,6 +830,16 @@ def test_a_title_word_only_one_variant_has_goes_to_the_model_as_context(tmp_path
     assert accepted and not failed                                    # 10.5 may go: only one variant has it
 
 
+def test_a_paid_add_on_axis_left_out_is_named_nowhere_in_the_title(tmp_path):
+    """13917833521 (the Choux Christmas pilot of 30, 2026-12-07) "... 눈사람 미니 트리캔들 ..." went out "... Snowman
+    and Christmas Tree ...": the tree a +3500 add-on of an axis dropped with its "선택안함"."""
+    p = small(title="초미니 강아지 눈사람 미니 트리캔들 크리스마스 선물", notes=[{"code": "no_choice_dropped", "detail":
+              '미니 트리캔들: a paid add-on ("선택안함" at no extra cost), left out with the axis; 4 -> 2 rows'}])
+    en, by, pending = T.plan(p, dicts(tmp_path), {}, TENANT)
+    title = next(i for i in pending if i["kind"] == "title")
+    assert "미니 트리캔들: a paid add-on we do not sell" in title["context"] and title["drop"] == ["미니 트리캔들"]
+
+
 def test_an_interrupted_run_keeps_what_was_done_and_resumes(tmp_path):
     shop = tmp_path / "shops" / "fairwardgolf"
     (shop / "prepared").mkdir(parents=True)

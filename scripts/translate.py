@@ -203,6 +203,7 @@ BAG_WAYS = re.compile(r"(\d{1,2})\s?(?:분할|구)(?![가-힣])")
 # offers ("... 커플 11종", 6316304324 went out "... Stand Bag 11 pcs" over 11 colour variants; "전 3색상", Cobra
 # 11403888620, "- 3 Colors" over one), read on the sanitized source (12종 is "12 pcs" by then: BAG_KINDS on the Korean)
 BAG_COLOURS = re.compile(r"(?<![\dA-Za-z])(?:전\s?)?\d{1,2}\s?(?:색상|컬러|colou?rs?|가지\s?색상?)(?![A-Za-z가-힣])", re.I)
+TITLE_COLOUR_COUNTS = frozenset({"50003353"})     # candles: a colour count in the title (BAG_COLOURS), 2026-12-07
 BAG_KINDS = re.compile(r"(?<![\d.])(\d{1,2})\s?종(?![가-힣])")
 BAG_COUNT_EN = r"\(?(?:All\s)?\d{1,2}[- ]?(?:pcs|pieces?|Colou?rs?|Designs?|Styles?|Types?|Kinds?)\)?"
 # ... a season code with its year after it ("... 9형 47인치 5분할 FW 25JM", Odyssey 12624085525; TITLE_SEASON reads
@@ -601,6 +602,18 @@ def title_gift(item: dict[str, Any], category: str) -> None:
 TITLE_PART_SPLIT = re.compile(r"(?<!\d)\+|\+(?!\d)|[(),/\[\]]")
 
 
+def title_colour_count(item: dict[str, Any], category: str) -> None:
+    """A count of the colours on offer in a candle title (TITLE_COLOUR_COUNTS, BAG_COLOURS): dropped from the check,
+    taken out of the answer, told to the model. The Choux Christmas pilot of 30 (2026-12-07): "... 트리캔들 2color"
+    (9441117909, 22 variants) and "... 4color" (4722656856, 4 variants) went out "... 2color" / "... 4COLOR", the
+    number check keeping the count."""
+    counts = [m.group(0) for m in BAG_COLOURS.finditer(item["source"])] if category in TITLE_COLOUR_COUNTS else []
+    if counts:
+        item["drop"] = [*(item.get("drop") or []), *counts]
+        item["strip"] = [*(item.get("strip") or []), BAG_COUNT_EN]
+        _say(item, " / ".join(counts) + " counts the colours on offer, no pieces: leave it out")
+
+
 def title_fire_starters(item: dict[str, Any]) -> None:
     """A title's parts naming matches or a lighter (fire_starters.items_in): dropped from the check, told to the
     model."""
@@ -795,6 +808,12 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
     unproven = [w.strip() for n in prepared.get("notes") or []
                 if isinstance(n, dict) and n.get("code") == "title_word_unproven" and n.get("detail")
                 for w in str(n["detail"]).split(", ") if w.strip()]
+    # the transform's no_choice_dropped: an axis of "선택안함" and paid values went as a paid add-on we do not sell (the
+    # Choux Christmas pilot of 30, 2026-12-07: 13917833521 "... 눈사람 미니 트리캔들 ..." went out "... Snowman and
+    # Christmas Tree ...", the tree a +3500 add-on): told to the model with its name, freed from the check
+    paid_axes = [str(n["detail"]).split(": a paid add-on")[0].strip() for n in prepared.get("notes") or []
+                 if isinstance(n, dict) and n.get("code") == "no_choice_dropped"
+                 and ": a paid add-on" in str(n.get("detail") or "")]
     options = product.get("options") or []
     option_of = {v: o["name_ko"] for o in options for v in o["values_ko"]}
     values_of = {o["name_ko"]: o["values_ko"] for o in options}
@@ -852,6 +871,11 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
             # every variant is); the check does not ask for their numbers / codes
             item["context"] = "drop from the title, only some variants have it: " + " | ".join(one_variant)
             item["drop"] = [sanitize("title", w, tenant, category) for w in one_variant]
+        if kind == "title" and paid_axes:
+            said = [item["context"]] if item.get("context") else []
+            said.append(" / ".join(paid_axes) + ": a paid add-on we do not sell: name it nowhere in the title")
+            item["context"] = "; ".join(said)
+            item["drop"] = [*(item.get("drop") or []), *(sanitize("title", w, tenant, category) for w in paid_axes)]
         if kind == "title" and (lofts_not_sold or cut):
             # the transform's notes title_lofts_not_sold (C46) and title_cut (C48), 2026-11-17: the wedge title's
             # lofts no set sold has, a list Naver cut at 50 characters; their numbers / the cut word need not survive
@@ -881,6 +905,7 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
             title_store_tag(item, key)              # a store's tag at the end ("SF", 2026-11-30), before the gift
             title_gift(item, str(category))         # a gift after "+" (50002814, 2026-11-30)
             title_fire_starters(item)               # "+성냥 180개비" (2026-12-07)
+            title_colour_count(item, str(category))  # "트리캔들 2color" (candles, 2026-12-07)
             title_other_brand(item, str(category), product.get("brand_ko") or "")   # 보이스캐디 as a search word
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])

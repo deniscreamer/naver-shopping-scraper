@@ -382,7 +382,7 @@ SHOP_STORE=chouxcandles .venv/bin/python scripts/job.py new --section christmas 
   their reason and kept in `job.json` (`sources_left`), never dropped silently. A new row in the tab is in the next job.
 - A source whose category name has the section's word (`taxonomy_tab.SECTION_WORDS`: "X-mas", "크리스마스", ...) is
   taken whole; a general one ("Candles", "SEASON", "vintage") gives only the titles with the word (`not_section` in the
-  screen counts), never a title of `SECTION_NOT` (2026-12-07: a birthstone candle with a snowflake). A section without
+  screen counts), never a title of `SECTION_NOT` (2026-12-07: a birthstone candle with a snowflake), a word only in a gift phrase not counted (`SECTION_GIFT`: "크리스마스 선물", a plain mini candle). A section without
   words takes every product.
 - Each category is read whole, every page (`store_preview.category_listing`, `/stores/page`), one at a time with a
   20 s pause (`SELLER_CATEGORY_PAUSE`); the stores are alternated, a store's categories within it (2026-12-07), then screened as a query's rows (`--category`

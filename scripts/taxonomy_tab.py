@@ -7,7 +7,8 @@ sections, and a section has many sources: every ready row is a source, the other
 
 A source whose category is the section's own (its name has a section word, e.g. "X-mas") is taken whole; a general
 category that feeds the section with a few products ("Candles", "SEASON") gives only the titles with a section word
-(`SECTION_WORDS`), never one of `SECTION_NOT` (a birthstone candle with a snowflake). A section without words takes
+(`SECTION_WORDS`), never one of `SECTION_NOT` (a birthstone candle with a snowflake), a word only in a gift phrase
+(`SECTION_GIFT`, "크리스마스 선물") not counted. A section without words takes
 every product of every source.
 """
 from __future__ import annotations
@@ -38,6 +39,14 @@ SECTION_WORDS: dict[tuple[str, str], str] = {
 # snowflake texture taken for winter): never the section, from a general category
 SECTION_NOT: dict[tuple[str, str], str] = {
     ("chouxcandles", "christmas"): r"탄생석|birthstone",
+}
+
+
+# a section word only in a gift phrase is the seller's search keyword, not the product (2026-12-07, the Christmas
+# pilot of 30: Dear My Candle 7902487729 "촛농 미니 답례품 캔들 대량주문 크리스마스 선물 크림 클린코튼", a plain mini
+# drip candle of a vintage category): read without it
+SECTION_GIFT: dict[tuple[str, str], str] = {
+    ("chouxcandles", "christmas"): r"(?:크리스마스|x-?mas|christmas|연말)\s*(?:선물|gifts?)(?![가-힣a-z])",
 }
 
 
@@ -87,6 +96,8 @@ def fits(shop: str, section: str, text: str) -> bool:
     not_it = SECTION_NOT.get((shop, section))
     if not_it and re.search(not_it, plain, re.IGNORECASE):
         return False
+    if gift := SECTION_GIFT.get((shop, section)):
+        plain = re.sub(gift, " ", plain, flags=re.IGNORECASE)
     return re.search(words, plain, re.IGNORECASE) is not None
 
 
