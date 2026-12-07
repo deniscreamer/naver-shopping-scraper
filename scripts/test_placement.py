@@ -486,3 +486,21 @@ def test_a_section_of_the_tab_is_added_in_a_category_without_a_split():
 
 def test_the_kind_attribute_is_never_stated_by_words():
     assert "kind" not in A.extract([("a", ["유리 컨테이너"])], [{"label": "형태", "value": "컨테이너형"}], "글라스 캔들")
+
+
+def test_a_product_the_owner_keeps_off_the_store_is_held(tmp_path):
+    """The owner, 2026-12-07: two Choux pilot products that are no Christmas candles (a July birthstone candle, a
+    plain mini drip candle) are never published: held_by_owner.json -> placement held, publish's gate."""
+    shop = tmp_path / "chouxcandles"
+    (shop / "prepared").mkdir(parents=True)
+    kept, off = candle("mini", "christmas"), {**candle("mini", "christmas"), "key": "cc:naver:1:3"}
+    (shop / "prepared" / "products.jsonl").write_text("".join(json.dumps(p) + "\n" for p in (kept, off)))
+    (shop / "held_by_owner.json").write_text(json.dumps(
+        {"entries": {"cc:naver:1:3": {"why": "no Christmas candle", "at": "2026-12-07"}}}))
+    got = {x["key"]: x for x in PL.run("chouxcandles", str(tmp_path))["placed"]}
+    assert got["cc:naver:1:2"]["status"] == "placed"
+    assert got["cc:naver:1:3"]["status"] == "held" and got["cc:naver:1:3"]["tags"] == []
+    assert got["cc:naver:1:3"]["reason"] == "held_by_owner: no Christmas candle"
+    (shop / "held_by_owner.json").write_text(json.dumps({"entries": {"cc:naver:1:3": {"at": "2026-12-07"}}}))
+    with pytest.raises(SystemExit, match="without a why"):
+        PL.run("chouxcandles", str(tmp_path))

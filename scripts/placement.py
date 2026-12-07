@@ -19,7 +19,10 @@ Per product, by its Naver category's placement:
   * the taxonomy tab's section the product was collected for (source.section; chouxcandles 2026-12-06): a theme of
     the profile's `source_leaves` is added to the sections above; a section of the attribute's own (`leaves`, by its
     handle) decides only a value the attribute left unknown, before `unresolved` does;
-  * a held product (transform) is not placed; a category with no placement: `no_profile`.
+  * a held product (transform) is not placed; a category with no placement: `no_profile`;
+  * a product the owner keeps off the store (<shop>/held_by_owner.json: {"entries": {key: {"why", "at"}}}; the owner
+    2026-12-07: two Choux pilot products that are no Christmas candles): `held`, reason `held_by_owner: <why>`, so
+    publish.py never sends it (its gate `placement held`).
 
     .venv/bin/python scripts/placement.py fairwardgolf [--shops-root DIR]
 
@@ -124,12 +127,29 @@ def place(prepared: dict[str, Any], profile: PlacementProfile) -> dict[str, Any]
     return with_source(leaves)
 
 
+def held_by_owner(shop: str, shops_root: str = SHOPS_ROOT) -> dict[str, str]:
+    """{key: why} of the products the owner keeps off the store (<shop>/held_by_owner.json, 2026-12-07); {} with no
+    file. An entry without a why is refused: the reason is what the owner reads later."""
+    path = os.path.join(shops_root, shop, "held_by_owner.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        entries = json.load(f).get("entries") or {}
+    missing = [k for k, e in entries.items() if not str((e or {}).get("why") or "").strip()]
+    if missing:
+        raise SystemExit(f"{path}: an entry without a why: {', '.join(missing)}")
+    return {k: str(e["why"]).strip() for k, e in entries.items()}
+
+
 def run(shop: str, shops_root: str = SHOPS_ROOT) -> dict[str, Any]:
     profile = profile_for(shop)
     path = os.path.join(shops_root, shop, "prepared", "products.jsonl")
     with open(path, encoding="utf-8") as f:
         prepared = [json.loads(x) for x in f if x.strip()]
-    placed = sorted((place(p, profile) for p in prepared), key=lambda x: x["key"])
+    owner = held_by_owner(shop, shops_root)
+    placed = sorted(({**place(p, profile), "status": "held", "leaves": [], "tags": [], "product_type": None,
+                      "start_variants": {}, "reason": f"held_by_owner: {owner[p['key']]}"}
+                     if p["key"] in owner else place(p, profile) for p in prepared), key=lambda x: x["key"])
     out_dir = os.path.join(shops_root, shop, "placement")
     os.makedirs(out_dir, exist_ok=True)
     write_atomic(os.path.join(out_dir, "placements.jsonl"),        # a reader never sees half (shop_files)
@@ -141,6 +161,7 @@ def run(shop: str, shops_root: str = SHOPS_ROOT) -> dict[str, Any]:
              f"flags {dict(flags) or 'none'}"]
     lines += [f"  unresolved {x['key']}: {x['reason']}; evidence {x['evidence']}" for x in placed
               if x["status"] == "unresolved"]
+    lines += [f"  {x['key']}: {x['reason']}" for x in placed if str(x.get("reason") or "").startswith("held_by_owner")]
     lines += [f"  listing_disagrees {x['key']}: {x['value']}; evidence {x['evidence']}" for x in placed
               if "listing_disagrees" in x["flags"]]
     with open(os.path.join(out_dir, "report.txt"), "w", encoding="utf-8") as f:

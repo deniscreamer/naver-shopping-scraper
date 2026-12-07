@@ -19,7 +19,10 @@ status and section, and every `unresolved` product with why. Per status:
 - `unresolved`: the attribute is unknown or in conflict (or no variant fits a section); held for the owner, its
   evidence in the report (5, below).
 - `no_profile`: the Naver category has no placement in the shop's profile; add one (1, below).
-- `held`: the transform held the product; placement does not place it.
+- `held`: the transform held the product; placement does not place it. Or the owner keeps it off the store
+  (`<shop>/held_by_owner.json`: `{"entries": {key: {"why": ..., "at": ...}}}`, a why required; reason
+  `held_by_owner: <why>`; the owner 2026-12-07, two Choux pilot products that are no Christmas candles): publish.py
+  never sends it while the entry stays; a product already in the store is withdrawn instead (`publish.py --withdraw`).
 
 A profile change moves published products only when they are published again: `store_diff.py <shop>` lists them,
 and re-sending them is the owner's word ([OWNER_RULES.md](OWNER_RULES.md) rule 1). One product in a wrong section:

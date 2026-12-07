@@ -65,6 +65,9 @@ the agent reviews the parked pairs `job.py status` prints and brings him copy / 
 released (`job.py release`) and goes on, and versions he confirms are recorded (`lens.py dupes --versions`). `dedupe.py --report`
 lists the same-UPC, same-brand-and-sets and same-item candidates already in the store: acted on only on his word.
 
+A draft never published that the owner does not want sold (2026-12-07): an entry in `<shop>/held_by_owner.json`
+with his reason (placement holds it, [PLACEMENT.md](PLACEMENT.md)); a published one is withdrawn.
+
 ## 3. Never
 
 - Use browser, extension or computer-use tools on Naver or Shopify pages during a job; write to Shopify by any
