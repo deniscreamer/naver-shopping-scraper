@@ -165,7 +165,8 @@ SIZE_KINDS = {
 }
 UNFOLDED = re.compile(r"펼친|전개|unfolded", re.I)
 FOLDED = re.compile(r"접은|접이|folded", re.I)
-COSMETIC_GROUP = re.compile(r"색상|컬러|칼라|color|colour|디자인|design", re.I)
+COSMETIC_GROUP = re.compile(r"색상|컬러|칼라|color|colour|디자인|design|향|scent|fragrance", re.I)
+# 향 / 향기 (2026-12-06, the candles of 50003353, the owner's yes): a scent changes no size, as a colour does not
 SHOE_NAME = re.compile(r"골프화|운동화|슈즈|신발|스파이크|shoes?", re.I)
 HEADING_END = re.compile(r"세트|구성|(?<![a-z])set(?![a-z])|총|포함|스펙|spec", re.I)
 
@@ -819,12 +820,17 @@ WHOLE_KIT = re.compile(r"풀\s*세트|full\s*set|캐디\s*백|골프\s*백|스�
                        re.I)
 
 
+# a number that only numbers a value before its Korean word ("1.화이트", "1. 블랑쉬", "특대필라 01-후레시에어", the
+# candles of 2026-12-06): no count, no composition; "7-PW", "10.5도", "4스틸" keep theirs
+VALUE_INDEX = re.compile(r"(?<![\d.])\d{1,2}\s*[.)\-]\s*(?=[가-힣])")
+
+
 def _colour_only(options):
     groups = [g for g in (options or {}).get("option_groups") or [] if g.get("type") not in ("CUSTOM", "SIMPLE")]
     variants = [v for v in (options or {}).get("variants") or [] if v.get("options")]
     if len(variants) < 2 or not groups or not all(COSMETIC_GROUP.search(g.get("name") or "") for g in groups):
         return False
-    return not any(NOT_A_COLOUR.search(o) for v in variants for o in v["options"])
+    return not any(NOT_A_COLOUR.search(VALUE_INDEX.sub("", o)) for v in variants for o in v["options"])
 
 
 def _bind_values(value, weights, binding, options, review, place):

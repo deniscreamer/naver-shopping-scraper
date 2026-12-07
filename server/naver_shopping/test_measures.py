@@ -904,3 +904,36 @@ def test_a_product_weight_beside_a_length_stays(value, expected):
     """2026-11-28 review (made up): the pair needs a body weight (35-120 kg) right after a height; a product's
     weight stays."""
     assert grams(text([value])) == expected
+
+
+CANDLE = {"name": "초/향초", "path": ["가구/인테리어", "인테리어소품", "아로마/캔들용품", "초/향초"]}
+LABEL = "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)"
+
+
+def groups(names, *variants):
+    return {"option_groups": [{"name": n, "type": "COMBINATION"} for n in names],
+            "variants": [{"id": str(i), "options": list(v)} for i, v in enumerate(variants)]}
+
+
+@pytest.mark.parametrize("name, options, grams", [
+    ("캔들백화점 소이캔들 특 대용량 향초 선물 라벤더 1000ml 캔디 캔들",                              # 4508672223
+     groups(["캔들향선택"], ["라벤더"], ["베이"]), 1000),
+    ("르미에 600g 대용량 필라 캔들 아로마 향초",                                                    # 5569649053
+     groups(["01.향 선택"], ["특대필라 01-후레시에어-담배냄새제거"], ["특대필라 02-라벤더"]), 600),
+    ("크리스마스 테디베어 곰돌이 캔들",                                                              # 7644215491
+     groups(["테디베어캔들 컬러 선택", "향"], ["1.화이트", "1. 블랑쉬"], ["2.브라운", "4. 피오니&블러쉬스웨이드"]), 70),
+])
+def test_scent_variants_share_an_unnamed_line(name, options, grams):
+    """2026-12-06 (the candles of 50003353, the owner's yes): variants that differ by scent (향, 향기) are one
+    product as colours are, and a number that only numbers a value ("1.화이트", "특대필라 01-후레시에어") counts
+    nothing: the notice's net weight is the product's, not context."""
+    out = notice(LABEL, f"{grams}g", name=name, category=CANDLE, options=options)
+    c = one(out)
+    assert (c["value"]["min"], c["binding"]) == (grams, {"scope": "product", "variant_ids": []})
+
+
+def test_shape_variants_keep_an_unnamed_line_as_context():
+    """4566936876: 15 shapes of 45-205 g with scents; the one line is no shape's own."""
+    options = groups(["모양", "향 선택"], ["큐브", "블랙베리 앤 베이"], ["오각뿔", "뉴잉페"])
+    assert one(notice(LABEL, "140g", name="오브제 캔들 큐브", category=CANDLE, options=options))["binding"]["scope"] \
+        == "context"

@@ -13,6 +13,7 @@ from bottle import request, response, route
 
 import config
 import ext_listing
+import ext_category_tab
 import ext_listing_tab
 import ext_product
 import ext_store
@@ -155,7 +156,8 @@ for _path, _schema, _impl, _paginated in ENDPOINTS:
 
 LISTING_PATHS = ("/listings", "/listings/<job_id>", "/listings/<job_id>/products",
                  "/listing-tabs", "/listing-tabs/<tab_id>", "/listing-tabs/<tab_id>/next",
-                 "/listing-tabs/<tab_id>/specs")
+                 "/listing-tabs/<tab_id>/specs", "/category-tabs", "/category-tabs/<tab_id>",
+                 "/category-tabs/<tab_id>/page", "/category-tabs/<tab_id>/specs")
 
 
 def listings_start():
@@ -230,6 +232,40 @@ for _prefix in ("", "/" + SITE):
     route(_prefix + "/listing-tabs/<tab_id>", method="DELETE")(listing_tab_close)
     route(_prefix + "/listing-tabs/<tab_id>/next", method="POST")(listing_tab_next)
     route(_prefix + "/listing-tabs/<tab_id>/specs", method="GET")(listing_tab_specs)
+
+
+# ---- held seller-category tabs (ext_category_tab, 2026-12-06): as the listing tabs, never cached ----
+
+def _category_tab_call(label, schema_cls, tab_id, impl):
+    if not ext_category_tab.TAB_ID.match(tab_id or ""):
+        return json_response({"error": f"Invalid category tab id {tab_id[:40]!r}: expected YYYYMMDD-HHMMSS-xxxx"}, 400)
+    return call(label, schema_cls, impl)
+
+
+def category_tab_open():
+    return call("category-tabs", schemas.CategoryTabOpenSchema, ext_category_tab.open_tab)
+
+
+def category_tab_page(tab_id):
+    return _category_tab_call("category-tabs/page", schemas.CategoryTabPageSchema, tab_id,
+                              lambda page: ext_category_tab.page(tab_id, page))
+
+
+def category_tab_specs(tab_id):
+    return _category_tab_call("category-tabs/specs", schemas.ListingTabSpecsSchema, tab_id,
+                              lambda product: ext_category_tab.specs(tab_id, product))
+
+
+def category_tab_close(tab_id):
+    return _category_tab_call("category-tabs", schemas.ListingTabSchema, tab_id,
+                              lambda: ext_category_tab.close(tab_id))
+
+
+for _prefix in ("", "/" + SITE):
+    route(_prefix + "/category-tabs", method="POST")(category_tab_open)
+    route(_prefix + "/category-tabs/<tab_id>", method="DELETE")(category_tab_close)
+    route(_prefix + "/category-tabs/<tab_id>/page", method="POST")(category_tab_page)
+    route(_prefix + "/category-tabs/<tab_id>/specs", method="GET")(category_tab_specs)
 
 
 # ---- the captcha the adapter waits on (read by scripts/captcha_watch.py) ----------------------

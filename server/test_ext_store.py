@@ -375,6 +375,19 @@ def test_a_smartstore_s_products_are_in_the_query_state():
     assert len(products) == 58 and products[0]["link"].startswith("https://smartstore.naver.com/seragio/products/")
 
 
+def test_query_key_array_undefined_does_not_hide_homepage_cards():
+    """2026-12-05: 247candle had 14 rendered cards, but undefined in queryKey hid the entire query state."""
+    products = parsers.parse_store_page_listing(page("store_query_undefined.html"))["products"]
+    assert len(products) == 1 and products[0]["id"] == "8767665712"
+    assert products[0]["link"].startswith("https://smartstore.naver.com/247candle/products/")
+
+
+def test_undefined_values_are_normalized_without_changing_quoted_product_text():
+    value = 'a :undefined [undefined] \\"undefined\\"'
+    html = 'window.__PRELOADED_STATE__=' + json.dumps({"name": value})[:-1] + ',"values":[undefined,{"x":undefined}]}'
+    assert parsers.parse_state(html) == {"name": value, "values": [None, {"x": None}]}
+
+
 @pytest.mark.parametrize("state", ["null", "[]", "5", '{"channel":{"channelUid":"u"},"categoryMenu":{"firstCategories":'
                                    '[{"id":[1],"mappingConfig":{"mappingType":"PRODUCT","mappingContent":7}}],'
                                    '"storeCategoryTree":{"subCategories":[{"id":[1]}]}}}'])

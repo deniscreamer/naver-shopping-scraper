@@ -1144,6 +1144,17 @@ class ListingTab(TypedDict):
     results: list[ListingRow]
 
 
+class CategoryTab(TypedDict):
+    """POST /category-tabs and POST /category-tabs/<id>/page (ext_category_tab, 2026-12-06): one page of the held
+    seller-category tab, its products and pagination as /stores/page gives them."""
+    id: str
+    link: str
+    page: int
+    opened_via: Literal["category_sheet", "store_sheet"]
+    products: list[StorePageProduct]
+    pagination: StorePagePagination | None
+
+
 class ListingTabClosed(TypedDict):
     """DELETE /listing-tabs/<id> (ext_listing_tab.close): idempotent, an unknown id is closed too."""
     id: str

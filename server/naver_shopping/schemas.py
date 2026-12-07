@@ -249,6 +249,16 @@ class ListingTabSchema(BaseSchema):
     """next / close take no params (the tab id is in the path)."""
 
 
+class CategoryTabOpenSchema(BaseSchema):
+    store = StorePageRefField(metadata={
+        "description": "a seller category link of the taxonomy tab (<store link>/category/<id>, cp=N for page N)"})
+
+
+class CategoryTabPageSchema(BaseSchema):
+    page = fields.Integer(required=True, validate=validate.Range(min=1, max=1000),
+                          metadata={"description": "the category's page to turn to (1-based)"})
+
+
 class ListingTabSpecsSchema(BaseSchema):
     product = ProductRefField(metadata={
         "description": "the product whose card is clicked in the listing tab: a link or id from its batch"})

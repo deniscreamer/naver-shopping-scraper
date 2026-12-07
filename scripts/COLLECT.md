@@ -9,7 +9,7 @@ the shop check, the examples, the answer types and listing harvests. All calls g
 ## How to use
 
 Start the server first (`.venv/bin/python server/run.py`). Examples 7-10, 14, 15 and 99, and every
-`/products/specs` or listing read, also need Chrome open with the adapter (`example_01` shows
+`/products/specs`, live store-page or listing read, also need Chrome open with the adapter (`example_01` shows
 `extension: connected`). From the repo root:
 
 ```sh
@@ -22,6 +22,7 @@ Start the server first (`.venv/bin/python server/run.py`). Examples 7-10, 14, 15
 
 | Task | Section |
 |---|---|
+| Inspect a seller store from the Sheet, read categories/products, keep artifacts | [Store surveys and artifacts](#store-surveys-and-artifacts) |
 | Which script or client method to start from | [Examples: start here](#examples-start-here) |
 | A product's details: the backend record or the page (`/products/specs`) | [Product details: two ways](#product-details-two-ways) |
 | Options: free / paid / sold-out variants, text options, add-ons | [Product options](#product-options) |
@@ -56,6 +57,128 @@ What a call can answer, and what to do (`ApiError(status, error, errors)`; full 
 A shape change updates the type in `naver_types.py`, its fixture and the client method together (R-TYPE in
 [server/docs/DEVELOPMENT_RULES.md](../server/docs/DEVELOPMENT_RULES.md)). Tests never hit the network. Never use the
 session's browser tools on Naver during a job ([OWNER_RULES.md](OWNER_RULES.md) section 3).
+
+## Store surveys and artifacts
+
+Use this for "open this seller store", "read its categories and products" and "check the next store in the Sheet".
+It is a read of Naver, not a collection/publish job for one of our Shopify shops. Do not start `job.py new`,
+translate, publish or edit the Sheet for this request. The contract is
+[ENDPOINTS.md, store routes](../server/docs/ENDPOINTS.md#storespage-beta-the-owners-chrome).
+
+Before a live read, check `curl -s localhost:8000/health` (`extension: connected`) and
+`.venv/bin/python scripts/job.py status` (`no runner`). Chrome must be open with adapter 0.4.7+.
+The server opens a visible tab in the owner's everyday Chrome, reads the configured Sheet, matches the Naver
+host/slug, clicks the actual link, reads the destination and closes its tab. It is not a headless read.
+
+`NAVER_STORE_SHEET_URL` selects the list and tab (`gid`); an ordinary Google Sheets edit link works. Empty/unset
+uses the original list. Set it in the server's environment or repo-root `.env` and restart the server; changing
+the Sheet after adapter 0.4.7 needs no extension edit/reload. Never print `.env` or credentials. Setup:
+[SETUP.md, Store-list entry](../SETUP.md#store-list-entry-adapter-047).
+
+Choose the route by the evidence needed:
+
+| Need | Typed client method | Meaning |
+|---|---|---|
+| The opened page, full category tree and its product records | `api.store_page(entry_url)` | `/stores/page`, never cached; preferred first read |
+| Only the live category tree | `api.store_categories(store_url, live=True)` | `/stores/categories?live=true`, cached 24 h, keyed by store and Sheet URL; a cache hit opens no tab |
+| Parse a page previously saved by hand | `api.store_categories(store_url)` | default `live=False`; reads `server/output/store-pages/<slug>.html`, does not visit Naver or consult the Sheet |
+| A store's popular/best product sample | `api.store_products(store_url, list="best", period="weekly")` | `/stores/products`, a sample; not the store's full catalog |
+
+Use the actual entry URL from the Sheet, including its category path and `cp` if present. For example, the
+2026-12-05 Wiggle Wiggle link opened `LIVING → 생활소품`, not the homepage: five products there did not mean five
+in the whole store. `store.link` is the canonical store address; do not rebuild links from `store.slug`
+(`wiggle-wiggle` was returned for a link containing `wigglewiggle`).
+
+### Save the first read
+
+Use a new local run directory; do not overwrite a prior survey. From the repo root, set `entry_url` to the actual
+listed store/category link and run:
+
+```sh
+entry_url='https://smartstore.naver.com/cellardoor'
+mkdir -p scripts/output/store-surveys
+survey_dir=$(mktemp -d "scripts/output/store-surveys/$(date -u +%Y%m%dT%H%M%SZ)-XXXXXX")
+PYTHONPATH=scripts .venv/bin/python - "$entry_url" "$survey_dir/page.json" <<'PY_STORE'
+import json
+import sys
+from pathlib import Path
+from naver_api_client import NaverApiClient
+page = NaverApiClient().store_page(sys.argv[1])
+Path(sys.argv[2]).write_text(json.dumps(page, ensure_ascii=False, indent=2), encoding="utf-8")
+print(page["read_at"], page["url"], "products:", len(page["products"]), "html:", page["saved_to"])
+PY_STORE
+```
+
+This saves the full response, including `categories`, `products`, `pagination`, `read_at`, `saved_to` and rendered
+`html`. If the call fails, do not report the directory as a successful survey; inspect the status/body first.
+For a short one-page preview instead,
+`.venv/bin/python scripts/store_preview.py "$entry_url" > "$survey_dir/preview.json"` is available.
+On a category URL its preview includes only the
+selected category row, not the full menu; use `store_page()` above when the whole tree is needed.
+
+### Paced homepage survey batch
+
+`store_survey.py --plan <inventory.json> --out <run folder> --delay 150` reads only new Naver homepages and
+saves their full category trees and featured products. The local inventory is `{sheet, entries: [{n, name,
+entry_url, existing?}]}`; preserve each Sheet entry URL and add `existing` only for an identified prior JSON
+artifact of that same store. An entry category is used by the server's Sheet flow, but this batch requests the
+store homepage. The batch does not crawl categories/PDPs or analyze merchandise.
+
+The delay must be 120–180 seconds, measured after each attempted store read, including a failed visit; its
+persisted deadline is honored on resume. Run the same command against the same plan/output to continue after
+an interruption; it skips recorded rows. Do not resume an upstream wall without the owner's authorization.
+The runner holds a local lock, checks `job.py status --json` before every visit, and stops if a job runs or the
+adapter is disconnected/busy, a wall appears, or a request fails other than 404. A 404 is recorded and the next
+store still waits. The client does not rapidly retry 502 responses in this batch.
+
+Each `stores/<n>-<slug>/` contains `page.json`, `store.html`, `categories.json`, `categories-flat.json` and
+`products.json`. `plan.json`, atomic `state.json` and append-only `events.jsonl` preserve the queue and outcomes.
+Existing results are referenced, not overwritten; external-domain entries are `external_pending` for a separate
+browser read. `naver_done` means the Naver queue was processed, not that every store succeeded or that external
+sites were read. Retain the raw response when repairing extraction from saved HTML; write a distinct corrected
+artifact and record its lineage and reparse time. An empty homepage product list is not proof of an empty catalog. Check each outcome and any remaining pending entries before reporting readiness.
+
+### Coverage and additional pages
+
+- A homepage's `products` are the widgets' unique products, not a full catalog; `pagination` is null.
+- A category page's products are that listing page. Menu `product_count`/`products` are seller mappings;
+  they can overlap and include IDs absent from the current listing. They are not an inventory total.
+- Flatten all `children` recursively to inspect the menu. Keep the seller's menu separate from each product's
+  Naver `category.path` and `category.path_ids`.
+- For a complete selected category, use its returned `link` (do not append a second `?cp=`):
+
+```sh
+# Set category_url to a category link returned by the first read.
+.venv/bin/python scripts/store_preview.py "$category_url" --all-pages > "$survey_dir/category.json"
+```
+
+The collector starts at `cp=1` itself. Check its exit code, `complete`, `stop_reason`, `total_count`,
+`unique_product_count`, and each requested versus actual page. Exit 1 still writes a partial JSON report;
+a repeated first page is `unexpected_page`, not successful pagination. Do not retry that loop manually.
+To survey the whole store, visit relevant returned category links sequentially within the requested scope,
+deduplicate products by `id`, and compare with an explicit all-products listing total if available. A union
+without a trustworthy total has unproven coverage. Report which pages were read and what remains unchecked.
+Count `SALE` and `OUTOFSTOCK` separately. Listing records include prices, delivery, review stats and image URLs;
+full PDP options, description and downloaded image files require separate, explicitly scoped collection.
+
+### What persists
+
+The server automatically writes rendered HTML to `server/output/ext-store/<local-date-time>-<slug>/store.html`;
+follow the returned `saved_to`, rather than reconstructing the path from UTC `read_at`. It does not automatically
+archive its JSON response. A preview prints JSON to stdout; the redirection/file write above preserves it.
+`page.json` and `category.json` are consumer artifacts, not a shared/upserted store catalog or a resumable job.
+Both output trees are gitignored: neither raw HTML nor survey JSON is included in a commit/push. They stay on
+this Mac until separately backed up (OPERATIONS.md, Backup). Keep raw pages outside git; small sanitized test
+fixtures have a different purpose. A survey report should link its JSON and HTML folder and state its scope,
+counts, availability and coverage limitations.
+
+Store-specific errors override generic triage: 404 `not in the store list` means no matching host/slug in the
+selected Sheet, not that the store disappeared. 404 `requested page has no matching link` means the listed
+entry loaded but the requested destination could not be reached through its links. A 503 naming
+`NAVER_STORE_SHEET_URL`, `source page changed` or an unknown `links` operation needs configuration/adapter
+repair first; do not blindly retry it as a passing Naver error. `store list unavailable` may be a Sheet access,
+rendering or sign-in problem; check that exact Sheet in Chrome and the adapter version. Preserve the existing
+409 busy and 503 `wall:` handling; more: skill `api-error-triage`.
 
 ## Examples: start here
 
@@ -390,21 +513,6 @@ description))`, then `choose_variants` / `variant_measures` and the transform (e
 patterns found this way go to the regression fixtures (server DEVELOPMENT_RULES R-TEST-5) and to
 [SELLER_DATA.md](SELLER_DATA.md).
 
-## Measurements
-
-The check run of 2026-11-05..07 ([Checking a run against product pages](#checking-a-run-against-product-pages)),
-medians: a product 58-73 s to collect (the page read 48-50 s, details 4-7 s, reviews 0.4 s, gallery 1-3 s,
-review photos 4.5-11 s); a `/products/page` read 48 s (38-194); a batch of 5 with its pages ~10-12 min; 40 products
-~64 min; keep + transform ~0.2 s. Reading the page by the product's name first (not the listing's query) took the
-page read from 74 s to 48 s and 40 products from 61 to 45 min.
-
-Other measurements stay at their rule: photo renditions ([Product photos](#product-photos), 2026-11-01), the
-harvest's cost ([Listing harvest](#listing-harvest-harvest_listingpy), 2026-11-01), the reviews' cost
-([Reviews: two ways](#reviews-two-ways)).
-
-## History
-
-- 2026-11-16: split from scripts/README.md (history before: `git log --follow scripts/README.md`).
 ## Seller categories from the taxonomy tab, and the listing lens
 
 The owner's taxonomy tab (`NAVER_CATEGORY_SHEET_URL`, default «Таксономия v2» of the store-list Sheet, 2026-12-06)
@@ -431,3 +539,18 @@ summary line per category and the page path. Open it in a browser (thumbnails lo
 - amber: used or B-grade (`б/у или уценка`), a status other than SALE, a Naver category with no price rule;
 - blue: a set or N-pack (sold as is, title the count), a product filed under another seller category too.
 
+## Measurements
+
+The check run of 2026-11-05..07 ([Checking a run against product pages](#checking-a-run-against-product-pages)),
+medians: a product 58-73 s to collect (the page read 48-50 s, details 4-7 s, reviews 0.4 s, gallery 1-3 s,
+review photos 4.5-11 s); a `/products/page` read 48 s (38-194); a batch of 5 with its pages ~10-12 min; 40 products
+~64 min; keep + transform ~0.2 s. Reading the page by the product's name first (not the listing's query) took the
+page read from 74 s to 48 s and 40 products from 61 to 45 min.
+
+Other measurements stay at their rule: photo renditions ([Product photos](#product-photos), 2026-11-01), the
+harvest's cost ([Listing harvest](#listing-harvest-harvest_listingpy), 2026-11-01), the reviews' cost
+([Reviews: two ways](#reviews-two-ways)).
+
+## History
+
+- 2026-11-16: split from scripts/README.md (history before: `git log --follow scripts/README.md`).

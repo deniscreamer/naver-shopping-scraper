@@ -4,7 +4,7 @@
 // cursors); this only reads what comes back. No site logic here.
 // A pattern is a list of parts the URL must all contain.
 (() => {
-  const PATTERNS = [["/ns/v1/"], ["/channels/", "/products/"]];
+  const PATTERNS = [["/ns/v1/"], ["/channels/", "/products/"], ["/channels/", "/categories/", "/products?"]];
   const TAG = "__naverScrapCapture";
   const wanted = (url) => PATTERNS.some((parts) => parts.every((p) => String(url || "").includes(p)));
   const post = (url, status, body) => {

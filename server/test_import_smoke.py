@@ -35,5 +35,6 @@ def test_routes_mounted():
     for path in routes.LISTING_PATHS:
         assert path in rules and "/" + routes.SITE + path in rules
     assert routes.CAPTCHA_PATH in rules and "/" + routes.SITE + routes.CAPTCHA_PATH in rules
-    # 16 endpoints + 3 listing paths + 4 listing-tab paths + /captcha at both prefixes, plus / and /health
-    assert len(rules) == 2 * (len(routes.ENDPOINTS) + len(routes.LISTING_PATHS) + 1) + 2 == 50
+    # 16 endpoints + 3 listing paths + 4 listing-tab paths + 4 category-tab paths + /captcha at both prefixes, plus
+    # / and /health
+    assert len(rules) == 2 * (len(routes.ENDPOINTS) + len(routes.LISTING_PATHS) + 1) + 2 == 58

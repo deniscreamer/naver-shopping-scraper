@@ -1,6 +1,7 @@
 ---
 name: extension
-description: The owner's Chrome adapter (extension/, the bridge ws://127.0.0.1:8765) behind /products/specs, /products/page, /stores/page, /listings and /listing-tabs: install or reload it, read /health `extension` (connected / disconnected / off), a held listing tab or a dead scroll's tab, the product page read, what a job does when the extension drops (job.py wait_service, RECONNECT_S), its messages and errors. Use for "расширение не подключено", "extension disconnected", "перезагрузи расширение", "Chrome закрыт", "вкладка листинга висит", "adapter busy", "listing tab gone", or when a job prints `waiting up to 15 min for the server and the extension`.
+description: >-
+  The owner's Chrome adapter (extension/, the bridge ws://127.0.0.1:8765) behind /products/specs, /products/page, /stores/page, /listings and /listing-tabs: install or reload it, read /health `extension` (connected / disconnected / off), a held listing tab or a dead scroll's tab, the product page read, what a job does when the extension drops (job.py wait_service, RECONNECT_S), its messages and errors. Use for "расширение не подключено", "extension disconnected", "перезагрузи расширение", "Chrome закрыт", "вкладка листинга висит", "adapter busy", "listing tab gone", or when a job prints `waiting up to 15 min for the server and the extension`.
 ---
 
 # The Chrome adapter (extension)
@@ -13,12 +14,21 @@ access across their network.
 |---|---|
 | Install once, reload after a change in `extension/`, the ops, what Chrome shows | `extension/README.md` "Install (once)", "Ops", "Safety" |
 | Connect, call, read an answer | `server/docs/EXTENSION.md` "How to use", "Run" |
+| Store-entry Sheet, generic link operations, visible store-page tabs | EXTENSION.md "Store page (`/stores/page`)"; COLLECT.md "Store surveys and artifacts" |
 | The listing walk, the product page read, the held tab | EXTENSION.md "How it works", "Product page specs (`/products/specs`)", "Held listing tab (`/listing-tabs`)" |
 | Interactive verification, access-restriction page, the worker restarted, fragile points | EXTENSION.md "Effects and limits" |
 | Routes, params, status codes, client policy | `server/docs/ENDPOINTS.md` "Errors (`routes.call`)", "Held listing tabs (beta): `/listing-tabs`", "`GET /captcha`: the captcha the adapter waits on" |
 | A job's lines about the extension or the tab | `scripts/JOB_AGENT.md` "What stops, and who acts", "4. Stop and resume" |
 | Any error body | skill `api-error-triage` |
 | Changing the adapter or `ext_*.py` | skill `server-change`; DEVELOPMENT_RULES "R-EXT: the extension transport (beta)" |
+
+## Store-entry configuration
+
+Adapter 0.4.7+ supports the Sheet selected by the server's `NAVER_STORE_SHEET_URL` (edit link and `gid` accepted).
+After that upgrade, changing the Sheet needs a server restart, not an extension edit/reload. The browser must be
+able to read the selected Sheet. Live store reads click an actual listed link; they can open a category, not the
+homepage. Store surveys and artifact handling belong to `collect-api` (COLLECT.md "Store surveys and artifacts").
+A `connected` health value alone does not prove the adapter version, Sheet access, or a completed store read.
 
 ## Procedure
 

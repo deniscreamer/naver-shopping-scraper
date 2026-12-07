@@ -407,6 +407,10 @@ surfaces.
 
 ### 13.2 Store pages and brand product pages (curl)
 
+- 2026-12-05: embedded `__QUERY_STATE__` queryKey arrays can contain unquoted `undefined` (247candle and
+  linden_candle: 14 / 50 rendered homepage cards). `parsers.parse_state` normalizes these tokens in objects and
+  arrays while preserving quoted text; a trimmed real query capture is replayed offline.
+
 - 2026-12-04 (adapter): the owner's store entry link showed a redirect notice for cellardoor. Adapter 0.4.5 follows the exact store link on that notice.
 - 2026-12-05: live store reads first check the owner's Google Sheet HTML view (same-origin table frame), then click its actual store anchor; absent stores are 404, without direct navigation. Adapter 0.4.6 (`ext_store`).
 

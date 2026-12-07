@@ -9,7 +9,7 @@
 // Only tabs this extension opened (or that they opened) can be driven.
 
 const BRIDGE_URL = "ws://127.0.0.1:8765";
-const VERSION = "0.4.7";
+const VERSION = "0.4.9";
 const KEEPALIVE_MS = 20000;          // an active WebSocket keeps the MV3 worker alive
 const MAX_CAPTURES = 300;            // per tab
 
@@ -210,6 +210,11 @@ const OPS = {
       if (fresh.length) { newTabId = fresh[0].id; owned.add(newTabId); }
     }
     return { x: Math.round(x), y: Math.round(y), newTabId };
+  },
+
+  async back({ tabId }) {                      // the browser's Back (a category tab after a product read, 0.4.9)
+    await chrome.tabs.goBack(tabId);
+    return true;
   },
 
   async type({ tabId, text, minDelayMs = 90, maxDelayMs = 260 }) {

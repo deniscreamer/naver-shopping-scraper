@@ -11,6 +11,10 @@ webhook (`notify.py`). ShopNShip's public shipping calculator is asked by hand o
 
 ## How to use
 
+For a seller-store survey from the configured Sheet, use skill `collect-api` and
+[COLLECT.md, Store surveys and artifacts](COLLECT.md#store-surveys-and-artifacts): picking live/saved routes,
+`NAVER_STORE_SHEET_URL`, preserving JSON/HTML, pagination and proving coverage.
+
 Run `.venv/bin/python scripts/store_preview.py '<store or category URL>'` to inspect one page through the local API.
 A SmartStore or brand homepage returns its menu and featured products. A direct category link reads only the requested
 page of that category, with the actual pagination and product records. `saved_to` identifies the HTML for comparison.
@@ -24,6 +28,7 @@ first; what waits for the owner: [OWNER_RULES.md](OWNER_RULES.md).
 
 | Task | Skill | Doc |
 |---|---|---|
+| Inspect a Naver seller store, its categories/products, and save a survey | `collect-api` | [COLLECT.md](COLLECT.md#store-surveys-and-artifacts) |
 | Start or watch a job, the "Запусти scroll" shorthand | `run-a-job` | [JOB_AGENT.md](JOB_AGENT.md), [DEDUPE.md](DEDUPE.md) |
 | Review drafts or a section by eye | `visual-review` | [LENSES.md](LENSES.md) |
 | Why is a product missing, held, a draft, withdrawn, odd | `product-trace` | the shop's files (read only); the codes: [TRANSFORM.md](TRANSFORM.md#held-codes) "Held codes" |
@@ -93,6 +98,8 @@ Every `scripts/*.py`, by stage; a test of one module is in the pattern row at th
 | `captcha_watch.py` | Reports a Naver captcha the adapter waits on (reads `/captcha`): one line per new captcha / solved / timed out; independent of any collection |
 | `notify.py` | A job's stop / done notice to the owner (`job.py` main, 2026-11-16): a copy of `server/notify.py` (`NAVER_NOTIFY_WEBHOOK`, else a macOS notification, never raises); `conftest.py` replaces it in every test |
 | **The API and collection** | |
+| `store_survey.py` | Resumable homepage-products/category-tree batch from a saved Sheet inventory, 120–180 s between stores, per-store JSON/HTML and progress journal; COLLECT.md "Paced homepage survey batch" |
+| `store_preview.py` | One store/category page or `--all-pages` for a selected category; stdout JSON, partial report + exit 1 if incomplete; see COLLECT.md "Store surveys and artifacts" |
 | `naver_api_client.py` | `NaverApiClient` (`get`, `pages`, `health`) and `ApiError` |
 | `naver_types.py` | The API's answers as TypedDicts (no runtime code), from real answers captured live 2026-11-01 (`fixtures/*.json`) and the server's parsers; a shape change updates type + fixture together (COLLECT.md, Response types) |
 | `naver_images.py` | Downloads the photos the API linked (gallery, review photos, avatars) from Naver's image CDN with plain HTTP and saves them as the store's WebP (see COLLECT.md, Product photos) |

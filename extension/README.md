@@ -30,7 +30,8 @@ the server log prints `ext-bridge: extension connected (v<version>)` once it con
 | `click {tabId, selector}` | mouse move + click (debugger input); returns `newTabId` if a tab opened |
 | `type {tabId, text}` / `key {tabId, key}` | key-by-key text; Enter / Escape / Tab |
 | `scroll {tabId, dy}` | mouse wheel (debugger input) |
-| `captures {tabId, pattern}` | the page's own answers copied since the last call: `/ns/v1/` (listing) and `/channels/` + `/products/` (a product page's product answer) |
+| `back {tabId}` | the browser's Back in that tab (a category tab after a product read, 0.4.9) |
+| `captures {tabId, pattern}` | the page's own answers copied since the last call: `/ns/v1/` (listing), `/channels/` + `/products/` (a product page's product answer) and `/channels/` + `/categories/` + `/products?` (a seller category page's products, 0.4.8) |
 | `screenshot {tabId}` | PNG data URL (debugger) |
 
 ## Safety

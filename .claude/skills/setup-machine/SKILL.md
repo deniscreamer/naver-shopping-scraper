@@ -1,6 +1,7 @@
 ---
 name: setup-machine
-description: Bring a new Mac to "ready to work" or find why nothing starts: the venv and requirements, Google Chrome, .env (names only), the adapter in the operator's Chrome, server/run.py, /health, and scripts/check_setup.py (--live prints READY). Use on a fresh machine, after a clone or a Python / Chrome / pip upgrade, when the server will not start, /health says "extension" disconnected or off, check_setup prints FAIL or NOT READY, or the owner says "настрой машину", "новый мак", "ничего не запускается", "сервер не стартует", "расширение не подключается". After a Chrome or pip update on a machine that otherwise works: skill live-smoke.
+description: >-
+  Bring a new Mac to "ready to work" or find why nothing starts: the venv and requirements, Google Chrome, .env (names only), the adapter in the operator's Chrome, server/run.py, /health, and scripts/check_setup.py (--live prints READY). Use on a fresh machine, after a clone or a Python / Chrome / pip upgrade, when the server will not start, /health says "extension" disconnected or off, check_setup prints FAIL or NOT READY, or the owner says "настрой машину", "новый мак", "ничего не запускается", "сервер не стартует", "расширение не подключается". After a Chrome or pip update on a machine that otherwise works: skill live-smoke.
 ---
 
 # Set up a machine, or fix "nothing starts"
@@ -14,6 +15,7 @@ restate them. Never read or print `.env*` or a credentials file; name a variable
 | Clone, branch `develop`, access to the private repo | SETUP.md "1. Get the code" |
 | The venv, the requirements, the OCR models | SETUP.md "2. Python environment"; server/README.md "Install" |
 | `.env`: which variable does what | SETUP.md "3. Per-machine settings (.env)"; `.env.example`; server/README.md "Environment variables" |
+| Select/change the store-entry Sheet (`NAVER_STORE_SHEET_URL`, `gid`, adapter 0.4.7+) | SETUP.md "Store-list entry"; COLLECT.md "Store surveys and artifacts" |
 | The translation keys (`scripts/translate_keys.py install`, `check`) | SETUP.md "3. Per-machine settings (.env)" |
 | Load or reload the adapter in the operator's Chrome | SETUP.md "5. Install the browser adapter into the operator's Chrome"; extension/README.md "Install (once)" |
 | Start the server, port, bind address, the Chrome window | SETUP.md "6. Start the server and connect"; server/README.md "Run", "macOS" |
@@ -46,6 +48,9 @@ What a row means (`check_setup.py` prints OK / WARN / FAIL; WARNs never block RE
   publication need it, and its path comes from the operator.
 - `API server reachable` FAIL: start `server/run.py`; WARN with two versions: restart the server on this checkout.
   A port in use: `lsof -nP -iTCP:8000 -sTCP:LISTEN` (or `PORT=...`; scripts then need `NAVER_API_URL`).
+- `store-list link script` FAIL: update/reload the adapter to 0.4.7+. `NAVER_STORE_SHEET_URL` FAIL: fix its Google
+  Sheets URL / numeric `gid` and restart the server; empty/unset keeps the default. These local checks do not prove
+  live Sheet access or that a store is listed; verify that with `/stores/page` when the task allows it.
 - `browser extension connected` FAIL `disconnected`: Chrome closed or adapter not loaded or not reloaded; wait ~30 s.
   `off`, or `bridge port 8765` FAIL: the bridge did not start (port 8765 taken, `lsof -nP -iTCP:8765`, or
   `websockets` missing); the server log says `extension bridge not started`.

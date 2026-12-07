@@ -12,6 +12,7 @@ interactive verification waits for the owner. DEVELOPMENT_RULES.md decision 2026
 The page's server-rendered state holds the store record, the category menu and some products
 (parsers.parse_store_categories, parse_store_page_listing); the HTML is saved as local evidence.
 """
+import json
 import os
 import time
 from datetime import datetime, timezone
@@ -32,6 +33,15 @@ OUTPUT_ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output",
 FULL_HTML = 8_000_000      # chars, as for a product page (ext_product)
 RENDER_TRIES = 8           # page reads, RENDER_WAIT_S apart, until the store state is there
 RENDER_WAIT_S = 2
+# 2026-12-06: a seller category's pages are buttons (no link to ?cp=N): page N is reached by clicking them on page 1
+# and its cards come from the page's own products answer, /v2/channels/<channel>/categories/<id>/products?page=N
+# (smartstore main.js, 2026-12-01 build; copied by extension/capture_main.js 0.4.8+)
+# (live 2026-12-06, anj_artworks: <a href="#" role="menuitem" data-shp-area-id="pgn" data-shp-contents-id="2">2</a>)
+PAGE_BUTTON = '[role="menuitem"][data-shp-area-id="pgn"][data-shp-contents-id="{n}"]'
+PRODUCTS_ANSWER = "/categories/"
+ANSWER_TRIES = 10          # RENDER_WAIT_S apart, for the clicked page's products answer
+BUTTON_TRIES = 5           # looks for the page buttons, a wheel down between them
+BUTTON_WHEEL_DY = 1500
 
 
 def _sheet_url(read=config.store_sheet_url):
@@ -138,16 +148,126 @@ def _sources(store, sheet):
     return out
 
 
+def _wanted_page(store):
+    """The category page a link asks for (cp), 1 for a store or a category's first page."""
+    if "/category/" not in store:
+        return 1
+    page = parse_qs(urlparse(store).query).get("cp", ["1"])[0]
+    return int(page) if page.isdigit() and int(page) > 0 else 1
+
+
+def _first_page(store):
+    return store.split("?", 1)[0] + "?cp=1"
+
+
+def _listing_answer(captures, n):
+    """The category listing of page n in the captured answers, or None: a dict with simpleProducts whose page is n."""
+    def find(node):
+        if isinstance(node, dict):
+            if isinstance(node.get("simpleProducts"), list):
+                yield node
+            for value in node.values():
+                yield from find(value)
+        elif isinstance(node, list):
+            for value in node:
+                yield from find(value)
+    for capture in captures:
+        if PRODUCTS_ANSWER not in (capture.get("url") or "") or capture.get("status") != 200:
+            continue
+        try:
+            body = json.loads(capture.get("body") or "")
+        except ValueError:
+            continue
+        asked = parse_qs(urlparse(capture["url"]).query)
+        for listing in find(body):
+            page = listing.get("page")
+            if page is None:
+                page = asked.get("page", [None])[0]
+            if str(page) == str(n):
+                # the API answer has no pageSize (live 2026-12-06): it is the request's own pageSize
+                size = listing.get("pageSize") or asked.get("pageSize", [None])[0]
+                return {**listing, "pageSize": size} if size is not None else listing
+    return None
+
+
+def _buttons(bridge, tab, numbers):
+    """The page buttons among `numbers` in sight, in their order. None at first (live 2026-12-06: right after a Back
+    from a product page the listing renders again): wheel down towards the buttons under the cards and look again."""
+    for attempt in range(BUTTON_TRIES):
+        if attempt:
+            bridge.call("scroll", tabId=tab, dy=BUTTON_WHEEL_DY)
+            time.sleep(RENDER_WAIT_S)
+        seen = [n for n in numbers
+                if (bridge.call("query", tabId=tab, selector=PAGE_BUTTON.format(n=n)) or {}).get("visible")]
+        if seen:
+            return seen
+    return []
+
+
+def _turn_to(bridge, tab, store, want, page, out_dir, current=1):
+    """From the category's page `current` in the tab (1: as opened), click its page buttons to page `want` (straight
+    to it when its button is in sight, else the one in sight nearest to it) and take that page's listing from the
+    products answer. -> the page with `listing_html`: the opened page's state carrying page `want`'s listing
+    (parsers.parse_store_page_listing reads it)."""
+    what = f"store {split_store_link(store)['slug']}: page {want}"
+    bridge.call("captures", tabId=tab, pattern=PRODUCTS_ANSWER)         # the shown page's own answers: dropped
+    listing = None
+    for _ in range(max(want, current)):
+        ahead = range(want, current, -1) if want > current else range(want, current)
+        seen = _buttons(bridge, tab, ahead)
+        if not seen:
+            raise ext_product.AdapterError(f"adapter error: {what}: no page button in sight after page {current}")
+        _check(bridge, tab, what, out_dir)
+        bridge.call("click", tabId=tab, selector=PAGE_BUTTON.format(n=seen[0]))
+        current, got = seen[0], list[dict]()
+        for attempt in range(ANSWER_TRIES):
+            time.sleep(RENDER_WAIT_S)
+            got += bridge.call("captures", tabId=tab, pattern=PRODUCTS_ANSWER) or []
+            listing = _listing_answer(got, current)
+            if listing is not None:
+                break
+        with open(os.path.join(out_dir, f"page-{current}-answers.json"), "w", encoding="utf-8") as f:
+            json.dump(got, f, ensure_ascii=False)                       # local evidence, gitignored
+        if current == want:
+            break
+    _check(bridge, tab, what, out_dir)
+    if listing is None or current != want:
+        raise ext_product.AdapterError(f"adapter error: {what}: its products answer did not come (saved to "
+                                       f"{out_dir})")
+    state = {**parsers.parse_state(page["html"]), "categoryProducts": listing}
+    landed = next((t.get("url") or "" for t in bridge.call("tabs") or [] if t.get("tabId") == tab), "")
+    return {**page, "url": landed or store, "listing_html": "window.__PRELOADED_STATE__=" + json.dumps(state)}
+
+
 def read_page(bridge, store, out_dir, sheet=None):
-    """Open the store's link in a tab of its own, read it (_read_store) and close that tab, whatever happened."""
+    """Open the store's link in a tab of its own, read it (_read_store) and close that tab, whatever happened. Page 2+
+    of a category: its page 1 is opened and the page buttons clicked (_turn_to)."""
+    tab = None
+    try:
+        tab, page = open_listing(bridge, store, out_dir, sheet)
+        return page
+    finally:
+        if tab is not None:
+            try:
+                bridge.call("tab_close", tabId=tab)
+            except ExtError:
+                pass
+
+
+def open_listing(bridge, store, out_dir, sheet=None):
+    """read_page's opening and read, the tab kept open -> (tab, page); the tab is closed when the opening fails
+    (ext_category_tab holds it between calls, 2026-12-06)."""
     os.makedirs(out_dir, exist_ok=True)
     what = f"store {split_store_link(store)['slug']}"
+    want, asked = _wanted_page(store), store
     tab = entry = None
     try:
         # 2026-12-05: the owner's sheet has visible store links in its htmlview's same-origin frame.
         # Read it afresh, check the exact host/slug, then click the anchor already on that page.
-        # 2026-12-06: the taxonomy tab lists category links (…/category/<id>, no cp: read as cp=1).
-        for source, exact, via in _sources(store, sheet):
+        # 2026-12-06: the taxonomy tab lists category links (…/category/<id>, no cp: read as cp=1); page 2+ of such a
+        # category opens its row (page 1) and clicks the page buttons (_turn_to). Elsewhere a cp link is read as is.
+        for source, exact, via in _sources(asked, sheet):
+            store = _first_page(asked) if want > 1 and via == "category_sheet" else asked
             tab = bridge.call("tab_open", url=source)["tabId"]
             entry = _find_link(_links(bridge, tab, source), store, exact)
             if entry is not None:
@@ -171,17 +291,20 @@ def read_page(bridge, store, out_dir, sheet=None):
             page = _read_store(bridge, tab, store, out_dir)
             if resolve_store_page(page["url"]) != store:
                 raise ext_product.AdapterError(f"adapter error: {what}: the requested category did not open")
-        return {**page, "opened_via": via}
-    except ext_listing.LoginGate as e:
-        raise ext_product.PageBlocked(f"wall: {what}: a login gate ({e})")
-    except ExtError as e:
-        raise ext_product.adapter_error(what, e)
-    finally:
+        if store != asked:
+            page = _turn_to(bridge, tab, asked, want, page, out_dir)
+        return tab, {**page, "opened_via": via}
+    except BaseException as e:
         if tab is not None:
             try:
                 bridge.call("tab_close", tabId=tab)
             except ExtError:
                 pass
+        if isinstance(e, ext_listing.LoginGate):
+            raise ext_product.PageBlocked(f"wall: {what}: a login gate ({e})")
+        if isinstance(e, ExtError):
+            raise ext_product.adapter_error(what, e)
+        raise
 
 
 def _read(store, sheet=None):
@@ -196,7 +319,8 @@ def store_page(store):
     Never cached: every call reads the page."""
     page = _read(store)
     record = page["record"]
-    listing = parsers.parse_store_page_listing(page["html"], is_category="/category/" in store)
+    listing = parsers.parse_store_page_listing(page.get("listing_html") or page["html"],
+                                               is_category="/category/" in store)
     return {"store": record["store"], "link": store, "url": page["url"], "title": page["title"],
             "categories": record["results"], **listing, "opened_via": page["opened_via"],
             "html": page["html"], "saved_to": page["saved_to"], "read_at": page["read_at"]}

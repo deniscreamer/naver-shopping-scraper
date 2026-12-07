@@ -22,7 +22,7 @@ CURRENCY = "KRW"
 _STATE_RE = re.compile(r"window\.__PRELOADED_STATE__\s*=\s*")
 _QUERY_STATE_RE = re.compile(r"window\.__QUERY_STATE__\s*=\s*")
 _TAG_RE = re.compile(r"<[^>]+>")
-_UNDEFINED_RE = re.compile(r":\s*undefined\b")
+_UNDEFINED_RE = re.compile(r'"(?:\\.|[^"\\])*"|\bundefined\b')
 
 
 # ---- small helpers -----------------------------------------------------------------
@@ -120,7 +120,10 @@ def parse_state(page_html, name_re=_STATE_RE):
     match = name_re.search(page_html or "")
     if not match:
         return {}
-    text = _UNDEFINED_RE.sub(":null", page_html[match.end():])
+    # 2026-12-05, 247candle / linden_candle: queryKey arrays also contain undefined.
+    # Match quoted strings as whole tokens so a product's literal text is never rewritten.
+    text = _UNDEFINED_RE.sub(lambda token: "null" if token[0] == "undefined" else token[0],
+                             page_html[match.end():])
     try:
         return _dict(json.JSONDecoder().raw_decode(text)[0])
     except (ValueError, IndexError):

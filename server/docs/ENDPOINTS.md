@@ -90,7 +90,7 @@ Every error body is JSON with an `error` string. `<label>` is the path without t
 | 400 | param validation failed (`schema_fields.load_query`) | `{"error": "Invalid parameters: <field>: <msg>; ...", "errors": {"<field>": ["<msg>", ...]}}` |
 | 400 | a `ValueError` raised while serving | `{"error": "<message>"}` |
 | 400 | Naver rejected the params (`BadRequest`, e.g. DataLab answering 500 to an impossible window) | `{"error": "naver-shopping rejected the request: <detail>"}` |
-| 404 | product / store / catalog / category does not exist (`NotFound`) | `{"error": "<message>"}` (or `"not found"`) |
+| 404 | product / store / catalog / category does not exist, or a store read cannot find the requested list entry/page link (`NotFound`; see store routes) | `{"error": "<message>"}` (or `"not found"`) |
 | 502 | upstream verification or refusal: captcha, login gate, 403/405/418/429/490 (`Blocked`) | `{"error": "naver-shopping blocked the request, retry later: <detail>"}` |
 | 502 | transport failure, upstream 5xx, empty answer, Chrome could not start (`UpstreamError`) | `{"error": "naver-shopping <label> failed: <detail>"}` |
 | 409 | the extension routes (`/products/specs`, `/stores/page`, `/stores/categories?live=true`, `/listing-tabs`): the adapter is busy (a listing job runs, a held listing tab, another read), or a listing tab's own call runs (`ext_product.AdapterBusy`) | `{"error": "the adapter is busy (<job id> \| listing tab <id> (since <at>); free it with DELETE /listing-tabs/<id>), retry when it is done"}`; `{"error": "listing tab <id> is busy with another call, retry when it is done"}` |
@@ -375,7 +375,10 @@ curl "http://localhost:8000/stores/details?store=dailyromantic"
 Transport: none by default. It then never reaches Naver: the owner opens the store's link in a browser and saves the page (Cmd+S) as
 `server/output/store-pages/<slug>.html`; any page of the store that carries its menu will do. Cache: 24 h per saved file
 (`STORE_CATEGORIES_CACHE`); a new save is read at once.
-With `live=true` Chrome opens the resolved store homepage through the same entry link as `/stores/page` on a cache miss, the answer is cached 24 h on its own and the errors are `/stores/page`'s.
+With `live=true`, a cache miss uses the Sheet entry flow of `/stores/page` to read the resolved store homepage;
+if the Sheet lists a category entry, reaching the homepage additionally needs its matching link on that store page.
+For reading the exact listed category plus the full menu, prefer `/stores/page` with that category URL.
+The category tree is cached 24 h; a cache hit opens no tab and does not reread the Sheet. Errors are `/stores/page`'s.
 Output: `{store: {id, uid, name, slug, link}, saved_at, count, results: [category]}`, `count` the top-level categories;
 `live=true`: `saved_at` null, plus `read_at`. Its cache key includes the normalized `NAVER_STORE_SHEET_URL`.
 A category: `{id, parent_id, name, level, is_all_products, link, product_count, products: [{id, link}],
@@ -400,14 +403,14 @@ in its read-only HTML view. Ordinary edit links are accepted; the selected `gid`
 clicks the matching link in that document (including its same-origin table frame). A Google redirect notice, if
 shown, is followed once using its actual destination link. A requested category/home page different from the listed
 entry is reached by a matching link on the store page; no direct-navigation fallback is used.
-404: the store is absent from the list, or the requested page has no matching store link. An unreadable list is
-503 `adapter error:`, not a missing store. Nothing is added to the sheet. The response's `link` remains the requested Naver destination.
-Never cached: every call reads the page.
 A category link (2026-12-06) is first looked up by its exact link (`cp` absent = 1) in the taxonomy tab from
 `NAVER_CATEGORY_SHEET_URL` (unset/empty: the owner's [«Таксономия v2»](https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=618180734)
 tab) and that row's link is clicked; that tab is closed and the store-list route above is used only when the
 taxonomy tab has no row for it. A store (home page) link never uses the taxonomy tab. A malformed
 `NAVER_CATEGORY_SHEET_URL` is a 503 `adapter error:`.
+404: the store is absent from the list, or the requested page has no matching store link. An unreadable list is
+503 `adapter error:`, not a missing store. Nothing is added to the sheet. The response's `link` remains the requested Naver destination.
+Never cached: every call reads the page.
 Output: `{store: {id, uid, name, slug, link}, link, url, title, categories: [category], products: [product record], pagination,
 opened_via (`category_sheet`: the taxonomy tab's row; `store_sheet`: the store list), html
 (the rendered DOM, up to 8 M chars), saved_to (the server's local evidence folder), read_at}`. A category is as in
@@ -429,8 +432,10 @@ jq '.products[] | {id, name, link, pricing, reviews, category}' /tmp/cellardoor-
 jq '.categories[] | recurse(.children[]) | {id, parent_id, level, name, link, product_count, naver_category_ids}' /tmp/cellardoor-page.json
 ```
 
-For a category page, pass a returned category link (including the desired page number) using
-`curl -G --data-urlencode "store=${category_link}?cp=1" http://localhost:8000/stores/page`.
+For a category page, pass the returned link as-is (including its existing `cp`, if any):
+`curl -G --data-urlencode "store=${category_link}" http://localhost:8000/stores/page`.
+For sequential pagination with completeness checks, use `scripts/store_preview.py --all-pages`; the consumer
+workflow and preservation of JSON/HTML are in [COLLECT.md, Store surveys and artifacts](../../scripts/COLLECT.md#store-surveys-and-artifacts).
 The menu IDs identify seller-defined categories. Product records carry the Naver classification under
 `category.path_ids` and `category.path`. A null menu product count means the page supplies no explicit product list.
 To verify tree coverage, compare the returned IDs and parent-child relationships to the nested
@@ -726,6 +731,27 @@ curl -X DELETE "http://localhost:8000/listing-tabs/<id>"
 
 Client: `NaverApiClient.listing_tab_open / listing_tab_next / listing_tab_specs / listing_tab_close`; types
 `ListingTab`, `ListingTabClosed` (`scripts/naver_types.py`).
+
+### Held seller-category tabs (beta): `/category-tabs`
+
+One seller category kept open on the server between calls (`ext_category_tab.py`, the owner 2026-12-06): opened from
+its own row of the taxonomy tab (`NAVER_CATEGORY_SHEET_URL`; a category without a row of its own is refused, 503),
+turned page by page with its page buttons, and a product of the page held read by a click on its card, never by
+opening its link. A category card opens the product in the category tab itself: after the read the tab goes back
+(extension 0.4.9 `back`) and, when it came back to another page, the page buttons are clicked again. For shops
+sourced from seller categories (Choux Candles). One session at a time, holding the adapter as a listing tab does
+(409 naming it meanwhile); 410 when the session is gone (closed, replaced, its tab closed or no longer the category,
+a login gate); walls end it (503 `wall:`).
+
+| Route | Params | Answer |
+|---|---|---|
+| `POST /category-tabs` | `store` (a category link, `cp=N` opens page N) | `200` CategoryTab: `{id, link, page, opened_via, products, pagination}` as `/stores/page`; `400` not a category link; `409`; `503` |
+| `POST /category-tabs/<id>/page` | `page` (1-1000) | `200` CategoryTab of that page; `409`; `410`; `503` |
+| `GET /category-tabs/<id>/specs` | `product` (a product of the page held) | `200` the `/products/specs` answer (`query` null); `404` no card on the page held, or the card opened another product (the session lives); `409`; `410`; `502` the store login-gated, as the listing tab |
+| `DELETE /category-tabs/<id>` | - | `200 {id, closed: true}`; idempotent |
+
+Client: `NaverApiClient.category_tab_open / category_tab_page / category_tab_specs / category_tab_close`; type
+`CategoryTab` (`scripts/naver_types.py`).
 
 ### `GET /captcha`: the captcha the adapter waits on
 

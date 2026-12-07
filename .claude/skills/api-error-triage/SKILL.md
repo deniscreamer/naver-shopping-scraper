@@ -1,6 +1,7 @@
 ---
 name: api-error-triage
-description: Read an error from the local API or a job and decide what it means, whether to retry, and what to tell the owner: an HTTP 400 / 404 / 409 / 410 / 500 / 502 / 503 body, interactive verification, an upstream `wall:` or access-restriction page, a timeout, an empty answer, the extension not connected, a listing tab or Chrome reopened, a job's STOP line. Use when a script, curl call or job.py prints an error, or while watching a job.
+description: >-
+  Read an error from the local API or a job and decide what it means, whether to retry, and what to tell the owner: an HTTP 400 / 404 / 409 / 410 / 500 / 502 / 503 body, interactive verification, an upstream `wall:` or access-restriction page, a timeout, an empty answer, the extension not connected, a listing tab or Chrome reopened, a job's STOP line. Use when a script, curl call or job.py prints an error, or while watching a job.
 ---
 
 # An error from the API or a job
@@ -12,7 +13,11 @@ A job's lines: `scripts/JOB_AGENT.md` "What stops, and who acts". Rules: `script
 |---|---|---|---|
 | 400 `Invalid parameters` / `rejected the request` | our call is wrong (ENDPOINTS "Param rules") | no | nothing; fix the caller |
 | 400 with a bare message (neither of the two above) | may be a server bug: a `ValueError` while serving maps to 400, not logged (KNOWN_ISSUES K-11) | no | report the body; skill `server-change` |
-| 404 | the product / store is gone; a job: `not_taken not_found` (`card_not_found` for a card the tab did not show) | no | nothing |
+| store read 404 `not in the store list` | no matching Naver host/slug in the selected Sheet | no | check the actual entry URL and `NAVER_STORE_SHEET_URL`; do not call the store removed or edit the list without a request |
+| store read 404 `requested page has no matching link` | the listed entry loaded, but no matching link reached the requested home/category | no | use the actual Sheet entry or report the unreachable page; do not fall back to direct navigation |
+| store read 503 naming `NAVER_STORE_SHEET_URL`, `source page changed` or unknown op `links` | invalid source configuration or adapter mismatch | only after repair | check SETUP.md "Store-list entry"; 0.4.7+ required for configurable Sheets |
+| store read 503 `store list unavailable` | the selected Sheet could not be read, not evidence that the store is absent | only after diagnosing access/rendering | verify the exact Sheet in Chrome and the adapter version; preserve any partial artifacts |
+| 404 (other cases) | the product / store is gone; a job: `not_taken not_found` (`card_not_found` for a card the tab did not show) | no | nothing |
 | 409 `the adapter is busy` | a listing job, a held tab or another read holds Chrome | when it is done (a job: 30 s, 12 times) | a dead scroll holds it: JOB_AGENT row `adapter busy` |
 | 410 `listing tab <id>` | the held tab is gone | not that tab: a new one (scroll does it itself, event `reopen`) | only on its `STOP` |
 | a listing batch refused HTTP 418 (scroll: `page 2 refused` / `batch N refused`, the sorted first batch refused) | the end of what Naver serves that tab for the query, not a network-wide restriction (the owner 2026-12-02) | never the same batch; the scenarios: scripts/JOB_AGENT.md "A refused listing batch (HTTP 418)" | when every query is refused at once (scenario 3) |

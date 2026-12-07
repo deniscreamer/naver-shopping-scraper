@@ -286,6 +286,24 @@ class NaverApiClient:
         return self.delete(f"/listing-tabs/{tab_id}")
 
 
+    def category_tab_open(self, store: str) -> T.CategoryTab:
+        """A new seller-category tab session (a previous one is closed first): the category opened from its own row
+        of the taxonomy tab, -> the page its link asks for (cp, 1 without it). 2026-12-06."""
+        return self.post("/category-tabs", store=store)
+
+    def category_tab_page(self, tab_id: str, page: int) -> T.CategoryTab:
+        """The category's page `page`, turned to with its page buttons."""
+        return self.post(f"/category-tabs/{tab_id}/page", page=page)
+
+    def category_tab_specs(self, tab_id: str, product: str) -> T.ProductSpecs:
+        """The /products/specs answer for `product`, its card clicked in the category tab (no search), then back.
+        ApiError 404 = no card for it on the page held, or the card opened another product."""
+        return self.get(f"/category-tabs/{tab_id}/specs", product=product)
+
+    def category_tab_close(self, tab_id: str) -> T.ListingTabClosed:
+        """End the session (idempotent)."""
+        return self.delete(f"/category-tabs/{tab_id}")
+
 def _never_connected(exc):
     """True when the request cannot have reached the server."""
     if isinstance(exc, requests.exceptions.ConnectTimeout):
