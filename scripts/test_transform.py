@@ -172,8 +172,13 @@ def test_brand_other_is_no_brand():
     assert not [r for r in p["product"]["specs"] if r["label_ko"] in ("브랜드", "제조사")]      # "Brand: Other": none
 
 
-def test_caps():
+def test_caps(monkeypatch):
     small = dataclasses.replace(RULES, variant_cap=10)
+    # a product of three axes has no room for a Set Size option and keeps Shopify's 100 (2026-12-07, Cellarmoon
+    # 7504199588): this fixture's three axes keep all 69 under a cap of 10 ...
+    listed = prep("8514409092", rules=small)
+    assert len(listed["product"]["variants"]) == 69 and "variants_capped" not in {n["code"] for n in listed["notes"]}
+    monkeypatch.setattr(transform, "SHOPIFY_MAX_OPTIONS", 4)      # ... the shop's cap below, as for two axes
     full, p = prep("8514409092"), prep("8514409092", rules=small)
     assert p["status"] == "ready" and len(p["product"]["variants"]) == 10       # capped, not held
     assert {n["code"]: n["detail"] for n in p["notes"]}["variants_capped"] == "69 -> 10"

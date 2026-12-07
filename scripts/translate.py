@@ -634,6 +634,28 @@ def title_offer(item: dict[str, Any]) -> None:
                "not the product: one is sold: leave the offer out of the title")
 
 
+# A gift phrase on one candle, "선물세트" / "선물 세트 (선물상자포장)": the seller's gift packaging, never a set of
+# several (2026-12-07, the full Christmas job: Yeseoldam 11192016442, 11150532529, 12664985501, AN.J 12737909320,
+# 13825188296, Pepe Mood 7356619858 went out "... Candle Set" / "... Gift Set" over one candle, then ", Set of 3, 6 or
+# 9" read as three sets). Only a product the transform finds no seller's set or pack in, its title naming no other
+# set ("+", "2종", "3p", "N인").
+TITLE_GIFT_SET = re.compile(r"선물\s*세트|세트\s*\(\s*선물")
+TITLE_OTHER_SET = re.compile(r"[가-힣A-Za-z)]\s*\+\s*[가-힣A-Za-z(]|[2-9]\s*종|(?<![\d.])[2-9]\s*[pP](?![A-Za-z])|\d\s*인|쌍둥이|(?i:\bset\b)")
+GIFT_SET_EN = r"Gift\s+Sets?|(?<=Candle\s)Sets?|Sets?"
+
+
+def title_gift_set(item: dict[str, Any], product: dict[str, Any]) -> None:
+    """A single candle's gift phrase (TITLE_GIFT_SET): told to the model, "Set" taken out of the answer."""
+    kind = ((product.get("attributes") or {}).get("kind") or {}).get("value")
+    source = str(product.get("title_ko") or item["source"])       # the Korean as written: "2종" is "2 pcs" in the source
+    if kind == "seller_set" or product.get("pack") or not TITLE_GIFT_SET.search(source) \
+            or TITLE_OTHER_SET.search(TITLE_GIFT_SET.sub(" ", source)):
+        return
+    item["strip"] = [*(item.get("strip") or []), GIFT_SET_EN]
+    _say(item, "선물세트 is the seller's gift packaging of one candle: one candle is sold, never call it a set or a "
+               "gift set")
+
+
 def title_fire_starters(item: dict[str, Any]) -> None:
     """A title's parts naming matches or a lighter (fire_starters.items_in): dropped from the check, told to the
     model."""
@@ -928,6 +950,8 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
             title_colour_count(item, str(category))  # "트리캔들 2color" (candles, 2026-12-07)
             if not product.get("pack"):
                 title_offer(item)                   # "2+1 ... 2개구매시1개더드림" (2026-12-07)
+            if str(category) in TITLE_COLOUR_COUNTS:
+                title_gift_set(item, product)       # "선물세트" on one candle (candles, 2026-12-07)
             title_other_brand(item, str(category), product.get("brand_ko") or "")   # 보이스캐디 as a search word
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])

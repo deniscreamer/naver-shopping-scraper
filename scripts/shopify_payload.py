@@ -565,6 +565,8 @@ def _options(product: dict[str, Any], en: English) -> tuple[list[dict[str, Any]]
             continue
         name = _OPTION_NAME_RE.sub("/", en("option_name", o["name_ko"])).strip()
         name = _SELECT_RE.sub("", name).strip() or FALLBACK_OPTION[0]
+        if name.islower():                             # a seller's Latin name passed through, "color" (AN.J 10973557311,
+            name = name[0].upper() + name[1:]          # 4742999356, 2026-12-07): "Color" as every other product's
         values = [_value(en("option_value", v)) for v in o["values_ko"]]
         if "sizes" in product:                         # apparel (CategoryRules.sizes): the seller's colour codes and
             values = [_APPAREL_NOTE_RE.sub("", _COLOUR_CODE_RE.sub("", v)).strip() or v for v in values]   # notes go
@@ -718,12 +720,20 @@ def _text_label(text: str) -> str:
     return text
 
 
+# a seller's field for its own domestic delivery, never the buyer's text on the product (2026-12-07, the full Christmas
+# job: Cellarmoon 5979540595 asked "희망도착일(최소 4일이후/주말&공휴일제외)", a required arrival date the shop's FedEx
+# delivery cannot keep, blocking checkout until filled)
+_DELIVERY_FIELD_RE = re.compile(r"(?:희망|원하는)\s*(?:도착|수령|배송|발송|출고)\s*(?:일|날짜)|(?:도착|수령|배송|발송|출고)\s*희망\s*(?:일|날짜)")
+
+
 def personalization(prepared: dict[str, Any], en: English) -> dict[str, Any] | None:
     """custom.personalization_fields as the site reads it: a field without an English label is left out, and a
-    length limit only when the seller set one."""
+    length limit only when the seller set one; a delivery-date field never (_DELIVERY_FIELD_RE)."""
     fields: list[dict[str, Any]] = []
     taken: set[str] = set()
     for t in prepared["product"].get("personalization") or []:
+        if _DELIVERY_FIELD_RE.search(t.get("label_ko") or ""):
+            continue
         label = _text_label(en("text_label", t.get("label_ko")))
         if not label or len(fields) >= PERSONALIZATION_MAX_FIELDS:
             continue

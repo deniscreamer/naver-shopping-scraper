@@ -728,3 +728,23 @@ def test_a_sellers_buy_n_offer_leaves_the_title(tmp_path):
     prepared["product"]["title_ko"] = prepared["texts"][0]["ko"] = "크리스마스 미니 트리 캔들 2+1"
     item = next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
     assert "offer" not in (item.get("context") or "")
+
+
+def test_a_single_candles_gift_phrase_is_no_set(tmp_path):
+    """The full Christmas job (2026-12-07): Yeseoldam 11192016442 "... 트리캔들 선물세트 ..." (one candle) went out "...
+    Christmas Tree Candle Set", then ", Set of 3, 6 or 9"; a seller's set keeps its word."""
+    import translation_dicts as D
+    dicts = D.Dictionaries(str(tmp_path / "live"), str(tmp_path / "none"))
+
+    def item_of(title, kind=None):
+        prepared = {"key": "chouxcandles:naver:1:1", "source": {"category_id": "50003353"}, "notes": [],
+                    "product": {"title_ko": title, "options": [],
+                                "attributes": {"kind": {"value": kind}} if kind else {}},
+                    "texts": [{"id": "title:t", "kind": "title", "ko": title}]}
+        return next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+    item = item_of("크리스마스 트리 캔들 선물세트 인테리어 소품")
+    assert "gift packaging" in item["context"]
+    assert _answer(item, "Yeseoldam Christmas Tree Candle Set")[0] == "Yeseoldam Christmas Tree Candle"
+    assert _answer(item, "Yeseoldam Christmas Tree Candle Gift Set")[0] == "Yeseoldam Christmas Tree Candle"
+    assert "gift packaging" not in (item_of("크리스마스 트리 캔들 선물세트", "seller_set").get("context") or "")
+    assert "gift packaging" not in (item_of("크리스마스 트리 캔들 2종 선물세트").get("context") or "")

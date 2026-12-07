@@ -340,6 +340,10 @@ def _pointer(value: str | None) -> bool:
     return bool(parts) and all(_POINTER_RE.match(p) for p in parts)
 
 
+SHOPIFY_MAX_VARIANTS = 100                         # set_pricing.SHOPIFY_VARIANTS: a product's variants
+SHOPIFY_MAX_OPTIONS = 3                            # set_pricing.SHOPIFY_OPTIONS: a product's option axes
+
+
 def _drop_promo_axes(names: list[str], rows: list[dict[str, Any]]) -> tuple[list[int], list[dict[str, Any]]]:
     """Axis indexes to keep, and the rows left once a review / coupon axis is gone (per remaining tuple, the row
     with the highest price: the one without the discount)."""
@@ -983,6 +987,18 @@ def _sized_group(specs: dict[str, Any], group: str) -> bool:
     return bool(values) and sum(1 for v in values if apparel_sizes.parse_label(v)) * 2 > len(values)
 
 
+SIMPLE_TITLE_WORDS = frozenset({"50003353"})     # categories whose SIMPLE choices count for title_names_one_variant
+
+
+def _simple_groups(specs: dict[str, Any]) -> list[dict[str, Any]]:
+    """The SIMPLE option groups of several values as options ({name_ko, values_ko}), for title_one_variant."""
+    groups: dict[str, list[str]] = {}
+    for o in (specs.get("options") or {}).get("simple_options") or []:
+        groups.setdefault(_tidy(o.get("group") or ""), []).append(_tidy(o.get("name") or ""))
+    return [{"name_ko": n, "values_ko": vs} for n, values in groups.items()
+            if len(vs := [v for v in dict.fromkeys(values) if v]) > 1]
+
+
 def simple_choices(specs: dict[str, Any]) -> tuple[list[dict[str, str]], list[str]]:
     """SIMPLE option groups (a choice that is not a variant): one value -> a fact like a one-value axis
     ("선택: 드라이버+우드+하이브리드/SR", the set's only option, 9168175809, 2026-11-07); several -> their names, for a
@@ -1481,10 +1497,14 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
             slot_axes = []
     capped = None
     page_order = {i: list(dict.fromkeys(_tidy(r["options"][i]) for r in rows)) for i in keep}
-    if len(rows) > rules.variant_cap:              # more than the shop sells: the first ones, every value kept
-        varying = [i for i in keep if len({_tidy(r["options"][i]) for r in rows}) > 1]
-        capped = f"{len(rows)} -> {rules.variant_cap}"
-        rows = _capped(rows, varying, rules.variant_cap)
+    varying = [i for i in keep if len({_tidy(r["options"][i]) for r in rows}) > 1]
+    # a shop's cap leaves room for its set sizes (Choux: 33 x 3); a product of three option axes has no room for a Set
+    # Size option, so it is sold as listed (set_pricing._as_listed) and keeps Shopify's 100 (2026-12-07, the full
+    # Christmas job: Cellarmoon 7504199588's 80 scent x colour x wrapping rows went out as 33, in-stock pairs missing)
+    cap = max(rules.variant_cap, SHOPIFY_MAX_VARIANTS) if len(varying) >= SHOPIFY_MAX_OPTIONS else rules.variant_cap
+    if len(rows) > cap:                            # more than the shop sells: the first ones, every value kept
+        capped = f"{len(rows)} -> {cap}"
+        rows = _capped(rows, varying, cap)
     values = {i: [v for v in page_order[i] if any(_tidy(r["options"][i]) == v for r in rows)] for i in keep}
     axes = [i for i in keep if len(values[i]) > 1]
     shown = {i: {v: v for v in values[i]} for i in keep}
@@ -1891,8 +1911,15 @@ def _measures_table() -> dict[str, Any]:
     return table
 
 
+# a contents line of the typed description that counts two or more candles: the seller's own set though its title says
+# only "선물 세트" (the measures row's seller_set refuses a bare 선물세트, one candle in a gift box). 2026-12-07, the full
+# Christmas job: Pepe Mood 5971861399 "구성 / 트리 캔들 2ea(레드, 그린) + 사용설명서 + ...", 5972841743 "틴케이스 캔들
+# 2ea(레드, 그린) + ..." were counted in pieces ("You receive 2, 4 or 6 pieces": 4, 8 or 12 candles ship)
+_CONTENTS_CANDLES = re.compile(r"(?:캔들|초)\s*[2-9]\s*(?:ea|개|p|pcs)(?![A-Za-z가-힣])\s*(?:\([^)]*\))?\s*\+", re.I)
+
+
 def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str, Any]],
-                   variant_names: Sequence[str] = ()) -> dict[str, Any] | None:
+                   variant_names: Sequence[str] = (), description: str | None = None) -> dict[str, Any] | None:
     """The product's kind by its measures row (package_measures.default_kind: the title's and the spec rows' words
     the owner approved for the measures, 2026-12-06), as a neutral attribute for placement (CategoryRules
     .kind_attribute: candles 50003353, the kind decides the menu section). None: no kind named (the row's own
@@ -1903,10 +1930,17 @@ def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str
         return None
     kind = default_kind(row, title, None, spec_rows=spec_rows)
     text = (title or "")[:80]
-    if not kind and variant_names:
+    if variant_names:
+        # ... or every variant names one kind; a seller's set in every variant over the title's (2026-12-07: Dear My
+        # Candle 6016596545 "크리스마스 미니 쁘띠세트", each variant "A타입/못난이눈사람(산타모자)+폼폼트리/S", read mini)
         kinds = [default_kind(row, None, v) for v in variant_names]
-        if kinds[0] and all(k and k["kind"] == kinds[0]["kind"] for k in kinds):
+        if kinds[0] and all(k and k["kind"] == kinds[0]["kind"] for k in kinds) \
+                and (not kind or kinds[0]["kind"] == "seller_set"):
             kind, text = kinds[0], f"every variant: {variant_names[0]}"[:80]
+    seller_set = next((k for k in row.get("kinds") or [] if k.get("kind") == "seller_set"), None)
+    if seller_set and (not kind or kind["kind"] != "seller_set") and description \
+            and (m := _CONTENTS_CANDLES.search(description)):
+        kind, text = dict(seller_set), description[max(0, m.start() - 30):m.end()].strip()[:80]
     if not kind:
         return None
     return {"value": kind["kind"], "variants": {}, "flags": [],
@@ -3116,7 +3150,8 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                                 title_unisex_over_row=str(category.get("id")) in _UNISEX_TITLE_OVER_ROW)
     if cat.kind_attribute and (kind := _measures_kind(str(category.get("id")), details.get("name"),
                                                       specs.get("specs") or [],
-                                                      [" ".join(v.get("options_ko") or []) for v in ov["variants"]])):
+                                                      [" ".join(v.get("options_ko") or []) for v in ov["variants"]],
+                                                      ((details.get("description") or {}).get("text")))):
         stated["kind"] = kind
     if details["pricing"].get("discounted_price") is None:
         held.append({"code": "price_unknown", "detail": "no product price"})
@@ -3179,6 +3214,13 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     # a merged picker's slots (C01) each pick one club: fewer values per slot is no title word naming one variant
     # ("52+56+60도" over slots without 60 in the first); the title's lofts vs the sets sold is title_lofts_not_sold's
     word_options = [o for k, o in enumerate(ov["options"]) if k not in set(ov.get("slot_axes") or [])]
+    # ... and a SIMPLE choice of several values, left out of the variants (simple_options_left_out): the buyer gets
+    # one the operator picks, so a title naming one of them names one choice (2026-12-07, the full Christmas job:
+    # Siwolhyang's free scents 피오니 / 유칼립투스 / 화이트머스크 ...: 9345531174, 7853302622, 7485307546 went out
+    # "... Peony ...", "... Eucalyptus ...", "... White Musk ..." as if the only scent). Candles only for now (the owner 2026-12-07: the other categories
+    # untouched): golf 13830310368's SIMPLE colours would name 브론즈 too.
+    if str(category.get("id")) in SIMPLE_TITLE_WORDS:
+        word_options += _simple_groups(specs)
     one = title_one_variant(details["name"], word_options, str(brand.get("value") or ""),     # 블랙이글 (2026-11-30)
                             next((r.get("value") for r in specs.get("specs") or [] if r.get("label") == "모델명"), None))
     tail = title_variant_tail(details["name"], (specs.get("options") or {}).get("variants") or [],
@@ -3355,11 +3397,12 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         held.append({"code": "battery_unknown", "detail": f"no text states the battery ({why or 'no power words'})"[:200]})
     # every shop (the owner 2026-12-07): matches and a lighter never ship abroad (ShopNShip); a product that is one
     # never reaches here (the title screen's fire_starter), one that comes with them is sold, they are taken out and
-    # the description says so (fire_starters.py; the title, options, the content and name rows, an images' contents line)
+    # the description says so (fire_starters.py; the title, options, the content and name rows, a contents line of the
+    # images or the description)
     fire = fire_starters.screen(details["name"], [v for o in ov["options"] for v in o["values_ko"]],
                                 specs.get("specs") or [], (details.get("notice") or {}).get("items") or [],
                                 [r for rows in image_rows(images_text if current(images_text, line) else None)
-                                 for r in rows])
+                                 for r in rows], (cleaned["text"] or "").splitlines())
     if fire:
         notes.append({"code": "fire_starters_removed", "detail": "; ".join(
             f"{e['where']}: {e['text']}" for e in fire["evidence"])[:200]})

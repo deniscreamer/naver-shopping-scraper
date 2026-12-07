@@ -51,3 +51,23 @@ def test_a_title_opening_with_the_brands_first_word_takes_the_whole_brand():
     assert tv("FILA SN Women's Golf Complete Set", "FILA Golf") == "FILA Golf SN Women's Golf Complete Set"
     assert tv("Golf Club Complete Set for Outdoor Activities", "GOLF BALL") == \
         "GOLF BALL Golf Club Complete Set for Outdoor Activities"                        # a generic word stays
+
+
+def test_a_sellers_delivery_date_field_is_no_personalization():
+    """2026-12-07, the full Christmas job: Cellarmoon 5979540595's required "희망도착일(최소 4일이후/주말&공휴일제외)"."""
+    import shopify_payload as P
+    prepared = {"key": "chouxcandles:naver:1:1", "product": {"personalization": [
+        {"label_ko": "희망도착일(최소 4일이후/주말&공휴일제외)", "required": True, "placeholder_ko": "입력해주세요"},
+        {"label_ko": "각인 문구", "required": False, "max_length": 10}]}}
+    out = P.personalization(prepared, lambda kind, ko: {"각인 문구": "Engraving Text"}.get(ko or "", "Preferred date"))
+    assert [f["label"] for f in out["fields"]] == ["Engraving Text"]
+    assert P.personalization({"key": "k", "product": {"personalization": prepared["product"]["personalization"][:1]}},
+                             lambda kind, ko: "x") is None
+
+
+def test_a_sellers_lowercase_latin_option_name_is_capitalised():
+    """2026-12-07, the full Christmas job: AN.J's option "color" went out lowercase beside every other "Color"."""
+    import shopify_payload as P
+    product = {"options": [{"name_ko": "color", "values_ko": ["레드", "그린"]}]}
+    out, _ = P._options(product, lambda kind, ko: {"레드": "Red", "그린": "Green"}.get(ko, ko))
+    assert out[0]["name"] == "Color"

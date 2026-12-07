@@ -325,7 +325,9 @@ first line ("You receive 3, 6 or 9 pieces"; a seller's own set, the kind `seller
 below", 2026-12-07); the variant's `source` metafield says what to buy: `setCount` pieces of `optionsKo`. The category's package
 row (ONBOARDING.md A1) is one piece as packed for a shared carton, without a carton of its own. Each set variant keeps that piece in `set.unit_package` (the
 owner 2026-12-06): the piece is the source, the set's box, weight and price are computed from it again. With sets the shop's
-`variant_cap` is 100 / 3 = 33 (Shopify's 100 variants).
+`variant_cap` is 100 / 3 = 33 (Shopify's 100 variants); a product of three option axes has no room for Set Size, is
+sold as listed and keeps 100 (2026-12-07, Cellarmoon 7504199588's 80 rows went out as 33). A seller's own "Set of N"
+in the title reads "N-Piece Set" before ours ("... 2-Piece Set, Set of 2, 4 or 6", `set_pricing.title`).
 
 Another shop: a `SetRule` with its own numbers in its `Delivered.sets`. Tests and the owner's examples:
 `test_set_pricing.py`, `fixtures/sets/candles.json`.

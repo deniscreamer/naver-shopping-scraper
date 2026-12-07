@@ -182,9 +182,17 @@ def _counts(chosen: Sequence[int]) -> str:
     return f"{', '.join(head)} or {last}" if head else last
 
 
+# a seller's own count in the title ("... Candle Set of 2", "... Set of 4"): written "2-Piece Set" before our sets, so
+# the page never says "Set of 2, Set of 2, 4 or 6" (2026-12-07, the full Christmas job: 12687102807, 12699755492,
+# 13810279757, 5958729046, 9485099472 read as one confusing count)
+_OWN_SET_RE = re.compile(r"(?i)\bSet of (\d{1,2})\b")
+
+
 def title(text: str, chosen: Sequence[int]) -> str:
-    """The title says it is a set when no single piece is sold."""
-    return f"{text}, Set of {_counts(chosen)}" if chosen and chosen[0] > 1 else text
+    """The title says it is a set when no single piece is sold; the seller's own "Set of N" then reads "N-Piece Set"."""
+    if not (chosen and chosen[0] > 1):
+        return text
+    return f"{_OWN_SET_RE.sub(lambda m: f'{m.group(1)}-Piece Set', text)}, Set of {_counts(chosen)}"
 
 
 NOTE_RE = re.compile(rf"^<p>You receive [^<]* (?:pieces|of the sets? described below), as you choose under "

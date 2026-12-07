@@ -231,3 +231,11 @@ def test_each_set_keeps_the_piece_it_was_made_from():
     for v in sets:
         assert v["package"]["package_weight_g"]["central"] == 200 * v["set"]["count"] + RULE.carton_g
         assert S.carton(v["set"]["unit_package"], v["set"]["count"], RULE) == v["package"]
+
+
+def test_a_sellers_own_set_count_reads_n_piece_set_before_ours():
+    """2026-12-07, the full Christmas job: "... Candle Set of 2, Set of 2, 4 or 6" (12687102807)."""
+    assert S.title("Pepe Mood Christmas Tree Candle Set of 2", (2, 4, 6)) == \
+        "Pepe Mood Christmas Tree Candle 2-Piece Set, Set of 2, 4 or 6"
+    assert S.title("Pepe Mood Christmas Tree Candle Set of 2", (1,)) == "Pepe Mood Christmas Tree Candle Set of 2"
+    assert S.title("Pepe Mood Christmas Tree Candle", (3, 6, 9)) == "Pepe Mood Christmas Tree Candle, Set of 3, 6 or 9"

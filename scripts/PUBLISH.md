@@ -237,7 +237,8 @@ The owner's rules (`shopify_payload.py`):
 Storefront (`custom.*`, the site reads them, the harvester's formats kept): `review` (rating),
 `rating_count`, `reviews_seo` (up to 20 rows: id, customer {name, avatarUrl}, rating, title "", description,
 images, verified false, source, createdAt), `reviews_feed_url` (the JSON feed, every row, `date` instead of
-`createdAt`), `personalization_fields` (product-personalization/v1; a field without an English label is left out,
+`createdAt`), `personalization_fields` (product-personalization/v1; a field without an English label is left out, a seller's
+delivery-date field (희망도착일, 2026-12-07: Cellarmoon 5979540595) never,
 `maxLength` only when the seller set one), `optional_addons` (product-optional-addons/v1: complimentary choices
 only, `{key, label, priceKrw: 0}` and nothing more; never a seller's buy-N-get-one group, "2+1구매시/컬러선택", which
 showed a free candle the shop never gives: 2026-12-07, 7902487729). The site reads these through strict schemas (naver-harvester

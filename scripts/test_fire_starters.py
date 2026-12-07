@@ -47,3 +47,12 @@ def test_an_images_contents_line_names_them_a_care_line_never(line, named):
     assert (out is not None) is named
     if named:
         assert out["evidence"][0]["where"] == "image"
+
+
+def test_a_descriptions_contents_line_names_them_its_care_text_never():
+    """2026-12-07, the full Christmas job: Pepe Mood 5972841743 named its matches only in the typed description."""
+    lines = ["구성", "크리스마스 틴케이스 캔들 2ea(레드, 그린) + 사용설명서 + 크리스마스 카드 + 성냥 + 선물포장",
+             "성냥이나 라이터로 불을 붙여주세요"]
+    out = fs.screen("크리스마스 틴케이스 캔들 선물 세트", [], [], [], [], lines)
+    assert out is not None and out["items"] == ["matches"] and out["evidence"][0]["where"] == "description"
+    assert fs.screen("크리스마스 틴케이스 캔들 선물 세트", [], [], [], [], lines[2:]) is None

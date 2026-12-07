@@ -14,11 +14,11 @@ Two cases, as with the dry cells of power.py (the owner: "по аналогии 
 Pure, offline and shop-agnostic: every shop (the ban is the forwarder's). Read in the title, the option values and the
 spec and notice rows of the parcel's content or the product's name (_CONTENT_LABEL_RE), never a caution row or the
 description prose (a candle's care text says to light it with a lighter or matches). The description images' OCR
-lines only as a contents line (_IMAGE_CONTENT_RE: the word counted, "미니 성냥 1개", "성냥5p", or joined by "+" to
+lines and the description's typed lines only as a contents line (_IMAGE_CONTENT_RE: the word counted, "미니 성냥 1개", "성냥5p", or joined by "+" to
 another item, "엽서+캔들라이터+카드"): 2026-12-07, the Christmas pilot of 30, two sets named their matches only there
 (Ryublyu 6040874781 "...테이퍼초(레드)1p+성냥5p+솔방울1p+...", Ohzeti 5224132664 "제품 구성 ... 미니 성냥 1개").
 
-    screen(title, option_values, spec_rows, notice_rows, image_lines) -> {"items": [...], "evidence": [...]} | None
+    screen(title, option_values, spec_rows, notice_rows, image_lines, text_lines) -> {"items": [...], "evidence": [...]} | None
 """
 import re
 from typing import Any, Iterable, Mapping
@@ -63,14 +63,18 @@ def items_in(text: str | None) -> list[str]:
 
 
 def screen(title: str | None, option_values: Iterable[str], spec_rows: Iterable[Mapping[str, Any]],
-           notice_rows: Iterable[Mapping[str, Any]], image_lines: Iterable[str] = ()) -> PreparedFireStarters | None:
-    """What fire starters the product comes with ({"items", "evidence"}), None when no text names any."""
+           notice_rows: Iterable[Mapping[str, Any]], image_lines: Iterable[str] = (),
+           text_lines: Iterable[str] = ()) -> PreparedFireStarters | None:
+    """What fire starters the product comes with ({"items", "evidence"}), None when no text names any. `text_lines`:
+    the description's typed lines, read as the images' are, a contents line only (2026-12-07, the full Christmas job:
+    Pepe Mood 5972841743 "크리스마스 틴케이스 캔들 2ea(레드, 그린) + 사용설명서 + 크리스마스 카드 + 성냥 + 선물포장"
+    went out with no note)."""
     texts = [("title", title or "")] + [("option", str(v)) for v in option_values] \
         + [("spec", f"{r.get('label') or ''}:{r.get('value') or ''}") for r in spec_rows
            if _CONTENT_LABEL_RE.search(str(r.get("label") or ""))] \
         + [("notice", f"{r.get('label') or ''}:{r.get('value') or ''}") for r in notice_rows
            if _CONTENT_LABEL_RE.search(str(r.get("label") or ""))] \
-        + [("image", str(line)) for line in image_lines
+        + [(where, str(line)) for where, lines in (("image", image_lines), ("description", text_lines)) for line in lines
            if _IMAGE_CONTENT_RE.search(str(line)) and not _IMAGE_SOLD_ALONE_RE.search(str(line))]
     found: dict[str, PreparedPowerEvidence] = {}
     for kind, rx in (("matches", _MATCHES_RE), ("lighter", _LIGHTER_RE)):

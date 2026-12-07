@@ -202,7 +202,9 @@ prepared product's `source.section` keep the section the product was collected f
 
 The candles split by `kind`, the measures row's kind (`package_measures.default_kind`, the words the owner approved
 for the measures), written by the transform where `CategoryRules.kind_attribute` asks. `attributes.KIND` has no
-words, so no other category states it.
+words, so no other category states it. A seller's set every variant names wins over the title's kind ("크리스마스 미니
+쁘띠세트", each variant "A+B": 6016596545), and a contents line of the typed description that counts two candles makes
+one ("트리 캔들 2ea(레드, 그린) + ...", Pepe Mood 5971861399; `transform._CONTENTS_CANDLES`, 2026-12-07).
 
 ## Tests to add
 
