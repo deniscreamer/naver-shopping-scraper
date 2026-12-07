@@ -50,7 +50,10 @@ from typing import Any, Callable
 
 # words of a title / value: "10.5R", "13PCS", "4번", "스틸", "SR": a number keeps its decimals and its unit, a
 # word glued to it is a word of its own ("4스틸" = 4 + 스틸, "12카본" = 12 + 카본; 2026-11-06)
-_TOKEN_RE = re.compile(r"\d+(?:\.\d+)?(?:(?:PCS|Pcs|pcs|PC|SR|P|p|R|S|X)(?![A-Za-z])|피스|개|종|도|번)?|[A-Za-z]+|[가-힣]+")
+# 단: a tier (2026-12-07, the Christmas pilot of 30: Siwolhyang 3828472410 "... 5단 그린 유칼립투스" over 5단 / 7단 trees
+# went out "5-Tier Christmas Tree": "5" and "단" alone were no words)
+_TOKEN_RE = re.compile(r"\d+(?:\.\d+)?(?:(?:PCS|Pcs|pcs|PC|SR|P|p|R|S|X)(?![A-Za-z])|피스|개|종|도|번|단(?![가-힣]))?"
+                       r"|[A-Za-z]+|[가-힣]+")
 _COUNT_RE = re.compile(r"^(\d+)(?:개|종|P|p|PC|PCS|pcs|Pcs|피스)?$")     # 12개 / 12종 / 12P / 12스틸: one count
 _GENERIC_WORDS = {"풀세트", "세트", "골프채", "골프클럽", "클럽"}       # what every set is, whoever names it
 _GENDER_RE = re.compile(r"^(?:여성|남성|여자|남자)(?:용)?$")

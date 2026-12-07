@@ -733,3 +733,10 @@ def test_a_colour_in_the_other_script_and_a_value_inside_the_brand():
     korean = [_opt("색상", "블랙", "화이트")]
     assert title_one_variant("허석프로 블랙티 골프 웨지 세트(48도,52도,56도)", korean, "블랙티") == []
     assert title_one_variant("허석프로 블랙티 골프 웨지 세트 블랙", korean, "블랙티") == ["블랙"]
+
+
+def test_a_tier_count_is_a_word_of_its_value():
+    """2026-12-07, the Christmas pilot of 30: Siwolhyang 3828472410 sells 5단 and 7단 trees; "5단" in its title went out
+    as "5-Tier Christmas Tree"."""
+    title = "크리스마스 트리캔들 선물포장 오브제 집들이 연말 선물 대량 답례품 5단 그린 유칼립투스"
+    assert "5단" in title_one_variant(title, [{"name_ko": "사이즈", "values_ko": ["5단", "7단"]}])
