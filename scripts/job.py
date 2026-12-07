@@ -203,6 +203,7 @@ class Context(TypedDict, total=False):
     describer: Any                     # describe.build_chain, at the first description
     publisher: tuple[Any, Any, dict[str, Any]]   # publish.clients, at the first publication
     specs: Any                         # scroll: the listing tab's specs reader (Tab.specs)
+    category_tab: Any                  # a seller-category job: its CategoryTab (2026-12-07)
     page_screen: Any                   # listing_filter.Screen for the page title, at the first collect (2026-11-30)
 
 
@@ -526,7 +527,7 @@ def category_listing(api: Any, link: str) -> dict:
     return read(api, link)
 
 
-def seller_row(product: dict, report: dict, namespace: str) -> dict:
+def seller_row(product: dict, report: dict, namespace: str, page: int | None = None) -> dict:
     """A product of a seller's category page as a listing row (the search row's fields: the store's id is its
     channel number), with the category it was read from (`seller_category`, for the placement)."""
     from listing_filter import source_key
@@ -539,8 +540,16 @@ def seller_row(product: dict, report: dict, namespace: str) -> dict:
            "reviews": product.get("reviews"), "stock_quantity": product.get("stock_quantity"),
            "image": (product.get("images") or [None])[0], "is_ad": False, "query": None,
            "seller_category": {"link": category.get("link") or report.get("url"), "id": report.get("category_id"),
-                               "name": category.get("name"), "store": store.get("slug")}}
+                               "name": category.get("name"), "store": store.get("slug"), "page": page}}
     return {**row, "key": source_key(row, namespace) or ""}
+
+
+def _alternate(groups: list[list[Any]]) -> list[Any]:
+    """Round robin over the groups: one of each in turn, an emptied group skipped."""
+    out: list[Any] = []
+    for i in range(max(map(len, groups), default=0)):
+        out += [g[i] for g in groups if i < len(g)]
+    return out
 
 
 def read_seller_categories(api: Any, store: Any, links: list[Any], category: str, skip: set[str], known: set[str],
@@ -549,7 +558,9 @@ def read_seller_categories(api: Any, store: Any, links: list[Any], category: str
     """Every seller category's whole listing, one at a time with a pause, screened as read_listings does; a link the
     server did not open from the taxonomy tab (`opened_via` other than category_sheet) gives no row. A link is a
     string (taken whole) or a taxonomy_tab source ({link, whole, ...}): a source not taken whole gives only the titles
-    with the section's word (`not_section` otherwise). The categories alternated. -> (rows, listings, screen counts)."""
+    with the section's word (`not_section` otherwise). The stores alternated, and a store's categories within it
+    (2026-12-07: the pilot of 5 took all five from Cellarmoon, the first store: a category with no row ended the
+    alternation). -> (rows, listings, screen counts)."""
     import taxonomy_tab
     from deferred_log import DeferredLog
     from listing_filter import Screen
@@ -558,6 +569,7 @@ def read_seller_categories(api: Any, store: Any, links: list[Any], category: str
                     leaf=leaf)
     wait = SELLER_CATEGORY_PAUSE if pause is None else pause
     by_link: list[list[dict]] = []
+    stores: list[str] = []
     seen, listings = set(skip), []
     for n, given in enumerate(links):
         source = given if isinstance(given, dict) else {"link": given, "whole": True}
@@ -572,6 +584,7 @@ def read_seller_categories(api: Any, store: Any, links: list[Any], category: str
         if isinstance(given, dict):
             entry.update(store=source.get("store"), name=source.get("name"), whole=whole)
         rows: list[dict] = []
+        page_of = {str(i): p.get("requested_page") for p in report.get("pages") or [] for i in p.get("product_ids") or []}
         if report.get("opened_via") != "category_sheet":
             entry.update(status="stopped", stop=f"opened via {report.get('opened_via')}, not the taxonomy tab: add "
                          "the category's row to the tab (NAVER_CATEGORY_SHEET_URL)")
@@ -580,7 +593,7 @@ def read_seller_categories(api: Any, store: Any, links: list[Any], category: str
         elif entry["stop"]:
             print(f"warning: the seller category {link} stopped: {entry['stop']} (its products so far kept)")
         for product in products:
-            row = seller_row(product, report, store.shopify.namespace)
+            row = seller_row(product, report, store.shopify.namespace, page_of.get(str(product.get("id"))))
             if section:
                 row["section"] = section
             if not whole and not taxonomy_tab.fits(store.id.value, section or "", row["name"] or ""):
@@ -592,7 +605,11 @@ def read_seller_categories(api: Any, store: Any, links: list[Any], category: str
                 rows.append(row)
         listings.append(entry)
         by_link.append(rows)
-    mixed = [r for group in zip(*by_link) for r in group] + [r for g in by_link for r in g[min(map(len, by_link), default=0):]]
+        stores.append(str(source.get("store") or (link.split("/")[3] if link.count("/") > 3 else link)))
+    by_store: dict[str, list[list[dict]]] = {}
+    for name, rows in zip(stores, by_link):
+        by_store.setdefault(name, []).append(rows)
+    mixed = _alternate([_alternate(groups) for groups in by_store.values()])
     return mixed, listings, dict(screen.counts)
 
 
@@ -1108,8 +1125,9 @@ def one(job: Job, ctx: Context, key: str, stage_now: str | None, n: int = 0) -> 
         tmp = os.path.join(job.folder, "tmp", pid)
         shutil.rmtree(tmp, ignore_errors=True)
         job.beat(key=key, n=n, stage="collect", since=_now())
-        outcome = collect_with_waits(job, ctx["api"], ctx["store"], ctx["table"], ctx["guard"], row, tmp,
-                                     ctx.get("specs"))
+        specs = ctx["category_tab"].specs_for(row) if ctx.get("category_tab") and row.get("seller_category") \
+            else ctx.get("specs")
+        outcome = collect_with_waits(job, ctx["api"], ctx["store"], ctx["table"], ctx["guard"], row, tmp, specs)
         if outcome is None:
             return "failed (collect)"
         if outcome.status in ("not_taken", "deferred"):
@@ -1411,6 +1429,16 @@ def _run(job: Job, args: argparse.Namespace) -> int:
     ctx, code = _context(job)
     if ctx is None:
         return code
+    if job.meta.get("seller_categories"):           # a seller-category job: cards clicked in their category's tab
+        ctx["category_tab"] = CategoryTab(job, ctx["api"])
+    try:
+        return _run_rows(job, args, ctx)
+    finally:
+        if ctx.get("category_tab"):
+            ctx["category_tab"].close()
+
+
+def _run_rows(job: Job, args: argparse.Namespace, ctx: Context) -> int:
     store = ctx["store"]
     run = {"taken": 0, "started": time.monotonic(), "again": "run again"}
     goal = "to the listings' end" if job.meta.get("until_end") else job.meta.get("count") or "all"
@@ -1457,6 +1485,87 @@ def progress(job: Job, taken: int, seconds: float) -> str:
             f"{st['closed']}, failed once {len(s['failed_once'])}; this run {taken} in {round(seconds / 60)} min, "
             f"~{round(per)} s a product, ~{round(left * per / 60)} min left"
             + (f"; {s['review']['drafts']} drafts await the review" if s["review"] else ""))
+
+
+# ---- a seller-category job: its products read by a click in their category's tab (2026-12-07) ----------------
+
+# the server's 404 of a card not on the page held (ext_category_tab: "product N has no card in ...", a card that
+# opened another product or nothing, Naver's error page)
+CATEGORY_CARD_404 = ("has no card in", "card_opened_other", "card_opened_nothing", "Naver shows its error page")
+
+
+class CategoryTab:
+    """The job's held seller-category tab (/category-tabs, the owner 2026-12-06: a product page is reached by a click
+    from the listing it was found in, never by its link). One at a time: a row of another category closes it and opens
+    that one from its row of the taxonomy tab; the row's page (`seller_category.page`, read by read_seller_categories)
+    is turned to, the card clicked. A card not on that page is looked for on the category's other pages (a row of a
+    job made before the page was kept, or the category reordered meanwhile). 2026-12-07: the pilot's first product,
+    of a login-gated store (cellardoor), stopped the old way's /products/details at once."""
+
+    def __init__(self, job: Job, api: Any):
+        self.job, self.api = job, api
+        self.id: str | None = None
+        self.link: str | None = None
+        self.page = 1
+        self.pages = 1
+
+    def _keep(self, answer: dict) -> None:
+        self.id, self.page = answer["id"], int(answer.get("page") or 1)
+        pg = answer.get("pagination") or {}
+        size, total = pg.get("page_size") or 0, pg.get("total_count") or 0
+        self.pages = max(1, -(-int(total) // int(size))) if size and total else max(self.pages, self.page)
+
+    def _turn(self, page: int) -> None:
+        if self.id is None or self.link is None:
+            raise RuntimeError("no category tab open")
+        if page != self.page:
+            self._keep(self.api.category_tab_page(self.id, page))
+
+    def _open(self, link: str) -> None:
+        self.close()
+        self.link = link
+        self._keep(self.api.category_tab_open(link))
+
+    def specs_for(self, row: dict) -> Any:
+        """collect_product.collect's `specs=` for this row: the page's specs by a click on its card, None when no
+        page of the category has its card (not_taken card_not_found). A 410 (the session gone) opens it again once."""
+        from naver_api_client import ApiError
+        category = row.get("seller_category") or {}
+        link, want = category.get("link"), int(category.get("page") or 1)
+
+        def read(api: Any, product: str, query: str | None) -> Any:
+            for again in (False, True):
+                try:
+                    if self.id is None or self.link != link:
+                        self._open(str(link))
+                    order = [want] + [p for p in range(1, self.pages + 1) if p != want]
+                    for page in order:
+                        if page > self.pages:
+                            continue
+                        self._turn(page)
+                        try:
+                            return api.category_tab_specs(self.id, product)
+                        except ApiError as e:
+                            if e.status != 404 or not any(w in (e.error or "") for w in CATEGORY_CARD_404):
+                                raise
+                    return None
+                except ApiError as e:
+                    if e.status != 410 or again:
+                        raise
+                    self.id = None
+            return None
+        return read
+
+    def close(self) -> None:
+        """DELETE it (idempotent); never raises: it runs in the run's finally."""
+        if self.id is None:
+            return
+        try:
+            self.api.category_tab_close(self.id)
+        except Exception as e:
+            print(f"   the category tab {self.id} was not closed ({type(e).__name__}: {e}); free it with "
+                  f"curl -X DELETE localhost:8000/category-tabs/{self.id}", flush=True)
+        self.id = None
 
 
 # ---- scroll: a held listing tab, its cards clicked (the owner, 2026-11-14) -----------------------------------

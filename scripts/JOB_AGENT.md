@@ -384,12 +384,18 @@ SHOP_STORE=chouxcandles .venv/bin/python scripts/job.py new --section christmas 
   taken whole; a general one ("Candles", "SEASON", "vintage") gives only the titles with the word (`not_section` in the
   screen counts). A section without words takes every product.
 - Each category is read whole, every page (`store_preview.category_listing`, `/stores/page`), one at a time with a
-  20 s pause (`SELLER_CATEGORY_PAUSE`); the categories are alternated, then screened as a query's rows (`--category`
+  20 s pause (`SELLER_CATEGORY_PAUSE`); the stores are alternated, a store's categories within it (2026-12-07), then screened as a query's rows (`--category`
   is the Naver leaf: a product of another leaf is `category_mismatch`). A product in two sources is taken once.
 - A link the server did not open from the tab (`opened_via` other than `category_sheet`) gives no product. A category
   whose pages stopped keeps the products read (`listings[].stop`).
 - Each row carries `seller_category` (link, id, name, store) and `section`; `job.json` keeps `section` and the links
   (`seller_categories`). `refresh` adds nothing: the categories were read whole; new products are a new job.
+- `run` reads each product by a click on its card in its category's tab (`/category-tabs`, `job.CategoryTab`, the
+  owner 2026-12-06: never by the product's link): the category opened from its row of the tab, turned to the row's
+  page (`seller_category.page`), the card looked for on the other pages when not there (`card_not_found` when on
+  none); a row of another category closes the tab and opens that one. 2026-12-07: the first pilot's first product,
+  of a login-gated store (cellardoor), stopped the link read (`/products/details` 502 `login gate on store`); the
+  click leaves the store record, so the details read after it passes.
 - `--seller-category <the tab's link>` (repeatable) reads given categories whole instead, for a one-off.
 
 ## Two ways to run a job: which one when

@@ -1888,17 +1888,26 @@ def _measures_table() -> dict[str, Any]:
     return table
 
 
-def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str, Any]]) -> dict[str, Any] | None:
+def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str, Any]],
+                   variant_names: Sequence[str] = ()) -> dict[str, Any] | None:
     """The product's kind by its measures row (package_measures.default_kind: the title's and the spec rows' words
     the owner approved for the measures, 2026-12-06), as a neutral attribute for placement (CategoryRules
     .kind_attribute: candles 50003353, the kind decides the menu section). None: no kind named (the row's own
-    fields), the placement's `unresolved` decides."""
+    fields), the placement's `unresolved` decides. A title that names none takes the kind every variant names
+    (2026-12-07, the pilot of 5: "[선물세트] 크리스마스캔들 빨간코 곰돌이" whose three variants are each a "캔들세트")."""
     row = next((r for r in _measures_table().get("rows", []) if str(r.get("category_id")) == category_id), None)
-    kind = default_kind(row, title, None, spec_rows=spec_rows) if row else None
+    if not row:
+        return None
+    kind = default_kind(row, title, None, spec_rows=spec_rows)
+    text = (title or "")[:80]
+    if not kind and variant_names:
+        kinds = [default_kind(row, None, v) for v in variant_names]
+        if kinds[0] and all(k and k["kind"] == kinds[0]["kind"] for k in kinds):
+            kind, text = kinds[0], f"every variant: {variant_names[0]}"[:80]
     if not kind:
         return None
     return {"value": kind["kind"], "variants": {}, "flags": [],
-            "evidence": [{"source": "measures_kind", "value": kind["kind"], "text": (title or "")[:80]}]}
+            "evidence": [{"source": "measures_kind", "value": kind["kind"], "text": text}]}
 
 
 def check_pair_row(row: Mapping[str, Any]) -> None:
@@ -3103,7 +3112,8 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                                 (line.get("listing") or {}).get("query"),
                                 title_unisex_over_row=str(category.get("id")) in _UNISEX_TITLE_OVER_ROW)
     if cat.kind_attribute and (kind := _measures_kind(str(category.get("id")), details.get("name"),
-                                                      specs.get("specs") or [])):
+                                                      specs.get("specs") or [],
+                                                      [" ".join(v.get("options_ko") or []) for v in ov["variants"]])):
         stated["kind"] = kind
     if details["pricing"].get("discounted_price") is None:
         held.append({"code": "price_unknown", "detail": "no product price"})

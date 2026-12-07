@@ -94,7 +94,7 @@ the answer needs the sources compared and the clubs added up ("Which model" belo
   text, shown in the report), `intro`, and the lists of the product's profile.
 - **After** (`settle`): each intro sentence and each list item is checked alone (a sentence does not end after
   "Co." / "Inc." / "Ltd." / "Jr." nor between "No." and its number: "Detroit Golf Co. Premium …", 2026-11-17 C65): English only, no link, phone,
-  price or markup, no shop talk (warranty, shipping, gifts, reviews, authenticity, parallel import), no talk about
+  price or markup, no shop talk (warranty, shipping, gifts (not the product's own gift set or gift box, nor "as a gift": 2026-12-07), reviews, authenticity, parallel import), no talk about
   the listing ("per the specifications", "depending on the option", a seller's disclaimer "specs may differ"), never
   that batteries are included or come with the product (every product but one whose accumulator ships inside it,
   `power.battery_ships`, 2026-11-28: the warehouse takes dry cells out,

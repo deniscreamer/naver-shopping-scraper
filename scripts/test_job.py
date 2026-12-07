@@ -1597,7 +1597,7 @@ def test_a_seller_category_product_becomes_a_listing_row():
     assert row["store"]["channel_no"] == "100915662" and row["category_id"] == "50003353"
     assert row["image"] == "https://img/1.jpg" and row["is_ad"] is False and row["query"] is None
     assert row["seller_category"] == {"link": TAB_LINK, "id": "c3181e1133e54991943e1328feaedbd3",
-                                      "name": "♥ X-mas ♥", "store": "cellardoor"}
+                                      "name": "♥ X-mas ♥", "store": "cellardoor", "page": None}
 
 
 def test_seller_categories_are_read_from_the_tab_only_and_screened(monkeypatch):
@@ -1620,6 +1620,74 @@ def test_seller_categories_are_read_from_the_tab_only_and_screened(monkeypatch):
     assert listings[0] == {"seller_category": TAB_LINK, "status": "done", "has_more": False, "products": 3,
                            "stop": None}
     assert listings[1]["status"] == "stopped" and "taxonomy tab" in listings[1]["stop"]
+
+
+class _CategoryApi:
+    """A fake /category-tabs: `cards` {page: [product links]}, 20 products a page."""
+
+    def __init__(self, cards, gone_once=False):
+        self.cards, self.gone_once, self.calls, self.n = cards, gone_once, [], 0
+
+    def _tab(self, page):
+        self.page = page
+        return {"id": f"t{self.n}", "page": page, "pagination": {"page": page, "page_size": 20,
+                                                                  "total_count": 20 * len(self.cards)}}
+
+    def category_tab_open(self, link):
+        self.n += 1
+        self.calls.append(("open", link))
+        return self._tab(1)
+
+    def category_tab_page(self, tab_id, page):
+        self.calls.append(("page", page))
+        return self._tab(page)
+
+    def category_tab_specs(self, tab_id, product):
+        from naver_api_client import ApiError
+        self.calls.append(("specs", self.page))
+        if self.gone_once:
+            self.gone_once = False
+            raise ApiError(410, "category tab t1: gone; open a new one", path="/category-tabs")
+        if product in self.cards.get(self.page, []):
+            return {"read": product}
+        raise ApiError(404, f"product {product} has no card in the category tab", path="/category-tabs")
+
+    def category_tab_close(self, tab_id):
+        self.calls.append(("close", tab_id))
+
+
+def _cat_row(link, page, product="p/2"):
+    return {"link": product, "seller_category": {"link": link, "page": page}}
+
+
+def test_a_seller_category_job_clicks_the_card_on_its_page_then_looks_on_the_others():
+    """2026-12-07: the pilot's first product (cellardoor, a login-gated store) stopped the old way's /products/details."""
+    api = _CategoryApi({1: ["p/1"], 2: ["p/2"]})
+    tab = J.CategoryTab(None, api)
+    assert tab.specs_for(_cat_row("c/A", 2))(api, "p/2", None) == {"read": "p/2"}
+    assert api.calls == [("open", "c/A"), ("page", 2), ("specs", 2)]
+    api.calls.clear()                                  # the page not kept (an older job): page 1, then the others
+    assert tab.specs_for(_cat_row("c/A", None, "p/1"))(api, "p/1", None) == {"read": "p/1"}
+    assert api.calls == [("page", 1), ("specs", 1)]
+    assert tab.specs_for(_cat_row("c/A", 1, "p/9"))(api, "p/9", None) is None      # card_not_found
+    api.calls.clear()                                  # another category: the tab closed, that one opened
+    tab.specs_for(_cat_row("c/B", 1, "p/1"))(api, "p/1", None)
+    assert api.calls[:2] == [("close", "t1"), ("open", "c/B")]
+    tab.close()
+    assert api.calls[-1] == ("close", "t2") and tab.id is None
+
+
+def test_a_gone_category_tab_is_opened_again_once():
+    api = _CategoryApi({1: ["p/1"]}, gone_once=True)
+    tab = J.CategoryTab(None, api)
+    assert tab.specs_for(_cat_row("c/A", 1, "p/1"))(api, "p/1", None) == {"read": "p/1"}
+    assert [c[0] for c in api.calls] == ["open", "specs", "open", "specs"]
+
+
+def test_seller_category_rows_alternate_the_stores_then_their_categories():
+    """2026-12-07: the pilot of 5 took all five from the first store: a category with no row ended the alternation."""
+    assert J._alternate([["a1", "a2", "a3"], [], ["b1"], ["c1", "c2"]]) == ["a1", "b1", "c1", "a2", "c2", "a3"]
+    assert J._alternate([]) == []
 
 
 @pytest.mark.parametrize("argv,said", [

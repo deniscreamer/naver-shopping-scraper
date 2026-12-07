@@ -753,7 +753,9 @@ def _edge(a: str, b: str) -> bool:
 def value_spans(title: str, options: list[dict[str, Any]]) -> list[tuple[int, int]]:
     """(start, end) in `title` of each value of two words or more the title writes whole, on an axis where it writes
     part of the values only; a value that starts with a club number must follow its axis' part word ("우드3번55S"),
-    no other part's; one followed by "/" is a list of choices ("NEO R/S")."""
+    no other part's; one followed by "/" is a list of choices ("NEO R/S"). A value every other value of the axis
+    holds is what every variant is, never one of them (2026-12-07, Cellarmoon 9441646283 "미니 눈사람" beside
+    "미니 눈사람+미니트리 세트": the title went out as "Christmas Candle")."""
     flat, at = _loose(title)
     out: list[tuple[int, int]] = []
     for o in options:
@@ -762,6 +764,8 @@ def value_spans(title: str, options: list[dict[str, Any]]) -> list[tuple[int, in
         for v in o["values_ko"]:
             lv, _ = _loose(v)
             if len(words(v)) < 2 or not lv:
+                continue
+            if all(lv in _loose(w)[0] for w in o["values_ko"]):
                 continue
             for m in re.finditer(re.escape(lv), flat):
                 a, b = m.start(), m.end()

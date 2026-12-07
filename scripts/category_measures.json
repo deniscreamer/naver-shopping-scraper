@@ -1674,7 +1674,7 @@
     {
      "kind": "seller_set",
      "match": "(?<!선물)(?<!선물\\s)세트|[2-9]\\s*종|(?i:\\bset\\b)|[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(]|촛대|홀더|(?i:holder)",
-     "unless": "(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)\\b)|\\d\\s*\\+\\s*\\d",
+     "unless": "^(?![^\\n]*[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(])[^\\n]*?(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)\\b)|\\d\\s*\\+\\s*\\d",
      "fields": {
       "product_weight_g": {
        "low": 100,
@@ -1702,7 +1702,7 @@
        "high": 150
       }
      },
-     "basis": "2026-12-06 (the probe's pages): the seller's own set of different candles (N종, A+B, 세트), sold as listed, never multiplied, its fields the whole set's: Dear my candle 6016596545 100 g in a 17 x 11 x 7 cm box, 9455177194 200 g in 15 x 15 x 10 cm (its S / L boxes 16 x 9 x 18 and 26 x 15 x 27 cm the high), Cellarmoon 7644215491 two bears in a 25 x 32 cm bag. Not a set: '[선물세트]' alone (Cellarmoon's single bear in a gift box: the piece's own box) and a count (N개 세트, 1+1, 2+1: package_measures.pack_count multiplies the piece; the seller's set made of N of one candle). A candle with its holder (촛대, 홀더: '나팔꽃 유리 촛대 + 테이퍼 캔들', '눈사람 허그 홀더 ... 미니 테이퍼 유리 촛대') is such a set too, never the glass kind."
+     "basis": "2026-12-06 (the probe's pages): the seller's own set of different candles (N종, A+B, 세트), sold as listed, never multiplied, its fields the whole set's: Dear my candle 6016596545 100 g in a 17 x 11 x 7 cm box, 9455177194 200 g in 15 x 15 x 10 cm (its S / L boxes 16 x 9 x 18 and 26 x 15 x 27 cm the high), Cellarmoon 7644215491 two bears in a 25 x 32 cm bag. Not a set: '[선물세트]' alone (Cellarmoon's single bear in a gift box: the piece's own box) and a count (N개 세트, 1+1, 2+1, unless a '+' joins two named candles in the same text: '테디베어 곰돌이+털실 캔들 2개 세트' is the seller's set of its pieces, 2026-12-07: package_measures.pack_count multiplies the piece; the seller's set made of N of one candle). A candle with its holder (촛대, 홀더: '나팔꽃 유리 촛대 + 테이퍼 캔들', '눈사람 허그 홀더 ... 미니 테이퍼 유리 촛대') is such a set too, never the glass kind."
     },
     {
      "kind": "container",

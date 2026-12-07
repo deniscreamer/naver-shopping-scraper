@@ -271,6 +271,13 @@ def test_what_cannot_be_shown(text, why):
     assert why in D.problems(text, NUMBERS, "Japan")
 
 
+@pytest.mark.parametrize("text", ["A bear candle gift set in a ribbon-tied gift box.", "Made to give as a gift.",
+                                  "Two gift sets to choose from."])
+def test_a_products_own_gift_set_is_no_shop_talk(text):
+    """2026-12-07, the Choux pilot: "Gift Set" is the product; a free gift the seller adds stays shop talk."""
+    assert not [w for w in D.packet_free_problems(text) if w.startswith("shop talk")]
+
+
 @pytest.mark.parametrize("text, cut", [
     ("Two AAA batteries are included.", True), ("Comes with a rechargeable battery and a USB cable.", True),
     ("Includes two CR2032 batteries.", True), ("Battery included for instant use.", True),

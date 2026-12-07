@@ -326,6 +326,14 @@ def test_model_row_word_match_10569037690():
 
 # ---- R-TITLE --------------------------------------------------------------------------------
 
+def test_a_value_every_variant_holds_names_no_one_variant_9441646283():
+    """2026-12-07, the Choux pilot: "미니 눈사람" is in both values, the title keeps it."""
+    assert title_one_variant("크리스마스캔들 미니 눈사람 캔들 / 선물 포장 포함",
+                             [_opt("캔들 선택", "미니 눈사람", "미니 눈사람+미니트리 세트")]) == []
+    assert title_one_variant("레이지 곰돌이 캔들세트 크리스마스",
+                             [_opt("종류", "레이지 곰돌이 캔들세트", "빨간코 곰돌이 캔들세트")]) == ["레이지"]
+
+
 def test_title_xr26_not_gender_nor_bag_12696567111():
     assert title_one_variant("(당일퀵) 캘러웨이 XR26 남성 풀세트 백포함 캘러웨이코리아 2026",
                              [_opt("옵션+아이언커버.하프백", *XR)]) == ["XR26"]
