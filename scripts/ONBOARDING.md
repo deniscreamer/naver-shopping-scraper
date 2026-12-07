@@ -98,7 +98,7 @@ date and who decided.
 | B7 | `scripts/prompts/tenants/<shop>.md` | The shop's brief: who sells to whom, spelling, tone | **weaker**: no shop identity in translation |
 | B8 | `scripts/listing_exclusions.json` | One file for every shop; only its `universal` stop words (rental) are read, and they suit any shop. The goods a shop does not sell go in `listing_title_rules.json`, by category | none |
 | B9 | The Shopify store | At least one publication (sales channel), one active location, the collections of A6. The theme must read the `custom.*` metafields (reviews, rating, add-ons, text fields) in the formats of [PUBLISH.md](PUBLISH.md) "Metafields" | **stops** at publish (`AdminError`: no publication / no active location); **silent**: the blocks are written but never shown |
-| B10 | Tests | `test_shop_stores.py` pins that only fairwardgolf has Shopify values; `test_delivery_tariff.py` and `test_shop_pricing.py` check the shops; `test_placement.py` pins `fairwardgolf:` tags. Update them in the same commit | the suite fails (intended) |
+| B10 | Tests | `test_shop_stores.py` pins which shops have Shopify values (fairwardgolf, chouxcandles); `test_delivery_tariff.py` and `test_shop_pricing.py` check the shops; `test_placement.py` pins `fairwardgolf:` tags. Update them in the same commit | the suite fails (intended) |
 
 ## C. Golf or fairwardgolf in shared code: decide before the first run
 

@@ -72,7 +72,13 @@ For the full collection (`scripts/example_99_full_details.py`) two things come f
   and namespace. Publication (`scripts/publish.py`, `job.py new --publish`) needs the same file to hold two apps:
   the products app with `write_products` and the publications scopes, and the files app (`ADMIN_API_CLIENT_ID`,
   `ADMIN_API_CLIENT_SECRET`) with `write_files`; `check_setup.py --live` mints a token for each and checks its
-  scope;
+  scope. One app holding every scope may stand under both name pairs (chouxcandles, 2026-12-07). The app is a Dev
+  Dashboard app of the store's own organization, released with its scopes and installed on the store; its token
+  lives 24 h and is never given to us: the client id and secret go in the file, the code mints a new token per run,
+  again 10 min before it ends and once after a 401 (`shopify_catalog.Credentials`). It keeps working while the app
+  stays installed and its secret is not rotated (a rotated secret: update the file). The scopes publish uses and
+  `--live` does not check: `read_publications`, `write_publications`, `read_locations`, `read_inventory`,
+  `write_inventory`, `read_files`;
 - the category's package defaults in `scripts/category_measures.json` (low / central / high, who decided, when): the
   agent writes the row from the probe and refines it on the pilots (scripts/ONBOARDING.md E1). Without a row the run stops.
 

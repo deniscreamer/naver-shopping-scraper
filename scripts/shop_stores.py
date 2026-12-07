@@ -66,7 +66,8 @@ STORES = {
     StoreId.SKINSLI: Store(StoreId.SKINSLI, "SKINSLI", "https://skinsli.com"),
     StoreId.KYOBOOKS: Store(StoreId.KYOBOOKS, "KyoBooks", "https://kyobooks.com"),
     StoreId.BANAFISH: Store(StoreId.BANAFISH, "BanaFish", "https://banafish.store"),
-    # 2026-12-03, the owner's summary of the store (meta.json: domain, id); the app's credentials file is not given yet
+    # 2026-12-03, the owner's summary of the store (meta.json: domain, id); 2026-12-07: the credentials file holds one
+    # Dev Dashboard app (Choux Catalog Sync) under both name pairs, every scope publish needs, read-only checked
     StoreId.CHOUXCANDLES: Store(StoreId.CHOUXCANDLES, "Choux Candles", "https://chouxcandles.com",
                                 Shopify("7wcp09-er.myshopify.com", "gid://shopify/Shop/72599208051", "2026-07",
                                         "SHOPIFY_CREDENTIALS_CHOUXCANDLES", "chouxcandles")),
