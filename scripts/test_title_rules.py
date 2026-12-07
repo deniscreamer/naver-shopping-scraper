@@ -708,3 +708,23 @@ def test_a_candle_titles_colour_count_is_left_out(tmp_path):
     assert _answer(item, "Christmas Tree Sculptural Scented Candle") == ("Christmas Tree Sculptural Scented Candle", [])
     assert _answer(item, "Christmas Tree Sculptural Scented Candle 4COLOR")[0] == "Christmas Tree Sculptural Scented Candle"
     assert "colours on offer" in item["context"]
+
+
+def test_a_sellers_buy_n_offer_leaves_the_title(tmp_path):
+    """The Choux Christmas run (2026-12-07): Dear My Candle 6008038510 "크리스마스 2+1 미니 트리 ... 2개구매시1개더드림"
+    (one candle an order, the offer on several orders: no pack) failed "numbers changed: missing 1, 1, 2, 2" twice."""
+    import translation_dicts as D
+    title = "크리스마스 2+1 미니 트리 연말 캔들 선물 답례품 클린코튼 2개구매시1개더드림"
+    prepared = {"key": "chouxcandles:naver:1:1", "source": {"category_id": "50003353"}, "notes": [],
+                "product": {"title_ko": title, "options": [{"name_ko": "향", "values_ko": ["클린코튼", "베이"]}]},
+                "texts": [{"id": "title:t", "kind": "title", "ko": title}]}
+    dicts = D.Dictionaries(str(tmp_path / "live"), str(tmp_path / "none"))
+    item = next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+    assert "offer" in item["context"]
+    assert _answer(item, "Dear My Candle Mini Christmas Tree Candle") == ("Dear My Candle Mini Christmas Tree Candle", [])
+    assert _answer(item, "Dear My Candle 2+1 Mini Christmas Tree Candle, Buy 2 Get 1")[0] == (
+        "Dear My Candle Mini Christmas Tree Candle")
+    # no offer words: a+b stays checked (a pack's own rule, pack_title)
+    prepared["product"]["title_ko"] = prepared["texts"][0]["ko"] = "크리스마스 미니 트리 캔들 2+1"
+    item = next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+    assert "offer" not in (item.get("context") or "")

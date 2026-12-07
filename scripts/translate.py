@@ -59,6 +59,7 @@ from typing import Any, Collection, Protocol
 import fire_starters
 import shop_stores
 from description_measures import OTHER_ITEMS
+from package_measures import PACK_OFFER, PACK_PLUS
 from keep_run import SHOPS_ROOT
 from shop_files import append_line, locked, write_atomic
 from shop_view import add_ref_flags, keys_from_args, selection_asked
@@ -614,6 +615,25 @@ def title_colour_count(item: dict[str, Any], category: str) -> None:
         _say(item, " / ".join(counts) + " counts the colours on offer, no pieces: leave it out")
 
 
+# A seller's buy-n offer in a title, "2+1 ... 2개구매시1개더드림" (package_measures.PACK_OFFER: one order is one piece,
+# no pack): the offer and its a+b leave the check and the answer. The Choux Christmas run (2026-12-07): Dear My Candle
+# 6008038510 "크리스마스 2+1 미니 트리 ... 2개구매시1개더드림" failed "numbers changed: missing 1, 1, 2, 2" twice and closed.
+OFFER_EN = r"\d\s*\+\s*\d|Buy\s+\d+\s*,?\s*Get\s+\d+(?:\s+(?:More|Free))?"
+
+
+def title_offer(item: dict[str, Any]) -> None:
+    """A title's buy-n offer (PACK_OFFER) and its a+b (PACK_PLUS): dropped from the check, taken out of the answer,
+    told to the model. Only for a product with no pack (plan)."""
+    offers = [m.group(0) for m in PACK_OFFER.finditer(item["source"])]
+    if not offers:
+        return
+    pluses = [m.group(0) for m in PACK_PLUS.finditer(item["source"])]
+    item["drop"] = [*(item.get("drop") or []), *offers, *pluses]
+    item["strip"] = [*(item.get("strip") or []), OFFER_EN]
+    _say(item, " / ".join([*pluses, *offers]) + " is the seller's offer on several orders (buy some, get more), "
+               "not the product: one is sold: leave the offer out of the title")
+
+
 def title_fire_starters(item: dict[str, Any]) -> None:
     """A title's parts naming matches or a lighter (fire_starters.items_in): dropped from the check, told to the
     model."""
@@ -906,6 +926,8 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
             title_gift(item, str(category))         # a gift after "+" (50002814, 2026-11-30)
             title_fire_starters(item)               # "+성냥 180개비" (2026-12-07)
             title_colour_count(item, str(category))  # "트리캔들 2color" (candles, 2026-12-07)
+            if not product.get("pack"):
+                title_offer(item)                   # "2+1 ... 2개구매시1개더드림" (2026-12-07)
             title_other_brand(item, str(category), product.get("brand_ko") or "")   # 보이스캐디 as a search word
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])
