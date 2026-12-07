@@ -303,7 +303,7 @@ Naver leaf with a `SetRule` in the shop's `Delivered.sets`; off everywhere else,
 
 | Section | Naver leaves | Ladders, tried in order | Goods' least share |
 |---|---|---|---|
-| Candles | 50003353 | 6/12/18, 4/8/12, 3/6/9, 2/4/6, 1/2/3, 1/2 | 15 % |
+| Candles | 50003353 | 6/12/18, 4/8/12, 3/6/9, 2/4/6, 1/2/3, 1/2 | none: a cheap mini is sold whatever it costs delivered (the owner 2026-12-07) |
 | Home scents (wax tablets, sachets, solid concentrates) | 50003356, 50003357, 50002677, 50002682, 50000968, 50006997 (`CHOUX_HOME_SCENTS`) | 10/20/30, 6/12/24, 3/6/9, 2/4/6, 1/2/3, 1/2 | 15 % |
 | Accessories (holders, trays) | 50003354 | 1/2 | 8 %: holds a single piece under ~10,000 KRW |
 
@@ -316,7 +316,7 @@ fresheners, mostly liquid). The table below shows the candles' numbers.
 | The carton | the smallest a x b x layers, 1 cm of wrap a side of a piece, 1 cm of wall, 150 g (`carton`) |
 | The price | `Policy.quote` of n pieces: (purchase + delivery in Korea for n pieces + 12.5 % duty + $3 + FedEx x1.10 + profit) / 0.97, ending in 4 or 9; profit $40 + 5 % of the purchase |
 | The strikethrough (`compareAtPrice`) | what as many pieces cost as the smaller sets on the page; none on the smallest. The site must label it "bought as separate sets", never "was": it is no former price |
-| Held | the goods are under 15 % of the smallest set's price, for any one variant (a small and a large jar on one page): the owner decides |
+| Held | never for candles (the owner 2026-12-07). Home scents: the goods under 15 % of the smallest set's price, for any one variant (a small and a large jar on one page): the owner decides |
 | Sold as listed, one by one | the seller's own multi-pack, an apparel size, a required choice, three options already |
 | After publication | a product sold in sets keeps its sizes (the ledger's `sets`) until a limit is passed by more than 10 %; the prices move. A low stock takes the bigger sets off until it is back. One sold by the piece gets sets once a ladder fits |
 

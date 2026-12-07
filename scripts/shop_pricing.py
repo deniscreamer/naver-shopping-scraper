@@ -606,9 +606,11 @@ CHOUXCANDLES = Delivered(
                "50003354": "2026-12-06, the owner: accessories, one or two"},
     margin_on="purchase",
     endings=(4, 9),
+    # min_goods_share 0 (the owner, 2026-12-07, the Christmas pilot: a mini snowman of 4,300 KRW was held at $119 for
+    # three, the goods 11 %): "надо пропускать, неважно что они дорого выйдут для клиента. Если он хочет он покупает"
     sets={"50003353": SetRule(
         ladders=((6, 12, 18), (4, 8, 12), (3, 6, 9), (2, 4, 6), (1, 2, 3), (1, 2)),
-        smallest_max_usd=185, largest_max_usd=400, max_parcel_kg=Decimal("8.5"), min_goods_share=Decimal("0.15")),
+        smallest_max_usd=185, largest_max_usd=400, max_parcel_kg=Decimal("8.5"), min_goods_share=Decimal("0")),
           **{leaf: CHOUX_HOME_SCENT_SETS for leaf in CHOUX_HOME_SCENTS},
           "50003354": CHOUX_ACCESSORY_SETS})
 

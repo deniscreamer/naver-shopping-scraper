@@ -160,7 +160,12 @@ def test_home_scents_and_accessories_have_their_own_ladders_beside_the_candles()
 
 def test_goods_too_small_a_part_of_the_price_wait_for_the_owner():
     with pytest.raises(PriceError, match="the owner decides"):
-        S.expand(candle(3000, 1600, (200, 150, 150)), SHOP, LEAF)
+        S.expand(candle(3000, 1600, (200, 150, 150)), SHOP, "50003356")
+
+
+def test_a_cheap_candle_is_sold_however_small_its_share():
+    # the owner, 2026-12-07: cheap mini candles are sold, whatever they cost the customer delivered
+    assert S.expand(candle(3000, 1600, (200, 150, 150)), SHOP, LEAF)["variants"]
 
 
 def test_the_strikethrough_is_the_cheapest_way_to_buy_as_many():
