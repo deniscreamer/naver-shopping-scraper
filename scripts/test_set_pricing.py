@@ -213,6 +213,24 @@ def test_a_sellers_own_set_is_counted_in_sets():
                                                        "choose under Set Size.</p>")
     assert sweep.text_of(S.note_html((2, 4), seller_set=True) + "<p>Text.</p>") == ["Text."]
     assert S.note_html((), seller_set=True) == ""
+    assert S.note_html((2,), seller_set=True) == "<p>You receive 2 of the sets described below.</p>"   # 6010077500
+    assert sweep.text_of(S.note_html((6,)) + "<p>Text.</p>") == ["Text."]
+
+
+def test_a_sellers_own_set_is_sold_as_n_sets():
+    """The owner 2026-12-08: Siwolhyang 6010077500 "... Candle Set, Set of 2" read as one set of two candles; a seller's
+    set is counted in sets in the title and the option, a single set stays "Single"."""
+    assert S.title("Christmas Tree and Snowman Candle Set", (2,), True) == "Christmas Tree and Snowman Candle Set, 2 Sets"
+    assert S.title("Teddy Bear & Yarn Candle Set of 2", (2, 4, 6), True) == \
+        "Teddy Bear & Yarn Candle 2-Piece Set, 2, 4 or 6 Sets"
+    assert S.title("Candle Gift Set", (1, 2, 3), True) == "Candle Gift Set"
+    product = candle(15000, 200, (130, 80, 80), attributes={"kind": {"value": "seller_set"}})
+    sold_as = S.expand(product, SHOP, LEAF)
+    names = sold_as["options"][0]["values_ko"]
+    assert names and all(n == "Single" or n.endswith(" Sets") for n in names), names
+    assert [v["options_ko"][0] for v in sold_as["variants"]] == names
+    plain = S.expand(candle(15000, 200, (130, 80, 80)), SHOP, LEAF)["options"][0]["values_ko"]
+    assert [n.replace("Set of ", "") for n in plain] == [n.replace(" Sets", "") for n in names]
 
 
 def test_a_product_without_options_sells_the_set_size_alone():

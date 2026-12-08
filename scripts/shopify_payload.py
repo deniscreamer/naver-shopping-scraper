@@ -839,8 +839,8 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     options, values_en = _options(sold, en)
     variants = _variants({**prepared, "product": sold}, options, values_en, pricing, location_id)
     set_sizes = set_pricing.sizes_of({"variants": variants})
-    kind = ((product.get("attributes") or {}).get("kind") or {}).get("value")
-    description_html = set_pricing.note_html(set_sizes, seller_set=kind == "seller_set") + description_html
+    sets_of_sets = set_pricing.seller_set(product)
+    description_html = set_pricing.note_html(set_sizes, seller_set=sets_of_sets) + description_html
     personal, (extra, extra_all, must) = personalization(prepared, en), addons(prepared, en, pricing)
     for r in product.get("reviews") or []:
         en("review", r.get("text_ko"))
@@ -911,7 +911,7 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
             "mergedKo": sizes.get("merged") or {}, "chartCm": (sizes.get("chart") or {}).get("rows") or []})})
         description_html += apparel_sizes.chart_html(sizes, section_en=lambda ko: _value(en("option_value", ko)))
     return {
-        "title": set_pricing.title(title, set_sizes), "handle": handle_override or handle(title, brand), "vendor": brand,
+        "title": set_pricing.title(title, set_sizes, sets_of_sets), "handle": handle_override or handle(title, brand), "vendor": brand,
         "productType": product_type, "tags": tags, "status": "ACTIVE",    # 2026-11-16: publish_one sets the
                                                                     # status it sends (draft first); output with ACTIVE
         "descriptionHtml": description_html,

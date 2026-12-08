@@ -27,8 +27,16 @@ _FROM = re.compile(r"(\d+)개(?:~\d+개|\s*이상)\s*([\d,]+)원")           # "
 _FREE_FROM = re.compile(r"([\d,]+)\s*원\s*이상\s*구매\s*시\s*무료")      # "50,000원 이상 구매 시 무료"
 
 
-def value(n: int) -> str:
-    return "Single" if n == 1 else f"Set of {n}"
+# a seller's own set (the kind seller_set) is counted in sets: "2 Sets", never "Set of 2" after "... Candle Set" (the
+# owner 2026-12-08: Siwolhyang 6010077500 "Christmas Tree and Snowman Sculptural Candle Set, Set of 2" read as one
+# set of two candles while two sets of two ship)
+def value(n: int, seller_set: bool = False) -> str:
+    return "Single" if n == 1 else f"{n} Sets" if seller_set else f"Set of {n}"
+
+
+def seller_set(product: Mapping[str, Any]) -> bool:
+    """The product is the seller's own set (attributes.kind seller_set): its sets are counted in sets."""
+    return ((product.get("attributes") or {}).get("kind") or {}).get("value") == "seller_set"
 
 
 def korea_krw(delivery: Mapping[str, Any] | None, goods_krw: int, n: int) -> int:
@@ -146,7 +154,7 @@ def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
     if rule is None or not product.get("variants"):
         return product
     chosen = sizes(product, pricing, rule, category_id, keep)
-    delivery, rows = product.get("delivery"), []
+    delivery, rows, sets = product.get("delivery"), [], seller_set(product)
     by_variant: list[dict[int, int]] = [{} for _ in product["variants"]]
     for n in chosen:
         for v, prices in zip(product["variants"], by_variant):
@@ -160,7 +168,7 @@ def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
             if chosen == (1,):
                 rows.append(made)
                 continue
-            rows.append({**made, "sku": f"{v['sku']}-S{n}", "options_ko": [value(n), *(v.get("options_ko") or [])],
+            rows.append({**made, "sku": f"{v['sku']}-S{n}", "options_ko": [value(n, sets), *(v.get("options_ko") or [])],
                          "naver_options_ko": v.get("naver_options_ko") or v.get("options_ko") or [],
                          "available": bool(v.get("available")) and (v.get("stock") is None or v["stock"] >= n),
                          "set": {"count": n, "unit_krw": int(v["price_krw"]), "unit_package": v.get("package"),
@@ -169,7 +177,7 @@ def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
         raise PriceError(f"{len(rows)} variants with the sets, over Shopify's {SHOPIFY_VARIANTS}: a lower variant_cap")
     if chosen == (1,):
         return {**product, "variants": rows}
-    option = {"name_ko": OPTION, "values_ko": [value(n) for n in chosen], "english": True}
+    option = {"name_ko": OPTION, "values_ko": [value(n, sets) for n in chosen], "english": True}
     return {**product, "options": [option, *(product.get("options") or [])], "variants": rows}
 
 
@@ -191,15 +199,17 @@ def _counts(chosen: Sequence[int]) -> str:
 _OWN_SET_RE = re.compile(r"(?i)\bSet of (\d{1,2})\b")
 
 
-def title(text: str, chosen: Sequence[int]) -> str:
-    """The title says it is a set when no single piece is sold; the seller's own "Set of N" then reads "N-Piece Set"."""
+def title(text: str, chosen: Sequence[int], seller_set: bool = False) -> str:
+    """The title says it is a set when no single piece is sold; the seller's own "Set of N" then reads "N-Piece Set";
+    a seller's own set is counted in sets ("..., 2, 4 or 6 Sets")."""
     if not (chosen and chosen[0] > 1):
         return text
-    return f"{_OWN_SET_RE.sub(lambda m: f'{m.group(1)}-Piece Set', text)}, Set of {_counts(chosen)}"
+    own = _OWN_SET_RE.sub(lambda m: f'{m.group(1)}-Piece Set', text)
+    return f"{own}, {_counts(chosen)} Sets" if seller_set else f"{own}, Set of {_counts(chosen)}"
 
 
-NOTE_RE = re.compile(rf"^<p>You receive [^<]* (?:pieces|of the sets? described below), as you choose under "
-                     rf"{OPTION}\.</p>")                                                          # sweep.py leaves it out
+NOTE_RE = re.compile(rf"^<p>You receive [^<]* (?:pieces|of the sets? described below)(?:, as you choose under "
+                     rf"{OPTION})?\.</p>")                                                        # sweep.py leaves it out
 
 
 def note_html(chosen: Sequence[int], seller_set: bool = False) -> str:
@@ -209,4 +219,5 @@ def note_html(chosen: Sequence[int], seller_set: bool = False) -> str:
     if not chosen:
         return ""
     what = "of the sets described below" if seller_set else "pieces"
-    return f"<p>You receive {_counts(chosen)} {what}, as you choose under {OPTION}.</p>"
+    choose = f", as you choose under {OPTION}" if len(chosen) > 1 else ""      # one size: no choice to name (2026-12-08)
+    return f"<p>You receive {_counts(chosen)} {what}{choose}.</p>"
