@@ -332,9 +332,19 @@ published, SKUs and prices equal on 201 of 201 variants):
 - **Run 40b (2026-11-07)**: past the cap, rows that cover the most pairs of option values first, the rest shared over
   the first axis; few_pieces from "(3종)" / "(2종)" / "하프세트(5P)" too, the title's count winning over a wrong
   총클럽개수 row, never on "10+1pcs" or when a variant is a full set; 원산지 brackets naming 2+ countries kept; a SIMPLE
-  option of one value becomes a fact (several: note `simple_options_left_out`); an axis named 색상 whose values are
+  option of one value becomes a fact (several: note `simple_options_left_out`, or the buyer's options: "Free
+  choices" below); an axis named 색상 whose values are
   not colours is a placeholder name; add-on codes ("[G192]01_") left out; "택1" numbering left out. Seller data
   patterns behind these rules: [SELLER_DATA.md](SELLER_DATA.md).
+- **Free choices** (`CategoryRules.free_choices`, candles 50003353, the owner 2026-12-08): a seller's SIMPLE groups of
+  several values (Siwolhyang's 컬러, 산타캔들 컬러 / 트리캔들(5단) 컬러 and its five 향, each 0 KRW) are option axes crossed
+  with the variants (`free_choice_rows`; a paid value adds its price), so the buyer picks one and the variant's
+  `simple_ko` ([{group, value}] as written; the `source` metafield's `simpleKo`) tells the owner what to pick on
+  Naver. Never a fourth option (the combinations that vary plus the groups over 3: the note stays) nor a name
+  taken by a combination axis. A crossed product keeps up to 100 variants, every pair of values (the cap above);
+  its sets are the ladder's first sizes that fit (PRICE.md "Sets"). Why variants: the storefront carries no choice
+  outside the variants to the cart (`custom.required_selections` blocks the purchase), and 47 live products had
+  sold the scent as a note the buyer never saw. The title's one-variant words count a crossed group once.
 - **Text fields** -> `personalization` (label without ★ and "(필수)": `required` says it); **add-ons**: free ones
   on sale and in stock: free ones, paid ones too with the category's `paid_addons` (`price_krw`, `price_usd`);
   a group named (필수) / (필수선택) is `required`. Why per category: a set's photos often show the extras (bag,

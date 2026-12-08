@@ -205,7 +205,10 @@ The owner's rules (`shopify_payload.py`):
   of a one-variant product goes to `custom.required_selections` (product-required-selections/v1, the site's field
   for a choice the buyer must make; "do not add" is no value there). A required choice of a product with several
   variants stays in `custom.optional_addons`: the site's contract allows `required_selections` on one-variant
-  products only, so showing it as required is the site's change (the owner, 2026-11-09).
+  products only, so showing it as required is the site's change (the owner, 2026-11-09). Read in the site's code
+  2026-12-08 (`configurationBlocksPurchase`): a product with `required_selections`, or a required personalization
+  field, shows no add-to-cart at all, no cart path carries the input yet; so a seller's free scent or colour is sold
+  as variants instead (TRANSFORM.md "Free choices"), its Naver pick in the variant's `source.simpleKo`.
 - **Reviews**: a review the cleaning cut mid-sentence and the English ends on "and" is closed ("Lightweight.").
   Text-field labels take one wording ("(e.g., John Doe)").
 - **Reviews**: a sentence of the English about the price or the value, or naming another platform or a buying

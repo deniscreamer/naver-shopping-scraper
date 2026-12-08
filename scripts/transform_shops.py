@@ -111,6 +111,13 @@ class CategoryRules:
                                          # character_ip.py; else held character_license_unknown, an option value
                                          # naming one beside plain ones left out (Character & Novelty Headcovers
                                          # 50002819, 2026-12-01, the agent's policy on the owner's delegation)
+    free_choices: bool = False           # a seller's SIMPLE groups (a choice outside the combinations: Siwolhyang's
+                                         # 컬러 / 향, each value free) become option axes crossed with the variants, so
+                                         # the buyer picks one and the order says which (transform.free_choice_rows);
+                                         # False: a note simple_options_left_out, the operator picks at the order.
+                                         # The storefront takes no choice outside the variants to the cart (its
+                                         # required_selections blocks the purchase): candles 50003353, the owner
+                                         # 2026-12-08 ("зафикси бесплатный выбор аромата или цвета")
     reviewed: bool = False               # publish.py creates its new products ACTIVE; False: DRAFT, until the agent's
                                          # lens review and the owner's activation (2026-11-16: 369 products, 15.7%,
                                          # of those published were withdrawn later; each new category showed buyers
@@ -361,8 +368,12 @@ RULES = {
                                       gift_axis_out=True, no_choice_out=True,
                                       # the candle's kind (container, taper, pillar, mini, seller_set) for its
                                       # menu section (B5 + A3, 2026-12-06: placement_rules chouxcandles)
-                                      kind_attribute=True),
-                                      # reviewed False: DRAFT until the pilot's lens review and the owner's word
+                                      kind_attribute=True,
+                                      # the seller's free scent / colour choices are the buyer's options (the owner
+                                      # 2026-12-08: 47 live products had them as a note only)
+                                      free_choices=True),
+                                      # reviewed False: new products DRAFT; the Christmas section's 207 were
+                                      # activated on the owner's word 2026-12-08, the other sections not reviewed
         }),
 }
 

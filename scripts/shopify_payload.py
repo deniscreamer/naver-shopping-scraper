@@ -643,6 +643,8 @@ def _variants(prepared: dict[str, Any], options: list[dict[str, Any]], values_en
                 "sourceId": v.get("source_id"),
                 "optionsKo": v["naver_options_ko"] if made else v.get("naver_options_ko") or v.get("options_ko") or [],
                 **({"setCount": made["count"], "unitPriceKrw": made["unit_krw"]} if made else {}),   # what to buy
+                # the seller's free choices beside the variant, as Naver writes them ({group, value}, 2026-12-08)
+                **({"simpleKo": v["simple_ko"]} if v.get("simple_ko") else {}),
                 "priceKrw": krw,
                 "costUsd": float(cost) if cost != int(cost) else int(cost), "priceUsd": price,
                 "available": available})}],

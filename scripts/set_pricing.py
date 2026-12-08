@@ -115,10 +115,13 @@ def sizes(product: Mapping[str, Any], pricing: Policy, rule: SetRule, category_i
     kept = tuple(keep or ())
     if kept and kept not in rule.ladders:
         kept = next((x for x in rule.ladders if x[:len(kept)] == kept), kept)
+    # Shopify's 100 variants: a product of many choices (a seller's free colour x scent, transform.free_choice_rows,
+    # 2026-12-08: 19 x 5 = 95) gets the ladder's first sizes only, every choice kept
+    room = max(1, SHOPIFY_VARIANTS // max(1, len(product["variants"])))
     for ladder, slack in [(kept, KEEP_SLACK), *((x, Decimal(1)) for x in rule.ladders)]:
         ladder = tuple(n for n in ladder if most is None or n <= most) or (kept if ladder is kept else ())
-        if ladder and fits(ladder, slack):
-            return ladder
+        if ladder and fits(ladder, slack):         # the ladder chosen whole, then cut (the code review 2026-12-08:
+            return ladder[:room]                   # cut first, (4,8,12) failing on 12 alone came before (2,4,6))
     return (1,)
 
 

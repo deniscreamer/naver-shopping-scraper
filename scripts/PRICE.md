@@ -322,11 +322,14 @@ fresheners, mostly liquid). The table below shows the candles' numbers.
 
 Shopify gets the option "Set Size", the SKU `<unit SKU>-S<n>`, the title's ", Set of 3, 6 or 9" and the description's
 first line ("You receive 3, 6 or 9 pieces"; a seller's own set, the kind `seller_set`, "... of the sets described
-below", 2026-12-07); the variant's `source` metafield says what to buy: `setCount` pieces of `optionsKo`. The category's package
+below", 2026-12-07); the variant's `source` metafield says what to buy: `setCount` pieces of `optionsKo` (and `simpleKo`, the seller's free
+choices to pick beside the variant: [{group, value}] as Naver writes them, 2026-12-08). The category's package
 row (ONBOARDING.md A1) is one piece as packed for a shared carton, without a carton of its own. Each set variant keeps that piece in `set.unit_package` (the
 owner 2026-12-06): the piece is the source, the set's box, weight and price are computed from it again. With sets the shop's
 `variant_cap` is 100 / 3 = 33 (Shopify's 100 variants); a product of three option axes has no room for Set Size, is
-sold as listed and keeps 100 (2026-12-07, Cellarmoon 7504199588's 80 rows went out as 33). A seller's own "Set of N"
+sold as listed and keeps 100 (2026-12-07, Cellarmoon 7504199588's 80 rows went out as 33). A product of the seller's
+free choices (TRANSFORM.md "Free choices", 2026-12-08) keeps up to 100 variants and takes the first sizes of the ladder
+that fit in Shopify's 100 (95 colour x scent variants: one size, 40: two), never fewer choices. A seller's own "Set of N"
 in the title reads "N-Piece Set" before ours ("... 2-Piece Set, Set of 2, 4 or 6", `set_pricing.title`).
 
 Another shop: a `SetRule` with its own numbers in its `Delivered.sets`. Tests and the owner's examples:

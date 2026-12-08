@@ -71,6 +71,8 @@ class _PreparedVariantNative(TypedDict, total=False):
                                        # shopify_payload sizeKo, never the split "남성 L(100)" (2026-11-25)
     stock: int | None                  # only where the shop sells sets (set_pricing.py): at most the largest set
     pack: PreparedPack                 # a multi-pack variant (2026-11-28): its package is n pieces' (a piece row)
+    simple_ko: list[dict[str, str]]    # the seller's SIMPLE choices this variant is ([{group, value}], as written;
+                                       # CategoryRules.free_choices, 2026-12-08): the owner picks them on Naver
 
 
 class PreparedVariant(_PreparedVariantNative):

@@ -780,6 +780,20 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
   11222645358, a bear and a tree candle a unit, had been boxed as one figural candle, 200 g a set);
 - a buy-n offer ("2+1 ... 2개구매시1개더드림") is no pack (`PACK_OFFER`): one order is one piece.
 
+The piece's **package weight** (`transform._packed_from_piece`, every leaf of `PIECE_G`, the owner 2026-12-08: "Вес
+упаковки"; 207 live Choux candles had carried the default, a 20-50 g mini as 200 g, Santa Maria Novella 13848389866's
+540 g as a set's 400 g): a default package weight becomes the seller's product weight (the server's or the
+description's) plus the kind's packing, the row's package central less its product central (the owner's row: a figure
+60 g, a mini 30 g, a taper 15 g, a jar 100 g, a seller's set 150 g); `source: composed`, confidence 2, `parts` {piece_g,
+packing_g, kind, piece_from}, `compared` the default. A jar's or a seller's set's stated weight may be its wax or one of
+its parts: it only raises the package. A weight the page states of the whole product that no variant took (a set's
+notice "중량: 540g", its scope unknown; "60g x 3p" its count's times) raises it too (`ov["stated_g"]`), never lowers.
+Never from a weight outside the row's product band (the measures refused it), never a package outside its band, and a
+multi-pack variant only from its own piece's weight, never a whole pack's (`_packs` multiplies the piece's package
+after: the count counted once). The sides stay the
+kind's. At the change, 53 live products: 49 lighter (a 50 g candle 110 g), 4 heavier; 2 prices fell
+$5-15, the rest unchanged (light candles bill by volume).
+
 Another shop or category with sets: a `SetRule`, a piece row with its kinds, and its leaf in `PIECE_G` when its pages
 write the piece's weight in grams.
 

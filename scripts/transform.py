@@ -1016,6 +1016,61 @@ def simple_choices(specs: dict[str, Any]) -> tuple[list[dict[str, str]], list[st
     return facts, left
 
 
+def _simple_values(simple: Sequence[Mapping[str, Any]]) -> dict[str, list[str]]:
+    """The SIMPLE groups' distinct values as the seller writes them, by group, in the page's order."""
+    groups: dict[str, dict[str, str]] = {}
+    for o in simple:
+        name, value = _tidy(o.get("group") or ""), o.get("name") or ""
+        if name and _tidy(value):
+            groups.setdefault(name, {}).setdefault(_tidy(value), value)
+    return {n: list(vs.values()) for n, vs in groups.items()}
+
+
+def free_choice_groups(simple: Sequence[Mapping[str, Any]]) -> list[tuple[str, list[tuple[str, int]]]]:
+    """The SIMPLE groups of several values as [(group, [(value, extra price), ...])], in the page's order, from
+    naver_variants.choose_variants' simple_options (a paid value is there only where the category takes paid
+    variants). A value written twice counts once."""
+    groups: dict[str, dict[str, int]] = {}
+    for o in simple:
+        name, value = _tidy(o.get("group") or ""), o.get("name") or ""
+        if name and _tidy(value):
+            groups.setdefault(name, {}).setdefault(value, int(o.get("extra_price") or 0))
+    return [(n, list(vs.items())) for n, vs in groups.items() if len({_tidy(v) for v in vs}) > 1]
+
+
+def free_choice_rows(names: list[str], rows: list[dict[str, Any]], groups: list[tuple[str, list[tuple[str, int]]]],
+                     base: int | None) -> tuple[list[str], list[dict[str, Any]], list[str]]:
+    """The seller's SIMPLE choices as option axes (CategoryRules.free_choices; the owner 2026-12-08, Choux candles:
+    47 live products sold Siwolhyang's 5 scents and its colours as a note only, the buyer could not pick one and the
+    order said none): every row crossed with every value of each group, its extra price added, the value kept as the
+    seller wrote it (the SKU's tuple, the order's optionsKo). A product without combinations crosses one row at the
+    product's price. Never more option axes than Shopify's 3 (the combinations that vary, plus the groups): then
+    nothing is crossed and the note simple_options_left_out stays. -> (names, rows, the groups crossed)."""
+    if not groups or names and not rows:            # combinations none of which is chosen: no_variants holds
+        return names, rows, []
+    if any(len(r["options"]) != len(names) for r in rows):   # rows not of the groups: options_unaligned holds
+        return names, rows, []
+    varying = sum(1 for i in range(len(names)) if len({_tidy(r["options"][i]) for r in rows}) > 1)
+    if varying + len(groups) > SHOPIFY_MAX_OPTIONS:
+        return names, rows, []
+    taken = {_axis_name(_tidy(n)) for n in names}   # the names shown ((선택)컬러 is 컬러)
+    if any(_axis_name(_tidy(g)) in taken for g, _ in groups) \
+            or len({_axis_name(_tidy(g)) for g, _ in groups}) < len(groups):
+        return names, rows, []                      # a SIMPLE group named as another axis: Shopify's option names
+                                                    # are unique, left as the note
+    start = rows or [{"id": None, "options": [], "price": base, "is_available": True}]
+    out: list[dict[str, Any]] = []
+    for r in start:
+        made = [r]
+        for _, values in groups:
+            made = [{**m, "options": [*m["options"], v],
+                     "raw_options": [*(m.get("raw_options") or m["options"]), v],
+                     "price": None if m.get("price") is None else m["price"] + extra}
+                    for m in made for v, extra in values]
+        out += made
+    return [*names, *(g for g, _ in groups)], out, [g for g, _ in groups]
+
+
 # a variant that sells one club of a set-or-single listing (sets_only, wedges 2026-11-15, the pilot's variants: "60
 # Degree-1PC", "RH Black 52 Degree", "GRF539-52 degrees", "52 Degree Wedge / Silver"): a single word, or exactly one
 # loft (44-72, a number of its own: "i60R" is a shaft) with no set word or count of two or more
@@ -1404,6 +1459,10 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
     real = [r for r in rows if not any(_DELIVERY_NOTE_RE.search(v) or _contact_only(v) for v in r["options"])]
     rows = real or rows
     rows = _uncut(rows, _option_list(line))        # values Naver cut at 25 characters, whole again (C52)
+    free_crossed: list[str] = []
+    if cat.free_choices:                           # the seller's free scent / colour: the buyer's option (2026-12-08)
+        names, rows, free_crossed = free_choice_rows(names, rows, free_choice_groups(choice.get("simple_options") or []),
+                                                base)
     repeated = None
     if rows and all(len(r["options"]) == len(names) for r in rows) and (echo := _echo_axes(rows, len(names))):
         agreeing = [r for r in rows if _echoes_agree(r, *echo)]
@@ -1504,6 +1563,9 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
     # Size option, so it is sold as listed (set_pricing._as_listed) and keeps Shopify's 100 (2026-12-07, the full
     # Christmas job: Cellarmoon 7504199588's 80 scent x colour x wrapping rows went out as 33, in-stock pairs missing)
     cap = max(rules.variant_cap, SHOPIFY_MAX_VARIANTS) if len(varying) >= SHOPIFY_MAX_OPTIONS else rules.variant_cap
+    if any(names[i] in free_crossed for i in varying):   # a free choice still an axis (not a wrapping dropped):
+        cap = max(cap, SHOPIFY_MAX_VARIANTS)       # every pair kept up to Shopify's 100: such a product's sets are
+                                                   # fewer sizes (set_pricing.sizes), never fewer choices
     if len(rows) > cap:                            # more than the shop sells: the first ones, every value kept
         capped = f"{len(rows)} -> {cap}"
         rows = _capped(rows, varying, cap)
@@ -1575,6 +1637,16 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
     variants = [_variant(rules, key, product_id, r.get("raw_options") or r["options"], r["price"], r.get("id"),
                          r.get("is_available"), package.get(r.get("id")),
                          [shown[i][_tidy(r["options"][i])] for i in axes], today.get(r.get("id"))) for r in rows]
+    free_axes = [i for i in axes if names[i] in free_crossed]
+    # what the owner picks on Naver beside the variant (2026-12-08): the crossed groups' values and a one-value
+    # group's only value (Naver asks for it too: 11088527517's 꼬마눈사람 컬러 화이트), in the page's order
+    fixed = {g: vs[0] for g, vs in _simple_values(choice.get("simple_options") or []).items() if len(vs) == 1} \
+        if cat.free_choices else {}
+    if free_axes or fixed:
+        order = list(_simple_values(choice.get("simple_options") or []))
+        for v, r in zip(variants, rows):
+            picked = {_tidy(names[i]): r["options"][i] for i in free_axes} | fixed
+            v["simple_ko"] = [{"group": g, "value": picked[g]} for g in order if g in picked]
     if not axes:
         variants = variants[:1]                    # one row (or only constant axes): the default variant
     held = []
@@ -1586,6 +1658,7 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
                         for i in axes], "facts": facts,
             "variants": variants, "held": held, "skipped_paid": skipped, "duplicate_values": duplicate,
             "capped": capped, "axes_repeated": repeated, "slot_rows": slots, "gift_axes": gifts, "no_choice": no_choice,
+            "free_choices": [_tidy(names[i]) for i in free_axes],
             "fire_rows": fire_rows,
             "slot_axes": [k for k, i in enumerate(axes) if i in slot_axes], "left_out": left_out,
             "left_out_values": left_out_values,
@@ -1995,12 +2068,66 @@ def _off_count(ov: dict[str, Any], row: dict[str, Any], title: str,
     return counts
 
 
+# A piece category's package from the piece's stated weight (PIECE_G: candles 50003353, the owner 2026-12-08: "Вес
+# упаковки"): 207 live Choux candles all carried the category's default package weight, a 20-50 g mini candle billed as
+# 200 g and Santa Maria Novella's 540 g candle (13848389866) as 400 g. The packing added is the kind's own, the row's
+# package central less its product central (the owner's approved row: a figure 60 g, a mini 30 g, a taper 15 g, a
+# seller's set 150 g, a jar 100 g). A jar's or a seller's set's stated weight may be its wax or one of its parts, so
+# it only raises the package, never lowers it.
+_RAISE_ONLY_KINDS = frozenset({"container", "seller_set"})
+
+
+def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str],
+                       limits: dict[str, tuple[float, float]]) -> None:
+    """Each variant's default package weight -> the seller's weight plus the kind's packing (source composed): the
+    variant's own product weight (the server's or the description's), else, raise only, the heaviest weight the
+    page states that no variant took (a set's notice "중량: 540g", left unbound as the set's scope is unknown).
+    A stated weight outside the row's product band (one the measures refused) is never used, a package outside its
+    band never made, and a multi-pack variant is left to _packs (pack_of multiplies it: its count once, the code
+    review 2026-12-08)."""
+    version = row_version(_measures_table(), row)
+    lo, hi = limits["product_weight_g"]
+    loose = [w for w in ov.get("stated_g") or [] if w > 0 and lo <= w <= hi]
+    for v, t in zip(ov["variants"], texts):
+        package = v.get("package") or {}
+        pkg, prod = package.get("package_weight_g") or {}, package.get("product_weight_g") or {}
+        if pkg.get("source") != "category_default" or "central" not in pkg:
+            continue
+        counted = pack_count(row, title, t)
+        packed = bool(counted and counted[0] >= 2)  # _packs multiplies a piece's package: never a whole pack's weight
+        kind = package_kind(row, package, title, t, texts)
+        packing = default_field(row, kind, version, "package_weight_g")["central"] \
+            - default_field(row, kind, version, "product_weight_g")["central"]
+        own = prod.get("source") in ("source_stated", SOURCE, COMPOSED) and "value" in prod
+        if packed and (not own or "multiplied" in (prod.get("flags") or [])
+                       or (prod.get("binding") or {}).get("scope") == "set"):
+            continue
+        weight = prod["value"]["max"] if own else max(loose, default=None)
+        if weight is None or packing < 0:
+            continue
+        made = round(weight + packing)
+        name = (kind or {}).get("kind")
+        if made == pkg["central"] or made < pkg["central"] and (not own or name in _RAISE_ONLY_KINDS) \
+                or not limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
+            continue
+        v["package"] = {**package, "package_weight_g": {
+            "value": {"min": made, "max": made}, "source": COMPOSED, "confidence": 2,
+            "parts": {"piece_g": weight, "packing_g": packing, "kind": name,
+                      "piece_from": prod.get("source") if own else "stated_unbound"},
+            "how": "the piece's stated weight + the kind's packing (the row's package less its product central)",
+            "compared": {"value": pkg["central"], "source": "category_default", "confidence": 1}}}
+
+
 def _over_package(ov: dict[str, Any], row: dict[str, Any], profile: Any, title: str, texts: list[str],
                   counts: dict[int, tuple[int, dict[str, Any] | None] | None]) -> None:
-    """No product weight above the package's (D2, description_measures.product_over_package), every variant."""
+    """No product weight above the package's (D2, description_measures.product_over_package), every variant; in a
+    piece category (PIECE_G) the package is first made from the piece's stated weight (_packed_from_piece)."""
     if not row:
         return
-    limit = bands(row.get("plausible"), profile)["package_weight_g"]
+    limits = bands(row.get("plausible"), profile)
+    if str(row.get("category_id")) in PIECE_G:
+        _packed_from_piece(ov, row, title, texts, limits)
+    limit = limits["package_weight_g"]
     for v, t in zip(ov["variants"], texts):
         if not v.get("package") or "product_weight_g" not in v["package"]:
             continue
@@ -3146,6 +3273,8 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         held += ip_held
         notes += ip_notes
     simple_facts, simple_left = simple_choices(specs)
+    sold_as_options = set(ov.get("free_choices") or [])    # CategoryRules.free_choices: the buyer's options now
+    simple_left = [g for g in simple_left if g not in sold_as_options]
     ov["facts"] = ov["facts"] + simple_facts
     if simple_left:                                 # chosen at the order, not a variant: the operator decides
         notes.append({"code": "simple_options_left_out", "detail": ", ".join(simple_left)})
@@ -3234,7 +3363,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     # "... Peony ...", "... Eucalyptus ...", "... White Musk ..." as if the only scent). Candles only for now (the owner 2026-12-07: the other categories
     # untouched): golf 13830310368's SIMPLE colours would name 브론즈 too.
     if str(category.get("id")) in SIMPLE_TITLE_WORDS:
-        word_options += _simple_groups(specs)
+        word_options += [g for g in _simple_groups(specs) if g["name_ko"] not in sold_as_options]
     one = title_one_variant(details["name"], word_options, str(brand.get("value") or ""),     # 블랙이글 (2026-11-30)
                             next((r.get("value") for r in specs.get("specs") or [] if r.get("label") == "모델명"), None))
     tail = title_variant_tail(details["name"], (specs.get("options") or {}).get("variants") or [],
@@ -3282,6 +3411,13 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     elif count and 0 < int(count.group(1)) <= 5:    # 총클럽개수 3개: driver + wood + hybrid (13302492097)
         notes.append({"code": "few_pieces", "detail": f"총클럽개수 {count.group(1)}개"})
     ov["weight_rows"] = [c.get("quote") or "" for c in (specs.get("measures") or {}).get("weights") or []]  # _pair_of
+    # the grams the page states of the whole product ("60g x 3p": its count's times, unless the server multiplied
+    # them already): _packed_from_piece's floor (2026-12-08); a value of the context or of some variants is not
+    ov["stated_g"] = [c["value"]["max"] * (c["count"] if c.get("count") and "multiplied" not in (c.get("flags") or [])
+                                           else 1)
+                      for c in (specs.get("measures") or {}).get("weights") or []
+                      if isinstance((c.get("value") or {}).get("max"), (int, float)) and c.get("kind") != "packed"
+                      and (c.get("binding") or {}).get("scope") == "product"]
     weight_rows = ov["weight_rows"]
     if cat.description_images:                      # the description's statements, the set's composition
         if images_text is not None and not current(images_text, line):

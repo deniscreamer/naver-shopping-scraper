@@ -2174,3 +2174,170 @@ def test_the_tabs_section_rides_in_the_prepared_source():
     got = prepare(line, rules_for("chouxcandles"), "run", 1)
     assert got["source"]["section"] == "christmas"
     assert "section" not in prepare({**line, "listing": {}}, rules_for("chouxcandles"), "run", 1)["source"]
+
+
+# ---- the seller's free choices as the buyer's options (CategoryRules.free_choices, the owner 2026-12-08)
+
+def _simple(group, *values, extra=0):
+    return [{"id": None, "group": group, "name": v, "extra_price": extra} for v in values]
+
+
+SCENTS = ("유칼립투스", "라임바질만다린", "잉글리쉬페어앤프리지아", "피오니", "화이트머스크")
+
+
+def _choux_line(simple, groups=(), variants=()):
+    """A Siwolhyang-like line: no combinations, SIMPLE colour and scent groups at 0 KRW (10105777441)."""
+    return {"key": "chouxcandles:naver:100212142:10105777441",
+            "details": {"id": "10105777441", "name": "잠자는 산타곰돌이 캔들", "pricing": {"discounted_price": 15000},
+                        "option_groups": []},
+            "specs": {"options": {"has_options": True, "option_groups": list(groups), "variants": list(variants),
+                                  "simple_options": simple, "text_options": [], "supplements": []}, "specs": []},
+            "package": []}
+
+
+def test_free_choices_cross_into_options_and_the_order_says_which():
+    rules = rules_for("chouxcandles")
+    cat = rules.category("50003353")
+    assert cat.free_choices and not any(c.free_choices for c in rules_for("fairwardgolf").categories.values())
+    line = _choux_line(_simple("컬러", "화이트", "크림", "베이지", "레몬", "핑크베이지") + _simple("향", *SCENTS))
+    ov = transform.options_and_variants(line, rules, line["key"], cat)
+    assert [(o["name_ko"], len(o["values_ko"])) for o in ov["options"]] == [("컬러", 5), ("향", 5)]
+    assert len(ov["variants"]) == 25 and len({v["sku"] for v in ov["variants"]}) == 25
+    assert ov["free_choices"] == ["컬러", "향"] and ov["held"] == []
+    first = ov["variants"][0]
+    assert first["options_ko"] == ["화이트", "유칼립투스"] and first["price_krw"] == 15000
+    assert first["simple_ko"] == [{"group": "컬러", "value": "화이트"}, {"group": "향", "value": "유칼립투스"}]
+    assert first["source_id"] == 'observed:["화이트","유칼립투스"]'
+    one = _choux_line(_simple("꼬마눈사람 컬러", "화이트") + _simple("향", *SCENTS))   # 11088527517: Naver asks it too
+    ov = transform.options_and_variants(one, rules, one["key"], cat)
+    assert ov["variants"][1]["simple_ko"] == [{"group": "꼬마눈사람 컬러", "value": "화이트"},
+                                             {"group": "향", "value": "라임바질만다린"}]
+    off = dataclasses.replace(cat, free_choices=False)          # the other shops: one variant, the note
+    ov = transform.options_and_variants(line, rules, line["key"], off)
+    assert ov["options"] == [] and len(ov["variants"]) == 1 and not ov.get("free_choices")
+
+
+def test_three_free_choices_fill_shopifys_options_and_keep_every_pair():
+    """4688327844: 산타캔들 컬러 2 x 트리캔들(5단) 컬러 11 x 향 5 = 110 combinations: three axes, no room for a Set Size
+    (sold as listed), capped at Shopify's 100 with every pair of values kept."""
+    rules = rules_for("chouxcandles")
+    trees = ("그린", "스노우그린", "화이트", "레드", "스노우레드", "옐로우", "스노우옐로우", "라임올리브", "스노우라임올리브",
+             "빈티지핑크", "스노우빈티지핑크")
+    line = _choux_line(_simple("산타캔들 컬러", "화이트", "베이지") + _simple("트리캔들(5단) 컬러", *trees)
+                       + _simple("향", *SCENTS))
+    ov = transform.options_and_variants(line, rules, line["key"], rules.category("50003353"))
+    assert [len(o["values_ko"]) for o in ov["options"]] == [2, 11, 5] and len(ov["variants"]) == 100
+    assert ov["capped"] == "110 -> 100"
+    pairs = {(a, b) for v in ov["variants"] for a, b in [(v["options_ko"][0], v["options_ko"][1]),
+                                                          (v["options_ko"][1], v["options_ko"][2])]}
+    assert len(pairs) == 2 * 11 + 11 * 5
+
+
+def test_free_choices_never_make_a_fourth_option_nor_a_one_value_axis():
+    groups = [("컬러", [("화이트", 0), ("크림", 0)]), ("향", [(s, 0) for s in SCENTS])]
+    rows = [{"id": "1", "options": [a, b], "price": 1000, "is_available": True}
+            for a in ("S", "M") for b in ("레드", "블루")]
+    names, out, crossed = transform.free_choice_rows(["사이즈", "색상"], rows, groups, 1000)
+    assert (names, out, crossed) == (["사이즈", "색상"], rows, [])       # 2 + 2 > 3: left as the note
+    sizes = [{"id": "1", "options": [a], "price": 1000, "is_available": True} for a in ("S", "M")]
+    names, out, crossed = transform.free_choice_rows(["사이즈"], sizes, groups[:1], 1000)
+    assert crossed == ["컬러"] and names == ["사이즈", "컬러"] and len(out) == 4
+    assert out[0]["options"] == out[0]["raw_options"] == ["S", "화이트"]
+    assert transform.free_choice_groups(_simple("미니눈사람 컬러", "화이트") + _simple("향", "피오니", "피오니")) == []
+    paid = transform.free_choice_groups(_simple("향", "피오니") + _simple("향", "라튤립", extra=2000))
+    names, out, _ = transform.free_choice_rows([], [], paid, 15000)
+    assert [(r["options"], r["price"]) for r in out] == [(["피오니"], 15000), (["라튤립"], 17000)]
+
+
+def _colours(*values):
+    groups = [{"id": "g1", "name": "컬러", "type": "COMBINATION"}]
+    return groups, [{"id": str(1000 + i), "name": c, "options": [c], "extra_price": 0, "stock_quantity": 5,
+                     "is_available": True} for i, c in enumerate(values)]
+
+
+def test_free_choices_left_out_when_the_rows_or_names_disagree():
+    """The code review 2026-12-08: rows not of the groups crashed before options_unaligned held them; a SIMPLE
+    (선택)컬러 beside a 컬러 axis made two options named 컬러; a wrapping crossed, then dropped, still lifted the cap."""
+    groups = [("향", [(s, 0) for s in SCENTS])]
+    short = [{"id": "1", "options": ["S"], "price": 1000, "is_available": True}]
+    assert transform.free_choice_rows(["사이즈", "색상"], short, groups, 1000) == (["사이즈", "색상"], short, [])
+    rules = rules_for("chouxcandles")
+    cat = rules.category("50003353")
+    line = _choux_line(_simple("(선택)컬러", "화이트", "레드"), *_colours("블루", "그린"))
+    line["details"]["option_groups"] = line["specs"]["options"]["option_groups"]
+    ov = transform.options_and_variants(line, rules, line["key"], cat)
+    assert [o["name_ko"] for o in ov["options"]] == ["컬러"] and not ov["free_choices"]
+    line = _choux_line(_simple("포장", "선물포장", "포장 안함"), *_colours(*(f"색상{i}" for i in range(40))))
+    ov = transform.options_and_variants(line, rules, line["key"], cat)
+    assert len(ov["variants"]) == 33 and ov["capped"] == "40 -> 33" and not ov["free_choices"]
+
+
+def test_free_choices_and_a_title_naming_one_of_them():
+    """The title words check counts a crossed group once (its options), the note simple_options_left_out goes."""
+    rules = rules_for("chouxcandles")
+    line = _choux_line(_simple("향", *SCENTS))
+    line["details"]["name"] = "크리스마스 눈사람 캔들 피오니"
+    ov = transform.options_and_variants(line, rules, line["key"], rules.category("50003353"))
+    assert ov["options"] == [{"name_ko": "향", "values_ko": list(SCENTS)}]
+
+
+def _piece(product_g=None, source="source_stated", kind=None):
+    """A Choux variant's package: category defaults (the base row or a kind), the product weight stated or not."""
+    row = transform._measures_row("50003353")
+    k = next((x for x in row.get("kinds") or [] if x["kind"] == kind), None) if kind else None
+    version = package_measures.row_version(transform._measures_table(), row)
+    fields = {n: package_measures.default_field(row, k, version, n) for n in transform.FIELDS}
+    if product_g is not None:
+        fields["product_weight_g"] = {"value": {"min": product_g, "max": product_g}, "source": source, "confidence": 4}
+    return row, {"variants": [{"options_ko": [], "package": fields}]}
+
+
+def piece_package(ov, row, title, texts):
+    transform._packed_from_piece(ov, row, title, texts, transform.bands(row.get("plausible"), None))
+
+
+def test_a_candles_package_is_its_stated_weight_and_its_kinds_packing():
+    """2026-12-08 (the owner: "Вес упаковки"): a 50 g figure candle was billed as the 200 g default; Santa Maria
+    Novella 13848389866's 540 g (a set's notice weight, bound to no variant) as a set's 400 g."""
+    row, ov = _piece(50)
+    piece_package(ov, row, "크리스마스 눈사람 캔들", [""])
+    got = ov["variants"][0]["package"]["package_weight_g"]
+    assert got["value"] == {"min": 110, "max": 110} and got["source"] == transform.COMPOSED and got["confidence"] == 2
+    assert got["parts"] == {"piece_g": 50, "packing_g": 60, "kind": None, "piece_from": "source_stated"}
+    assert got["compared"]["value"] == 200
+    row, ov = _piece(250, kind="container")                     # a jar's stated wax: never lower than the default
+    piece_package(ov, row, "캔들 유리 자 캔들 250g", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+    row, ov = _piece(kind="seller_set")                          # a set's unbound notice weight raises it
+    ov["stated_g"] = [540.0]
+    piece_package(ov, row, "[산타마리아노벨라] 나탈레 캔들 & 골든 림 홀더 세트 540g", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["value"]["max"] == 690
+    row, ov = _piece()                                           # ... and never lowers a figure's default
+    ov["stated_g"] = [40.0]
+    piece_package(ov, row, "트리 캔들", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+
+
+def test_a_candles_package_never_from_a_refused_weight_nor_a_packs_count_twice():
+    """The code review 2026-12-08: a notice's 5 kg (outside the product band) left a 5 kg package; a 3-pack's
+    whole weight + packing was then multiplied again by _packs (pack_of)."""
+    row, ov = _piece(kind="seller_set")
+    ov["stated_g"] = [5000.0]
+    piece_package(ov, row, "캔들 세트", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+    row, ov = _piece(kind="seller_set")
+    ov["stated_g"] = [2990.0]                                    # in the product band, the package above its own
+    lim = transform.bands(row.get("plausible"), None)
+    transform._packed_from_piece(ov, row, "캔들 세트", [""], {**lim, "package_weight_g": (20, 3000)})
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+    row, ov = _piece()                                           # a 3-pack's whole 180 g: left to pack_of
+    ov["stated_g"] = [180.0]
+    piece_package(ov, row, "티라이트 캔들 3개입", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+    row, ov = _piece(60)
+    ov["variants"][0]["package"]["product_weight_g"]["flags"] = ["multiplied"]
+    piece_package(ov, row, "트리 캔들", ["3개"])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+    row, ov = _piece(20)                                         # 13842313244 "1+1": one 20 g piece, then pack_of
+    piece_package(ov, row, "1+1 크리스마스 눈사람 캔들", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["value"]["max"] == 80

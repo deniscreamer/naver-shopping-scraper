@@ -239,3 +239,41 @@ def test_a_sellers_own_set_count_reads_n_piece_set_before_ours():
         "Pepe Mood Christmas Tree Candle 2-Piece Set, Set of 2, 4 or 6"
     assert S.title("Pepe Mood Christmas Tree Candle Set of 2", (1,)) == "Pepe Mood Christmas Tree Candle Set of 2"
     assert S.title("Pepe Mood Christmas Tree Candle", (3, 6, 9)) == "Pepe Mood Christmas Tree Candle, Set of 3, 6 or 9"
+
+
+def test_many_free_choices_take_the_ladders_first_sizes_every_choice_kept():
+    """2026-12-08 (transform.free_choice_rows): Siwolhyang 4801251021, 19 colours x 5 scents = 95 variants, keeps
+    them all with one set size; 40 (7577680705) with two; 25 with the whole ladder; never over Shopify's 100."""
+    for n, sizes in ((95, 1), (40, 2), (25, 3)):
+        product = candle(9000, 120, (60, 60, 120))
+        product["variants"] = [{**product["variants"][0], "sku": f"CC-{i}", "options_ko": [str(i)]} for i in range(n)]
+        chosen = S.sizes(product, SHOP, RULE, LEAF)
+        assert len(chosen) == sizes and chosen != (1,), (n, chosen)
+        assert len(S.expand(product, SHOP, LEAF)["variants"]) == n * sizes <= S.SHOPIFY_VARIANTS
+
+
+def test_many_free_choices_cut_the_ladder_the_product_gets_whole():
+    """The code review 2026-12-08: the ladder was cut before the fit check, so (4,8,12) failing on 12 alone came
+    before (2,4,6) and a heavy candle lost its Single; now the ladder of one variant, its first sizes."""
+    for price, grams, box in ((15000, 1500, (120, 110, 110)), (3000, 100, (150, 150, 150))):
+        product = candle(price, grams, box)
+        whole = S.sizes(product, SHOP, RULE, LEAF)
+        for n, room in ((40, 2), (95, 1)):
+            many = {**product, "variants": [{**product["variants"][0], "sku": f"CC-{i}", "options_ko": [str(i)]}
+                                            for i in range(n)]}
+            assert S.sizes(many, SHOP, RULE, LEAF) == whole[:room], (price, n, whole)
+
+
+def test_the_order_record_names_the_sellers_free_choice():
+    """The owner picks the free scent / colour on Naver beside the variant: simpleKo, as the seller writes it."""
+    prepared, translated, placement = _product(options=False, available=(True,), extras=False)[:3]
+    key = "chouxcandles:naver:100:555"
+    prepared = {**prepared, "key": key, "source": {**prepared["source"], "category_id": LEAF}}
+    unit = candle(9000, 250, (90, 90, 90))["variants"][0]
+    choice = [{"group": "향", "value": "피오니"}]
+    prepared["product"] = {**prepared["product"], "delivery": {"fee_type": "PAID", "base_fee": 3000}, "variants": [
+        {**v, "price_krw": 9000, "package": unit["package"], "simple_ko": choice}
+        for v in prepared["product"]["variants"]]}
+    out = sp.product_input(prepared, {**translated, "key": key}, placement, SHOP, "L", [], description_html="<p>T.</p>")
+    assert all(json.loads(v["metafields"][0]["value"])["simpleKo"] == choice for v in out["variants"])
+    assert "simpleKo" not in json.loads(_payload(extras=False)["variants"][0]["metafields"][0]["value"])
