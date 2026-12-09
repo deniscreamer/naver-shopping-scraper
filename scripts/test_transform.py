@@ -2145,6 +2145,22 @@ def test_a_head_brand_row_counts_only_when_the_title_names_head():
     ("미니 트리 캔들", [], "mini"),
     ("크리스마스 트리 캔들 2종 세트", [], "seller_set"),
     ("곰돌이 산타 캔들", [], None),                       # a figure: no kind, placement's unresolved decides
+    # 2026-12-08, the Jar Candles sources: a jar's size word, a tumbler, an amber bottle, a steel tin, a ceramic
+    # vessel, a volume (measures table version 40); a "70ml 미니" jar is a container, not a mini candle
+    ("하리보캔들 스몰자 체리 콜라 (팜왁스)", [], "small_jar"), ("프레이 소이캔들 스탠다드 라지자 향초 480g", [], "container"),
+    ("하리보 캔들 텀블러 향초 컵캔들 트로피칼 펀", [], "container"), ("갈색병 소이캔들 / 감성캔들 4온즈", [], "small_jar"),
+    ("선인장 소이캔들 스틸라운드 시나몬", [], "container"), ("도자기 소이 캔들 8컬러 핸드메이드 370g", [], "container"),
+    ("메르시앤코 1+1 네이처 캔들 소이캔들 70ml 미니 천연 향초", [], "small_jar"),   # v41: a small jar, 250 g packed
+    ("메르시앤코 1+1 네이처 캔들 소이캔들 260ml 미니 천연 향초", [], "container"),
+    ("미니안개 디자인 소이캔들 워머전용 베이 300g 선물 답례품", [], None),   # baby's-breath decor, no mini candle
+    ("하리보캔들 라지자 자캔들 원플원 피치파라다이스+코코넛라임", [], "container"),   # a 1+1, no seller's set
+    ("르미에 홈캔들 365g 12종 택 1", [], None),                               # a scent to choose, no set
+    ("하리보캔들 라지자 2종 향초 선물세트 베스트향A+쇼핑백", [], "seller_set"),
+    ("피자 캔들 오브제", [], None), ("모자캔들 산타", [], None), ("스틸캔들 레터링", [], None),   # no jar inside a word
+    ("Martin candle", [], None),
+    ("Yankee 8oz soy candle", [], "container"),
+    ("수제 소이캔들 향초 선물 가든파티280g(심지) 포장상자", [], None),   # by weight alone: no kind here (the section's)
+    ("미니 스틸레토 캔들", [], "mini"),                    # 스틸 only before 라운드 / 캔 / 틴 / 케이스 / 용기: a steel tin
 ])
 def test_a_candle_states_its_kind_for_placement(title, spec_rows, kind):
     got = transform._measures_kind("50003353", title, spec_rows)
@@ -2307,6 +2323,9 @@ def test_a_candles_package_is_its_stated_weight_and_its_kinds_packing():
     assert got["compared"]["value"] == 200
     row, ov = _piece(250, kind="container")                     # a jar's stated wax: never lower than the default
     piece_package(ov, row, "캔들 유리 자 캔들 250g", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+    row, ov = _piece(165, kind="small_jar")                     # 2026-12-08: 프레이 스몰자 "165g" is its wax: 250 g
+    piece_package(ov, row, "프레이 소이캔들 스탠다드 스몰자 향초 165g", [""])
     assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
     row, ov = _piece(kind="seller_set")                          # a set's unbound notice weight raises it
     ov["stated_g"] = [540.0]

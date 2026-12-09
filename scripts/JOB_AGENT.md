@@ -382,8 +382,11 @@ SHOP_STORE=chouxcandles .venv/bin/python scripts/job.py new --section christmas 
   their reason and kept in `job.json` (`sources_left`), never dropped silently. A new row in the tab is in the next job.
 - A source whose category name has the section's word (`taxonomy_tab.SECTION_WORDS`: "X-mas", "크리스마스", ...) is
   taken whole; a general one ("Candles", "SEASON", "vintage") gives only the titles with the word (`not_section` in the
-  screen counts), never a title of `SECTION_NOT` (2026-12-07: a birthstone candle with a snowflake), a word only in a gift phrase or a run of occasion keywords not counted (`SECTION_GIFT`: "크리스마스 선물", "집들이 크리스마스", a plain mini candle); a section's own category that mixes year-round goods read as a general one (`SECTION_MIXED`: Pepe Mood's "X-mas"). A section without
-  words takes every product.
+  screen counts), never a title of `SECTION_NOT` (2026-12-07: a birthstone candle with a snowflake), a word only in a gift phrase or a run of occasion keywords not counted (`SECTION_GIFT`: "크리스마스 선물", "집들이 크리스마스", a plain mini candle); a section's own category that mixes year-round goods read as a general one (`SECTION_MIXED`: Pepe Mood's "X-mas"); a general one whose every product is the section's
+  though no title says it taken whole (`SECTION_WHOLE`: 247 candle's "CANDLE" of tins). Jar Candles (2026-12-08, its
+  20 sources' 616 cards looked at: 238 jars) takes from a general category a title that names a vessel, a jar's size
+  (라지자, 스몰자), a volume (ml, oz) or its wax by weight from 100 g, never a mains warmer, a diffuser, a topper, a
+  pillar, an accessory, a mist or an oil: 229 of the 238 jars the screen keeps, no other card of them. A section without words takes every product.
 - Each category is read whole, every page (`store_preview.category_listing`, `/stores/page`), one at a time with a
   20 s pause (`SELLER_CATEGORY_PAUSE`); the stores are alternated, a store's categories within it (2026-12-07), then screened as a query's rows (`--category`
   is the Naver leaf: a product of another leaf is `category_mismatch`). A product in two sources is taken once.

@@ -64,9 +64,45 @@ def test_a_general_categorys_product_needs_the_sections_word(title, fits):
 
 
 def test_a_section_without_words_takes_every_product():
-    assert T.fits("chouxcandles", "jar-candles", "소이 캔들") is True
-    _, = T.sources(T.parse(TSV), "chouxcandles", "jar-candles")[:1]
-    assert all(s["whole"] for s in T.sources(T.parse(TSV), "chouxcandles", "jar-candles")[0])
+    home = "chouxcandles:leaf:home-scents"
+    tsv = "\n".join(["\t".join(HEAD), line(home, "Aronica", "홈퍼퓸", B)])
+    assert T.fits("chouxcandles", "home-scents", "석고 방향제") is True
+    assert all(s["whole"] for s in T.sources(T.parse(tsv), "chouxcandles", "home-scents")[0])
+
+
+@pytest.mark.parametrize("title,fits", [                 # 2026-12-08, the Jar Candles sources' cards
+    ("하리보캔들 스몰자 체리 콜라 (팜왁스)", True), ("프레이 소이캔들 스탠다드 라지자 향초 480g", True),
+    ("하리보 캔들 텀블러 향초 컵캔들 트로피칼 펀", True), ("갈색병 소이캔들 / 감성캔들 4온즈 워머 겸용 캔들 플로럴", True),
+    ("메르시앤코 1+1 포즈 우드심지 캔들 100ml플라워마켓 향초 소이캔들 방향제 집들이선물", True),
+    ("비염 호흡기에 도움이 되는 에센셜 아로마 유칼립투스 460g 심지캔들", True),
+    ("선인장 소이캔들 미드센츄리모던 스틸라운드 시나몬 벌레기피향 소이 캔들 페이지 A type", True),
+    ("도자기 소이 캔들 8컬러 핸드메이드 370g 시그니처 레몬라벤더 옐로우 캔들", True),
+    ("핸드메이드 워머전용 향초 가든파티280g 심지없는 캔들", True), ("양키캔들 라지자 자캔들(대) 아로마 향초 623g, 1개", True),
+    ("포근한 곰돌이 캔들 오브제 선물", False), ("미니 눈사람캔들 크리스마스", False), ("통통 트위스트 테이퍼 캔들", False),
+    ("국내산 타이머 튤립 워머 블랙+호흡기에 도움주는 리얼 유칼립투스 460g 캔들세트", False),   # a mains warmer lamp
+    ("르미에 스몰자캔들 70g + 디퓨져 100ml 세트", False), ("르미에 라지자캔들 버닝캡 캔들토퍼 일루마 리드 15종", False),
+    ("르미에 라지자 캔들+필라 향초+스몰자 선물 세트 방향제 아로마 양초", False),
+    ("럭키참 캐니스터 우드심지 캔들+클로버 캔들 세트 / GOOD LUCK C타입 그린 화이트", False),
+    ("골드 티라이트 캔들 / 테스터 향샘플 블랑쉬향 방향제 소이 캔들 향초", False),
+    # the review of the words (2026-12-08): accessories, a mist, an oil, a jewellery box, a height-set warmer lamp
+    ("르미에 화이어건 롱라이터 자캔들 액세서리", False), ("필로우미스트 숙면 100ml & 샤쉐 선물세트", False),
+    ("프레이 아로마 에센셜 오일 10ml", False), ("펌킨 유리 보석함 미니 유골함", False),
+    ("캔들백화점 크리스탈 높이조절 일반+소이 캔들 가든파티 150g 세트", False),
+    ("피자 캔들 오브제", False), ("모자캔들 산타", False), ("스틸캔들 레터링", False),
+    ("하리보캔들 라지자 2종 향초 선물세트 베스트향A+쇼핑백", True),   # a seller's set of jars: Gifts and Jar
+])
+def test_a_jar_candles_product_names_its_vessel_volume_or_weight(title, fits):
+    assert T.fits("chouxcandles", "jar-candles", title) is fits
+
+
+def test_a_general_category_of_jars_alone_is_taken_whole():
+    """2026-12-08: 247 candle's "CANDLE" holds 7 tin candles whose titles name no vessel; Lumie's "캔들" is general."""
+    tins = next(iter(T.SECTION_WHOLE[("chouxcandles", "jar-candles")]))
+    lumie = "https://smartstore.naver.com/lumiecandle/category/97a10d"
+    jar = "chouxcandles:leaf:jar-candles"
+    tsv = "\n".join(["\t".join(HEAD), line(jar, "247 candle", "CANDLE", tins), line(jar, "Lumie Candle", "캔들", lumie)])
+    ready, _ = T.sources(T.parse(tsv), "chouxcandles", "jar-candles")
+    assert [(s["link"], s["whole"]) for s in ready] == [(tins, True), (lumie, False)]
 
 
 def test_a_sections_own_category_that_mixes_year_round_goods_is_read_as_general():

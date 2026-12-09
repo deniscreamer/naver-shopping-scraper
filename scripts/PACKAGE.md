@@ -731,7 +731,7 @@ of single digits ("[1+1]", "(1+1)", "2+1": 2, 3), also glued to the Hangul or th
 letter, "." or "+" nor before a digit, a Latin letter, "+", 인치, 도 or 번 ("7+9+PW", "5 +1인치", "52도+56도",
 "12+볼백", "11.5+3+U4", "선택1+3번우드", "비키3 + 0001"). In a piece row it counts as a promotion, b <= a <= 4
 (1+1, 2+1, 3+1, 2+2: every a+b in the shop's piece-row titles was a 1+1, read 2026-11-28); "7+1" or "1+2" there is
-no pack. In a row whose `unit` is "piece" (the default) also N개입, N팩, N개 세트 / 묶음 / 구성, N장, N매, N벌,
+no pack; "원플원" is a 1+1 written out (2026-12-08, Haribo jars: 2). In a row whose `unit` is "piece" (the default) also N개입, N팩, N개 세트 / 묶음 / 구성, N장, N매, N벌,
 N켤레, N족, and a bare N개 in a variant's value ("pcs" never: "땀패드 3PCS" is a gift). The variant's own count
 comes first ("1개" / 단품 sells one); the title's when the variant counts nothing. A colour+colour option value
 ("레드+레드", "블랙+화이트") is never a count: a two-tone colour is one garment. The four club rows carry
@@ -778,6 +778,16 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
   description or the description images' text (`transform._CONTENTS_CANDLES`, PLACEMENT.md): its kind seller_set is the
   package's over the title's and the variant's (`current_defaults(..., contents_kind)`, 2026-12-07: Pepe Mood
   11222645358, a bear and a tree candle a unit, had been boxed as one figural candle, 200 g a set);
+- a jar names its vessel in the title in many ways (2026-12-08, table version 40, the Jar Candles sources' 616
+  cards): glass, tin, canister, a jar's size (라지자, 미듐자, 스몰자), 텀블러, 컵캔들, 갈색병, a steel tin (스틸라운드),
+  도자기, or a volume (ml, 온즈, oz: wax poured in a vessel); a small one (스몰자, 미니자, under 160 ml, up to 5 oz) is
+  the kind `small_jar` (version 41: 180 g, 9 x 8 x 8 cm, 250 g packed, raise-only as a jar; the container's 550 g had
+  priced a 70 ml jar's set of 12 at $364 for $314). By the title the two now read 158 of 241 jars of the sources'
+  cards; the other cards they read are diffusers, oils and accessories the screen or their Naver leaf drops, and one
+  topper the jar words keep out; none of the shop's sculptural candles; 자캔들 / 병캔들 only after a jar's or a bottle's own
+  word, mini never 미니안개 (a design), seller_set never 원플원 nor 12종 택 1. A jar titled only by its wax weight
+  ("소이캔들 460g") stays kindless: its stated weight gives the package, the section it was collected for its placement.
+  At version 41 one live product moved: Siwolhyang's 3 oz tin 9406349177, a small jar, 550 g -> 250 g;
 - a buy-n offer ("2+1 ... 2개구매시1개더드림") is no pack (`PACK_OFFER`): one order is one piece.
 
 The piece's **package weight** (`transform._packed_from_piece`, every leaf of `PIECE_G`, the owner 2026-12-08: "Вес

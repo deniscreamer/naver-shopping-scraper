@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 39 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 41 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -334,11 +334,11 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     100: the row's own box the plush one, kind flat_driver, to 37. 2026-12-06: the row of 50003353 (candles, one piece
     for a shared carton) to 38, its own defaults_version 38."""
     table = load_table()
-    assert table["version"] == 39 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 41 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 37, "50003353": 38}
+        "50002814": 33, "50002819": 37, "50003353": 41}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -975,6 +975,9 @@ def _row(category_id: str) -> dict:
     ("50002796", "골프 이너웨어 3장 세트", "블랙", (3, "title 3장")),
     ("50002796", "골프 이너웨어", "블랙 2개", (2, "variant 2개")),
     ("50002796", "골프 이너웨어 12개월 보증", "블랙", None),
+    # 2026-12-08, the Jar Candles sources: "원플원" is a 1+1 written out (Haribo 9984075180)
+    ("50003353", "하리보캔들 라지자 자캔들 원플원 피치파라다이스+코코넛라임", "기본", (2, "title 원플원")),
+    ("50003353", "하리보 캔들 텀블러 향초 컵캔들 원플원 레몬프루츠+트로피칼펀", "기본", (2, "title 원플원")),
 ])
 def test_pack_count(category, title, variant, expected):
     assert pack_count(_row(category), title, variant) == expected
@@ -1181,7 +1184,9 @@ def test_a_kind_is_read_from_the_products_spec_row_too():
     pillar = [{"label": "형태", "value": "필라형"}]
     kind = lambda title, rows=None, variant=None: (default_kind(row, title, variant, spec_rows=rows) or {}).get("kind")
     assert kind("캔들백화점 소이캔들 특 대용량 향초 선물 라벤더 1000ml 캔디 캔들", jar) == "container"
-    assert kind("캔들백화점 소이캔들 특 대용량 향초 선물 라벤더 1000ml 캔디 캔들") is None
+    assert kind("캔들백화점 소이캔들 특 대용량 향초 선물 라벤더 1000ml 캔디 캔들") == "container"   # its volume, v40
+    assert kind("수제 핸드메이드 특 대왕 캔들 베이 1000g 대용량 향초") is None                   # by weight: no kind
+    assert kind("수제 핸드메이드 특 대왕 캔들 베이 1000g 대용량 향초", jar) == "container"
     assert kind("크리스마스 곰돌이캔들 블랑쉬 오브제", pillar) is None
     assert kind("크리스마스 트리캔들+산타캔들 세트", jar) == "seller_set"          # an earlier kind wins
     assert kind("나팔꽃 유리 촛대 + 테이퍼 캔들", jar) == "seller_set"

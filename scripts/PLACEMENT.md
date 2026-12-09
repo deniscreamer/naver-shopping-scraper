@@ -196,9 +196,12 @@ Choux Candles (2026-12-06) collects by menu section (`job.py new --section <sect
 prepared product's `source.section` keep the section the product was collected for. A profile reads it two ways.
 
 - **A theme section** (`source_leaves`, e.g. `christmas`, `gifts`) is added to the product's other sections: one
-  Shopify product with both leaf tags.
+  Shopify product with both leaf tags. `jar-candles` is one too (2026-12-08): a product collected for Jar Candles
+  (only jars pass its words, `taxonomy_tab.SECTION_WORDS`) is a jar there whatever its kind adds, a seller's 2-jar
+  gift set in Gifts and Jar.
 - **A section of the split's own** (one of `leaves`, by handle) decides only a value the attribute left unknown:
-  a candle no kind word names, collected for `jar-candles`, is a jar. A value the attribute states wins.
+  a candle no kind word names, collected for `jar-candles`, is a jar. A value the attribute states wins (kinds
+  `container` and `small_jar` go to Jar Candles).
 
 The candles split by `kind`, the measures row's kind (`package_measures.default_kind`, the words the owner approved
 for the measures), written by the transform where `CategoryRules.kind_attribute` asks. `attributes.KIND` has no

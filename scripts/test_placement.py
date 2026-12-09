@@ -456,6 +456,10 @@ def candle(kind=None, section=None):
     ("seller_set", "christmas", ["gifts", "christmas"], "Gifts"),
     ("taper", "sculptural-candles", ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),   # the kind decides
     ("container", "jar-candles", ["jar-candles"], "Jar Candles"),
+    ("small_jar", None, ["jar-candles"], "Jar Candles"),              # 2026-12-08: a small jar or tin
+    # 2026-12-08: collected for Jar Candles, a jar there too (a seller's 2-jar gift set: Gifts and Jar)
+    ("seller_set", "jar-candles", ["gifts", "jar-candles"], "Gifts"),
+    ("mini", "jar-candles", ["sculptural-candles", "jar-candles"], "Sculptural Candles"),
     (None, "jar-candles", ["jar-candles"], "Jar Candles"),           # no kind word: the form section it came from
     (None, "christmas", ["sculptural-candles", "christmas"], "Sculptural Candles"),   # a figure, the fallback
     (None, None, ["sculptural-candles"], "Sculptural Candles"),

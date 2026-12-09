@@ -2073,8 +2073,8 @@ def _off_count(ov: dict[str, Any], row: dict[str, Any], title: str,
 # 200 g and Santa Maria Novella's 540 g candle (13848389866) as 400 g. The packing added is the kind's own, the row's
 # package central less its product central (the owner's approved row: a figure 60 g, a mini 30 g, a taper 15 g, a
 # seller's set 150 g, a jar 100 g). A jar's or a seller's set's stated weight may be its wax or one of its parts, so
-# it only raises the package, never lowers it.
-_RAISE_ONLY_KINDS = frozenset({"container", "seller_set"})
+# it only raises the package, never lowers it; a small jar's too (2026-12-08: 프레이 스몰자 "165g" is its wax).
+_RAISE_ONLY_KINDS = frozenset({"container", "small_jar", "seller_set"})
 
 
 def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str],

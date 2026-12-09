@@ -9,7 +9,8 @@ A source whose category is the section's own (its name has a section word, e.g. 
 category that feeds the section with a few products ("Candles", "SEASON") gives only the titles with a section word
 (`SECTION_WORDS`), never one of `SECTION_NOT` (a birthstone candle with a snowflake), a word only in a gift phrase
 (`SECTION_GIFT`, "크리스마스 선물") not counted. A section's own category that mixes year-round goods
-(`SECTION_MIXED`, Pepe Mood's "X-mas") is read as a general one. A section without words takes
+(`SECTION_MIXED`, Pepe Mood's "X-mas") is read as a general one, a general category whose every product is the
+section's (`SECTION_WHOLE`, 247 candle's "CANDLE" of tins) is taken whole. A section without words takes
 every product of every source.
 """
 from __future__ import annotations
@@ -33,6 +34,19 @@ NAVER_HOSTS = ("smartstore.naver.com", "brand.naver.com")
 SECTION_WORDS: dict[tuple[str, str], str] = {
     ("chouxcandles", "christmas"): r"크리스마스|성탄|산타|트리|눈사람|루돌프|진저|홀리데이|노엘|스노우|눈꽃|겨울|윈터"
                                    r"|x-?mas|christmas|holiday|noel|santa|snowman|winter|(?<![a-z])merry(?![a-z])",
+    # 2026-12-08, the Jar Candles sources (20 seller categories, 616 listed products looked at card by card: 238 jars):
+    # a jar's title names its vessel (the measures row's container words and a jar's size, 라지자 / 스몰자, 텀블러,
+    # 갈색병, 스틸라운드, 도자기), its volume (ml, oz) or its wax by weight from 100 g (a figure is sold by its shape;
+    # "소이캔들 460g" is a jar): 229 of the 238 jars the job's screen keeps, no other card of them; none of the shop's
+    # 129 sculptural candles.
+    # 자캔들 / 병캔들 only after a jar's or a bottle's own word (never 피자 캔들, 모자캔들), 스틸 never before 캔들
+    ("chouxcandles", "jar-candles"): r"글라스|유리|컨테이너|캐니스터|(?<![가-힣])틴|틴\s*케이스"
+                                     r"|(?:(?<![가-힣])|(?<=라지|스몰|미니|미듐)|(?<=미디움))자\s*캔들"
+                                     r"|(?:(?<![가-힣])|(?<=갈색|앰버|유리))병\s*캔들"
+                                     r"|갈색\s*병|앰버\s*병|(?:라지|미듐|미디움|스몰|미니)\s*자(?![가-힣])|텀블러|컵\s*캔들"
+                                     r"|스틸(?=\s*(?:라운드|캔(?!들)|틴|케이스|용기))|도자기"
+                                     r"|(?<![\d.])\d+(?:\.\d+)?\s*(?:ml|온즈|oz)(?![a-z])|(?<![\d.])[1-9]\d{2,3}\s*g(?![a-z])"
+                                     r"|\bglass\b|\bjars?\b|\btin\b|container|canister",
 }
 
 # a title that names the section's word yet is another kind of product (2026-12-07, the Christmas pilot of 30: Yeseldam
@@ -40,6 +54,20 @@ SECTION_WORDS: dict[tuple[str, str], str] = {
 # snowflake texture taken for winter): never the section, from a general category
 SECTION_NOT: dict[tuple[str, str], str] = {
     ("chouxcandles", "christmas"): r"탄생석|birthstone",
+    # 2026-12-08, the Jar Candles sources: a jar sold with a mains warmer lamp (워머, not 워머전용 / 워머겸용: a candle
+    # for one; 높이조절, a lamp named for its height), a diffuser, a topper or burning cap, a pillar, a holder, Ohzeti's
+    # canister + clover figure set; the review of the words: a jar's accessories (르미에 "자캔들 액세서리": a shopping
+    # bag, a fire gun), a pillow mist, an oil, a glass jewellery box or urn sold by its volume
+    ("chouxcandles", "jar-candles"): r"워머(?!\s*(?:전용|겸용))|높이\s*조절|디퓨저|디퓨져|토퍼|버닝\s*캡|필라|촛대|홀더"
+                                     r"|holder|\+\s*클로버|액세서리|미스트|오일|보석함|유골",
+}
+
+# a general category whose every product is the section's though no title says it (2026-12-08, the Jar Candles
+# sources: 247 candle's "CANDLE", 7 tin candles titled "247CandLE ... 소이캔들 천연향초"): taken whole
+SECTION_WHOLE: dict[tuple[str, str], frozenset[str]] = {
+    ("chouxcandles", "jar-candles"): frozenset({
+        "https://smartstore.naver.com/247candle/category/4ebbe9998c734e3abf4548889f7aeef7",   # 247 candle "CANDLE"
+    }),
 }
 
 
@@ -141,5 +169,6 @@ def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[d
         else:
             mixed = r["link"] in SECTION_MIXED.get((shop, section), frozenset())
             ready.append({**source, "whole": SECTION_WORDS.get((shop, section)) is None
+                          or r["link"] in SECTION_WHOLE.get((shop, section), frozenset())
                           or fits(shop, section, r["name"]) and not mixed})
     return ready, left

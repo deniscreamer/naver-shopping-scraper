@@ -229,9 +229,12 @@ PROFILES = {
             # pillar-taper-candles.
             "50003353": CategoryPlacement(
                 parent="candles", split_by="kind", unresolved=CC_SCULPTURAL.handle,
-                leaves={"container": CC_JAR, "taper": CC_PILLAR_TAPER, "pillar": CC_PILLAR_TAPER,
-                        "mini": CC_SCULPTURAL, "seller_set": CC_GIFTS},
-                source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS}),
+                leaves={"container": CC_JAR, "small_jar": CC_JAR, "taper": CC_PILLAR_TAPER,
+                        "pillar": CC_PILLAR_TAPER, "mini": CC_SCULPTURAL, "seller_set": CC_GIFTS},
+                # 2026-12-08 (the Jar Candles sources): a product collected for Jar Candles is a jar there too, whatever
+                # its kind sends it to as well (a seller's 2-jar gift set: Gifts and Jar; taxonomy_tab's jar words
+                # took only jars from a general category)
+                source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS, "jar-candles": CC_JAR}),
         },
         tags=("{shop}:leaf:{leaf}", "{shop}:showcase")),
 }

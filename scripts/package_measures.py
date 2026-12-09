@@ -460,6 +460,7 @@ PACK_WORD = re.compile(r"(?<![\d.])(\d{1,3})\s*(?:개입|팩|packs?|개\s*(?:세
 # a buy-n offer: "2+1 ... 2개구매시1개더드림", "2개 구매 시 1개 증정" (Dear my candle 6008038510, 2026-12-06): one order
 # is one piece, the offer is on several orders; the title's a+b is no pack then
 PACK_OFFER = re.compile(r"\d+\s*개\s*(?:이상\s*)?구매\s*시\s*\d+\s*개\s*(?:더|추가|증정|무료|서비스)")
+PACK_WON = re.compile(r"원\s*플\s*원")
 PACK_BARE = re.compile(r"(?<![\d.])(\d{1,3})\s*개(?![가-힣A-Za-z])")        # a variant's value only
 PACK_ONE = re.compile(r"(?<![\d.])1\s*(?:개입|개|장|매|벌|켤레|족|팩)(?![가-힣A-Za-z])|단품|낱개")
 PACK_MAX = 10                       # above it the package is not multiplied (a note multi_pack_large for the review)
@@ -480,6 +481,8 @@ def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
     plus = next((m for m in PACK_PLUS.finditer(text) if _plus(int(m.group(1)), int(m.group(2)), unit)), None)
     if plus:
         return int(plus.group(1)) + int(plus.group(2)), plus.group(0).strip()
+    if one_plus_one := PACK_WON.search(text):           # "원플원" is a 1+1 written out (2026-12-08, Haribo jars)
+        return 2, one_plus_one.group(0)
     if unit != "piece":
         return None
     if variant and (one := PACK_ONE.search(text)):
