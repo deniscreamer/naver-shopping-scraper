@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 41 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 42 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -334,7 +334,7 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     100: the row's own box the plush one, kind flat_driver, to 37. 2026-12-06: the row of 50003353 (candles, one piece
     for a shared carton) to 38, its own defaults_version 38."""
     table = load_table()
-    assert table["version"] == 41 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 42 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
@@ -979,9 +979,21 @@ def _row(category_id: str) -> dict:
     ("50003353", "하리보캔들 라지자 자캔들 원플원 피치파라다이스+코코넛라임", "기본", (2, "title 원플원")),
     ("50003353", "하리보 캔들 텀블러 향초 컵캔들 원플원 레몬프루츠+트로피칼펀", "기본", (2, "title 원플원")),
     # 2026-12-08, the Jar Candles pilot (4826013542): 캔들단품 is "the candle without the warmer", never one piece
-    ("50003353", "에센셜 아로마 리얼 유칼립투스 캔들 460g 캔들단품", "리얼 유칼립투스 460g 2개(캔들단품)", (2, "variant 2개")),
+    ("50003353", "에센셜 아로마 리얼 유칼립투스 캔들 460g 캔들단품", "리얼 유칼립투스 460g 2개(캔들단품)",
+     (2, "variant 460g 2개")),
     ("50003353", "에센셜 아로마 리얼 유칼립투스 캔들 460g 캔들단품", "리얼 유칼립투스 캔들 460g(캔들단품)", None),
     ("50003353", "소이캔들 1+1", "단품", (1, "variant 단품")),
+    # 2026-12-09, the full Jar Candles job: Lumie's sets were read as one jar
+    ("50003353", "르미에 라지자 캔들 프리미엄 3종 630gX3개 향초 양초 아로마 방향제", "러블리카멜리아", (3, "title 630gX3개")),
+    ("50003353", "[50%]르미에 뚜껑없는 라지자 570g 총 3개 아로마 향초 양초", "블랙체리 570gx3개", (3, "variant 570gx3개")),
+    ("50003353", "르미에 라지자 캔들 570g 2개 아로마 향초 선물세트 ( 패키지박스+화이어건+디퍼 구성 )", "블랙체리",
+     (2, "title 570g 2개")),
+    ("50003353", "르미에 대용량 라지자 캔들 630g (6EA/BOX) 개별포장 아로마 향초 방향제", "랜덤", (6, "title 6EA")),
+    ("50003353", "르미에 630g 라지자 캔들 1+1+1 총3개 21종 아로마 향초", "블랙체리", (3, "title 1+1+1")),
+    ("50003353", "1+1+1 은은하게 퍼지는 고급스런 숲의 향 르미에 컵 캔들 허브 포레스트 150g", "기본", (3, "title 1+1+1")),
+    ("50003353", "르미에 글라스 캔들 150g 6개 향초 양초 선물세트", "기본", (6, "title 150g 6개")),
+    ("50003353", "르미에 70g 스몰자캔들 12종", "01-블랙체리", None),               # 12종: scents to choose
+    ("50003353", "아이엠캔들 600g 라지자 캔들 제뉴어리 12달 향초", "01-제뉴어리", None),
 ])
 def test_pack_count(category, title, variant, expected):
     assert pack_count(_row(category), title, variant) == expected

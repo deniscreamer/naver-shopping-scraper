@@ -2080,6 +2080,41 @@ _OWN_G = re.compile(r"(?<![\d.,])(\d{2,4})\s*g(?![a-zA-Z])")    # a variant's "4
 # a weight beside a gift or an add-on word is not the candle's ("왁스타블렛 30g 증정", "오일 10g 추가"; the review
 # 2026-12-08)
 _OWN_G_NOT = re.compile(r"증정|추가|사은|리필|오일|타블렛|샘플|[x×*]\s*\d", re.I)
+# a pack's piece: the weight the count follows ("570gx3개", "630gX3개", "570g 2개", "630g (6EA/BOX)"), or the one
+# weight beside a count of its own ("630g ... 1+1+1 총3개", "1+1+1 ... 150g"); never a total ("총 150g") nor an
+# add-on's (2026-12-09, the full Jar Candles job: Lumie's 3- and 6-jar sets carried one jar's package)
+_PIECE_TIMES = re.compile(r"(?<![\d.,])(\d{2,4})\s*g\s*(?:[x×*]\s*\d|\d{1,2}\s*개|\s+\d{1,2}\s*개|\s*\(?\s*\d{1,2}\s*EA)",
+                          re.I)
+_PACK_TOTAL_G = re.compile(r"총\s*\d{2,4}\s*g|\d{2,4}\s*g\s*(?:총|합)")
+_ADD_ON = re.compile(r"증정|추가|사은|리필|오일|타블렛|샘플")
+# a seller's set of named parts: "630g+스몰자 70g+컵캔들 150g" (9826059639) weighs their sum, never the first part
+_SUM_G = re.compile(r"\d{2,4}\s*g(?:\s*\+\s*[^+\d]{0,12}\d{2,4}\s*g)+")
+
+
+def _one_weight(text: str, lo: float, hi: float) -> float | None:
+    """The one weight a text states (in the band, several equal ones count once), None: none or two."""
+    found = {float(m.group(1)) for m in _OWN_G.finditer(text or "") if lo <= float(m.group(1)) <= hi}
+    return found.pop() if len(found) == 1 else None
+
+
+def _pack_piece_g(t: str, title: str, lo: float, hi: float) -> tuple[float, str] | None:
+    """A multi-pack variant's piece weight -> (g, "variant_name" | "title"): the weight its count follows, else the
+    text's one weight (the variant's first); None when a text states a total or an add-on (_PACK_TOTAL_G, _ADD_ON)."""
+    for text, where in ((t, "variant_name"), (title, "title")):
+        if not text or _PACK_TOTAL_G.search(text) or _ADD_ON.search(text):
+            continue
+        if (m := _PIECE_TIMES.search(text)) and lo <= float(m.group(1)) <= hi:
+            return float(m.group(1)), where
+        if (g := _one_weight(text, lo, hi)) is not None:
+            return g, where
+    return None
+
+
+def _sum_weight(text: str, lo: float, hi: float) -> float | None:
+    """A set's parts' weights summed ("630g+70g+150g" -> 850), None: no such chain or the sum outside the band."""
+    m = _SUM_G.search(text or "")
+    total = sum(float(g) for g in re.findall(r"(\d{2,4})\s*g", m.group(0))) if m else 0
+    return total if m and lo <= total <= hi else None
 
 
 def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str],
@@ -2104,6 +2139,21 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         packing = default_field(row, kind, version, "package_weight_g")["central"] \
             - default_field(row, kind, version, "product_weight_g")["central"]
         own = prod.get("source") in ("source_stated", SOURCE, COMPOSED) and "value" in prod
+        if packed and not own and (piece := _pack_piece_g(t, title, lo, hi)) and packing >= 0:
+            # the piece's weight is the product's, so pack_of multiplies the piece and not the default (2026-12-09)
+            g, where = piece
+            made = round(g + packing)
+            if limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
+                parts = {"piece_g": g, "packing_g": packing, "kind": (kind or {}).get("kind"), "piece_from": where}
+                v["package"] = {**package, "product_weight_g": {
+                    "value": {"min": g, "max": g}, "source": COMPOSED, "confidence": 2, "parts": parts,
+                    "how": "the pack's piece weight the listing states",
+                    "compared": {"value": prod.get("central"), "source": "category_default", "confidence": 1}},
+                    "package_weight_g": {
+                    "value": {"min": made, "max": made}, "source": COMPOSED, "confidence": 2, "parts": parts,
+                    "how": "the piece's stated weight + the kind's packing (the row's package less its product central)",
+                    "compared": {"value": pkg["central"], "source": "category_default", "confidence": 1}}}
+            continue
         if packed and (not own or "multiplied" in (prod.get("flags") or [])
                        or (prod.get("binding") or {}).get("scope") == "set"):
             continue
@@ -2113,14 +2163,21 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         # the max of the two, so an add-on's weight never hides the candle's)
         found = [float(m.group(1)) for m in _OWN_G.finditer(t) if lo <= float(m.group(1)) <= hi]
         said = found[0] if len(found) == 1 and not _OWN_G_NOT.search(t) else None
-        best = max([*loose, *([said] if said is not None else [])], default=None)
+        # the title's one weight when nothing else states one (2026-12-09: "아이엠캔들 600g" 7444407686, "르미에 캔들
+        # 570g 블랙체리" 12304952365 sat on the 450 g default); a set's named parts, summed, raise its own
+        titled = _one_weight(title, lo, hi) if not packed and not _OWN_G_NOT.search(title or "") else None
+        summed = _sum_weight(title, lo, hi) if (kind or {}).get("kind") in _RAISE_ONLY_KINDS else None
+        best = max([*loose, *([said] if said is not None else []), *([summed] if summed else [])], default=None)
+        if best is None and titled is not None:
+            best = titled
         said = said if said is not None and best == said else None
-        weight = prod["value"]["max"] if own else best
+        weight = max(prod["value"]["max"], summed or 0) if own else best
         if weight is None or packing < 0:
             continue
         made = round(weight + packing)
         name = (kind or {}).get("kind")
-        from_ = prod.get("source") if own else "variant_name" if said is not None else "stated_unbound"
+        from_ = "title_sum" if summed and weight == summed else prod.get("source") if own \
+            else "variant_name" if said is not None else "title" if best == titled and not loose else "stated_unbound"
         if made == pkg["central"] or made < pkg["central"] and (not own or name in _RAISE_ONLY_KINDS) \
                 or not limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
             continue

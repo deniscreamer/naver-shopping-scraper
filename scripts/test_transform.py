@@ -2335,8 +2335,12 @@ def test_a_candles_package_is_its_stated_weight_and_its_kinds_packing():
         row, ov = _piece(kind="container")                                         # nor a thousands' tail
         piece_package(ov, row, "소이 캔들", [text])
         assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default", text
-    row, ov = _piece(kind="container")                          # a pack's weight is never a piece's: left to _packs
-    piece_package(ov, row, "리얼 유칼립투스 캔들", ["리얼 유칼립투스 460g 2개(캔들단품)"])
+    row, ov = _piece(kind="container")                          # the weight a count follows is the piece's
+    piece_package(ov, row, "리얼 유칼립투스 캔들", ["리얼 유칼립투스 460g 2개(캔들단품)"])   # (2026-12-09): pack_of x 2
+    got = ov["variants"][0]["package"]
+    assert got["package_weight_g"]["value"]["max"] == 560 and got["product_weight_g"]["value"]["max"] == 460
+    row, ov = _piece(kind="container")                          # a pack's total is never a piece's
+    piece_package(ov, row, "미니 캔들 3개입 총 150g", [""])
     assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
     row, ov = _piece(kind="seller_set")                          # a set's unbound notice weight raises it
     ov["stated_g"] = [540.0]
@@ -2371,3 +2375,35 @@ def test_a_candles_package_never_from_a_refused_weight_nor_a_packs_count_twice()
     row, ov = _piece(20)                                         # 13842313244 "1+1": one 20 g piece, then pack_of
     piece_package(ov, row, "1+1 크리스마스 눈사람 캔들", [""])
     assert ov["variants"][0]["package"]["package_weight_g"]["value"]["max"] == 80
+
+
+def test_a_sets_package_from_its_piece_its_title_weight_and_its_parts():
+    """2026-12-09, the full Jar Candles job: Lumie's 3-jar pack sat on the 450 g default x 3 (1450 g, under its
+    1710 g of wax), "아이엠캔들 600g" on the default, the 630 g + 70 g + 150 g set on its first part."""
+    row, ov = _piece(kind="container")                           # 13648029778: the piece, then pack_of x 3
+    piece_package(ov, row, "[50%]르미에 뚜껑없는 라지자 570g 총 3개 아로마 향초 양초", ["블랙체리 570gx3개"])
+    got = ov["variants"][0]["package"]
+    assert got["product_weight_g"]["value"]["max"] == 570 and got["package_weight_g"]["value"]["max"] == 670
+    packed = package_measures.pack_of(got, 3, row)
+    assert packed["product_weight_g"]["value"]["max"] == 1710 and packed["package_weight_g"]["value"]["max"] == 1810
+    row, ov = _piece(kind="container")                           # 7444407686: the title's one weight
+    piece_package(ov, row, "아이엠캔들 600g 라지자 캔들 제뉴어리 12달 향초", ["01-제뉴어리"])
+    got = ov["variants"][0]["package"]["package_weight_g"]
+    assert got["value"]["max"] == 700 and got["parts"]["piece_from"] == "title"
+    row, ov = _piece(630, source="description_image", kind="seller_set")      # 9826059639: the parts summed
+    piece_package(ov, row, "르미에 라지자캔들 630g+스몰자 70g+컵캔들 150g 3종 아로마 향초 선물세트", ["블랙체리"])
+    got = ov["variants"][0]["package"]["package_weight_g"]
+    assert got["value"]["max"] == 1000 and got["parts"]["piece_from"] == "title_sum"
+    row, ov = _piece(kind="container")                           # two weights in the title: neither
+    piece_package(ov, row, "캔들 300g / 430g", ["베이"])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+
+
+def test_a_small_jar_candle_word_is_a_small_jar():
+    """2026-12-09 (6329070411 "르미에 70g 스몰자캔들 12종" boxed as a large jar): 스몰자 before 캔들 is a small jar."""
+    import re
+    row = transform._measures_row("50003353")
+    kinds = {k["kind"]: re.compile(k["match"]) for k in row["kinds"]}
+    assert kinds["small_jar"].search("르미에 70g 스몰자캔들 12종")
+    assert kinds["small_jar"].search("프레이 소이캔들 스탠다드 스몰자 향초 165g")
+    assert not kinds["small_jar"].search("스몰자석 홀더")

@@ -732,7 +732,10 @@ letter, "." or "+" nor before a digit, a Latin letter, "+", 인치, 도 or 번 (
 "12+볼백", "11.5+3+U4", "선택1+3번우드", "비키3 + 0001"). In a piece row it counts as a promotion, b <= a <= 4
 (1+1, 2+1, 3+1, 2+2: every a+b in the shop's piece-row titles was a 1+1, read 2026-11-28); "7+1" or "1+2" there is
 no pack; "원플원" is a 1+1 written out (2026-12-08, Haribo jars: 2). In a row whose `unit` is "piece" (the default) also N개입, N팩, N개 세트 / 묶음 / 구성, N장, N매, N벌,
-N켤레, N족, and a bare N개 in a variant's value ("pcs" never: "땀패드 3PCS" is a gift). The variant's own count
+N켤레, N족, and a bare N개 in a variant's value ("pcs" never: "땀패드 3PCS" is a gift). Since 2026-12-09 (the full Jar
+Candles job: Lumie's 3- and 6-jar sets were boxed as one jar) also, in the title or a variant, the count a weight
+carries ("630gX3개", "570gx3개", "570g 2개", `PACK_TIMES`), "총 N개" (`PACK_TOTAL`), "N EA" ("6EA/BOX", `PACK_EA`) and a
+chain of 1s ("1+1+1": 3, `PACK_CHAIN`; PACK_PLUS refuses a third term); "12종" is scents to choose, never a count. The variant's own count
 comes first ("1개" / 단품 sells one); the title's when the variant counts nothing. A colour+colour option value
 ("레드+레드", "블랙+화이트") is never a count: a two-tone colour is one garment. The four club rows carry
 `"unit": "set"` (50002788, 50002670, 50002783, 50002787): their N개 / N팩 / N개입 count clubs, so only "1+1" is
@@ -807,7 +810,14 @@ notice "중량: 540g", its scope unknown; "60g x 3p" its count's times) raises i
 Never from a weight outside the row's product band (the measures refused it), never a package outside its band, and a
 multi-pack variant only from its own piece's weight, never a whole pack's (`_packs` multiplies the piece's package
 after: the count counted once). A variant whose own words state its weight ("리얼 유칼립투스 캔들570g(캔들단품)",
-`piece_from: variant_name`, 2026-12-08) gives it when no description row bound one. The sides stay the
+`piece_from: variant_name`, 2026-12-08) gives it when no description row bound one. Since 2026-12-09: a multi-pack variant whose
+piece weight the listing states, the weight its count follows ("570gx3개", "570g 2개", "630g (6EA/BOX)") or the one
+weight beside a count of its own ("630g ... 1+1+1 총3개"; `_pack_piece_g`, never beside "총 150g" or an add-on), takes
+that piece as its product weight and its package (`piece_from` variant_name or title), and `_packs` multiplies them;
+the title's one weight when nothing else states one (`piece_from: title`: "아이엠캔들 600g" 7444407686); a seller's set
+of named parts weighs their sum ("630g+스몰자 70g+컵캔들 150g" 9826059639: 850 g, `piece_from: title_sum`, raise only).
+At the change 3 live products moved (9718342214 by its title's 630 g, 4826013542's 2-pack, 7738693152's "60g 2개"
+now a pack): not resent, the owner decides. The sides stay the
 kind's. At the change, 53 live products: 49 lighter (a 50 g candle 110 g), 4 heavier; 2 prices fell
 $5-15, the rest unchanged (light candles bill by volume).
 

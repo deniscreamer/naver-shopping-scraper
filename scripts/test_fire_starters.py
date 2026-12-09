@@ -17,6 +17,8 @@ import fire_starters as fs
     ("MATCHA LINE", []),
     ("Well-Matched soy candle", []),
     ("A lighter driver head", []),                                            # golf: a weight, not a lighter
+    ("르미에 라지자 캔들 570g 2개 아로마 향초 선물세트 ( 패키지박스+화이어건+디퍼 구성 )", ["lighter"]),   # 9824649512
+    ("캔들 파이어건 증정", ["lighter"]),
 ])
 def test_which_texts_name_matches_or_a_lighter(text, items):
     assert fs.items_in(text) == items

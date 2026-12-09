@@ -31,8 +31,9 @@ EVIDENCE_MAX = 80
 _MATCHES_RE = re.compile(r"성냥|캔들\s*매치|(?<![a-z])match(?:es|box(?:es)?)(?![a-z])", re.I)
 # a lighter: 라이터 (캔들라이터, 롱라이터), 점화기; never a tealight's misspelling "티라이터" (류블류샵's "캔들 티라이터 홀더",
 # 2026-12-06), a highlighter (하이라이터) or a dry-touch fabric (드라이터치, 타이틀리스트 TSMP2272); the English word only as a candle or gas lighter ("lighter" alone is a
-# weight in golf titles)
-_LIGHTER_RE = re.compile(r"(?<!티)(?<!하이)(?<!드)라이터|점화기|(?:candle|gas|arc|electric|usb)[\s-]*lighters?(?![a-z])", re.I)
+# weight in golf titles); a gas torch lighter, 화이어건 / 파이어건 (Lumie 9824649512's gift set "패키지박스+화이어건+디퍼",
+# 2026-12-09)
+_LIGHTER_RE = re.compile(r"(?<!티)(?<!하이)(?<!드)라이터|점화기|[화파]이어\s*건|(?:candle|gas|arc|electric|usb)[\s-]*lighters?(?![a-z])", re.I)
 
 
 # the spec and notice rows read: what the parcel holds or what the product is named; never a caution row (a candle's
@@ -43,7 +44,7 @@ _CONTENT_LABEL_RE = re.compile(r"구성|포함|내용물|세트|품목|품명|�
 # an OCR line of the description images that lists them as contents: the word with a count after it ("성냥5p", "미니
 # 성냥 1개", "성냥 180개비") or "+" right beside it ("+성냥", "캔들라이터+카드"); a care line ("성냥이나 라이터로 불을
 # 붙여") has neither
-_FIRE_WORD = r"(?:성냥|캔들\s*매치|(?<!티)(?<!하이)(?<!드)라이터|점화기)"
+_FIRE_WORD = r"(?:성냥|캔들\s*매치|(?<!티)(?<!하이)(?<!드)라이터|점화기|[화파]이어\s*건)"
 _IMAGE_CONTENT_RE = re.compile(rf"{_FIRE_WORD}[가-힣]{{0,2}}\s*\d+\s*(?:p|ea|개비|개|입|ps|pcs)?(?![\d])|\+\s*[가-힣 ]{{0,6}}"
                                rf"{_FIRE_WORD}|{_FIRE_WORD}\s*\+", re.I)
 

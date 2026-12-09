@@ -792,7 +792,7 @@ The owner (2026-12-07): matches and lighters are never shipped abroad (ShopNShip
   a candle in its title ("캔들 성냥 세트") are a set, not this.
 - **It comes with the product**: `fire_starters.screen` reads the title, the option values and the spec and notice
   rows whose label names the content or the product (구성, 포함, 내용물, 세트, 품목, 품명, 제품명, 상품명, 모델명; never a caution
-  row: a candle's says to light it with a lighter or matches), and a description image's OCR line only as a contents
+  row: a candle's says to light it with a lighter or matches), a lighter also by a gas torch's name, 화이어건 / 파이어건 (2026-12-09, Lumie 9824649512's gift set "패키지박스+화이어건+디퍼"), and a description image's OCR line only as a contents
   line, and the typed description's lines the same way (2026-12-07: Pepe Mood 5972841743 "... 2ea(레드, 그린) +
   사용설명서 + 크리스마스 카드 + 성냥 + 선물포장"): the word counted ("미니 성냥 1개", "성냥5p") or joined by "+" to another item ("엽서+캔들라이터+카드"), never a
   care line or the seller's own matches sold apart ("성냥길이 7.5cm, 성냥 45개"; 2026-12-07, the pilot of 30: Ryublyu

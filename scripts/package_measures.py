@@ -472,6 +472,14 @@ PACK_BARE = re.compile(r"(?<![\d.])(\d{1,3})\s*개(?![가-힣A-Za-z])")        #
 # 2개(캔들단품)", two candles without the warmer the listing also sells, was read as one)
 PACK_ONE = re.compile(r"(?<![\d.])1\s*(?:개입|개|장|매|벌|켤레|족|팩)(?![가-힣A-Za-z])|(?<!캔들)(?<!캔들\s)단품|낱개")
 PACK_MAX = 10                       # above it the package is not multiplied (a note multi_pack_large for the review)
+# a piece row's count beside its weight or as a total (2026-12-09, the full Jar Candles job: Lumie's "630gX3개",
+# "570gx2개", "570g 2개", "총 3개", "630g (6EA/BOX)" and "1+1+1" were read as one jar): the weight's own count, "총 N개",
+# "N EA", a chain of 1s ("1+1+1": PACK_PLUS refuses a third term)
+PACK_TIMES = re.compile(r"(?<![\d.,])\d{2,4}(?:\.\d+)?\s*(?:g|ml)\s*(?:[x×*]\s*(\d{1,2})(?!\d)\s*(?:개|ea|pcs?)?"
+                        r"|\s*(\d{1,2})\s*개(?![가-힣A-Za-z]))", re.I)
+PACK_TOTAL = re.compile(r"총\s*(\d{1,2})\s*개(?![가-힣A-Za-z])")
+PACK_EA = re.compile(r"(?<![\d.A-Za-z])(\d{1,2})\s*EA(?![A-Za-z])", re.I)
+PACK_CHAIN = re.compile(r"(?<![\d+])1(?:\s*\+\s*1){2,4}(?![\d+])")
 
 
 def row_unit(row: Mapping[str, Any] | None) -> str:
@@ -493,6 +501,11 @@ def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
         return 2, one_plus_one.group(0)
     if unit != "piece":
         return None
+    if chain := PACK_CHAIN.search(text):
+        return chain.group(0).count("1"), chain.group(0).strip()
+    for counted in (PACK_TIMES, PACK_TOTAL, PACK_EA):
+        if (m := counted.search(text)) and (n := int(next(g for g in m.groups() if g))) >= 1:
+            return n, m.group(0).strip()
     if variant and (one := PACK_ONE.search(text)):
         return 1, one.group(0)
     word = PACK_WORD.search(text) or (PACK_BARE.search(text) if variant else None)
