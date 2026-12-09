@@ -373,7 +373,9 @@ RULES = {
                                       # 2026-12-08: 47 live products had them as a note only)
                                       free_choices=True),
                                       # reviewed False: new products DRAFT; the Christmas section's 207 were
-                                      # activated on the owner's word 2026-12-08, the other sections not reviewed
+                                      # activated on the owner's word 2026-12-08, Jar Candles' 24 pilot products
+                                      # 2026-12-09; the flag is the whole category's, so it stays False while
+                                      # other sections still go by a pilot and the owner's review
         }),
 }
 
