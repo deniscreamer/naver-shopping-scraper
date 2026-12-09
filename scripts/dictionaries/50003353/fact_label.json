@@ -1,13 +1,22 @@
 {
  "format": "dictionary/1",
  "kind": "fact_label",
- "backed_up": "2026-12-09T11:13:14Z",
+ "backed_up": "2026-12-09T15:19:31Z",
  "entries": {
+  "01.르미에 라지자 캔들 570g": "01. Lemier Large Jar Candle 570 g",
   "01.리퍼제품 용량 선택": "01. Refurbished Product Size",
+  "01.향 선택": "01. Scent",
+  "02. 뚜껑없는라지자": "02. Large Jar Without Lid",
+  "02.사은품": "02. Free Gift",
+  "630 기본형 라지자 캔들": "630 Standard Large Jar Candle",
+  "630g 기본형 라지자 캔들": "630 g Standard Large Jar Candle",
+  "630g 기본형 라지자캔들": "630 g Standard Large Jar Candle",
+  "630g 라지자 캔들": "630 g Large Jar Candle",
   "MZ눈사람/컬러선택": "MZ Snowman / Color",
   "구성": "Contents",
   "꼬마눈사람 컬러": "Little Snowman Color",
   "눈사람캔들 컬러": "Snowman Candle Color",
+  "르미에 라지자 캔들": "Lemier Large Jar Candle",
   "르미에 라지자 캔들 570g": "Lemier Large Jar Candle 570 g",
   "미니눈사람 컬러": "Mini Snowman Color",
   "사이즈": "Size",
@@ -15,10 +24,13 @@
   "종류": "Type",
   "초미니눈사람세트/1+1": "Mini Snowman Set / 1+1",
   "카우보이눈사람/타입선택": "Cowboy Snowman Type",
+  "캔들 선택": "Candle Selection",
   "컬러": "Color",
   "컬러(향)": "Color (Scent)",
+  "컵캔들 선물세트": "Glass Candle Gift Set",
   "타입/컬러선택": "Type/Color",
   "품명": "Product Name",
-  "향": "Scent"
+  "향": "Scent",
+  "향 선택": "Scent Selection"
  }
 }
