@@ -2327,6 +2327,17 @@ def test_a_candles_package_is_its_stated_weight_and_its_kinds_packing():
     row, ov = _piece(165, kind="small_jar")                     # 2026-12-08: 프레이 스몰자 "165g" is its wax: 250 g
     piece_package(ov, row, "프레이 소이캔들 스탠다드 스몰자 향초 165g", [""])
     assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+    row, ov = _piece(kind="container")                          # 2026-12-08 (4826013542): the variant states its own
+    piece_package(ov, row, "리얼 유칼립투스 캔들 460g 캔들단품", ["리얼 유칼립투스 캔들570g(캔들단품)"])
+    got = ov["variants"][0]["package"]["package_weight_g"]
+    assert got["value"]["max"] == 670 and got["parts"]["piece_from"] == "variant_name"
+    for text in ("왁스타블렛 30g 증정", "오일 10g 추가 / 캔들 600g", "캔들 1,500g"):   # the review: never an add-on's
+        row, ov = _piece(kind="container")                                         # nor a thousands' tail
+        piece_package(ov, row, "소이 캔들", [text])
+        assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default", text
+    row, ov = _piece(kind="container")                          # a pack's weight is never a piece's: left to _packs
+    piece_package(ov, row, "리얼 유칼립투스 캔들", ["리얼 유칼립투스 460g 2개(캔들단품)"])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
     row, ov = _piece(kind="seller_set")                          # a set's unbound notice weight raises it
     ov["stated_g"] = [540.0]
     piece_package(ov, row, "[산타마리아노벨라] 나탈레 캔들 & 골든 림 홀더 세트 540g", [""])

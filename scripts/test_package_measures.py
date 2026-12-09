@@ -978,6 +978,10 @@ def _row(category_id: str) -> dict:
     # 2026-12-08, the Jar Candles sources: "원플원" is a 1+1 written out (Haribo 9984075180)
     ("50003353", "하리보캔들 라지자 자캔들 원플원 피치파라다이스+코코넛라임", "기본", (2, "title 원플원")),
     ("50003353", "하리보 캔들 텀블러 향초 컵캔들 원플원 레몬프루츠+트로피칼펀", "기본", (2, "title 원플원")),
+    # 2026-12-08, the Jar Candles pilot (4826013542): 캔들단품 is "the candle without the warmer", never one piece
+    ("50003353", "에센셜 아로마 리얼 유칼립투스 캔들 460g 캔들단품", "리얼 유칼립투스 460g 2개(캔들단품)", (2, "variant 2개")),
+    ("50003353", "에센셜 아로마 리얼 유칼립투스 캔들 460g 캔들단품", "리얼 유칼립투스 캔들 460g(캔들단품)", None),
+    ("50003353", "소이캔들 1+1", "단품", (1, "variant 단품")),
 ])
 def test_pack_count(category, title, variant, expected):
     assert pack_count(_row(category), title, variant) == expected
@@ -1216,6 +1220,22 @@ def test_a_buy_n_get_one_promotion_is_no_pack():
 def test_a_scent_named_petite_is_no_mini_candle(variant, kind):
     row = next(r for r in load_table()["rows"] if str(r["category_id"]) == "50003353")
     assert (default_kind(row, "크리스마스 트리캔들 오브제", variant) or {}).get("kind") == kind
+
+
+def test_a_kindless_candle_collected_for_jar_candles_is_boxed_as_a_jar():
+    """2026-12-08, the Jar Candles pilot: Aronica 6205838094 "향초캔들 커피 캔들 커피향 초 500g 대용량", a jar no word
+    names, took the figure's 140 g and its stated 500 g was refused as far above it; the row's section_kinds boxes it
+    as the section's kind. A kind a word names wins; another section changes nothing."""
+    table = load_table()
+    row = next(r for r in table["rows"] if r["category_id"] == "50003353")
+    plain = {"product_weight_g": {**row["fields"]["product_weight_g"], "source": "category_default", "confidence": 1}}
+    jar = next(k for k in row["kinds"] if k["kind"] == "container")
+    specs = {"name": "향초캔들 커피 캔들 커피향 초 500g 대용량", "category": {"id": "50003353"}, "options": {"variants": []}}
+    got = current_defaults(plain, specs, None, table, section="jar-candles")["product_weight_g"]
+    assert (got["central"], got["kind"]) == (jar["fields"]["product_weight_g"]["central"], "container")
+    assert current_defaults(plain, specs, None, table, section="christmas") == plain
+    mini = {**specs, "name": "미니 캔들 커피향"}
+    assert current_defaults(plain, mini, None, table, section="jar-candles")["product_weight_g"]["kind"] == "mini"
 
 
 def test_a_contents_line_boxes_a_candle_as_the_sellers_set():

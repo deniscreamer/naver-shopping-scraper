@@ -315,14 +315,18 @@ def _spec_says(kind: Mapping[str, Any], spec_rows: Sequence[Mapping[str, Any]] |
 
 
 def current_defaults(fields: dict[str, Any], specs: Mapping[str, Any], variant_id: str | None,
-                     table: dict[str, Any], contents_kind: str | None = None) -> dict[str, Any]:
+                     table: dict[str, Any], contents_kind: str | None = None,
+                     section: str | None = None) -> dict[str, Any]:
     """A collected variant's fields with each category default as today's table gives it (the transform, 2026-11-11):
     a kept run is never rewritten, so a row changed after the collection (a new `kinds` entry, other low / central /
     high) reaches the product when it is prepared again. A default whose numbers and kind are today's is kept as it
     was collected (its table_version too: nothing changes for a product the change does not touch); a seller's value
     is never touched. `contents_kind`: the kind the product's contents line names (transform._CONTENTS_CANDLES, a
     seller's set of two candles), over the title's and the variant's (2026-12-07, the full Christmas job: Pepe Mood
-    11222645358 and 5971861399 were seller sets in their notes but boxed as one figural candle, 200 g a set)."""
+    11222645358 and 5971861399 were seller sets in their notes but boxed as one figural candle, 200 g a set).
+    `section`: the menu section the product was collected for; the row's `section_kinds` names the kind of a
+    product no word names (2026-12-08, the Jar Candles pilot: Aronica 6205838094 "커피 캔들 500g 대용량", a jar
+    collected for Jar Candles, was boxed as a 140 g figure and its stated 500 g refused as far above it)."""
     category = specs.get("category") or {}
     row = next((r for r in table.get("rows", []) if str(r["category_id"]) == str(category.get("id"))), None)
     if row is None:
@@ -331,6 +335,8 @@ def current_defaults(fields: dict[str, Any], specs: Mapping[str, Any], variant_i
     kind = default_kind(row, specs.get("name"), name_of.get(variant_id), list(name_of.values()), specs.get("specs"))
     if contents_kind and (not kind or kind["kind"] != contents_kind):
         kind = next((dict(k) for k in row.get("kinds") or [] if k.get("kind") == contents_kind), kind)
+    if not kind and section and (named := (row.get("section_kinds") or {}).get(section)):
+        kind = next((dict(k) for k in row.get("kinds") or [] if k.get("kind") == named), None)
     defaults = kind["fields"] if kind else row["fields"]
     out = dict(fields)
     for name, f in fields.items():
@@ -462,7 +468,9 @@ PACK_WORD = re.compile(r"(?<![\d.])(\d{1,3})\s*(?:개입|팩|packs?|개\s*(?:세
 PACK_OFFER = re.compile(r"\d+\s*개\s*(?:이상\s*)?구매\s*시\s*\d+\s*개\s*(?:더|추가|증정|무료|서비스)")
 PACK_WON = re.compile(r"원\s*플\s*원")
 PACK_BARE = re.compile(r"(?<![\d.])(\d{1,3})\s*개(?![가-힣A-Za-z])")        # a variant's value only
-PACK_ONE = re.compile(r"(?<![\d.])1\s*(?:개입|개|장|매|벌|켤레|족|팩)(?![가-힣A-Za-z])|단품|낱개")
+# 단품 sells one, never a candle's "캔들단품" (2026-12-08, the Jar Candles pilot: 4826013542 "리얼 유칼립투스 460g
+# 2개(캔들단품)", two candles without the warmer the listing also sells, was read as one)
+PACK_ONE = re.compile(r"(?<![\d.])1\s*(?:개입|개|장|매|벌|켤레|족|팩)(?![가-힣A-Za-z])|(?<!캔들)(?<!캔들\s)단품|낱개")
 PACK_MAX = 10                       # above it the package is not multiplied (a note multi_pack_large for the review)
 
 

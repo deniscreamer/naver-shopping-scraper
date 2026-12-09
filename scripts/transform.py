@@ -1526,7 +1526,8 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         left_out_values = list(dict.fromkeys(_tidy(v) for r in all_rows if r not in rows for v in r["options"]))
     package = {p.get("variant_id"): p.get("fields") and current_defaults(
         current_bands(on_scale(p["fields"]), line.get("specs") or {}, p.get("variant_id"), _measures_table()),
-        line.get("specs") or {}, p.get("variant_id"), _measures_table(), contents_kind)
+        line.get("specs") or {}, p.get("variant_id"), _measures_table(), contents_kind,
+        (line.get("listing") or {}).get("section"))
         for p in line.get("package") or []}
     product_id = line["details"]["id"]
     skipped = choice.get("skipped_paid") or 0
@@ -2075,6 +2076,10 @@ def _off_count(ov: dict[str, Any], row: dict[str, Any], title: str,
 # seller's set 150 g, a jar 100 g). A jar's or a seller's set's stated weight may be its wax or one of its parts, so
 # it only raises the package, never lowers it; a small jar's too (2026-12-08: 프레이 스몰자 "165g" is its wax).
 _RAISE_ONLY_KINDS = frozenset({"container", "small_jar", "seller_set"})
+_OWN_G = re.compile(r"(?<![\d.,])(\d{2,4})\s*g(?![a-zA-Z])")    # a variant's "460g", "캔들570g" (glued to Hangul)
+# a weight beside a gift or an add-on word is not the candle's ("왁스타블렛 30g 증정", "오일 10g 추가"; the review
+# 2026-12-08)
+_OWN_G_NOT = re.compile(r"증정|추가|사은|리필|오일|타블렛|샘플|[x×*]\s*\d", re.I)
 
 
 def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str],
@@ -2102,18 +2107,27 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         if packed and (not own or "multiplied" in (prod.get("flags") or [])
                        or (prod.get("binding") or {}).get("scope") == "set"):
             continue
-        weight = prod["value"]["max"] if own else max(loose, default=None)
+        # the variant's own words state its weight (2026-12-08, the Jar Candles pilot: 4826013542 "리얼 유칼립투스
+        # 캔들570g(캔들단품)", no description row to bind it; a pack's weight is never a piece's: `packed` above)
+        # one weight alone, never beside an add-on word; the page's unbound weight still raises it (the review:
+        # the max of the two, so an add-on's weight never hides the candle's)
+        found = [float(m.group(1)) for m in _OWN_G.finditer(t) if lo <= float(m.group(1)) <= hi]
+        said = found[0] if len(found) == 1 and not _OWN_G_NOT.search(t) else None
+        best = max([*loose, *([said] if said is not None else [])], default=None)
+        said = said if said is not None and best == said else None
+        weight = prod["value"]["max"] if own else best
         if weight is None or packing < 0:
             continue
         made = round(weight + packing)
         name = (kind or {}).get("kind")
+        from_ = prod.get("source") if own else "variant_name" if said is not None else "stated_unbound"
         if made == pkg["central"] or made < pkg["central"] and (not own or name in _RAISE_ONLY_KINDS) \
                 or not limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
             continue
         v["package"] = {**package, "package_weight_g": {
             "value": {"min": made, "max": made}, "source": COMPOSED, "confidence": 2,
             "parts": {"piece_g": weight, "packing_g": packing, "kind": name,
-                      "piece_from": prod.get("source") if own else "stated_unbound"},
+                      "piece_from": from_},
             "how": "the piece's stated weight + the kind's packing (the row's package less its product central)",
             "compared": {"value": pkg["central"], "source": "category_default", "confidence": 1}}}
 

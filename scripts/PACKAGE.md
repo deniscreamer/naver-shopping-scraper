@@ -788,7 +788,13 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
   word, mini never 미니안개 (a design), seller_set never 원플원 nor 12종 택 1. A jar titled only by its wax weight
   ("소이캔들 460g") stays kindless: its stated weight gives the package, the section it was collected for its placement.
   At version 41 one live product moved: Siwolhyang's 3 oz tin 9406349177, a small jar, 550 g -> 250 g;
-- a buy-n offer ("2+1 ... 2개구매시1개더드림") is no pack (`PACK_OFFER`): one order is one piece.
+- a buy-n offer ("2+1 ... 2개구매시1개더드림") is no pack (`PACK_OFFER`): one order is one piece;
+- 캔들단품 is a candle without the warmer the listing also sells, never "one piece" (`PACK_ONE`; 2026-12-08,
+  4826013542's "460g 2개(캔들단품)" is two candles);
+- a candle no kind word names, collected for a menu section the row's `section_kinds` maps (50003353:
+  `jar-candles` -> container), takes that kind's defaults (`current_defaults(section=...)`; 2026-12-08, Aronica
+  6205838094's 500 g coffee jar had a figure's 140 g and its stated 500 g was refused as far above it). A kind a word
+  names wins; the placement's attribute is not changed (it reads the section on its own).
 
 The piece's **package weight** (`transform._packed_from_piece`, every leaf of `PIECE_G`, the owner 2026-12-08: "Вес
 упаковки"; 207 live Choux candles had carried the default, a 20-50 g mini as 200 g, Santa Maria Novella 13848389866's
@@ -800,7 +806,8 @@ its parts: it only raises the package. A weight the page states of the whole pro
 notice "중량: 540g", its scope unknown; "60g x 3p" its count's times) raises it too (`ov["stated_g"]`), never lowers.
 Never from a weight outside the row's product band (the measures refused it), never a package outside its band, and a
 multi-pack variant only from its own piece's weight, never a whole pack's (`_packs` multiplies the piece's package
-after: the count counted once). The sides stay the
+after: the count counted once). A variant whose own words state its weight ("리얼 유칼립투스 캔들570g(캔들단품)",
+`piece_from: variant_name`, 2026-12-08) gives it when no description row bound one. The sides stay the
 kind's. At the change, 53 live products: 49 lighter (a 50 g candle 110 g), 4 heavier; 2 prices fell
 $5-15, the rest unchanged (light candles bill by volume).
 
