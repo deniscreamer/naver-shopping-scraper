@@ -282,7 +282,9 @@ A value names the words by its model code (J135, CB-137), its text (Hangul of 2+
 "BL" in "fashionable" is not CB-947 BL, WinWin 5941086854), all its words, or, all-Hangul in Latin text, by its
 consonants (4 or more: 멀티 아이콘 카모 in "WINWIN MULTI ICON CAMO", 고파이트 네온 in "GO FIGHT! NEON"; 10046033303). A text
 match inside a longer named value is dropped (Black inside DXR_Black); the variants named are cut to the values of
-another axis every named value occurs with (Keiro's "네이비 / 블랙 / 그레이" is the 7분할 bag's list). Never bound: a
+another axis every named value occurs with (Keiro's "네이비 / 블랙 / 그레이" is the 7분할 bag's list). A comma list of
+values in a label of many rows ("type(앉은곰, 누운곰, 빙하(...))" above "앉은곰 / 가로 ... / 중량 : 약 35g") names none:
+the label's other rows name the weight's (Allure Room 5939619006, 2026-12-10; a list of one value a row stays). Never bound: a
 weight naming every variant or none; a variant named by two weights (`conflict`) or by none keeps today's heaviest,
 and the note `weights_unbound` says how many (5941086854 and PXG Woven 13204844211: none). The field carries `bound`
 {`by`, `label`, `weights`: every stated weight}; `how` "stated weight, bound to the variant"; the note `weights_bound`
@@ -774,7 +776,8 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
   that only numbers a value, "1.화이트", "특대필라 01-후레시에어", counts nothing: `VALUE_INDEX`);
 - **the description images**: `description_measures.PIECE_G` (Naver leaf -> the piece's band in grams) reads a gram
   weight under 무게 / 중량 / 용량 / weight / volume, by a size ("S size 45g", "SIZE ...cm/110g") or before the sizes
-  ("150g / 폭5cm"); several weights the page does not bind to the variants (a set's parts, shapes, the brand's other
+  ("150g / 폭5cm"), or alone under its label row ("Weight" over "320g 내외", "무게(g)" over "• 뽀글곰 ±155"; two
+  values under it are a set's parts: none; 2026-12-10, the Sculptural pilot); several weights the page does not bind to the variants (a set's parts, shapes, the brand's other
   sizes) give none (`one_piece_weight`); "BOX SIZE a X b X c" is the package in any category;
 - **the kind's default**: a kind is also read from the product's spec rows (a kind's `spec` {label: pattern}: 형태:
   컨테이너형 says a jar its title may not), and from a contents line naming a seller's set of candles, in the typed

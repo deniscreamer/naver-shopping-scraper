@@ -364,7 +364,8 @@ _SKIP_ROW = re.compile(
     r"신장|체형|키\s*\d|몸무게|후기|리뷰|유저|\d\s*원(?![가-힣])|₩|할인|적립|차이가?\s*있을|다를\s*수|오차|"
     # 2026-11-11 (300 sets): a shipping rule ("5kg내외:4만원", "2kg까지는", "세변합이160cm이상", "무게가10kg 이상"), a
     # buyer ("175cm, 77~79kg", "182cm- 84kg"), the returns' shoe box ("골프화박스 규격 395 x 250 x 155")
-    r"내외|까지는|\d\s*(?:kg|cm)\s*이상|1[4-9]\d\s*cm\s*[,\-/~]?\s*[4-9]\d(?:\s*~\s*\d{2})?\s*kg|"
+    # "320g 내외" is a weight, not a rule (a digit before the g: never "5kg내외"; NOO 416710467, 2026-12-10)
+    r"(?<!\dg)(?<!\dg )내외|까지는|\d\s*(?:kg|cm)\s*이상|1[4-9]\d\s*cm\s*[,\-/~]?\s*[4-9]\d(?:\s*~\s*\d{2})?\s*kg|"
     r"(?:골프화|골프회|신발|슈즈)\s*박스")
 # a heading of the shop's other products ("함께 구매하면 좋은 상품", 13369469193; "... 베스트 추천 상품입니다.",
 # 12965275150). Not the returns text "다른 상품으로 교환하는 경우" nor "원하시는퍼터를함께구매하시어" (row 19 of
@@ -567,10 +568,18 @@ _PIECE_VALUES = re.compile(r"(?<![\d.~])(\d{1,4}(?:\.\d)?(?:\s*/\s*\d{1,4}(?:\.\
                            r"(?:\s*[x×*]\s*(\d{1,2})(?!\s*(?:\d|cm|mm|g)))?", re.I)
 _PIECE_BY_SIZE = re.compile(r"(?:(?<![a-z])(?:[sml]\s*)?size\s*|(?:cm|mm)\s*/\s*)(\d{1,4}(?:\.\d)?)\s*g(?![a-z])", re.I)
 _PIECE_BEFORE_SIZE = re.compile(r"^\s*(\d{1,4}(?:\.\d)?)\s*g\s*/\s*(?:폭|높이|지름|직경|가로|세로|size)", re.I)
+# a weight's label alone over its value: "Weight" over "320g 내외" (NOO 416710467, the Sculptural pilot 2026-12-10),
+# a table's head "무게(g)" over "• 뽀글곰 ±155" (Raon Mood 8483705288)
+_PIECE_HEAD = re.compile(r"^\s*(?:무\s*게|중\s*량|weight)\s*(?:[(（]\s*g\s*[)）])?\s*[:：]?\s*$", re.I)
+_PIECE_UNDER = re.compile(r"^[^\d]{0,12}?(?:±|약)?\s*(\d{1,4}(?:\.\d)?)\s*(?:g|그램)?\s*(?:내외|정도|가량|전후)?\s*$", re.I)
 
 
-def _piece_grams(row: str, band: tuple[float, float]) -> list[float]:
-    """One piece's weights a row states, in grams, inside the band (see PIECE_G)."""
+def _piece_grams(row: str, band: tuple[float, float], above: str = "", below: str = "") -> list[float]:
+    """One piece's weights a row states, in grams, inside the band (see PIECE_G); `above`, `below`: the rows around
+    it. Under a lone label only one value: two ("행운곰 / 약 50g" over "행운부적 / 약 70g", Siwolhyang 11282571442) are
+    a set's parts."""
+    if _PIECE_HEAD.match(above) and (under := _PIECE_UNDER.match(row)):
+        return [g for g in [_num(under.group(1))] if _in(g, band)] if not _PIECE_UNDER.match(below) else []
     label = _PIECE_LABEL.search(row)
     found: list[float] = []
     if label:
@@ -853,7 +862,8 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                 facts["product_weights"] += _weight_facts(where, row, kgs, long_units, own_g)   # "무게 / 4.2kg"
             elif own_g and sure and (gs := _own_weights(row, rows[i - 1] if i else "", own_g)):
                 facts["product_weights"] += _weight_facts(where, row, gs, long_units, own_g)
-            elif piece_g and sure and (gs := _piece_grams(row, piece_g)):
+            elif piece_g and sure and (gs := _piece_grams(row, piece_g, rows[i - 1] if i else "",
+                                                                    rows[i + 1] if i + 1 < len(rows) else "")):
                 facts["product_weights"] += [{**where, "g": g} for g in gs]     # a candle's "용량 / 약53g"
             elif own_item_g and sure \
                     and (gs := [g for g in _labelled_grams(rows, i, triple) if _in(g, own_item_g)]):
@@ -1253,6 +1263,16 @@ def bind_weights(facts: dict[str, Any], options: list[list[str]], title: str,
         context[n] = " \n ".join(texts)
         by = "same_row" if "segment" in f else "typed_label" if f.get("from") else "label_above"
         per_axis = {j: h for j in axes if (h := _named(context[n], {o[j] for o in opts}))}
+        if len(texts) > 1 and any(len(h) > 1 for h in per_axis.values()):
+            # a comma list in a label of many rows ("type(앉은곰, 누운곰, 빙하(...))" above "앉은곰 / 가로 ... / 중량 :
+            # 약 35g") names every value: the label's other rows name the weight's (Allure Room 5939619006, the
+            # Sculptural pilot 2026-12-10); a list of one value a row (Titleist's colours) stays
+            def listing(t: str) -> bool:
+                return "," in t and any(len(_named(t, {o[j] for o in opts})) > 1 for j in axes)
+            unlisted = [t for t in texts if not listing(t)]
+            near = {j: h for j in axes if (h := _named(" \n ".join(unlisted), {o[j] for o in opts}))}
+            if unlisted != texts and near:
+                per_axis = near
         if not per_axis and f.get("heading"):
             by, texts = "image_heading", f["heading"]
             per_axis = {j: h for j in axes if (h := {v: m for v in {o[j] for o in opts}

@@ -2096,3 +2096,28 @@ def test_a_weight_times_its_count_and_a_list_of_weights():
     assert [f["g"] for f in D.read_rows([["용량 / 60g x 2"]], piece_g=(20, 3000))["product_weights"]] == [120]
     assert D.distinct_weights(D.read_rows([["용량 / 60g / 220g / 600g"]], piece_g=(20, 3000))) == [60, 220, 600]
     assert D.distinct_weights(D.read_rows([["VOLUME / 9.5oz | 270g"]], piece_g=(20, 3000))) == [270]
+
+
+def test_a_candle_weight_under_its_label_row():
+    """A weight's label alone over its value (the Sculptural pilot, 2026-12-10): "Weight" over "320g 내외" (NOO
+    416710467: 내외 after grams is no shipping rule), the table head "무게(g)" over "• 뽀글곰 ±155" (Raon Mood
+    8483705288); a shipping rule "5kg내외:4만원" stays skipped."""
+    def grams(rows):
+        return [f["g"] for f in D.read_rows([rows], piece_g=D.PIECE_G["50003353"])["product_weights"]]
+    assert grams([("Size", 0.9), ("85 x 85 x 100 mm", 0.97), ("Weight", 0.91), ("320g 내외", 0.99)]) == [320]
+    assert grams(["사이즈(cm)", "• 뽀글곰 가로 6, 세로 7, 높이 10", "무게(g)", "• 뽀글곰 ±155"]) == [155]
+    assert grams(["무게", "5kg내외:4만원"]) == []
+    assert grams(["사이즈", "155"]) == []
+    assert grams(["중량", "행운곰 / 약 50g", "행운부적 / 약 70g", "크기"]) == []     # a set's two parts (11282571442)
+
+
+def test_a_weight_is_bound_by_the_name_nearest_it_not_by_a_list_above():
+    """Allure Room 5939619006: "type(앉은곰, 누운곰, 빙하(...))" heads the first weight's label; each weight is the
+    option its nearest name row names, the sets stay unbound."""
+    lines = ["type(앉은곰, 누운곰, 빙하(핑크, 스카이블루, 라임))", "귀여운 북극곰 2종류", "앉은곰",
+             "가로 : 4 cm 세로 : 4.3 cm 높이 : 6 cm", "중량 : 약 35g", "누운곰", "가로 : 4 cm 세로 : 8 cm 높이 : 3 cm",
+             "중량 : 약 30g", "빙하캔들", "지름 :7.5cm 높이 : 7cm", "중량 : 85g"]
+    facts = D.read_rows([], None, lines, piece_g=D.PIECE_G["50003353"])
+    options = [[v, s] for v in ("앉은곰", "누운곰", "빙하(핑크)", "세트A") for s in ("끌로에", "일랑일랑")]
+    got = [(o[0], b["g"]) for o, b in zip(options, D.bind_weights(facts, options, "북극곰 빙하캔들", (20, 3000)))]
+    assert dict(got) == {"앉은곰": 35, "누운곰": 30, "빙하(핑크)": 85, "세트A": None}
