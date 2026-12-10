@@ -101,11 +101,40 @@ def test_the_sellers_limits_and_what_is_sold_as_listed():
     few = candle()
     few["variants"][0]["stock"] = 2
     assert [n for n, _ in sold(few)] == [2]                             # a smaller ladder, its sizes over the stock out
-    pack = candle(30000)
-    pack["variants"][0]["pack"] = {"count": 2, "from": "title 1+1"}
-    for listed in (pack, candle(30000, sizes={"values": []}), candle(30000, addons=[{"required": True}]),
+    for listed in (candle(30000, sizes={"values": []}), candle(30000, addons=[{"required": True}]),
                    candle(30000, options=[{"name_ko": x, "values_ko": ["a"]} for x in "abc"])):
         assert S.expand(listed, SHOP, LEAF)["options"] == listed["options"] and [n for n, _ in sold(listed)] == [1]
+
+
+def packed(count, krw=30000, grams=900, box=(240, 120, 110), singles=0):
+    product = candle(krw, grams, box)
+    product["variants"][0]["pack"] = {"count": count, "from": "title 1+1"}
+    for i in range(singles):                         # the seller's single pieces beside the pack
+        product["variants"].append({**candle(krw // count + 2000)["variants"][0], "sku": f"CC-S{i}"})
+    return product
+
+
+def test_a_sellers_pack_is_sold_in_whole_packs():
+    """The owner, 2026-12-09: "2개 уже не заюзаешь 3/6/9 ... значит 2/4/6": a 2-pack (570g 2개, 1+1) sells 2, 4 or 6
+    pieces, one, two or three packs bought; a 3-pack (1+1+1, 630gX3개) 3, 6 or 9."""
+    sets = S.expand(packed(2), SHOP, LEAF)
+    assert [v["set"]["count"] for v in sets["variants"]] == [2, 4, 6]
+    assert [(v["set"]["pack"], v["set"]["buy"], v["price_krw"]) for v in sets["variants"]] == [
+        (2, 1, 30000), (2, 2, 60000), (2, 3, 90000)]
+    assert sets["options"][0]["values_ko"] == ["Set of 2", "Set of 4", "Set of 6"]
+    assert all(n % 3 == 0 for n, _ in sold(packed(3, 40000, 1300, (240, 240, 110))))
+    assert S.ladders(RULE, 2)[:2] == [(6, 12, 18), (4, 8, 12)] and (3, 6, 9) not in S.ladders(RULE, 2)
+    assert S.ladders(RULE, 5) == [(5, 10, 15), (5, 10)]                      # no rule ladder of fives: its own
+    heavy = packed(6, 90000, 3600, (300, 250, 120))                # a six-pack over the limits: one pack, as listed
+    assert S.sizes(heavy, SHOP, RULE, LEAF) == (6,) and "set" not in S.expand(heavy, SHOP, LEAF)["variants"][0]
+
+
+def test_a_pack_beside_single_pieces_leaves_the_sets_to_the_singles():
+    """4826013542 (2026-12-09): "460g", "570g" and "460g 2개" side by side; our sets of the 460 g single are the same
+    jars, so the 2-pack is left out and the singles sell 3, 6, 9 (or the ladder that fits)."""
+    sets = S.expand(packed(2, singles=2), SHOP, LEAF)
+    assert {v["sku"].rsplit("-S", 1)[0] for v in sets["variants"]} == {"CC-S0", "CC-S1"}
+    assert all("pack" not in v["set"] for v in sets["variants"])
 
 
 def test_a_published_product_keeps_its_sizes_until_a_limit_is_passed_by_a_tenth():
@@ -188,6 +217,19 @@ def _payload(**kw):
     prepared["product"] = {**prepared["product"], "delivery": {"fee_type": "PAID", "base_fee": 3000}, "variants": [
         {**v, "price_krw": 9000, "package": unit["package"]} for v in prepared["product"]["variants"]]}
     return sp.product_input(prepared, {**translated, "key": key}, placement, SHOP, "L", [], description_html="<p>Text.</p>")
+
+
+def test_a_pack_in_the_payload_says_how_many_packs_to_buy():
+    prepared, translated, placement = _product(extras=False, available=(True,))[:3]
+    key = "chouxcandles:naver:100:556"
+    prepared = {**prepared, "key": key, "source": {**prepared["source"], "category_id": LEAF}}
+    unit = candle(18000, 500, (180, 90, 90))["variants"][0]
+    prepared["product"] = {**prepared["product"], "delivery": {"fee_type": "PAID", "base_fee": 3000}, "variants": [
+        {**v, "price_krw": 18000, "package": unit["package"], "pack": {"count": 2, "from": "title 1+1"}}
+        for v in prepared["product"]["variants"]]}
+    out = sp.product_input(prepared, {**translated, "key": key}, placement, SHOP, "L", [], description_html="<p>T.</p>")
+    sources = [json.loads(m["value"]) for v in out["variants"] for m in v["metafields"] if m["key"] == "source"]
+    assert sources and all(s["setPack"] == 2 and s["setCount"] == 2 * s["setBuy"] for s in sources)
 
 
 def test_the_store_gets_the_sets_and_the_warehouse_what_to_buy():

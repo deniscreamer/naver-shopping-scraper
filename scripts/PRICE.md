@@ -317,7 +317,8 @@ fresheners, mostly liquid). The table below shows the candles' numbers.
 | The price | `Policy.quote` of n pieces: (purchase + delivery in Korea for n pieces + 12.5 % duty + $3 + FedEx x1.10 + profit) / 0.97, ending in 4 or 9; profit $40 + 5 % of the purchase |
 | The strikethrough (`compareAtPrice`) | what as many pieces cost as the smaller sets on the page; none on the smallest. The site must label it "bought as separate sets", never "was": it is no former price |
 | Held | never for candles (the owner 2026-12-07). Home scents: the goods under 15 % of the smallest set's price, for any one variant (a small and a large jar on one page): the owner decides |
-| Sold as listed, one by one | the seller's own multi-pack, an apparel size, a required choice, three options already |
+| Sold as listed, one by one | an apparel size, a required choice, three options already |
+| A seller's multi-pack (the owner 2026-12-09: "2개 ... 2/4/6") | the pack is the unit bought: only ladders of whole packs (a 2-pack 6/12/18, 4/8/12, 2/4/6; a 3-pack 6/12/18, 3/6/9), then the pack's own p/2p/3p, p/2p; none fits: the pack alone, as listed. A set of n pieces buys n / p packs (`set.pack`, `set.buy`; the metafield `setPack`, `setBuy`). The title drops the seller's pack count ("2-Pack", "630gX3 pcs", "1+1+1, 3 pcs", "6EA/BOX") before our ", Set of 2, 4 or 6". A product that lists single pieces too ("460g" beside "460g 2개", 4826013542) sells its singles in sets and leaves the packs out (`units`) |
 | After publication | a product sold in sets keeps its sizes (the ledger's `sets`) until a limit is passed by more than 10 %; the prices move. A low stock takes the bigger sets off until it is back. One sold by the piece gets sets once a ladder fits |
 
 Shopify gets the option "Set Size", the SKU `<unit SKU>-S<n>`, the title's ", Set of 3, 6 or 9" and the description's

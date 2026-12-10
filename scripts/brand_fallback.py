@@ -9,6 +9,10 @@ order, the first that gives a value (`brand_source` says which):
   1. the 브랜드 row / brandName                        transform.prepare (specs:브랜드, search_info.brandName)
   2. the manufacturer (제조사 row, manufacturerName,   transform.prepare ("manufacturer:<source>"); never Naver's
      the notice's 제조자)                               M0000000 or a pointer ("상세정보참조")
+  2b. the maker's own brand                            "maker_brand" (fill, run-level): the brand row the shop's
+                                                        other products of the same 제조사 state, all one (maker_brands;
+                                                        디센트 주식회사 -> 에인디, the owner 2026-12-09); a maker's legal
+                                                        form never stays in a brand (firm_core: "Decent Co., Ltd.")
   3. a brand of the same shop found in the title       "title"; the shop's brands are the values of step 1 over its
                                                         kept products (no list kept by hand: brands are not known
                                                         ahead); the first in the title. Checked on 187 branded sets:
@@ -178,6 +182,61 @@ _CODE = re.compile(r"\s*\((?:\d+|자체\s*제작[^()]*)\)\s*$")       # 코알�
 # 유니크한 컬러로 생산" and "인파로 제품은 … PL 보험"; 골드벙커 a store ("골드벙커 다른 상품 보기에서 구매 가능"); 40 live
 # junior products went out as the vendors Gamssi and Gold Bunker): no brand there, the fallback goes on (the images: 인파로)
 _SUPPLIERS = re.compile(r"^(?:감씨|gamssi|골[드프]\s*벙커|gold\s*bunker)$", re.I)          # 골프벙커: a seller's typo
+
+
+# a company's legal form is no part of its brand (the owner, 2026-12-09: "Decent Co., Ltd." went out as the vendor of
+# 12 Ein.D candles whose 제조사 row is 디센트 주식회사 / 디센트 (주) / 디센트주식회사): it goes at either end
+_LEGAL_FORM = re.compile(r"^(?:주식회사|유한회사|유한책임회사|농업회사법인|\(주\)|\(유\)|㈜)\s*"
+                         r"|\s*(?:주식회사|유한회사|유한책임회사|\(주\)|\(유\)|㈜"
+                         r"|,?\s*(?:co\.?,?\s*ltd|corp(?:oration)?|inc|llc|ltd|limited|gmbh)\.?)$", re.I)  # "Golf Co." stays
+
+
+def firm_core(name: str | None) -> str:
+    """A firm's name without its legal form: "디센트 주식회사", "디센트(주)", "(주)아이엠캔들", "Decent Co., Ltd." ->
+    디센트, 아이엠캔들, Decent. A name that is the form alone stays as it was."""
+    value = re.sub(r"\s+", " ", name or "").strip()
+    for _ in range(2):                                         # "주식회사 X (주)": both ends
+        core = _LEGAL_FORM.sub("", value).strip(" ,")
+        if not core:
+            return value
+        value = core
+    return value
+
+
+MAKER_BRAND_MIN = 2
+
+
+def maker_brands(prepared: list[Any], by_owner: dict[str, str] | None = None) -> dict[str, str]:
+    """{the maker's name (firm_core, no spaces, casefolded): its brand} from the shop's products that state both a
+    brand row (or the owner's brand) and a 제조사 row naming another firm (2026-12-09: 디센트 주식회사 makes 에인디 in
+    16 products of the Ein.D store and the owner's three; (주)아이엠캔들 makes 르미에 in 59). Only a maker whose
+    products state one brand, MAKER_BRAND_MIN times at least, whose name is never a brand row itself (인파로 makes
+    인파로 and 호쿠호니, the golf review) and is no spelling of the brand (아디다스골프 / 아디다스, 안제이 / 안제이(AN.J):
+    the vendor step's)."""
+    seen: dict[str, Counter] = {}
+    own: set[str] = set()
+    for p in prepared:
+        product = p["product"]
+        brand = (by_owner or {}).get(p["key"]) or (product.get("brand_ko") if str(product.get("brand_source") or "")
+                                                    .startswith("specs:") else None)
+        maker = _norm(firm_core(maker_row(product)))
+        if not brand or not maker:
+            continue
+        core = _norm(firm_core(brand))
+        if core in maker or maker in core:
+            own.add(maker)
+        else:
+            seen.setdefault(maker, Counter())[brand] += 1
+    return {m: next(iter(b)) for m, b in seen.items()
+            if len(b) == 1 and sum(b.values()) >= MAKER_BRAND_MIN and m not in own}
+
+
+def maker_row(product: dict[str, Any]) -> str | None:
+    """The product's 제조사 (or 제조자) row as the seller wrote it."""
+    for row in product.get("specs") or []:
+        if isinstance(row, dict) and row.get("label_ko") in ("제조사", "제조자") and row.get("value_ko"):
+            return str(row["value_ko"])
+    return None
 
 
 def contract_factory(name: str | None) -> bool:
@@ -865,6 +924,17 @@ def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
                                 known or []):
             shop_named[p["key"]] = product["brand_ko"]
             product["brand_ko"] = product["brand_source"] = None
+    # the maker's own brand (2026-12-09, the owner: "use Ein.D for them always"): a product whose brand is only its
+    # 제조사 row takes the brand the shop's other products of that maker state
+    makers = maker_brands(prepared, by_owner)
+    by_maker: dict[str, str] = {}
+    for p in prepared:
+        product = p["product"]
+        if p["key"] not in by_owner and str(product.get("brand_source") or "").startswith("manufacturer:"):
+            mapped = makers.get(_norm(firm_core(maker_row(product) or product.get("brand_ko"))))
+            if mapped and _norm(mapped) != _norm(product.get("brand_ko")):
+                by_maker[p["key"]] = product["brand_ko"]
+                product["brand_ko"], product["brand_source"] = None, None    # mapped: decided below
     brands = shop_brands(prepared)
     # the Latin brands the titles of the shop's products with no brand of their own lead with (3f), counted in the
     # images too (2026-11-30: 10470206426's images say SNDWAY 4 times, 4977429739's title leads with it); a product
@@ -889,6 +959,9 @@ def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
         others: list[str]
         if p["key"] in by_owner:
             brand, source, others = by_owner[p["key"]], "owner", []
+        elif p["key"] in by_maker:
+            brand, source = makers[_norm(firm_core(maker_row(product) or by_maker[p["key"]]))], "maker_brand"
+            others = [by_maker[p["key"]]]
         else:
             brand, source, others = decide(product.get("title_ko"), origins.get(p["key"]), brands, rows_of(p["key"]),
                                            known, _description(product.get("description_ko")),

@@ -804,8 +804,8 @@ The piece's **package weight** (`transform._packed_from_piece`, every leaf of `P
 540 g as a set's 400 g): a default package weight becomes the seller's product weight (the server's or the
 description's) plus the kind's packing, the row's package central less its product central (the owner's row: a figure
 60 g, a mini 30 g, a taper 15 g, a jar 100 g, a seller's set 150 g); `source: composed`, confidence 2, `parts` {piece_g,
-packing_g, kind, piece_from}, `compared` the default. A jar's or a seller's set's stated weight may be its wax or one of
-its parts: it only raises the package. A weight the page states of the whole product that no variant took (a set's
+packing_g, kind, piece_from}, `compared` the default. A seller's set's stated weight may be one of its parts: it
+only raises the package (a jar's since 2026-12-09: its wax + its vessel, "A candle in a vessel" below). A weight the page states of the whole product that no variant took (a set's
 notice "중량: 540g", its scope unknown; "60g x 3p" its count's times) raises it too (`ov["stated_g"]`), never lowers.
 Never from a weight outside the row's product band (the measures refused it), never a package outside its band, and a
 multi-pack variant only from its own piece's weight, never a whole pack's (`_packs` multiplies the piece's package
@@ -820,6 +820,34 @@ At the change 3 live products moved (9718342214 by its title's 630 g, 4826013542
 now a pack): not resent, the owner decides. The sides stay the
 kind's. At the change, 53 live products: 49 lighter (a 50 g candle 110 g), 4 heavier; 2 prices fell
 $5-15, the rest unchanged (light candles bill by volume).
+
+### A candle in a vessel (`jar_measures.py`, table version 43, the owner 2026-12-09)
+
+"Отдельное правило для свечей с банкой, тк они тяжелее". A seller states the wax, never the jar ("570g", "240g
+폭8.5cm 높이7.5cm", "90g (용기 제외)"), so a jar's package was its wax + 100 g: Lumie's 630 g large jar billed as 730 g,
+about half of it. The row's `vessel` block (50003353) weighs the jar of the kinds it lists (container 100 g of packing,
+small_jar 70 g, seller_set 150 g only when its words name a vessel): package = wax + vessel + packing, the vessel
+`base_g + per_wax x wax` by its class, read from the title, the variant and the spec rows, in the block's order:
+
+| Class | Words | Vessel | Check |
+|---|---|---|---|
+| tin | 틴, 틴케이스, tin, 캐니스터 (Ohzeti's paint cans), 스틸, 깡통 | 25 g + 0.15 x wax | 240 g: 61 g |
+| ceramic | 도자기, 세라믹 | 80 g + 0.8 x wax | 370 g: 376 g |
+| thick_jar | 라지자 / 미듐자 / 스몰자 / 미니자, a glass lid, jar, 양키, 아이엠캔들, 르미에 (not its 컵캔들 / 홈캔들) | 90 g + 0.65 x wax | Yankee's 623 g Large Jar: 1.13-1.16 kg boxed, 10.7 x 10.7 x 16.8 cm (its retailers, read 2026-12-09) -> 1.21 kg, 10.5 x 16.4 cm |
+| glass (the default) | a plain tumbler, 컵캔들, 홈캔들, 텀블러 | 60 g + 0.45 x wax | Ein.D's 460 g in 7 x 13 cm: 267 g |
+
+The product weight is the candle in its jar (wax + vessel), so `pack_of` adds a jar per piece (Lumie's 3 x 570 g:
+3.19 kg). The sides, where they are the default: the jar's stated size + 15 mm, else its shape from the wax (the
+class's aspect, fill, walls and lid). New readings: an ounce count is the wax ("소이 3온즈" 85 g, "4oz" 113 g), and a
+line of the description or its images that states the jar's size ("폭8.5cm 높이7.5cm", "지름 6cm, 높이 6.5cm",
+"가로7cmx높이13cm", "6.7*3.5cm"), its weight beside it the wax when nothing else states one (`piece_from`
+variant_oz / title_oz / jar_size_line); of several sizes on a page the one beside this wax. Limits
+(`vessel.limits`): a wax outside 30-1500 g is not used (the default stays); a size outside 40-160 mm across or
+25-250 mm high, or one the wax cannot fit or fills under a quarter of, or a line of a bag or a box (three numbers,
+쇼핑백, 박스), is not the jar's: the shape then; a package over 2.5 kg keeps its number and carries the flag
+`jar_heavy` to look at. The defaults when no wax is read: container a 400 g tumbler, 750 g, 14 x 10.5 x 10.5 cm (was
+550 g, 11 x 10 x 10), small_jar 350 g, 11 x 8.5 x 8.5 cm (was 250 g). The numbers are the agent's from the lens of the
+146 Jar Candles products, their OCR and spec rows; to restamp from the first parcels.
 
 Another shop or category with sets: a `SetRule`, a piece row with its kinds, and its leaf in `PIECE_G` when its pages
 write the piece's weight in grams.

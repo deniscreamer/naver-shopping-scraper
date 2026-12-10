@@ -79,6 +79,7 @@ import brand_fallback
 import character_ip
 import listing_filter
 import fire_starters
+import jar_measures
 import power
 import shoe_sizes
 from description_clean import body_notes, clean, clean_images, decode_line, picked_switches
@@ -2117,8 +2118,51 @@ def _sum_weight(text: str, lo: float, hi: float) -> float | None:
     return total if m and lo <= total <= hi else None
 
 
+def _jar_package(package: dict[str, Any], block: dict[str, Any], wax: float, words: list[str], lines: list[str],
+                 packing: float, how: str, from_: str, limits: dict[str, tuple[float, float]],
+                 pieces: Sequence[float] = ()) -> dict[str, Any] | None:
+    """The package of a candle in a vessel (jar_measures.package, the row's `vessel`, 2026-12-09): its weight, and its
+    sides where they are the category's default; None when the wax is outside the block's limits or the package
+    outside the row's band (the default stays)."""
+    made = jar_measures.package(block, wax, words, lines, packing, pieces)
+    if made is None or not limits["package_weight_g"][0] <= made["weight_g"] <= limits["package_weight_g"][1]:
+        return None
+    pkg, prod = package.get("package_weight_g") or {}, package.get("product_weight_g") or {}
+    parts = {**made["parts"], "piece_from": from_}
+    jar_g = round(wax + made["parts"]["vessel_g"])        # the candle in its jar: pack_of adds it per piece
+    out = {**package, "product_weight_g": {
+        "value": {"min": jar_g, "max": jar_g}, "source": COMPOSED, "confidence": 2, "parts": parts,
+        "how": "the stated wax + its vessel (jar_measures)",
+        "compared": {"value": (prod.get("value") or {}).get("max", prod.get("central")), "source": prod.get("source"),
+                     "confidence": prod.get("confidence")}},
+        "package_weight_g": {
+        "value": {"min": made["weight_g"], "max": made["weight_g"]}, "source": COMPOSED, "confidence": 2,
+        "parts": parts, "how": how, **({"flags": made["notes"]} if made["notes"] else {}),
+        "compared": {"value": pkg.get("central"), "source": "category_default", "confidence": 1}}}
+    for field, key in (("package_length_mm", "length_mm"), ("package_width_mm", "width_mm"),
+                       ("package_height_mm", "height_mm")):
+        side = package.get(field) or {}
+        if side.get("source") == "category_default":
+            out[field] = {"value": {"min": made[key], "max": made[key]}, "source": COMPOSED,
+                          "confidence": 2 if parts["size_from"] == "stated" else 1, "parts": parts,
+                          "how": f"the jar's {'stated size' if parts['size_from'] == 'stated' else 'shape from its wax'}"
+                                 " + the box's margin",
+                          "compared": {"value": side.get("central"), "source": "category_default", "confidence": 1}}
+    return out
+
+
+def _wax_of(t: str, title: str, lines: list[str], lo: float, hi: float) -> tuple[float, str] | None:
+    """A jar's wax no weight of the variant or the title states: an ounce count ("3온즈", "4oz"), else the one weight
+    the page's jar-size lines state ("240g 폭8.5cm 높이7.5cm")."""
+    for text, where in ((t, "variant_oz"), (title, "title_oz")):
+        if (g := jar_measures.oz_grams(text)) and lo <= g <= hi:
+            return g, where
+    found = {s["wax_g"] for s in jar_measures.sizes(lines) if "wax_g" in s and lo <= s["wax_g"] <= hi}
+    return (found.pop(), "jar_size_line") if len(found) == 1 else None
+
+
 def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str],
-                       limits: dict[str, tuple[float, float]]) -> None:
+                       limits: dict[str, tuple[float, float]], lines: list[str] | None = None) -> None:
     """Each variant's default package weight -> the seller's weight plus the kind's packing (source composed): the
     variant's own product weight (the server's or the description's), else, raise only, the heaviest weight the
     page states that no variant took (a set's notice "중량: 540g", left unbound as the set's scope is unknown).
@@ -2128,6 +2172,8 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
     version = row_version(_measures_table(), row)
     lo, hi = limits["product_weight_g"]
     loose = [w for w in ov.get("stated_g") or [] if w > 0 and lo <= w <= hi]
+    block, lines = row.get("vessel") or {}, list(lines or [])
+    specs = [f"{r.get('label_ko') or ''} {r.get('value_ko') or ''}" for r in ov.get("specs") or [] if isinstance(r, dict)]
     for v, t in zip(ov["variants"], texts):
         package = v.get("package") or {}
         pkg, prod = package.get("package_weight_g") or {}, package.get("product_weight_g") or {}
@@ -2138,12 +2184,23 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         kind = package_kind(row, package, title, t, texts)
         packing = default_field(row, kind, version, "package_weight_g")["central"] \
             - default_field(row, kind, version, "product_weight_g")["central"]
+        words = [title, t, *specs]
+        kind_name = str((kind or {}).get("kind") or "")
+        jar = kind_name in (block.get("kinds") or {}) and (
+            kind_name != "seller_set" or jar_measures.named_class(block, words) is not None)
+        if jar:                                     # a jar's packing alone: its vessel is weighed apart (2026-12-09)
+            packing = block["kinds"][kind_name]
         own = prod.get("source") in ("source_stated", SOURCE, COMPOSED) and "value" in prod
-        if packed and not own and (piece := _pack_piece_g(t, title, lo, hi)) and packing >= 0:
+        if packed and not own and (piece := _pack_piece_g(t, title, lo, hi)
+                                   or (_wax_of(t, title, lines, lo, hi) if jar else None)) and packing >= 0:
             # the piece's weight is the product's, so pack_of multiplies the piece and not the default (2026-12-09)
             g, where = piece
             made = round(g + packing)
-            if limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
+            boxed = _jar_package(package, block, g, words, lines, packing, "the pack's piece: its wax + its vessel + "
+                                 "the kind's packing (jar_measures)", where, limits) if jar else None
+            if boxed:
+                v["package"] = boxed
+            elif limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
                 parts = {"piece_g": g, "packing_g": packing, "kind": (kind or {}).get("kind"), "piece_from": where}
                 v["package"] = {**package, "product_weight_g": {
                     "value": {"min": g, "max": g}, "source": COMPOSED, "confidence": 2, "parts": parts,
@@ -2170,6 +2227,9 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         best = max([*loose, *([said] if said is not None else []), *([summed] if summed else [])], default=None)
         if best is None and titled is not None:
             best = titled
+        waxed = _wax_of(t, title, lines, lo, hi) if jar and best is None and not own else None
+        if waxed:                                   # ounces, a jar-size line's weight (2026-12-09)
+            best = waxed[0]
         said = said if said is not None and best == said else None
         weight = max(prod["value"]["max"], summed or 0) if own else best
         if weight is None or packing < 0:
@@ -2177,7 +2237,16 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         made = round(weight + packing)
         name = (kind or {}).get("kind")
         from_ = "title_sum" if summed and weight == summed else prod.get("source") if own \
-            else "variant_name" if said is not None else "title" if best == titled and not loose else "stated_unbound"
+            else waxed[1] if waxed else "variant_name" if said is not None \
+            else "title" if best == titled and not loose else "stated_unbound"
+        if jar:                                     # a jar: its wax + its vessel, lower than the default too
+            boxed = _jar_package(package, block, weight, words, lines, packing, "the stated wax + its vessel + the "
+                                 "kind's packing (jar_measures)", str(from_), limits,
+                                 [float(g) for g in re.findall(r"(\d{2,4})\s*g", m.group(0))]
+                                 if from_ == "title_sum" and (m := _SUM_G.search(title)) else ())
+            if boxed and boxed["package_weight_g"]["value"]["max"] != pkg["central"]:
+                v["package"] = boxed
+            continue
         if made == pkg["central"] or made < pkg["central"] and (not own or name in _RAISE_ONLY_KINDS) \
                 or not limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
             continue
@@ -2190,14 +2259,14 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
 
 
 def _over_package(ov: dict[str, Any], row: dict[str, Any], profile: Any, title: str, texts: list[str],
-                  counts: dict[int, tuple[int, dict[str, Any] | None] | None]) -> None:
+                  counts: dict[int, tuple[int, dict[str, Any] | None] | None], lines: list[str] | None = None) -> None:
     """No product weight above the package's (D2, description_measures.product_over_package), every variant; in a
     piece category (PIECE_G) the package is first made from the piece's stated weight (_packed_from_piece)."""
     if not row:
         return
     limits = bands(row.get("plausible"), profile)
     if str(row.get("category_id")) in PIECE_G:
-        _packed_from_piece(ov, row, title, texts, limits)
+        _packed_from_piece(ov, row, title, texts, limits, lines)
     limit = limits["package_weight_g"]
     for v, t in zip(ov["variants"], texts):
         if not v.get("package") or "product_weight_g" not in v["package"]:
@@ -2283,7 +2352,8 @@ def _stated_weights(ov: dict[str, Any], title: str, category_id: str | None, typ
             if v.get("package"):
                 v["package"], _ = package_for(v["package"], facts, None, None, row.get("plausible"),
                                               pair=row["pair_of"])
-    _over_package(ov, row, profile_for(category_id), title, texts, _off_count(ov, row, title, texts))
+    _over_package(ov, row, profile_for(category_id), title, texts, _off_count(ov, row, title, texts),
+                  [t.strip() for t in (typed or "").split("\n") if t.strip()] + list(stated or []))
 
 
 def _pair_of(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str], images: list[list[Any]],
@@ -2435,7 +2505,10 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
             if made:
                 v["package"] = {**v["package"], "product_weight_g": made}
                 taken["product_weight_g"] = taken.get("product_weight_g", 0) + 1
-    _over_package(ov, row, profile, title, texts, counts)
+    _over_package(ov, row, profile, title, texts, counts,
+                  typed_lines + [f"{r.get('label') or ''} {r.get('value') or ''}" for r in spec_rows_raw]
+                  + [r if isinstance(r, str) else r[0] for rows in images for r in rows
+                     if isinstance(r, str) or r[1] >= NUMBER_CONF])
     # the note counts the fields as they now stand: a statement refused for the count or above the package is back
     taken = {name: n for name in FIELDS if (n := sum((v.get("package") or {}).get(name, {}).get("source")
                                                      in (SOURCE, COMPOSED) for v in ov["variants"]))}
@@ -3399,8 +3472,9 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
             and not _PLACEHOLDER_CODE.match(str(maker["value"]).strip()) \
             and not _pointer(str(maker["value"])) and str(maker["value"]).strip() not in NOT_A_BRAND \
             and not brand_fallback.trade_name(str(maker["value"])):
-        # no brand: the manufacturer (the owner, 2026-11-08); still none: brand_fallback.py, run-level
-        brand = {"value": maker["value"], "source": f"manufacturer:{maker.get('source')}"}
+        # no brand: the manufacturer (the owner, 2026-11-08); still none: brand_fallback.py, run-level; its legal
+        # form goes (the owner, 2026-12-09: "Decent Co., Ltd." from 디센트 주식회사; brand_fallback.firm_core)
+        brand = {"value": brand_fallback.firm_core(maker["value"]), "source": f"manufacturer:{maker.get('source')}"}
     if not brand.get("value") and own_row and cat.own_brand_wordmark:   # the reseller's rule dropped a brand its
                                                     # shop shows as its own:
         own = brand_fallback.own_brand_shown(shop, str(((details.get("description") or {}).get("text")) or "")

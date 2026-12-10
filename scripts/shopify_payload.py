@@ -643,6 +643,8 @@ def _variants(prepared: dict[str, Any], options: list[dict[str, Any]], values_en
                 "sourceId": v.get("source_id"),
                 "optionsKo": v["naver_options_ko"] if made else v.get("naver_options_ko") or v.get("options_ko") or [],
                 **({"setCount": made["count"], "unitPriceKrw": made["unit_krw"]} if made else {}),   # what to buy
+                # a seller's multi-pack (2026-12-09): setCount pieces are setBuy packs of setPack
+                **({"setPack": made["pack"], "setBuy": made["buy"]} if made and made.get("pack") else {}),
                 # the seller's free choices beside the variant, as Naver writes them ({group, value}, 2026-12-08)
                 **({"simpleKo": v["simple_ko"]} if v.get("simple_ko") else {}),
                 "priceKrw": krw,
@@ -839,7 +841,7 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     options, values_en = _options(sold, en)
     variants = _variants({**prepared, "product": sold}, options, values_en, pricing, location_id)
     set_sizes = set_pricing.sizes_of({"variants": variants})
-    sets_of_sets = set_pricing.seller_set(product)
+    sets_of_sets = set_pricing.seller_set(product) and set_pricing.pack_of(sold) == 1
     description_html = set_pricing.note_html(set_sizes, seller_set=sets_of_sets) + description_html
     personal, (extra, extra_all, must) = personalization(prepared, en), addons(prepared, en, pricing)
     for r in product.get("reviews") or []:
@@ -911,7 +913,7 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
             "mergedKo": sizes.get("merged") or {}, "chartCm": (sizes.get("chart") or {}).get("rows") or []})})
         description_html += apparel_sizes.chart_html(sizes, section_en=lambda ko: _value(en("option_value", ko)))
     return {
-        "title": set_pricing.title(title, set_sizes, sets_of_sets), "handle": handle_override or handle(title, brand), "vendor": brand,
+        "title": set_pricing.title(title, set_sizes, sets_of_sets, set_pricing.pack_of(sold)), "handle": handle_override or handle(title, brand), "vendor": brand,
         "productType": product_type, "tags": tags, "status": "ACTIVE",    # 2026-11-16: publish_one sets the
                                                                     # status it sends (draft first); output with ACTIVE
         "descriptionHtml": description_html,

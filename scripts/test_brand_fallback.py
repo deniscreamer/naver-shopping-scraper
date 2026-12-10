@@ -926,3 +926,34 @@ def test_an_animal_brand_counts_only_before_its_model_number():
     assert B.in_images(["코알라801 7/8 아이언"], ["코알라"]) == {"코알라": 1}      # 13411571283, a junior maker
     assert B.in_images(["코알라 / 8017/8 아이언"], ["코알라"]) == {"코알라": 1}    # 12646586665
     assert B.in_title("코알라 801 주니어 아이언", ["코알라"]) == ["코알라"]
+
+
+@pytest.mark.parametrize("name, core", [("디센트 주식회사", "디센트"), ("디센트(주)", "디센트"), ("디센트주식회사", "디센트"),
+                                        ("(주)아이엠캔들", "아이엠캔들"), ("Fingerprints Golf LLC", "Fingerprints Golf"),
+                                        ("Decent Co., Ltd.", "Decent"), ("주식회사", "주식회사"), ("Golf Co.", "Golf Co.")])
+def test_a_firms_legal_form_is_no_part_of_its_brand(name, core):
+    """The owner, 2026-12-09: "Decent Co., Ltd." went out as the vendor of Ein.D candles (디센트 주식회사)."""
+    assert B.firm_core(name) == core
+
+
+def _maker_product(key, brand, source, maker):
+    return {"key": key, "notes": [], "product": {"brand_ko": brand, "brand_source": source, "title_ko": "캔들 460g",
+                                                 "specs": [{"label_ko": "제조사", "value_ko": maker}]}}
+
+
+def test_a_product_whose_brand_is_only_its_maker_takes_the_makers_brand():
+    """2026-12-09 (the owner: "use Ein.D for them always"): horong1's candles state only 제조사 디센트 주식회사; the
+    Ein.D store's products state 브랜드 에인디 with the same maker. A maker that is a brand itself (인파로) or the
+    brand's own spelling (아디다스골프 / 아디다스) maps to nothing; one product is not enough."""
+    prepared = [_maker_product("s:naver:1:1", "에인디", "specs:브랜드", "디센트 주식회사"),
+                _maker_product("s:naver:1:2", "에인디", "specs:브랜드", "디센트(주)"),
+                _maker_product("s:naver:2:3", "디센트", "manufacturer:specs:제조사", "디센트 주식회사"),
+                _maker_product("s:naver:3:4", "호쿠호니", "specs:브랜드", "인파로"),
+                _maker_product("s:naver:3:5", "호쿠호니", "specs:브랜드", "인파로"),
+                _maker_product("s:naver:3:6", "인파로", "specs:브랜드", "인파로"),
+                _maker_product("s:naver:4:7", "아디다스", "specs:브랜드", "아디다스골프"),
+                _maker_product("s:naver:4:8", "아디다스", "specs:브랜드", "아디다스골프"),
+                _maker_product("s:naver:5:9", "핑 hoofer stand bag", "specs:브랜드", "핑")]
+    assert B.maker_brands(prepared) == {"디센트": "에인디"}
+    B.fill(prepared, lambda k: [], {}, lambda p: [])
+    assert (prepared[2]["product"]["brand_ko"], prepared[2]["product"]["brand_source"]) == ("에인디", "maker_brand")

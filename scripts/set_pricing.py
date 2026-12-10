@@ -7,6 +7,11 @@ Policy.quote of a variant that costs n pieces and ships in the set's carton.
 
     product = set_pricing.expand(product, policy(shop), category_id)     # its variants are the sets
 
+A seller's multi-pack (a variant's `pack`, transform.py: "570g 2개", "1+1", "3+1") is the unit we buy (the owner,
+2026-12-09: "2개 ... 2/4/6"): the ladders are counted in pieces and only those that are whole packs are tried, the
+pack's own (p, 2p, 3p) last; a set of n pieces buys n / p packs. A product that lists single pieces too sells its
+singles in sets and leaves its packs out (`units`: "460g" and "460g 2개" side by side, 4826013542).
+
 Which sets (`sizes`): the first ladder of the rule whose smallest set, largest set and largest parcel are inside its
 limits, by the dearest variant: one choice for the whole product. A product already published keeps its sizes (`keep`,
 the ledger's `sets`) until a limit is passed by more than KEEP_SLACK.
@@ -76,35 +81,69 @@ def carton(package: Mapping[str, Any], n: int, rule: SetRule) -> dict[str, Any]:
     return out
 
 
+def pack(variant: Mapping[str, Any]) -> int:
+    """How many pieces one unit of the variant is: the seller's multi-pack, else 1."""
+    return max(1, int((variant.get("pack") or {}).get("count") or 1))
+
+
+def step(product: Mapping[str, Any]) -> int:
+    """The least set that buys whole units of every variant: the packs' least common multiple."""
+    return math.lcm(*(pack(v) for v in product["variants"])) if product.get("variants") else 1
+
+
+def pack_of(product: Mapping[str, Any]) -> int:
+    """The pack our sets of the product are counted from (expand's variants): 1 for single pieces."""
+    return max([int((v.get("set") or {}).get("pack") or 1) for v in product.get("variants") or []] or [1])
+
+
+def units(product: Mapping[str, Any]) -> list[dict[str, Any]]:
+    """The variants we make sets of: a product listing single pieces too leaves its multi-packs out (our sets of the
+    single are the same pieces); every variant a pack: all of them."""
+    variants = list(product["variants"])
+    singles = [v for v in variants if pack(v) == 1]
+    return singles if singles and len(singles) < len(variants) else variants
+
+
 def _set(variant: Mapping[str, Any], delivery: Mapping[str, Any] | None, n: int, rule: SetRule) -> dict[str, Any]:
-    """The variant as a set of n: what Policy.quote prices."""
-    krw = int(variant["price_krw"])
-    return {**variant, "price_krw": krw * n, "korea_krw": korea_krw(delivery, krw * n, n),
-            "package": carton(variant.get("package") or {}, n, rule)}
+    """The variant as a set of n pieces (n / pack units bought): what Policy.quote prices."""
+    krw, k = int(variant["price_krw"]), max(1, n // pack(variant))
+    return {**variant, "price_krw": krw * k, "korea_krw": korea_krw(delivery, krw * k, k),
+            "package": carton(variant.get("package") or {}, k, rule)}
 
 
 def _as_listed(product: Mapping[str, Any]) -> bool:
-    """Sold one by one, as the seller lists it: his own multi-pack (never multiplied), an apparel size, a choice the
-    site takes on a one-variant product only, or no room for one more option."""
-    return bool(product.get("sizes") or any(v.get("pack") for v in product["variants"])
-                or any(a.get("required") for a in product.get("addons") or [])
+    """Sold one by one, as the seller lists it: an apparel size, a choice the site takes on a one-variant product only,
+    or no room for one more option. A multi-pack is no longer one of them (2026-12-09): its sets are whole packs."""
+    return bool(product.get("sizes") or any(a.get("required") for a in product.get("addons") or [])
                 or len(product.get("options") or []) >= SHOPIFY_OPTIONS)
+
+
+def ladders(rule: SetRule, every: int) -> list[tuple[int, ...]]:
+    """The rule's ladders whose sets are whole multiples of `every` (a pack of 2: (2, 4, 6) and (6, 12, 18), not
+    (3, 6, 9)), then the pack's own (p, 2p, 3p) and (p, 2p)."""
+    if every == 1:
+        return list(rule.ladders)
+    own = [x for x in rule.ladders if all(n % every == 0 for n in x)]
+    return own + [x for x in ((every, 2 * every, 3 * every), (every, 2 * every)) if x not in own]
 
 
 def _most(product: Mapping[str, Any]) -> int | None:
     """How many pieces one order can hold: the seller's purchase limit and the best stocked variant (a sold-out product
     keeps its sets, unavailable)."""
-    stocks = [v.get("stock") for v in product["variants"]]
+    stocks = [None if v.get("stock") is None else v["stock"] * pack(v) for v in product["variants"]]    # in pieces
     known = [s for s in stocks if s is not None]
-    limits = [product.get("buy_max"), max(known) or None if known and len(known) == len(stocks) else None]
+    limits = [None if product.get("buy_max") is None else product["buy_max"] * step(product),
+              max(known) or None if known and len(known) == len(stocks) else None]
     return min((x for x in limits if x is not None), default=None)
 
 
 def sizes(product: Mapping[str, Any], pricing: Policy, rule: SetRule, category_id: str | None,
           keep: Sequence[int] | None = None) -> tuple[int, ...]:
-    """The product's set sizes, (1,) when it is sold one by one."""
+    """The product's set sizes in pieces, (1,) when it is sold one by one (a pack sold alone: (p,))."""
     if _as_listed(product):
         return (1,)
+    product = {**product, "variants": units(product)}
+    every = step(product)
     most, delivery = _most(product), product.get("delivery")
 
     def worst(n: int) -> tuple[int, Decimal]:
@@ -121,16 +160,17 @@ def sizes(product: Mapping[str, Any], pricing: Policy, rule: SetRule, category_i
 
     # the ledger's sizes may be a ladder a low stock cut: the whole ladder is kept, its sets come back with the stock
     kept = tuple(keep or ())
-    if kept and kept not in rule.ladders:
-        kept = next((x for x in rule.ladders if x[:len(kept)] == kept), kept)
+    tried = ladders(rule, every)
+    if kept and (kept not in tried or any(n % every for n in kept)):
+        kept = next((x for x in tried if x[:len(kept)] == kept), () if any(n % every for n in kept) else kept)
     # Shopify's 100 variants: a product of many choices (a seller's free colour x scent, transform.free_choice_rows,
     # 2026-12-08: 19 x 5 = 95) gets the ladder's first sizes only, every choice kept
     room = max(1, SHOPIFY_VARIANTS // max(1, len(product["variants"])))
-    for ladder, slack in [(kept, KEEP_SLACK), *((x, Decimal(1)) for x in rule.ladders)]:
+    for ladder, slack in [(kept, KEEP_SLACK), *((x, Decimal(1)) for x in tried)]:
         ladder = tuple(n for n in ladder if most is None or n <= most) or (kept if ladder is kept else ())
         if ladder and fits(ladder, slack):         # the ladder chosen whole, then cut (the code review 2026-12-08:
             return ladder[:room]                   # cut first, (4,8,12) failing on 12 alone came before (2,4,6))
-    return (1,)
+    return (every,)
 
 
 def cheapest(n: int, prices: Mapping[int, int]) -> int | None:
@@ -154,7 +194,11 @@ def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
     if rule is None or not product.get("variants"):
         return product
     chosen = sizes(product, pricing, rule, category_id, keep)
-    delivery, rows, sets = product.get("delivery"), [], seller_set(product)
+    if chosen != (1,):
+        product = {**product, "variants": units(product)}          # a product's singles leave its packs out
+    alone = chosen == (step(product),)                             # one size, the seller's unit: as listed
+    # a seller's set sold by the pack ("570g 2개 ... 선물세트"): our sets count its pieces, not its sets
+    delivery, rows, sets = product.get("delivery"), [], seller_set(product) and step(product) == 1
     by_variant: list[dict[int, int]] = [{} for _ in product["variants"]]
     for n in chosen:
         for v, prices in zip(product["variants"], by_variant):
@@ -165,17 +209,18 @@ def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
                 raise PriceError(f"the goods are {share:.0%} of the price ${price} ({value(n)}): the owner decides")
             compare = cheapest(n, prices)
             prices[n] = price
-            if chosen == (1,):
+            if alone:
                 rows.append(made)
                 continue
             rows.append({**made, "sku": f"{v['sku']}-S{n}", "options_ko": [value(n, sets), *(v.get("options_ko") or [])],
                          "naver_options_ko": v.get("naver_options_ko") or v.get("options_ko") or [],
-                         "available": bool(v.get("available")) and (v.get("stock") is None or v["stock"] >= n),
+                         "available": bool(v.get("available")) and (v.get("stock") is None or v["stock"] * pack(v) >= n),
                          "set": {"count": n, "unit_krw": int(v["price_krw"]), "unit_package": v.get("package"),
-                                 "compare_at": compare if compare and compare > price else None}})
+                                 "compare_at": compare if compare and compare > price else None,
+                                 **({"pack": pack(v), "buy": n // pack(v)} if pack(v) > 1 else {})}})
     if len(rows) > SHOPIFY_VARIANTS:
         raise PriceError(f"{len(rows)} variants with the sets, over Shopify's {SHOPIFY_VARIANTS}: a lower variant_cap")
-    if chosen == (1,):
+    if alone:
         return {**product, "variants": rows}
     option = {"name_ko": OPTION, "values_ko": [value(n, sets) for n in chosen], "english": True}
     return {**product, "options": [option, *(product.get("options") or [])], "variants": rows}
@@ -199,11 +244,24 @@ def _counts(chosen: Sequence[int]) -> str:
 _OWN_SET_RE = re.compile(r"(?i)\bSet of (\d{1,2})\b")
 
 
-def title(text: str, chosen: Sequence[int], seller_set: bool = False) -> str:
+# the seller's pack count in a title we sell in sets of pieces (2026-12-09): "Christmas Snowman Scented Candle 2-Pack,
+# Set of 2, 4 or 6" would read as two packs; "630gX3 pcs", "570 g 2 pcs", "1+1+1, 3 pcs", "6EA/BOX", "Set of 3"
+def _pack_words(pack: int) -> re.Pattern[str]:
+    n = str(pack)
+    return re.compile(rf"(?i)(?:,\s*|\s+)?(?:\b1(?:\s*\+\s*1){{{pack - 1}}}\b(?!\s*\+)"
+                      rf"|(?<=\dg)\s*[x×]\s*{n}\s*(?:pcs|pieces|ea)\b|(?<=\d g)\s*[x×]\s*{n}\s*(?:pcs|pieces|ea)\b"
+                      rf"|\b{n}\s*-?\s*(?:pack|pcs|pieces|ea(?:\s*/\s*box)?|count|ct)\b\.?|\bset of {n}\b)")
+
+
+def title(text: str, chosen: Sequence[int], seller_set: bool = False, pack: int = 1) -> str:
     """The title says it is a set when no single piece is sold; the seller's own "Set of N" then reads "N-Piece Set";
-    a seller's own set is counted in sets ("..., 2, 4 or 6 Sets")."""
+    a seller's own set is counted in sets ("..., 2, 4 or 6 Sets"). Sets of a seller's pack (`pack` pieces) drop the
+    title's pack count: the sets name the pieces."""
     if not (chosen and chosen[0] > 1):
         return text
+    if pack > 1:
+        bare = re.sub(r"\s*,\s*,", ",", _pack_words(pack).sub("", text)).strip(" ,")
+        text = re.sub(r"\s+(Set|Pack)$", "", bare) if bare else text
     own = _OWN_SET_RE.sub(lambda m: f'{m.group(1)}-Piece Set', text)
     return f"{own}, {_counts(chosen)} Sets" if seller_set else f"{own}, Set of {_counts(chosen)}"
 

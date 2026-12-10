@@ -568,7 +568,12 @@ link. The report says how many were dropped. The step is pure: same products in,
   manufacturer). A seller who links no Naver brand leaves no 브랜드 row and no brandName, and Naver then knows none
   anywhere (6 of 143 sets: not in the product answer, the page's answer, the search cards, the notice, the page's
   ld+json). `brand_source` says where it came from: the row / brandName; else the manufacturer
-  (`manufacturer:<source>`, never Naver's M0000000); else, run-level (`brand_fallback.py`), a brand the shop's other
+  (`manufacturer:<source>`, never Naver's M0000000; without its legal form, `brand_fallback.firm_core`: 디센트 주식회사
+  -> 디센트, "Fingerprints Golf LLC" -> Fingerprints Golf, the owner 2026-12-09), and a maker the shop's other products
+  name beside their own brand row takes that brand (`maker_brand`, `brand_fallback.maker_brands`: 디센트 -> 에인디 in
+  12 horong1 / Candle Department candles, the owner 2026-12-09 "use Ein.D for them always"; only one brand, stated
+  twice at least, the maker never a brand row itself and no spelling of it: 인파로 / 호쿠호니, 아디다스골프 / 아디다스
+  stay); else, run-level (`brand_fallback.py`), a brand the shop's other
   products state found in the title (`title`: 4 of the 6; the first one of a combination set), a brand of the
   dictionary starting the title (`title_known`) or standing as a word of its own in it, three letters at least, by
   its Korean name or its Latin spelling (`title_word`: 라즈러스, 버뮤다, GoSports in wedge imports, 2026-11-15), the stem

@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 42 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 43 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -334,11 +334,11 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     100: the row's own box the plush one, kind flat_driver, to 37. 2026-12-06: the row of 50003353 (candles, one piece
     for a shared carton) to 38, its own defaults_version 38."""
     table = load_table()
-    assert table["version"] == 42 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 43 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 37, "50003353": 41}
+        "50002814": 33, "50002819": 37, "50003353": 43}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -1211,7 +1211,7 @@ def test_a_kind_is_read_from_the_products_spec_row_too():
     specs = {"name": "수제 핸드메이드 특 대왕 캔들 베이 1000g 대용량 향초", "category": {"id": "50003353"},
              "specs": jar, "measures": {}, "options": {}}
     got = variant_measures(specs, load_table())[0]["fields"]["package_length_mm"]
-    assert got["kind"] == "container" and got["central"] == 110
+    assert got["kind"] == "container" and got["central"] == 140                 # v43: a 400 g tumbler
 
 
 def test_a_buy_n_get_one_promotion_is_no_pack():

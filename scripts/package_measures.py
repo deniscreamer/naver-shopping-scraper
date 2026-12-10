@@ -479,6 +479,9 @@ PACK_TIMES = re.compile(r"(?<![\d.,])\d{2,4}(?:\.\d+)?\s*(?:g|ml)\s*(?:[x×*]\s*
                         r"|\s*(\d{1,2})\s*개(?![가-힣A-Za-z]))", re.I)
 PACK_TOTAL = re.compile(r"총\s*(\d{1,2})\s*개(?![가-힣A-Za-z])")
 PACK_EA = re.compile(r"(?<![\d.A-Za-z])(\d{1,2})\s*EA(?![A-Za-z])", re.I)
+# the same weight added up, one a piece ("라이트 미듐자 2개 198g+198g", Pray 5866192445, 2026-12-09: two jars of the
+# scents chosen, priced as one jar of 396 g)
+PACK_SAME_G = re.compile(r"(?<![\d.,])(\d{2,4})\s*g(?:\s*\+\s*\1\s*g(?![a-zA-Z]))+", re.I)
 PACK_CHAIN = re.compile(r"(?<![\d+])1(?:\s*\+\s*1){2,4}(?![\d+])")
 
 
@@ -503,6 +506,8 @@ def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
         return None
     if chain := PACK_CHAIN.search(text):
         return chain.group(0).count("1"), chain.group(0).strip()
+    if same := PACK_SAME_G.search(text):
+        return same.group(0).count("+") + 1, same.group(0).strip()
     for counted in (PACK_TIMES, PACK_TOTAL, PACK_EA):
         if (m := counted.search(text)) and (n := int(next(g for g in m.groups() if g))) >= 1:
             return n, m.group(0).strip()
