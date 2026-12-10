@@ -111,3 +111,31 @@ def test_a_sections_own_category_that_mixes_year_round_goods_is_read_as_general(
     tsv = "\n".join(["\t".join(HEAD), line(XMAS, "Pepe Mood", "X-mas", pepe), line(XMAS, "Cellarmoon", "♥ X-mas ♥", A)])
     ready, _ = T.sources(T.parse(tsv), "chouxcandles", "christmas")
     assert [(s["link"], s["whole"]) for s in ready] == [(pepe, False), (A, True)]
+
+
+@pytest.mark.parametrize("title,fits", [                 # 2026-12-10, the Sculptural Candles screen
+    ("포근한 곰돌이 캔들 오브제 선물", True), ("미니 눈사람캔들 크리스마스", True), ("피자 캔들 오브제", True),
+    ("케이크 캔들 생일 디저트 향초", True), ("튤립 꽃 캔들 3송이 부케", True), ("도자기형태 향초 화이트", True),
+    ("비너스 조각상 캔들 석상 오브제", True), ("필라테스 곰 캔들", True), ("향수병캔들인테리어소품오브제 실내방향제", True),
+    ("석고상캔들인테리어소품오브제 천연향초 아카시아향", True), ("크리스마스 트리+햄스터 캔들 세트 소이캔들", True),
+    ("르미에 캔들 570g 레몬라벤더 아로마 향초", False), ("팩토리노멀 타닥타닥 우드심지 캔들 소형", False),
+    ("[산타마리아노벨라] 26홀리데이 포푸리 박스 150g", False), ("양키캔들 보티브캔들 향초 핑크샌즈", False),
+    ("크리스마스 틴케이스 캔들 5인 선물세트", False), ("Vermeer 렛잇샤인 컬렉션 - 프렌치 캔들스틱", False),
+    ("하리보캔들 스몰자 체리 콜라", False), ("양키캔들 라지자 자캔들(대)", False), ("텀블러 향초 컵캔들", False),
+    ("갈색병 소이캔들 4온즈", False), ("메르시앤코 우드심지 캔들 100ml", False),
+    ("통통 트위스트 테이퍼 캔들", False), ("롱 막대초 2P", False), ("르미에 필라 향초 600g", False),
+    ("무향 티라이트 50개입", False), ("tea light 12p", False),
+    ("타이머 튤립 워머 블랙", False), ("시나몬 스틱 인테리어소품", False), ("5735 리필용 캔들 (7개입) - 세 가지 향", False),
+    ("에그초 오브제", True), ("Teddy bear candle", True), ("디퓨저 리필 200ml", False), ("석고방향제 곰돌이", False),
+    ("촛대 황동 캔들홀더", False), ("USB 캔들라이터", False), ("캔들 몰드 실리콘", False), ("곰돌이 캔들 만들기 DIY 키트", False),
+])
+def test_a_sculptural_title_is_any_but_a_jar_a_taper_or_no_candle(title, fits):
+    assert T.fits("chouxcandles", "sculptural-candles", title) is fits
+
+
+def test_a_section_with_only_a_not_screens_every_source():
+    """2026-12-10: Sculptural Candles has no words but a NOT: no source is taken whole, every title is screened."""
+    s = "chouxcandles:leaf:sculptural-candles"
+    tsv = "\n".join(["\t".join(HEAD), line(s, "Lumie Candle", "캔들", B), line(s, "Cellarmoon", "곰돌이 오브제", A)])
+    ready, _ = T.sources(T.parse(tsv), "chouxcandles", "sculptural-candles")
+    assert [s["whole"] for s in ready] == [False, False]

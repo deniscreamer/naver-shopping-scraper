@@ -386,7 +386,7 @@ SHOP_STORE=chouxcandles .venv/bin/python scripts/job.py new --section christmas 
   though no title says it taken whole (`SECTION_WHOLE`: 247 candle's "CANDLE" of tins). Jar Candles (2026-12-08, its
   20 sources' 616 cards looked at: 238 jars) takes from a general category a title that names a vessel, a jar's size
   (라지자, 스몰자), a volume (ml, oz) or its wax by weight from 100 g, never a mains warmer, a diffuser, a topper, a
-  pillar, an accessory, a mist or an oil: 229 of the 238 jars the screen keeps, no other card of them. A section without words takes every product.
+  pillar, an accessory, a mist or an oil: 229 of the 238 jars the screen keeps, no other card of them. A section without words takes every product, unless it has a `SECTION_NOT`: then no source is taken whole and every title is screened by it (Sculptural Candles, 2026-12-10: a figure is named by its shape, so the screen leaves out a jar, a taper, a pillar, a tealight or votive, a refill, goods that are no candle and a title naming no candle; 200 of the catalog survey's 203 sculptural titles kept).
 - Each category is read whole, every page (`store_preview.category_listing`, `/stores/page`), one at a time with a
   20 s pause (`SELLER_CATEGORY_PAUSE`); the stores are alternated, a store's categories within it (2026-12-07), then screened as a query's rows (`--category`
   is the Naver leaf: a product of another leaf is `category_mismatch`). A product in two sources is taken once.

@@ -11,7 +11,8 @@ category that feeds the section with a few products ("Candles", "SEASON") gives 
 (`SECTION_GIFT`, "크리스마스 선물") not counted. A section's own category that mixes year-round goods
 (`SECTION_MIXED`, Pepe Mood's "X-mas") is read as a general one, a general category whose every product is the
 section's (`SECTION_WHOLE`, 247 candle's "CANDLE" of tins) is taken whole. A section without words takes
-every product of every source.
+every product of every source, but for the titles of its `SECTION_NOT` when it has one (Sculptural Candles,
+2026-12-10: a figure is named by its shape; a jar, a taper and goods that are no candle are left out).
 """
 from __future__ import annotations
 
@@ -60,6 +61,28 @@ SECTION_NOT: dict[tuple[str, str], str] = {
     # bag, a fire gun), a pillow mist, an oil, a glass jewellery box or urn sold by its volume
     ("chouxcandles", "jar-candles"): r"워머(?!\s*(?:전용|겸용))|높이\s*조절|디퓨저|디퓨져|토퍼|버닝\s*캡|필라|촛대|홀더"
                                      r"|holder|\+\s*클로버|액세서리|미스트|오일|보석함|유골",
+    # 2026-12-10, Sculptural Candles (no words: a figure is named by its shape, a bear, a cake, a flower): every title of
+    # every source but these, its sources being mostly general categories (Lumie "캔들", anj "캔들", siwol_hyang
+    # "디자인캔들", Pepe Mood "X-mas"): a jar (its vessel, a jar's size, a volume or its wax by weight from 100 g, a
+    # wooden wick: Jar Candles' run), a taper, a pillar, a tealight or votive (Tapers & Pillars' run), and goods that
+    # are no candle (a mains warmer lamp, a diffuser, an oil, a mist or spray, a holder or tray, plaster or a sachet,
+    # potpourri, soap, a lighter or matches, a mould or a kit); measured on the 361 products of the catalog survey:
+    # 1 of its 203 sculptural candles left out (an 오브제 named by its 370 g), the 실내방향제 / 석고상 / 향수병 of a
+    # figure's keywords kept
+    ("chouxcandles", "sculptural-candles"): r"(?:라지|미듐|미디움|스몰|미니)\s*자(?:\s*캔들|(?![가-힣]))"
+                                            r"|(?<![가-힣])자\s*캔들|컨테이너|캐니스터|텀블러|컵\s*캔들|갈색\s*병|유리\s*병"
+                                            r"|(?:(?<![가-힣])|(?<=갈색|앰버|유리))병\s*캔들|대용량|칸델라|우드\s*심지"
+                                            r"|틴\s*케이스|(?<![가-힣])틴(?![가-힣])"
+                                            r"|(?<![\d.])\d+(?:\.\d+)?\s*(?:ml|온즈|oz)(?![a-z])|(?<![\d.])[1-9]\d{2,3}\s*g(?![a-z])"
+                                            r"|\bjars?\b|container"
+                                            r"|테이퍼|막대\s*초|필라(?!테스)|필러\s*캔들|기둥\s*초|티\s*라이트|봉\s*초|보티브"
+                                            r"|캔디\s*스틱|캔들\s*스틱|\btaper|\bpillar|tea\s*light|votive|candlestick"
+                                            r"|워머(?!\s*(?:전용|겸용))|디퓨저|디퓨져|오일|미스트|스프레이|촛대|홀더|트레이"
+                                            r"|holder|석고\s*방향제|왁스\s*방향제|퍼퓸\s*택|탈취제|사쉐|샤쉐|포푸리|퍼퓸\s*바|비누|왁스\s*타블렛|라이터|성냥"
+                                            r"|화이어건|몰드|만들기|diy|키트|리필"
+                                            # a title naming no candle (Lyublyu 6424753128 "시나몬 스틱 인테리어소품", the
+                                            # pilot of 5: cinnamon sticks; all 203 surveyed sculptural titles name one)
+                                            r"|^(?![\s\S]*(?:캔들|향초|양초|[가-힣]?초(?![가-힣])|candle))",
 }
 
 # a general category whose every product is the section's though no title says it (2026-12-08, the Jar Candles
@@ -136,9 +159,9 @@ def fits(shop: str, section: str, text: str) -> bool:
     """The text (a title, a category name) names the section; True for a section without words."""
     words = SECTION_WORDS.get((shop, section))
     plain = unicodedata.normalize("NFKC", text or "")       # a styled name: "𝑯𝒐𝒍𝒊𝒅𝒂𝒚" is "Holiday"
-    if words is None:
-        return True
     not_it = SECTION_NOT.get((shop, section))
+    if words is None:                                       # every title but the section's NOT (sculptural, 2026-12-10)
+        return not (not_it and re.search(not_it, plain, re.IGNORECASE))
     if not_it and re.search(not_it, plain, re.IGNORECASE):
         return False
     if gift := SECTION_GIFT.get((shop, section)):
@@ -168,7 +191,9 @@ def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[d
             left.append({**source, "why": r["why"] or f"not ready ({r['ready'] or 'empty'})"})
         else:
             mixed = r["link"] in SECTION_MIXED.get((shop, section), frozenset())
-            ready.append({**source, "whole": SECTION_WORDS.get((shop, section)) is None
+            words = SECTION_WORDS.get((shop, section))
+            # a section without words is taken whole, unless it has a NOT: then every title is screened by it
+            ready.append({**source, "whole": words is None and (shop, section) not in SECTION_NOT
                           or r["link"] in SECTION_WHOLE.get((shop, section), frozenset())
-                          or fits(shop, section, r["name"]) and not mixed})
+                          or words is not None and fits(shop, section, r["name"]) and not mixed})
     return ready, left
