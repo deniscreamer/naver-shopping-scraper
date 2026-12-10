@@ -2120,7 +2120,7 @@ def _sum_weight(text: str, lo: float, hi: float) -> float | None:
 
 def _jar_package(package: dict[str, Any], block: dict[str, Any], wax: float, words: list[str], lines: list[str],
                  packing: float, how: str, from_: str, limits: dict[str, tuple[float, float]],
-                 pieces: Sequence[float] = ()) -> dict[str, Any] | None:
+                 pieces: Sequence[tuple[float, str]] = ()) -> dict[str, Any] | None:
     """The package of a candle in a vessel (jar_measures.package, the row's `vessel`, 2026-12-09): its weight, and its
     sides where they are the category's default; None when the wax is outside the block's limits or the package
     outside the row's band (the default stays)."""
@@ -2188,15 +2188,16 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         kind_name = str((kind or {}).get("kind") or "")
         jar = kind_name in (block.get("kinds") or {}) and (
             kind_name != "seller_set" or jar_measures.named_class(block, words) is not None)
-        if jar:                                     # a jar's packing alone: its vessel is weighed apart (2026-12-09)
-            packing = block["kinds"][kind_name]
+        # a jar's packing alone, its vessel weighed apart (2026-12-09); the kind's packing when no jar package is made
+        # (a wax outside the vessel's limits: the code review 2026-12-09)
+        jar_packing = block["kinds"][kind_name] if jar else packing
         own = prod.get("source") in ("source_stated", SOURCE, COMPOSED) and "value" in prod
         if packed and not own and (piece := _pack_piece_g(t, title, lo, hi)
                                    or (_wax_of(t, title, lines, lo, hi) if jar else None)) and packing >= 0:
             # the piece's weight is the product's, so pack_of multiplies the piece and not the default (2026-12-09)
             g, where = piece
             made = round(g + packing)
-            boxed = _jar_package(package, block, g, words, lines, packing, "the pack's piece: its wax + its vessel + "
+            boxed = _jar_package(package, block, g, words, lines, jar_packing, "the pack's piece: its wax + its vessel + "
                                  "the kind's packing (jar_measures)", where, limits) if jar else None
             if boxed:
                 v["package"] = boxed
@@ -2240,13 +2241,15 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
             else waxed[1] if waxed else "variant_name" if said is not None \
             else "title" if best == titled and not loose else "stated_unbound"
         if jar:                                     # a jar: its wax + its vessel, lower than the default too
-            boxed = _jar_package(package, block, weight, words, lines, packing, "the stated wax + its vessel + the "
-                                 "kind's packing (jar_measures)", str(from_), limits,
-                                 [float(g) for g in re.findall(r"(\d{2,4})\s*g", m.group(0))]
+            boxed = _jar_package(package, block, weight, words, lines, jar_packing, "the stated wax + its vessel + "
+                                 "the kind's packing (jar_measures)", str(from_), limits,
+                                 [(float(w.group(1)), part) for part in m.group(0).split("+")
+                                  if (w := re.search(r"(\d{2,4})\s*g", part))]
                                  if from_ == "title_sum" and (m := _SUM_G.search(title)) else ())
-            if boxed and boxed["package_weight_g"]["value"]["max"] != pkg["central"]:
-                v["package"] = boxed
-            continue
+            if boxed:
+                if boxed["package_weight_g"]["value"]["max"] != pkg["central"]:
+                    v["package"] = boxed
+                continue                            # no jar package (a wax outside the limits): the kind's own raise
         if made == pkg["central"] or made < pkg["central"] and (not own or name in _RAISE_ONLY_KINDS) \
                 or not limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
             continue

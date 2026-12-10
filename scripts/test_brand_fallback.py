@@ -955,5 +955,20 @@ def test_a_product_whose_brand_is_only_its_maker_takes_the_makers_brand():
                 _maker_product("s:naver:4:8", "아디다스", "specs:브랜드", "아디다스골프"),
                 _maker_product("s:naver:5:9", "핑 hoofer stand bag", "specs:브랜드", "핑")]
     assert B.maker_brands(prepared) == {"디센트": "에인디"}
-    B.fill(prepared, lambda k: [], {}, lambda p: [])
+    off = [_maker_product("s:naver:2:3", "디센트", "manufacturer:specs:제조사", "디센트 주식회사")]
+    B.fill(prepared[:2] + off, lambda k: [], {}, lambda p: [])           # no category with maker_brand: none moves
+    assert off[0]["product"]["brand_source"] == "manufacturer:specs:제조사"
+    B.fill(prepared, lambda k: [], {}, lambda p: [], maker_keys={"s:naver:2:3"})
     assert (prepared[2]["product"]["brand_ko"], prepared[2]["product"]["brand_source"]) == ("에인디", "maker_brand")
+
+
+def test_an_agent_or_a_factory_named_as_maker_gives_no_brand() -> None:
+    """The code review 2026-12-09 (the golf shop): 중국메이커 -> PGM, 일본구매대행 -> 뉴발란스, OEM factories."""
+    prepared = [_maker_product(f"s:naver:1:{i}", "PGM", "specs:브랜드", m)
+                for i, m in enumerate(["중국메이커", "중국메이커", "위스트OEM", "위스트OEM", "캔들백화점", "캔들백화점"])]
+    assert B.maker_brands(prepared) == {}
+
+
+@pytest.mark.parametrize("name", ["Zinc", "Unlimited", "Datacorp", "ACEINC"])
+def test_a_legal_form_inside_a_word_is_no_legal_form(name: str) -> None:
+    assert B.firm_core(name) == name

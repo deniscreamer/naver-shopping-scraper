@@ -845,7 +845,10 @@ variant_oz / title_oz / jar_size_line); of several sizes on a page the one besid
 (`vessel.limits`): a wax outside 30-1500 g is not used (the default stays); a size outside 40-160 mm across or
 25-250 mm high, or one the wax cannot fit or fills under a quarter of, or a line of a bag or a box (three numbers,
 쇼핑백, 박스), is not the jar's: the shape then; a package over 2.5 kg keeps its number and carries the flag
-`jar_heavy` to look at. The defaults when no wax is read: container a 400 g tumbler, 750 g, 14 x 10.5 x 10.5 cm (was
+`jar_heavy` to look at; a wax outside the limits keeps the kind's own packing and its raise (a 2 kg candle is never
+left at 750 g). 세로 is the height only where no 높이 is written (가로 x 세로 x 높이: a depth). A jar size word is a
+word of its own (미니자, 라지자캔들; never 미니 자몽, 라지 자스민). A seller's set of named parts weighs each part in the
+vessel its own words name (Lumie 9826059639: the 컵캔들 as glass, 1764 g; the code review 2026-12-09). The defaults when no wax is read: container a 400 g tumbler, 750 g, 14 x 10.5 x 10.5 cm (was
 550 g, 11 x 10 x 10), small_jar 350 g, 11 x 8.5 x 8.5 cm (was 250 g). The numbers are the agent's from the lens of the
 146 Jar Candles products, their OCR and spec rows; to restamp from the first parcels.
 

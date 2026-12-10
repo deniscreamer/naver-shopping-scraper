@@ -31,7 +31,8 @@ _OZ = re.compile(r"(?<![\d.])(\d{1,2}(?:\.\d)?)\s*(?:oz\b|온즈|온스)", re.I)
 _G = re.compile(r"(?<![\d.,])(\d{2,4})\s*g(?![a-zA-Z])")
 _CM = r"(\d{1,2}(?:\.\d{1,2})?)\s*(?:cm|센치|센티)"
 _DIAMETER = re.compile(r"(?:폭|지름|직경|넓이|가로|너비|diameter|width)\s*[:：]?\s*(?:약\s*)?" + _CM, re.I)
-_HEIGHT = re.compile(r"(?:높이|세로|height)\s*[:：]?\s*(?:약\s*)?" + _CM, re.I)
+_HEIGHT = re.compile(r"(?:높이|height)\s*[:：]?\s*(?:약\s*)?" + _CM, re.I)
+_DEPTH = re.compile(r"세로\s*[:：]?\s*(?:약\s*)?" + _CM)     # a height only where no 높이 (가로 x 세로 x 높이: a depth)
 # "6.7*3.5cm", "8.5 x 7.3 cm": diameter x height; three numbers are a box or a bag, never a jar
 _PAIR = re.compile(r"(?<![\d.x×*])(\d{1,2}(?:\.\d)?)\s*(?:cm)?\s*[x×*]\s*(\d{1,2}(?:\.\d)?)\s*cm(?!\s*[x×*])", re.I)
 # a line of a bag, a box, a shipping parcel: its size is not the jar's
@@ -67,7 +68,7 @@ def sizes(lines: Sequence[str]) -> list[dict[str, float]]:
     for line in (part for text in lines for part in (text or "").split("\n")):
         if not line or _NOT_JAR.search(line) or _THREE.search(line):
             continue
-        d, h = _DIAMETER.search(line), _HEIGHT.search(line)
+        d, h = _DIAMETER.search(line), _HEIGHT.search(line) or _DEPTH.search(line)
         if d and h:
             diameter, height = float(d.group(1)), float(h.group(1))
         elif (p := _PAIR.search(line)) and not (d or h):
@@ -112,16 +113,18 @@ def shaped(cls: Mapping[str, Any], wax_g: float) -> dict[str, float]:
 
 
 def package(block: Mapping[str, Any], wax_g: float, texts: Sequence[str], lines: Sequence[str],
-            packing_g: float, parts: Sequence[float] = ()) -> dict[str, Any] | None:
+            packing_g: float, parts: Sequence[tuple[float, str]] = ()) -> dict[str, Any] | None:
     """The package of one jar of `wax_g` of wax: {weight_g, length_mm, width_mm, height_mm, parts, notes}; None when
     the wax is outside the limits (the kind's default stays). `packing_g`: the kind's own packing (a box, a wrap);
-    `parts`: a seller's set of several jars ("630g+스몰자 70g+컵캔들 150g"), each its own vessel."""
+    `parts`: a seller's set of several jars ("630g+스몰자 70g+컵캔들 150g"): (wax, its words), each weighed as the
+    vessel its own words name, else the set's class (the code review 2026-12-09: a 컵캔들 of a 라지자 set is glass)."""
     limits = block["limits"]
     lo, hi = limits["wax_g"]
     if not lo <= wax_g <= hi:
         return None
     cls = vessel_class(block, texts)
-    glass = sum(vessel_g(cls, g) for g in parts) if len(parts) > 1 else vessel_g(cls, wax_g)
+    glass = sum(vessel_g(named_class(block, [words]) or cls, g) for g, words in parts) if len(parts) > 1 \
+        else vessel_g(cls, wax_g)
     stated = jar_size(lines, wax_g, limits)
     size = stated or shaped(cls, wax_g)
     box = block["box_mm"]

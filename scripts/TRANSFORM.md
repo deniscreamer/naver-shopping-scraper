@@ -573,7 +573,9 @@ link. The report says how many were dropped. The step is pure: same products in,
   name beside their own brand row takes that brand (`maker_brand`, `brand_fallback.maker_brands`: 디센트 -> 에인디 in
   12 horong1 / Candle Department candles, the owner 2026-12-09 "use Ein.D for them always"; only one brand, stated
   twice at least, the maker never a brand row itself and no spelling of it: 인파로 / 호쿠호니, 아디다스골프 / 아디다스
-  stay); else, run-level (`brand_fallback.py`), a brand the shop's other
+  stay; a maker that names no firm of its own, an agent, a reseller or a factory, never: 중국메이커, 구매대행, OEM,
+  협력사, 백화점 (`MAKER_NO_FIRM`); only in a category with `maker_brand` (Choux candles; the clubs off: the code
+  review 2026-12-09); a Latin legal form only as a word of its own, never "Zinc" / "Unlimited"); else, run-level (`brand_fallback.py`), a brand the shop's other
   products state found in the title (`title`: 4 of the 6; the first one of a combination set), a brand of the
   dictionary starting the title (`title_known`) or standing as a word of its own in it, three letters at least, by
   its Korean name or its Latin spelling (`title_word`: 라즈러스, 버뮤다, GoSports in wedge imports, 2026-11-15), the stem

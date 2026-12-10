@@ -583,7 +583,9 @@ def run(shop: str, runs: list[str] | None = None, shops_root: str = SHOPS_ROOT,
         {p["key"]: (latest[p["key"]][2].get("details") or {}).get("store") or {} for p in prepared    # step 5b: only
          if (c := rules.categories.get(str(p["source"].get("category_id")))) and c.own_brand_wordmark},   # where asked
         {p["key"] for p in prepared if (c := rules.categories.get(str(p["source"].get("category_id"))))
-         and c.own_brand_wordmark and _own_row(latest[p["key"]][2])})   # the shop's own label dropped: no slogan
+         and c.own_brand_wordmark and _own_row(latest[p["key"]][2])},   # the shop's own label dropped: no slogan
+        {p["key"] for p in prepared if (c := rules.categories.get(str(p["source"].get("category_id"))))
+         and c.maker_brand})                                            # step 2b: only where asked
     owner_specs = apply_specs_by_owner(                                 # run-level: the owner's word, never cached
         prepared, specs_by_owner(shop, shops_root), {k: line[2] for k, line in latest.items()})
     known = brands + brand_fallback.shop_brands(prepared)

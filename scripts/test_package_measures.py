@@ -1263,3 +1263,13 @@ def test_a_contents_line_boxes_a_candle_as_the_sellers_set():
     assert (got["central"], got["kind"]) == (seller_set["fields"]["package_weight_g"]["central"], "seller_set")
     assert current_defaults(plain, specs, None, table)["package_weight_g"]["central"] == \
         row["fields"]["package_weight_g"]["central"]
+
+
+def test_a_repeated_weight_is_a_pack_only_alone_and_never_a_gifts():
+    """The code review 2026-12-09 (PACK_SAME_G, Pray 5866192445's 198g+198g)."""
+    from package_measures import pack_count
+    assert pack_count(None, "프레이 라이트 미듐자 2개 198g+198g", None) == (2, "title 198g+198g")
+    assert pack_count(None, "소이캔들 400g + 미니캔들 30g+30g 증정", None) is None
+    assert pack_count(None, "본품 400g 샘플 10g+10g", None) is None
+    assert pack_count(None, "캔들 100g+100g+50g 세트", None) is None
+    assert pack_count(None, "캔들 50g+100g+100g", None) is None

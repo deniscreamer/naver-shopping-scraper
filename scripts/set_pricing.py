@@ -96,12 +96,34 @@ def pack_of(product: Mapping[str, Any]) -> int:
     return max([int((v.get("set") or {}).get("pack") or 1) for v in product.get("variants") or []] or [1])
 
 
+_GRAMS = re.compile(r"(?<![\d.])(\d{2,4})\s*g(?![a-zA-Z])", re.I)
+_NAME = re.compile(r"[가-힣A-Za-z]{3,}")
+_PACK_TEXT = re.compile(r"\d+\s*(?:개|팩|ea|pcs?)|세트|단품|캔들단품|원뿔딜|\d(?:\s*\+\s*\d)+", re.I)
+
+
+def _twinned(packed: Mapping[str, Any], singles: Sequence[Mapping[str, Any]]) -> bool:
+    """Is the pack's piece sold single too? Its weight when it states one ("460g 2개" beside "캔들 460g"), else a name
+    of its ("2개 세트(빈티지산타+해피홀리데이)" beside "빈티지 산타 ... 단품")."""
+    text = " ".join(packed.get("options_ko") or [])
+    alone = " ".join(x for v in singles for x in v.get("options_ko") or [])
+    if not text.strip():                                # nothing to tell them apart: the same piece
+        return True
+    grams = set(_GRAMS.findall(text))
+    if grams:
+        return bool(grams & set(_GRAMS.findall(alone)))
+    flat = re.sub(r"\s+", "", alone)
+    return any(w in flat for w in _NAME.findall(_PACK_TEXT.sub(" ", re.sub(r"\s+", "", text))) if w != "세트")
+
+
 def units(product: Mapping[str, Any]) -> list[dict[str, Any]]:
-    """The variants we make sets of: a product listing single pieces too leaves its multi-packs out (our sets of the
-    single are the same pieces); every variant a pack: all of them."""
+    """The variants we make sets of: a product listing single pieces too leaves out the multi-packs of those pieces
+    (our sets of the single are the same pieces); a pack of a piece not sold single stays (the code review
+    2026-12-09: "460g" beside "570g 2개" keeps the 570 g); every variant a pack: all of them."""
     variants = list(product["variants"])
     singles = [v for v in variants if pack(v) == 1]
-    return singles if singles and len(singles) < len(variants) else variants
+    if not singles or len(singles) == len(variants):
+        return variants
+    return [v for v in variants if pack(v) == 1 or not _twinned(v, singles)]
 
 
 def _set(variant: Mapping[str, Any], delivery: Mapping[str, Any] | None, n: int, rule: SetRule) -> dict[str, Any]:
@@ -132,7 +154,10 @@ def _most(product: Mapping[str, Any]) -> int | None:
     keeps its sets, unavailable)."""
     stocks = [None if v.get("stock") is None else v["stock"] * pack(v) for v in product["variants"]]    # in pieces
     known = [s for s in stocks if s is not None]
-    limits = [None if product.get("buy_max") is None else product["buy_max"] * step(product),
+    # the seller's limit is in units: a set needs n / pack of the smallest pack (the code review 2026-12-09: a 2- and a
+    # 4-pack at buy_max 2 had a set of 8 that buys four 2-packs)
+    least = min((pack(v) for v in product["variants"]), default=1)
+    limits = [None if product.get("buy_max") is None else product["buy_max"] * least,
               max(known) or None if known and len(known) == len(stocks) else None]
     return min((x for x in limits if x is not None), default=None)
 
@@ -161,7 +186,8 @@ def sizes(product: Mapping[str, Any], pricing: Policy, rule: SetRule, category_i
     # the ledger's sizes may be a ladder a low stock cut: the whole ladder is kept, its sets come back with the stock
     kept = tuple(keep or ())
     tried = ladders(rule, every)
-    if kept and (kept not in tried or any(n % every for n in kept)):
+    # (a pack's own (p, 2p) is no ladder of the rule: a stock cut of (p, 2p, 3p), the code review 2026-12-09)
+    if kept and (kept not in rule.ladders or any(n % every for n in kept)):
         kept = next((x for x in tried if x[:len(kept)] == kept), () if any(n % every for n in kept) else kept)
     # Shopify's 100 variants: a product of many choices (a seller's free colour x scent, transform.free_choice_rows,
     # 2026-12-08: 19 x 5 = 95) gets the ladder's first sizes only, every choice kept
@@ -196,7 +222,9 @@ def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
     chosen = sizes(product, pricing, rule, category_id, keep)
     if chosen != (1,):
         product = {**product, "variants": units(product)}          # a product's singles leave its packs out
-    alone = chosen == (step(product),)                             # one size, the seller's unit: as listed
+    # one size, every variant's own unit: as listed (a pack of three options: (1,), 9380774756 2026-12-09); packs of
+    # several counts at their lcm are sets (the code review 2026-12-09: a 1+1 sold at a 6-set's price as listed)
+    alone = chosen == (1,) or all(pack(v) == chosen[0] for v in product["variants"]) and len(chosen) == 1
     # a seller's set sold by the pack ("570g 2개 ... 선물세트"): our sets count its pieces, not its sets
     delivery, rows, sets = product.get("delivery"), [], seller_set(product) and step(product) == 1
     by_variant: list[dict[int, int]] = [{} for _ in product["variants"]]
@@ -223,7 +251,12 @@ def expand(product: dict[str, Any], pricing: Policy, category_id: str | None,
     if alone:
         return {**product, "variants": rows}
     option = {"name_ko": OPTION, "values_ko": [value(n, sets) for n in chosen], "english": True}
-    return {**product, "options": [option, *(product.get("options") or [])], "variants": rows}
+    # the packs left out (`units`) leave their values unused: Shopify drops an unused value (4826013542, 2026-12-09)
+    used = [{(v.get("options_ko") or [])[i] for v in product["variants"] if len(v.get("options_ko") or []) > i}
+            for i in range(len(product.get("options") or []))]
+    own = [{**o, "values_ko": [x for x in o.get("values_ko") or [] if x in used[i]] or o.get("values_ko")}
+           for i, o in enumerate(product.get("options") or [])]
+    return {**product, "options": [option, *own], "variants": rows}
 
 
 def sizes_of(payload: Mapping[str, Any]) -> list[int]:
@@ -260,8 +293,14 @@ def title(text: str, chosen: Sequence[int], seller_set: bool = False, pack: int 
     if not (chosen and chosen[0] > 1):
         return text
     if pack > 1:
+        # the same weight written once a piece ("198 g+198 g", Pray 5866192445): one piece's weight
+        text = re.sub(r"(?i)\b(\d+(?:\.\d+)?\s*g)(?:\s*\+\s*\1\b){%d}" % (pack - 1), r"\1", text)
+        # a noun right after the seller's count goes with it ("2 pcs Set"); a "Gift Set" of its own stays (the code
+        # review 2026-12-09)
+        words = _pack_words(pack).pattern.removeprefix("(?i)")
+        text = re.sub(rf"(?i)(?:{words})\s+(?:set|pack)\s*$", "", text)
         bare = re.sub(r"\s*,\s*,", ",", _pack_words(pack).sub("", text)).strip(" ,")
-        text = re.sub(r"\s+(Set|Pack)$", "", bare) if bare else text
+        text = bare or text
     own = _OWN_SET_RE.sub(lambda m: f'{m.group(1)}-Piece Set', text)
     return f"{own}, {_counts(chosen)} Sets" if seller_set else f"{own}, Set of {_counts(chosen)}"
 

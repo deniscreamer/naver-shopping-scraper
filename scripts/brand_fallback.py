@@ -188,7 +188,8 @@ _SUPPLIERS = re.compile(r"^(?:감씨|gamssi|골[드프]\s*벙커|gold\s*bunker)$
 # 12 Ein.D candles whose 제조사 row is 디센트 주식회사 / 디센트 (주) / 디센트주식회사): it goes at either end
 _LEGAL_FORM = re.compile(r"^(?:주식회사|유한회사|유한책임회사|농업회사법인|\(주\)|\(유\)|㈜)\s*"
                          r"|\s*(?:주식회사|유한회사|유한책임회사|\(주\)|\(유\)|㈜"
-                         r"|,?\s*(?:co\.?,?\s*ltd|corp(?:oration)?|inc|llc|ltd|limited|gmbh)\.?)$", re.I)  # "Golf Co." stays
+                         r"|(?:,\s*|\s+)(?:co\.?,?\s*ltd|corp(?:oration)?|inc|llc|ltd|limited|gmbh)\.?)$", re.I)
+# "Golf Co." stays; a Latin form only as a word of its own (the code review 2026-12-09: Zinc, Unlimited, Datacorp)
 
 
 def firm_core(name: str | None) -> str:
@@ -204,6 +205,9 @@ def firm_core(name: str | None) -> str:
 
 
 MAKER_BRAND_MIN = 2
+# a maker row that names no firm of its own: an agent, a reseller, a contract factory, a placeholder (the code review
+# 2026-12-09, the golf shop: 중국메이커 -> PGM, 일본구매대행 -> 뉴발란스, 위스트oem, 아소르협력사, 캔들백화점)
+MAKER_NO_FIRM = re.compile(r"메이커|구매\s*대행|대행|협력사|백화점|유통|무역|상사|판매|리셀|수입|해외|(?i:oem|odm)")
 
 
 def maker_brands(prepared: list[Any], by_owner: dict[str, str] | None = None) -> dict[str, str]:
@@ -220,7 +224,7 @@ def maker_brands(prepared: list[Any], by_owner: dict[str, str] | None = None) ->
         brand = (by_owner or {}).get(p["key"]) or (product.get("brand_ko") if str(product.get("brand_source") or "")
                                                     .startswith("specs:") else None)
         maker = _norm(firm_core(maker_row(product)))
-        if not brand or not maker:
+        if not brand or not maker or MAKER_NO_FIRM.search(maker):
             continue
         core = _norm(firm_core(brand))
         if core in maker or maker in core:
@@ -907,14 +911,15 @@ def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
          origins: dict[str, str | None], texts: Callable[[Any], list[dict[str, str]]],
          known: list[str] | None = None, by_owner: dict[str, str] | None = None,
          releases: dict[str, str | None] | None = None, stores: dict[str, set[str]] | None = None,
-         shops: dict[str, dict[str, Any]] | None = None, own_rows: set[str] | None = None) -> int:
+         shops: dict[str, dict[str, Any]] | None = None, own_rows: set[str] | None = None,
+         maker_keys: set[str] | None = None) -> int:
     """Give every product without a brand one (steps 3-7), add the note and the brand to its texts. rows_of(key): the
     images' OCR rows of the product; origins: {key: 원산지 as the page states it}; by_owner: {key: brand} the owner
     read on the photos (source "owner", before every step; 2026-11-15: ALVO stamped on the heads, no text naming it);
     releases: {key: the notice's 동일 모델의 출시연월 value} (the last step before 노브랜드); stores: {key: the seller's
     shop name and legal name, normalized} (a brand that is the shop's name: store_named); own_rows: the keys whose
     브랜드 row the reseller rule dropped, in a category with own_brand_wordmark (decide's own_row). -> how many were
-    filled."""
+    filled. maker_keys: the keys of a category with maker_brand (the maker's brand step; None: none)."""
     by_owner = by_owner or {}
     shop_named: dict[str, str] = {}
     for p in prepared:                                  # before the shop's brands: the shop's name is none of them
@@ -930,7 +935,8 @@ def fill(prepared: list[Any], rows_of: Callable[[str], list[str]],
     by_maker: dict[str, str] = {}
     for p in prepared:
         product = p["product"]
-        if p["key"] not in by_owner and str(product.get("brand_source") or "").startswith("manufacturer:"):
+        if p["key"] not in by_owner and p["key"] in (maker_keys or set()) \
+                and str(product.get("brand_source") or "").startswith("manufacturer:"):
             mapped = makers.get(_norm(firm_core(maker_row(product) or product.get("brand_ko"))))
             if mapped and _norm(mapped) != _norm(product.get("brand_ko")):
                 by_maker[p["key"]] = product["brand_ko"]

@@ -481,7 +481,10 @@ PACK_TOTAL = re.compile(r"총\s*(\d{1,2})\s*개(?![가-힣A-Za-z])")
 PACK_EA = re.compile(r"(?<![\d.A-Za-z])(\d{1,2})\s*EA(?![A-Za-z])", re.I)
 # the same weight added up, one a piece ("라이트 미듐자 2개 198g+198g", Pray 5866192445, 2026-12-09: two jars of the
 # scents chosen, priced as one jar of 396 g)
-PACK_SAME_G = re.compile(r"(?<![\d.,])(\d{2,4})\s*g(?:\s*\+\s*\1\s*g(?![a-zA-Z]))+", re.I)
+# scents chosen, priced as one jar of 396 g); the whole run only (never "100g+100g+50g", a set of three: the code
+# review 2026-12-09), never a gift's ("미니캔들 30g+30g 증정", "샘플 10g+10g")
+PACK_SAME_G = re.compile(r"(?<![\d.,])(?<!\+)(?<!\+\s)(\d{2,4})\s*g(?:\s*\+\s*\1\s*g(?![a-zA-Z]))+(?!\s*\+)", re.I)
+PACK_SAME_GIFT = re.compile(r"증정|사은품|샘플|서비스|덤|(?i:gift|free|sample)")
 PACK_CHAIN = re.compile(r"(?<![\d+])1(?:\s*\+\s*1){2,4}(?![\d+])")
 
 
@@ -506,7 +509,8 @@ def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
         return None
     if chain := PACK_CHAIN.search(text):
         return chain.group(0).count("1"), chain.group(0).strip()
-    if same := PACK_SAME_G.search(text):
+    if (same := PACK_SAME_G.search(text)) and not PACK_SAME_GIFT.search(
+            text[max(0, same.start() - 12):same.start()] + " " + text[same.end():same.end() + 12]):
         return same.group(0).count("+") + 1, same.group(0).strip()
     for counted in (PACK_TIMES, PACK_TOTAL, PACK_EA):
         if (m := counted.search(text)) and (n := int(next(g for g in m.groups() if g))) >= 1:

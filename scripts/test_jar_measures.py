@@ -46,3 +46,16 @@ def test_the_limits():
     own = J.package(BLOCK, 460, ["캔들"], ["크기:가로7cmx높이13cm"], 100)            # Ein.D's 460 g tumbler
     assert own["parts"]["size_from"] == "stated" and (own["length_mm"], own["width_mm"]) == (145, 85)
     assert J.package(BLOCK, 1500, ["라지자"], [], 150)["notes"] == ["jar_heavy: 2715 g"]
+
+
+def test_the_code_reviews_jar_cases():
+    """The code review 2026-12-09: 세로 is a depth beside 높이; a scent name (미니 자몽, 라지 자스민) is no jar size;
+    a set's parts each in their own vessel."""
+    assert J.sizes(["제품 크기 가로 9cm 세로 9cm 높이 12cm"]) == [{"diameter_mm": 90, "height_mm": 120}]
+    assert J.sizes(["가로 7cm 세로 13cm"]) == [{"diameter_mm": 70, "height_mm": 130}]
+    cls = lambda t: J.vessel_class(BLOCK, [t])["class"]
+    assert cls("캔들 미니 자몽 200g") == "glass" and cls("라지 자스민 캔들") == "glass"
+    assert cls("르미에 라지자캔들 630g") == "thick_jar" and cls("스몰자 캔들") == "thick_jar"
+    one = J.package(BLOCK, 850, ["르미에 라지자캔들"], [], 150, [(630, "630g"), (70, "스몰자 70g"), (150, "컵캔들 150g")])
+    assert one["parts"]["vessel_g"] == J.vessel_g(BLOCK["classes"][2], 630) + J.vessel_g(BLOCK["classes"][2], 70) \
+        + J.vessel_g(BLOCK["classes"][3], 150)

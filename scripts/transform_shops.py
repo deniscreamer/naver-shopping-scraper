@@ -75,6 +75,10 @@ class CategoryRules:
                                          # (brand_fallback.own_brand_shown; knit cardigans, 2026-11-19: Grehip, Tee
                                          # And Golf). Off for the clubs: 56 club resellers' banners and URLs repeat
                                          # their slugs (도쿄피아, 렉스골프 ...), their brands are Mizuno, Yamaha
+    maker_brand: bool = False            # a product whose only brand is its maker's firm takes the brand the shop's
+                                         # other products of that maker state (brand_fallback.maker_brands; Choux
+                                         # candles, the owner 2026-12-09: 디센트 주식회사 -> Ein.D). Off for the clubs:
+                                         # their makers are agents and contract factories (중국메이커, OEM)
     sizes_mens: str | None = None        # the size profile of a product the seller states men's, in a category that
                                          # feeds a men's and a women's section (50002796, 2026-11-21: mens_tops)
     sizes_unisex: str | None = None      # the size profile of a unisex or mixed product (Golf Pants 50002801, 2026-11-23:
@@ -371,7 +375,9 @@ RULES = {
                                       kind_attribute=True,
                                       # the seller's free scent / colour choices are the buyer's options (the owner
                                       # 2026-12-08: 47 live products had them as a note only)
-                                      free_choices=True),
+                                      free_choices=True,
+                                      # a maker's firm name is no brand: its brand the shop's products state
+                                      maker_brand=True),
                                       # reviewed False: new products DRAFT; the Christmas section's 207 were
                                       # activated on the owner's word 2026-12-08, Jar Candles' 24 pilot products
                                       # 2026-12-09; the flag is the whole category's, so it stays False while

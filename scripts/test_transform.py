@@ -2395,7 +2395,7 @@ def test_a_sets_package_from_its_piece_its_title_weight_and_its_parts():
     row, ov = _piece(630, source="description_image", kind="seller_set")      # 9826059639: the parts summed
     piece_package(ov, row, "르미에 라지자캔들 630g+스몰자 70g+컵캔들 150g 3종 아로마 향초 선물세트", ["블랙체리"])
     got = ov["variants"][0]["package"]["package_weight_g"]
-    assert got["value"]["max"] == 1824 and got["parts"]["piece_from"] == "title_sum"
+    assert got["value"]["max"] == 1764 and got["parts"]["piece_from"] == "title_sum"
     row, ov = _piece(kind="container")                           # two weights in the title: neither
     piece_package(ov, row, "캔들 300g / 430g", ["베이"])
     assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
@@ -2409,3 +2409,15 @@ def test_a_small_jar_candle_word_is_a_small_jar():
     assert kinds["small_jar"].search("르미에 70g 스몰자캔들 12종")
     assert kinds["small_jar"].search("프레이 소이캔들 스탠다드 스몰자 향초 165g")
     assert not kinds["small_jar"].search("스몰자석 홀더")
+
+
+def test_a_jar_wax_outside_the_limits_keeps_the_kinds_own_raise():
+    """The code review 2026-12-09: a 2 kg candle (over the vessel's 1500 g) stayed at the 750 g default; a 20 g
+    piece of a 6-pack got a jar's 100 g packing without its jar."""
+    row, ov = _piece(kind="container")
+    piece_package(ov, row, "대형 캔들 2000g", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["value"]["max"] > 2000
+    row, ov = _piece(kind="container")
+    piece_package(ov, row, "미니 캔들 20g 6개", [""])
+    got = ov["variants"][0]["package"]["package_weight_g"]
+    assert got.get("source") == "category_default" or got["parts"]["packing_g"] != 100

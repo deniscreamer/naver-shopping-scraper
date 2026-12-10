@@ -337,3 +337,73 @@ def test_the_order_record_names_the_sellers_free_choice():
     out = sp.product_input(prepared, {**translated, "key": key}, placement, SHOP, "L", [], description_html="<p>T.</p>")
     assert all(json.loads(v["metafields"][0]["value"])["simpleKo"] == choice for v in out["variants"])
     assert "simpleKo" not in json.loads(_payload(extras=False)["variants"][0]["metafields"][0]["value"])
+
+
+def test_a_packs_weight_written_once_a_piece_is_one_pieces_weight() -> None:
+    got = S.title("Pray Light Natural Soy Jar Candles Medium 198 g+198 g 2 pcs", (2, 4, 6), pack=2)
+    assert got == "Pray Light Natural Soy Jar Candles Medium 198 g, Set of 2, 4 or 6"
+
+
+def test_a_pack_of_three_options_is_sold_as_listed() -> None:
+    """9380774756 (2026-12-09): a 3-jar pack of three scent choices has no room for Set Size; it had got a fourth
+    option and Shopify refused it."""
+    p = packed(3)
+    p["options"] = [{"name_ko": f"향 선택 0{i}", "values_ko": ["a", "b"]} for i in (1, 2, 3)]
+    for v in p["variants"]:
+        v["options_ko"] = ["a", "a", "b"]
+    got = S.expand(p, SHOP, LEAF)
+    assert [o["name_ko"] for o in got["options"]] == ["향 선택 01", "향 선택 02", "향 선택 03"]
+    assert all("set" not in v for v in got["variants"])
+
+
+def test_a_packs_option_value_left_out_with_the_pack() -> None:
+    """4826013542 (2026-12-09): the 2-pack's value stayed in the option, no variant used it; Shopify drops it."""
+    p = packed(2, singles=1)
+    p["options"] = [{"name_ko": "캔들", "values_ko": ["460g 2개", "460g"]}]
+    p["variants"][0]["options_ko"], p["variants"][1]["options_ko"] = ["460g 2개"], ["460g"]
+    got = S.expand(p, SHOP, LEAF)
+    assert got["options"][1]["values_ko"] == ["460g"]
+
+
+def _mixed(*counts, krw=30000):
+    product = packed(counts[0], krw)
+    product["variants"][0]["options_ko"] = [f"{counts[0]}개"]
+    for i, n in enumerate(counts[1:]):
+        product["variants"].append({**product["variants"][0], "sku": f"CC-M{i}", "price_krw": krw * n // counts[0],
+                                    "pack": {"count": n, "from": "variant"}, "options_ko": [f"{n}개"]})
+    return product
+
+
+def test_packs_of_several_counts_at_their_lcm_are_sets_with_a_record() -> None:
+    """The code review 2026-12-09: a 1+1 and a 1+1+1 at a 6-set were left as listed at three packs' price."""
+    got = S.expand(_mixed(2, 3), SHOP, LEAF)
+    assert all(v["set"]["buy"] * v["set"]["pack"] == v["set"]["count"] for v in got["variants"])
+
+
+def test_the_sellers_limit_counts_the_smallest_pack() -> None:
+    """The code review 2026-12-09: a 2- and a 4-pack at buy_max 2: no set over 4 pieces (two 2-packs)."""
+    p = _mixed(2, 4, krw=12000)
+    p["buy_max"] = 2
+    assert max(S.sizes(p, SHOP, RULE, LEAF)) <= 4
+
+
+def test_a_packs_stock_cut_ladder_comes_back_with_the_stock() -> None:
+    p = packed(2)
+    assert S.sizes(p, SHOP, RULE, LEAF) == (2, 4, 6)
+    assert S.sizes(p, SHOP, RULE, LEAF, keep=(2, 4)) == (2, 4, 6)
+
+
+def test_a_gift_set_keeps_its_noun() -> None:
+    assert S.title("Choux Jar Candle Gift Set", (2, 4, 6), pack=2) == "Choux Jar Candle Gift Set, Set of 2, 4 or 6"
+    assert S.title("Snowman Candle 2 pcs Set", (2, 4, 6), pack=2) == "Snowman Candle, Set of 2, 4 or 6"
+
+
+def test_a_pack_of_a_piece_not_sold_single_stays() -> None:
+    """The code review 2026-12-09: "460g" beside "570g 2개": the 570 g is sold only in its pack, kept."""
+    p = packed(2, singles=1)
+    p["variants"][0]["options_ko"], p["variants"][1]["options_ko"] = ["캔들 570g 2개"], ["캔들 460g"]
+    assert len(S.units(p)) == 2
+    p["variants"][0]["options_ko"] = ["캔들 460g 2개"]
+    assert len(S.units(p)) == 1
+    p["variants"][0]["options_ko"], p["variants"][1]["options_ko"] = ["2개 세트(빈티지산타+해피홀리데이)"], ["빈티지 산타 단품"]
+    assert len(S.units(p)) == 1
