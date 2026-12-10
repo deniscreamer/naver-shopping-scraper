@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 43 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 44 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -334,7 +334,7 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     100: the row's own box the plush one, kind flat_driver, to 37. 2026-12-06: the row of 50003353 (candles, one piece
     for a shared carton) to 38, its own defaults_version 38."""
     table = load_table()
-    assert table["version"] == 43 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 44 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
@@ -1273,3 +1273,17 @@ def test_a_repeated_weight_is_a_pack_only_alone_and_never_a_gifts():
     assert pack_count(None, "본품 400g 샘플 10g+10g", None) is None
     assert pack_count(None, "캔들 100g+100g+50g 세트", None) is None
     assert pack_count(None, "캔들 50g+100g+100g", None) is None
+
+
+def test_a_pick_of_n_designs_is_no_seller_set_and_2pset_is_one():
+    """2026-12-10 (the Sculptural 100 review, version 44): "같이살 개 6종" over its 6 dogs is one dog to choose (Lemier
+    12172901116), not a set; with a set's word, another count of variants or no siblings known it stays a set;
+    "2PSET" is a set (Dear My Candle 12253799863)."""
+    row = _row("50003353")
+    dogs = ["골든리트리버", "코커스패니얼", "비글", "프렌치불도그", "퍼그", "멍부바"]
+    title = "르미에 오브제 캔들 같이살 개 6종 무향 감성굿즈 강아지인테리어 귀여운 개 동물모양캔들"
+    assert (default_kind(row, title, None, dogs) or {}).get("kind") != "seller_set"
+    assert default_kind(row, title, None)["kind"] == "seller_set"
+    assert default_kind(row, title, None, dogs[:3])["kind"] == "seller_set"
+    assert default_kind(row, "하리보캔들 라지자 2종 향초 선물세트 베스트향A+쇼핑백", None, ["A", "B"])["kind"] == "seller_set"
+    assert default_kind(row, "디어마이캔들 화분 형제 캔들 2PSET", None)["kind"] == "seller_set"

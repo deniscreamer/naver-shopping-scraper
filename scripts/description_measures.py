@@ -566,11 +566,18 @@ PIECE_G: dict[str, tuple[float, float]] = {"50003353": (20, 3000)}
 _PIECE_LABEL = re.compile(r"무\s*게|중\s*량|용\s*량|(?<![a-z])(?:weight|volume)(?![a-z])", re.I)
 _PIECE_VALUES = re.compile(r"(?<![\d.~])(\d{1,4}(?:\.\d)?(?:\s*/\s*\d{1,4}(?:\.\d)?)*)\s*(?:g|그램)(?![a-z])"
                            r"(?:\s*[x×*]\s*(\d{1,2})(?!\s*(?:\d|cm|mm|g)))?", re.I)
-_PIECE_BY_SIZE = re.compile(r"(?:(?<![a-z])(?:[sml]\s*)?size\s*|(?:cm|mm)\s*/\s*)(\d{1,4}(?:\.\d)?)\s*g(?![a-z])", re.I)
-_PIECE_BEFORE_SIZE = re.compile(r"^\s*(\d{1,4}(?:\.\d)?)\s*g\s*/\s*(?:폭|높이|지름|직경|가로|세로|size)", re.I)
+# or after a "Size:" row's unitless sides ("Size: 지름8/높이8/125g", 11678253813, 2026-12-10)
+_PIECE_BY_SIZE = re.compile(r"(?:(?<![a-z])(?:[sml]\s*)?size\s*|(?:cm|mm)\s*/\s*|(?<![a-z])size\s*[:：][^/]{0,40}/\s*)"
+                            r"(\d{1,4}(?:\.\d)?)\s*g(?![a-z])", re.I)
+# a name may come first and the slash go ("마멋캔들 52g 폭3.5cm", "...85g 폭..": the Sculptural 100 review, 2026-12-10)
+_PIECE_BEFORE_SIZE = re.compile(r"^(?![^\d/]*(?:세트|셋트|set))[^\d/]{0,16}?(\d{1,4}(?:\.\d)?)\s*g\s*(?:/\s*)?(?:폭|높이|지름|직경|가로|세로|size)", re.I)
 # a weight's label alone over its value: "Weight" over "320g 내외" (NOO 416710467, the Sculptural pilot 2026-12-10),
 # a table's head "무게(g)" over "• 뽀글곰 ±155" (Raon Mood 8483705288)
-_PIECE_HEAD = re.compile(r"^\s*(?:무\s*게|중\s*량|weight)\s*(?:[(（]\s*g\s*[)）])?\s*[:：]?\s*$", re.I)
+# "캔들 중량 (±g)" (Pepe Mood 4251049694, 5142957966, 2026-12-10)
+_PIECE_HEAD = re.compile(r"^\s*(?:캔들|제품|상품)?\s*(?:무\s*게|중\s*량|weight)\s*(?:[(（]\s*±?\s*g\s*[)）])?\s*[:：]?\s*$", re.I)
+# a weight with no unit beside its label, under the size row ("Dimensions / 10 x 10 x 9 cm" over "Weight / 635":
+# Vermeer 8581301025, 8581318530, 8581303898, 2026-12-10); a golf shaft's "중량 / 95" has no size row over it
+_PIECE_BARE = re.compile(r"^\s*(?:무\s*게|중\s*량|weight)\s*[/:：|]\s*(?:약\s*)?(\d{2,3}(?:\.\d)?)\s*$", re.I)
 _PIECE_UNDER = re.compile(r"^[^\d]{0,12}?(?:±|약)?\s*(\d{1,4}(?:\.\d)?)\s*(?:g|그램)?\s*(?:내외|정도|가량|전후)?\s*$", re.I)
 
 
@@ -580,6 +587,8 @@ def _piece_grams(row: str, band: tuple[float, float], above: str = "", below: st
     a set's parts."""
     if _PIECE_HEAD.match(above) and (under := _PIECE_UNDER.match(row)):
         return [g for g in [_num(under.group(1))] if _in(g, band)] if not _PIECE_UNDER.match(below) else []
+    if _SIZE_WORD.search(above) and (bare := _PIECE_BARE.match(row)):
+        return [g for g in [_num(bare.group(1))] if _in(g, band)]
     label = _PIECE_LABEL.search(row)
     found: list[float] = []
     if label:
@@ -1780,7 +1789,8 @@ def merge_fields(fields: dict[str, Any], stated: dict[str, dict[str, Any]],
             return "implausible_for_category"
         if stated and counted and name in counted and not counted[name][0] <= v <= counted[name][1]:
             return "implausible_for_count"               # one count's figure on another count's variant (D1)
-        return "far_above_today" if base and v > base * MAX_RATIO else None
+        ratio = (plausible or {}).get(name, {}).get("max_ratio", MAX_RATIO)   # a row's own (category_measures.json)
+        return "far_above_today" if base and v > base * ratio else None
 
     no = {name: absurd(name, g) for name, g in stated.items() if name in fields}
     if any(no.get(name) or "value" in fields[name] for name in SIDES if name in no):

@@ -712,7 +712,22 @@ def _axis_name(name: str) -> str:
     return _CHOOSE_TAG_RE.sub("", name) or name
 
 
-def _capped(rows: list[dict[str, Any]], axes: list[int], cap: int) -> list[dict[str, Any]]:
+def _capped(rows: list[dict[str, Any]], axes: list[int], cap: int,
+            every_value: bool = True) -> list[dict[str, Any]]:
+    """_pick_capped by new pairs; when that leaves a value of an axis out (and `every_value`: the shop's
+    ShopRules.cap_every_value), by new values first (2026-12-10, the Sculptural 100 review: 9 cats x 8 scents of Dear My Candle 12129241184, all in
+    stock, capped to 33 by new pairs gave the first 4 scents round the cats; Raon Mood, Lanotte, Pepe Mood the same).
+    The pairs' pick stands wherever it offers every value."""
+    kept = _pick_capped(rows, axes, cap, values_first=False)
+    if not every_value:
+        return kept
+    offered = {(a, _tidy(r["options"][a])) for r in kept for a in axes}
+    sold = {(a, _tidy(r["options"][a])) for r in rows if r.get("is_available") is not False for a in axes}
+    return kept if offered >= sold else _pick_capped(rows, axes, cap, values_first=True)
+
+
+def _pick_capped(rows: list[dict[str, Any]], axes: list[int], cap: int,
+                 values_first: bool) -> list[dict[str, Any]]:
     """At most `cap` rows: in stock first, then the cheaper, then page order. First the rows that cover the most
     pairs of option values not offered yet (every value of one axis with every value of another), so no pair is
     left unbuyable while the cap allows (497 combinations of a TaylorMade set kept every value but sold each 5번
@@ -732,16 +747,21 @@ def _capped(rows: list[dict[str, Any]], axes: list[int], cap: int) -> list[dict[
     def units(i: int) -> set[tuple[Any, ...]]:
         vals = [(a, _tidy(rows[i]["options"][a])) for a in axes]
         return {(*x, *y) for k, x in enumerate(vals) for y in vals[k + 1:]} if len(vals) > 1 else set(vals)
+    def singles(i: int) -> set[tuple[Any, ...]]:
+        return {(a, _tidy(rows[i]["options"][a])) for a in axes}
     first = (lambda i: _tidy(rows[i]["options"][axes[0]])) if axes else (lambda i: "")
     count: dict[str, int] = {}
     picked: list[int] = []
     seen: set[tuple[Any, ...]] = set()
+    seen_values: set[tuple[Any, ...]] = set()
     gain = {i: units(i) for i in order if rows[i].get("is_available") is not False}
-    while len(picked) < cap:                       # most new pairs; of equals, the value offered least
-        best = max(gain, key=lambda i: (len(gain[i] - seen), -count.get(first(i), 0)), default=None)
+    while len(picked) < cap:                       # (a value not offered yet,) most new pairs; of equals, the least
+        best = max(gain, key=lambda i: (len(singles(i) - seen_values) if values_first else 0, len(gain[i] - seen),
+                                        -count.get(first(i), 0)), default=None)
         if best is None or not gain[best] - seen:
             break
         picked.append(best)
+        seen_values |= singles(best)
         seen |= gain.pop(best)
         count[first(best)] = count.get(first(best), 0) + 1
     rest = [i for i in order if i not in picked]
@@ -1570,7 +1590,7 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
                                                    # fewer sizes (set_pricing.sizes), never fewer choices
     if len(rows) > cap:                            # more than the shop sells: the first ones, every value kept
         capped = f"{len(rows)} -> {cap}"
-        rows = _capped(rows, varying, cap)
+        rows = _capped(rows, varying, cap, rules.cap_every_value)
     values = {i: [v for v in page_order[i] if any(_tidy(r["options"][i]) == v for r in rows)] for i in keep}
     axes = [i for i in keep if len(values[i]) > 1]
     shown = {i: {v: v for v in values[i]} for i in keep}
@@ -2012,7 +2032,7 @@ def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str
     row = next((r for r in _measures_table().get("rows", []) if str(r.get("category_id")) == category_id), None)
     if not row:
         return None
-    kind = default_kind(row, title, None, spec_rows=spec_rows)
+    kind = default_kind(row, title, None, variant_names or None, spec_rows=spec_rows)
     text = (title or "")[:80]
     if variant_names:
         # ... or every variant names one kind; a seller's set in every variant over the title's (2026-12-07: Dear My

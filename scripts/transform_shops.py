@@ -137,6 +137,9 @@ class ShopRules:
     krw_per_usd: int                     # KRW per 1 USD of price
     variant_cap: int                     # Shopify variants per product; more -> held
     categories: dict[str, CategoryRules] = field(default_factory=dict)      # Naver leaf category id -> rules
+    # past the cap, every value of every axis offered before more pairs (transform._capped; 2026-12-10, the Choux
+    # Sculptural 100 review: 4 of 8 scents gone; golf keeps the pairs' pick, its live products unmoved)
+    cap_every_value: bool = False
 
     def category(self, category_id: str | None, name: str | None = None) -> CategoryRules:
         rules = self.categories.get(str(category_id))
@@ -359,7 +362,7 @@ RULES = {
     StoreId.CHOUXCANDLES: ShopRules(
         # 2026-12-06 (B4, the owner's yes on the agent's draft): prices in USD at 1000 KRW (shop_pricing's Choux
         # policy); 33 variants, Shopify's 100 over the three set sizes a variant is sold in (PRICE.md "Sets")
-        StoreId.CHOUXCANDLES, sku_prefix="CC-", krw_per_usd=1000, variant_cap=33,
+        StoreId.CHOUXCANDLES, sku_prefix="CC-", krw_per_usd=1000, variant_cap=33, cap_every_value=True,
         categories={
             "50003353": CategoryRules(        # 초/향초, candles (A2, 2026-12-06, the owner's yes on the agent's draft)
                                       # a dearer variant is a bigger candle or jar (5224132664's 스몰 / 라지): a

@@ -2435,3 +2435,14 @@ def test_choux_candles_reviewed_but_the_unpiloted_sections_draft():
     assert not draft("jar-candles") and not draft("christmas")
     assert not draft("christmas", "sculptural-candles") and not draft("gifts", "jar-candles")
     assert not draft() and not draft(None)
+
+
+def test_the_cap_offers_every_value_of_every_axis_first():
+    """9 cats x 8 scents, all in stock, cap 33 (Dear My Candle 12129241184, the Sculptural 100 review 2026-12-10):
+    new pairs alone gave the first 4 scents round the cats; every scent and every cat is offered."""
+    rows = [{"options": [f"cat{a}", f"scent{b}"], "price": 6500, "is_available": True}
+            for a in range(9) for b in range(8)]
+    kept = transform._capped(rows, [0, 1], 33)
+    assert len(kept) == 33
+    assert {r["options"][0] for r in kept} == {f"cat{a}" for a in range(9)}
+    assert {r["options"][1] for r in kept} == {f"scent{b}" for b in range(8)}

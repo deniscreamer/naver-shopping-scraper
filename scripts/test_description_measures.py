@@ -2121,3 +2121,37 @@ def test_a_weight_is_bound_by_the_name_nearest_it_not_by_a_list_above():
     options = [[v, s] for v in ("앉은곰", "누운곰", "빙하(핑크)", "세트A") for s in ("끌로에", "일랑일랑")]
     got = [(o[0], b["g"]) for o, b in zip(options, D.bind_weights(facts, options, "북극곰 빙하캔들", (20, 3000)))]
     assert dict(got) == {"앉은곰": 35, "누운곰": 30, "빙하(핑크)": 85, "세트A": None}
+
+
+def test_a_candle_weight_bare_under_its_size_row_and_after_a_name():
+    """The Sculptural 100 review (2026-12-10): a weight with no unit under the size row ("Dimensions / 10 x 10 x 9 cm"
+    over "Weight / 635", Vermeer 8581301025), a name before the weight ("마멋캔들 52g 폭3.5cm" 10865693947, no slash),
+    a "Size:" row's sides before it (11678253813), a head "(±g)" (Pepe Mood 4251049694). Not a golf shaft's "중량 / 95"
+    under no size row, a set's weight before its size, a range."""
+    band = D.PIECE_G["50003353"]
+    assert D._piece_grams("Weight / 635", band, "Dimensions / 10  x 10  x 9 cm") == [635]
+    assert D._piece_grams("중량 / 95", band, "강도 / WEDGE FLEX") == []
+    assert D._piece_grams("마멋캔들 52g 폭3.5cm", band) == [52]
+    assert D._piece_grams("고양이캔들85g 폭5cm", band) == [85]
+    assert D._piece_grams("150g / 폭5cm / 높이9.5cm", band) == [150]
+    assert D._piece_grams("Size:±밑지름위6.5아래5*높이8/125g", band) == [125]
+    assert D._piece_grams("66", band, "캔들 중량 (±g)") == [66]
+    assert D._piece_grams("세트 300g 폭8cm", band) == [] and D._piece_grams("SET 300g 높이8", band) == []
+    assert D._piece_grams("Size: 10x10cm / 2개 / 150g", band) == [] and D._piece_grams("중량 1~1000g", band) == []
+
+
+def test_a_candles_row_takes_a_stated_weight_up_to_its_own_ratio():
+    """50003353's plausible product_weight_g max_ratio 5 (2026-12-10): Vermeer's 603 g rose over the 140 g default is
+    taken (3x refused it); 750 g still refused; a row without the key keeps MAX_RATIO."""
+    candles = next(r for r in load_table()["rows"] if r["category_id"] == "50003353")
+    default = {"central": 140, "low": 80, "high": 250, "source": "category_default"}
+    fields = {"product_weight_g": dict(default)}
+
+    def stated(g):
+        return {"product_weight_g": {"value": {"min": g, "max": g}, "source": "description_image", "confidence": 4}}
+    out, taken = D.merge_fields(fields, stated(603), candles["plausible"])
+    assert taken == ["product_weight_g"] and out["product_weight_g"]["value"]["max"] == 603
+    out, taken = D.merge_fields(fields, stated(750), candles["plausible"])
+    assert not taken and out["product_weight_g"]["compared"]["rejected"] == "far_above_today"
+    out, taken = D.merge_fields(fields, stated(603), {"product_weight_g": {"min": 10, "max": 3000}})
+    assert not taken

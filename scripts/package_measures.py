@@ -128,6 +128,8 @@ def check_row(row: dict[str, Any]) -> None:
         try:
             if name not in FIELDS or not 0 < band["min"] < band["max"]:
                 raise CategoryDefaultsInvalid(f"{where}: plausible {name} must be a field with 0 < min < max")
+            if "max_ratio" in band and not (isinstance(band["max_ratio"], (int, float)) and band["max_ratio"] >= 1):
+                raise CategoryDefaultsInvalid(f"{where}: plausible {name} max_ratio must be a number >= 1")
         except (KeyError, TypeError):
             raise CategoryDefaultsInvalid(f"{where}: plausible {name} needs numbers min, max") from None
     base = row.get("baselines")
@@ -161,9 +163,12 @@ def check_row(row: dict[str, Any]) -> None:
         named = f"{where} kind {kind.get('kind')}"
         if not kind.get("kind") or not kind.get("basis") or set(kind) - {"kind", "match", "alone", "unless",
                                                                           "strong", "always", "lofts", "fields",
-                                                                          "basis", "spec"}:
+                                                                          "basis", "spec", "pick_one"}:
             raise CategoryDefaultsInvalid(f"{named}: needs kind, match, fields and basis (alone, unless, strong, "
-                                          "always, lofts, spec optional)")
+                                          "always, lofts, spec, pick_one optional)")
+        pick = kind.get("pick_one")
+        if pick is not None and not (isinstance(pick, str) and re.compile(pick).groups >= 1):
+            raise CategoryDefaultsInvalid(f"{named}: pick_one must be a regular expression with a count as group 1")
         spec = kind.get("spec")
         if spec is not None and not (isinstance(spec, dict) and spec and all(
                 isinstance(k, str) and isinstance(v, str) for k, v in spec.items())):
@@ -302,9 +307,26 @@ def default_kind(row: Mapping[str, Any], title: str | None, variant_name: str | 
             if has("match", t) and own_lofts < 2 and alike:
                 return dict(kind)
             continue
+        if _picks_one(kind, t, v, siblings):
+            continue
         if (has("match", t) or has("match", v) or _spec_says(kind, spec_rows)) and not blocked:
             return dict(kind)
     return None
+
+
+def _picks_one(kind: Mapping[str, Any], title: str, variant: str, siblings: Sequence[str | None] | None) -> bool:
+    """The kind's `pick_one` (a pattern whose group 1 is a count, 2026-12-10, 50003353 seller_set "[2-9]종") is all
+    the title's `match` says and the listing has exactly that many distinct variants: N designs to choose one of,
+    not a set of N (Lemier 12172901116 "같이살 개 6종", one dog of 6 by its option, went to Gifts at a set's 250 g).
+    Never with a set's word in the title (세트, 선물세트, set) or a `match` in the variant's own words."""
+    pattern, match = kind.get("pick_one"), kind.get("match")
+    if not pattern or not match or not siblings or re.search(match, variant or ""):
+        return False
+    found = re.search(pattern, title or "")
+    if not found or re.search(r"세트|셋트|(?i:set)", title or ""):
+        return False
+    rest = re.sub(pattern, " ", title or "")
+    return re.search(match, rest) is None and len({s for s in siblings if s}) == int(found.group(1))
 
 
 def _spec_says(kind: Mapping[str, Any], spec_rows: Sequence[Mapping[str, Any]] | None) -> bool:

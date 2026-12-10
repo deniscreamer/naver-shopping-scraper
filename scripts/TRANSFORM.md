@@ -320,7 +320,9 @@ published, SKUs and prices equal on 201 of 201 variants):
   (구매대행 in the specs / notice / delivery policy), `description_mentions_gifts` (이벤트 / 사은품 rows are hidden,
   the description still promises 사은품 / 증정), `variants_capped` ("486 -> 100": more combinations than the
   shop's cap; the first ones are offered, in stock and cheaper first, one row per option value first so every
-  value stays on sale; not held). `description_ko` and `description_images` (the seller's boilerplate out, see
+  value stays on sale; not held; a shop with `ShopRules.cap_every_value` (Choux, 2026-12-10: 4 of Dear My Candle
+  12129241184's 8 scents were gone when the rows were picked by new pairs only) takes a value of any axis not offered
+  yet before more pairs whenever the pairs' pick leaves one out; golf keeps the pairs' pick). `description_ko` and `description_images` (the seller's boilerplate out, see
   Description; what was cut in `description_dropped`) are carried for the later stages (not in `texts` yet).
 - **Pilot 20 (2026-11-06)**: a variant carries `today_dispatch` (the seller's todayDispatch per variant: one of two
   may ship today); a tag every value starts with ("[당일출고]") and a "(선택)" in front of an option name are left out

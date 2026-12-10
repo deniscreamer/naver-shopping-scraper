@@ -718,7 +718,9 @@ sidecar moved nothing that day (145 products without one, none with a stated wei
 Absurd values are never taken (`compared.rejected`; `refused` on the composition that stood in): a statement
 outside the field's band (the operator's `plausible` in category_measures.json, else the profile's, else the
 core's: weight 10 g - 200 kg, a side up to 3 m), any value above the band or more than 3x today's value
-(`far_above_today`: a misread "45.5kg", another product). The band's lower side is for statements only: a
+(`far_above_today`: a misread "45.5kg", another product; a row's `plausible` field may carry its own `max_ratio`:
+candles 50003353 take a stated product weight up to 5x, 700 g over the figure's 140 g, since table version 44,
+2026-12-10: Vermeer's 603 g rose and NOO's 620 g vase had been refused). The band's lower side is for statements only: a
 composition under it is a small set, not a misread (three clubs). A stated packed weight under the product's
 weight is taken all the same; when that product weight is the seller's own (4-5) the field carries `flags:
 ["below_contents"]` (a box weighs at least what is in it: two statements of the seller, the operator decides); since
@@ -777,7 +779,10 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
 - **the description images**: `description_measures.PIECE_G` (Naver leaf -> the piece's band in grams) reads a gram
   weight under 무게 / 중량 / 용량 / weight / volume, by a size ("S size 45g", "SIZE ...cm/110g") or before the sizes
   ("150g / 폭5cm"), or alone under its label row ("Weight" over "320g 내외", "무게(g)" over "• 뽀글곰 ±155"; two
-  values under it are a set's parts: none; 2026-12-10, the Sculptural pilot); several weights the page does not bind to the variants (a set's parts, shapes, the brand's other
+  values under it are a set's parts: none; 2026-12-10, the Sculptural pilot); with no unit under the size row
+  ("Dimensions / 10 x 10 x 9 cm" over "Weight / 635": Vermeer; a golf shaft's "중량 / 95" has no size row over it),
+  after a name with or without the slash ("마멋캔들 52g 폭3.5cm", never "세트 300g 폭8cm"), after a "Size:" row's sides
+  ("Size: 지름 .. 높이8/125g"), under "캔들 중량 (±g)" (2026-12-10, the Sculptural 100 review); several weights the page does not bind to the variants (a set's parts, shapes, the brand's other
   sizes) give none (`one_piece_weight`); "BOX SIZE a X b X c" is the package in any category;
 - **the kind's default**: a kind is also read from the product's spec rows (a kind's `spec` {label: pattern}: 형태:
   컨테이너형 says a jar its title may not), and from a contents line naming a seller's set of candles, in the typed
@@ -791,7 +796,9 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
   priced a 70 ml jar's set of 12 at $364 for $314). By the title the two now read 158 of 241 jars of the sources'
   cards; the other cards they read are diffusers, oils and accessories the screen or their Naver leaf drops, and one
   topper the jar words keep out; none of the shop's sculptural candles; 자캔들 / 병캔들 only after a jar's or a bottle's own
-  word, mini never 미니안개 (a design), seller_set never 원플원 nor 12종 택 1. A jar titled only by its wax weight
+  word, mini never 미니안개 (a design), seller_set never 원플원 nor 12종 택 1, nor a title's N종
+  over exactly N variants with no set word (`pick_one`, `package_measures._picks_one`, version 44: one design of N to
+  choose, Lemier 12172901116's 6 dogs had gone to Gifts at a set's 250 g), and seller_set also by "2pSET". A jar titled only by its wax weight
   ("소이캔들 460g") stays kindless: its stated weight gives the package, the section it was collected for its placement.
   At version 41 one live product moved: Siwolhyang's 3 oz tin 9406349177, a small jar, 550 g -> 250 g;
 - a buy-n offer ("2+1 ... 2개구매시1개더드림") is no pack (`PACK_OFFER`): one order is one piece;
