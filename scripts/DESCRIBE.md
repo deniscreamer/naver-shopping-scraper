@@ -31,7 +31,7 @@ the answer needs the sources compared and the clubs added up ("Which model" belo
 
 - **Before** (`packet`): what is sold goes first (the facts and the options of the variants we publish, the free
   required choices; a multi-pack's "Pieces per order: n", the product's `pack`, 2026-11-28: the buyer receives n,
-  said in the intro and listed in `included` where the profile has it; the system prompt unchanged), then the English the shop already shows (title, brand, spec rows, option values: the
+  said in the intro and listed in `included` where the profile has it; in a shop that sells a pack in sets of whole packs (`shop_pricing.set_rule`, Choux, 2026-12-10) "One pack holds n pieces" and never what one order brings, the store's "You receive ..." line says that; the system prompt unchanged), then the English the shop already shows (title, brand, spec rows, option values: the
   description names the product as its title does; the spec rows are the prepared ones, the seller's after the
   owner's corrections in `<shop>/specs_by_owner.json`, so run `translate.py <shop> --offline` before; a template row
   the owner has not corrected reaches the description: 12748958200 / 12748958492 say men's, 2026-11-18), then the seller's typed text and the OCR blocks of the

@@ -2421,3 +2421,17 @@ def test_a_jar_wax_outside_the_limits_keeps_the_kinds_own_raise():
     piece_package(ov, row, "미니 캔들 20g 6개", [""])
     got = ov["variants"][0]["package"]["package_weight_g"]
     assert got.get("source") == "category_default" or got["parts"]["packing_g"] != 100
+
+
+def test_choux_candles_reviewed_but_the_unpiloted_sections_draft():
+    """50003353 (the owner 2026-12-10): reviewed after Christmas and Jar Candles; a product placed only in a section
+    without a pilot yet is DRAFT, one also in a reviewed section is not (Christmas candles sit in two sections)."""
+    import transform_shops
+    candles = rules_for("chouxcandles").category("50003353")
+    assert candles.reviewed and transform_shops.reviewed("chouxcandles", "50003353")
+    assert candles.draft_leaves == ("sculptural-candles", "pillar-taper-candles", "gifts")
+    draft = lambda *leaves: transform_shops.draft_leaf("chouxcandles", "50003353", list(leaves))   # noqa: E731
+    assert draft("sculptural-candles") and draft("gifts") and draft("pillar-taper-candles", "gifts")
+    assert not draft("jar-candles") and not draft("christmas")
+    assert not draft("christmas", "sculptural-candles") and not draft("gifts", "jar-candles")
+    assert not draft() and not draft(None)

@@ -89,7 +89,9 @@ class CategoryRules:
                                          # states none or both, decided by its sizes (the section); a value it cannot
                                          # read holds the product size_unmapped
     draft_leaves: tuple[str, ...] = ()    # a section not reviewed yet in a reviewed category: a product placed there is
-                                         # created DRAFT (50002796's men's section, 2026-11-21), until the owner's word
+                                         # created DRAFT (50002796's men's section, 2026-11-21), until the owner's word;
+                                         # a product also placed in a reviewed section is not (2026-12-10: Choux's
+                                         # Christmas candles sit in sculptural / gifts / pillars as well)
     variant_screen: tuple[str, ...] = ()  # the codes of listing_title_rules.json whose words in a variant's option
                                          # value hold the product (off_section_variant): a long-sleeve top sold with
                                          # 반팔 variants (2026-11-21, the tops pilot: 5418772209, 5751294772)
@@ -377,11 +379,13 @@ RULES = {
                                       # 2026-12-08: 47 live products had them as a note only)
                                       free_choices=True,
                                       # a maker's firm name is no brand: its brand the shop's products state
-                                      maker_brand=True),
-                                      # reviewed False: new products DRAFT; the Christmas section's 207 were
-                                      # activated on the owner's word 2026-12-08, Jar Candles' 24 pilot products
-                                      # 2026-12-09; the flag is the whole category's, so it stays False while
-                                      # other sections still go by a pilot and the owner's review
+                                      maker_brand=True,
+                                      # the owner 2026-12-10: reviewed after the Christmas section (207 activated
+                                      # 2026-12-08) and the Jar Candles job (88 drafts activated 2026-12-09); new
+                                      # products of those two sections go ACTIVE, the sections without a pilot yet
+                                      # stay DRAFT until the owner's word on their review
+                                      reviewed=True,
+                                      draft_leaves=("sculptural-candles", "pillar-taper-candles", "gifts")),
         }),
 }
 
@@ -410,12 +414,16 @@ def rules_for(shop: str | StoreId) -> ShopRules:
 
 
 def draft_leaf(shop: str | StoreId, category_id: str | None, leaves: list[str]) -> bool:
-    """A product placed in a section of the category that is not reviewed yet (`draft_leaves`): created DRAFT."""
+    """A product placed only in sections of the category not reviewed yet (`draft_leaves`): created DRAFT.
+
+    A product placed in a reviewed section as well is not (2026-12-10: 211 of Choux's Christmas products sit in a
+    sculptural, gifts or pillar section too; the Christmas review covered them)."""
     try:
         rules = rules_for(shop).categories.get(str(category_id))
     except ShopRulesMissing:
         return False
-    return bool(rules and set(rules.draft_leaves) & set(leaves))
+    placed = {x for x in leaves if x}
+    return bool(rules and placed and placed <= set(rules.draft_leaves))
 
 
 def reviewed(shop: str | StoreId, category_id: str | None) -> bool:

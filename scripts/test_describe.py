@@ -1175,6 +1175,17 @@ def test_a_multi_pack_says_its_pieces_per_order():
     assert pkt["parts"]["pack"].startswith("Pieces per order: 2") and "1+1" not in pkt["parts"]["pack"]
 
 
+def test_a_pack_sold_in_sets_never_says_what_one_order_brings():
+    """2026-12-10 (Pray 5866192445, "One order brings 2 jars" under the store's "You receive 2, 4 or 6 pieces"): in a
+    shop that sells a pack in sets of whole packs the packet gives the pack's count, never an order's."""
+    fx = load("13627933340")
+    prepared = {**fx["prepared"], "shop": "chouxcandles", "source": {**fx["prepared"]["source"], "category_id": "50003353"},
+                "product": {**fx["prepared"]["product"], "pack": {"count": 2, "from": "title 1+1"}}}
+    pkt = D.packet(prepared, fx["translated"], fx["blocks"], None, "Choux Candles")
+    assert pkt["parts"]["pack"].startswith("One pack holds 2 pieces") and "Never write how many" in pkt["parts"]["pack"]
+    assert "Pieces per order" not in pkt["message"]
+
+
 # ---- the rangefinders' pilot of 30 (50002814), 2026-11-30 -----------------------------------------------------------
 
 def test_a_rangefinder_box_of_eight_keeps_its_list():

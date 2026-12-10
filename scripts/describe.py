@@ -42,6 +42,7 @@ import time
 from typing import Any, Collection
 
 import power
+import shop_pricing
 import shop_stores
 import shopify_payload as sp
 from shop_files import append_line, locked
@@ -505,8 +506,15 @@ def packet(prepared: dict[str, Any], translated: dict[str, Any], blocks: list[di
         add("sold", "One configuration, as the title says.")
     if pack := product.get("pack"):                    # a multi-pack (2026-11-28, the owner: sold as listed)
         n = int(pack["count"])
-        add("pack", f"Pieces per order: {n}. The buyer receives {n} of the item in one order: say so in the "
-            f"intro, and list the {n} pieces in `included` when the lists have it.")
+        if shop_pricing.set_rule(str(prepared.get("shop") or ""), prepared["source"].get("category_id")):
+            # 2026-12-10: a shop that sells a pack in sets of whole packs (set_pricing; Pray 5866192445 "One order
+            # brings 2 jars" under "You receive 2, 4 or 6 pieces"): the store's line above says what one order brings
+            add("pack", f"One pack holds {n} pieces: say so in the intro, and list the {n} pieces in `included` when "
+                "the lists have it. Never write how many pieces or packs one order brings: the store states it above "
+                "the description (the buyer picks a set of whole packs).")
+        else:
+            add("pack", f"Pieces per order: {n}. The buyer receives {n} of the item in one order: say so in the "
+                f"intro, and list the {n} pieces in `included` when the lists have it.")
     add("origin", f"Origin: made in {country}" if country else "Origin: do not state")
     add("hints", *[HINTS[c] for c in HINTS if c in notes])
     if free:

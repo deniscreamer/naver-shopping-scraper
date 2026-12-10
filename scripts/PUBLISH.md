@@ -57,7 +57,8 @@ to every sales channel of the store but the shop's `Shopify.skip_channels` (Chou
 reaches new sends; 2026-11-24: an activation publishes the product on every channel of that day too, and
 `--channels` puts the live products already in the store onto a channel they miss, data and ledger untouched). Draft first (2026-11-16): a create in a Naver category
 not marked reviewed (`transform_shops.reviewed`) is DRAFT, still published to the channels, so it shows once
-activated; the ledger row stays `published` with `store_status: DRAFT` (only when not ACTIVE), so dedupe, the lenses,
+activated (in a reviewed category, a product placed only in sections without a reviewed pilot yet, `draft_leaves`, is
+DRAFT too; one also placed in a reviewed section is not, 2026-12-10: Choux's Christmas candles sit in two sections); the ledger row stays `published` with `store_status: DRAFT` (only when not ACTIVE), so dedupe, the lenses,
 store_diff and the job's stages see it as published; an update of a draft sends no `status` (one activated in the
 admin stays live); the status is outside `output` and the digest, so nothing is sent again for it; one line in `shops/<shop>/publish/published.jsonl` (product id, handle,
 photos by hash, admin link, `pricing`: the rule's version, `prices_usd`: the lowest and the highest variant price; rows
