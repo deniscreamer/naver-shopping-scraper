@@ -3119,3 +3119,84 @@ def test_a_jar_set_outside_the_bands_is_read_as_before_the_set_rule(monkeypatch)
         parts = v["package"]["package_weight_g"]["parts"]
         assert (parts["wax_g"], parts["vessel_g"], parts["vessel"]) == (90, 38, "tin")
         assert parts["piece_from"] != "parts_sum" and "other_parts_g" not in parts
+
+
+def _scent(leaf="50003356", kind=None):
+    """A Choux Home Scents variant's default package (2026-12-11, table version 46)."""
+    row = transform._measures_row(leaf)
+    k = next((x for x in row.get("kinds") or [] if x["kind"] == kind), None) if kind else None
+    version = package_measures.row_version(transform._measures_table(), row)
+    return row, {"variants": [{"options_ko": [], "package": {
+        n: package_measures.default_field(row, k, version, n) for n in transform.FIELDS}}]}
+
+
+def test_a_home_scents_tablet_and_refill_weigh_their_own_grams():
+    """2026-12-11 (Home Scents, PIECE_G (2, 1500)): a wax tablet's and a refill's grams are the product's there, never
+    a candle's gift (transform._OWN_G_NOT_SCENT); a gift, an oil or a count still are not; the candles unchanged."""
+    row, ov = _scent(kind="potpourri")                          # a title's weight raises the default only (as a
+    piece_package(ov, row, "[산타마리아노벨라]포푸리 백 300g (리필용)", [""])        # candle's)
+    got = ov["variants"][0]["package"]["package_weight_g"]
+    assert got["value"]["max"] == 400 and got["parts"]["piece_from"] == "title"      # 300 g + the kind's 100 g
+    row, ov = _scent(kind="potpourri")
+    piece_package(ov, row, "[산타마리아노벨라]포푸리 백 100g (리필용)", [""])        # under the 150 g default: kept
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+    row, ov = _scent("50003357", kind="wax_tablet")
+    piece_package(ov, row, "AN.J 빈티지 크리스마스 왁스 타블렛 100g", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["value"]["max"] == 140    # 100 g + 40 g
+    for title in ("석고방향제 250g 증정", "프래그런스 오일 300g 추가"):
+        row, ov = _scent()
+        piece_package(ov, row, title, [""])
+        assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default", title
+    row, ov = _piece()                                           # a candle's tablet stays its gift
+    piece_package(ov, row, "트리 캔들 왁스 타블렛 300g", [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+
+
+@pytest.mark.parametrize("leaf, kind, title, piece, made", [
+    # one digit of grams (2026-12-11, the review: _OWN_G_SCENT / _PIECE_TIMES_SCENT): a pack's 8 g sachet, a 3 g tag
+    ("50002677", "sachet", "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개) 옷장 차량용 방향제", 8, 23),       # 11489761520
+    ("50003356", "perfume_tag",
+     "[선물세트] 르미에 블랙 페이퍼 방향제 포맨 차량용·옷장용 종이 디퓨저 우드앤허브, 3g, 5개", 3, 11),  # 12305565236
+    # a pack of tablets: the tablet is the product (_ADD_ON_SCENT), never a candle's gift
+    ("50003357", "wax_tablet", "왁스 타블렛 30gx4개", 30, 70),
+])
+def test_a_home_scents_packs_piece_is_its_own_grams(leaf, kind, title, piece, made):
+    """2026-12-11 (Home Scents, PIECE_G (2, 1500)): a multi-pack's piece from its stated grams, one digit too, plus the
+    kind's packing (pack_of multiplies it later), not the kind's default piece; the candles' row skips them."""
+    row, ov = _scent(leaf, kind=kind)
+    piece_package(ov, row, title, [""])
+    got = ov["variants"][0]["package"]["package_weight_g"]
+    assert (got["parts"]["piece_g"], got["parts"]["piece_from"], got["value"]["max"]) == (piece, "title", made)
+    row, ov = _piece()
+    piece_package(ov, row, title, [""])
+    assert ov["variants"][0]["package"]["package_weight_g"]["source"] == "category_default"
+
+
+def test_a_one_variant_home_scent_counts_its_titles_bare_pack():
+    """The probe's trap (2026-12-11): Lumie 11659514170 '르미에 아이엠퍼퓸택 종이 방향제 2개 ...', one variant
+    '아이엠퍼퓸택', is two tags in one carton (pack 2), not one tag a piece; with a second variant the title's 2개 is
+    not read."""
+    title = "르미에 아이엠퍼퓸택 종이 방향제 2개 실내용 차량용 걸이형 냄새제거 페이퍼 디퓨저"
+    row, ov = _scent(kind="perfume_tag")
+    ov["variants"][0]["options_ko"] = ["아이엠퍼퓸택"]
+    transform._packs(ov, title, "50003356")
+    v = ov["variants"][0]
+    assert v["pack"] == {"count": 2, "from": "title 2개"} and v["package"]["product_weight_g"]["central"] == 20
+    row, ov = _scent(kind="perfume_tag")
+    ov["variants"] = [{**ov["variants"][0], "options_ko": [name]} for name in ("아이엠퍼퓸택", "블랙체리")]
+    transform._packs(ov, title, "50003356")
+    assert not any(v.get("pack") for v in ov["variants"])
+
+
+def test_a_home_scents_pack_is_multiplied_up_to_the_rows_own_max():
+    """2026-12-11: _packs reads the row's `pack.max` (24 on the home-scent rows, PACK_MAX 10 elsewhere): a 15-pack of
+    18 g sachets is fifteen in one carton, no multi_pack_large; a 25-pack keeps one piece's package, noted over 24."""
+    row, ov = _scent(kind="sachet")
+    notes = transform._packs(ov, "사쉐방향제 샤쉐방향제 18g x 15P 샤쉐 옷장디퓨저", "50003356")
+    v = ov["variants"][0]
+    assert v["pack"]["count"] == 15 and [n["code"] for n in notes] == ["multi_pack"]
+    assert v["package"]["product_weight_g"]["central"] == 15 * 15       # the kind's 15 g piece (the probe 2026-12-11)
+    row, ov = _scent(kind="sachet")
+    notes = transform._packs(ov, "사쉐방향제 18g x 25P 샤쉐", "50003356")
+    assert [n["code"] for n in notes] == ["multi_pack", "multi_pack_large"] and "over 24" in notes[1]["detail"]
+    assert ov["variants"][0]["package"]["product_weight_g"]["central"] == 15

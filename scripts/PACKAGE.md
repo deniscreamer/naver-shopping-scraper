@@ -751,6 +751,14 @@ comes first ("1개" / 단품 sells one); the title's when the variant counts not
 `"unit": "set"` (50002788, 50002670, 50002783, 50002787): their N개 / N팩 / N개입 count clubs, so only "1+1" is
 read there ("로마로 ... 아이언 7+1 세트", 13673389621, is seven irons and a wedge, one set; 2026-11-28, the review),
 and only when the variant names no clubs (13699940318's "52도... +56도... (2개세트)" is one set of two wedges).
+A row may read counts of its own (its optional `pack` block, `words`, `package_measures.PACK_ROW_WORDS`; 2026-12-11,
+Choux Home Scents, whose sellers write a pack as the candles' do not): `light_g` a one-digit weight's count ("8gx5개"
+Presh 11489761520, "3g, 5개" Lumie 12305565236), `comma_g` a comma between the weight and the count (", 15g, 6개"
+Aronica 9031140868), `p` a count in P ("40G 2P세트" 12669131693, "15P"; never "2pSET", a letter after it), and
+`title_bare` (`PACK_ALONE_WORDS`, the probe of 2026-12-11) a bare N개 right after the piece's word in the title, read
+only when the product sells one variant naming no count (`pack_count(..., alone=True)`: Lumie 11659514170 "종이 방향제
+2개", one variant "아이엠퍼퓸택", is two tags; never "할로겐전구 2개", "답례품 2개+2개", "10개 이상"); the candles'
+row reads none of them, so no candle moved.
 
 `transform._packs` (after the measures) gives the variant `pack` {count, from} and the note `multi_pack` (never a
 hold). In a piece row `pack_of` makes the package n pieces in one carton: the product weight x n, the package
@@ -758,7 +766,8 @@ weight + (n - 1) x the product (one carton's overhead), the box's shortest side 
 category default's box of table version 28 or later (`WALLED_SINCE`: the item as folded plus about 1 cm of wall a
 side, `BOX_WALL_MM` 10) stacks the n pieces inside one set of walls, n x (side - 20 mm) + 20 mm (2026-11-28, the
 review: 13331021498's two tops in 50002796's 31 x 26 x 5 cm box are 31 x 26 x 8 cm, not 10; the insulated kind's
-10 cm becomes 18, not 20); an older default (50002793's 27, the shoes', the stand bag's) and a composed side are
+10 cm becomes 18, not 20; a side no thicker than its two walls, 20 mm or less, stacks whole: a home scent's 20 mm
+sachet or 8 mm paper tag, 2026-12-11, had given a negative side); an older default (50002793's 27, the shoes', the stand bag's) and a composed side are
 multiplied whole; a seller's packed weight is kept (raised to at least n x the product), his packed box is kept
 (a notice's, or a description box under its "PACKAGE" label: `kind` packed, 2026-12-10; any other description box
 stacks as a side);
@@ -766,7 +775,8 @@ each changed field carries `pack` {count, one}. Heal Creek 11146858238's soft co
 cm. In a set row the
 package stays one set's and the variant's `pack.boxes` is n: `shop_pricing.quote` prices n boxes (5684497984's two
 full sets: two boxes of $742.90). Above 10 pieces the package is not multiplied (note `multi_pack_large`, for the
-review). The product carries `pack` when every variant has the same count (the title then says "2-Pack":
+review); a row's `pack.max` raises it for that row (`pack_max`; Home Scents 24, 2026-12-11: a 15-pack of 18 g sachets,
+"18g x 15P" 2354838725, is fifteen in one carton; a 48-pack of tags stays wholesale, one piece's package). The product carries `pack` when every variant has the same count (the title then says "2-Pack":
 TRANSLATION.md). Measured 2026-11-28 on the shop's 5,064 products: 7 change, all by a title's "1+1" (5627070774,
 13227297211, 13094035472, 5684497984, 13375788729 live; 11146858238 withdrawn and held; 13331021498 held
 size_unmapped); none is resent until the owner's word. Measured again 2026-11-28 after the walls and the boundaries
@@ -775,7 +785,7 @@ $10 lower: 13227297211 (live, 43 variants $169 -> $159, 10 -> 8 cm), 13331021498
 5627070774 (live, 20 -> 18 cm, $179 kept) and 13094035472 (live, 12 -> 10 cm, $169 kept); no other product, pack
 count or dedupe group moves (7825655039's "1+1기획" now counts 2: withdrawn and held, no variants).
 
-## One piece, the source of the sets (2026-12-06, candles 50003353)
+## One piece, the source of the sets (2026-12-06, candles 50003353; 2026-12-11, Home Scents)
 
 A shop that makes sets of one Naver product (PRICE.md "Sets", Choux Candles) prices them from one piece: the row of
 `category_measures.json` is one piece as packed for a shared carton, and `set_pricing.carton` makes the set's box and
@@ -898,6 +908,27 @@ At the change 3 live products moved (9718342214 by its title's 630 g, 4826013542
 now a pack): not resent, the owner decides. The sides stay the
 kind's. At the change, 53 live products: 49 lighter (a 50 g candle 110 g), 4 heavier; 2 prices fell
 $5-15, the rest unchanged (light candles bill by volume).
+
+**Home Scents (2026-12-11, table version 46, Choux Candles; the owner's yes on the section, the package defaults
+the agent's).** The six leaves of solid home fragrance (50003356, 50000968, 50003357, 50002677, 50002682, 50006997,
+`shop_pricing.CHOUX_HOME_SCENTS`) have one row each, the same numbers in all six (the leaves mix the same goods): one
+piece for a shared carton, the row's own fields a plaster tablet or figure (60 g, 12 x 9 x 4 cm, 100 g packed), kinds
+read in this order: seller_set (the whole set's fields, 150 g, 300 g packed, 20 x 15 x 9 cm), sachet (15 g, 30 g
+packed, 13 x 9 x 2 cm; before the tag: Lumie 10985519513's "퍼퓸 사쉐 ... 종이디퓨저" is a sachet), perfume_tag (10 g,
+18 g packed, 12 x 7 x 0.8 cm), solid (a rubber or gel block in its cup, 50 g), potpourri (150 g, 18 x 13 x 7 cm),
+wax_tablet (70 g, 110 g packed, 12 x 8 x 3 cm). Written from the agent's offline draft (research/home-scents,
+2026-12-10), then restamped the same day from the live probe of 2026-12-11 (research/home-scents/probe.md,
+a1_from_probe.json: Ion 5200183412 and 6961958091, Toanne 13170703338, Noo 3416345590 and 3464370020, Presh
+11489761520, Lumie 10985519513 and 11659514170 read through listing tabs, their description images OCR'd): the
+plaster's own fields, seller_set, sachet, perfume_tag and wax_tablet moved, solid and potpourri kept (no page of them
+read: SMN's are gone); still confidence 1, version 46, to restamp from the pilots of 5 and 30 (ONBOARDING.md E4). `PIECE_G` reads a piece of 2-1500 g there (a 3 g paper tag to a potpourri box), and a wax tablet's
+or a refill's own grams count as the product's ("포푸리 백 100g (리필용)", "왁스 타블렛 ... 100g"), never a candle's gift
+as on the candles' row (`transform._OWN_G_NOT_SCENT`, `_ADD_ON_SCENT`; a gift, an add-on, an oil, a sample or a count
+still never); the title's and the variant's readers there take a piece of one digit of grams too ("(8gx5개)" PRESH
+11489761520 -> 8 g, ", 3g, 5개" Lumie 12305565236 -> 3 g; `transform._OWN_G_SCENT`, `_PIECE_TIMES_SCENT`, 2026-12-11, the
+review: they had billed a 5-pack as 5 x the kind's default piece). Packs: the row's `pack` block (above, "A multi-pack": light_g, comma_g, p, title_bare; max 24). Priced offline
+on the probe's boxes (probe.md "Price check", the eight pages): every smallest set $119-174, under the $185 cap, the
+probe moving a price $0-10; Lumie's tag counted as 2 is $124-134 for 10 where one tag a piece was $164.
 
 ### A candle in a vessel (`jar_measures.py`, table version 43, the owner 2026-12-09)
 

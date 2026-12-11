@@ -1,6 +1,6 @@
 {
  "format": "listing-title-rules/1",
- "about": "Per Naver leaf category, title words that leave a listing row out before its page is read (listing_filter.Screen; the owner, 2026-11-11: what the shop's section does not sell). Matched on the title NFKC-normalized, lower case and without spaces; notFollowedBy / notPrecededBy as in listing_exclusions.json. Studied on the listings of 2026-11-11: 515 titles of 50002787 (46 of 56 that do not fit, none that fits), 351 of 50002788 (3 of 23 beside the rentals the shared file already drops). A rule may list `unless` words: any of them in the title and the rule does not apply. A rule names its code, which is the row's reason (title:<code>). 50002788 since 2026-11-14 is lenient (the owner: never lose a real product): only what is certainly not a set is left out (1,817 past titles: 5 left out, 3 published, the folding one-club products, no set; junior sets are not left out: no other job collects them, review_suspects.py lists them); the doubtful ones are published and listed by review_suspects.py. 50002670 (2026-11-14, women's iron sets): loose heads and shafts, a single iron (단품 with no set word) and a men's set (남성 with no women's word); a set whose gender no word states is left to placement (held).; a used or refurbished set (중고, 리퍼; 2026-11-15). 50002783 (2026-11-15, wedge sets; 670 titles of 골프 웨지 세트): loose heads and a wedge without its shaft, accessories (covers, grips, training aids, sharpeners), chippers, a used set, and a single wedge (웨지 with no set word or count; the owner: sets only). 2026-11-15, the visual lenses on 661 published junior sets (scripts/LENSES.md): toys, adult sets and two not-golf products added to 50002787's words (each measured on all 796 collected rows of the category, no real junior club hit); photo-only misfits stay for the lenses. 50002784 (2026-11-18, chippers; 1,260 titles of 골프 치퍼 and 치퍼 by price slices, 482 out): not-golf goods filed under chippers (garden wood chippers and their blades, air chisels, kitchen choppers, poker chips, bags), clothes and shoes, accessories and training aids, a putter with no chipper word (the owner: a double-sided chipper-putter stays), a wedge with no chipper or chipping word, and other clubs (irons, an agency's putters and hybrids keyworded 치퍼); every word checked on all 1,260 titles, no chipper hit; the review of 2026-11-18 (2,558 distinct titles of 18 queries by price slices) found 13 chipper listings wrongly out (아이언그레이, TUG019 / TUG071 keyword titles, a chipping putter, CH809 38°) and misfits kept: the escapes now take 칩퍼 / 치핑 / the PGM and World Eagle chipper codes / a 25-45° loft, and new rules leave out a club with no chipper word (drivers, woods, hybrids), an agency's hand-치퍼 titles without chipper evidence (agency_club) and a used club (used); every changed row read, no chipper lost. 2026-11-18, the review of the 100-chipper scroll: a loose chipper head or shaft (parts, as 50002670; 950 distinct titles, only the Acer XK head 12409532747 out). A rule may instead list `requires`: groups of words, each group needing one of its words in the title (2026-11-19). 50002797 (2026-11-19, women's golf knit cardigans; the owner): a women's word (여성, 여자, ladies, women) and a knit word (니트, 가디건, 카디건, knit, cardigan), and only cardigans: a title without 가디건 / 카디건 / cardigan is left out (pullovers, vests, sweaters, 2-piece sets, a padded jumper filed under knits); measured on the 96 titles of the listing 여성 골프 니트 가디건 (the scouts' sample, 2026-11-19): 30 kept, 63 not_womens, 3 not_cardigan (2-piece sets, a zip-up with no cardigan word); every kept title a women's cardigan; 우먼 (어뉴 우먼 ... 가디건) is not in the owner's women's words and is left out. 2026-11-20 (knit wave 1 review): jacket_no_knit, a jacket or windbreaker word with no 니트 / knit (a polyester windbreaker passed on 가디건 alone); on the wave's 108 titles it leaves out that one, the 14 knit zip-ups named 자켓 / 바람막이 / 점퍼 stay. 2026-11-30: the same rules (and the stop words) also screen the collected page's own name in a job, right after collect (listing_filter.Screen.page_title_hit, job.py page_title_step): a word only the page names closes the product as not_taken with the same reason (13086232982: '[중고]' only on the page). 50002819 (2026-12-01, Character & Novelty Headcovers, the agent's on the owner's delegation): a character or novelty word and a cover and a club word required, the famous third-party characters left out unless the title says a license or names a licensee golf brand (`character_ip`; its `page_evidence` and `licensors` are read by transform.py's character_license_unknown hold, never here), keyrings, ball markers and other non-covers, kids' toy sets and used covers out; read on the 99 saved titles of the leaf, not on a probe (a captcha stopped it): to measure before the pilot of 30.",
+ "about": "Per Naver leaf category, title words that leave a listing row out before its page is read (listing_filter.Screen; the owner, 2026-11-11: what the shop's section does not sell). Matched on the title NFKC-normalized, lower case and without spaces; notFollowedBy / notPrecededBy as in listing_exclusions.json. Studied on the listings of 2026-11-11: 515 titles of 50002787 (46 of 56 that do not fit, none that fits), 351 of 50002788 (3 of 23 beside the rentals the shared file already drops). A rule may list `unless` words: any of them in the title and the rule does not apply. A rule names its code, which is the row's reason (title:<code>). 50002788 since 2026-11-14 is lenient (the owner: never lose a real product): only what is certainly not a set is left out (1,817 past titles: 5 left out, 3 published, the folding one-club products, no set; junior sets are not left out: no other job collects them, review_suspects.py lists them); the doubtful ones are published and listed by review_suspects.py. 50002670 (2026-11-14, women's iron sets): loose heads and shafts, a single iron (단품 with no set word) and a men's set (남성 with no women's word); a set whose gender no word states is left to placement (held).; a used or refurbished set (중고, 리퍼; 2026-11-15). 50002783 (2026-11-15, wedge sets; 670 titles of 골프 웨지 세트): loose heads and a wedge without its shaft, accessories (covers, grips, training aids, sharpeners), chippers, a used set, and a single wedge (웨지 with no set word or count; the owner: sets only). 2026-11-15, the visual lenses on 661 published junior sets (scripts/LENSES.md): toys, adult sets and two not-golf products added to 50002787's words (each measured on all 796 collected rows of the category, no real junior club hit); photo-only misfits stay for the lenses. 50002784 (2026-11-18, chippers; 1,260 titles of 골프 치퍼 and 치퍼 by price slices, 482 out): not-golf goods filed under chippers (garden wood chippers and their blades, air chisels, kitchen choppers, poker chips, bags), clothes and shoes, accessories and training aids, a putter with no chipper word (the owner: a double-sided chipper-putter stays), a wedge with no chipper or chipping word, and other clubs (irons, an agency's putters and hybrids keyworded 치퍼); every word checked on all 1,260 titles, no chipper hit; the review of 2026-11-18 (2,558 distinct titles of 18 queries by price slices) found 13 chipper listings wrongly out (아이언그레이, TUG019 / TUG071 keyword titles, a chipping putter, CH809 38°) and misfits kept: the escapes now take 칩퍼 / 치핑 / the PGM and World Eagle chipper codes / a 25-45° loft, and new rules leave out a club with no chipper word (drivers, woods, hybrids), an agency's hand-치퍼 titles without chipper evidence (agency_club) and a used club (used); every changed row read, no chipper lost. 2026-11-18, the review of the 100-chipper scroll: a loose chipper head or shaft (parts, as 50002670; 950 distinct titles, only the Acer XK head 12409532747 out). A rule may instead list `requires`: groups of words, each group needing one of its words in the title (2026-11-19). 50002797 (2026-11-19, women's golf knit cardigans; the owner): a women's word (여성, 여자, ladies, women) and a knit word (니트, 가디건, 카디건, knit, cardigan), and only cardigans: a title without 가디건 / 카디건 / cardigan is left out (pullovers, vests, sweaters, 2-piece sets, a padded jumper filed under knits); measured on the 96 titles of the listing 여성 골프 니트 가디건 (the scouts' sample, 2026-11-19): 30 kept, 63 not_womens, 3 not_cardigan (2-piece sets, a zip-up with no cardigan word); every kept title a women's cardigan; 우먼 (어뉴 우먼 ... 가디건) is not in the owner's women's words and is left out. 2026-11-20 (knit wave 1 review): jacket_no_knit, a jacket or windbreaker word with no 니트 / knit (a polyester windbreaker passed on 가디건 alone); on the wave's 108 titles it leaves out that one, the 14 knit zip-ups named 자켓 / 바람막이 / 점퍼 stay. 2026-11-30: the same rules (and the stop words) also screen the collected page's own name in a job, right after collect (listing_filter.Screen.page_title_hit, job.py page_title_step): a word only the page names closes the product as not_taken with the same reason (13086232982: '[중고]' only on the page). 50002819 (2026-12-01, Character & Novelty Headcovers, the agent's on the owner's delegation): a character or novelty word and a cover and a club word required, the famous third-party characters left out unless the title says a license or names a licensee golf brand (`character_ip`; its `page_evidence` and `licensors` are read by transform.py's character_license_unknown hold, never here), keyrings, ball markers and other non-covers, kids' toy sets and used covers out; read on the 99 saved titles of the leaf, not on a probe (a captcha stopped it): to measure before the pilot of 30. Choux Candles Home Scents (2026-12-11, the six leaves 50003356, 50000968, 50003357, 50002677, 50002682, 50006997, the same rules each, `together`): solid home fragrance only (the owner 2026-12-06): liquids (diffusers, refill liquid, sprays, mists, oils, perfume, any ml), car-only fresheners, warmers, lamps and bulbs, candles (the Candles section's), matches and lighters, incense, candle tools, plants and decor props out; a solid whose keywords name a diffuser, a car or a candle stays (석고방향제, 사쉐, 퍼퓸택, 고체, 왁스방향제 ...); the three leaves of every kind of decor or favour (50000968, 50003357, 50006997) also require a home-scent word. Read on the 193 distinct saved titles of the six leaves (the catalog survey and the saved store pages), not on a probe (the live probe stopped at a login gate): 74 kept, 119 left out, no fit left out; to measure again on the pilot of 5's listing.",
  "categories": {
   "50002787": [
    {
@@ -7558,15 +7558,2310 @@
      }
     ]
    }
+  ],
+  "50003356": [
+   {
+    "code": "liquid",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a liquid is not shipped (the owner 2026-12-06): a reed or stone diffuser and its oil, a refill liquid, a room or fabric spray, a mist, an oil, perfume, any volume in ml; a solid whose keywords name a diffuser stays (석고방향제 ... 디퓨저, 고체 디퓨저, 퍼퓸 사쉐 ... 종이디퓨저, 퍼퓸택 ... 페이퍼 디퓨저, 사쉐 ... 향수 향). An oil for plaster ('프래그런스 오일 ... 아로마 석고 실내 방향제 10ml') names no 석고방향제 and is left out.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제"
+    ],
+    "tokens": [
+     {
+      "text": "디퓨저",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "디퓨져",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리필액",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스프레이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미스트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "오일",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "향수",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "spray",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "diffuser",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "0ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "1ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "2ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "3ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "4ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "5ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "6ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "7ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "8ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "9ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "car_freshener",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "unless": [
+     "옷장",
+     "서랍",
+     "신발장",
+     {
+      "text": "실내",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "차",
+       "차량"
+      ]
+     }
+    ],
+    "tokens": [
+     {
+      "text": "차량용",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "차량방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "자동차방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "카프레쉬너",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "송풍구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "car",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "warmer_lamp",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle warmer, a lamp or its bulb (mains 220V, power_ok=() holds one anyway): 워머 (never '워머용' / '워머전용', a melt for one), 램프, 전구, 할로겐; 13 warmers and warmer sets of 50003357 and Pray's '할로겐전구 5개 220V 35W'.",
+    "tokens": [
+     {
+      "text": "워머",
+      "notFollowedBy": [
+       "용",
+       "전용"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "램프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "할로겐",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "무드등",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "candle",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle is the Candles section's (50003353, not joined: the owner 2026-12-11, Q4): NOO's porcelain-shaped 향초 filed as 50000968, Pray's jars and warmer sets in 50003357, a diffuser + candle set; a home scent whose keywords name a candle shop or a candle stays (석고방향제, 사쉐, 왁스방향제 ...).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "향초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "양초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캔들",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "candle",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): matches and lighters are never shipped abroad (the owner 2026-12-07, ShopNShip; fire_starters.py): '허니플라밍고 미니성냥', '프레쉬 Well-Matched Matches 성냥', a lighter or igniter; one sold beside a home scent is a set, kept (fire_starters.py notes it).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "성냥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "matches",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "티",
+       "하이",
+       "드"
+      ]
+     },
+     {
+      "text": "점화기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "not_a_scent",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): goods of these leaves that are no home fragrance: an incense stick and its holder (incense is open with ShopNShip, PLAN.md section 0: out until answered), candle care tools (snuffer, wick trimmer, wick dipper), air plants (이오난사), dummy books and photo props, a wooden decor tree, a dehumidifier.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "인센스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "incense",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "스너퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅트리머",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅디퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "이오난사",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "모형책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "가짜책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "촬영소품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "우드트리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   }
+  ],
+  "50000968": [
+   {
+    "code": "liquid",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a liquid is not shipped (the owner 2026-12-06): a reed or stone diffuser and its oil, a refill liquid, a room or fabric spray, a mist, an oil, perfume, any volume in ml; a solid whose keywords name a diffuser stays (석고방향제 ... 디퓨저, 고체 디퓨저, 퍼퓸 사쉐 ... 종이디퓨저, 퍼퓸택 ... 페이퍼 디퓨저, 사쉐 ... 향수 향). An oil for plaster ('프래그런스 오일 ... 아로마 석고 실내 방향제 10ml') names no 석고방향제 and is left out.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제"
+    ],
+    "tokens": [
+     {
+      "text": "디퓨저",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "디퓨져",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리필액",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스프레이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미스트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "오일",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "향수",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "spray",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "diffuser",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "0ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "1ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "2ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "3ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "4ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "5ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "6ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "7ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "8ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "9ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "car_freshener",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "unless": [
+     "옷장",
+     "서랍",
+     "신발장",
+     {
+      "text": "실내",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "차",
+       "차량"
+      ]
+     }
+    ],
+    "tokens": [
+     {
+      "text": "차량용",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "차량방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "자동차방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "카프레쉬너",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "송풍구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "car",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "warmer_lamp",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle warmer, a lamp or its bulb (mains 220V, power_ok=() holds one anyway): 워머 (never '워머용' / '워머전용', a melt for one), 램프, 전구, 할로겐; 13 warmers and warmer sets of 50003357 and Pray's '할로겐전구 5개 220V 35W'.",
+    "tokens": [
+     {
+      "text": "워머",
+      "notFollowedBy": [
+       "용",
+       "전용"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "램프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "할로겐",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "무드등",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "candle",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle is the Candles section's (50003353, not joined: the owner 2026-12-11, Q4): NOO's porcelain-shaped 향초 filed as 50000968, Pray's jars and warmer sets in 50003357, a diffuser + candle set; a home scent whose keywords name a candle shop or a candle stays (석고방향제, 사쉐, 왁스방향제 ...).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "향초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "양초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캔들",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "candle",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): matches and lighters are never shipped abroad (the owner 2026-12-07, ShopNShip; fire_starters.py): '허니플라밍고 미니성냥', '프레쉬 Well-Matched Matches 성냥', a lighter or igniter; one sold beside a home scent is a set, kept (fire_starters.py notes it).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "성냥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "matches",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "티",
+       "하이",
+       "드"
+      ]
+     },
+     {
+      "text": "점화기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "not_a_scent",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): goods of these leaves that are no home fragrance: an incense stick and its holder (incense is open with ShopNShip, PLAN.md section 0: out until answered), candle care tools (snuffer, wick trimmer, wick dipper), air plants (이오난사), dummy books and photo props, a wooden decor tree, a dehumidifier.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "인센스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "incense",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "스너퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅트리머",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅디퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "이오난사",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "모형책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "가짜책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "촬영소품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "우드트리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "no_scent_word",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a leaf that holds every kind of decor or favour (기타장식용품, 기타아로마/캔들용품, 돌잔치용품/답례품) gives only a title that names a home scent; measured on its saved titles: every plaster, wax tablet, sachet and potpourri there names one (석고방향 without 제, Toanne 13165409351; 왁스 오너먼트, SMN 13848406603).",
+    "requires": [
+     [
+      "방향제",
+      "석고",
+      "사쉐",
+      "샤쉐",
+      "사셰",
+      "타블렛",
+      "타블릿",
+      "왁스",
+      "포푸리",
+      "퍼퓸택",
+      "탈취제",
+      "향기주머니",
+      "향주머니",
+      "sachet",
+      "potpourri"
+     ]
+    ]
+   }
+  ],
+  "50003357": [
+   {
+    "code": "liquid",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a liquid is not shipped (the owner 2026-12-06): a reed or stone diffuser and its oil, a refill liquid, a room or fabric spray, a mist, an oil, perfume, any volume in ml; a solid whose keywords name a diffuser stays (석고방향제 ... 디퓨저, 고체 디퓨저, 퍼퓸 사쉐 ... 종이디퓨저, 퍼퓸택 ... 페이퍼 디퓨저, 사쉐 ... 향수 향). An oil for plaster ('프래그런스 오일 ... 아로마 석고 실내 방향제 10ml') names no 석고방향제 and is left out.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제"
+    ],
+    "tokens": [
+     {
+      "text": "디퓨저",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "디퓨져",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리필액",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스프레이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미스트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "오일",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "향수",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "spray",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "diffuser",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "0ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "1ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "2ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "3ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "4ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "5ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "6ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "7ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "8ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "9ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "car_freshener",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "unless": [
+     "옷장",
+     "서랍",
+     "신발장",
+     {
+      "text": "실내",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "차",
+       "차량"
+      ]
+     }
+    ],
+    "tokens": [
+     {
+      "text": "차량용",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "차량방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "자동차방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "카프레쉬너",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "송풍구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "car",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "warmer_lamp",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle warmer, a lamp or its bulb (mains 220V, power_ok=() holds one anyway): 워머 (never '워머용' / '워머전용', a melt for one), 램프, 전구, 할로겐; 13 warmers and warmer sets of 50003357 and Pray's '할로겐전구 5개 220V 35W'.",
+    "tokens": [
+     {
+      "text": "워머",
+      "notFollowedBy": [
+       "용",
+       "전용"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "램프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "할로겐",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "무드등",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "candle",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle is the Candles section's (50003353, not joined: the owner 2026-12-11, Q4): NOO's porcelain-shaped 향초 filed as 50000968, Pray's jars and warmer sets in 50003357, a diffuser + candle set; a home scent whose keywords name a candle shop or a candle stays (석고방향제, 사쉐, 왁스방향제 ...).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "향초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "양초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캔들",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "candle",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): matches and lighters are never shipped abroad (the owner 2026-12-07, ShopNShip; fire_starters.py): '허니플라밍고 미니성냥', '프레쉬 Well-Matched Matches 성냥', a lighter or igniter; one sold beside a home scent is a set, kept (fire_starters.py notes it).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "성냥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "matches",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "티",
+       "하이",
+       "드"
+      ]
+     },
+     {
+      "text": "점화기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "not_a_scent",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): goods of these leaves that are no home fragrance: an incense stick and its holder (incense is open with ShopNShip, PLAN.md section 0: out until answered), candle care tools (snuffer, wick trimmer, wick dipper), air plants (이오난사), dummy books and photo props, a wooden decor tree, a dehumidifier.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "인센스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "incense",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "스너퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅트리머",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅디퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "이오난사",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "모형책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "가짜책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "촬영소품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "우드트리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "no_scent_word",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a leaf that holds every kind of decor or favour (기타장식용품, 기타아로마/캔들용품, 돌잔치용품/답례품) gives only a title that names a home scent; measured on its saved titles: every plaster, wax tablet, sachet and potpourri there names one (석고방향 without 제, Toanne 13165409351; 왁스 오너먼트, SMN 13848406603).",
+    "requires": [
+     [
+      "방향제",
+      "석고",
+      "사쉐",
+      "샤쉐",
+      "사셰",
+      "타블렛",
+      "타블릿",
+      "왁스",
+      "포푸리",
+      "퍼퓸택",
+      "탈취제",
+      "향기주머니",
+      "향주머니",
+      "sachet",
+      "potpourri"
+     ]
+    ]
+   }
+  ],
+  "50002677": [
+   {
+    "code": "liquid",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a liquid is not shipped (the owner 2026-12-06): a reed or stone diffuser and its oil, a refill liquid, a room or fabric spray, a mist, an oil, perfume, any volume in ml; a solid whose keywords name a diffuser stays (석고방향제 ... 디퓨저, 고체 디퓨저, 퍼퓸 사쉐 ... 종이디퓨저, 퍼퓸택 ... 페이퍼 디퓨저, 사쉐 ... 향수 향). An oil for plaster ('프래그런스 오일 ... 아로마 석고 실내 방향제 10ml') names no 석고방향제 and is left out.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제"
+    ],
+    "tokens": [
+     {
+      "text": "디퓨저",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "디퓨져",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리필액",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스프레이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미스트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "오일",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "향수",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "spray",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "diffuser",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "0ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "1ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "2ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "3ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "4ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "5ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "6ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "7ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "8ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "9ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "car_freshener",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "unless": [
+     "옷장",
+     "서랍",
+     "신발장",
+     {
+      "text": "실내",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "차",
+       "차량"
+      ]
+     }
+    ],
+    "tokens": [
+     {
+      "text": "차량용",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "차량방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "자동차방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "카프레쉬너",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "송풍구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "car",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "warmer_lamp",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle warmer, a lamp or its bulb (mains 220V, power_ok=() holds one anyway): 워머 (never '워머용' / '워머전용', a melt for one), 램프, 전구, 할로겐; 13 warmers and warmer sets of 50003357 and Pray's '할로겐전구 5개 220V 35W'.",
+    "tokens": [
+     {
+      "text": "워머",
+      "notFollowedBy": [
+       "용",
+       "전용"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "램프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "할로겐",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "무드등",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "candle",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle is the Candles section's (50003353, not joined: the owner 2026-12-11, Q4): NOO's porcelain-shaped 향초 filed as 50000968, Pray's jars and warmer sets in 50003357, a diffuser + candle set; a home scent whose keywords name a candle shop or a candle stays (석고방향제, 사쉐, 왁스방향제 ...).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "향초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "양초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캔들",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "candle",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): matches and lighters are never shipped abroad (the owner 2026-12-07, ShopNShip; fire_starters.py): '허니플라밍고 미니성냥', '프레쉬 Well-Matched Matches 성냥', a lighter or igniter; one sold beside a home scent is a set, kept (fire_starters.py notes it).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "성냥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "matches",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "티",
+       "하이",
+       "드"
+      ]
+     },
+     {
+      "text": "점화기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "not_a_scent",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): goods of these leaves that are no home fragrance: an incense stick and its holder (incense is open with ShopNShip, PLAN.md section 0: out until answered), candle care tools (snuffer, wick trimmer, wick dipper), air plants (이오난사), dummy books and photo props, a wooden decor tree, a dehumidifier.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "인센스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "incense",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "스너퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅트리머",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅디퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "이오난사",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "모형책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "가짜책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "촬영소품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "우드트리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   }
+  ],
+  "50002682": [
+   {
+    "code": "liquid",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a liquid is not shipped (the owner 2026-12-06): a reed or stone diffuser and its oil, a refill liquid, a room or fabric spray, a mist, an oil, perfume, any volume in ml; a solid whose keywords name a diffuser stays (석고방향제 ... 디퓨저, 고체 디퓨저, 퍼퓸 사쉐 ... 종이디퓨저, 퍼퓸택 ... 페이퍼 디퓨저, 사쉐 ... 향수 향). An oil for plaster ('프래그런스 오일 ... 아로마 석고 실내 방향제 10ml') names no 석고방향제 and is left out.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제"
+    ],
+    "tokens": [
+     {
+      "text": "디퓨저",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "디퓨져",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리필액",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스프레이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미스트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "오일",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "향수",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "spray",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "diffuser",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "0ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "1ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "2ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "3ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "4ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "5ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "6ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "7ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "8ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "9ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "car_freshener",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "unless": [
+     "옷장",
+     "서랍",
+     "신발장",
+     {
+      "text": "실내",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "차",
+       "차량"
+      ]
+     }
+    ],
+    "tokens": [
+     {
+      "text": "차량용",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "차량방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "자동차방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "카프레쉬너",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "송풍구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "car",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "warmer_lamp",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle warmer, a lamp or its bulb (mains 220V, power_ok=() holds one anyway): 워머 (never '워머용' / '워머전용', a melt for one), 램프, 전구, 할로겐; 13 warmers and warmer sets of 50003357 and Pray's '할로겐전구 5개 220V 35W'.",
+    "tokens": [
+     {
+      "text": "워머",
+      "notFollowedBy": [
+       "용",
+       "전용"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "램프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "할로겐",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "무드등",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "candle",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle is the Candles section's (50003353, not joined: the owner 2026-12-11, Q4): NOO's porcelain-shaped 향초 filed as 50000968, Pray's jars and warmer sets in 50003357, a diffuser + candle set; a home scent whose keywords name a candle shop or a candle stays (석고방향제, 사쉐, 왁스방향제 ...).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "향초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "양초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캔들",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "candle",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): matches and lighters are never shipped abroad (the owner 2026-12-07, ShopNShip; fire_starters.py): '허니플라밍고 미니성냥', '프레쉬 Well-Matched Matches 성냥', a lighter or igniter; one sold beside a home scent is a set, kept (fire_starters.py notes it).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "성냥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "matches",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "티",
+       "하이",
+       "드"
+      ]
+     },
+     {
+      "text": "점화기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "not_a_scent",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): goods of these leaves that are no home fragrance: an incense stick and its holder (incense is open with ShopNShip, PLAN.md section 0: out until answered), candle care tools (snuffer, wick trimmer, wick dipper), air plants (이오난사), dummy books and photo props, a wooden decor tree, a dehumidifier.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "인센스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "incense",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "스너퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅트리머",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅디퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "이오난사",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "모형책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "가짜책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "촬영소품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "우드트리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   }
+  ],
+  "50006997": [
+   {
+    "code": "liquid",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a liquid is not shipped (the owner 2026-12-06): a reed or stone diffuser and its oil, a refill liquid, a room or fabric spray, a mist, an oil, perfume, any volume in ml; a solid whose keywords name a diffuser stays (석고방향제 ... 디퓨저, 고체 디퓨저, 퍼퓸 사쉐 ... 종이디퓨저, 퍼퓸택 ... 페이퍼 디퓨저, 사쉐 ... 향수 향). An oil for plaster ('프래그런스 오일 ... 아로마 석고 실내 방향제 10ml') names no 석고방향제 and is left out.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제"
+    ],
+    "tokens": [
+     {
+      "text": "디퓨저",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "디퓨져",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "리필액",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "스프레이",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "미스트",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "오일",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "향수",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "spray",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "diffuser",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "0ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "1ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "2ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "3ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "4ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "5ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "6ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "7ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "8ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "9ml",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "car_freshener",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "unless": [
+     "옷장",
+     "서랍",
+     "신발장",
+     {
+      "text": "실내",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "차",
+       "차량"
+      ]
+     }
+    ],
+    "tokens": [
+     {
+      "text": "차량용",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "차량방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "자동차방향제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "카프레쉬너",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "송풍구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "car",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "warmer_lamp",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle warmer, a lamp or its bulb (mains 220V, power_ok=() holds one anyway): 워머 (never '워머용' / '워머전용', a melt for one), 램프, 전구, 할로겐; 13 warmers and warmer sets of 50003357 and Pray's '할로겐전구 5개 220V 35W'.",
+    "tokens": [
+     {
+      "text": "워머",
+      "notFollowedBy": [
+       "용",
+       "전용"
+      ],
+      "notPrecededBy": []
+     },
+     {
+      "text": "램프",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "전구",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "할로겐",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "무드등",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "candle",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a candle is the Candles section's (50003353, not joined: the owner 2026-12-11, Q4): NOO's porcelain-shaped 향초 filed as 50000968, Pray's jars and warmer sets in 50003357, a diffuser + candle set; a home scent whose keywords name a candle shop or a candle stays (석고방향제, 사쉐, 왁스방향제 ...).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "향초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "양초",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "캔들",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "candle",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     }
+    ]
+   },
+   {
+    "code": "fire_starter",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): matches and lighters are never shipped abroad (the owner 2026-12-07, ShopNShip; fire_starters.py): '허니플라밍고 미니성냥', '프레쉬 Well-Matched Matches 성냥', a lighter or igniter; one sold beside a home scent is a set, kept (fire_starters.py notes it).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "성냥",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "matches",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "라이터",
+      "notFollowedBy": [],
+      "notPrecededBy": [
+       "티",
+       "하이",
+       "드"
+      ]
+     },
+     {
+      "text": "점화기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "not_a_scent",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): goods of these leaves that are no home fragrance: an incense stick and its holder (incense is open with ShopNShip, PLAN.md section 0: out until answered), candle care tools (snuffer, wick trimmer, wick dipper), air plants (이오난사), dummy books and photo props, a wooden decor tree, a dehumidifier.",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "인센스",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "incense",
+      "notFollowedBy": [],
+      "notPrecededBy": [],
+      "boundary": "latin-word"
+     },
+     {
+      "text": "스너퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅트리머",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "윅디퍼",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "이오난사",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "모형책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "가짜책",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "촬영소품",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "우드트리",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "no_scent_word",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a leaf that holds every kind of decor or favour (기타장식용품, 기타아로마/캔들용품, 돌잔치용품/답례품) gives only a title that names a home scent; measured on its saved titles: every plaster, wax tablet, sachet and potpourri there names one (석고방향 without 제, Toanne 13165409351; 왁스 오너먼트, SMN 13848406603).",
+    "requires": [
+     [
+      "방향제",
+      "석고",
+      "사쉐",
+      "샤쉐",
+      "사셰",
+      "타블렛",
+      "타블릿",
+      "왁스",
+      "포푸리",
+      "퍼퓸택",
+      "탈취제",
+      "향기주머니",
+      "향주머니",
+      "sachet",
+      "potpourri"
+     ]
+    ]
+   }
   ]
  },
  "together": {
-  "about": "2026-11-21 (the owner's decision): a job of the key category also takes listing rows of these categories (one shop section, Women's Windbreakers): Naver files the same garment under either. Each row is screened by its own category's rules and goes through every stage as its own category.",
+  "about": "2026-11-21 (the owner's decision): a job of the key category also takes listing rows of these categories (one shop section, Women's Windbreakers): Naver files the same garment under either. Each row is screened by its own category's rules and goes through every stage as its own category. 2026-12-11 (Choux Candles Home Scents, the owner's yes on PLAN.md Q4): the six leaves of solid home fragrance (50003356, 50000968, 50003357, 50002677, 50002682, 50006997) one job, written both ways: one section Home Scents, one dedupe group, each product screened, priced and placed as its own leaf; the candles (50003353) not joined.",
   "50002798": [
    "50002799"
   ],
   "50002799": [
    "50002798"
+  ],
+  "50003356": [
+   "50000968",
+   "50003357",
+   "50002677",
+   "50002682",
+   "50006997"
+  ],
+  "50000968": [
+   "50003356",
+   "50003357",
+   "50002677",
+   "50002682",
+   "50006997"
+  ],
+  "50003357": [
+   "50003356",
+   "50000968",
+   "50002677",
+   "50002682",
+   "50006997"
+  ],
+  "50002677": [
+   "50003356",
+   "50000968",
+   "50003357",
+   "50002682",
+   "50006997"
+  ],
+  "50002682": [
+   "50003356",
+   "50000968",
+   "50003357",
+   "50002677",
+   "50006997"
+  ],
+  "50006997": [
+   "50003356",
+   "50000968",
+   "50003357",
+   "50002677",
+   "50002682"
   ]
  },
  "default_leaf": {

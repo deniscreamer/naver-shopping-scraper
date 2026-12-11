@@ -191,6 +191,12 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
 - A pack's piece times its count after the "g" (Honey Flamingo 8895581188 "(7개입)", 2026-12-10, the Sculptural 100
   review): "중량:23gX7개입", "23gx7" -> 161 g with its count 7, the 23 g piece on a pack of 7
   (`description_measures._PIECE_VALUES`, `transform._pack_piece_facts`).
+- A home scent's own grams in its title or variant (Choux Home Scents, 2026-12-11, the six leaves of
+  `shop_pricing.CHOUX_HOME_SCENTS`, PIECE_G (2, 1500)): a wax tablet or a refill is the product there, never a
+  candle's gift ("포푸리 백 100g (리필용)" 8595938334, "1221 왁스 타블렛", "왁스 타블렛 30gx4개") -> its grams count
+  (`transform._OWN_G_NOT_SCENT`, a pack's piece `_ADD_ON_SCENT`); a piece of one digit of grams too ("(8gx5개)" PRESH
+  11489761520 -> 8 g a sachet, ", 3g, 5개" Lumie 12305565236 -> 3 g a tag; `transform._OWN_G_SCENT`,
+  `_PIECE_TIMES_SCENT`); a gift, an add-on, an oil or a sample still not. The candles' rows unchanged.
 - A box under its label (Honey Flamingo, 2026-12-10, the Sculptural 100 review): "PACKAGE" alone over "138  x 81  x 40
   (mm)" (8895581188, its pack of 7 inside) and "105  x 105  x 77 (mm)" (13762507811) -> the package's three sides, kept
   whole on a pack (`description_measures._labelled_box`, kind packed; candles only). Not "PACKAGE" over "기본패키지" or
@@ -336,6 +342,12 @@ Code: `transform.options_and_variants`.
   In a piece row an a+b counts only as a promotion (b <= a <= 4); in a club row only "1+1" counts ("아이언 7+1 세트",
   13673389621, is one set of seven irons and a wedge), and not when the variants name the clubs ("1+1 ... MG4 웨지
   세트" with "(2개세트)" values, 13699940318).
+  A row's own count words and max (`pack` block, 2026-12-11, Choux Home Scents, the six leaves): a one-digit weight's
+  count ("8gx5개" PRESH 11489761520, "3g, 5개" Lumie 12305565236), a comma before the count (", 15g, 6개" Aronica
+  9031140868), N P ("40G 2P세트" 12669131693, "18g x 15P"; never "2PSET", "3Pcs") (`package_measures.PACK_ROW_WORDS`),
+  and a bare N개 after the piece's word in the title of a one-variant product (the probe of 2026-12-11: Lumie
+  11659514170 "종이 방향제 2개", one variant "아이엠퍼퓸택", is two tags; `PACK_ALONE_WORDS` title_bare); up to 24 pieces in one carton there (`pack.max`, `package_measures.pack_max`, read by `transform._packs`; PACK_MAX 10
+  elsewhere).
 - Apparel sizes, the size_unmapped review (2026-11-24; [SIZES.md](SIZES.md) "How to use"): halfclub's one-combination
   listings write the one variant's colour and size in one fact ("선택하기: Dark Navy/090", 12487907002, 13291281940,
   13684467368): a size with a number is the fact's size (`apparel_sizes.single_joined`), a letter alone still holds;

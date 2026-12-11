@@ -213,6 +213,12 @@ prepared product's `source.section` keep the section the product was collected f
   (Sculptural Candles). Gifts stays the product type. Measured on the shop: 118 sets moved, none left a section (104
   + Sculptural, 9 + Jar, 5 + Tapers).
 
+- **Home Scents** (2026-12-11, the owner's yes, research/home-scents PLAN.md Q2): the six leaves of solid home
+  fragrance (50003356, 50000968, 50003357, 50002677, 50002682, 50006997) are one section, `home-scents` ("Home
+  Scents", `CC_HOME_SCENTS`), no split (sachets and tablets together), its parent the section itself (the profile
+  writes no parent tag); a home scent collected for the tab's `christmas` or `gifts` section goes there as well
+  (`source_leaves`). The collection chouxcandles-home-scents existed, empty.
+
 The candles split by `kind`, the measures row's kind (`package_measures.default_kind`, the words the owner approved
 for the measures), written by the transform where `CategoryRules.kind_attribute` asks. `attributes.KIND` has no
 words, so no other category states it. A seller's set every variant names wins over the title's kind ("크리스마스 미니

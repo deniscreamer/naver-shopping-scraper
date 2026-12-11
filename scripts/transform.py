@@ -93,11 +93,11 @@ from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CON
 from naver_variants import choose_variants
 from package_measures import (CategoryDefaultsInvalid, count_band, count_kind, current_bands, current_defaults,
                               default_field, default_kind, load_table, lofts, off_count, on_scale, pack_count, pack_of,
-                              package_kind, row_unit, row_version, PACK_MAX)
+                              pack_max, package_kind, row_unit, row_version)
 from spec_variants import (check_specs, hide_title_model_rows, title_cut, title_lofts_not_sold, title_one_variant,
                            title_variant_tail, title_word_unproven)
 from review_clean import clean_reviews, cut_battery_in_box
-from shop_pricing import set_rule
+from shop_pricing import CHOUX_HOME_SCENTS, set_rule
 from shop_types import (CollectedLine, PreparedAddon, PreparedImage, PreparedPack, PreparedPersonalization,
                         PreparedProduct, PreparedRating, PreparedSource, PreparedVariant)
 from transform_shops import CategoryRules, ShopRules
@@ -2217,6 +2217,11 @@ _OWN_G = re.compile(r"(?<![\d.,])(\d{2,4})\s*g(?![a-zA-Z])")    # a variant's "4
 # a weight beside a gift or an add-on word is not the candle's ("왁스타블렛 30g 증정", "오일 10g 추가"; the review
 # 2026-12-08)
 _OWN_G_NOT = re.compile(r"증정|추가|사은|리필|오일|타블렛|샘플|[x×*]\s*\d", re.I)
+# 2026-12-11, Choux Home Scents (shop_pricing.CHOUX_HOME_SCENTS, PIECE_G (2, 1500)): there a wax tablet and a refill
+# are the product, never a candle's gift ("[산타마리아노벨라]1221 왁스 타블렛 - 프리지아", "포푸리 백 100g (리필용)"
+# 8595938334, "리필용 사쉐"): their own grams count; a gift, an add-on, an oil, a sample or a count still do not
+SCENT_PIECES = frozenset(CHOUX_HOME_SCENTS)
+_OWN_G_NOT_SCENT = re.compile(r"증정|추가|사은|오일|샘플|[x×*]\s*\d", re.I)
 # a pack's piece: the weight the count follows ("570gx3개", "630gX3개", "570g 2개", "630g (6EA/BOX)"), or the one
 # weight beside a count of its own ("630g ... 1+1+1 총3개", "1+1+1 ... 150g"); never a total ("총 150g") nor an
 # add-on's (2026-12-09, the full Jar Candles job: Lumie's 3- and 6-jar sets carried one jar's package)
@@ -2224,25 +2229,37 @@ _PIECE_TIMES = re.compile(r"(?<![\d.,])(\d{2,4})\s*g\s*(?:[x×*]\s*\d|\d{1,2}\s*
                           re.I)
 _PACK_TOTAL_G = re.compile(r"총\s*\d{2,4}\s*g|\d{2,4}\s*g\s*(?:총|합)")
 _ADD_ON = re.compile(r"증정|추가|사은|리필|오일|타블렛|샘플")
+_ADD_ON_SCENT = re.compile(r"증정|추가|사은|오일|샘플")             # a home scent's (SCENT_PIECES), as _OWN_G_NOT_SCENT
+# 2026-12-11, the review: a home scent's piece may weigh one digit of grams (PIECE_G 2 g up: PRESH "(8gx5개)"
+# 11489761520, Lumie's paper tags ", 3g, 5개" 12305565236), so its readers take \d{1,4}, the same guards
+_OWN_G_SCENT = re.compile(r"(?<![\d.,])(\d{1,4})\s*g(?![a-zA-Z])")
+_PIECE_TIMES_SCENT = re.compile(
+    r"(?<![\d.,])(\d{1,4})\s*g\s*(?:[x×*]\s*\d|\d{1,2}\s*개|\s+\d{1,2}\s*개|\s*\(?\s*\d{1,2}\s*EA)", re.I)
+_PACK_TOTAL_G_SCENT = re.compile(r"총\s*\d{1,4}\s*g|(?<![\d.,])\d{1,4}\s*g\s*(?:총|합)")
 # a seller's set of named parts: "630g+스몰자 70g+컵캔들 150g" (9826059639) weighs their sum, never the first part
 _SUM_G = re.compile(r"\d{2,4}\s*g(?:\s*\+\s*[^+\d]{0,12}\d{2,4}\s*g)+")
 
 
-def _one_weight(text: str, lo: float, hi: float) -> float | None:
-    """The one weight a text states (in the band, several equal ones count once), None: none or two."""
-    found = {float(m.group(1)) for m in _OWN_G.finditer(text or "") if lo <= float(m.group(1)) <= hi}
+def _one_weight(text: str, lo: float, hi: float, scent: bool = False) -> float | None:
+    """The one weight a text states (in the band, several equal ones count once), None: none or two; a home scent's
+    (`scent`) from one digit of grams (_OWN_G_SCENT)."""
+    found = {float(m.group(1)) for m in (_OWN_G_SCENT if scent else _OWN_G).finditer(text or "")
+             if lo <= float(m.group(1)) <= hi}
     return found.pop() if len(found) == 1 else None
 
 
-def _pack_piece_g(t: str, title: str, lo: float, hi: float) -> tuple[float, str] | None:
+def _pack_piece_g(t: str, title: str, lo: float, hi: float, scent: bool = False) -> tuple[float, str] | None:
     """A multi-pack variant's piece weight -> (g, "variant_name" | "title"): the weight its count follows, else the
-    text's one weight (the variant's first); None when a text states a total or an add-on (_PACK_TOTAL_G, _ADD_ON)."""
+    text's one weight (the variant's first); None when a text states a total or an add-on (_PACK_TOTAL_G, _ADD_ON);
+    a home scent's (`scent`, SCENT_PIECES) by its own readers (_ADD_ON_SCENT, one digit of grams)."""
+    total, add_on, times = (_PACK_TOTAL_G_SCENT, _ADD_ON_SCENT, _PIECE_TIMES_SCENT) if scent \
+        else (_PACK_TOTAL_G, _ADD_ON, _PIECE_TIMES)
     for text, where in ((t, "variant_name"), (title, "title")):
-        if not text or _PACK_TOTAL_G.search(text) or _ADD_ON.search(text):
+        if not text or total.search(text) or add_on.search(text):
             continue
-        if (m := _PIECE_TIMES.search(text)) and lo <= float(m.group(1)) <= hi:
+        if (m := times.search(text)) and lo <= float(m.group(1)) <= hi:
             return float(m.group(1)), where
-        if (g := _one_weight(text, lo, hi)) is not None:
+        if (g := _one_weight(text, lo, hi, scent)) is not None:
             return g, where
     return None
 
@@ -2513,6 +2530,8 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
     lo, hi = limits["product_weight_g"]
     loose = [w for w in ov.get("stated_g") or [] if w > 0 and lo <= w <= hi]
     block, lines = row.get("vessel") or {}, list(lines or [])
+    scent = str(row.get("category_id")) in SCENT_PIECES       # a tablet or a refill is the product (2026-12-11)
+    own_g_not, own_g = (_OWN_G_NOT_SCENT, _OWN_G_SCENT) if scent else (_OWN_G_NOT, _OWN_G)
     specs = [f"{r.get('label_ko') or ''} {r.get('value_ko') or ''}" for r in ov.get("specs") or [] if isinstance(r, dict)] \
         or list(ov.get("spec_words") or [])
     # a set's parts summed, packed as a seller's set (_parts_sum, 2026-12-10, the Sculptural 100 review)
@@ -2525,7 +2544,7 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         pkg, prod = package.get("package_weight_g") or {}, package.get("product_weight_g") or {}
         if pkg.get("source") != "category_default" or "central" not in pkg:
             continue
-        counted = pack_count(row, title, t)
+        counted = pack_count(row, title, t, alone=len(texts) == 1)
         packed = bool(counted and counted[0] >= 2)  # _packs multiplies a piece's package: never a whole pack's weight
         kind = package_kind(row, package, title, t, texts)
         packing = default_field(row, kind, version, "package_weight_g")["central"] \
@@ -2565,7 +2584,7 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
                 "compared": {"value": pkg["central"], "source": "category_default", "confidence": 1}}}
             _set_box_floor(v, set_list, float(block.get("box_mm") or SET_BOX_MARGIN_MM))
             continue
-        if packed and not own and (piece := _pack_piece_g(t, title, lo, hi)
+        if packed and not own and (piece := _pack_piece_g(t, title, lo, hi, scent)
                                    or (_wax_of(t, title, lines, lo, hi) if jar else None)) and packing >= 0:
             # the piece's weight is the product's, so pack_of multiplies the piece and not the default (2026-12-09)
             g, where = piece
@@ -2592,11 +2611,11 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         # 캔들570g(캔들단품)", no description row to bind it; a pack's weight is never a piece's: `packed` above)
         # one weight alone, never beside an add-on word; the page's unbound weight still raises it (the review:
         # the max of the two, so an add-on's weight never hides the candle's)
-        found = [float(m.group(1)) for m in _OWN_G.finditer(t) if lo <= float(m.group(1)) <= hi]
-        said = found[0] if len(found) == 1 and not _OWN_G_NOT.search(t) else None
+        found = [float(m.group(1)) for m in own_g.finditer(t) if lo <= float(m.group(1)) <= hi]
+        said = found[0] if len(found) == 1 and not own_g_not.search(t) else None
         # the title's one weight when nothing else states one (2026-12-09: "아이엠캔들 600g" 7444407686, "르미에 캔들
         # 570g 블랙체리" 12304952365 sat on the 450 g default); a set's named parts, summed, raise its own
-        titled = _one_weight(title, lo, hi) if not packed and not _OWN_G_NOT.search(title or "") else None
+        titled = _one_weight(title, lo, hi, scent) if not packed and not own_g_not.search(title or "") else None
         summed = _sum_weight(title, lo, hi) if (kind or {}).get("kind") in _RAISE_ONLY_KINDS else None
         best = max([*loose, *([said] if said is not None else []), *([summed] if summed else [])], default=None)
         if best is None and titled is not None:
@@ -2687,17 +2706,19 @@ def _packs(ov: dict[str, Any], title: str, category_id: str | None) -> list[dict
     each variant's count (package_measures.pack_count) -> its `pack` {count, from} and, in a piece row, its package
     for n pieces in one carton (pack_of); in a set row (`unit: set`, the clubs) n sets ship as n boxes (`boxes`,
     shop_pricing.quote: 5684497984's "1+1" of two full sets). Never a hold: note multi_pack, multi_pack_large above
-    PACK_MAX (the package not multiplied). Runs after the measures, so the piece's package is the one multiplied."""
+    PACK_MAX, or the row's own `pack.max` (pack_max; the package not multiplied). Runs after the measures, so the
+    piece's package is the one multiplied."""
     row = _measures_row(category_id)
+    most = pack_max(row)
     said: dict[str, int] = {}
     large: list[str] = []
     for v in ov["variants"]:
-        got = pack_count(row, title, " / ".join(v.get("options_ko") or []))
+        got = pack_count(row, title, " / ".join(v.get("options_ko") or []), alone=len(ov["variants"]) == 1)
         if not got or got[0] < 2 or got[1].startswith("title ") and _after_a_gift(title, got[1][len("title "):]):
             continue
         n, where = got
-        v["pack"] = {"count": n, "from": where, **({"boxes": n} if row_unit(row) == "set" and n <= PACK_MAX else {})}
-        if n > PACK_MAX:
+        v["pack"] = {"count": n, "from": where, **({"boxes": n} if row_unit(row) == "set" and n <= most else {})}
+        if n > most:
             large.append(f"{n} ({where})")
         elif v.get("package"):
             v["package"] = pack_of(v["package"], n, row)
@@ -2705,7 +2726,7 @@ def _packs(ov: dict[str, Any], title: str, category_id: str | None) -> list[dict
     notes = [{"code": "multi_pack", "detail": ", ".join(
         f"{k}" + (f" x{c}" if c != len(ov["variants"]) else "") for k, c in said.items())[:200]}] if said else []
     if large:
-        notes.append({"code": "multi_pack_large", "detail": f"over {PACK_MAX}, the package of one: "
+        notes.append({"code": "multi_pack_large", "detail": f"over {most}, the package of one: "
                                                              + ", ".join(dict.fromkeys(large))[:150]})
     return notes
 
@@ -2860,7 +2881,7 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
         if str(category_id) in PIECE_G and facts_v is facts:
             facts_v = one_piece_weight(facts)        # several weights not bound: parts, shapes, other sizes
         if str(category_id) in PIECE_G:
-            facts_v = _pack_piece_facts(facts_v, row, title, v)
+            facts_v = _pack_piece_facts(facts_v, row, title, v, alone=len(ov["variants"]) == 1)
         weight_band = count_band(row, counts.get(id(v)))
         text = " ".join(v["options_ko"])
         own = [int(m.group(1)) for m in _PIECES_RE.finditer(text) if band[0] <= int(m.group(1)) <= band[1]]
@@ -2908,7 +2929,8 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
         f"{n} {c}/{len(ov['variants'])}" for n, c in sorted(taken.items()))}] + bind_notes
 
 
-def _pack_piece_facts(facts: dict[str, Any], row: dict[str, Any], title: str, v: dict[str, Any]) -> dict[str, Any]:
+def _pack_piece_facts(facts: dict[str, Any], row: dict[str, Any], title: str, v: dict[str, Any],
+                      alone: bool = False) -> dict[str, Any]:
     """A piece's "23g x 7" on a pack of 7 is the piece (2026-12-10, the Sculptural 100 review: Honey Flamingo
     8895581188 "5735 리필용 캔들 (7개입)", "중량:23gX7개입", was 161 g x 7 again in pack_of): when every stated
     product weight's count (`times`, read_rows) is the variant's pack count, each weight / its count. A "30g×7개입"
@@ -2916,7 +2938,7 @@ def _pack_piece_facts(facts: dict[str, Any], row: dict[str, Any], title: str, v:
     weights = facts.get("product_weights") or []
     if not weights or not all(f.get("times") for f in weights):
         return facts
-    got = pack_count(row, title, " / ".join(v.get("options_ko") or []))
+    got = pack_count(row, title, " / ".join(v.get("options_ko") or []), alone=alone)
     if not got or got[0] < 2 or got[1].startswith("title ") and _after_a_gift(title, got[1][len("title "):]) \
             or any(f["times"] != got[0] for f in weights):
         return facts

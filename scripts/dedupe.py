@@ -134,7 +134,8 @@ def title_pack(name: str | None, leaf: str, variants: list[str | None] | None = 
     from package_measures import pack_count
     row = _measures_rows().get(str(leaf))
     names: list[str | None] = list(variants) if variants else [None]
-    counts = {(got[0] if (got := pack_count(row, name, v)) else 1) for v in names}
+    counts = {(got[0] if (got := pack_count(row, name, v, alone=bool(variants) and len(names) == 1)) else 1)
+              for v in names}
     return counts.pop() if len(counts) == 1 else 1
 
 

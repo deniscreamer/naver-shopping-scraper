@@ -573,3 +573,41 @@ def test_a_product_the_owner_keeps_off_the_store_is_held(tmp_path):
     (shop / "held_by_owner.json").write_text(json.dumps({"entries": {"cc:naver:1:3": {"at": "2026-12-07"}}}))
     with pytest.raises(SystemExit, match="without a why"):
         PL.run("chouxcandles", str(tmp_path))
+
+
+# ---- Choux Home Scents (A3, 2026-12-11, the owner's yes, PLAN.md Q2): six leaves, one section, no split; the tab's
+# Christmas and Gifts added
+
+@pytest.mark.parametrize("leaf", ["50003356", "50000968", "50003357", "50002677", "50002682", "50006997"])
+@pytest.mark.parametrize("section, leaves", [
+    (None, ["home-scents"]),
+    ("home-scents", ["home-scents"]),
+    ("christmas", ["home-scents", "christmas"]),
+    ("gifts", ["home-scents", "gifts"]),
+])
+def test_home_scents_go_to_one_section(leaf, section, leaves):
+    source = {"category_id": leaf, **({"section": section} if section else {})}
+    scent = {"status": "ready", "key": "cc:naver:1:3", "source": source,
+             "product": {"variants": [{"sku": "a"}], "attributes": {}}}
+    got = PL.place(scent, profile_for("chouxcandles"))
+    assert got["status"] == "placed" and got["product_type"] == "Home Scents"
+    assert [x["leaf"] for x in got["leaves"]] == leaves
+    assert got["tags"][:2] == ["chouxcandles:leaf:home-scents", "chouxcandles:showcase"]
+
+
+def test_the_home_scent_leaves_agree_everywhere():
+    """One list of leaves in five files (no import between them): the price's sets, the placement, the transform
+    rules (not reviewed: DRAFT), the piece's band (PIECE_G) and the own-grams guard."""
+    import description_measures
+    import transform
+    from placement_rules import CC_HOME_SCENT_LEAVES
+    from shop_pricing import CHOUX_HOME_SCENTS
+    leaves = set(CHOUX_HOME_SCENTS)
+    assert set(CC_HOME_SCENT_LEAVES) == leaves == set(transform.SCENT_PIECES)
+    assert {k for k, band in description_measures.PIECE_G.items() if band == (2, 1500)} == leaves
+    rules = rules_for("chouxcandles").categories
+    for leaf in leaves:
+        r = rules[leaf]
+        assert (r.paid_variants, r.paid_addons, r.description_images, r.gift_axis_out, r.no_choice_out,
+                r.free_choices, r.maker_brand, r.power_ok, r.reviewed, r.kind_attribute) == \
+            (True, False, True, True, True, True, True, (), False, False)

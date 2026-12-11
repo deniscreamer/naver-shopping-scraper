@@ -389,6 +389,17 @@ RULES = {
                                       # stay DRAFT until the owner's word on their review
                                       reviewed=True,
                                       draft_leaves=("sculptural-candles", "pillar-taper-candles", "gifts")),
+            # Home Scents (A2, 2026-12-11, the owner's yes on the agent's proposal, research/home-scents PLAN.md Q1: "да,
+            # всё как предлагаешь"): the six leaves of solid home fragrance (shop_pricing.CHOUX_HOME_SCENTS), each as
+            # the candles: a bigger tablet or a larger sachet is its own version (paid variants), a paid box, ribbon
+            # or bag is not sold (no paid add-ons), the images read for the piece's weight and size, a gift axis and
+            # a "no choice" value out, a free scent or colour choice the buyer's option, a maker's firm name no
+            # brand; no power hold sold (a 220V warmer filed here is held); no kind attribute (one section, no
+            # split); not reviewed: DRAFT until the owner's word after the pilot's review
+            **{leaf: CategoryRules(paid_variants=True, paid_addons=False, description_images=True,
+                                   gift_axis_out=True, no_choice_out=True, free_choices=True, maker_brand=True,
+                                   power_ok=(), reviewed=False)
+               for leaf in ("50003356", "50000968", "50003357", "50002677", "50002682", "50006997")},
         }),
 }
 

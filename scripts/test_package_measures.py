@@ -12,6 +12,7 @@ from package_measures import (BASELINE_SIDES, BASELINES, BOX_WALL_MM, FIELDS, Ca
                               default_field, default_kind, load_table, on_scale, pack_count, pack_of, row_version,
                               variant_measures)
 
+HOME_SCENTS = ("50003356", "50000968", "50003357", "50002677", "50002682", "50006997")   # Choux Home Scents, 2026-12-11
 ROW = {"category_id": "50002788", "category_name": "풀세트", "approved_by": "test", "approved_at": "2026-11-05",
        "reliability": "estimated_average",
        "fields": {name: {"low": 1, "central": 2, "high": 3} for name in FIELDS}}
@@ -213,7 +214,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 45 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 46 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -333,13 +334,16 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     to 35; its pilot of 30: single iron covers, the alone small cover and kind plush, to 36; 2026-12-03 its pilot of
     100: the row's own box the plush one, kind flat_driver, to 37. 2026-12-06: the row of 50003353 (candles, one piece
     for a shared carton) to 38, its own defaults_version 38. 2026-12-11 (the Gifts pilot review): its vessel's tin words
-    and floor_fill, no default moved, to 45, its defaults_version kept 43."""
+    and floor_fill, no default moved, to 45, its defaults_version kept 43. 2026-12-11: the six rows of Choux's Home
+    Scents (50003356, 50000968, 50003357, 50002677, 50002682, 50006997; the agent's, confidence 1) to 46, their own
+    defaults_version 46."""
     table = load_table()
-    assert table["version"] == 45 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 46 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 37, "50003353": 43}
+        "50002814": 33, "50002819": 37, "50003353": 43,
+        **{leaf: 46 for leaf in HOME_SCENTS}}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
     for bad in (0, "7", 7.0, True):
@@ -658,7 +662,8 @@ def test_the_windbreaker_row_is_the_knits_values():
                    "package_height_mm": (70, 80, 120)}
     assert row["plausible"] == {"package_weight_g": {"min": 300, "max": 1350}}
     assert (row["approved_by"], row["approved_at"], row["defaults_version"]) == ("owner", "2026-11-20", 28)
-    assert [r["category_id"] for r in load_table()["rows"]][-13:] == ["50002798", "50002799", "50002796", "50002802",
+    # the six Home Scents rows (2026-12-11) after the candles
+    assert [r["category_id"] for r in load_table()["rows"]][-19:-6] == ["50002798", "50002799", "50002796", "50002802",
                                                                       "50002801", "50002816", "50001740", "50002791",
                                                                       "50002793", "50002790", "50002814", "50002819",
                                                                       "50003353"]
@@ -692,7 +697,7 @@ def test_the_jacket_row_is_the_windbreakers():
     check_row(row)
     assert row["fields"] == wind["fields"] and row["plausible"] == wind["plausible"] and row["kinds"] == wind["kinds"]
     assert (row["approved_at"], row["defaults_version"]) == ("2026-11-21", 28)
-    assert load_table()["rows"][-12]["category_id"] == "50002799"
+    assert load_table()["rows"][-18]["category_id"] == "50002799"
 
 
 def test_the_long_sleeve_top_row_is_a_lighter_windbreakers():
@@ -708,7 +713,7 @@ def test_the_long_sleeve_top_row_is_a_lighter_windbreakers():
     assert {f: v for f, v in got.items() if "weight" not in f} == {
         "package_length_mm": (280, 310, 380), "package_width_mm": (240, 260, 290), "package_height_mm": (40, 50, 90)}
     assert row["kinds"] == wind["kinds"] and (row["approved_at"], row["defaults_version"]) == ("2026-11-21", 28)
-    assert load_table()["rows"][-11]["category_id"] == "50002796"
+    assert load_table()["rows"][-17]["category_id"] == "50002796"
 
 
 def test_the_skirt_row_is_the_tops_box_with_a_lighter_garment():
@@ -720,7 +725,7 @@ def test_the_skirt_row_is_the_tops_box_with_a_lighter_garment():
     assert {k: v for k, v in row["fields"].items() if k != "product_weight_g"} == \
         {k: v for k, v in top["fields"].items() if k != "product_weight_g"}
     assert row["kinds"][0]["fields"] == top["kinds"][0]["fields"] and row["defaults_version"] == 28
-    assert load_table()["rows"][-10]["category_id"] == "50002802"
+    assert load_table()["rows"][-16]["category_id"] == "50002802"
 
 
 def test_the_pants_row_is_the_skirts_box_with_a_heavier_pair():
@@ -736,7 +741,7 @@ def test_the_pants_row_is_the_skirts_box_with_a_heavier_pair():
         310, 260, 60]
     assert row["kinds"][0]["fields"] == skirt["kinds"][0]["fields"] and row["defaults_version"] == 28
     assert (default_kind(row, "남성 골프 기모 바지 겨울", "블랙 / 32") or {}).get("kind") == "insulated"
-    assert load_table()["rows"][-9]["category_id"] == "50002801"
+    assert load_table()["rows"][-15]["category_id"] == "50002801"
 
 
 def test_the_rainwear_row_and_its_suit_and_light_kinds():
@@ -758,7 +763,7 @@ def test_the_rainwear_row_and_its_suit_and_light_kinds():
     assert (default_kind(row, "골프비옷 여성골프우비 판초 캐디우비", "카키 / FREE") or {}).get("kind") == "light"
     assert (default_kind(row, "레인스커트 비치마 방수", None) or {}).get("kind") == "light"
     assert default_kind(row, "여성 골프 레인코트 롱 후드", "네이비 / M") is None
-    assert load_table()["rows"][-8]["category_id"] == "50002816"
+    assert load_table()["rows"][-14]["category_id"] == "50002816"
 
 
 @pytest.mark.parametrize("title, variant, kind", [
@@ -803,7 +808,7 @@ def test_the_golf_shoes_row():
     """50001740 (2026-11-25, BOA spikeless golf shoes; the owner: yes to the agent's box, reviewed after the pilot): one
     pair in the maker's shoe box, 1.3 kg with the box. Appended last (ONBOARDING A1). The box 2026-11-27 from six retail
     package sizes (the owner had none to measure): 37 x 23 x 14 cm, was 34 x 23 x 13."""
-    row = load_table()["rows"][-7]
+    row = load_table()["rows"][-13]
     assert row["category_id"] == "50001740"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -817,7 +822,7 @@ def test_the_golf_shoes_row():
 def test_the_lightweight_stand_bags_row():
     """50002791 (2026-11-26, the agent's, ONBOARDING.md E1): one stand bag in a carton fitted to its body, 95 x 35 x 30
     cm, 3.3 kg; the bag 2.3 kg (the OCR of 7 sellers' images: 1.4-2.7 kg, body 87-88 cm). Appended last."""
-    row = load_table()["rows"][-6]
+    row = load_table()["rows"][-12]
     assert row["category_id"] == "50002791"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -833,7 +838,7 @@ def test_the_golf_travel_covers_row_and_its_wheeled_kind():
     The pilot of 30: the Korean wheeled covers state 1.28 kg (6476278408) and 1.5 kg (7820920688) on a 35 x 20-21 cm
     wheel base, so the kind wheeled is 40 x 25 x 25 cm, 1.8 kg (was a padded cover's 56 x 46 x 24 cm, 4 kg, billed
     12.36 kg); the padded box stays for Bag Boy's T-series (kind wheeled_padded, read first). Appended last."""
-    row = load_table()["rows"][-5]
+    row = load_table()["rows"][-11]
     assert row["category_id"] == "50002793"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -1127,7 +1132,7 @@ def test_the_laser_rangefinders_row():
     """50002814 (2026-11-29, the agent's, ONBOARDING.md E1; to review on the pilots of 5 and 30): one laser
     rangefinder in its retail box with a case, 18 x 13 x 8 cm, 450 g (the device about 170 g; 0.37 kg by volume, the
     first 0.5 kg step); its own weight read in grams (OWN_ITEM 40-600 g). Appended last."""
-    row = load_table()["rows"][-3]
+    row = load_table()["rows"][-9]
     assert row["category_id"] == "50002814"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -1143,7 +1148,7 @@ def test_the_character_headcovers_row_and_its_set_kinds():
     it, 27 x 18 x 10 cm, 350 g (0.97 kg by volume, the 1 kg step); unit set (a '10p' or 'N개 세트' counts the covers of
     one set); kinds iron_set (9-12 small iron covers) read first, then set (2-4 covers, 3종 / 세트), a variant naming
     one club of a set listing keeps one cover. Appended last."""
-    row = load_table()["rows"][-2]
+    row = load_table()["rows"][-8]
     assert row["category_id"] == "50002819"
     check_row(row)
     got = {f: (v["low"], v["central"], v["high"]) for f, v in row["fields"].items()}
@@ -1301,3 +1306,123 @@ def test_a_pick_of_n_designs_is_no_seller_set_and_2pset_is_one():
     assert default_kind(row, title, None, dogs[:3])["kind"] == "seller_set"
     assert default_kind(row, "하리보캔들 라지자 2종 향초 선물세트 베스트향A+쇼핑백", None, ["A", "B"])["kind"] == "seller_set"
     assert default_kind(row, "디어마이캔들 화분 형제 캔들 2PSET", None)["kind"] == "seller_set"
+
+
+# ---- Choux Home Scents (2026-12-11, table version 46): six rows of one piece, the agent's, confidence 1
+
+def test_the_home_scent_rows_are_one_piece_each_the_same_numbers():
+    """The six leaves mix the same goods: one row each (CategoryDefaultsMissing is per leaf), the same numbers and
+    kinds, unit piece, the agent's (restamped from the live probe of 2026-12-11, still confidence 1), the leaves
+    shop_pricing's."""
+    from shop_pricing import CHOUX_HOME_SCENTS
+    assert set(HOME_SCENTS) == set(CHOUX_HOME_SCENTS)
+    rows = [_row(leaf) for leaf in HOME_SCENTS]
+    strip = [{k: v for k, v in r.items() if k not in ("category_id", "category_name")} for r in rows]
+    assert all(r == strip[0] for r in strip)
+    first = rows[0]
+    assert (first["approved_by"], first["approved_at"], row_unit_of(first)) == ("agent", "2026-12-11", "piece")
+    assert [k["kind"] for k in first["kinds"]] == ["seller_set", "sachet", "perfume_tag", "solid", "potpourri",
+                                                    "wax_tablet"]
+    assert {n: first["fields"][n]["central"] for n in FIELDS} == {
+        "product_weight_g": 60, "package_weight_g": 100, "package_length_mm": 120, "package_width_mm": 90,
+        "package_height_mm": 40}
+    # the probe's centrals (research/home-scents/a1_from_probe.json): solid and potpourri unchanged, no page read
+    kinds = {k["kind"]: tuple(k["fields"][n]["central"] for n in FIELDS) for k in first["kinds"]}
+    assert kinds == {"seller_set": (150, 300, 200, 150, 90), "sachet": (15, 30, 130, 90, 20),
+                     "perfume_tag": (10, 18, 120, 70, 8), "solid": (50, 90, 100, 80, 45),
+                     "potpourri": (150, 250, 180, 130, 70), "wax_tablet": (70, 110, 120, 80, 30)}
+    assert first["defaults_version"] == 46
+    assert first["pack"]["max"] == 24 and first["plausible"]["product_weight_g"]["min"] == 2
+
+
+def row_unit_of(row: dict) -> str:
+    from package_measures import row_unit
+    return row_unit(row)
+
+
+@pytest.mark.parametrize("title, kind", [
+    ("걸이용 액막이 명태 강아지 반려견 석고방향제 클린코튼 결혼 개업선물 답례품", None),          # the row's own: plaster
+    ("[산타마리아노벨라]1221 왁스 타블렛 - 프리지아", "wax_tablet"),
+    ("[산타마리아노벨라] 26홀리데이 피렌체 1221 왁스 타블렛 세트 (30g4)", "seller_set"),
+    ("[산타마리아노벨라]포푸리 인 오르치오 디 테라코타 (중) 70g", "potpourri"),
+    ("PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개) 옷장 차량용 방향제", "sachet"),    # a count: a pack, never a set
+    ("옷장방향제 옷장탈취제 걸이형방향제 사쉐 클린코튼, 15g, 6개", "sachet"),
+    # a sachet before the tag (2026-12-11): its keywords' 종이디퓨저 make no paper tag
+    ("르미에 에테르 퍼퓸 사쉐 옷장 차량용 방향제 종이디퓨저 선물 향기 8종 15g 2개", "sachet"),
+    ("르미에 퍼퓸택 함께살고양 귀여운 고양이 캐릭터 방향제 퍼퓸택 차량/실내용", "perfume_tag"),
+    ("[50%]르미에 더 라운지 러버퍼퓸 _오브제 고체 디퓨저 방향제(20gX2개)", "solid"),
+    ("옷장탈취제 옷장방향제 40G 2P세트 고체 방향제 냄새제거 고체 탈취제 실내 화장실", "solid"),
+    ("화접도 왁스방향제", "wax_tablet"),
+    ("모란도방향제 Set", "seller_set"),
+])
+def test_a_home_scents_kind_by_its_words(title, kind):
+    """research/home-scents/a1_draft.json kind_check_offline, the saved titles of the six leaves."""
+    for leaf in ("50003356", "50002682"):
+        assert (default_kind(_row(leaf), title, None) or {}).get("kind") == kind
+
+
+@pytest.mark.parametrize("title, variant, expected", [
+    ("PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개) 옷장 차량용 방향제", None, (5, "title 8gx5개")),
+    ("[선물세트] 르미에 블랙 페이퍼 방향제 포맨 차량용·옷장용 종이 디퓨저 우드앤허브, 3g, 5개", None, (5, "title 3g, 5개")),
+    ("옷장방향제 옷장탈취제 걸이형방향제 사쉐 클린코튼, 15g, 6개", None, (6, "title 15g, 6개")),
+    ("옷장탈취제 옷장방향제 40G 2P세트 고체 방향제 냄새제거 고체 탈취제 실내 화장실", None, (2, "title 2P")),
+    ("사쉐방향제 샤쉐방향제 18g x 15P 샤쉐 옷장디퓨저 탈취제 냄새제거", None, (15, "title 18g x 15")),
+    ("하트사쉐 2컬러, 세 가지 향", None, None),
+    ("[산타마리아노벨라]1221 왁스 타블렛 - 프리지아", None, None),
+    ("석고방향제 2PSET", None, None),                  # a letter after the P: no count (2026-12-11, the review)
+    ("석고방향제 3Pcs", None, None),
+])
+def test_a_home_scents_pack_as_its_sellers_write_it(title, variant, expected):
+    """The row's `pack.words` (2026-12-11, a1_draft.json pack_count_gaps_offline): a one-digit weight's count, a comma
+    before the count, N P; the candles' row reads none of them (its live products unmoved)."""
+    assert pack_count(_row("50003356"), title, variant) == expected
+    if expected and expected[0] != 15:
+        assert pack_count(_row("50003353"), title, variant) is None
+
+
+LUMIE_TAG = "르미에 아이엠퍼퓸택 종이 방향제 2개 실내용 차량용 걸이형 냄새제거 페이퍼 디퓨저"
+
+
+def test_a_home_scent_title_bare_count_is_the_pack_of_a_one_variant_product():
+    """The probe's trap (2026-12-11, research/home-scents/probe.md): Lumie 11659514170 sells two tags under one
+    variant '아이엠퍼퓸택' and its title's bare '2개' was no count, so a Set of 10 shipped 20. The row's title_bare reads
+    it when the product has one variant naming no count; never with several variants, never in the candles' row,
+    never after another noun or before a '+'."""
+    row = _row("50003356")
+    assert pack_count(row, LUMIE_TAG, "아이엠퍼퓸택", alone=True) == (2, "title 2개")
+    assert pack_count(row, LUMIE_TAG, None, alone=True) == (2, "title 2개")
+    assert pack_count(row, LUMIE_TAG, "아이엠퍼퓸택") is None                      # several variants: unread
+    assert pack_count(row, LUMIE_TAG, "4개", alone=True) == (4, "variant 4개")     # the variant's own count first
+    assert pack_count(_row("50003353"), LUMIE_TAG, "아이엠퍼퓸택", alone=True) is None
+    for title in ("양키캔들 소이 라지자 할로겐전구 2개 선물 워머세트",           # two bulbs of one warmer (3861528975)
+                  "복들어오는 복주머니 석고방향제 답례품 2개+2개",                # 9811556961: no bare count after 답례품
+                  "석고방향제 2개+1개 증정", "종이 방향제 10개 이상 구매시 할인", "디퓨저 옵션 선택 2개"):
+        assert pack_count(row, title, None, alone=True) is None, title
+
+
+def test_a_home_scents_pack_multiplies_up_to_its_own_max():
+    """`pack.max` 24 (PACK_MAX 10 elsewhere): a 15-pack of sachets is fifteen in one carton; a 48-pack one piece."""
+    sachet = _stamped("50003356", "sachet")
+    fifteen = pack_of(sachet, 15, _row("50003356"))
+    assert fifteen["product_weight_g"]["central"] == 15 * 15
+    assert pack_of(sachet, 48, _row("50003356")) == sachet
+    assert pack_of(_stamped("50003353"), 15, _row("50003353")) == _stamped("50003353")
+
+
+def test_a_side_no_thicker_than_its_walls_stacks_whole():
+    """2026-12-11: a walled default side of 20 mm or less (a sachet's 20 mm, a paper tag's 8 mm) holds no contents
+    between its walls: its pieces stack whole (5 tags 40 mm, never a negative side); a thicker side keeps the walls."""
+    tag = pack_of(_stamped("50003356", "perfume_tag"), 5, _row("50003356"))
+    assert sorted(tag[n]["central"] for n in FIELDS[2:]) == [40, 70, 120]
+    sachet = pack_of(_stamped("50003356", "sachet"), 3, _row("50003356"))
+    assert sorted(sachet[n]["central"] for n in FIELDS[2:]) == [60, 90, 130]
+    plaster = pack_of(_stamped("50003356"), 3, _row("50003356"))     # 40 mm: 3 x 20 mm inside + 2 walls
+    assert sorted(plaster[n]["central"] for n in FIELDS[2:]) == [80, 90, 120]
+
+
+def test_a_rows_pack_block_is_checked():
+    for bad in ({"max": 1, "basis": "x"}, {"words": ["kg"], "basis": "x"}, {"max": 24}, {"max": 24, "basis": "x",
+                                                                                         "other": 1}):
+        with pytest.raises(CategoryDefaultsInvalid, match="pack"):
+            check_row({**ROW, "pack": bad})
+    check_row({**ROW, "pack": {"max": 24, "words": ["p"], "basis": "x"}})

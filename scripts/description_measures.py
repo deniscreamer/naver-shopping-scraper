@@ -569,8 +569,13 @@ G_HEADER_ROWS = 3
 # ("ET WT 0.95 oz (27g)", no label of ours), a wick's 5 mm. Several weights a page does not bind to the variants are
 # parts of a set, shapes or the brand's other sizes: one_piece_weight drops them, the default stands (a
 # seller's set's parts are summed apart: set_parts, 2026-12-10). By Naver leaf
-# category id -> the piece's band in grams.
-PIECE_G: dict[str, tuple[float, float]] = {"50003353": (20, 3000)}
+# category id -> the piece's band in grams. 2026-12-11, Choux Home Scents (the six leaves of
+# shop_pricing.CHOUX_HOME_SCENTS): a 3-15 g paper tag or sachet to a 400 g potpourri box, so 2-1500 g (the rows'
+# plausible product band in category_measures.json); a wax tablet's and a refill's own grams count there
+# (transform._OWN_G_NOT_SCENT); the title's and the variant's one-digit grams too (transform._OWN_G_SCENT).
+PIECE_G: dict[str, tuple[float, float]] = {"50003353": (20, 3000),
+                                           **{leaf: (2, 1500) for leaf in ("50003356", "50000968", "50003357",
+                                                                          "50002677", "50002682", "50006997")}}
 _PIECE_LABEL = re.compile(r"무\s*게|중\s*량|용\s*량|(?<![a-z])(?:weight|volume)(?![a-z])", re.I)
 # an x right after the g with a digit after it is the count ("중량:23gX7개입", "23gx7": Honey Flamingo 8895581188, 2026-12-10,
 # the Sculptural 100 review); the fact keeps its `times` (read_rows), so a pack of as many pieces reads its piece

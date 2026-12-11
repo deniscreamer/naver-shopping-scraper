@@ -1,6 +1,6 @@
 {
- "about": "Package weight and size averages per leaf category, given by the operator (never made up). A row: category_id, category_name, fields (low / central / high of product_weight_g, package_weight_g, package_length_mm, package_width_mm, package_height_mm), approved_by, approved_at (YYYY-MM-DD), reliability (estimated_average: the weakest level), basis. Optional per row: plausible ({field: {min, max}}: a value outside is not taken); baselines, the operator's amounts for the parts of a set of like items in a container, all of them or no block: item_g (one item), container_g (the container), carton_g (the box and its packing), longest_item_mm (the longest item), length_margin_mm (the box's length over the longest item), sides_mm and sides_with_container_mm (the box's [width, height] without the container and with it), approved_by, approved_at, basis (where each amount comes from). With the block a field the seller does not state is composed from the set's parts, each part from the product's own data when it is there and from the baseline when it is not (product weight = items + container; package weight = product weight + carton_g; package length = longest item + length_margin_mm; width and height = the sides), and the fields' flat averages are the last resort, used when the number of items or the container's state cannot be told; without the block a field is the seller's statement or the flat average. A new or changed row raises version. Optional too: kinds ([{kind, match, alone, always, unless, strong, lofts, fields, basis}]: a kind of product with its own low / central / high, package_measures.default_kind; lofts [min, max]: the variant's own value names that many distinct lofts); compose_by_count (50002783, 2026-11-17: a set's product weight = the clubs' labelled weights summed, or one labelled club weight x the set's count; item_g, writes, confidence, count_from, skip, approved_by, approved_at, basis; description_measures.compose_by_count). Version 7 (2026-11-17): plausible bands of 50002783 and 50002787, kinds two_wedges and four_plus and compose_by_count of 50002783. Version 8 (2026-11-18): the row of 50002784 (chippers, one club in a box), and defaults_version on every row: the version a default of the row carries (table_version, package_measures.row_version), raised only with the row's own fields or kinds; the four rows before carry 7, the version their restamped defaults had, so a new row moves no other product. Version 9 (2026-11-18, the chipper review): row 50002784 measured (product weight 380 / 470 / 560, length low 920, plausible product weight 300-650) and its defaults_version 9; the other rows keep 7. Version 10 (2026-11-18, the review of the 100-chipper scroll): bands only for 50002784 (product weight 350-600, package weight 350-5000, length 850-1500); its defaults_version stays 9, so no default is restamped. Version 11 (2026-11-19): the row of 50002797 (women's golf knit cardigans, a folded garment in a mailer; the owner's values), its defaults_version 11; the other rows keep theirs. Version 12 (2026-11-20): kind insulated of 50002797 (a windproof-lined, down or padded knit: 0.7 kg, 30 x 24 x 6 cm), its defaults_version 12; the other rows keep theirs. Version 13 (2026-11-20): the row of 50002798 (women's golf windbreakers, a folded jumper in a mailer; the knit's values on the owner's delegation) with its kind insulated, its defaults_version 13; the other rows keep theirs. Version 14 (2026-11-21): the row of 50002799 (재킷, the same section as 50002798: its values and kind insulated), its defaults_version 14; the other rows keep theirs. Version 15 (2026-11-21): the row of 50002796 (women's long-sleeve golf tops, a folded top in the knit's mailer: product 120 / 250 / 600 g, package 300 / 350 / 800 g, the windbreakers' box and kind insulated), its defaults_version 15; the other rows keep theirs. Version 16 (2026-11-22): the row of 50002802 (women's golf skirts and culottes, a folded skirt in the tops' mailer: product 120 / 200 / 500 g, the tops' package and kind insulated), its defaults_version 16; the other rows keep theirs. Version 17 (2026-11-23): the row of 50002801 (golf trousers, men's and women's, a folded pair in the tops' mailer: product 250 / 380 / 700 g, package 350 / 480 / 900 g, the skirts' kind insulated), its defaults_version 17; the other rows keep theirs. Version 18 (2026-11-24): the row of 50002816 (golf rainwear: a rain coat in a mailer, kinds suit and light), its defaults_version 18. Version 19 (2026-11-25, the pilot review): its values reviewed, defaults_version 19. Version 20 (2026-11-25, the owner: 'Все рекомендации'): 50002816's kind suit no longer taken from a seller's search keyword (레인슈트 beside one coat or cape, 선물세트, 웨이스트백 세트, a variant '레인슈트 미선택'): a kind's words only, no number moved, so its defaults_version stays 19 as version 10's bands kept 9 (a raise would restamp 37 rainwear products' defaults 19 -> 20 with no number changed, and the stamp travels in the package metafield); a variant whose kind changes carries the version-19 numbers of its new kind. The other rows keep theirs. Version 23 (2026-11-27, the review of 223 live golf shoes): the optional `pair_of` block of 50001740 (item, carton_g, one_g, pair_g, approved_by, approved_at, basis; description_measures.pair_weight, checked by check_pair_of): the item is sold as a pair, its stated weight one item's (x2) or the pair's by its words, else by its band (one_g one item, pair_g a pair, between them nothing), read for the whole product; the package weight the pair + carton_g. No number moved: the row's defaults_version stays 21. Version 24 (2026-11-27): 50001740's box from retail package sizes, 37 x 23 x 14 cm (was 34 x 23 x 13), its defaults_version 24; the other rows keep theirs. Version 25 (2026-11-28): the row of 50002793 (golf travel covers: a soft cover folded in a mailer, kind wheeled), its defaults_version 25; the other rows keep theirs. Version 26 (2026-11-28, the travel covers' pilot of 5): 50002793's soft cover restamped from the covers' stated weights and package, a 38 x 28 x 8 cm mailer, 850 g; its defaults_version 26. Version 27 (2026-11-28, the travel covers' pilot of 30): 50002793's kind wheeled restamped from the Korean wheeled covers' stated weights (PISTOP 6476278408 1,280 g, Cutter & Buck 7820920688 1.5 kg, on a 35 x 20-21 cm wheel base: 40 x 25 x 25 cm, 1.8 kg; was a padded cover's 56 x 46 x 24 cm, 4 kg) and the new kind wheeled_padded, read first, keeping the padded box for Bag Boy's T-series (백보이 / 백 보이 / Bag Boy as a word and a T model code: T500 6255992132, whose title never names its wheels, T750 7640257416 of the probe); its defaults_version 27, the soft numbers unmoved. Version 28 (2026-11-28, the owner: ShopNShip ships in a box, 'отправляет в коробке'): a soft item's default is a box trimmed to the item as folded, about 1 cm of wall, never a mailer. ShopNShip repacks 'by minimising the height of the package' and 'trimming the existing box', a box or a polybag only on consolidation (https://shopnship.co.kr/en/service/method.php), and accepts no customer packing instructions (https://shopnship.co.kr/en/help/faq.php?cate=3); FedEx bills the volume at the divisor 5000 per kg (https://www.fedex.com/en-vn/customer-support/faq/invoices-and-payments/fees-and-charges/calculate-dimensional-weight.html); all read 2026-11-28. The central boxes: 50002797, 50002798, 50002799 31 x 26 x 8 cm; 50002796, 50002802 31 x 26 x 5 cm; 50002801 31 x 26 x 6 cm; kind insulated on every apparel row 33 x 27 x 10 cm; 50002816 31 x 26 x 6 cm, suit 33 x 27 x 10 cm, light 26 x 21 x 5 cm; low and high moved by the same amounts; the package weight + 150 g of carton (low, central and high), the product weight unchanged; these rows' defaults_version 28. 50001740 and 50002791 are boxes already; 50002793 keeps its numbers and its defaults_version 27, only the word 'mailer' in its basis is now 'box'. Estimates, not measured: to restamp from the first apparel invoices. Version 29 (2026-11-28, the owner: a multi-pack, 1+1 or N pieces, is sold as listed): the optional row key `unit`, \"piece\" (the default, every row without it) or \"set\" (50002788, 50002670, 50002783, 50002787: a set or a club, whose 'N개 / N팩 / N개입' count clubs, so only an a+b token such as 1+1 counts a pack there); package_measures.pack_count reads it, pack_of gives a piece row's n pieces one carton (the product weight x n, the package + (n - 1) x the product, the shortest side x n), a set row ships n boxes (shop_pricing.quote). No number moved: every row keeps its defaults_version. Version 30 (2026-11-28, the review of version 28): the folded-garment rows (50002797, 50002798, 50002799, 50002796, 50002802, 50002801) take a stated package weight up to 1350 g, the heaviest box each prices (the insulated kind's high), not 1500 g: a cross-sold golf-ball box's \"1.4kg\" on three tops' pages (13762280030, 9177463189, 5561386140) and two trousers' (11017948766, 5815131892) was taken as the garment's package. A band only: every row keeps its defaults_version. Version 31 (2026-11-29): the row of 50002790 (golf Boston bags with a shoe compartment: a semi-rigid bag in a carton trimmed to it, 50 x 30 x 22 cm, 1.7 kg; the agent's), its defaults_version 31; the other rows keep theirs. Version 32 (2026-11-29, the Boston bags' pilot of 5): 50002790's default box 52 x 32 x 27 cm (was 50 x 30 x 22) from the four bags whose pages state the body, and its own_box block (the body + 3 cm in length + 2 cm a side, the bag + 0.5 kg of carton); its defaults_version 32; the other rows keep theirs. Version 34 (2026-12-01): the row of 50002819 (character and novelty golf head covers: one plush or knit driver cover in a box trimmed to it, 27 x 18 x 10 cm, 350 g, kinds iron_set and set, unit set; the agent's on the owner's delegation, no page read: a captcha stopped the probe), its defaults_version 34; the other rows keep theirs. Version 36 (2026-12-02, the character headcovers' pilot of 30): 50002819's kind iron_set no longer takes a single cover (낱개, 단품, 1개, 1pcs: 5892317060, a 3,500 KRW wedge cover billed at the iron set's 1.5 kg step), small_cover takes an iron or wedge cover too and a variant that names only a wood, hybrid or putter cover of a driver listing (`alone`: 11751741734's 유틸커버 option), and the new kind plush, read last: a plush or doll driver cover, 30 x 22 x 15 cm, 450 g (6242738961's stated 26 x 20 x 20 cm); its defaults_version 36; the other rows keep theirs. Version 38 (2026-12-06, the owner: 'Approve, write the row'): the row of 50003353 (candles, Choux Candles), unit piece: one piece as packed for a shared carton, the sets of n made from it by set_pricing.carton; its own fields a figural or tree pillar candle, kinds seller_set (the seller's own set of different candles, the whole set's fields), container (glass, jar, tin), taper, pillar and mini; from the Christmas section's 15 pages read by a click and the OCR of their description images; its defaults_version 38; the other rows keep theirs. Version 39 (2026-12-07, the review of the full Christmas job): 50003353's kinds by words only (seller_set: 'Np', 'N인 선물세트', not a candle with its hat or postcard, not a taper naming its holder; pillar: never a figure; container: 캐니스터); no number moved, its defaults_version stays 38. Version 40 (2026-12-08, the Jar Candles section's sources, 616 listed products of 20 seller categories looked at card by card): 50003353's kind container also by a jar's size word (라지자, 미듐자, 미디움자, 스몰자, 미니자), 갈색병 / 앰버병, 텀블러, 컵캔들, 스틸 (a steel tin), 도자기 (a ceramic vessel) and a volume (ml, 온즈, oz: wax poured in a vessel is sold by its volume); measured on those cards, container read 109 of 238 jars by the title, now 150 (the rest, mostly \"소이캔들 460g\", come by the section they are collected for), no other card of them and none of the shop's 129 sculptural candles taken; words only, no number moved, its defaults_version stays 38. Version 41 (2026-12-08, the review of version 40): 50003353's kind small_jar, read before container (스몰자, 미니자, under 160 ml, up to 5 oz: 180 g, 9 x 8 x 8 cm, 250 g packed), a kind of new numbers that moves no other kind's default; container's 자캔들 / 병캔들 only after a jar's or a bottle's own word (never 피자 캔들, 모자캔들), 스틸 never before 캔들, glass / jar / tin as whole words, oz in any case; mini never 미니안개 (baby's-breath decor, a jar's design); seller_set never 원플원 (a 1+1) nor 12종 / 종 택 1 (a scent to choose). The row's defaults_version 41. 2026-12-08 (the Jar Candles pilot): 50003353's section_kinds {jar-candles: container}: a candle no word names, collected for Jar Candles, is boxed as a jar (Aronica 6205838094's 500 g coffee candle had a figure's 140 g); no number moves, the version stays. Version 42 (2026-12-09, the review of the full Jar Candles job): 50003353's small_jar also when 캔들 follows the word (\"70g 스몰자캔들 12종\" 6329070411 had a large jar's 550 g); words only, no number moved, its defaults_version stays 41. Version 43 (2026-12-09, the owner: a rule of its own for jar candles): 50003353's row `vessel` (jar_measures.py): a container's or small jar's package is its stated wax + its vessel (tin, ceramic, plain glass, thick jar: base_g + per_wax x wax) + the kind's packing, its sides the stated jar's (a line's diameter and height) or the class's shape; ounces read as wax; the defaults of container (750 g, 14 x 10.5 x 10.5 cm) and small_jar (350 g, 11 x 8.5 x 8.5 cm) moved; its defaults_version 43. Version 44 (2026-12-10, the Sculptural 100 review): 50003353's seller_set also by '2pSET' (Dear My Candle 12253799863) and never a title's 'N종' over exactly N variants with no set word (`pick_one`, package_measures._picks_one: one design of N to choose, Lemier 12172901116); plausible product_weight_g max_ratio 5 (a stated candle up to 700 g, Vermeer 603 g, NOO 620 g); words and a band only, no number moved, its defaults_version stays 43. Version 45 (2026-12-11, the Gifts pilot review): 50003353's vessel class tin also by 통조림 and 틴캔 (PRESH 7738242337's steel tins, '통조림 캔들' in its model row, were weighed as glass), and vessel.limits.floor_fill 0.1: a size labelled as the product's (사이즈, 크기, size) that its wax fills under a fifth but at least a tenth of, the page's one size, is a floor under the jar's shape and its vessel weighs as that size's (Pepe Mood 11864142184's glass pumpkin box, 8.5 x 8.5 x 11.5 cm for 95 g, was boxed 97 x 73 x 73 mm); no default moved, its defaults_version stays 43.",
- "version": 45,
+ "about": "Package weight and size averages per leaf category, given by the operator (never made up). A row: category_id, category_name, fields (low / central / high of product_weight_g, package_weight_g, package_length_mm, package_width_mm, package_height_mm), approved_by, approved_at (YYYY-MM-DD), reliability (estimated_average: the weakest level), basis. Optional per row: plausible ({field: {min, max}}: a value outside is not taken); baselines, the operator's amounts for the parts of a set of like items in a container, all of them or no block: item_g (one item), container_g (the container), carton_g (the box and its packing), longest_item_mm (the longest item), length_margin_mm (the box's length over the longest item), sides_mm and sides_with_container_mm (the box's [width, height] without the container and with it), approved_by, approved_at, basis (where each amount comes from). With the block a field the seller does not state is composed from the set's parts, each part from the product's own data when it is there and from the baseline when it is not (product weight = items + container; package weight = product weight + carton_g; package length = longest item + length_margin_mm; width and height = the sides), and the fields' flat averages are the last resort, used when the number of items or the container's state cannot be told; without the block a field is the seller's statement or the flat average. A new or changed row raises version. Optional too: kinds ([{kind, match, alone, always, unless, strong, lofts, fields, basis}]: a kind of product with its own low / central / high, package_measures.default_kind; lofts [min, max]: the variant's own value names that many distinct lofts); compose_by_count (50002783, 2026-11-17: a set's product weight = the clubs' labelled weights summed, or one labelled club weight x the set's count; item_g, writes, confidence, count_from, skip, approved_by, approved_at, basis; description_measures.compose_by_count). Version 7 (2026-11-17): plausible bands of 50002783 and 50002787, kinds two_wedges and four_plus and compose_by_count of 50002783. Version 8 (2026-11-18): the row of 50002784 (chippers, one club in a box), and defaults_version on every row: the version a default of the row carries (table_version, package_measures.row_version), raised only with the row's own fields or kinds; the four rows before carry 7, the version their restamped defaults had, so a new row moves no other product. Version 9 (2026-11-18, the chipper review): row 50002784 measured (product weight 380 / 470 / 560, length low 920, plausible product weight 300-650) and its defaults_version 9; the other rows keep 7. Version 10 (2026-11-18, the review of the 100-chipper scroll): bands only for 50002784 (product weight 350-600, package weight 350-5000, length 850-1500); its defaults_version stays 9, so no default is restamped. Version 11 (2026-11-19): the row of 50002797 (women's golf knit cardigans, a folded garment in a mailer; the owner's values), its defaults_version 11; the other rows keep theirs. Version 12 (2026-11-20): kind insulated of 50002797 (a windproof-lined, down or padded knit: 0.7 kg, 30 x 24 x 6 cm), its defaults_version 12; the other rows keep theirs. Version 13 (2026-11-20): the row of 50002798 (women's golf windbreakers, a folded jumper in a mailer; the knit's values on the owner's delegation) with its kind insulated, its defaults_version 13; the other rows keep theirs. Version 14 (2026-11-21): the row of 50002799 (재킷, the same section as 50002798: its values and kind insulated), its defaults_version 14; the other rows keep theirs. Version 15 (2026-11-21): the row of 50002796 (women's long-sleeve golf tops, a folded top in the knit's mailer: product 120 / 250 / 600 g, package 300 / 350 / 800 g, the windbreakers' box and kind insulated), its defaults_version 15; the other rows keep theirs. Version 16 (2026-11-22): the row of 50002802 (women's golf skirts and culottes, a folded skirt in the tops' mailer: product 120 / 200 / 500 g, the tops' package and kind insulated), its defaults_version 16; the other rows keep theirs. Version 17 (2026-11-23): the row of 50002801 (golf trousers, men's and women's, a folded pair in the tops' mailer: product 250 / 380 / 700 g, package 350 / 480 / 900 g, the skirts' kind insulated), its defaults_version 17; the other rows keep theirs. Version 18 (2026-11-24): the row of 50002816 (golf rainwear: a rain coat in a mailer, kinds suit and light), its defaults_version 18. Version 19 (2026-11-25, the pilot review): its values reviewed, defaults_version 19. Version 20 (2026-11-25, the owner: 'Все рекомендации'): 50002816's kind suit no longer taken from a seller's search keyword (레인슈트 beside one coat or cape, 선물세트, 웨이스트백 세트, a variant '레인슈트 미선택'): a kind's words only, no number moved, so its defaults_version stays 19 as version 10's bands kept 9 (a raise would restamp 37 rainwear products' defaults 19 -> 20 with no number changed, and the stamp travels in the package metafield); a variant whose kind changes carries the version-19 numbers of its new kind. The other rows keep theirs. Version 23 (2026-11-27, the review of 223 live golf shoes): the optional `pair_of` block of 50001740 (item, carton_g, one_g, pair_g, approved_by, approved_at, basis; description_measures.pair_weight, checked by check_pair_of): the item is sold as a pair, its stated weight one item's (x2) or the pair's by its words, else by its band (one_g one item, pair_g a pair, between them nothing), read for the whole product; the package weight the pair + carton_g. No number moved: the row's defaults_version stays 21. Version 24 (2026-11-27): 50001740's box from retail package sizes, 37 x 23 x 14 cm (was 34 x 23 x 13), its defaults_version 24; the other rows keep theirs. Version 25 (2026-11-28): the row of 50002793 (golf travel covers: a soft cover folded in a mailer, kind wheeled), its defaults_version 25; the other rows keep theirs. Version 26 (2026-11-28, the travel covers' pilot of 5): 50002793's soft cover restamped from the covers' stated weights and package, a 38 x 28 x 8 cm mailer, 850 g; its defaults_version 26. Version 27 (2026-11-28, the travel covers' pilot of 30): 50002793's kind wheeled restamped from the Korean wheeled covers' stated weights (PISTOP 6476278408 1,280 g, Cutter & Buck 7820920688 1.5 kg, on a 35 x 20-21 cm wheel base: 40 x 25 x 25 cm, 1.8 kg; was a padded cover's 56 x 46 x 24 cm, 4 kg) and the new kind wheeled_padded, read first, keeping the padded box for Bag Boy's T-series (백보이 / 백 보이 / Bag Boy as a word and a T model code: T500 6255992132, whose title never names its wheels, T750 7640257416 of the probe); its defaults_version 27, the soft numbers unmoved. Version 28 (2026-11-28, the owner: ShopNShip ships in a box, 'отправляет в коробке'): a soft item's default is a box trimmed to the item as folded, about 1 cm of wall, never a mailer. ShopNShip repacks 'by minimising the height of the package' and 'trimming the existing box', a box or a polybag only on consolidation (https://shopnship.co.kr/en/service/method.php), and accepts no customer packing instructions (https://shopnship.co.kr/en/help/faq.php?cate=3); FedEx bills the volume at the divisor 5000 per kg (https://www.fedex.com/en-vn/customer-support/faq/invoices-and-payments/fees-and-charges/calculate-dimensional-weight.html); all read 2026-11-28. The central boxes: 50002797, 50002798, 50002799 31 x 26 x 8 cm; 50002796, 50002802 31 x 26 x 5 cm; 50002801 31 x 26 x 6 cm; kind insulated on every apparel row 33 x 27 x 10 cm; 50002816 31 x 26 x 6 cm, suit 33 x 27 x 10 cm, light 26 x 21 x 5 cm; low and high moved by the same amounts; the package weight + 150 g of carton (low, central and high), the product weight unchanged; these rows' defaults_version 28. 50001740 and 50002791 are boxes already; 50002793 keeps its numbers and its defaults_version 27, only the word 'mailer' in its basis is now 'box'. Estimates, not measured: to restamp from the first apparel invoices. Version 29 (2026-11-28, the owner: a multi-pack, 1+1 or N pieces, is sold as listed): the optional row key `unit`, \"piece\" (the default, every row without it) or \"set\" (50002788, 50002670, 50002783, 50002787: a set or a club, whose 'N개 / N팩 / N개입' count clubs, so only an a+b token such as 1+1 counts a pack there); package_measures.pack_count reads it, pack_of gives a piece row's n pieces one carton (the product weight x n, the package + (n - 1) x the product, the shortest side x n), a set row ships n boxes (shop_pricing.quote). No number moved: every row keeps its defaults_version. Version 30 (2026-11-28, the review of version 28): the folded-garment rows (50002797, 50002798, 50002799, 50002796, 50002802, 50002801) take a stated package weight up to 1350 g, the heaviest box each prices (the insulated kind's high), not 1500 g: a cross-sold golf-ball box's \"1.4kg\" on three tops' pages (13762280030, 9177463189, 5561386140) and two trousers' (11017948766, 5815131892) was taken as the garment's package. A band only: every row keeps its defaults_version. Version 31 (2026-11-29): the row of 50002790 (golf Boston bags with a shoe compartment: a semi-rigid bag in a carton trimmed to it, 50 x 30 x 22 cm, 1.7 kg; the agent's), its defaults_version 31; the other rows keep theirs. Version 32 (2026-11-29, the Boston bags' pilot of 5): 50002790's default box 52 x 32 x 27 cm (was 50 x 30 x 22) from the four bags whose pages state the body, and its own_box block (the body + 3 cm in length + 2 cm a side, the bag + 0.5 kg of carton); its defaults_version 32; the other rows keep theirs. Version 34 (2026-12-01): the row of 50002819 (character and novelty golf head covers: one plush or knit driver cover in a box trimmed to it, 27 x 18 x 10 cm, 350 g, kinds iron_set and set, unit set; the agent's on the owner's delegation, no page read: a captcha stopped the probe), its defaults_version 34; the other rows keep theirs. Version 36 (2026-12-02, the character headcovers' pilot of 30): 50002819's kind iron_set no longer takes a single cover (낱개, 단품, 1개, 1pcs: 5892317060, a 3,500 KRW wedge cover billed at the iron set's 1.5 kg step), small_cover takes an iron or wedge cover too and a variant that names only a wood, hybrid or putter cover of a driver listing (`alone`: 11751741734's 유틸커버 option), and the new kind plush, read last: a plush or doll driver cover, 30 x 22 x 15 cm, 450 g (6242738961's stated 26 x 20 x 20 cm); its defaults_version 36; the other rows keep theirs. Version 38 (2026-12-06, the owner: 'Approve, write the row'): the row of 50003353 (candles, Choux Candles), unit piece: one piece as packed for a shared carton, the sets of n made from it by set_pricing.carton; its own fields a figural or tree pillar candle, kinds seller_set (the seller's own set of different candles, the whole set's fields), container (glass, jar, tin), taper, pillar and mini; from the Christmas section's 15 pages read by a click and the OCR of their description images; its defaults_version 38; the other rows keep theirs. Version 39 (2026-12-07, the review of the full Christmas job): 50003353's kinds by words only (seller_set: 'Np', 'N인 선물세트', not a candle with its hat or postcard, not a taper naming its holder; pillar: never a figure; container: 캐니스터); no number moved, its defaults_version stays 38. Version 40 (2026-12-08, the Jar Candles section's sources, 616 listed products of 20 seller categories looked at card by card): 50003353's kind container also by a jar's size word (라지자, 미듐자, 미디움자, 스몰자, 미니자), 갈색병 / 앰버병, 텀블러, 컵캔들, 스틸 (a steel tin), 도자기 (a ceramic vessel) and a volume (ml, 온즈, oz: wax poured in a vessel is sold by its volume); measured on those cards, container read 109 of 238 jars by the title, now 150 (the rest, mostly \"소이캔들 460g\", come by the section they are collected for), no other card of them and none of the shop's 129 sculptural candles taken; words only, no number moved, its defaults_version stays 38. Version 41 (2026-12-08, the review of version 40): 50003353's kind small_jar, read before container (스몰자, 미니자, under 160 ml, up to 5 oz: 180 g, 9 x 8 x 8 cm, 250 g packed), a kind of new numbers that moves no other kind's default; container's 자캔들 / 병캔들 only after a jar's or a bottle's own word (never 피자 캔들, 모자캔들), 스틸 never before 캔들, glass / jar / tin as whole words, oz in any case; mini never 미니안개 (baby's-breath decor, a jar's design); seller_set never 원플원 (a 1+1) nor 12종 / 종 택 1 (a scent to choose). The row's defaults_version 41. 2026-12-08 (the Jar Candles pilot): 50003353's section_kinds {jar-candles: container}: a candle no word names, collected for Jar Candles, is boxed as a jar (Aronica 6205838094's 500 g coffee candle had a figure's 140 g); no number moves, the version stays. Version 42 (2026-12-09, the review of the full Jar Candles job): 50003353's small_jar also when 캔들 follows the word (\"70g 스몰자캔들 12종\" 6329070411 had a large jar's 550 g); words only, no number moved, its defaults_version stays 41. Version 43 (2026-12-09, the owner: a rule of its own for jar candles): 50003353's row `vessel` (jar_measures.py): a container's or small jar's package is its stated wax + its vessel (tin, ceramic, plain glass, thick jar: base_g + per_wax x wax) + the kind's packing, its sides the stated jar's (a line's diameter and height) or the class's shape; ounces read as wax; the defaults of container (750 g, 14 x 10.5 x 10.5 cm) and small_jar (350 g, 11 x 8.5 x 8.5 cm) moved; its defaults_version 43. Version 44 (2026-12-10, the Sculptural 100 review): 50003353's seller_set also by '2pSET' (Dear My Candle 12253799863) and never a title's 'N종' over exactly N variants with no set word (`pick_one`, package_measures._picks_one: one design of N to choose, Lemier 12172901116); plausible product_weight_g max_ratio 5 (a stated candle up to 700 g, Vermeer 603 g, NOO 620 g); words and a band only, no number moved, its defaults_version stays 43. Version 45 (2026-12-11, the Gifts pilot review): 50003353's vessel class tin also by 통조림 and 틴캔 (PRESH 7738242337's steel tins, '통조림 캔들' in its model row, were weighed as glass), and vessel.limits.floor_fill 0.1: a size labelled as the product's (사이즈, 크기, size) that its wax fills under a fifth but at least a tenth of, the page's one size, is a floor under the jar's shape and its vessel weighs as that size's (Pepe Mood 11864142184's glass pumpkin box, 8.5 x 8.5 x 11.5 cm for 95 g, was boxed 97 x 73 x 73 mm); no default moved, its defaults_version stays 43. Version 46 (2026-12-11, Choux Candles Home Scents, the owner's yes on the section 'да, всё как предлагаешь'): the rows of 50003356, 50000968, 50003357, 50002677, 50002682 and 50006997 (solid home fragrance: plaster and wax tablets, sachets, paper perfume tags, potpourri, solid concentrates; one piece as packed for a shared carton, unit piece, the same numbers in all six as the leaves mix the same goods), the row's own fields a plaster tablet (60 g, 12 x 9 x 4 cm, 100 g packed), kinds seller_set, sachet, perfume_tag, solid, potpourri, wax_tablet; the agent's, written from its offline draft of 2026-12-10 and restamped the same day from the live probe of 2026-12-11 (research/home-scents/probe.md, a1_from_probe.json: eight pages read through listing tabs: the plaster's own fields, seller_set, sachet, perfume_tag and wax_tablet moved, solid and potpourri unchanged as no page of them was read): confidence 1, to restamp from the pilots of 5 and 30; their defaults_version 46 (not yet committed when restamped). The optional row key `pack` (package_measures.pack_max, pack_count): `max` the pieces a pack multiplies in one carton (PACK_MAX 10 without it), `words` the counts the row also reads: light_g (a one-digit weight's count, '8gx5개'), comma_g (', 15g, 6개'), p ('2P', '15P'), title_bare (a bare N개 after the piece's word in the title of a product of one variant naming no count, '종이 방향제 2개'); basis. The other rows keep theirs.",
+ "version": 46,
  "rows": [
   {
    "category_id": "50002788",
@@ -1944,6 +1944,1560 @@
      "floor_fill": 0.1
     },
     "basis": "2026-12-09 (the owner: a rule of its own for jar candles, heavier than the others; the agent's numbers from the lens of the 146 Jar Candles products, their OCR and spec rows, and Yankee's jars as the published reference). Sellers state the wax only (570g, 240g 폭8.5cm 높이7.5cm, 90g (용기 제외)): the vessel = base_g + per_wax x wax. thick_jar (Lumie's and I Am Candle's large jars with a glass lid, Yankee-style; 라지자 / 미듐자 / 스몰자): Yankee's 623 g Large Jar 1.13-1.16 kg boxed, 10.7 x 10.7 x 16.8 cm (galaxus.ch, onlinepoundstore.co.uk, desertcart, read 2026-12-09), so about 480 g of glass and lid; its small jar 104 g of wax about 150 g of glass. glass (a plain tumbler, Ein.D's with a wooden lid; the default): thinner, 60 + 0.45 x wax (460 g -> 267 g). tin (247CandLE's tins, Ohzeti's 캐니스터 paint cans, Siwolhyang's tin): 25 + 0.15 x wax. ceramic (Ein.D's 도자기): 80 + 0.8 x wax. The shape (aspect, fill, walls, lid) gives the size when no line states it; box_mm the box's margin over the jar. Limits: a wax outside 30-1500 g is not used (the kind's default, the note asks); a stated size outside 40-160 mm across or 25-250 mm high, or one the wax cannot fit or fills under a fifth of (a quarter until 2026-12-10, the Sculptural 100 review: Mokara's thick plaster cup 9 x 9 x 9 cm holds 120 g of wax, about 23 %, 11323404314), is not the jar's; a package over 2.5 kg keeps its number and the note asks. To restamp from the first parcels. A seller's set (kind seller_set) is weighed so only when its words name a vessel class (르미에 라지자 캔들 570g 2개 선물세트, 630g+스몰자 70g+컵캔들 150g: the parts' wax summed), with the set's 150 g of packing."
+   }
+  },
+  {
+   "category_id": "50003356",
+   "category_name": "가구/인테리어 > 인테리어소품 > 아로마/캔들용품 > 아로마방향제/디퓨저",
+   "unit": "piece",
+   "fields": {
+    "product_weight_g": {
+     "low": 30,
+     "central": 60,
+     "high": 150
+    },
+    "package_weight_g": {
+     "low": 50,
+     "central": 100,
+     "high": 220
+    },
+    "package_length_mm": {
+     "low": 80,
+     "central": 120,
+     "high": 170
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 120
+    },
+    "package_height_mm": {
+     "low": 25,
+     "central": 40,
+     "high": 60
+    }
+   },
+   "reliability": "estimated_average",
+   "defaults_version": 46,
+   "approved_by": "agent",
+   "approved_at": "2026-12-11",
+   "basis": "2026-12-11, the agent's (the package defaults are the agent's, the owner 2026-11-26; the owner's yes on the section 2026-12-11, 'да, всё как предлагаешь'), restamped from the live probe of 2026-12-11 (research/home-scents/probe.md, a1_from_probe.json: eight pages read through listing tabs, their description images OCR'd and the key ones viewed: Ion Candle 5200183412 (50003356) and 6961958091 (50006997), Toanne 13170703338 (50003357), Noo 3416345590 and 3464370020 (50000968), Presh 11489761520 (50002677), Lumie 10985519513 and 11659514170 (50003356); Aronica 9031140868 login-gated, SMN 13848410875 and 13848403514 gone (404)); still confidence 1, to restamp from the pilots of 5 and 30 and the first parcels (ONBOARDING.md E4). Choux Candles Home Scents (tag chouxcandles:leaf:home-scents): ONE piece as packed for a shared carton, without a carton of its own (PRICE.md 'Sets': set_pricing.carton makes the set's box and weight of n pieces, CHOUX_HOME_SCENT_SETS ladders 10/20/30 ... 1/2). The row's own fields are a plaster diffuser tablet or figure (석고방향제, hung by a ribbon), the most common piece in the section's sources. Read: Ion Candle 6961958091 notice 50 g, 'Size 가로 4.5cm 세로 6cm' (also 5200183412), sold with a 5 ml oil vial, a car clip, a sticker and a ribbon in a small white gift box (description images); Toanne 13170703338 '10*5.5*1.8 가로*세로*높이(cm)' with a braided cotton rope (no weight stated; about 60-80 g of plaster and 30-40 g of rope, the agent's estimate). Ion boxed about 85 g, Toanne with its rope about 120 g: central 60 g / 100 g (draft 70 / 110), the box 12 x 9 x 4 cm kept (low width 70 -> 60, high width 130 -> 120, high height 70 -> 60 mm). Unscented plaster: the scent is a liquid oil vial in the parcel (Ion 5 ml always; Toanne 5 ml free per two pieces). Liquids (reed diffusers, refills, room sprays, oils) are excluded (the owner 2026-12-06) and never take these numbers. Light pieces bill by volume (FedEx 5000 cm3 per kg): 10 tablets of 12 x 9 x 4 cm are about 4.3 L, 0.9 kg by volume, so the sides weigh more on the price than the grams; priced offline on the eight pages the probe moved a smallest set by $0-10.",
+   "plausible": {
+    "product_weight_g": {
+     "min": 2,
+     "max": 1500,
+     "max_ratio": 5,
+     "max_ratio_basis": "a stated piece up to 5x the row's 60 g (300 g) is taken, as 50003353's ratio; a kind's own central for the kinds (a 10 g tag up to 50 g)."
+    },
+    "package_weight_g": {
+     "min": 5,
+     "max": 3000
+    }
+   },
+   "kinds": [
+    {
+     "kind": "seller_set",
+     "pick_one": "(?<!\\d)([2-9])\\s*종",
+     "match": "(?<!선물)(?<!선물\\s)세트|[2-9]\\s*종|(?i:\\bset\\b)|[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(]|\\d\\s*인\\s*(?:용\\s*)?선물\\s*세트",
+     "unless": "^(?![^\\n]*[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(])[^\\n]*?(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)(?![A-Za-z]))|\\d\\s*\\+\\s*\\d|원\\s*플\\s*원|(?<!\\d)[1-9]\\d\\s*종|종\\s*택\\s*1|\\d\\s*가지\\s*향",
+     "fields": {
+      "product_weight_g": {
+       "low": 60,
+       "central": 150,
+       "high": 450
+      },
+      "package_weight_g": {
+       "low": 150,
+       "central": 300,
+       "high": 700
+      },
+      "package_length_mm": {
+       "low": 150,
+       "central": 200,
+       "high": 280
+      },
+      "package_width_mm": {
+       "low": 100,
+       "central": 150,
+       "high": 200
+      },
+      "package_height_mm": {
+       "low": 50,
+       "central": 90,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: the seller's own set in its gift box or tin, the whole set's fields, never multiplied. Read: Noo 3464370020 '모란도방향제 Set' (50000968), two wax-and-plaster tablets on satin in a rigid magnetic box (description photos; notice 크기 85/85/100mm, 구성품 박스, no weight; two tablets about 2 x 100 g, the box about 200 g: about 450 g packed, the high); Presh 11489761520 (50002677) five 8 g sachets in a round tin 9 cm x 14.5 cm, gift-wrapped (images: '6.5cm 10.5cm' a sachet, '9cm 14.5cm' the tin), about 130 g, 180 g wrapped; SMN 4 x 30 g tablets (title only; the page is gone). Height 7 -> 9 cm (both read boxes stand 9.5-10 cm). To review on the pilots of 5 and 30. A count (N개, N P, 1+1, 4+1, 원플원) is a pack of one piece (package_measures.pack_count multiplies the piece), never this kind: Presh's '5종 세트 (8gx5개)' is five sachets (pack 5)."
+    },
+    {
+     "kind": "sachet",
+     "match": "사쉐|사셰|샤쉐|향기\\s*주머니|(?i:sachet)",
+     "unless": "석고|왁스",
+     "fields": {
+      "product_weight_g": {
+       "low": 5,
+       "central": 15,
+       "high": 45
+      },
+      "package_weight_g": {
+       "low": 12,
+       "central": 30,
+       "high": 80
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 130,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 90,
+       "high": 130
+      },
+      "package_height_mm": {
+       "low": 10,
+       "central": 20,
+       "high": 40
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one fabric or paper sachet as packed. Read: Lumie 10985519513 (50003356) notice '15gX2개', images '0.52 fl oz / 15g' a sachet, a paper envelope of about 10 x 13.5 cm with a sealed inner pouch, two in one package box (its label about 1.05 fl oz = 30 g); Presh 11489761520 notice '8g x 5개입', images a sachet 6.5 x 10.5 cm, 8 g; Aronica 15 g and 18 g (titles; 9031140868 login-gated today). Central 18 -> 15 g, packed 40 -> 30 g (a paper sleeve 10-15 g); the box 13 x 9 x 2 cm kept (a side of 20 mm or less stacks whole in a pack). To review on the pilots of 5 and 30. Read before perfume_tag: a sachet whose keywords say 종이디퓨저 (Lumie 10985519513 '에테르 퍼퓸 사쉐 ... 종이디퓨저 ... 15g 2개') is a sachet."
+    },
+    {
+     "kind": "perfume_tag",
+     "match": "퍼퓸\\s*택|(?:종이|페이퍼)\\s*(?:방향제|디퓨저)|카\\s*프레쉬너|(?i:perfume\\s*tag|paper\\s*(?:diffuser|tag)|car\\s*freshener)",
+     "fields": {
+      "product_weight_g": {
+       "low": 3,
+       "central": 10,
+       "high": 20
+      },
+      "package_weight_g": {
+       "low": 8,
+       "central": 18,
+       "high": 35
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 120,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 50,
+       "central": 70,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 3,
+       "central": 8,
+       "high": 15
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one scented paper tag as packed. Read: Lumie 11659514170 '아이엠퍼퓸택 ... 2개' (50003356), its notice 15 g and its image table '중량 14g' for one card of about 5.5 x 9 cm on a ribbon (photo); Lumie black paper 3 g (12305565236, title) and Pray 6 g (titles) the low. Central 6 -> 10 g, packed 15 -> 18 g, the sleeve 14 x 8 -> 12 x 7 cm. To review on the pilots of 5 and 30. Bills by the 0.5 kg step only in sets (CHOUX_HOME_SCENT_SETS ladder 10/20/30); a title's '2개' after the tag's word is its pack when the product sells one variant (pack words title_bare)."
+    },
+    {
+     "kind": "solid",
+     "match": "고체\\s*(?:방향제|디퓨저|탈취제)|퍼퓸\\s*바|러버\\s*퍼퓸|(?i:solid\\s*(?:perfume|diffuser)|perfume\\s*bar)",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 50,
+       "high": 200
+      },
+      "package_weight_g": {
+       "low": 40,
+       "central": 90,
+       "high": 280
+      },
+      "package_length_mm": {
+       "low": 70,
+       "central": 100,
+       "high": 150
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 30,
+       "central": 45,
+       "high": 80
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): a solid concentrate (a scented rubber or gel block, a perfume bar) in its cup or tin: Lumie '더 라운지 러버퍼퓸 _오브제 고체 디퓨저 방향제(20gX2개)' 13648019350 (20 g a piece), Aronica '40G 2P세트 고체 방향제' 12669131693 (40 g a piece), '[1+1] 차량용고체방향제 ... 200g' (a saved store page title, 200 g the high). Not a 1.2 L gel tub (Chungdam 13822989511 sits in 50015000, outside these leaves). The cup or tin and its box 20-80 g, the agent's estimate."
+    },
+    {
+     "kind": "potpourri",
+     "match": "포푸리|(?i:potpourri)",
+     "unless": "디퓨저|오일|칸델라|캔들|로션|미스트|(?i:ml)(?![A-Za-z])",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 150,
+       "high": 400
+      },
+      "package_weight_g": {
+       "low": 80,
+       "central": 250,
+       "high": 600
+      },
+      "package_length_mm": {
+       "low": 120,
+       "central": 180,
+       "high": 250
+      },
+      "package_width_mm": {
+       "low": 90,
+       "central": 130,
+       "high": 180
+      },
+      "package_height_mm": {
+       "low": 40,
+       "central": 70,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): loose potpourri in a bag, a box or a terracotta pot (Santa Maria Novella, 50003356 / 50003357): '포푸리 인 오르치오 디 테라코타' (소) 20 g 7999591117, (중) 70 g 7999424728, (대) 150 g 7999395909 (the potpourri's weight; the pot's not stated: about 100-250 g, the agent's estimate), '포푸리 백 100g (리필용)' 8595938334, '26홀리데이 포푸리 박스 150g' 13848410875. Not a potpourri-scented diffuser, candle or lotion (메르시앤코 카밍 포푸리 디퓨저 100ml, 포푸리 칸델라 프로퓨마타 250g in 50003353, 크레마 플루이다 포푸리 250ml). The terracotta pot is the high; to read one SMN page before the pilot."
+    },
+    {
+     "kind": "wax_tablet",
+     "match": "왁스\\s*(?:타블렛|타블릿|사쉐|사셰|샤쉐|방향제|오너먼트)|(?i:wax\\s*(?:tablet|sachet|ornament))",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 25,
+       "central": 70,
+       "high": 150
+      },
+      "package_weight_g": {
+       "low": 50,
+       "central": 110,
+       "high": 200
+      },
+      "package_length_mm": {
+       "low": 80,
+       "central": 120,
+       "high": 170
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 120
+      },
+      "package_height_mm": {
+       "low": 15,
+       "central": 30,
+       "high": 50
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one wax tablet as packed. Read: Noo 3416345590 '아카시아 왁스방향제' (50000968; sold out today) notice '크기 50/100/15mm', '구성품 박스', '주요소재 밀납, 팜왁스' (a plaster piece glued on the back, text), photographed in a slide gift box with tissue: about 70 g of wax and plaster (75 cm3), about 110 g boxed; SMN 30 g (titles), AN.J 9359711957 100 g notice, 6.5 x 8.4 cm. Central 50 -> 70 g, packed 90 -> 110 g, width 9 -> 8 cm. To review on the pilots of 5 and 30."
+    }
+   ],
+   "pack": {
+    "max": 24,
+    "words": [
+     "light_g",
+     "comma_g",
+     "p",
+     "title_bare"
+    ],
+    "basis": "2026-12-11 (the agent; research/home-scents/a1_draft.json pack_count_gaps_offline, the live probe of 2026-12-11): a home scent's pack is counted as the sellers write it: a one-digit weight's count ('8gx5개' Presh 11489761520, '3g, 5개' Lumie 12305565236), a comma between the weight and the count (', 15g, 6개' Aronica 9031140868, 10759741529, 9031139890), N P ('40G 2P세트' 12669131693, '18g x 15P' 2354838725) and title_bare, a bare N개 right after the piece's word in the title of a product that sells one variant naming no count (Lumie 11659514170 '종이 방향제 2개', one variant '아이엠퍼퓸택': two tags; package_measures.PACK_ALONE_WORDS); up to 24 pieces multiplied in one carton (the candles' 10 would leave a 15-pack of 18 g sachets on one sachet's box); a 48-pack is wholesale, one piece's package and the note multi_pack_large"
+   }
+  },
+  {
+   "category_id": "50000968",
+   "category_name": "가구/인테리어 > 인테리어소품 > 기타장식용품",
+   "unit": "piece",
+   "fields": {
+    "product_weight_g": {
+     "low": 30,
+     "central": 60,
+     "high": 150
+    },
+    "package_weight_g": {
+     "low": 50,
+     "central": 100,
+     "high": 220
+    },
+    "package_length_mm": {
+     "low": 80,
+     "central": 120,
+     "high": 170
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 120
+    },
+    "package_height_mm": {
+     "low": 25,
+     "central": 40,
+     "high": 60
+    }
+   },
+   "reliability": "estimated_average",
+   "defaults_version": 46,
+   "approved_by": "agent",
+   "approved_at": "2026-12-11",
+   "basis": "2026-12-11, the agent's (the package defaults are the agent's, the owner 2026-11-26; the owner's yes on the section 2026-12-11, 'да, всё как предлагаешь'), restamped from the live probe of 2026-12-11 (research/home-scents/probe.md, a1_from_probe.json: eight pages read through listing tabs, their description images OCR'd and the key ones viewed: Ion Candle 5200183412 (50003356) and 6961958091 (50006997), Toanne 13170703338 (50003357), Noo 3416345590 and 3464370020 (50000968), Presh 11489761520 (50002677), Lumie 10985519513 and 11659514170 (50003356); Aronica 9031140868 login-gated, SMN 13848410875 and 13848403514 gone (404)); still confidence 1, to restamp from the pilots of 5 and 30 and the first parcels (ONBOARDING.md E4). Choux Candles Home Scents (tag chouxcandles:leaf:home-scents): ONE piece as packed for a shared carton, without a carton of its own (PRICE.md 'Sets': set_pricing.carton makes the set's box and weight of n pieces, CHOUX_HOME_SCENT_SETS ladders 10/20/30 ... 1/2). The row's own fields are a plaster diffuser tablet or figure (석고방향제, hung by a ribbon), the most common piece in the section's sources. Read: Ion Candle 6961958091 notice 50 g, 'Size 가로 4.5cm 세로 6cm' (also 5200183412), sold with a 5 ml oil vial, a car clip, a sticker and a ribbon in a small white gift box (description images); Toanne 13170703338 '10*5.5*1.8 가로*세로*높이(cm)' with a braided cotton rope (no weight stated; about 60-80 g of plaster and 30-40 g of rope, the agent's estimate). Ion boxed about 85 g, Toanne with its rope about 120 g: central 60 g / 100 g (draft 70 / 110), the box 12 x 9 x 4 cm kept (low width 70 -> 60, high width 130 -> 120, high height 70 -> 60 mm). Unscented plaster: the scent is a liquid oil vial in the parcel (Ion 5 ml always; Toanne 5 ml free per two pieces). Liquids (reed diffusers, refills, room sprays, oils) are excluded (the owner 2026-12-06) and never take these numbers. Light pieces bill by volume (FedEx 5000 cm3 per kg): 10 tablets of 12 x 9 x 4 cm are about 4.3 L, 0.9 kg by volume, so the sides weigh more on the price than the grams; priced offline on the eight pages the probe moved a smallest set by $0-10.",
+   "plausible": {
+    "product_weight_g": {
+     "min": 2,
+     "max": 1500,
+     "max_ratio": 5,
+     "max_ratio_basis": "a stated piece up to 5x the row's 60 g (300 g) is taken, as 50003353's ratio; a kind's own central for the kinds (a 10 g tag up to 50 g)."
+    },
+    "package_weight_g": {
+     "min": 5,
+     "max": 3000
+    }
+   },
+   "kinds": [
+    {
+     "kind": "seller_set",
+     "pick_one": "(?<!\\d)([2-9])\\s*종",
+     "match": "(?<!선물)(?<!선물\\s)세트|[2-9]\\s*종|(?i:\\bset\\b)|[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(]|\\d\\s*인\\s*(?:용\\s*)?선물\\s*세트",
+     "unless": "^(?![^\\n]*[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(])[^\\n]*?(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)(?![A-Za-z]))|\\d\\s*\\+\\s*\\d|원\\s*플\\s*원|(?<!\\d)[1-9]\\d\\s*종|종\\s*택\\s*1|\\d\\s*가지\\s*향",
+     "fields": {
+      "product_weight_g": {
+       "low": 60,
+       "central": 150,
+       "high": 450
+      },
+      "package_weight_g": {
+       "low": 150,
+       "central": 300,
+       "high": 700
+      },
+      "package_length_mm": {
+       "low": 150,
+       "central": 200,
+       "high": 280
+      },
+      "package_width_mm": {
+       "low": 100,
+       "central": 150,
+       "high": 200
+      },
+      "package_height_mm": {
+       "low": 50,
+       "central": 90,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: the seller's own set in its gift box or tin, the whole set's fields, never multiplied. Read: Noo 3464370020 '모란도방향제 Set' (50000968), two wax-and-plaster tablets on satin in a rigid magnetic box (description photos; notice 크기 85/85/100mm, 구성품 박스, no weight; two tablets about 2 x 100 g, the box about 200 g: about 450 g packed, the high); Presh 11489761520 (50002677) five 8 g sachets in a round tin 9 cm x 14.5 cm, gift-wrapped (images: '6.5cm 10.5cm' a sachet, '9cm 14.5cm' the tin), about 130 g, 180 g wrapped; SMN 4 x 30 g tablets (title only; the page is gone). Height 7 -> 9 cm (both read boxes stand 9.5-10 cm). To review on the pilots of 5 and 30. A count (N개, N P, 1+1, 4+1, 원플원) is a pack of one piece (package_measures.pack_count multiplies the piece), never this kind: Presh's '5종 세트 (8gx5개)' is five sachets (pack 5)."
+    },
+    {
+     "kind": "sachet",
+     "match": "사쉐|사셰|샤쉐|향기\\s*주머니|(?i:sachet)",
+     "unless": "석고|왁스",
+     "fields": {
+      "product_weight_g": {
+       "low": 5,
+       "central": 15,
+       "high": 45
+      },
+      "package_weight_g": {
+       "low": 12,
+       "central": 30,
+       "high": 80
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 130,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 90,
+       "high": 130
+      },
+      "package_height_mm": {
+       "low": 10,
+       "central": 20,
+       "high": 40
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one fabric or paper sachet as packed. Read: Lumie 10985519513 (50003356) notice '15gX2개', images '0.52 fl oz / 15g' a sachet, a paper envelope of about 10 x 13.5 cm with a sealed inner pouch, two in one package box (its label about 1.05 fl oz = 30 g); Presh 11489761520 notice '8g x 5개입', images a sachet 6.5 x 10.5 cm, 8 g; Aronica 15 g and 18 g (titles; 9031140868 login-gated today). Central 18 -> 15 g, packed 40 -> 30 g (a paper sleeve 10-15 g); the box 13 x 9 x 2 cm kept (a side of 20 mm or less stacks whole in a pack). To review on the pilots of 5 and 30. Read before perfume_tag: a sachet whose keywords say 종이디퓨저 (Lumie 10985519513 '에테르 퍼퓸 사쉐 ... 종이디퓨저 ... 15g 2개') is a sachet."
+    },
+    {
+     "kind": "perfume_tag",
+     "match": "퍼퓸\\s*택|(?:종이|페이퍼)\\s*(?:방향제|디퓨저)|카\\s*프레쉬너|(?i:perfume\\s*tag|paper\\s*(?:diffuser|tag)|car\\s*freshener)",
+     "fields": {
+      "product_weight_g": {
+       "low": 3,
+       "central": 10,
+       "high": 20
+      },
+      "package_weight_g": {
+       "low": 8,
+       "central": 18,
+       "high": 35
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 120,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 50,
+       "central": 70,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 3,
+       "central": 8,
+       "high": 15
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one scented paper tag as packed. Read: Lumie 11659514170 '아이엠퍼퓸택 ... 2개' (50003356), its notice 15 g and its image table '중량 14g' for one card of about 5.5 x 9 cm on a ribbon (photo); Lumie black paper 3 g (12305565236, title) and Pray 6 g (titles) the low. Central 6 -> 10 g, packed 15 -> 18 g, the sleeve 14 x 8 -> 12 x 7 cm. To review on the pilots of 5 and 30. Bills by the 0.5 kg step only in sets (CHOUX_HOME_SCENT_SETS ladder 10/20/30); a title's '2개' after the tag's word is its pack when the product sells one variant (pack words title_bare)."
+    },
+    {
+     "kind": "solid",
+     "match": "고체\\s*(?:방향제|디퓨저|탈취제)|퍼퓸\\s*바|러버\\s*퍼퓸|(?i:solid\\s*(?:perfume|diffuser)|perfume\\s*bar)",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 50,
+       "high": 200
+      },
+      "package_weight_g": {
+       "low": 40,
+       "central": 90,
+       "high": 280
+      },
+      "package_length_mm": {
+       "low": 70,
+       "central": 100,
+       "high": 150
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 30,
+       "central": 45,
+       "high": 80
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): a solid concentrate (a scented rubber or gel block, a perfume bar) in its cup or tin: Lumie '더 라운지 러버퍼퓸 _오브제 고체 디퓨저 방향제(20gX2개)' 13648019350 (20 g a piece), Aronica '40G 2P세트 고체 방향제' 12669131693 (40 g a piece), '[1+1] 차량용고체방향제 ... 200g' (a saved store page title, 200 g the high). Not a 1.2 L gel tub (Chungdam 13822989511 sits in 50015000, outside these leaves). The cup or tin and its box 20-80 g, the agent's estimate."
+    },
+    {
+     "kind": "potpourri",
+     "match": "포푸리|(?i:potpourri)",
+     "unless": "디퓨저|오일|칸델라|캔들|로션|미스트|(?i:ml)(?![A-Za-z])",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 150,
+       "high": 400
+      },
+      "package_weight_g": {
+       "low": 80,
+       "central": 250,
+       "high": 600
+      },
+      "package_length_mm": {
+       "low": 120,
+       "central": 180,
+       "high": 250
+      },
+      "package_width_mm": {
+       "low": 90,
+       "central": 130,
+       "high": 180
+      },
+      "package_height_mm": {
+       "low": 40,
+       "central": 70,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): loose potpourri in a bag, a box or a terracotta pot (Santa Maria Novella, 50003356 / 50003357): '포푸리 인 오르치오 디 테라코타' (소) 20 g 7999591117, (중) 70 g 7999424728, (대) 150 g 7999395909 (the potpourri's weight; the pot's not stated: about 100-250 g, the agent's estimate), '포푸리 백 100g (리필용)' 8595938334, '26홀리데이 포푸리 박스 150g' 13848410875. Not a potpourri-scented diffuser, candle or lotion (메르시앤코 카밍 포푸리 디퓨저 100ml, 포푸리 칸델라 프로퓨마타 250g in 50003353, 크레마 플루이다 포푸리 250ml). The terracotta pot is the high; to read one SMN page before the pilot."
+    },
+    {
+     "kind": "wax_tablet",
+     "match": "왁스\\s*(?:타블렛|타블릿|사쉐|사셰|샤쉐|방향제|오너먼트)|(?i:wax\\s*(?:tablet|sachet|ornament))",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 25,
+       "central": 70,
+       "high": 150
+      },
+      "package_weight_g": {
+       "low": 50,
+       "central": 110,
+       "high": 200
+      },
+      "package_length_mm": {
+       "low": 80,
+       "central": 120,
+       "high": 170
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 120
+      },
+      "package_height_mm": {
+       "low": 15,
+       "central": 30,
+       "high": 50
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one wax tablet as packed. Read: Noo 3416345590 '아카시아 왁스방향제' (50000968; sold out today) notice '크기 50/100/15mm', '구성품 박스', '주요소재 밀납, 팜왁스' (a plaster piece glued on the back, text), photographed in a slide gift box with tissue: about 70 g of wax and plaster (75 cm3), about 110 g boxed; SMN 30 g (titles), AN.J 9359711957 100 g notice, 6.5 x 8.4 cm. Central 50 -> 70 g, packed 90 -> 110 g, width 9 -> 8 cm. To review on the pilots of 5 and 30."
+    }
+   ],
+   "pack": {
+    "max": 24,
+    "words": [
+     "light_g",
+     "comma_g",
+     "p",
+     "title_bare"
+    ],
+    "basis": "2026-12-11 (the agent; research/home-scents/a1_draft.json pack_count_gaps_offline, the live probe of 2026-12-11): a home scent's pack is counted as the sellers write it: a one-digit weight's count ('8gx5개' Presh 11489761520, '3g, 5개' Lumie 12305565236), a comma between the weight and the count (', 15g, 6개' Aronica 9031140868, 10759741529, 9031139890), N P ('40G 2P세트' 12669131693, '18g x 15P' 2354838725) and title_bare, a bare N개 right after the piece's word in the title of a product that sells one variant naming no count (Lumie 11659514170 '종이 방향제 2개', one variant '아이엠퍼퓸택': two tags; package_measures.PACK_ALONE_WORDS); up to 24 pieces multiplied in one carton (the candles' 10 would leave a 15-pack of 18 g sachets on one sachet's box); a 48-pack is wholesale, one piece's package and the note multi_pack_large"
+   }
+  },
+  {
+   "category_id": "50003357",
+   "category_name": "가구/인테리어 > 인테리어소품 > 아로마/캔들용품 > 기타아로마/캔들용품",
+   "unit": "piece",
+   "fields": {
+    "product_weight_g": {
+     "low": 30,
+     "central": 60,
+     "high": 150
+    },
+    "package_weight_g": {
+     "low": 50,
+     "central": 100,
+     "high": 220
+    },
+    "package_length_mm": {
+     "low": 80,
+     "central": 120,
+     "high": 170
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 120
+    },
+    "package_height_mm": {
+     "low": 25,
+     "central": 40,
+     "high": 60
+    }
+   },
+   "reliability": "estimated_average",
+   "defaults_version": 46,
+   "approved_by": "agent",
+   "approved_at": "2026-12-11",
+   "basis": "2026-12-11, the agent's (the package defaults are the agent's, the owner 2026-11-26; the owner's yes on the section 2026-12-11, 'да, всё как предлагаешь'), restamped from the live probe of 2026-12-11 (research/home-scents/probe.md, a1_from_probe.json: eight pages read through listing tabs, their description images OCR'd and the key ones viewed: Ion Candle 5200183412 (50003356) and 6961958091 (50006997), Toanne 13170703338 (50003357), Noo 3416345590 and 3464370020 (50000968), Presh 11489761520 (50002677), Lumie 10985519513 and 11659514170 (50003356); Aronica 9031140868 login-gated, SMN 13848410875 and 13848403514 gone (404)); still confidence 1, to restamp from the pilots of 5 and 30 and the first parcels (ONBOARDING.md E4). Choux Candles Home Scents (tag chouxcandles:leaf:home-scents): ONE piece as packed for a shared carton, without a carton of its own (PRICE.md 'Sets': set_pricing.carton makes the set's box and weight of n pieces, CHOUX_HOME_SCENT_SETS ladders 10/20/30 ... 1/2). The row's own fields are a plaster diffuser tablet or figure (석고방향제, hung by a ribbon), the most common piece in the section's sources. Read: Ion Candle 6961958091 notice 50 g, 'Size 가로 4.5cm 세로 6cm' (also 5200183412), sold with a 5 ml oil vial, a car clip, a sticker and a ribbon in a small white gift box (description images); Toanne 13170703338 '10*5.5*1.8 가로*세로*높이(cm)' with a braided cotton rope (no weight stated; about 60-80 g of plaster and 30-40 g of rope, the agent's estimate). Ion boxed about 85 g, Toanne with its rope about 120 g: central 60 g / 100 g (draft 70 / 110), the box 12 x 9 x 4 cm kept (low width 70 -> 60, high width 130 -> 120, high height 70 -> 60 mm). Unscented plaster: the scent is a liquid oil vial in the parcel (Ion 5 ml always; Toanne 5 ml free per two pieces). Liquids (reed diffusers, refills, room sprays, oils) are excluded (the owner 2026-12-06) and never take these numbers. Light pieces bill by volume (FedEx 5000 cm3 per kg): 10 tablets of 12 x 9 x 4 cm are about 4.3 L, 0.9 kg by volume, so the sides weigh more on the price than the grams; priced offline on the eight pages the probe moved a smallest set by $0-10.",
+   "plausible": {
+    "product_weight_g": {
+     "min": 2,
+     "max": 1500,
+     "max_ratio": 5,
+     "max_ratio_basis": "a stated piece up to 5x the row's 60 g (300 g) is taken, as 50003353's ratio; a kind's own central for the kinds (a 10 g tag up to 50 g)."
+    },
+    "package_weight_g": {
+     "min": 5,
+     "max": 3000
+    }
+   },
+   "kinds": [
+    {
+     "kind": "seller_set",
+     "pick_one": "(?<!\\d)([2-9])\\s*종",
+     "match": "(?<!선물)(?<!선물\\s)세트|[2-9]\\s*종|(?i:\\bset\\b)|[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(]|\\d\\s*인\\s*(?:용\\s*)?선물\\s*세트",
+     "unless": "^(?![^\\n]*[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(])[^\\n]*?(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)(?![A-Za-z]))|\\d\\s*\\+\\s*\\d|원\\s*플\\s*원|(?<!\\d)[1-9]\\d\\s*종|종\\s*택\\s*1|\\d\\s*가지\\s*향",
+     "fields": {
+      "product_weight_g": {
+       "low": 60,
+       "central": 150,
+       "high": 450
+      },
+      "package_weight_g": {
+       "low": 150,
+       "central": 300,
+       "high": 700
+      },
+      "package_length_mm": {
+       "low": 150,
+       "central": 200,
+       "high": 280
+      },
+      "package_width_mm": {
+       "low": 100,
+       "central": 150,
+       "high": 200
+      },
+      "package_height_mm": {
+       "low": 50,
+       "central": 90,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: the seller's own set in its gift box or tin, the whole set's fields, never multiplied. Read: Noo 3464370020 '모란도방향제 Set' (50000968), two wax-and-plaster tablets on satin in a rigid magnetic box (description photos; notice 크기 85/85/100mm, 구성품 박스, no weight; two tablets about 2 x 100 g, the box about 200 g: about 450 g packed, the high); Presh 11489761520 (50002677) five 8 g sachets in a round tin 9 cm x 14.5 cm, gift-wrapped (images: '6.5cm 10.5cm' a sachet, '9cm 14.5cm' the tin), about 130 g, 180 g wrapped; SMN 4 x 30 g tablets (title only; the page is gone). Height 7 -> 9 cm (both read boxes stand 9.5-10 cm). To review on the pilots of 5 and 30. A count (N개, N P, 1+1, 4+1, 원플원) is a pack of one piece (package_measures.pack_count multiplies the piece), never this kind: Presh's '5종 세트 (8gx5개)' is five sachets (pack 5)."
+    },
+    {
+     "kind": "sachet",
+     "match": "사쉐|사셰|샤쉐|향기\\s*주머니|(?i:sachet)",
+     "unless": "석고|왁스",
+     "fields": {
+      "product_weight_g": {
+       "low": 5,
+       "central": 15,
+       "high": 45
+      },
+      "package_weight_g": {
+       "low": 12,
+       "central": 30,
+       "high": 80
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 130,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 90,
+       "high": 130
+      },
+      "package_height_mm": {
+       "low": 10,
+       "central": 20,
+       "high": 40
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one fabric or paper sachet as packed. Read: Lumie 10985519513 (50003356) notice '15gX2개', images '0.52 fl oz / 15g' a sachet, a paper envelope of about 10 x 13.5 cm with a sealed inner pouch, two in one package box (its label about 1.05 fl oz = 30 g); Presh 11489761520 notice '8g x 5개입', images a sachet 6.5 x 10.5 cm, 8 g; Aronica 15 g and 18 g (titles; 9031140868 login-gated today). Central 18 -> 15 g, packed 40 -> 30 g (a paper sleeve 10-15 g); the box 13 x 9 x 2 cm kept (a side of 20 mm or less stacks whole in a pack). To review on the pilots of 5 and 30. Read before perfume_tag: a sachet whose keywords say 종이디퓨저 (Lumie 10985519513 '에테르 퍼퓸 사쉐 ... 종이디퓨저 ... 15g 2개') is a sachet."
+    },
+    {
+     "kind": "perfume_tag",
+     "match": "퍼퓸\\s*택|(?:종이|페이퍼)\\s*(?:방향제|디퓨저)|카\\s*프레쉬너|(?i:perfume\\s*tag|paper\\s*(?:diffuser|tag)|car\\s*freshener)",
+     "fields": {
+      "product_weight_g": {
+       "low": 3,
+       "central": 10,
+       "high": 20
+      },
+      "package_weight_g": {
+       "low": 8,
+       "central": 18,
+       "high": 35
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 120,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 50,
+       "central": 70,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 3,
+       "central": 8,
+       "high": 15
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one scented paper tag as packed. Read: Lumie 11659514170 '아이엠퍼퓸택 ... 2개' (50003356), its notice 15 g and its image table '중량 14g' for one card of about 5.5 x 9 cm on a ribbon (photo); Lumie black paper 3 g (12305565236, title) and Pray 6 g (titles) the low. Central 6 -> 10 g, packed 15 -> 18 g, the sleeve 14 x 8 -> 12 x 7 cm. To review on the pilots of 5 and 30. Bills by the 0.5 kg step only in sets (CHOUX_HOME_SCENT_SETS ladder 10/20/30); a title's '2개' after the tag's word is its pack when the product sells one variant (pack words title_bare)."
+    },
+    {
+     "kind": "solid",
+     "match": "고체\\s*(?:방향제|디퓨저|탈취제)|퍼퓸\\s*바|러버\\s*퍼퓸|(?i:solid\\s*(?:perfume|diffuser)|perfume\\s*bar)",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 50,
+       "high": 200
+      },
+      "package_weight_g": {
+       "low": 40,
+       "central": 90,
+       "high": 280
+      },
+      "package_length_mm": {
+       "low": 70,
+       "central": 100,
+       "high": 150
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 30,
+       "central": 45,
+       "high": 80
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): a solid concentrate (a scented rubber or gel block, a perfume bar) in its cup or tin: Lumie '더 라운지 러버퍼퓸 _오브제 고체 디퓨저 방향제(20gX2개)' 13648019350 (20 g a piece), Aronica '40G 2P세트 고체 방향제' 12669131693 (40 g a piece), '[1+1] 차량용고체방향제 ... 200g' (a saved store page title, 200 g the high). Not a 1.2 L gel tub (Chungdam 13822989511 sits in 50015000, outside these leaves). The cup or tin and its box 20-80 g, the agent's estimate."
+    },
+    {
+     "kind": "potpourri",
+     "match": "포푸리|(?i:potpourri)",
+     "unless": "디퓨저|오일|칸델라|캔들|로션|미스트|(?i:ml)(?![A-Za-z])",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 150,
+       "high": 400
+      },
+      "package_weight_g": {
+       "low": 80,
+       "central": 250,
+       "high": 600
+      },
+      "package_length_mm": {
+       "low": 120,
+       "central": 180,
+       "high": 250
+      },
+      "package_width_mm": {
+       "low": 90,
+       "central": 130,
+       "high": 180
+      },
+      "package_height_mm": {
+       "low": 40,
+       "central": 70,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): loose potpourri in a bag, a box or a terracotta pot (Santa Maria Novella, 50003356 / 50003357): '포푸리 인 오르치오 디 테라코타' (소) 20 g 7999591117, (중) 70 g 7999424728, (대) 150 g 7999395909 (the potpourri's weight; the pot's not stated: about 100-250 g, the agent's estimate), '포푸리 백 100g (리필용)' 8595938334, '26홀리데이 포푸리 박스 150g' 13848410875. Not a potpourri-scented diffuser, candle or lotion (메르시앤코 카밍 포푸리 디퓨저 100ml, 포푸리 칸델라 프로퓨마타 250g in 50003353, 크레마 플루이다 포푸리 250ml). The terracotta pot is the high; to read one SMN page before the pilot."
+    },
+    {
+     "kind": "wax_tablet",
+     "match": "왁스\\s*(?:타블렛|타블릿|사쉐|사셰|샤쉐|방향제|오너먼트)|(?i:wax\\s*(?:tablet|sachet|ornament))",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 25,
+       "central": 70,
+       "high": 150
+      },
+      "package_weight_g": {
+       "low": 50,
+       "central": 110,
+       "high": 200
+      },
+      "package_length_mm": {
+       "low": 80,
+       "central": 120,
+       "high": 170
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 120
+      },
+      "package_height_mm": {
+       "low": 15,
+       "central": 30,
+       "high": 50
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one wax tablet as packed. Read: Noo 3416345590 '아카시아 왁스방향제' (50000968; sold out today) notice '크기 50/100/15mm', '구성품 박스', '주요소재 밀납, 팜왁스' (a plaster piece glued on the back, text), photographed in a slide gift box with tissue: about 70 g of wax and plaster (75 cm3), about 110 g boxed; SMN 30 g (titles), AN.J 9359711957 100 g notice, 6.5 x 8.4 cm. Central 50 -> 70 g, packed 90 -> 110 g, width 9 -> 8 cm. To review on the pilots of 5 and 30."
+    }
+   ],
+   "pack": {
+    "max": 24,
+    "words": [
+     "light_g",
+     "comma_g",
+     "p",
+     "title_bare"
+    ],
+    "basis": "2026-12-11 (the agent; research/home-scents/a1_draft.json pack_count_gaps_offline, the live probe of 2026-12-11): a home scent's pack is counted as the sellers write it: a one-digit weight's count ('8gx5개' Presh 11489761520, '3g, 5개' Lumie 12305565236), a comma between the weight and the count (', 15g, 6개' Aronica 9031140868, 10759741529, 9031139890), N P ('40G 2P세트' 12669131693, '18g x 15P' 2354838725) and title_bare, a bare N개 right after the piece's word in the title of a product that sells one variant naming no count (Lumie 11659514170 '종이 방향제 2개', one variant '아이엠퍼퓸택': two tags; package_measures.PACK_ALONE_WORDS); up to 24 pieces multiplied in one carton (the candles' 10 would leave a 15-pack of 18 g sachets on one sachet's box); a 48-pack is wholesale, one piece's package and the note multi_pack_large"
+   }
+  },
+  {
+   "category_id": "50002677",
+   "category_name": "생활/건강 > 생활용품 > 제습/방향/탈취 > 실내용방향제",
+   "unit": "piece",
+   "fields": {
+    "product_weight_g": {
+     "low": 30,
+     "central": 60,
+     "high": 150
+    },
+    "package_weight_g": {
+     "low": 50,
+     "central": 100,
+     "high": 220
+    },
+    "package_length_mm": {
+     "low": 80,
+     "central": 120,
+     "high": 170
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 120
+    },
+    "package_height_mm": {
+     "low": 25,
+     "central": 40,
+     "high": 60
+    }
+   },
+   "reliability": "estimated_average",
+   "defaults_version": 46,
+   "approved_by": "agent",
+   "approved_at": "2026-12-11",
+   "basis": "2026-12-11, the agent's (the package defaults are the agent's, the owner 2026-11-26; the owner's yes on the section 2026-12-11, 'да, всё как предлагаешь'), restamped from the live probe of 2026-12-11 (research/home-scents/probe.md, a1_from_probe.json: eight pages read through listing tabs, their description images OCR'd and the key ones viewed: Ion Candle 5200183412 (50003356) and 6961958091 (50006997), Toanne 13170703338 (50003357), Noo 3416345590 and 3464370020 (50000968), Presh 11489761520 (50002677), Lumie 10985519513 and 11659514170 (50003356); Aronica 9031140868 login-gated, SMN 13848410875 and 13848403514 gone (404)); still confidence 1, to restamp from the pilots of 5 and 30 and the first parcels (ONBOARDING.md E4). Choux Candles Home Scents (tag chouxcandles:leaf:home-scents): ONE piece as packed for a shared carton, without a carton of its own (PRICE.md 'Sets': set_pricing.carton makes the set's box and weight of n pieces, CHOUX_HOME_SCENT_SETS ladders 10/20/30 ... 1/2). The row's own fields are a plaster diffuser tablet or figure (석고방향제, hung by a ribbon), the most common piece in the section's sources. Read: Ion Candle 6961958091 notice 50 g, 'Size 가로 4.5cm 세로 6cm' (also 5200183412), sold with a 5 ml oil vial, a car clip, a sticker and a ribbon in a small white gift box (description images); Toanne 13170703338 '10*5.5*1.8 가로*세로*높이(cm)' with a braided cotton rope (no weight stated; about 60-80 g of plaster and 30-40 g of rope, the agent's estimate). Ion boxed about 85 g, Toanne with its rope about 120 g: central 60 g / 100 g (draft 70 / 110), the box 12 x 9 x 4 cm kept (low width 70 -> 60, high width 130 -> 120, high height 70 -> 60 mm). Unscented plaster: the scent is a liquid oil vial in the parcel (Ion 5 ml always; Toanne 5 ml free per two pieces). Liquids (reed diffusers, refills, room sprays, oils) are excluded (the owner 2026-12-06) and never take these numbers. Light pieces bill by volume (FedEx 5000 cm3 per kg): 10 tablets of 12 x 9 x 4 cm are about 4.3 L, 0.9 kg by volume, so the sides weigh more on the price than the grams; priced offline on the eight pages the probe moved a smallest set by $0-10.",
+   "plausible": {
+    "product_weight_g": {
+     "min": 2,
+     "max": 1500,
+     "max_ratio": 5,
+     "max_ratio_basis": "a stated piece up to 5x the row's 60 g (300 g) is taken, as 50003353's ratio; a kind's own central for the kinds (a 10 g tag up to 50 g)."
+    },
+    "package_weight_g": {
+     "min": 5,
+     "max": 3000
+    }
+   },
+   "kinds": [
+    {
+     "kind": "seller_set",
+     "pick_one": "(?<!\\d)([2-9])\\s*종",
+     "match": "(?<!선물)(?<!선물\\s)세트|[2-9]\\s*종|(?i:\\bset\\b)|[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(]|\\d\\s*인\\s*(?:용\\s*)?선물\\s*세트",
+     "unless": "^(?![^\\n]*[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(])[^\\n]*?(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)(?![A-Za-z]))|\\d\\s*\\+\\s*\\d|원\\s*플\\s*원|(?<!\\d)[1-9]\\d\\s*종|종\\s*택\\s*1|\\d\\s*가지\\s*향",
+     "fields": {
+      "product_weight_g": {
+       "low": 60,
+       "central": 150,
+       "high": 450
+      },
+      "package_weight_g": {
+       "low": 150,
+       "central": 300,
+       "high": 700
+      },
+      "package_length_mm": {
+       "low": 150,
+       "central": 200,
+       "high": 280
+      },
+      "package_width_mm": {
+       "low": 100,
+       "central": 150,
+       "high": 200
+      },
+      "package_height_mm": {
+       "low": 50,
+       "central": 90,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: the seller's own set in its gift box or tin, the whole set's fields, never multiplied. Read: Noo 3464370020 '모란도방향제 Set' (50000968), two wax-and-plaster tablets on satin in a rigid magnetic box (description photos; notice 크기 85/85/100mm, 구성품 박스, no weight; two tablets about 2 x 100 g, the box about 200 g: about 450 g packed, the high); Presh 11489761520 (50002677) five 8 g sachets in a round tin 9 cm x 14.5 cm, gift-wrapped (images: '6.5cm 10.5cm' a sachet, '9cm 14.5cm' the tin), about 130 g, 180 g wrapped; SMN 4 x 30 g tablets (title only; the page is gone). Height 7 -> 9 cm (both read boxes stand 9.5-10 cm). To review on the pilots of 5 and 30. A count (N개, N P, 1+1, 4+1, 원플원) is a pack of one piece (package_measures.pack_count multiplies the piece), never this kind: Presh's '5종 세트 (8gx5개)' is five sachets (pack 5)."
+    },
+    {
+     "kind": "sachet",
+     "match": "사쉐|사셰|샤쉐|향기\\s*주머니|(?i:sachet)",
+     "unless": "석고|왁스",
+     "fields": {
+      "product_weight_g": {
+       "low": 5,
+       "central": 15,
+       "high": 45
+      },
+      "package_weight_g": {
+       "low": 12,
+       "central": 30,
+       "high": 80
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 130,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 90,
+       "high": 130
+      },
+      "package_height_mm": {
+       "low": 10,
+       "central": 20,
+       "high": 40
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one fabric or paper sachet as packed. Read: Lumie 10985519513 (50003356) notice '15gX2개', images '0.52 fl oz / 15g' a sachet, a paper envelope of about 10 x 13.5 cm with a sealed inner pouch, two in one package box (its label about 1.05 fl oz = 30 g); Presh 11489761520 notice '8g x 5개입', images a sachet 6.5 x 10.5 cm, 8 g; Aronica 15 g and 18 g (titles; 9031140868 login-gated today). Central 18 -> 15 g, packed 40 -> 30 g (a paper sleeve 10-15 g); the box 13 x 9 x 2 cm kept (a side of 20 mm or less stacks whole in a pack). To review on the pilots of 5 and 30. Read before perfume_tag: a sachet whose keywords say 종이디퓨저 (Lumie 10985519513 '에테르 퍼퓸 사쉐 ... 종이디퓨저 ... 15g 2개') is a sachet."
+    },
+    {
+     "kind": "perfume_tag",
+     "match": "퍼퓸\\s*택|(?:종이|페이퍼)\\s*(?:방향제|디퓨저)|카\\s*프레쉬너|(?i:perfume\\s*tag|paper\\s*(?:diffuser|tag)|car\\s*freshener)",
+     "fields": {
+      "product_weight_g": {
+       "low": 3,
+       "central": 10,
+       "high": 20
+      },
+      "package_weight_g": {
+       "low": 8,
+       "central": 18,
+       "high": 35
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 120,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 50,
+       "central": 70,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 3,
+       "central": 8,
+       "high": 15
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one scented paper tag as packed. Read: Lumie 11659514170 '아이엠퍼퓸택 ... 2개' (50003356), its notice 15 g and its image table '중량 14g' for one card of about 5.5 x 9 cm on a ribbon (photo); Lumie black paper 3 g (12305565236, title) and Pray 6 g (titles) the low. Central 6 -> 10 g, packed 15 -> 18 g, the sleeve 14 x 8 -> 12 x 7 cm. To review on the pilots of 5 and 30. Bills by the 0.5 kg step only in sets (CHOUX_HOME_SCENT_SETS ladder 10/20/30); a title's '2개' after the tag's word is its pack when the product sells one variant (pack words title_bare)."
+    },
+    {
+     "kind": "solid",
+     "match": "고체\\s*(?:방향제|디퓨저|탈취제)|퍼퓸\\s*바|러버\\s*퍼퓸|(?i:solid\\s*(?:perfume|diffuser)|perfume\\s*bar)",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 50,
+       "high": 200
+      },
+      "package_weight_g": {
+       "low": 40,
+       "central": 90,
+       "high": 280
+      },
+      "package_length_mm": {
+       "low": 70,
+       "central": 100,
+       "high": 150
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 30,
+       "central": 45,
+       "high": 80
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): a solid concentrate (a scented rubber or gel block, a perfume bar) in its cup or tin: Lumie '더 라운지 러버퍼퓸 _오브제 고체 디퓨저 방향제(20gX2개)' 13648019350 (20 g a piece), Aronica '40G 2P세트 고체 방향제' 12669131693 (40 g a piece), '[1+1] 차량용고체방향제 ... 200g' (a saved store page title, 200 g the high). Not a 1.2 L gel tub (Chungdam 13822989511 sits in 50015000, outside these leaves). The cup or tin and its box 20-80 g, the agent's estimate."
+    },
+    {
+     "kind": "potpourri",
+     "match": "포푸리|(?i:potpourri)",
+     "unless": "디퓨저|오일|칸델라|캔들|로션|미스트|(?i:ml)(?![A-Za-z])",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 150,
+       "high": 400
+      },
+      "package_weight_g": {
+       "low": 80,
+       "central": 250,
+       "high": 600
+      },
+      "package_length_mm": {
+       "low": 120,
+       "central": 180,
+       "high": 250
+      },
+      "package_width_mm": {
+       "low": 90,
+       "central": 130,
+       "high": 180
+      },
+      "package_height_mm": {
+       "low": 40,
+       "central": 70,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): loose potpourri in a bag, a box or a terracotta pot (Santa Maria Novella, 50003356 / 50003357): '포푸리 인 오르치오 디 테라코타' (소) 20 g 7999591117, (중) 70 g 7999424728, (대) 150 g 7999395909 (the potpourri's weight; the pot's not stated: about 100-250 g, the agent's estimate), '포푸리 백 100g (리필용)' 8595938334, '26홀리데이 포푸리 박스 150g' 13848410875. Not a potpourri-scented diffuser, candle or lotion (메르시앤코 카밍 포푸리 디퓨저 100ml, 포푸리 칸델라 프로퓨마타 250g in 50003353, 크레마 플루이다 포푸리 250ml). The terracotta pot is the high; to read one SMN page before the pilot."
+    },
+    {
+     "kind": "wax_tablet",
+     "match": "왁스\\s*(?:타블렛|타블릿|사쉐|사셰|샤쉐|방향제|오너먼트)|(?i:wax\\s*(?:tablet|sachet|ornament))",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 25,
+       "central": 70,
+       "high": 150
+      },
+      "package_weight_g": {
+       "low": 50,
+       "central": 110,
+       "high": 200
+      },
+      "package_length_mm": {
+       "low": 80,
+       "central": 120,
+       "high": 170
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 120
+      },
+      "package_height_mm": {
+       "low": 15,
+       "central": 30,
+       "high": 50
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one wax tablet as packed. Read: Noo 3416345590 '아카시아 왁스방향제' (50000968; sold out today) notice '크기 50/100/15mm', '구성품 박스', '주요소재 밀납, 팜왁스' (a plaster piece glued on the back, text), photographed in a slide gift box with tissue: about 70 g of wax and plaster (75 cm3), about 110 g boxed; SMN 30 g (titles), AN.J 9359711957 100 g notice, 6.5 x 8.4 cm. Central 50 -> 70 g, packed 90 -> 110 g, width 9 -> 8 cm. To review on the pilots of 5 and 30."
+    }
+   ],
+   "pack": {
+    "max": 24,
+    "words": [
+     "light_g",
+     "comma_g",
+     "p",
+     "title_bare"
+    ],
+    "basis": "2026-12-11 (the agent; research/home-scents/a1_draft.json pack_count_gaps_offline, the live probe of 2026-12-11): a home scent's pack is counted as the sellers write it: a one-digit weight's count ('8gx5개' Presh 11489761520, '3g, 5개' Lumie 12305565236), a comma between the weight and the count (', 15g, 6개' Aronica 9031140868, 10759741529, 9031139890), N P ('40G 2P세트' 12669131693, '18g x 15P' 2354838725) and title_bare, a bare N개 right after the piece's word in the title of a product that sells one variant naming no count (Lumie 11659514170 '종이 방향제 2개', one variant '아이엠퍼퓸택': two tags; package_measures.PACK_ALONE_WORDS); up to 24 pieces multiplied in one carton (the candles' 10 would leave a 15-pack of 18 g sachets on one sachet's box); a 48-pack is wholesale, one piece's package and the note multi_pack_large"
+   }
+  },
+  {
+   "category_id": "50002682",
+   "category_name": "생활/건강 > 생활용품 > 제습/방향/탈취 > 옷장탈취제",
+   "unit": "piece",
+   "fields": {
+    "product_weight_g": {
+     "low": 30,
+     "central": 60,
+     "high": 150
+    },
+    "package_weight_g": {
+     "low": 50,
+     "central": 100,
+     "high": 220
+    },
+    "package_length_mm": {
+     "low": 80,
+     "central": 120,
+     "high": 170
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 120
+    },
+    "package_height_mm": {
+     "low": 25,
+     "central": 40,
+     "high": 60
+    }
+   },
+   "reliability": "estimated_average",
+   "defaults_version": 46,
+   "approved_by": "agent",
+   "approved_at": "2026-12-11",
+   "basis": "2026-12-11, the agent's (the package defaults are the agent's, the owner 2026-11-26; the owner's yes on the section 2026-12-11, 'да, всё как предлагаешь'), restamped from the live probe of 2026-12-11 (research/home-scents/probe.md, a1_from_probe.json: eight pages read through listing tabs, their description images OCR'd and the key ones viewed: Ion Candle 5200183412 (50003356) and 6961958091 (50006997), Toanne 13170703338 (50003357), Noo 3416345590 and 3464370020 (50000968), Presh 11489761520 (50002677), Lumie 10985519513 and 11659514170 (50003356); Aronica 9031140868 login-gated, SMN 13848410875 and 13848403514 gone (404)); still confidence 1, to restamp from the pilots of 5 and 30 and the first parcels (ONBOARDING.md E4). Choux Candles Home Scents (tag chouxcandles:leaf:home-scents): ONE piece as packed for a shared carton, without a carton of its own (PRICE.md 'Sets': set_pricing.carton makes the set's box and weight of n pieces, CHOUX_HOME_SCENT_SETS ladders 10/20/30 ... 1/2). The row's own fields are a plaster diffuser tablet or figure (석고방향제, hung by a ribbon), the most common piece in the section's sources. Read: Ion Candle 6961958091 notice 50 g, 'Size 가로 4.5cm 세로 6cm' (also 5200183412), sold with a 5 ml oil vial, a car clip, a sticker and a ribbon in a small white gift box (description images); Toanne 13170703338 '10*5.5*1.8 가로*세로*높이(cm)' with a braided cotton rope (no weight stated; about 60-80 g of plaster and 30-40 g of rope, the agent's estimate). Ion boxed about 85 g, Toanne with its rope about 120 g: central 60 g / 100 g (draft 70 / 110), the box 12 x 9 x 4 cm kept (low width 70 -> 60, high width 130 -> 120, high height 70 -> 60 mm). Unscented plaster: the scent is a liquid oil vial in the parcel (Ion 5 ml always; Toanne 5 ml free per two pieces). Liquids (reed diffusers, refills, room sprays, oils) are excluded (the owner 2026-12-06) and never take these numbers. Light pieces bill by volume (FedEx 5000 cm3 per kg): 10 tablets of 12 x 9 x 4 cm are about 4.3 L, 0.9 kg by volume, so the sides weigh more on the price than the grams; priced offline on the eight pages the probe moved a smallest set by $0-10.",
+   "plausible": {
+    "product_weight_g": {
+     "min": 2,
+     "max": 1500,
+     "max_ratio": 5,
+     "max_ratio_basis": "a stated piece up to 5x the row's 60 g (300 g) is taken, as 50003353's ratio; a kind's own central for the kinds (a 10 g tag up to 50 g)."
+    },
+    "package_weight_g": {
+     "min": 5,
+     "max": 3000
+    }
+   },
+   "kinds": [
+    {
+     "kind": "seller_set",
+     "pick_one": "(?<!\\d)([2-9])\\s*종",
+     "match": "(?<!선물)(?<!선물\\s)세트|[2-9]\\s*종|(?i:\\bset\\b)|[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(]|\\d\\s*인\\s*(?:용\\s*)?선물\\s*세트",
+     "unless": "^(?![^\\n]*[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(])[^\\n]*?(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)(?![A-Za-z]))|\\d\\s*\\+\\s*\\d|원\\s*플\\s*원|(?<!\\d)[1-9]\\d\\s*종|종\\s*택\\s*1|\\d\\s*가지\\s*향",
+     "fields": {
+      "product_weight_g": {
+       "low": 60,
+       "central": 150,
+       "high": 450
+      },
+      "package_weight_g": {
+       "low": 150,
+       "central": 300,
+       "high": 700
+      },
+      "package_length_mm": {
+       "low": 150,
+       "central": 200,
+       "high": 280
+      },
+      "package_width_mm": {
+       "low": 100,
+       "central": 150,
+       "high": 200
+      },
+      "package_height_mm": {
+       "low": 50,
+       "central": 90,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: the seller's own set in its gift box or tin, the whole set's fields, never multiplied. Read: Noo 3464370020 '모란도방향제 Set' (50000968), two wax-and-plaster tablets on satin in a rigid magnetic box (description photos; notice 크기 85/85/100mm, 구성품 박스, no weight; two tablets about 2 x 100 g, the box about 200 g: about 450 g packed, the high); Presh 11489761520 (50002677) five 8 g sachets in a round tin 9 cm x 14.5 cm, gift-wrapped (images: '6.5cm 10.5cm' a sachet, '9cm 14.5cm' the tin), about 130 g, 180 g wrapped; SMN 4 x 30 g tablets (title only; the page is gone). Height 7 -> 9 cm (both read boxes stand 9.5-10 cm). To review on the pilots of 5 and 30. A count (N개, N P, 1+1, 4+1, 원플원) is a pack of one piece (package_measures.pack_count multiplies the piece), never this kind: Presh's '5종 세트 (8gx5개)' is five sachets (pack 5)."
+    },
+    {
+     "kind": "sachet",
+     "match": "사쉐|사셰|샤쉐|향기\\s*주머니|(?i:sachet)",
+     "unless": "석고|왁스",
+     "fields": {
+      "product_weight_g": {
+       "low": 5,
+       "central": 15,
+       "high": 45
+      },
+      "package_weight_g": {
+       "low": 12,
+       "central": 30,
+       "high": 80
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 130,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 90,
+       "high": 130
+      },
+      "package_height_mm": {
+       "low": 10,
+       "central": 20,
+       "high": 40
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one fabric or paper sachet as packed. Read: Lumie 10985519513 (50003356) notice '15gX2개', images '0.52 fl oz / 15g' a sachet, a paper envelope of about 10 x 13.5 cm with a sealed inner pouch, two in one package box (its label about 1.05 fl oz = 30 g); Presh 11489761520 notice '8g x 5개입', images a sachet 6.5 x 10.5 cm, 8 g; Aronica 15 g and 18 g (titles; 9031140868 login-gated today). Central 18 -> 15 g, packed 40 -> 30 g (a paper sleeve 10-15 g); the box 13 x 9 x 2 cm kept (a side of 20 mm or less stacks whole in a pack). To review on the pilots of 5 and 30. Read before perfume_tag: a sachet whose keywords say 종이디퓨저 (Lumie 10985519513 '에테르 퍼퓸 사쉐 ... 종이디퓨저 ... 15g 2개') is a sachet."
+    },
+    {
+     "kind": "perfume_tag",
+     "match": "퍼퓸\\s*택|(?:종이|페이퍼)\\s*(?:방향제|디퓨저)|카\\s*프레쉬너|(?i:perfume\\s*tag|paper\\s*(?:diffuser|tag)|car\\s*freshener)",
+     "fields": {
+      "product_weight_g": {
+       "low": 3,
+       "central": 10,
+       "high": 20
+      },
+      "package_weight_g": {
+       "low": 8,
+       "central": 18,
+       "high": 35
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 120,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 50,
+       "central": 70,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 3,
+       "central": 8,
+       "high": 15
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one scented paper tag as packed. Read: Lumie 11659514170 '아이엠퍼퓸택 ... 2개' (50003356), its notice 15 g and its image table '중량 14g' for one card of about 5.5 x 9 cm on a ribbon (photo); Lumie black paper 3 g (12305565236, title) and Pray 6 g (titles) the low. Central 6 -> 10 g, packed 15 -> 18 g, the sleeve 14 x 8 -> 12 x 7 cm. To review on the pilots of 5 and 30. Bills by the 0.5 kg step only in sets (CHOUX_HOME_SCENT_SETS ladder 10/20/30); a title's '2개' after the tag's word is its pack when the product sells one variant (pack words title_bare)."
+    },
+    {
+     "kind": "solid",
+     "match": "고체\\s*(?:방향제|디퓨저|탈취제)|퍼퓸\\s*바|러버\\s*퍼퓸|(?i:solid\\s*(?:perfume|diffuser)|perfume\\s*bar)",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 50,
+       "high": 200
+      },
+      "package_weight_g": {
+       "low": 40,
+       "central": 90,
+       "high": 280
+      },
+      "package_length_mm": {
+       "low": 70,
+       "central": 100,
+       "high": 150
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 30,
+       "central": 45,
+       "high": 80
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): a solid concentrate (a scented rubber or gel block, a perfume bar) in its cup or tin: Lumie '더 라운지 러버퍼퓸 _오브제 고체 디퓨저 방향제(20gX2개)' 13648019350 (20 g a piece), Aronica '40G 2P세트 고체 방향제' 12669131693 (40 g a piece), '[1+1] 차량용고체방향제 ... 200g' (a saved store page title, 200 g the high). Not a 1.2 L gel tub (Chungdam 13822989511 sits in 50015000, outside these leaves). The cup or tin and its box 20-80 g, the agent's estimate."
+    },
+    {
+     "kind": "potpourri",
+     "match": "포푸리|(?i:potpourri)",
+     "unless": "디퓨저|오일|칸델라|캔들|로션|미스트|(?i:ml)(?![A-Za-z])",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 150,
+       "high": 400
+      },
+      "package_weight_g": {
+       "low": 80,
+       "central": 250,
+       "high": 600
+      },
+      "package_length_mm": {
+       "low": 120,
+       "central": 180,
+       "high": 250
+      },
+      "package_width_mm": {
+       "low": 90,
+       "central": 130,
+       "high": 180
+      },
+      "package_height_mm": {
+       "low": 40,
+       "central": 70,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): loose potpourri in a bag, a box or a terracotta pot (Santa Maria Novella, 50003356 / 50003357): '포푸리 인 오르치오 디 테라코타' (소) 20 g 7999591117, (중) 70 g 7999424728, (대) 150 g 7999395909 (the potpourri's weight; the pot's not stated: about 100-250 g, the agent's estimate), '포푸리 백 100g (리필용)' 8595938334, '26홀리데이 포푸리 박스 150g' 13848410875. Not a potpourri-scented diffuser, candle or lotion (메르시앤코 카밍 포푸리 디퓨저 100ml, 포푸리 칸델라 프로퓨마타 250g in 50003353, 크레마 플루이다 포푸리 250ml). The terracotta pot is the high; to read one SMN page before the pilot."
+    },
+    {
+     "kind": "wax_tablet",
+     "match": "왁스\\s*(?:타블렛|타블릿|사쉐|사셰|샤쉐|방향제|오너먼트)|(?i:wax\\s*(?:tablet|sachet|ornament))",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 25,
+       "central": 70,
+       "high": 150
+      },
+      "package_weight_g": {
+       "low": 50,
+       "central": 110,
+       "high": 200
+      },
+      "package_length_mm": {
+       "low": 80,
+       "central": 120,
+       "high": 170
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 120
+      },
+      "package_height_mm": {
+       "low": 15,
+       "central": 30,
+       "high": 50
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one wax tablet as packed. Read: Noo 3416345590 '아카시아 왁스방향제' (50000968; sold out today) notice '크기 50/100/15mm', '구성품 박스', '주요소재 밀납, 팜왁스' (a plaster piece glued on the back, text), photographed in a slide gift box with tissue: about 70 g of wax and plaster (75 cm3), about 110 g boxed; SMN 30 g (titles), AN.J 9359711957 100 g notice, 6.5 x 8.4 cm. Central 50 -> 70 g, packed 90 -> 110 g, width 9 -> 8 cm. To review on the pilots of 5 and 30."
+    }
+   ],
+   "pack": {
+    "max": 24,
+    "words": [
+     "light_g",
+     "comma_g",
+     "p",
+     "title_bare"
+    ],
+    "basis": "2026-12-11 (the agent; research/home-scents/a1_draft.json pack_count_gaps_offline, the live probe of 2026-12-11): a home scent's pack is counted as the sellers write it: a one-digit weight's count ('8gx5개' Presh 11489761520, '3g, 5개' Lumie 12305565236), a comma between the weight and the count (', 15g, 6개' Aronica 9031140868, 10759741529, 9031139890), N P ('40G 2P세트' 12669131693, '18g x 15P' 2354838725) and title_bare, a bare N개 right after the piece's word in the title of a product that sells one variant naming no count (Lumie 11659514170 '종이 방향제 2개', one variant '아이엠퍼퓸택': two tags; package_measures.PACK_ALONE_WORDS); up to 24 pieces multiplied in one carton (the candles' 10 would leave a 15-pack of 18 g sachets on one sachet's box); a 48-pack is wholesale, one piece's package and the note multi_pack_large"
+   }
+  },
+  {
+   "category_id": "50006997",
+   "category_name": "출산/육아 > 출산/돌기념품 > 돌잔치용품 > 답례품",
+   "unit": "piece",
+   "fields": {
+    "product_weight_g": {
+     "low": 30,
+     "central": 60,
+     "high": 150
+    },
+    "package_weight_g": {
+     "low": 50,
+     "central": 100,
+     "high": 220
+    },
+    "package_length_mm": {
+     "low": 80,
+     "central": 120,
+     "high": 170
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 120
+    },
+    "package_height_mm": {
+     "low": 25,
+     "central": 40,
+     "high": 60
+    }
+   },
+   "reliability": "estimated_average",
+   "defaults_version": 46,
+   "approved_by": "agent",
+   "approved_at": "2026-12-11",
+   "basis": "2026-12-11, the agent's (the package defaults are the agent's, the owner 2026-11-26; the owner's yes on the section 2026-12-11, 'да, всё как предлагаешь'), restamped from the live probe of 2026-12-11 (research/home-scents/probe.md, a1_from_probe.json: eight pages read through listing tabs, their description images OCR'd and the key ones viewed: Ion Candle 5200183412 (50003356) and 6961958091 (50006997), Toanne 13170703338 (50003357), Noo 3416345590 and 3464370020 (50000968), Presh 11489761520 (50002677), Lumie 10985519513 and 11659514170 (50003356); Aronica 9031140868 login-gated, SMN 13848410875 and 13848403514 gone (404)); still confidence 1, to restamp from the pilots of 5 and 30 and the first parcels (ONBOARDING.md E4). Choux Candles Home Scents (tag chouxcandles:leaf:home-scents): ONE piece as packed for a shared carton, without a carton of its own (PRICE.md 'Sets': set_pricing.carton makes the set's box and weight of n pieces, CHOUX_HOME_SCENT_SETS ladders 10/20/30 ... 1/2). The row's own fields are a plaster diffuser tablet or figure (석고방향제, hung by a ribbon), the most common piece in the section's sources. Read: Ion Candle 6961958091 notice 50 g, 'Size 가로 4.5cm 세로 6cm' (also 5200183412), sold with a 5 ml oil vial, a car clip, a sticker and a ribbon in a small white gift box (description images); Toanne 13170703338 '10*5.5*1.8 가로*세로*높이(cm)' with a braided cotton rope (no weight stated; about 60-80 g of plaster and 30-40 g of rope, the agent's estimate). Ion boxed about 85 g, Toanne with its rope about 120 g: central 60 g / 100 g (draft 70 / 110), the box 12 x 9 x 4 cm kept (low width 70 -> 60, high width 130 -> 120, high height 70 -> 60 mm). Unscented plaster: the scent is a liquid oil vial in the parcel (Ion 5 ml always; Toanne 5 ml free per two pieces). Liquids (reed diffusers, refills, room sprays, oils) are excluded (the owner 2026-12-06) and never take these numbers. Light pieces bill by volume (FedEx 5000 cm3 per kg): 10 tablets of 12 x 9 x 4 cm are about 4.3 L, 0.9 kg by volume, so the sides weigh more on the price than the grams; priced offline on the eight pages the probe moved a smallest set by $0-10.",
+   "plausible": {
+    "product_weight_g": {
+     "min": 2,
+     "max": 1500,
+     "max_ratio": 5,
+     "max_ratio_basis": "a stated piece up to 5x the row's 60 g (300 g) is taken, as 50003353's ratio; a kind's own central for the kinds (a 10 g tag up to 50 g)."
+    },
+    "package_weight_g": {
+     "min": 5,
+     "max": 3000
+    }
+   },
+   "kinds": [
+    {
+     "kind": "seller_set",
+     "pick_one": "(?<!\\d)([2-9])\\s*종",
+     "match": "(?<!선물)(?<!선물\\s)세트|[2-9]\\s*종|(?i:\\bset\\b)|[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(]|\\d\\s*인\\s*(?:용\\s*)?선물\\s*세트",
+     "unless": "^(?![^\\n]*[가-힣A-Za-z)]\\s*\\+\\s*[가-힣A-Za-z(])[^\\n]*?(?<!\\d)\\d+\\s*(?:개|구|입|(?i:pcs|pc|p)(?![A-Za-z]))|\\d\\s*\\+\\s*\\d|원\\s*플\\s*원|(?<!\\d)[1-9]\\d\\s*종|종\\s*택\\s*1|\\d\\s*가지\\s*향",
+     "fields": {
+      "product_weight_g": {
+       "low": 60,
+       "central": 150,
+       "high": 450
+      },
+      "package_weight_g": {
+       "low": 150,
+       "central": 300,
+       "high": 700
+      },
+      "package_length_mm": {
+       "low": 150,
+       "central": 200,
+       "high": 280
+      },
+      "package_width_mm": {
+       "low": 100,
+       "central": 150,
+       "high": 200
+      },
+      "package_height_mm": {
+       "low": 50,
+       "central": 90,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: the seller's own set in its gift box or tin, the whole set's fields, never multiplied. Read: Noo 3464370020 '모란도방향제 Set' (50000968), two wax-and-plaster tablets on satin in a rigid magnetic box (description photos; notice 크기 85/85/100mm, 구성품 박스, no weight; two tablets about 2 x 100 g, the box about 200 g: about 450 g packed, the high); Presh 11489761520 (50002677) five 8 g sachets in a round tin 9 cm x 14.5 cm, gift-wrapped (images: '6.5cm 10.5cm' a sachet, '9cm 14.5cm' the tin), about 130 g, 180 g wrapped; SMN 4 x 30 g tablets (title only; the page is gone). Height 7 -> 9 cm (both read boxes stand 9.5-10 cm). To review on the pilots of 5 and 30. A count (N개, N P, 1+1, 4+1, 원플원) is a pack of one piece (package_measures.pack_count multiplies the piece), never this kind: Presh's '5종 세트 (8gx5개)' is five sachets (pack 5)."
+    },
+    {
+     "kind": "sachet",
+     "match": "사쉐|사셰|샤쉐|향기\\s*주머니|(?i:sachet)",
+     "unless": "석고|왁스",
+     "fields": {
+      "product_weight_g": {
+       "low": 5,
+       "central": 15,
+       "high": 45
+      },
+      "package_weight_g": {
+       "low": 12,
+       "central": 30,
+       "high": 80
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 130,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 90,
+       "high": 130
+      },
+      "package_height_mm": {
+       "low": 10,
+       "central": 20,
+       "high": 40
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one fabric or paper sachet as packed. Read: Lumie 10985519513 (50003356) notice '15gX2개', images '0.52 fl oz / 15g' a sachet, a paper envelope of about 10 x 13.5 cm with a sealed inner pouch, two in one package box (its label about 1.05 fl oz = 30 g); Presh 11489761520 notice '8g x 5개입', images a sachet 6.5 x 10.5 cm, 8 g; Aronica 15 g and 18 g (titles; 9031140868 login-gated today). Central 18 -> 15 g, packed 40 -> 30 g (a paper sleeve 10-15 g); the box 13 x 9 x 2 cm kept (a side of 20 mm or less stacks whole in a pack). To review on the pilots of 5 and 30. Read before perfume_tag: a sachet whose keywords say 종이디퓨저 (Lumie 10985519513 '에테르 퍼퓸 사쉐 ... 종이디퓨저 ... 15g 2개') is a sachet."
+    },
+    {
+     "kind": "perfume_tag",
+     "match": "퍼퓸\\s*택|(?:종이|페이퍼)\\s*(?:방향제|디퓨저)|카\\s*프레쉬너|(?i:perfume\\s*tag|paper\\s*(?:diffuser|tag)|car\\s*freshener)",
+     "fields": {
+      "product_weight_g": {
+       "low": 3,
+       "central": 10,
+       "high": 20
+      },
+      "package_weight_g": {
+       "low": 8,
+       "central": 18,
+       "high": 35
+      },
+      "package_length_mm": {
+       "low": 100,
+       "central": 120,
+       "high": 180
+      },
+      "package_width_mm": {
+       "low": 50,
+       "central": 70,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 3,
+       "central": 8,
+       "high": 15
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one scented paper tag as packed. Read: Lumie 11659514170 '아이엠퍼퓸택 ... 2개' (50003356), its notice 15 g and its image table '중량 14g' for one card of about 5.5 x 9 cm on a ribbon (photo); Lumie black paper 3 g (12305565236, title) and Pray 6 g (titles) the low. Central 6 -> 10 g, packed 15 -> 18 g, the sleeve 14 x 8 -> 12 x 7 cm. To review on the pilots of 5 and 30. Bills by the 0.5 kg step only in sets (CHOUX_HOME_SCENT_SETS ladder 10/20/30); a title's '2개' after the tag's word is its pack when the product sells one variant (pack words title_bare)."
+    },
+    {
+     "kind": "solid",
+     "match": "고체\\s*(?:방향제|디퓨저|탈취제)|퍼퓸\\s*바|러버\\s*퍼퓸|(?i:solid\\s*(?:perfume|diffuser)|perfume\\s*bar)",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 50,
+       "high": 200
+      },
+      "package_weight_g": {
+       "low": 40,
+       "central": 90,
+       "high": 280
+      },
+      "package_length_mm": {
+       "low": 70,
+       "central": 100,
+       "high": 150
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 110
+      },
+      "package_height_mm": {
+       "low": 30,
+       "central": 45,
+       "high": 80
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): a solid concentrate (a scented rubber or gel block, a perfume bar) in its cup or tin: Lumie '더 라운지 러버퍼퓸 _오브제 고체 디퓨저 방향제(20gX2개)' 13648019350 (20 g a piece), Aronica '40G 2P세트 고체 방향제' 12669131693 (40 g a piece), '[1+1] 차량용고체방향제 ... 200g' (a saved store page title, 200 g the high). Not a 1.2 L gel tub (Chungdam 13822989511 sits in 50015000, outside these leaves). The cup or tin and its box 20-80 g, the agent's estimate."
+    },
+    {
+     "kind": "potpourri",
+     "match": "포푸리|(?i:potpourri)",
+     "unless": "디퓨저|오일|칸델라|캔들|로션|미스트|(?i:ml)(?![A-Za-z])",
+     "fields": {
+      "product_weight_g": {
+       "low": 20,
+       "central": 150,
+       "high": 400
+      },
+      "package_weight_g": {
+       "low": 80,
+       "central": 250,
+       "high": 600
+      },
+      "package_length_mm": {
+       "low": 120,
+       "central": 180,
+       "high": 250
+      },
+      "package_width_mm": {
+       "low": 90,
+       "central": 130,
+       "high": 180
+      },
+      "package_height_mm": {
+       "low": 40,
+       "central": 70,
+       "high": 120
+      }
+     },
+     "basis": "2026-12-10 (the agent, offline, no page read; written 2026-12-11): loose potpourri in a bag, a box or a terracotta pot (Santa Maria Novella, 50003356 / 50003357): '포푸리 인 오르치오 디 테라코타' (소) 20 g 7999591117, (중) 70 g 7999424728, (대) 150 g 7999395909 (the potpourri's weight; the pot's not stated: about 100-250 g, the agent's estimate), '포푸리 백 100g (리필용)' 8595938334, '26홀리데이 포푸리 박스 150g' 13848410875. Not a potpourri-scented diffuser, candle or lotion (메르시앤코 카밍 포푸리 디퓨저 100ml, 포푸리 칸델라 프로퓨마타 250g in 50003353, 크레마 플루이다 포푸리 250ml). The terracotta pot is the high; to read one SMN page before the pilot."
+    },
+    {
+     "kind": "wax_tablet",
+     "match": "왁스\\s*(?:타블렛|타블릿|사쉐|사셰|샤쉐|방향제|오너먼트)|(?i:wax\\s*(?:tablet|sachet|ornament))",
+     "unless": "석고",
+     "fields": {
+      "product_weight_g": {
+       "low": 25,
+       "central": 70,
+       "high": 150
+      },
+      "package_weight_g": {
+       "low": 50,
+       "central": 110,
+       "high": 200
+      },
+      "package_length_mm": {
+       "low": 80,
+       "central": 120,
+       "high": 170
+      },
+      "package_width_mm": {
+       "low": 60,
+       "central": 80,
+       "high": 120
+      },
+      "package_height_mm": {
+       "low": 15,
+       "central": 30,
+       "high": 50
+      }
+     },
+     "basis": "2026-12-11, the live probe (the agent; research/home-scents/probe.md), confidence 1: one wax tablet as packed. Read: Noo 3416345590 '아카시아 왁스방향제' (50000968; sold out today) notice '크기 50/100/15mm', '구성품 박스', '주요소재 밀납, 팜왁스' (a plaster piece glued on the back, text), photographed in a slide gift box with tissue: about 70 g of wax and plaster (75 cm3), about 110 g boxed; SMN 30 g (titles), AN.J 9359711957 100 g notice, 6.5 x 8.4 cm. Central 50 -> 70 g, packed 90 -> 110 g, width 9 -> 8 cm. To review on the pilots of 5 and 30."
+    }
+   ],
+   "pack": {
+    "max": 24,
+    "words": [
+     "light_g",
+     "comma_g",
+     "p",
+     "title_bare"
+    ],
+    "basis": "2026-12-11 (the agent; research/home-scents/a1_draft.json pack_count_gaps_offline, the live probe of 2026-12-11): a home scent's pack is counted as the sellers write it: a one-digit weight's count ('8gx5개' Presh 11489761520, '3g, 5개' Lumie 12305565236), a comma between the weight and the count (', 15g, 6개' Aronica 9031140868, 10759741529, 9031139890), N P ('40G 2P세트' 12669131693, '18g x 15P' 2354838725) and title_bare, a bare N개 right after the piece's word in the title of a product that sells one variant naming no count (Lumie 11659514170 '종이 방향제 2개', one variant '아이엠퍼퓸택': two tags; package_measures.PACK_ALONE_WORDS); up to 24 pieces multiplied in one carton (the candles' 10 would leave a 15-pack of 18 g sachets on one sachet's box); a 48-pack is wholesale, one piece's package and the note multi_pack_large"
    }
   }
  ]

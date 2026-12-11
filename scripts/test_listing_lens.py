@@ -21,7 +21,7 @@ REPORT = {"scope": "category", "url": f"https://smartstore.naver.com/cellardoor/
           "category_id": CATEGORY, "store": {"name": "셀라문"}, "category": {"name": "오브제 캔들"},
           "pagination": {"page": 1, "page_size": 40, "total_count": 3}, "opened_via": "category_sheet",
           "products": [product("1", "곰돌이 캔들"), product("2", "[중고] [B급] 샘플 캔들", status="OUTOFSTOCK", image=False),
-                       product("3", "프래그런스 오일 디퓨저 1+1", naver="50003356", navigations=("other",))]}
+                       product("3", "프래그런스 오일 디퓨저 1+1", naver="50014980", navigations=("other",))]}
 
 
 def test_flags_name_the_problems_a_reviewer_must_see():
@@ -29,7 +29,11 @@ def test_flags_name_the_problems_a_reviewer_must_see():
     assert {label for label, _ in listing_lens.flags(REPORT["products"][1], CATEGORY)} == {"б/у или уценка", "OUTOFSTOCK"}
     found = dict(listing_lens.flags(REPORT["products"][2], CATEGORY))
     assert found["доставка: жидкость/диффузор"] == "bad" and "набор / N шт." in found
-    assert any("50003356" in label for label in found) and "у товара в навигации другая категория продавца" in found
+    assert any("50014980" in label for label in found) and "у товара в навигации другая категория продавца" in found
+    # a leaf the shop prices (shop_pricing.priced, 2026-12-11: Home Scents' 50003356, the holders' 50003354): no flag
+    for leaf in ("50003356", "50006997", "50003354"):
+        assert not any("нет правила цены" in label for label, _ in listing_lens.flags(product("5", "석고방향제",
+                                                                                              naver=leaf), CATEGORY))
     assert listing_lens.flags(product("4", "캔들라이터 소이캔들"), CATEGORY) == []        # a shop name, not a lighter
 
 

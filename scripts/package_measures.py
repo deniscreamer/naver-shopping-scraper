@@ -157,6 +157,12 @@ def check_row(row: dict[str, Any]) -> None:
             raise CategoryDefaultsInvalid(
                 f"{where}: own_box needs {', '.join(OWN_BOX)} (numbers > 0), {', '.join(OWN_BOX_BANDS)} ([min, max], "
                 "0 < min < max), approved_by, approved_at and basis, and nothing else; never beside baselines")
+    pack = row.get("pack")
+    if pack is not None and not (isinstance(pack, dict) and set(pack) <= {"max", "words", "basis"} and pack.get("basis")
+                                 and (pack.get("max") is None or type(pack["max"]) is int and pack["max"] >= 2)
+                                 and set(pack.get("words") or ()) <= {*PACK_ROW_WORDS, *PACK_ALONE_WORDS}):
+        raise CategoryDefaultsInvalid(f"{where}: pack needs basis, max (a whole number >= 2) and words (of "
+                                      f"{', '.join([*PACK_ROW_WORDS, *PACK_ALONE_WORDS])}), and nothing else")
     _check_fields(where, row.get("fields"))
     _check_compose(where, row.get("compose_by_count"))
     for kind in row.get("kinds") or []:
@@ -508,6 +514,25 @@ PACK_EA = re.compile(r"(?<![\d.A-Za-z])(\d{1,2})\s*EA(?![A-Za-z])", re.I)
 PACK_SAME_G = re.compile(r"(?<![\d.,])(?<!\+)(?<!\+\s)(\d{2,4})\s*g(?:\s*\+\s*\1\s*g(?![a-zA-Z]))+(?!\s*\+)", re.I)
 PACK_SAME_GIFT = re.compile(r"증정|사은품|샘플|서비스|덤|(?i:gift|free|sample)")
 PACK_CHAIN = re.compile(r"(?<![\d+])1(?:\s*\+\s*1){2,4}(?![\d+])")
+# a row's own count words (its optional `pack` block, `words`; 2026-12-11, Choux Home Scents: the sellers of sachets,
+# tags and tablets write the count as the candles' sellers do not): light_g a one-digit weight's count ("8gx5개" Presh
+# 11489761520, "3g, 5개" Lumie 12305565236), comma_g a comma between the weight and its count (", 15g, 6개" Aronica
+# 9031140868), p a count in P ("40G 2P세트" 12669131693, "15P"; never "2PSET", "3Pcs", "2PM": a letter after the P)
+PACK_ROW_WORDS: dict[str, re.Pattern[str]] = {
+    "light_g": re.compile(r"(?<![\d.,])\d(?:\.\d+)?\s*(?:g|ml)\s*(?:[x×*]\s*(\d{1,2})(?!\d)\s*(?:개|ea|pcs?|p(?![a-z]))?"
+                          r"|,?\s*(\d{1,2})\s*개(?![가-힣A-Za-z]))", re.I),
+    "comma_g": re.compile(r"(?<![\d.,])\d{1,4}(?:\.\d+)?\s*(?:g|ml)\s*,\s*(\d{1,2})\s*개(?![가-힣A-Za-z])", re.I),
+    "p": re.compile(r"(?<![\d.A-Za-z])(\d{1,2})\s*p(?![a-z])", re.I),
+}
+# a row's count word read in the title only when the product sells one variant and that variant names no count
+# (2026-12-11, the Home Scents probe: Lumie 11659514170 "르미에 아이엠퍼퓸택 종이 방향제 2개 ...", one variant
+# "아이엠퍼퓸택", sells two tags; "Set of 10" shipped 20): title_bare a bare N개 right after the piece's own word
+# (방향제, 디퓨저, 사쉐, 택, 타블렛, 오너먼트), never after another noun ("할로겐전구 2개 선물 워머세트" 3861528975: two
+# bulbs of one warmer; "답례품 2개+2개" 9811556961), never before +, 이상, 구매, 주문, 부터, 까지 or 중
+PACK_ALONE_WORDS: dict[str, re.Pattern[str]] = {
+    "title_bare": re.compile(r"(?:방향제|디퓨저|사쉐|사셰|샤쉐|(?<!선)택|타블렛|타블릿|오너먼트)\s*(\d{1,2})\s*개"
+                             r"(?![가-힣A-Za-z]|\s*(?:\+|이상|이하|구매|주문|부터|까지|중))"),
+}
 
 
 def row_unit(row: Mapping[str, Any] | None) -> str:
@@ -520,8 +545,20 @@ def _plus(a: int, b: int, unit: str) -> bool:
     return (a, b) == (1, 1) if unit == "set" else b <= a <= PROMO_MAX
 
 
-def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
-    """(n, the words) one text counts as a pack, None: it counts none. "1개" / 단품 in a variant: (1, ...)."""
+def pack_words(row: Mapping[str, Any] | None) -> tuple[str, ...]:
+    """The row's own count words (its `pack` block's `words`, PACK_ROW_WORDS), () without the block."""
+    return tuple((((row or {}).get("pack") or {}).get("words")) or ())
+
+
+def pack_max(row: Mapping[str, Any] | None) -> int:
+    """The most pieces one carton multiplies for this row: its `pack` block's `max` (2026-12-11, home scents 24),
+    else PACK_MAX."""
+    return int(((row or {}).get("pack") or {}).get("max") or PACK_MAX)
+
+
+def _pack_in(text: str, unit: str, variant: bool, words: Sequence[str] = ()) -> tuple[int, str] | None:
+    """(n, the words) one text counts as a pack, None: it counts none. "1개" / 단품 in a variant: (1, ...). `words`:
+    the row's own count words (PACK_ROW_WORDS), read after the shared weight counts."""
     plus = next((m for m in PACK_PLUS.finditer(text) if _plus(int(m.group(1)), int(m.group(2)), unit)), None)
     if plus:
         return int(plus.group(1)) + int(plus.group(2)), plus.group(0).strip()
@@ -534,7 +571,7 @@ def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
     if (same := PACK_SAME_G.search(text)) and not PACK_SAME_GIFT.search(
             text[max(0, same.start() - 12):same.start()] + " " + text[same.end():same.end() + 12]):
         return same.group(0).count("+") + 1, same.group(0).strip()
-    for counted in (PACK_TIMES, PACK_TOTAL, PACK_EA):
+    for counted in (PACK_TIMES, PACK_TOTAL, PACK_EA, *(PACK_ROW_WORDS[w] for w in words if w in PACK_ROW_WORDS)):
         if (m := counted.search(text)) and (n := int(next(g for g in m.groups() if g))) >= 1:
             return n, m.group(0).strip()
     if variant and (one := PACK_ONE.search(text)):
@@ -546,21 +583,28 @@ def _pack_in(text: str, unit: str, variant: bool) -> tuple[int, str] | None:
 
 
 def pack_count(row: Mapping[str, Any] | None, title: str | None,
-               variant_name: str | None) -> tuple[int, str] | None:
+               variant_name: str | None, alone: bool = False) -> tuple[int, str] | None:
     """How many of the item one order of this variant sells -> (n, "title 1+1" | "variant 2개입"), None: no count
     (one). The variant's own count first; the title's when the variant counts nothing itself, and in a set row only
     when the variant names no clubs (_own_count 0, fewer than two lofts: 13699940318's "52도... +56도... (2개세트)" is
-    two wedges, not two of its 1+1). (1, ...): a variant naming one piece of a 1+1 listing sells one."""
-    unit = row_unit(row)
-    own = _pack_in(variant_name or "", unit, True)
+    two wedges, not two of its 1+1). (1, ...): a variant naming one piece of a 1+1 listing sells one. `alone`: the
+    product sells this one variant only; then the row's PACK_ALONE_WORDS read the title too (2026-12-11, home scents:
+    "종이 방향제 2개")."""
+    unit, words = row_unit(row), pack_words(row)
+    own = _pack_in(variant_name or "", unit, True, words)
     if own:
         return own[0], f"variant {own[1]}"
     if unit == "set" and (_own_count(variant_name) or lofts(variant_name) >= 2):
         return None
     if PACK_OFFER.search(title or ""):
         return None
-    said = _pack_in(title or "", unit, False)
-    return (said[0], f"title {said[1]}") if said and said[0] >= 2 else None
+    said = _pack_in(title or "", unit, False, words)
+    if said and said[0] >= 2:
+        return said[0], f"title {said[1]}"
+    for word in (w for w in words if alone and unit == "piece" and w in PACK_ALONE_WORDS):
+        if (m := PACK_ALONE_WORDS[word].search(title or "")) and int(m.group(1)) >= 2:
+            return int(m.group(1)), f"title {(title or '')[m.start(1):m.end()].strip()}"
+    return None
 
 
 def _times(f: Mapping[str, Any], n: float, plus: float = 0) -> dict[str, Any]:
@@ -605,8 +649,8 @@ def pack_of(fields: dict[str, Any], n: int, row: Mapping[str, Any] | None = None
     n (a walled default: the contents x n inside one set of walls, BOX_WALL_MM), the sides sorted longest first
     again. A seller's own packed weight is kept, raised to at least n x the product; his packed box is kept. Each
     changed field carries `pack` {count, one: the piece's number}. A set row (`unit: set`), n <= 1 or n > PACK_MAX:
-    unchanged (a set ships as n boxes: shop_pricing.quote)."""
-    if n <= 1 or n > PACK_MAX or row_unit(row) == "set" or not all(fields.get(k) for k in FIELDS):
+    unchanged (a set ships as n boxes: shop_pricing.quote); the row's own `pack.max` for PACK_MAX (pack_max)."""
+    if n <= 1 or n > pack_max(row) or row_unit(row) == "set" or not all(fields.get(k) for k in FIELDS):
         return fields
     out = dict(fields)
     product, package = fields[FIELDS[0]], fields[FIELDS[1]]
@@ -626,7 +670,9 @@ def pack_of(fields: dict[str, Any], n: int, row: Mapping[str, Any] | None = None
     if not any(_packed(fields[k]) for k in SIDES):
         sides = [dict(fields[k]) for k in SIDES]
         low = min(range(len(sides)), key=lambda i: (_one(sides[i]) or 0, -i))     # the shortest, the last of equals
-        walls = -(n - 1) * 2 * BOX_WALL_MM if _walled(sides[low]) else 0
+        # a side no thicker than its two walls holds no contents to stack (2026-12-11, home scents: a 20 mm sachet
+        # or an 8 mm paper tag): its pieces stack whole
+        walls = -(n - 1) * 2 * BOX_WALL_MM if _walled(sides[low]) and (_one(sides[low]) or 0) > 2 * BOX_WALL_MM else 0
         sides[low] = {**_times(sides[low], n, walls), "pack": {"count": n, "one": _one(sides[low])}}
         for name, f in zip(SIDES, sorted(sides, key=lambda s: -(_one(s) or 0))):
             out[name] = f

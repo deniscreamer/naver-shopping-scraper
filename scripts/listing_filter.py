@@ -95,7 +95,9 @@ def title_rule(name: str | None, rules: Iterable[dict[str, Any]], store: str | N
     neither the maker nor the sport, Callaway's callawaygolf_korea, 2026-11-23) leaves out the rule for its rows."""
     text = _bare(name)
     for rule in rules:
-        if any(_bare(u) in text for u in rule.get("unless", ())):
+        # 2026-12-11: an `unless` word may be a token with its rules, as a `requires` one (Home Scents'
+        # car_freshener keeps a room word 실내 but not 자동차 실내 / 차량 실내, the car's inside)
+        if any(_word_in(u, text) for u in rule.get("unless", ())):
             continue                                # a word that says the row is what the section sells
         if store and store in rule.get("unless_stores", ()):
             continue

@@ -864,7 +864,7 @@ own, else the title's "1+1" / "2+1" / N개입 / N팩 ...; a club row reads only 
 are); never a hold. A title's count word after a gift '+' (one without a digit on both sides) counts the gift
 (`transform._after_a_gift`, 2026-11-30: Voice Caddie EL2 11498808771 "... 거리측정기+12구골프공+파우치 + 나이키
 골프모자+임팩트스티커 5매" was sold as a 5-pack); "1+1" stays a deal (12057643689, 7085629829). A piece row's package becomes n pieces' (`pack_of`: a walled default box keeps one set of
-walls), a set row's variant gets `boxes: n` (n boxes priced, shop_pricing.quote); above 10 the package stays one piece's, note `multi_pack_large`. The product's
+walls), a set row's variant gets `boxes: n` (n boxes priced, shop_pricing.quote); above 10 (a row's own `pack.max`: Home Scents 24, 2026-12-11) the package stays one piece's, note `multi_pack_large`. The product's
 `pack` (`product_pack`): every variant one count, which the title then states ("2-Pack", TRANSLATION.md); the
 describe packet says "Pieces per order"; the payload keeps a pack's repeated options (PUBLISH.md); dedupe never
 joins two pack counts (DEDUPE.md). Details and the measure: [PACKAGE.md](PACKAGE.md) "A multi-pack (2026-11-28)".

@@ -17,9 +17,11 @@ import re
 from datetime import datetime
 from typing import Any
 
+import shop_pricing
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUTPUT = os.path.join(ROOT, "output", "listing-lens")
-PRICED_CATEGORY = "50003353"          # Naver 초/향초: the one category with the owner's price rule for chouxcandles
+SHOP = "chouxcandles"                  # the shop whose taxonomy tab the sheet shows (its price rule: shop_pricing)
 # (label, pattern on the Korean name, css class). Shipping: ShopNShip's prohibited list, 2026-12-06.
 FLAGS = [
     ("доставка: жидкость/диффузор", re.compile(r"디퓨저|오일|스프레이|미스트|향수|에센셜"), "bad"),
@@ -52,7 +54,9 @@ def flags(product: dict[str, Any], category_id: str) -> list[tuple[str, str]]:
     name = product.get("name") or ""
     found = [(label, css) for label, rx, css in FLAGS if rx.search(name)]
     naver = product.get("category") or {}
-    if naver.get("id") and naver["id"] != PRICED_CATEGORY:
+    # a leaf the shop prices on purpose (shop_pricing.priced: the candles, the six home-scent leaves, the holders;
+    # 2026-12-11: the leaf 50003353 alone had been written here, every home scent flagged "no price rule")
+    if naver.get("id") and not shop_pricing.priced(SHOP, str(naver["id"])):
         found.append((f"Naver {naver.get('name')} ({naver['id']}): нет правила цены", "warn"))
     if product.get("status") and product["status"] != "SALE":
         found.append((str(product["status"]), "warn"))

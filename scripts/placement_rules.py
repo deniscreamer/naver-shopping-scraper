@@ -177,6 +177,12 @@ CC_SCULPTURAL = Leaf("sculptural-candles", "Sculptural Candles")
 CC_PILLAR_TAPER = Leaf("pillar-taper-candles", "Tapers, Pillars & Tealights")
 CC_CHRISTMAS = Leaf("christmas", "Christmas & Holiday")
 CC_GIFTS = Leaf("gifts", "Gifts")
+# 2026-12-11 (A3, the owner's yes on the agent's proposal, research/home-scents PLAN.md Q2): solid home fragrance
+# (plaster and wax tablets, sachets, paper perfume tags, potpourri); the collection chouxcandles-home-scents (tag
+# chouxcandles:leaf:home-scents) existed, empty
+CC_HOME_SCENTS = Leaf("home-scents", "Home Scents")
+CC_HOME_SCENT_LEAVES = ("50003356", "50000968", "50003357", "50002677", "50002682", "50006997")   # shop_pricing's
+                                                                   # CHOUX_HOME_SCENTS (a test keeps them equal)
 
 PROFILES = {
     StoreId.FAIRWARDGOLF: PlacementProfile(
@@ -254,6 +260,12 @@ PROFILES = {
                 # kind `pieces`): tins and jars Jar Candles, pillars and tapers theirs, figures, objets and pieces no
                 # kind names Sculptural Candles (Honey Flamingo 11812002200, Pepe Mood 12426503876 sat in Gifts alone)
                 pieces_of=("seller_set",)),
+            # Home Scents (2026-12-11, the owner's yes, PLAN.md Q2): the six leaves one section, no split by kind
+            # (sachets and tablets together), the parent the section itself (the profile writes no parent tag); a
+            # home scent collected for the tab's Christmas or Gifts section goes there as well
+            **{leaf: CategoryPlacement(parent=CC_HOME_SCENTS.handle, leaves={None: CC_HOME_SCENTS},
+                                       source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS})
+               for leaf in CC_HOME_SCENT_LEAVES},
         },
         tags=("{shop}:leaf:{leaf}", "{shop}:showcase")),
 }
