@@ -48,8 +48,10 @@ _THREE = re.compile(r"\d\s*[x×*]\s*\d+(?:\.\d+)?\s*(?:cm)?\s*[x×*]\s*\d")
 _TRIPLE = re.compile(r"(?<![\d.x×*])(\d{1,2}(?:\.\d)?)\s*(?:cm)?\s*[x×*]\s*(\d{1,2}(?:\.\d)?)\s*(?:cm)?\s*[x×*]\s*"
                      r"(\d{1,2}(?:\.\d)?)\s*cm(?!\s*[x×*])", re.I)
 # 2026-12-10, the Sculptural 100 review: the wax a line labels wins over the candle's whole weight beside it
-# ("180g (확스중량 100g)", 8824386665; 확스 is the OCR's 왁스; "240g(용기포함) 왁스중량120g")
-_WAX_G = re.compile(r"(?:[왁확]스|와스)\s*(?:중량|무게)?\s*[:：]?\s*(\d{2,4})\s*g")
+# ("180g (확스중량 100g)", 8824386665; 확스 is the OCR's 왁스; "240g(용기포함) 왁스중량120g"); a labelled wax closing
+# its bracket is grams without its unit too (2026-12-10, M_OBJET.STORY 11751482064: "선인장_가로*세로*높이 10*10*10
+# (확스 130)" under the succulent's "(확스 100g)"); "왁스 100%" or a number going on is none
+_WAX_G = re.compile(r"(?:[왁확]스|와스)\s*(?:중량|무게)?\s*[:：]?\s*(\d{2,4})\s*(?:g|(?=\s*\)))")
 # 2026-12-10, the Sculptural 100 review: a unit-less square triple on a line labelled as a size is the jar's in cm
 # (M_OBJET.STORY 11751482064: "size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)", "선인장_가로*세로*높이 10*10*10");
 # fits() then keeps it only inside the cm limits, the wax inside it
@@ -138,7 +140,8 @@ def stated_whole(lines: Sequence[str], g: float) -> tuple[int, int] | None:
 
 def fits(size: Mapping[str, float], wax_g: float, limits: Mapping[str, Any]) -> bool:
     """The size can be the jar of this wax: inside the limits, the wax inside its volume and filling a fifth of it
-    at least."""
+    at least, unless the size's own line states this wax (2026-12-10, M_OBJET.STORY 11751482064: its plaster cactus
+    "10*10*10 (확스 130)" stands above its pot, 130 g filling about 18 % of its outside cube: the row is that jar's)."""
     lo_d, hi_d = limits["diameter_mm"]
     lo_h, hi_h = limits["height_mm"]
     if not (lo_d <= size["diameter_mm"] <= hi_d and lo_h <= size["height_mm"] <= hi_h):
@@ -147,7 +150,27 @@ def fits(size: Mapping[str, float], wax_g: float, limits: Mapping[str, Any]) -> 
     wax_ml = wax_g / WAX_G_PER_ML
     # a fifth, not a quarter (2026-12-10, the Sculptural 100 review): Mokara's thick plaster cup, 9 x 9 x 9 cm
     # outside, holds 120 g of wax (11323404314), about 23 % of its outside cylinder
-    return volume_ml >= wax_ml * 0.9 and wax_ml >= volume_ml * 0.2
+    return volume_ml >= wax_ml * 0.9 and (wax_ml >= volume_ml * 0.2 or size.get("wax_g") == wax_g)
+
+
+def _by_design(stated: list[dict[str, Any]], variant: str) -> list[dict[str, Any]]:
+    """On a page whose size rows name two designs or more, the rows of no design and those of the design the variant
+    names; else every row."""
+    if len({s["design"] for s in stated if "design" in s}) >= 2:
+        return [s for s in stated if "design" not in s or s["design"] in (variant or "")]
+    return stated
+
+
+def design_wax(lines: Sequence[str], variant: str) -> float | None:
+    """The wax the size row of the variant's own design labels, on a page whose size rows name two designs or more
+    (2026-12-10, M_OBJET.STORY 11751482064: "다육이_... (확스 100g)" / "선인장_... (확스 130)", the page's one
+    stated weight 100 g handed to every variant); None when the variant names no such design, or its rows label no
+    wax or two."""
+    stated = sizes(lines)
+    if len({s["design"] for s in stated if "design" in s}) < 2:
+        return None
+    found = {s["wax_g"] for s in stated if "wax_g" in s and s.get("design") and s["design"] in (variant or "")}
+    return (int(g) if (g := found.pop()).is_integer() else g) if len(found) == 1 else None
 
 
 def jar_size(lines: Sequence[str], wax_g: float, limits: Mapping[str, Any], variant: str = "") -> dict[str, Any] | None:
@@ -156,9 +179,7 @@ def jar_size(lines: Sequence[str], wax_g: float, limits: Mapping[str, Any], vari
     designs or more, a row is only the jar of the variant naming its design (2026-12-10, the Sculptural 100 review,
     round 2: 11751482064's cactus took the succulent's 8 cm jar stated for 100 g). A page's one size whose line
     states a near wax stays (시월향 9407559834: "약 6*8cm / 약 150g" for its 6온즈, 170 g)."""
-    stated = sizes(lines)
-    if len({s["design"] for s in stated if "design" in s}) >= 2:
-        stated = [s for s in stated if "design" not in s or s["design"] in (variant or "")]
+    stated = _by_design(sizes(lines), variant)
     found = [s for s in stated if fits(s, wax_g, limits)]
     own = [s for s in found if s.get("wax_g") == wax_g]
     if own:
@@ -181,9 +202,12 @@ def package(block: Mapping[str, Any], wax_g: float, texts: Sequence[str], lines:
     the wax is outside the limits (the kind's default stays). `packing_g`: the kind's own packing (a box, a wrap);
     `parts`: a seller's set of several jars ("630g+스몰자 70g+컵캔들 150g"): (wax, its words), each weighed as the
     vessel its own words name, else the set's class (the code review 2026-12-09: a 컵캔들 of a 라지자 set is glass);
-    `variant`: the variant's own words, which bind a design's size row (jar_size)."""
+    `variant`: the variant's own words, which bind a design's size row (jar_size) and the wax it labels (design_wax)."""
     limits = block["limits"]
     lo, hi = limits["wax_g"]
+    if len(parts) <= 1 and (own := design_wax(lines, variant)) is not None and lo <= own <= hi:
+        wax_g = own                  # the variant's design labels its own wax (2026-12-10); a misread out of the
+        #                              limits keeps the wax handed in, never drops the jar's package
     whole = stated_whole(lines, wax_g) if len(parts) <= 1 else None
     if whole:                    # the line's labelled wax, whatever weight was handed in (2026-12-10)
         wax_g = whole[0]

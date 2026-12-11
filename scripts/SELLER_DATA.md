@@ -194,7 +194,8 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
 - A box under its label (Honey Flamingo, 2026-12-10, the Sculptural 100 review): "PACKAGE" alone over "138  x 81  x 40
   (mm)" (8895581188, its pack of 7 inside) and "105  x 105  x 77 (mm)" (13762507811) -> the package's three sides, kept
   whole on a pack (`description_measures._labelled_box`, kind packed; candles only). Not "PACKAGE" over "기본패키지" or
-  a sentence; 13762515233's same box row read at 0.895 (under NUMBER_CONF) gives none.
+  a sentence. 13762515233's same box row read at 0.895 (under NUMBER_CONF) under its "PACKAGE" read at 0.999 -> the
+  same box at confidence 3 (`BOX_CONF` 0.85, 2026-12-10; was the category default 130 x 80 x 80).
 - A notice copied from a template (AN.J 안제이, channel 100242545, 2026-12-10, the Sculptural 100 review): the row
   "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)" says 20g or 100g on every listing, whatever the candle
   (8079329522 a 5.3x5.2x7.5 cm cat at 20g; 8590981135's notice names another product; 9359711957 100g) -> the notice's
@@ -728,7 +729,9 @@ Research 2026-11-07 on the 50 fixture products, then the runs dated below. Code:
   the size without a unit on a labelled line, "size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)" (11751482064):
   cm (`_BARE_TRIPLE`, inside the limits only); its next row "선인장_가로*세로*높이 10*10*10 (확스 130)" names the
   other design before "_": each row is the jar of the variants naming its design only (`jar_measures._DESIGN`,
-  round 2). Known: "(확스 130)" has no unit, so the 선인장 variants still carry the page's 100 g wax.
+  round 2). Its "(확스 130)" labels the wax without a unit: a labelled wax closing its bracket is grams (`_WAX_G`;
+  never "왁스 100%"), and a design's row gives the variants naming it its own wax (`jar_measures.design_wax`,
+  2026-12-10: the 선인장 variants 130 g in their 10 cm cube, 248 / 348 g, 11.5 cm a side; they had the page's 100 g).
 
 ## Not handled yet (known)
 - A builder's laser meter whose title names neither its maker nor a builder's word ('적외선 레이저 거리측정기 휴대용

@@ -2890,13 +2890,14 @@ def test_mokara_jar_takes_its_stated_triple(pid, n, weights, sides, wax, piece_f
 def test_a_bare_square_triple_labelled_as_a_size_is_the_jars():
     """M_OBJET.STORY 11751482064 "size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)": the 다육이 jar 8 cm a side (was the
     shape's 59 x 84 mm); the 선인장's own row "선인장_가로*세로*높이 10*10*10 (확스 130)" binds the 선인장 variants only
-    (round 2: they took the 다육이's 8 cm jar), and its 10 cm cube is too large for the 100 g they carry: the shape
-    stays theirs; the 집들이세트 stays on the default. Known limit: the 선인장 variants carry the page's 100 g ("확스
-    130" has no unit)."""
+    (round 2: they took the 다육이's 8 cm jar), and with it the wax it labels, "확스 130" without its unit (2026-12-10:
+    they carried the page's 100 g and the shape's 59 x 84 mm jar, 205 / 305 in a 99 x 74 x 74 box): 130 g + its
+    vessel, 248 / 348 in a 115 mm cube; the 집들이세트 stays on the default."""
     p = _choux_real("11751482064", paid=True)
     assert len(p["product"]["variants"]) == 20
     got = _weights(p)
-    assert set(got) == {(205, 305, None), (100, 400, "category_default")}
+    assert set(got) == {(205, 305, None), (248, 348, None), (100, 400, "category_default")}
+    assert all(v.startswith("선인장") for v in got[(248, 348, None)]) and len(got[(248, 348, None)]) == 8
     for v in p["product"]["variants"]:
         pk = v["package"]
         if v["options_ko"][0].startswith("다육이"):
@@ -2907,8 +2908,11 @@ def test_a_bare_square_triple_labelled_as_a_size_is_the_jars():
                 == [95, 95, 95]
         elif v["options_ko"][0].startswith("선인장"):
             parts = pk["package_weight_g"]["parts"]
-            assert parts["size_from"] == "shape"
+            assert (parts["wax_g"], parts["size_from"], parts["diameter_mm"], parts["jar_height_mm"]) \
+                == (130, "stated", 100, 100)
             assert pk["product_weight_g"]["how"] == "the stated wax + its vessel (jar_measures)"
+            assert [pk[f]["value"]["max"] for f in ("package_length_mm", "package_width_mm", "package_height_mm")] \
+                == [115, 115, 115]
 
 
 # ---- an axis of weights and a pack's "23gX7" (2026-12-10, the Sculptural 100 review): real lines and sidecars ------
@@ -2955,6 +2959,20 @@ def test_a_box_under_its_package_label_is_every_variants_package(pid, sides):
         assert "pack" not in pk["package_length_mm"]
     if pid == "8895581188":
         assert _weights(p) == {(161, 221, None): ["Fig", "In the forest", "Morning grass"]}
+
+
+def test_a_box_row_read_under_the_doubt_line_is_every_variants_package_at_confidence_3():
+    """13762515233 (Blue), the sibling of 13762507811 (Ivory): the same "PACKAGE" / "105 × 105 × 77 (mm)", its box row
+    read at 0.895 (under NUMBER_CONF, over BOX_CONF): 105 x 105 x 77 at confidence 3 (was the default 130 x 80 x 80),
+    its weights unchanged (220 g, 280 g)."""
+    p = _choux_real("13762515233")
+    assert p["product"]["variants"]
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        assert tuple(pk[f]["value"]["max"] for f in _SIDES) == (105, 105, 77)
+        assert {(pk[f]["source"], pk[f]["kind"], pk[f]["confidence"]) for f in _SIDES} == {
+            ("description_image", "packed", 3)}
+        assert (pk["product_weight_g"]["value"]["max"], pk["package_weight_g"]["value"]["max"]) == (220, 280)
 
 
 def test_a_times_count_without_a_pack_keeps_the_total():

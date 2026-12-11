@@ -809,7 +809,9 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
   shapes, the brand's other sizes) give none (`one_piece_weight`); "BOX SIZE a X b X c" is the package in any category;
   in a piece category a box row "a x b x c (mm)" alone under a row "PACKAGE" alone is the package as shipped (kind
   packed: `pack_of` keeps it whole, a pack's pieces inside; Honey Flamingo 8895581188 138 x 81 x 40 mm for its 7
-  pieces; `_labelled_box`, 2026-12-10, the Sculptural 100 review);
+  pieces; `_labelled_box`, 2026-12-10, the Sculptural 100 review); that box row read under NUMBER_CONF but at
+  `BOX_CONF` (0.85) under a label read at NUMBER_CONF is the same box at confidence 3, not 4, a sure box going first
+  (13762515233 at 0.895, 2026-12-10);
 - **the kind's default**: a kind is also read from the product's spec rows (a kind's `spec` {label: pattern}: 형태:
   컨테이너형 says a jar its title may not), and from a contents line naming a seller's set of candles, in the typed
   description or the description images' text (`transform._CONTENTS_CANDLES`, PLACEMENT.md): its kind seller_set is the
@@ -913,7 +915,11 @@ a set's parts); the wax + the class's estimated vessel only when no whole is sta
 above (`_BARE_TRIPLE`); never a range ("14*14 * 22~31cm", a warmer's stand), a 가로*세로*폭 (a bag) or a triple
 under its box's label row ("BOX SIZE" / "15cm x 15cm x 10cm"). A row naming its design before "_" (다육이_ /
 선인장_) is the jar of the variant naming that design only, a variant naming none takes none of them (round 2:
-11751482064's 선인장 variants had taken the 다육이's 8 cm jar as the page's one size; they keep the shape); a package over 2.5 kg keeps its number and carries the flag
+11751482064's 선인장 variants had taken the 다육이's 8 cm jar as the page's one size), and the wax that row labels is
+theirs over the weight handed in (`jar_measures.design_wax`; "(확스 130)", a labelled wax closing its bracket, is
+grams; 2026-12-10: the 선인장 variants 130 g, 248 / 348 g in a 115 mm cube, were the page's 100 g, 205 / 305 in the
+shape's 99 x 74 x 74); a size whose own line states this wax is the jar's even under a fifth full (the plaster
+cactus stands above its pot: 18 % of its 10 cm cube); a package over 2.5 kg keeps its number and carries the flag
 `jar_heavy` to look at; a wax outside the limits keeps the kind's own packing and its raise (a 2 kg candle is never
 left at 750 g). 세로 is the height only where no 높이 is written (가로 x 세로 x 높이: a depth). A jar size word is a
 word of its own (미니자, 라지자캔들; never 미니 자몽, 라지 자스민). A seller's set of named parts weighs each part in the

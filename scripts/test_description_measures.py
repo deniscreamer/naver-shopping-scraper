@@ -2131,14 +2131,33 @@ def test_a_box_under_its_package_label_is_the_package(product_id, box, quote):
     assert {got[n]["kind"] for n in D.FIELDS[2:]} == {"packed"}           # the shipment as sent: pack_of keeps it
 
 
+def test_a_box_row_read_under_the_doubt_line_is_the_package_at_confidence_3():
+    """The sibling 13762515233's box row is 13762507811's, read at 0.895 (under NUMBER_CONF, over BOX_CONF) under its
+    "PACKAGE" read at 0.999: the package at confidence 3, not 4. Under BOX_CONF, or under a doubtful label, nothing;
+    a sure box goes before a weak one, whatever their sides."""
+    band = D.PIECE_G["50003353"]
+    assert ("105  x 105  x 77 (mm)", 0.895) in [r for rows in candle_rows_conf("13762515233") for r in rows]
+    facts = candle("13762515233")
+    assert [(f["mm"], f["quote"], f.get("weak")) for f in facts["packed_boxes"]] == \
+        [([105, 105, 77], "PACKAGE / 105  x 105  x 77 (mm)", True)]
+    got = D.guess(facts)
+    assert [values(got)[n] for n in D.FIELDS[2:]] == [105, 105, 77]
+    assert {(got[n]["confidence"], got[n]["kind"]) for n in D.FIELDS[2:]} == {(3, "packed")}
+    for rows in ([("PACKAGE", 0.999), ("105 x 105 x 77 (mm)", 0.84)], [("PACKAGE", 0.89), ("105 x 105 x 77 (mm)", 0.895)],
+                 [("PACKAGE", 0.999), ("105 x 105 x 77", 0.895)]):
+        assert D.read_rows([rows], piece_g=band)["packed_boxes"] == [], rows
+    facts = D.read_rows([[("PACKAGE", 0.999), ("205 x 105 x 77 (mm)", 0.895)],
+                         [("PACKAGE", 0.999), ("105 x 105 x 77 (mm)", 0.95)]], piece_g=band)
+    assert values(D.guess(facts))["package_length_mm"] == 105                # the sure box, not the longer weak one
+    assert D.read_rows([[("PACKAGE", 0.999), ("105 x 105 x 77 (mm)", 0.895)]])["packed_boxes"] == []   # golf: never
+
+
 def test_a_package_label_over_anything_else_gives_no_box():
-    """The same seller's "PACKAGE" over "기본패키지" (13762507811's image 3), the sibling 13762515233's box row read at
-    0.895 (under NUMBER_CONF: no value), a box row with no unit, a label with more words, golf (no PIECE_G)."""
+    """The same seller's "PACKAGE" over "기본패키지" (13762507811's image 3), a box row with no unit, a label with more
+    words, golf (no PIECE_G)."""
     band = D.PIECE_G["50003353"]
     facts = candle("13762507811")
     assert [f["image"] for f in facts["packed_boxes"]] == [1]                # not image 3's "PACKAGE" / "기본패키지"
-    assert candle("13762515233")["packed_boxes"] == []
-    assert ("105  x 105  x 77 (mm)", 0.895) in [r for rows in candle_rows_conf("13762515233") for r in rows]
     for rows in (["PACKAGE", "138 x 81 x 40"], ["PACKAGE SIZE", "138 x 81 x 40 (mm)"],
                  ["PACKAGE", "기본패키지"], ["Weight", "138 x 81 x 40 (mm)"], ["PACKAGE", "케이스 138 x 81 x 40 (mm)"]):
         assert D.read_rows([rows], piece_g=band)["packed_boxes"] == [], rows

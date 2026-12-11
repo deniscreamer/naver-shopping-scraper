@@ -108,8 +108,8 @@ def test_a_bare_square_triple_labelled_as_a_size():
     sides, a unit after it or a size outside the cm limits are not."""
     assert J.sizes(["size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)"]) == [
         {"diameter_mm": 80, "height_mm": 80, "wax_g": 100, "design": "다육이"}]
-    assert J.sizes(["선인장_가로*세로*높이 10*10*10 (확스 130)"]) == [
-        {"diameter_mm": 100, "height_mm": 100, "design": "선인장"}]
+    assert J.sizes(["선인장_가로*세로*높이 10*10*10 (확스 130)"]) == [            # the wax closing its bracket
+        {"diameter_mm": 100, "height_mm": 100, "wax_g": 130, "design": "선인장"}]
     for line in ("8*8*8 (확스 100g)", "s_가로*세로*높이 (11.5*10*13) 손잡이제외", "m_가로*세로*높이 (27*10*22)",
                  "사이즈 8*8*8mm", "사이즈 8*8*8 / 9*9*9"):
         assert J.sizes([line]) == [], line
@@ -126,14 +126,37 @@ def test_a_designs_size_row_is_that_designs_jar_only():
     lines = ["size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)", "선인장_가로*세로*높이 10*10*10 (확스 130)"]
     lim = BLOCK["limits"]
     assert J.jar_size(lines, 100, lim, "선인장1 / 가든스윗피") is None
-    assert J.jar_size(lines, 130, lim, "선인장2 / 가든스윗피") is None        # its 10 cm cube: 130 g fills under a fifth
     assert J.jar_size(lines, 130, lim) is None                                  # no design named: no other wax's size
     assert J.jar_size(["약 6*8cm / 약 150g"], 170, lim) == {"diameter_mm": 60, "height_mm": 80, "wax_g": 150}
     assert J.jar_size(["사이즈 8*8*8"], 130, lim) == {"diameter_mm": 80, "height_mm": 80}
-    got = J.package(BLOCK, 100, ["캔들"], lines, 100, variant="선인장1 / 가든스윗피")
-    assert got["parts"]["size_from"] == "shape"
     got = J.package(BLOCK, 100, ["캔들"], lines, 100, variant="다육이2 / 가든스윗피")
     assert got["parts"]["size_from"] == "stated" and got["parts"]["diameter_mm"] == 80
+
+
+def test_a_designs_size_row_gives_its_variants_its_own_wax():
+    """2026-12-10: 11751482064's cactus row "선인장_가로*세로*높이 10*10*10 (확스 130)" labels its wax without a unit;
+    the cactus variants, handed the page's one stated 100 g (the succulent's), take their row's 130 g and its 10 cm
+    cube, although 130 g fills under a fifth of it (a plaster cactus standing above its pot: the row states both).
+    The succulent keeps its 100 g and 8 cm; a variant naming no design, or a page of one design, keeps the wax
+    handed in; "왁스 100%" or a number going on is no wax."""
+    lines = ["size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)", "선인장_가로*세로*높이 10*10*10 (확스 130)"]
+    lim = BLOCK["limits"]
+    assert J.design_wax(lines, "선인장1 / 가든스윗피") == 130 and J.design_wax(lines, "다육이1 / 휘기에") == 100
+    assert J.design_wax(lines, "집들이세트(추가상품에서 꼭 선택 해주세요!)") is None
+    assert J.design_wax(lines[1:], "선인장1") is None                            # one design: the page's own rows
+    assert J.jar_size(lines, 130, lim, "선인장2 / 가든스윗피") == {
+        "diameter_mm": 100, "height_mm": 100, "wax_g": 130, "design": "선인장"}
+    assert J.jar_size(["사이즈 10*10*10"], 130, lim) is None                     # no wax on its line: under a fifth
+    got = J.package(BLOCK, 100, ["캔들"], lines, 100, variant="선인장1 / 가든스윗피")
+    assert (got["parts"]["wax_g"], got["parts"]["size_from"], got["parts"]["diameter_mm"]) == (130, "stated", 100)
+    assert (got["weight_g"], got["length_mm"], got["width_mm"], got["height_mm"]) == (348, 115, 115, 115)
+    got = J.package(BLOCK, 100, ["캔들"], lines, 100, variant="집들이세트")
+    assert (got["parts"]["wax_g"], got["parts"]["size_from"]) == (100, "shape")
+    misread = [lines[0], "선인장_가로*세로*높이 10*10*10 (확스 9999)"]      # out of the limits: the wax handed in
+    got = J.package(BLOCK, 100, ["캔들"], misread, 100, variant="선인장1")
+    assert got is not None and got["parts"]["wax_g"] == 100
+    for line in ("소이왁스100%/프리미엄프레그런스오일", "(왁스 100% 천연)", "(확스 130ml)"):
+        assert J._WAX_G.findall(line) == [], line
 
 
 def test_a_range_a_bags_depth_or_a_box_row_is_no_jar():

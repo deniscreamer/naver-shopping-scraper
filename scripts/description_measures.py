@@ -597,7 +597,11 @@ _PIECE_UNDER = re.compile(r"^[^\d]{0,12}?(?:±|약)?\s*(\d{1,4}(?:\.\d)?)\s*(?:g
 # a box under its label (2026-12-10, the Sculptural 100 review): "PACKAGE" alone over "138  x 81  x 40 (mm)" (Honey
 # Flamingo 8895581188; "105  x 105  x 77 (mm)", 13762507811, 13762515233) is the package's three sides. Candles
 # only (PIECE_G), the label row nothing but the word, the box row nothing but the sides and their unit in brackets;
-# "PACKAGE" over "기본패키지" or a sentence (the same seller's other images) gives nothing
+# "PACKAGE" over "기본패키지" or a sentence (the same seller's other images) gives nothing. The box row may be read
+# down to BOX_CONF under a label read at NUMBER_CONF (2026-12-10: 13762515233's "105 × 105 × 77 (mm)" at 0.895, the
+# same row as its sibling 13762507811's at 0.912): the whole row's shape and its label check the read; it is worth
+# confidence 3, not 4, and MAX_RATIO still refuses a misread digit far from the default
+BOX_CONF = 0.85
 _BOX_LABEL = re.compile(r"^\s*package\s*$", re.I)
 _BOX_ROW = re.compile(r"^\s*" + _NUM + r"\s*[x×X*]\s*" + _NUM + r"\s*[x×X*]\s*" + _NUM + r"\s*[(（]\s*(mm|cm)\s*[)）]\s*$",
                       re.I)
@@ -1059,9 +1063,10 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                     if _in(count, p.count):
                         facts["item_counts"].append({**where, "count": count})
             # core: packed, then stated set / product values
-            if piece_g and sure and (box := _labelled_box(rows, i)):      # "PACKAGE" over "138 x 81 x 40 (mm)"
+            if piece_g and i and (sure or confs[i] >= BOX_CONF and confs[i - 1] >= NUMBER_CONF) \
+                    and (box := _labelled_box(rows, i)):                  # "PACKAGE" over "138 x 81 x 40 (mm)"
                 facts["packed_boxes"].append({**where, "quote": f"{rows[i - 1]}{sep}{row}"[:200], "mm": box,
-                                              "labelled": True})
+                                              "labelled": True, **({} if sure else {"weak": True})})
                 continue
             if packed := _PACKED_WORD.search(row):
                 if kgs:
@@ -1313,12 +1318,14 @@ def guess(facts: dict[str, Any], profile: Profile | None = None) -> dict[str, di
         best = max(facts["packed_weights"], key=lambda f: (f["g"], "from" in f))
         out["package_weight_g"] = _ev(best["g"], 5 if "from" in best else 4, "stated packed weight", [best])
     if facts["packed_boxes"]:
-        best = max(facts["packed_boxes"], key=lambda f: (f["mm"][0], "from" in f))
+        best = max(facts["packed_boxes"], key=lambda f: (not f.get("weak"), f["mm"][0], "from" in f))
         # a box under its "PACKAGE" label (_labelled_box) is the shipment as sent: `kind` packed, kept whole by
         # pack_of (a pack's pieces are inside it; 2026-12-10, the Sculptural 100 review)
         packed = {"kind": "packed"} if best.get("labelled") else {}
+        conf, how = (3, "stated box size, its row read under NUMBER_CONF") if best.get("weak") else \
+            (5 if "from" in best else 4, "stated box size")
         for name, side in zip(SIDES, best["mm"]):
-            out[name] = {**_ev(side, 5 if "from" in best else 4, "stated box size", [best]), **packed}
+            out[name] = {**_ev(side, conf, how, [best]), **packed}
     weights, how = (facts["set_weights"], "stated set weight") if facts["set_weights"] else \
         ([] if profile else facts["product_weights"], "stated weight")           # "무게 / 4.2kg": the core only
     if "pair" in facts:                              # a pair of shoes (`pair_of`, 2026-11-27): its reading alone
