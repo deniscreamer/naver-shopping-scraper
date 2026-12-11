@@ -1,0 +1,903 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 260908,
+   "height": 1916,
+   "host": "seller",
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.981,
+       "text": "당신의 공간이 영감이 되도록,",
+       "y": 123
+      },
+      {
+       "conf": 0.996,
+       "text": "룸 센트 브랜드 레스팅거",
+       "y": 191
+      },
+      {
+       "conf": 0.995,
+       "text": "Restinger",
+       "y": 271
+      },
+      {
+       "conf": 0.974,
+       "text": "당신은 무엇을 위해 휴식하나요?",
+       "y": 616
+      },
+      {
+       "conf": 0.999,
+       "text": "공간을 가득 채우는 특별한 향기,",
+       "y": 666
+      },
+      {
+       "conf": 0.983,
+       "text": "감각적인 오브제가 전하는 편안한 휴식은",
+       "y": 716
+      },
+      {
+       "conf": 0.975,
+       "text": "영감을 이끌어 냅니다.",
+       "y": 764
+      },
+      {
+       "conf": 0.997,
+       "text": "이제,레스팅거와 함께 당신의 영감을 깨워보세요.",
+       "y": 863
+      },
+      {
+       "conf": 0.996,
+       "text": "Restinger",
+       "y": 1415
+      },
+      {
+       "conf": 0.94,
+       "text": "RECEIPT OBJET PERFUME SACHET",
+       "y": 1609
+      },
+      {
+       "conf": 0.988,
+       "text": "Jasmine Garden",
+       "y": 1631
+      },
+      {
+       "conf": 0.983,
+       "text": "A good rest inspires creativity",
+       "y": 1771
+      },
+      {
+       "conf": 0.981,
+       "text": "Have a good rest.",
+       "y": 1817
+      }
+     ],
+     "y0": 0,
+     "y1": 1916
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 666722,
+   "height": 2677,
+   "host": "seller",
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "Receipt / Objet",
+       "y": 84
+      },
+      {
+       "conf": 0.999,
+       "text": "Perfume / Sachet",
+       "y": 198
+      },
+      {
+       "conf": 0.973,
+       "text": "영수증 오브제 퍼품 사쉐",
+       "y": 320
+      },
+      {
+       "conf": 0.973,
+       "text": "Restinger",
+       "y": 737
+      },
+      {
+       "conf": 0.506,
+       "text": "Mar O",
+       "y": 855
+      },
+      {
+       "conf": 0.951,
+       "text": "RECEIPT OBZET PERFUME SACHET",
+       "y": 936
+      },
+      {
+       "conf": 0.999,
+       "text": "Laundry Day",
+       "y": 957
+      },
+      {
+       "conf": 1.0,
+       "text": "Product",
+       "y": 1761
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Product",
+       "y": 43
+      },
+      {
+       "conf": 0.922,
+       "text": "01.",
+       "y": 239
+      },
+      {
+       "conf": 0.904,
+       "text": "영수증오브제 사쉐× lea",
+       "y": 353
+      },
+      {
+       "conf": 0.95,
+       "text": "(2종택1,비닐포장)",
+       "y": 429
+      },
+      {
+       "conf": 0.903,
+       "text": "28% / Restinger",
+       "y": 653
+      },
+      {
+       "conf": 1.0,
+       "text": "OFF",
+       "y": 706
+      },
+      {
+       "conf": 0.937,
+       "text": "25,000원",
+       "y": 727
+      },
+      {
+       "conf": 0.991,
+       "text": "18,000원 / Jasmine Garden",
+       "y": 774
+      }
+     ],
+     "y0": 1720,
+     "y1": 2677
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 9184,
+   "height": 350,
+   "host": "seller",
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Scent",
+       "y": 138
+      }
+     ],
+     "y0": 0,
+     "y1": 350
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 155606,
+   "height": 850,
+   "host": "seller",
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/05.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "Laundry Day 런더리 데이",
+       "y": 76
+      },
+      {
+       "conf": 0.93,
+       "text": "따사로운 햇살이 내리죄는 오전",
+       "y": 253
+      },
+      {
+       "conf": 0.933,
+       "text": "바람 속에 실려오는 갓세탁된 빨래의 포근하고",
+       "y": 308
+      },
+      {
+       "conf": 0.978,
+       "text": "깨끗한 향이 마음을 편안하게 만들어줍니다",
+       "y": 363
+      },
+      {
+       "conf": 0.979,
+       "text": "TOP / Aldehyde, Apple",
+       "y": 494
+      },
+      {
+       "conf": 0.962,
+       "text": "MIDDLE / Jasmin, Orange Blossom, Lily, Iris",
+       "y": 573
+      },
+      {
+       "conf": 0.987,
+       "text": "BASE / Musk, Sandalwood, Amber",
+       "y": 653
+      }
+     ],
+     "y0": 0,
+     "y1": 850
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 156165,
+   "height": 800,
+   "host": "seller",
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/07.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.942,
+       "text": "Jasmin Garden 자스민 가든",
+       "y": 64
+      },
+      {
+       "conf": 0.9,
+       "text": "싱그러운 기운이 가득한 봄의 이른 아침",
+       "y": 238
+      },
+      {
+       "conf": 0.942,
+       "text": "만개한자스민 가든에서 풍겨오는",
+       "y": 290
+      },
+      {
+       "conf": 0.959,
+       "text": "우아한 플로럴향이부드러운분위기를더해줍니다.",
+       "y": 348
+      },
+      {
+       "conf": 0.979,
+       "text": "TOP / Bergamot, Tangerine",
+       "y": 480
+      },
+      {
+       "conf": 0.977,
+       "text": "MIDDLE / Orchid, Jasmine, Cyclamen, Heliotrope",
+       "y": 556
+      },
+      {
+       "conf": 0.967,
+       "text": "BASE / Musk, Amber",
+       "y": 635
+      }
+     ],
+     "y0": 0,
+     "y1": 800
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 404550,
+   "height": 3000,
+   "host": "seller",
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/08.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "01.",
+       "y": 403
+      },
+      {
+       "conf": 0.998,
+       "text": "감각적인 향테리어",
+       "y": 497
+      },
+      {
+       "conf": 0.996,
+       "text": "영수증 오브제 사쉐",
+       "y": 571
+      },
+      {
+       "conf": 0.967,
+       "text": "Restinger",
+       "y": 735
+      },
+      {
+       "conf": 0.638,
+       "text": "DRLWOOO",
+       "y": 852
+      },
+      {
+       "conf": 0.502,
+       "text": "ARR / Mocar o",
+       "y": 862
+      },
+      {
+       "conf": 0.613,
+       "text": "..",
+       "y": 885
+      },
+      {
+       "conf": 0.97,
+       "text": "RECEIPT OBJET PERFUME SACHET",
+       "y": 947
+      },
+      {
+       "conf": 0.977,
+       "text": "Laundry Day",
+       "y": 969
+      },
+      {
+       "conf": 0.998,
+       "text": "Restinger",
+       "y": 1089
+      },
+      {
+       "conf": 0.546,
+       "text": "LAE / 3RSRINE / GARDEN",
+       "y": 1232
+      },
+      {
+       "conf": 0.98,
+       "text": "RECEIPT OBJET PERFUME SACHET",
+       "y": 1330
+      },
+      {
+       "conf": 0.966,
+       "text": "Zasmine Garden",
+       "y": 1356
+      },
+      {
+       "conf": 0.683,
+       "text": "rest otf",
+       "y": 1426
+      }
+     ],
+     "y0": 0,
+     "y1": 1665
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "낯선 여행지에서 영수증을 켜켜이 쌓아 두었던",
+       "y": 74
+      },
+      {
+       "conf": 0.968,
+       "text": "추억에서 영감을 받아 탄생한'패브릭 영수증 라벨'",
+       "y": 128
+      },
+      {
+       "conf": 0.966,
+       "text": "레스팅거만의 감각적인 사쉐 디자인이",
+       "y": 184
+      },
+      {
+       "conf": 0.979,
+       "text": "공간에 새로운 영감을 선사합니다.",
+       "y": 239
+      },
+      {
+       "conf": 0.962,
+       "text": "Silene",
+       "y": 560
+      },
+      {
+       "conf": 0.703,
+       "text": "Restinger / et",
+       "y": 584
+      },
+      {
+       "conf": 0.676,
+       "text": "ue",
+       "y": 795
+      },
+      {
+       "conf": 0.762,
+       "text": "libete / et",
+       "y": 844
+      },
+      {
+       "conf": 0.996,
+       "text": "PARIS",
+       "y": 920
+      }
+     ],
+     "y0": 1665,
+     "y1": 3000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 624767,
+   "height": 5600,
+   "host": "seller",
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/09.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "02.",
+       "y": 403
+      },
+      {
+       "conf": 0.998,
+       "text": "어디서든 간편하게",
+       "y": 497
+      },
+      {
+       "conf": 0.971,
+       "text": "편리한 사용성",
+       "y": 570
+      },
+      {
+       "conf": 0.964,
+       "text": "Restinger",
+       "y": 939
+      },
+      {
+       "conf": 0.546,
+       "text": "..",
+       "y": 1045
+      },
+      {
+       "conf": 0.988,
+       "text": "Landry Day",
+       "y": 1111
+      }
+     ],
+     "y0": 0,
+     "y1": 1674
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.972,
+       "text": "어디에든 걸어둘 수 있는 향기 주머니 사쉐는",
+       "y": 79
+      },
+      {
+       "conf": 0.97,
+       "text": "옷장,신발장,문고리,차안등",
+       "y": 136
+      },
+      {
+       "conf": 0.959,
+       "text": "다양한 공간에서 사용하실 수 있습니다.",
+       "y": 193
+      },
+      {
+       "conf": 0.941,
+       "text": "Restinger",
+       "y": 664
+      },
+      {
+       "conf": 0.87,
+       "text": "Laumdry Da'",
+       "y": 830
+      },
+      {
+       "conf": 0.752,
+       "text": "Restinar",
+       "y": 910
+      },
+      {
+       "conf": 0.505,
+       "text": "liutu",
+       "y": 948
+      },
+      {
+       "conf": 0.699,
+       "text": "Tasmine Garde",
+       "y": 1068
+      },
+      {
+       "conf": 0.934,
+       "text": "Restinger",
+       "y": 1785
+      },
+      {
+       "conf": 0.883,
+       "text": "DECEIPT OBDET PERUME SACHET",
+       "y": 1990
+      },
+      {
+       "conf": 0.945,
+       "text": "Zasmine Garden",
+       "y": 2011
+      }
+     ],
+     "y0": 1674,
+     "y1": 3861
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.968,
+       "text": "1000도의 고온에서 팽창시킨 질석이",
+       "y": 118
+      },
+      {
+       "conf": 0.998,
+       "text": "고농도 향료를 흡수하여 풍성한 발향을 유지합니다.",
+       "y": 174
+      },
+      {
+       "conf": 0.949,
+       "text": "vol.3 / objet collection",
+       "y": 391
+      },
+      {
+       "conf": 0.961,
+       "text": "Restinger",
+       "y": 943
+      },
+      {
+       "conf": 0.894,
+       "text": "RBER",
+       "y": 1105
+      },
+      {
+       "conf": 0.648,
+       "text": "LABEL / WEICNT",
+       "y": 1138
+      },
+      {
+       "conf": 0.655,
+       "text": "664275",
+       "y": 1217
+      },
+      {
+       "conf": 0.98,
+       "text": "RECEIPT OBJET PERFUME SACHET",
+       "y": 1266
+      },
+      {
+       "conf": 0.998,
+       "text": "Laundry Day",
+       "y": 1298
+      },
+      {
+       "conf": 0.93,
+       "text": "Aspecil scent that permeatesthe atmosphere, / Whatinspiresyour moments of rest?",
+       "y": 1370
+      },
+      {
+       "conf": 0.722,
+       "text": "omtortable es. oered by sensuous objects sparks creativity. / Ninge.",
+       "y": 1387
+      }
+     ],
+     "y0": 3861,
+     "y1": 5600
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 652866,
+   "height": 5500,
+   "host": "seller",
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/copy-1745919544-10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "Gift Package Service",
+       "y": 204
+      },
+      {
+       "conf": 0.989,
+       "text": "Restinger",
+       "y": 576
+      },
+      {
+       "conf": 0.985,
+       "text": "선물하기 더할 나위 없는,",
+       "y": 1231
+      },
+      {
+       "conf": 0.992,
+       "text": "레스팅거의 특별한 패키지를 만나보세요",
+       "y": 1300
+      }
+     ],
+     "y0": 0,
+     "y1": 1509
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "R",
+       "y": 149
+      },
+      {
+       "conf": 0.677,
+       "text": "Yast.",
+       "y": 423
+      },
+      {
+       "conf": 0.945,
+       "text": "Jasmine Gara",
+       "y": 431
+      },
+      {
+       "conf": 0.828,
+       "text": "R3HTO",
+       "y": 551
+      },
+      {
+       "conf": 0.997,
+       "text": "1개입:반투명비닐포장|3개입:박스포장",
+       "y": 710
+      },
+      {
+       "conf": 0.988,
+       "text": "How to Use",
+       "y": 1002
+      },
+      {
+       "conf": 0.967,
+       "text": "1.파우치를개봉하여사쉐를꺼내주세요",
+       "y": 1198
+      },
+      {
+       "conf": 0.927,
+       "text": "2.향기가 필요한 공간에 걸어주세요.",
+       "y": 1261
+      },
+      {
+       "conf": 0.948,
+       "text": "3.사쉐의발향이약해질때마다가법게흔들어사용해주세요.",
+       "y": 1320
+      }
+     ],
+     "y0": 1509,
+     "y1": 3000
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.894,
+       "text": "FAQ",
+       "y": 6
+      },
+      {
+       "conf": 0.93,
+       "text": "1.용량 및 사이즈가 어떻게 되나요?",
+       "y": 231
+      },
+      {
+       "conf": 0.972,
+       "text": "30g/115*160(mm)입니다.",
+       "y": 284
+      },
+      {
+       "conf": 0.927,
+       "text": "2.향이 약해질 경우 어떻게 해야하나요?",
+       "y": 391
+      },
+      {
+       "conf": 0.899,
+       "text": "사쉐의 발향이 약해질때마다 가법게",
+       "y": 447
+      },
+      {
+       "conf": 0.915,
+       "text": "흔들어 사용하시면 더 오래 사용하실 수있습니다.",
+       "y": 500
+      },
+      {
+       "conf": 0.966,
+       "text": "다만,사용하는공간의온도습도,공기순환등에따라",
+       "y": 554
+      },
+      {
+       "conf": 0.93,
+       "text": "발향력에 차이가발생할 수있습니다.",
+       "y": 608
+      },
+      {
+       "conf": 0.915,
+       "text": "3.퍼품 사쉐지속기간은 어떻게 되나요?",
+       "y": 714
+      },
+      {
+       "conf": 0.93,
+       "text": "개봉 후평균30일에서 약60일까지 사용 가능합니다.",
+       "y": 770
+      },
+      {
+       "conf": 0.953,
+       "text": "다만,사용하는공간의온도,습도,공기 순환등에따라",
+       "y": 824
+      },
+      {
+       "conf": 0.91,
+       "text": "사용 기간의 차이가 있을 수 있습니다.",
+       "y": 879
+      },
+      {
+       "conf": 0.989,
+       "text": "사용 시의 주의사항",
+       "y": 1149
+      },
+      {
+       "conf": 0.945,
+       "text": "· 용도 외 사용하지 마세요.",
+       "y": 1285
+      },
+      {
+       "conf": 0.969,
+       "text": "· 내용물에 플라스틱,원목,가죽,실크 등에 닿을 경우",
+       "y": 1340
+      },
+      {
+       "conf": 0.959,
+       "text": "변색 및 탈색 될 수 있 으므로 주의하세요.",
+       "y": 1394
+      },
+      {
+       "conf": 0.98,
+       "text": "·어린이나 동물의 접촉이 없는 곳에 보관하세요.",
+       "y": 1446
+      },
+      {
+       "conf": 0.994,
+       "text": "·피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하세요.",
+       "y": 1501
+      },
+      {
+       "conf": 0.983,
+       "text": "·주의사항을 준수하지 않아 발생하는 피해에 대해서는 책임지지 않습니다.",
+       "y": 1556
+      }
+     ],
+     "y0": 3000,
+     "y1": 4633
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "제품정보 / 영수증 오브제 퍼품 사쉐",
+       "y": 47
+      },
+      {
+       "conf": 0.948,
+       "text": "향명 / 런더리 데이, 자스민 가든",
+       "y": 106
+      },
+      {
+       "conf": 0.968,
+       "text": "용도 / 자동차용(실내용),일반용(실내공간용)",
+       "y": 178
+      },
+      {
+       "conf": 1.0,
+       "text": "안전기준",
+       "y": 236
+      },
+      {
+       "conf": 0.999,
+       "text": "적합확인 / HB23-12-0259",
+       "y": 271
+      },
+      {
+       "conf": 0.999,
+       "text": "신고번호",
+       "y": 306
+      },
+      {
+       "conf": 1.0,
+       "text": "제조국 / 대한민국",
+       "y": 359
+      },
+      {
+       "conf": 1.0,
+       "text": "판매자 / 페이지나인",
+       "y": 417
+      },
+      {
+       "conf": 0.959,
+       "text": "서울특별시 성동구 무학로2길 50,3층 3232호",
+       "y": 455
+      },
+      {
+       "conf": 1.0,
+       "text": "제조년월 / 별도표기",
+       "y": 512
+      },
+      {
+       "conf": 0.999,
+       "text": "유통기한 / 해당없음",
+       "y": 565
+      },
+      {
+       "conf": 0.984,
+       "text": "품질보증기준 / 본 제품에 이상이 있을 경우 공정거래위원회 고시 품목별",
+       "y": 627
+      },
+      {
+       "conf": 0.974,
+       "text": "'소비자 분쟁 해결 기준'에 의해 보상해 드립니다.",
+       "y": 663
+      }
+     ],
+     "y0": 4633,
+     "y1": 5500
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  }
+ ],
+ "key": "chouxcandles:naver:102445212:12085305882",
+ "links_sha256": "a46d3562afeebc17f71d937d3a570dd933180e4b303a8520d55932e55c100ebc",
+ "product_id": "12085305882",
+ "seconds": 18.5,
+ "skipped": [
+  {
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/E18489E185A1E186BCE18489E185A6E18489E185A1E186BCE18483E185A1E186ABE1848BE185ADE186BC-min.gif",
+   "rule": "gif_animated"
+  },
+  {
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/04.gif",
+   "rule": "gif_animated"
+  },
+  {
+   "link": "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/06.gif",
+   "rule": "gif_animated"
+  }
+ ]
+}

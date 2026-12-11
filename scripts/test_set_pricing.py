@@ -124,7 +124,8 @@ def test_a_sellers_pack_is_sold_in_whole_packs():
     assert sets["options"][0]["values_ko"] == ["Set of 2", "Set of 4", "Set of 6"]
     assert all(n % 3 == 0 for n, _ in sold(packed(3, 40000, 1300, (240, 240, 110))))
     assert S.ladders(RULE, 2)[:2] == [(6, 12, 18), (4, 8, 12)] and (3, 6, 9) not in S.ladders(RULE, 2)
-    assert S.ladders(RULE, 5) == [(5, 10, 15), (5, 10)]                      # no rule ladder of fives: its own
+    assert S.ladders(RULE, 5) == [(5, 10, 15), (5, 10), (10, 20, 30), (15, 30, 45), (20, 40, 60)]   # its own, then
+                                                                    # its larger ones (a cheap pack, 2026-12-11)
     heavy = packed(6, 90000, 3600, (300, 250, 120))                # a six-pack over the limits: one pack, as listed
     assert S.sizes(heavy, SHOP, RULE, LEAF) == (6,) and "set" not in S.expand(heavy, SHOP, LEAF)["variants"][0]
 
@@ -407,3 +408,45 @@ def test_a_pack_of_a_piece_not_sold_single_stays() -> None:
     assert len(S.units(p)) == 1
     p["variants"][0]["options_ko"], p["variants"][1]["options_ko"] = ["2개 세트(빈티지산타+해피홀리데이)"], ["빈티지 산타 단품"]
     assert len(S.units(p)) == 1
+
+
+def test_a_cheap_packs_ladder_clears_the_goods_share():
+    """2026-12-11, the Home Scents pilot of 30: Aronica 10759741529 "... 사쉐 시그니처코튼, 15g, 6개" (7,900 KRW for six
+    sachets, 3,000 KRW delivery under 19,900 KRW) took (6, 12, 24) by the price caps alone, then expand held it: one
+    pack at $114 is 6.9 % goods (the floor 15 %). The share is one of the ladder's limits: 18, 36 or 54 sachets."""
+    leaf = "50002682"
+    rule = set_rule("chouxcandles", leaf)
+    product = candle(7900, 105, (130, 120, 90))
+    product["delivery"] = {"fee_type": "CONDITIONAL_FREE", "base_fee": 3000,
+                           "policy_text": "19,900원 이상 구매 시 무료 / 제주 추가 3,000원"}
+    product["variants"][0].update(pack={"count": 6, "from": "title 15g, 6개"}, stock=30)
+    assert S.sizes(product, SHOP, rule, leaf) == (18, 36, 54)
+    sets = S.expand(product, SHOP, leaf)
+    assert [(v["set"]["count"], v["set"]["buy"]) for v in sets["variants"]] == [(18, 3), (36, 6), (54, 9)]
+    first = sets["variants"][0]
+    assert Decimal(first["price_krw"]) / SHOP.krw_per_usd / SHOP.quote(first, sets, leaf).price >= rule.min_goods_share
+
+
+def test_a_bare_pack_count_after_the_pieces_weight_leaves_the_title():
+    """2026-12-11, the Home Scents pilot of 30: PRESH 11489761520 "Mini Scented Sachet 8gx5 5-Pack" went out "... 8gx5,
+    Set of 10, 20 or 30", read as ten 5-packs."""
+    assert S.title("PRESH Flower Shop Mini Scented Sachet 8gx5 5-Pack", (10, 20, 30), pack=5) == (
+        "PRESH Flower Shop Mini Scented Sachet 8g, Set of 10, 20 or 30")
+    assert S.title("Sachet 8 g x 5 Lavender", (10, 20, 30), pack=5) == "Sachet 8 g Lavender, Set of 10, 20 or 30"
+    assert S.title("Sachet 8gx5cm", (10, 20, 30), pack=5) == "Sachet 8gx5cm, Set of 10, 20 or 30"     # no count
+    assert S.title("Sachet 8gx50", (10, 20, 30), pack=5) == "Sachet 8gx50, Set of 10, 20 or 30"
+
+
+def test_a_seller_set_with_no_kind_attribute_is_counted_in_sets():
+    """2026-12-11, the Home Scents pilot of 30: NOO 3464370020 "모란도방향제 Set" (a gift box of two tablets, its
+    package kind seller_set; the Home Scents leaves have no kind attribute) read "You receive 1, 2 or 3 pieces"."""
+    def product(*kinds, attribute=None):
+        return {"attributes": {"kind": {"value": attribute}} if attribute else {},
+                "variants": [{"package": {"package_weight_g": {"central": 450, "kind": k}}} for k in kinds]}
+    assert S.seller_set(product("seller_set", "seller_set"))
+    assert not S.seller_set(product("seller_set", "sachet"))
+    assert not S.seller_set(product("seller_set", attribute="container"))     # the attribute decides where there is one
+    composed = {"variants": [{"package": {"package_weight_g": {"value": {"max": 470}, "parts": {"kind": "seller_set"}}}}]}
+    assert S.seller_set(composed)
+    assert S.note_html((1, 2, 3), S.seller_set(composed)) == (
+        "<p>You receive 1, 2 or 3 of the sets described below, as you choose under Set Size.</p>")

@@ -2639,3 +2639,18 @@ def test_a_flat_pieces_two_sides_are_read_under_a_size_word_only():
     assert D.guess(f)["package_length_mm"]["value"]["max"] == 200 and "package_height_mm" not in D.guess(f)
     off = D.read_rows(rows)
     assert not off["packed_boxes"] and not off["product_sizes"]
+
+
+def test_a_flat_pieces_size_in_a_faq_answer_labelled_cells_or_a_bracketed_unit():
+    """2026-12-11, the Home Scents pilot of 30: Mildstone 12085305882's FAQ "1.용량 및 사이즈가 어떻게 되나요?" /
+    "30g/115 x 160(mm)입니다.", Ohzeti 10187184809 "15g | 폭10cm | 높이13cm | 2-3 month", Honey Flamingo 8895664535
+    "PACKAGE SIZE : 125  x 130  x 30 (mm)" (read 1300 x 1250 x 300: the "(mm)" was missed after the last side)."""
+    f = D.read_rows([["1.용량 및 사이즈가 어떻게 되나요?", "30g/115 x 160(mm)입니다.", "15g | 폭10cm | 높이13cm | 2-3 month",
+                      "PACKAGE SIZE : 125  x 130  x 30 (mm)"]], two_sides=True)
+    assert [s["mm"] for s in f["product_sizes"]] == [[160, 115], [130, 100]]
+    assert [b["mm"] for b in f["packed_boxes"]] == [[130, 125, 30]]
+    off = D.read_rows([["1.용량 및 사이즈가 어떻게 되나요?", "30g/115 x 160(mm)입니다.", "15g | 폭10cm | 높이13cm"]])
+    assert not off["product_sizes"]
+    # a question with its own numbers, or three axes, is no such row
+    assert not D.read_rows([["사이즈 30 x 40 cm 가능?", "115 x 160(mm)"]], two_sides=True)["product_sizes"][1:]
+    assert not D.read_rows([["가로 10cm 세로 13cm 높이 3cm"]], two_sides=True)["product_sizes"]

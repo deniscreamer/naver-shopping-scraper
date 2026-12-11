@@ -1,0 +1,545 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 458682,
+   "height": 2759,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_234/1769671487979KXvzI_JPEG/01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "OPTATUM",
+       "y": 18
+      },
+      {
+       "conf": 0.998,
+       "text": "OPTATUM",
+       "y": 228
+      },
+      {
+       "conf": 0.524,
+       "text": "ay hegs to 2e Sees-",
+       "y": 251
+      },
+      {
+       "conf": 0.999,
+       "text": "WhiteSunshine",
+       "y": 394
+      },
+      {
+       "conf": 0.947,
+       "text": "Sachet",
+       "y": 644
+      },
+      {
+       "conf": 0.956,
+       "text": "The sachet helps to remove unpleasant odors / The word'sachet' comes from French.",
+       "y": 801
+      },
+      {
+       "conf": 0.996,
+       "text": "White Sunshine",
+       "y": 894
+      },
+      {
+       "conf": 0.986,
+       "text": "유니크한 엔젤 가든 컬렉션",
+       "y": 1185
+      },
+      {
+       "conf": 0.955,
+       "text": "화이트 선샤인 선물포장",
+       "y": 1249
+      },
+      {
+       "conf": 0.97,
+       "text": "봄의 정원에서 피어오르는 향취를",
+       "y": 1312
+      },
+      {
+       "conf": 0.996,
+       "text": "예술적 감각으로 표현한 선물포장",
+       "y": 1371
+      },
+      {
+       "conf": 0.974,
+       "text": "클래식 해피니스 컬렉션",
+       "y": 1577
+      },
+      {
+       "conf": 0.975,
+       "text": "해피니스 부스터 선물포장",
+       "y": 1639
+      },
+      {
+       "conf": 0.986,
+       "text": "유럽의 아치 고전미와 따스한 감성을",
+       "y": 1702
+      },
+      {
+       "conf": 0.994,
+       "text": "담아낸 빈티지 선물포장",
+       "y": 1761
+      }
+     ],
+     "y0": 0,
+     "y1": 1940
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.942,
+       "text": "아이보리 린넷 파우치",
+       "y": 41
+      },
+      {
+       "conf": 0.994,
+       "text": "손수건처럼 작고 가벼운 린넷",
+       "y": 117
+      },
+      {
+       "conf": 0.999,
+       "text": "소재의 향수를 흡수하는 향주머니",
+       "y": 177
+      },
+      {
+       "conf": 0.763,
+       "text": "White Sunshine / Happines Saster",
+       "y": 214
+      },
+      {
+       "conf": 0.958,
+       "text": "SIZE |12*18cm",
+       "y": 251
+      },
+      {
+       "conf": 0.935,
+       "text": "화이트 선샤인 해피니스 부스터",
+       "y": 271
+      },
+      {
+       "conf": 0.918,
+       "text": "사쉐40g",
+       "y": 449
+      },
+      {
+       "conf": 0.995,
+       "text": "OPTATUM",
+       "y": 509
+      },
+      {
+       "conf": 0.999,
+       "text": "향2종중택1",
+       "y": 519
+      },
+      {
+       "conf": 0.992,
+       "text": "화이트 선샤인#매그놀리아#머스크향 / Sachet",
+       "y": 582
+      },
+      {
+       "conf": 0.946,
+       "text": "해피니스 부스터 #애플블로섬 #달콤한프루티",
+       "y": 648
+      },
+      {
+       "conf": 0.969,
+       "text": "SIZE |12*18cm",
+       "y": 717
+      }
+     ],
+     "y0": 1940,
+     "y1": 2759
+    }
+   ],
+   "status": "read",
+   "width": 1061
+  },
+  {
+   "bytes": 378806,
+   "height": 1414,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250322_83/1742649589093BnSRp_JPEG/copy-1713237150-10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "White Sunshine",
+       "y": 1125
+      }
+     ],
+     "y0": 0,
+     "y1": 1414
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 119923,
+   "height": 1328,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_208/1769671696134zR6q8_JPEG/E18489E185A1E18489E185B0_06.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.948,
+       "text": "01",
+       "y": 120
+      },
+      {
+       "conf": 0.974,
+       "text": "WHITE SUNSHINE",
+       "y": 205
+      },
+      {
+       "conf": 0.995,
+       "text": "White Sunshine",
+       "y": 914
+      }
+     ],
+     "y0": 0,
+     "y1": 1328
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "error": "HTTP 403 on https://optatum.co.kr/web/upload/NNEditor/20230719/1a36853a6c9db7ff84ddb011720c4453.jpg",
+   "host": "seller",
+   "link": "https://optatum.co.kr/web/upload/NNEditor/20230719/1a36853a6c9db7ff84ddb011720c4453.jpg",
+   "status": "refused"
+  },
+  {
+   "bytes": 464754,
+   "height": 1328,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_274/176967171821907WtJ_JPEG/E18489E185A1E18489E185B0_08.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.907,
+       "text": "02",
+       "y": 123
+      },
+      {
+       "conf": 0.992,
+       "text": "HAPPINESS BOOSTER",
+       "y": 204
+      },
+      {
+       "conf": 0.987,
+       "text": "OPTATUM",
+       "y": 666
+      },
+      {
+       "conf": 0.714,
+       "text": "SavrTurFuus",
+       "y": 692
+      },
+      {
+       "conf": 0.962,
+       "text": "Happiness Booster",
+       "y": 872
+      }
+     ],
+     "y0": 0,
+     "y1": 1328
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 423820,
+   "height": 1398,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250322_38/1742649573852BtdLf_JPEG/copy-1713237419-12.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "White Sunshine",
+       "y": 968
+      },
+      {
+       "conf": 0.999,
+       "text": "Sachet",
+       "y": 1191
+      }
+     ],
+     "y0": 0,
+     "y1": 1398
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 423820,
+   "height": 1398,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_27/1769671855383L3S3l_JPEG/copy-1713237419-12.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "White Sunshine",
+       "y": 968
+      },
+      {
+       "conf": 0.999,
+       "text": "Sachet",
+       "y": 1191
+      }
+     ],
+     "y0": 0,
+     "y1": 1398
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 486872,
+   "height": 1411,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_252/17696718553653T9sy_JPEG/E38585E3858FE18489E185B02_04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "OPTATUM",
+       "y": 704
+      },
+      {
+       "conf": 0.604,
+       "text": "ovrTurFutso",
+       "y": 736
+      },
+      {
+       "conf": 0.883,
+       "text": "Thppiness Boaster",
+       "y": 913
+      }
+     ],
+     "y0": 0,
+     "y1": 1411
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 215641,
+   "height": 1412,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_291/1769671855352wxOjp_JPEG/E38585E3858FE18489E185B02_07.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "OPTATUM",
+       "y": 835
+      },
+      {
+       "conf": 0.66,
+       "text": "aTurFurs",
+       "y": 868
+      },
+      {
+       "conf": 0.872,
+       "text": "ppiness Booster",
+       "y": 1040
+      }
+     ],
+     "y0": 0,
+     "y1": 1412
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 308358,
+   "height": 1408,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_171/1769671855367o6Uvk_JPEG/E38585E3858FE18489E185B02_08.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.913,
+       "text": "OPTATUM",
+       "y": 615
+      },
+      {
+       "conf": 0.664,
+       "text": "SPincw Booster",
+       "y": 724
+      },
+      {
+       "conf": 0.997,
+       "text": "OPTATUM",
+       "y": 1123
+      }
+     ],
+     "y0": 0,
+     "y1": 1408
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 321583,
+   "height": 1306,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_17/1769671920174kQ4LF_JPEG/E38585E3858FE18489E185B02_10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "OPTATUM",
+       "y": 771
+      },
+      {
+       "conf": 0.986,
+       "text": "Happiness Booster",
+       "y": 973
+      }
+     ],
+     "y0": 0,
+     "y1": 1306
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 306600,
+   "height": 1336,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260129_220/1769671946044A8BR9_JPEG/14_05.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "White Sunshine",
+       "y": 1072
+      }
+     ],
+     "y0": 0,
+     "y1": 1336
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 457,
+   "height": 70,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20171017_86/editorteam_15082294650548dcb3_PNG/Item_Icon_05.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 70
+    }
+   ],
+   "status": "read",
+   "width": 450
+  },
+  {
+   "bytes": 457,
+   "height": 70,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20171017_7/editorteam_1508230820426WneFA_PNG/Item_Icon_05.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 70
+    }
+   ],
+   "status": "read",
+   "width": 450
+  },
+  {
+   "bytes": 457,
+   "height": 70,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20171017_227/editorteam_150823126406584WYI_PNG/Item_Icon_05.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 70
+    }
+   ],
+   "status": "read",
+   "width": 450
+  },
+  {
+   "bytes": 704,
+   "height": 100,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20171017_203/editorteam_1508230820630qJ3et_PNG/Item_Icon_01-1.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 100
+    }
+   ],
+   "status": "read",
+   "width": 450
+  }
+ ],
+ "key": "chouxcandles:naver:500158701:8719908880",
+ "links_sha256": "4bf2d3aba51a2a674c2cad81561d316b279cc7f542fca939d554508b72e4389b",
+ "product_id": "8719908880",
+ "seconds": 27.9,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20250322_160/1742649426413bURbo_GIF/02.gif",
+   "rule": "gif_animated"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20250322_221/17426494694495FkfW_GIF/04.gif",
+   "rule": "gif_animated"
+  },
+  {
+   "link": "https://shop-phinf.pstatic.net/20250322_157/1742649523388XTKVE_GIF/06.gif",
+   "rule": "gif_animated"
+  }
+ ]
+}

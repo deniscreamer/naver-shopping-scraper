@@ -1,0 +1,806 @@
+{
+ "key": "chouxcandles:naver:100232914:11489761520",
+ "listing": {
+  "product_id": "11489761520",
+  "link": "https://smartstore.naver.com/presh-store/products/11489761520",
+  "name": "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개) 옷장 차량용 방향제",
+  "store": {
+   "name": "PRESH",
+   "slug": "presh-store",
+   "link": "https://smartstore.naver.com/presh-store",
+   "channel_no": "100232914"
+  },
+  "pricing": {
+   "sale_price": 29000,
+   "discounted_price": 29000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 290,
+    "text_review": 150,
+    "photo_video_review": 500,
+    "after_use_text_review": 150,
+    "after_use_photo_video_review": 500,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50002677",
+  "reviews": {
+   "count": 17,
+   "average_score": 5.0,
+   "premium_count": 0
+  },
+  "stock_quantity": 9938,
+  "image": "https://shop-phinf.pstatic.net/20250218_276/17398713494081QNlh_JPEG/23072746230244471_950274417.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/presh-store/category/b49a0d22f4d14a06a83d2beb3debb948",
+   "id": "b49a0d22f4d14a06a83d2beb3debb948",
+   "name": "사쉐",
+   "store": "presh-store",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:100232914:11489761520",
+  "section": "home-scents"
+ },
+ "details": {
+  "id": "11489761520",
+  "origin_product_id": "11436158670",
+  "name": "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개) 옷장 차량용 방향제",
+  "link": "https://smartstore.naver.com/presh-store/products/11489761520",
+  "catalog_id": "89034271885",
+  "catalog_link": "https://search.shopping.naver.com/catalog/89034271885",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 29000,
+   "discounted_price": 29000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 290,
+    "text_review": 150,
+    "photo_video_review": 500,
+    "after_use_text_review": 150,
+    "after_use_photo_video_review": 500,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 9938,
+  "has_options": false,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20250218_276/17398713494081QNlh_JPEG/23072746230244471_950274417.jpg",
+   "https://shop-phinf.pstatic.net/20250218_225/1739871366867OgWQD_JPEG/14307180000928033_825735860.jpg",
+   "https://shop-phinf.pstatic.net/20250218_188/1739871365544TP2a6_JPEG/14307178673439345_1136387568.jpg",
+   "https://shop-phinf.pstatic.net/20250218_248/17398713653680jgF0_JPEG/14307178502304043_175063182.jpg",
+   "https://shop-phinf.pstatic.net/20250218_152/1739871365807Wjuw7_JPEG/14307178941266830_77415031.jpg",
+   "https://shop-phinf.pstatic.net/20250218_52/1739871366019SiB5X_JPEG/14307179153285616_1570661760.jpg",
+   "https://shop-phinf.pstatic.net/20250218_170/1739871366424YKxJd_JPEG/14307179550812036_1274839194.jpg",
+   "https://shop-phinf.pstatic.net/20250218_149/17398713666447wD1k_JPEG/14307179775084977_65523268.jpg"
+  ],
+  "category": {
+   "id": "50002677",
+   "name": "실내용방향제",
+   "path": [
+    "생활/건강",
+    "생활용품",
+    "제습/방향/탈취",
+    "실내용방향제"
+   ],
+   "path_ids": [
+    "50000008",
+    "50000078",
+    "50000913",
+    "50002677"
+   ]
+  },
+  "brand": "PRESH",
+  "brand_id": null,
+  "manufacturer": "프레쉬",
+  "model_name": "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개)",
+  "tags": [
+   "사쉐",
+   "샤쉐",
+   "샤쉐백",
+   "꽃향",
+   "꽃향기가득",
+   "향기",
+   "꽃내음",
+   "아이리스향",
+   "장미향",
+   "차량용"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 17,
+   "average_score": 5.0,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-c6184cfc-ff9d-4f5f-a1b1-3e6ded754066\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c6184cfc-ff9d-4f5f-a1b1-3e6ded754066&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20250218_82/1739871475233RYh3f_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_1.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;7573&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20250218_82/1739871475233RYh3f_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_1.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-628b8975-fa31-4c91-9ebf-4604aeaf3c93\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-628b8975-fa31-4c91-9ebf-4604aeaf3c93&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20250218_239/1739871475126GO31b_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_2.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;8500&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20250218_239/1739871475126GO31b_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_2.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-0e277f1d-0293-4e46-b51b-82ed86e7e44d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-0e277f1d-0293-4e46-b51b-82ed86e7e44d&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20250218_213/1739871471916H6nAd_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_3.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;7354&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20250218_213/1739871471916H6nAd_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_3.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-caded739-07be-4228-b3f4-80d0af699e5f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-caded739-07be-4228-b3f4-80d0af699e5f&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20250218_170/1739871470699ejA9c_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_4.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;8370&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20250218_170/1739871470699ejA9c_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_4.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-1b79b105-7a36-4fc0-bf1e-80be12491308\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-1b79b105-7a36-4fc0-bf1e-80be12491308&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20250218_35/1739871470697gNitv_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_5.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;4800&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20250218_35/1739871470697gNitv_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_5.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-0d13fe12-cec4-459a-872e-8de401b3750b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-0d13fe12-cec4-459a-872e-8de401b3750b&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20250218_271/1739871644881IErAq_GIF/1234.gif&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;667&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20250218_271/1739871644881IErAq_GIF/1234.gif?type=wg848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-video se-l-default\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-video se-section-align-center se-l-default\">\n                            <div class=\"se-module se-module-video\" id=\"SE-443d23eb-c380-4469-b20d-382a79d970ce\">\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;:&quot;v2_video&quot;, &quot;id&quot; :&quot;SE-443d23eb-c380-4469-b20d-382a79d970ce&quot;, &quot;data&quot; : { &quot;videoType&quot; : &quot;player&quot;, &quot;vid&quot; : &quot;7F05C941CE4CC673E0010CE20A35E90A1F90&quot;, &quot;inkey&quot; : &quot;V1286169fb7405209c4efdb4cdeca2255d7cc7d6bd1d0348c21eab44ca8dc2da2838adb4cdeca2255d7cc&quot;, &quot;thumbnail&quot;: &quot;https://phinf.pstatic.net/image.nmv/shopnseller_2025_02_18_866/RVGlhwuWby_01.jpg&quot;, &quot;originalWidth&quot;: &quot;1080&quot;, &quot;originalHeight&quot;: &quot;1920&quot;, &quot;width&quot;: &quot;860&quot;, &quot;height&quot;: &quot;1528&quot;, &quot;contentMode&quot;: &quot;fit&quot;, &quot;format&quot;: &quot;normal&quot;, &quot;mediaMeta&quot;: {&quot;@ctype&quot;:&quot;mediaMeta&quot;,&quot;title&quot;:null,&quot;tags&quot;:[],&quot;description&quot;:null}, &quot;useServiceData&quot;: &quot;false&quot;}}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-c2a764d1-d29e-4de9-b4b2-74f481e2219f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c2a764d1-d29e-4de9-b4b2-74f481e2219f&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20250218_158/1739871473156euz5p_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_6.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;10050&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20250218_158/1739871473156euz5p_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_6.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-324161cf-73f1-4a84-9f1c-6ae053cf21f7\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e05f4940-2286-4d0e-9673-fefc5bf6cb46\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7e4f58c8-39fc-457e-90c1-dfa9555682ac\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+   "text": null,
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20250218_82/1739871475233RYh3f_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_1.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20250218_239/1739871475126GO31b_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_2.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20250218_213/1739871471916H6nAd_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_3.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20250218_170/1739871470699ejA9c_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_4.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20250218_35/1739871470697gNitv_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_5.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20250218_271/1739871644881IErAq_GIF/1234.gif?type=wg848",
+    "https://shop-phinf.pstatic.net/20250218_158/1739871473156euz5p_JPEG/%EC%82%AC%EC%89%90_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_6.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "BIOCHEMISTRY",
+   "items": [
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(품목 및 제품명)",
+     "value": "프레쉬 사쉐",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(용도 및 제형)",
+     "value": "함침물형",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조연월)",
+     "value": "별도표기",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(유통기한)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)",
+     "value": "8g x 5개입",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(효과•효능)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(수입자)",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조국)",
+     "value": "대한민국",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조자(사))",
+     "value": "프레쉬",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(어린이 보호포장 대상 제품유무)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제품에 사용된 화학 물질 명칭)",
+     "value": "상세페이지 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(사용상 주의사항)",
+     "value": "상세페이지 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(안전기준적합확인신고번호 또는 안전확인대상 생활화학제품승인번호)",
+     "value": "HB23-12-2523",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "PRESH",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "프레쉬",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개)",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "대한민국",
+    "source": "notice:생활화학제품에 관한 법률에 따른 표시사항(제조국)"
+   }
+  },
+  "store": {
+   "id": "100232914",
+   "uid": "2sWDxEqvE8XvZJTJav0S5",
+   "name": "PRESH",
+   "slug": "presh-store",
+   "link": "https://smartstore.naver.com/presh-store",
+   "type": "smart_store",
+   "grade": "FIFTH",
+   "sale_count": 3,
+   "merchant_id": "510219192",
+   "business": {
+    "legal_name": "프레쉬",
+    "representative": "이광욱",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "11489761520",
+  "name": "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개) 옷장 차량용 방향제",
+  "link": "https://smartstore.naver.com/presh-store/products/11489761520",
+  "query": null,
+  "category": {
+   "id": "50002677",
+   "name": "실내용방향제",
+   "path": [
+    "생활/건강",
+    "생활용품",
+    "제습/방향/탈취",
+    "실내용방향제"
+   ],
+   "path_ids": [
+    "50000008",
+    "50000078",
+    "50000913",
+    "50002677"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "11489761520"
+   },
+   {
+    "label": "제조사",
+    "value": "프레쉬"
+   },
+   {
+    "label": "브랜드",
+    "value": "PRESH"
+   },
+   {
+    "label": "모델명",
+    "value": "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개)"
+   },
+   {
+    "label": "원산지",
+    "value": "국산"
+   },
+   {
+    "label": "구성",
+    "value": "본품"
+   },
+   {
+    "label": "형태",
+    "value": "걸이형"
+   },
+   {
+    "label": "용량",
+    "value": "40ml(g)"
+   },
+   {
+    "label": "유통기한",
+    "value": "해당없음"
+   },
+   {
+    "label": "인증정보",
+    "value": "판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "PRESH",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "프레쉬",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개)",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "국산",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": false,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 9938,
+   "purchase_limit": null,
+   "option_groups": [],
+   "variants": [],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "50,000원 이상 구매 시 무료 / 제주 추가 3,000원, 제주 외 도서지역 추가 5,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 5000,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": null,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": true,
+   "weights": [
+    {
+     "value": {
+      "min": 8.0,
+      "max": 8.0
+     },
+     "unit": "g",
+     "matched": "8g",
+     "kind": "unknown",
+     "scope": "unit",
+     "approximate": false,
+     "count": 5,
+     "flags": [],
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 8g x 5개입",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    },
+    {
+     "value": {
+      "min": 40.0,
+      "max": 40.0
+     },
+     "unit": "g",
+     "matched": "8g x 5개입",
+     "kind": "unknown",
+     "scope": "set",
+     "approximate": false,
+     "count": 5,
+     "flags": [
+      "multiplied"
+     ],
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 8g x 5개입",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-11T10:55:45Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 29000,
+  "variants": [],
+  "available": 0,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": null,
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 40.0,
+      "max": 40.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 8g x 5개입",
+     "from": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "kind": "unknown",
+     "scope": "set",
+     "approximate": false,
+     "flags": [
+      "multiplied"
+     ],
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "count": 5,
+     "also": 0
+    },
+    "package_weight_g": {
+     "low": 12,
+     "central": 30,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11",
+     "flags": [
+      "below_stated_product"
+     ]
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 10,
+     "central": 20,
+     "high": 40,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "11489761520",
+   "name": "PRESH 플라워샵 미니 사쉐 5종 세트 (8gx5개) 옷장 차량용 방향제",
+   "link": "https://smartstore.naver.com/presh-store/products/11489761520"
+  },
+  "summary": null,
+  "mode": "small_source",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 8,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250218_276/17398713494081QNlh_JPEG/23072746230244471_950274417.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250218_276/17398713494081QNlh_JPEG/23072746230244471_950274417.jpg",
+    "source_sha256": "d92891b0edc774c21c2c8f94d31fc2909e2ce77543c7a0820cc1cceaac755802",
+    "source_bytes": 1195914,
+    "source_format": "JPEG",
+    "source_width": 2999,
+    "source_height": 2999,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/11489761520/images/11489761520/chouxcandles-11489761520-001-80611e4f6a0e22ab.webp",
+    "sha256": "80611e4f6a0e22ab14dbce298718ee60795a23e36de4b7c7e3ef7677705d5ad7",
+    "bytes": 132490,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250218_225/1739871366867OgWQD_JPEG/14307180000928033_825735860.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250218_225/1739871366867OgWQD_JPEG/14307180000928033_825735860.jpg",
+    "source_sha256": "6c618455029bfc1f3092af230a6381810ceea0e7bc3626601a4a905a2b3bf14f",
+    "source_bytes": 310505,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/11489761520/images/11489761520/chouxcandles-11489761520-002-d67173bfec2e1ba4.webp",
+    "sha256": "d67173bfec2e1ba4a8fe32f1a9f380eaa5171de6c9378bd61e449dc20e763f1e",
+    "bytes": 95894,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250218_188/1739871365544TP2a6_JPEG/14307178673439345_1136387568.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250218_188/1739871365544TP2a6_JPEG/14307178673439345_1136387568.jpg",
+    "source_sha256": "d9aadba1440bac77bdf4856124953e4854f3696b1780f928bd96df1cccb16961",
+    "source_bytes": 269687,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/11489761520/images/11489761520/chouxcandles-11489761520-003-ce532130bc8b6dd5.webp",
+    "sha256": "ce532130bc8b6dd55ec58d842d139a78f68808f56395e0288e8a2ba9f75b2577",
+    "bytes": 96068,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250218_248/17398713653680jgF0_JPEG/14307178502304043_175063182.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250218_248/17398713653680jgF0_JPEG/14307178502304043_175063182.jpg",
+    "source_sha256": "b24b18cbea3a9d6e9fa996126d45cf688c759187b7f06c414b1ccd1fc5eb5cc7",
+    "source_bytes": 305430,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/11489761520/images/11489761520/chouxcandles-11489761520-004-a21e9050ef09ff3c.webp",
+    "sha256": "a21e9050ef09ff3ce0c05545780630342a4f303d27718033fc6686ec8a4365ab",
+    "bytes": 98006,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250218_152/1739871365807Wjuw7_JPEG/14307178941266830_77415031.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250218_152/1739871365807Wjuw7_JPEG/14307178941266830_77415031.jpg",
+    "source_sha256": "183bdc5878994aefccafefdfc0aaacc2f65ed8b2098f93b06cb4833cedbd80fd",
+    "source_bytes": 295195,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/11489761520/images/11489761520/chouxcandles-11489761520-005-9b8ed3137987c27a.webp",
+    "sha256": "9b8ed3137987c27a7a19eb4ea1356e1181b7abd49baf1e3e99a67859af6c64d5",
+    "bytes": 104674,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250218_52/1739871366019SiB5X_JPEG/14307179153285616_1570661760.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250218_52/1739871366019SiB5X_JPEG/14307179153285616_1570661760.jpg",
+    "source_sha256": "c22f749a79f736340ce927c61a2df671a636bb52ee5f89094dba93b3465df9b8",
+    "source_bytes": 217604,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/11489761520/images/11489761520/chouxcandles-11489761520-006-df0b69272d9dcbee.webp",
+    "sha256": "df0b69272d9dcbee054a118618f7cf4b870afdf27f487d894196a89c7aa6d82b",
+    "bytes": 64064,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250218_170/1739871366424YKxJd_JPEG/14307179550812036_1274839194.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250218_170/1739871366424YKxJd_JPEG/14307179550812036_1274839194.jpg",
+    "source_sha256": "67498446ecdc042bbb437046b886ffd0fbd9e1118643215c330e046ad8d6d89f",
+    "source_bytes": 462082,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/11489761520/images/11489761520/chouxcandles-11489761520-007-a330083ef0d1e793.webp",
+    "sha256": "a330083ef0d1e7937399abe6d2dc810afc7e300028bc8665e245304e9c9a604c",
+    "bytes": 214776,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250218_149/17398713666447wD1k_JPEG/14307179775084977_65523268.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250218_149/17398713666447wD1k_JPEG/14307179775084977_65523268.jpg",
+    "source_sha256": "37ee8333e393db8aa708a2899721e7e58aab9efa2ee578cd86a4c93a8d402b2b",
+    "source_bytes": 259806,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/11489761520/images/11489761520/chouxcandles-11489761520-008-c3a15d12c7c19b7c.webp",
+    "sha256": "c3a15d12c7c19b7c4da693693fd262415d9db54cb32d4c4f21d9af5ea2fee404",
+    "bytes": 75944,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 8
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

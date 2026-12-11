@@ -1,0 +1,753 @@
+{
+ "key": "chouxcandles:naver:102445212:12085305882",
+ "listing": {
+  "product_id": "12085305882",
+  "link": "https://smartstore.naver.com/findarchivebowl/products/12085305882",
+  "name": "영수증 오브제 퍼퓸 사쉐 30g 실내용 방향제",
+  "store": {
+   "name": "FAB STORE",
+   "slug": "findarchivebowl",
+   "link": "https://smartstore.naver.com/findarchivebowl",
+   "channel_no": "102445212"
+  },
+  "pricing": {
+   "sale_price": 25000,
+   "discounted_price": 18000,
+   "discount_ratio": 28,
+   "seller_discount": 7000,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 180,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50002677",
+  "reviews": {
+   "count": 0,
+   "average_score": 0.0,
+   "premium_count": 0
+  },
+  "stock_quantity": 6,
+  "image": "https://shop-phinf.pstatic.net/20250710_128/1752132167366OGgDO_JPEG/8114884492341064_2129383610.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/findarchivebowl/category/a6fedaf4222742389f01ddf47bfd0123",
+   "id": "a6fedaf4222742389f01ddf47bfd0123",
+   "name": "Home Fragrance",
+   "store": "findarchivebowl",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:102445212:12085305882",
+  "section": "home-scents"
+ },
+ "details": {
+  "id": "12085305882",
+  "origin_product_id": "12029846886",
+  "name": "영수증 오브제 퍼퓸 사쉐 30g 실내용 방향제",
+  "link": "https://smartstore.naver.com/findarchivebowl/products/12085305882",
+  "catalog_id": "89629816587",
+  "catalog_link": "https://search.shopping.naver.com/catalog/89629816587",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 25000,
+   "discounted_price": 18000,
+   "discount_ratio": 28,
+   "seller_discount": 7000,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 180,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 6,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20250710_128/1752132167366OGgDO_JPEG/8114884492341064_2129383610.jpg",
+   "https://shop-phinf.pstatic.net/20250710_139/1752132171328yeOvW_JPEG/32289790418774787_60846002.jpg"
+  ],
+  "category": {
+   "id": "50002677",
+   "name": "실내용방향제",
+   "path": [
+    "생활/건강",
+    "생활용품",
+    "제습/방향/탈취",
+    "실내용방향제"
+   ],
+   "path_ids": [
+    "50000008",
+    "50000078",
+    "50000913",
+    "50002677"
+   ]
+  },
+  "brand": "레스팅거",
+  "brand_id": null,
+  "manufacturer": "레스팅거",
+  "model_name": null,
+  "tags": [
+   "편집샵",
+   "소품샵",
+   "소품선물"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 0,
+   "average_score": 0.0,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": [
+   {
+    "id": "10516623677",
+    "name": "향",
+    "type": "COMBINATION"
+   }
+  ],
+  "variants": [
+   {
+    "id": "50099115717",
+    "name": "런더리데이",
+    "options": [
+     "런더리데이"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 3,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2025-07-10"
+   },
+   {
+    "id": "50099115718",
+    "name": "자스민가든",
+    "options": [
+     "자스민가든"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 3,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2025-07-10"
+   }
+  ],
+  "supplements": [],
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-e952de67-fa34-44e0-b074-ef2d750a4436\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-e952de67-fa34-44e0-b074-ef2d750a4436&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/E18489E185A1E186BCE18489E185A6E18489E185A1E186BCE18483E185A1E186ABE1848BE185ADE186BC-min.gif&quot;,&quot;originalWidth&quot;:&quot;960&quot;,&quot;originalHeight&quot;:&quot;540&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/E18489E185A1E186BCE18489E185A6E18489E185A1E186BCE18483E185A1E186ABE1848BE185ADE186BC-min.gif\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-e952de67-fa34-44e0-b074-ef2d750a4436&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-33c0c38d-20b2-4b37-a0f9-84a868c33b59\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-33c0c38d-20b2-4b37-a0f9-84a868c33b59&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/01.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;1916&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/01.jpg\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-33c0c38d-20b2-4b37-a0f9-84a868c33b59&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-efbafed8-57fd-4892-825e-a23d7c7cddb1\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-6e7c2c68-2b9a-418b-80d8-db8b5de90598\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7a33c45a-387e-413e-bbe0-6a76e459b80f\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-efbafed8-57fd-4892-825e-a23d7c7cddb1&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-2c750c1b-ea65-4da5-a6b2-6d232fa0f7f5\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-2c750c1b-ea65-4da5-a6b2-6d232fa0f7f5&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/02.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;2677&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/02.jpg\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-2c750c1b-ea65-4da5-a6b2-6d232fa0f7f5&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-8e3dccca-8548-41d4-9fa3-34d6e37e693f\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-91595956-97be-4363-9093-8e1cce38c867\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-22292cf1-8769-4e60-9be8-aa4663cd8f4a\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-8e3dccca-8548-41d4-9fa3-34d6e37e693f&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-ec845f23-589e-4c1e-b152-41a8c0de9cca\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-ec845f23-589e-4c1e-b152-41a8c0de9cca&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/03.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;350&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/03.jpg\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-ec845f23-589e-4c1e-b152-41a8c0de9cca&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-3669f21d-c5fd-4751-b89b-02ab6e896877\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-69c8f72f-8893-45e7-86ce-778f418a5be1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-27652e3b-591f-4fb0-a883-f2f60f5c28f1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-3669f21d-c5fd-4751-b89b-02ab6e896877&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-de43cc7f-24f1-45f4-8400-eed35a5ecb30\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-de43cc7f-24f1-45f4-8400-eed35a5ecb30&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/04.gif&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;563&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/04.gif\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-de43cc7f-24f1-45f4-8400-eed35a5ecb30&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-e07525b4-0652-4db5-9622-54fdd2c7f6ff\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f483fb5c-ad58-4887-9d42-181b97edd960\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-24b42469-5477-48ff-9087-4b5e103719e5\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-e07525b4-0652-4db5-9622-54fdd2c7f6ff&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-78c4fa08-7ca3-4833-bba2-78892eff1184\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-78c4fa08-7ca3-4833-bba2-78892eff1184&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/05.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;850&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/05.jpg\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-78c4fa08-7ca3-4833-bba2-78892eff1184&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-4970eb1d-c881-4b8f-84d7-8c3d49dc1dd5\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ebc5f7e1-e989-411c-88ba-ab37a97d883f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ce85ff92-5193-4c7c-9d15-a6f80ea94af1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-4970eb1d-c881-4b8f-84d7-8c3d49dc1dd5&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-c24f5333-79ec-4022-be87-a027c06c7c23\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c24f5333-79ec-4022-be87-a027c06c7c23&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/06.gif&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;563&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/06.gif\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-c24f5333-79ec-4022-be87-a027c06c7c23&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ec40767f-1f15-4700-9442-4eefc0daba9e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-6eed9f09-0903-4481-aa2c-04fbdb8253c1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-54e0a4ca-04fd-4bcd-8c4f-6e930b5a1c9d\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-ec40767f-1f15-4700-9442-4eefc0daba9e&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-4f33401c-4960-4e1d-9996-9b28a26508d5\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-4f33401c-4960-4e1d-9996-9b28a26508d5&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/07.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;800&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/07.jpg\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-4f33401c-4960-4e1d-9996-9b28a26508d5&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-2c6b3588-17af-42b0-9f27-68819b04f1a8\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-d6f3540c-5881-4882-ad78-cca4c5cdeb5a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8c88bf00-1b8a-464f-aabd-edda01a8f590\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-2c6b3588-17af-42b0-9f27-68819b04f1a8&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-b8673531-e712-4289-b43e-d8e75ef806e7\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-b8673531-e712-4289-b43e-d8e75ef806e7&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/08.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;3000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/08.jpg\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-b8673531-e712-4289-b43e-d8e75ef806e7&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-2b7ad6ca-70d8-43be-be9d-843f4620e1a9\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-e6805040-08b6-4b61-8eed-72de0ab816e4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7828a009-1b9c-4bf6-82c4-336199d4afeb\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-2b7ad6ca-70d8-43be-be9d-843f4620e1a9&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-bf7dea19-b2fc-4bb5-8bbf-f830b7cedbe8\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-bf7dea19-b2fc-4bb5-8bbf-f830b7cedbe8&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/09.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;5600&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/09.jpg\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-bf7dea19-b2fc-4bb5-8bbf-f830b7cedbe8&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-8b070eae-a70b-454a-b5ef-561cb31f4aeb\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ee16d40f-a404-439d-b50e-f7e92bbb3d5c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-91c94c75-a6a5-48de-b05f-3f02e23d2510\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-8b070eae-a70b-454a-b5ef-561cb31f4aeb&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-c69c67b7-bb0d-4cff-9be9-f840ac14e05f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c69c67b7-bb0d-4cff-9be9-f840ac14e05f&quot;,&quot;src&quot;:&quot;https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/copy-1745919544-10.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;5500&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/copy-1745919544-10.jpg\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-c69c67b7-bb0d-4cff-9be9-f840ac14e05f&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-88d34d96-f5e4-4e74-8a3c-0236b91d842a\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-709ff71b-dec9-4ad6-bcc0-6af7604384ae\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5619d86c-561e-4a8d-91bc-74ca11876534\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-88d34d96-f5e4-4e74-8a3c-0236b91d842a&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": null,
+   "editor_type": "SEONE",
+   "images": [
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/E18489E185A1E186BCE18489E185A6E18489E185A1E186BCE18483E185A1E186ABE1848BE185ADE186BC-min.gif",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/01.jpg",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/02.jpg",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/03.jpg",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/04.gif",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/05.jpg",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/06.gif",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/07.jpg",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/08.jpg",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/09.jpg",
+    "https://ecimg.cafe24img.com/pg792b49700859059/ourarchivebowl/web/upload/NNEditor/20250429/copy-1745919544-10.jpg"
+   ]
+  },
+  "notice": {
+   "type": "BIOCHEMISTRY",
+   "items": [
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(품목 및 제품명)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(용도 및 제형)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조연월)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(유통기한)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(효과•효능)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(수입자)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조국)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조자(사))",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(어린이 보호포장 대상 제품유무)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제품에 사용된 화학 물질 명칭)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(사용상 주의사항)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(안전기준적합확인신고번호 또는 안전확인대상 생활화학제품승인번호)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": "상품상세참조",
+     "is_see_description": true
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "레스팅거",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "레스팅거",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": null,
+   "origin": null
+  },
+  "store": {
+   "id": "102445212",
+   "uid": "2xKq8cQxfkr1AZsnulftD",
+   "name": "FAB STORE",
+   "slug": "findarchivebowl",
+   "link": "https://smartstore.naver.com/findarchivebowl",
+   "type": "smart_store",
+   "grade": "FIFTH",
+   "sale_count": 0,
+   "merchant_id": "512339485",
+   "business": {
+    "legal_name": "에프에이비(FAB)",
+    "representative": "전주호",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "12085305882",
+  "name": "영수증 오브제 퍼퓸 사쉐 30g 실내용 방향제",
+  "link": "https://smartstore.naver.com/findarchivebowl/products/12085305882",
+  "query": null,
+  "category": {
+   "id": "50002677",
+   "name": "실내용방향제",
+   "path": [
+    "생활/건강",
+    "생활용품",
+    "제습/방향/탈취",
+    "실내용방향제"
+   ],
+   "path_ids": [
+    "50000008",
+    "50000078",
+    "50000913",
+    "50002677"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "12085305882"
+   },
+   {
+    "label": "제조사",
+    "value": "레스팅거"
+   },
+   {
+    "label": "브랜드",
+    "value": "레스팅거"
+   },
+   {
+    "label": "원산지",
+    "value": "국산"
+   },
+   {
+    "label": "유통기한",
+    "value": "상품상세참조"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "레스팅거",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "레스팅거",
+    "source": "specs:제조사"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "국산",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 6,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "10516623677",
+     "name": "향",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "50099115717",
+     "name": "런더리데이",
+     "options": [
+      "런더리데이"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 3,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2025-07-10"
+    },
+    {
+     "id": "50099115718",
+     "name": "자스민가든",
+     "options": [
+      "자스민가든"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 3,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2025-07-10"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "50,000원 이상 구매 시 무료",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": null,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [
+    {
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 상품상세참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "measure": "weight",
+     "reason": "description_reference"
+    },
+    {
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 상품상세참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "measure": "size",
+     "reason": "description_reference"
+    }
+   ],
+   "review": []
+  },
+  "read_at": "2026-12-11T10:49:47Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 18000,
+  "variants": [
+   {
+    "id": "50099115717",
+    "name": "런더리데이",
+    "options": [
+     "런더리데이"
+    ],
+    "extra_price": 0,
+    "price": 18000,
+    "price_in_name": null,
+    "stock_quantity": 3,
+    "is_available": true
+   },
+   {
+    "id": "50099115718",
+    "name": "자스민가든",
+    "options": [
+     "자스민가든"
+    ],
+    "extra_price": 0,
+    "price": 18000,
+    "price_in_name": null,
+    "stock_quantity": 3,
+    "is_available": true
+   }
+  ],
+  "available": 2,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "50099115717",
+   "fields": {
+    "product_weight_g": {
+     "low": 5,
+     "central": 15,
+     "high": 45,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 12,
+     "central": 30,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 10,
+     "central": 20,
+     "high": 40,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "50099115718",
+   "fields": {
+    "product_weight_g": {
+     "low": 5,
+     "central": 15,
+     "high": 45,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 12,
+     "central": 30,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 10,
+     "central": 20,
+     "high": 40,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "12085305882",
+   "name": "영수증 오브제 퍼퓸 사쉐 30g 실내용 방향제",
+   "link": "https://smartstore.naver.com/findarchivebowl/products/12085305882"
+  },
+  "summary": null,
+  "mode": "quality",
+  "count": 0,
+  "scanned": 0,
+  "passes": [],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 2,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250710_128/1752132167366OGgDO_JPEG/8114884492341064_2129383610.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250710_128/1752132167366OGgDO_JPEG/8114884492341064_2129383610.jpg",
+    "source_sha256": "d46ab2133555fd3bcf8f3ede2cba22b559c4802ab164d71f47dca05da963246e",
+    "source_bytes": 479227,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/12085305882/images/12085305882/chouxcandles-12085305882-001-2ef2494a7ff9cc87.webp",
+    "sha256": "2ef2494a7ff9cc873aabf2d495a96241d79d67bd98e843342bc84b3fdc775ae7",
+    "bytes": 64726,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250710_139/1752132171328yeOvW_JPEG/32289790418774787_60846002.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250710_139/1752132171328yeOvW_JPEG/32289790418774787_60846002.jpg",
+    "source_sha256": "9e7822b657d490aa36bd7f686bbe7bf75fd3bc2402688d5b13ceb86836476ad6",
+    "source_bytes": 476862,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/12085305882/images/12085305882/chouxcandles-12085305882-002-bf4bb2c194392218.webp",
+    "sha256": "bf4bb2c194392218048589538d82b5054afede4b9f70a89bb0da8e1a69187447",
+    "bytes": 68080,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 2
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

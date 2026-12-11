@@ -60,6 +60,7 @@ import fire_starters
 import shop_stores
 from description_measures import OTHER_ITEMS
 from package_measures import PACK_OFFER, PACK_PLUS
+from shop_pricing import CHOUX_HOME_SCENTS
 from keep_run import SHOPS_ROOT
 from shop_files import append_line, locked, write_atomic
 from shop_view import add_ref_flags, keys_from_args, selection_asked
@@ -650,6 +651,10 @@ def title_offer(item: dict[str, Any]) -> None:
 TITLE_GIFT_SET = re.compile(r"선물\s*세트|세트\s*\(\s*선물")
 TITLE_OTHER_SET = re.compile(r"[가-힣A-Za-z)]\s*\+\s*[가-힣A-Za-z(]|[2-9]\s*종|(?<![\d.])[2-9]\s*[pP](?![A-Za-z])|\d\s*인|쌍둥이|(?i:\bset\b)")
 GIFT_SET_EN = r"Gift\s+Sets?|(?<=Candle\s)Sets?|Sets?"
+# ... and on one home scent (2026-12-11, the Home Scents pilot of 30: toanne 9595899408 "... 걸이용 천사 석고방향제 ...
+# 결혼 웨딩 답례품 조문 퇴사 선물세트", one plaster in a clear case ([기본구성] 석고방향제1p + 설명카드), went out
+# "toanne Hanging Scented Plaster Angel Set, Set of 6, 12 or 24"): the candles' leaf and the six Home Scents leaves
+TITLE_GIFT_SET_LEAVES = frozenset({"50003353", *CHOUX_HOME_SCENTS})
 
 
 def title_gift_set(item: dict[str, Any], product: dict[str, Any]) -> None:
@@ -660,7 +665,7 @@ def title_gift_set(item: dict[str, Any], product: dict[str, Any]) -> None:
             or TITLE_OTHER_SET.search(TITLE_GIFT_SET.sub(" ", source)):
         return
     item["strip"] = [*(item.get("strip") or []), GIFT_SET_EN]
-    _say(item, "선물세트 is the seller's gift packaging of one candle: one candle is sold, never call it a set or a "
+    _say(item, "선물세트 is the seller's gift packaging of one piece: one piece is sold, never call it a set or a "
                "gift set")
 
 
@@ -958,8 +963,8 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
             title_colour_count(item, str(category))  # "트리캔들 2color" (candles, 2026-12-07)
             if not product.get("pack"):
                 title_offer(item)                   # "2+1 ... 2개구매시1개더드림" (2026-12-07)
-            if str(category) in TITLE_COLOUR_COUNTS:
-                title_gift_set(item, product)       # "선물세트" on one candle (candles, 2026-12-07)
+            if str(category) in TITLE_GIFT_SET_LEAVES:
+                title_gift_set(item, product)       # "선물세트" on one candle (2026-12-07) or home scent (2026-12-11)
             title_other_brand(item, str(category), product.get("brand_ko") or "")   # 보이스캐디 as a search word
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])

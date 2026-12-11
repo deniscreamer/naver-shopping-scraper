@@ -319,6 +319,22 @@ Code: `transform.options_and_variants`.
 - A seller's promotion in an axis name ("향기 선택 (2개 이상 구매시 할인)", Raffineur 9455050849, 2026-12-11: the Naver
   store's multi-buy discount, shown "Scent (Discount on 2+ pcs)") leaves the name (`transform._PROMO_NOTE_RE`:
   할인, N개 이상 구매, 무료배송, 적립, 쿠폰 in a bracket).
+- The Home Scents pilot of 30 (2026-12-11, job chouxcandles-50003356-20261211T103850Z; fixtures in
+  `fixtures/candle_collected/` and `candle_ocr/`):
+  - a seller's pick badge on a value, "화이트 선샤인(V's pick)" (OPTATUM 8719908880, 9385718381) -> 화이트 선샤인
+    (`transform._BADGE_NOTE_RE`); a fit advice "S(up추천)" stays;
+  - a home scent's 모델명 "옵타움 향기 오브제 선샤인 사쉐 40g" (8719908880), the title weighing nothing -> the piece's
+    weight for its package (`transform._packed_from_piece`, piece_from `model_name`);
+  - a notice "8g x 5개입" on a pack of 5 (PRESH 11489761520): the server's 40 g of scope set -> 8 g a piece, multiplied
+    by the pack (`transform._pack_total_to_piece`; it had been refused above one sachet's default box);
+  - a size in a FAQ answer, "1.용량 및 사이즈가 어떻게 되나요?" / "30g/115 x 160(mm)입니다." (Mildstone 12085305882), two
+    labelled cells "15g | 폭10cm | 높이13cm" (Ohzeti 10187184809), "PACKAGE SIZE : 125 x 130 x 30 (mm)" with its unit in
+    brackets (Honey Flamingo 8895664535) -> read (`description_measures.read_rows` two_sides, `_AXIS_SIDE_RE`,
+    `_TRIPLE_RE`; the bracketed unit in every category: Le Coq 13293092151 "약 W41×H42×D23(cm)" now read too);
+  - a variant "주차번호판(선첨)" (Allure 12167547213, 12095064312: the plate a paid add-on, the buyer's phone number in the
+    delivery message) -> left out, made to order (`transform._MADE_TO_ORDER_RE`);
+  - a free service axis "스탬핑서비스: 없음 / 있음 (...)" at +0 (Honey Flamingo 10737900440) -> its 없음 rows kept, the
+    axis out (`transform._free_service_axis`).
 - A model number with a letter and without it sold side by side ("Coolshot 20i" / "Coolshot 20", Nikon 5535728774,
   2026-11-30): the letter is no title word of one variant (`spec_variants._model_suffix`); a colour inside a model
   word of the 모델명 row ("블랙이글", Welsense 13430456197) is no colour (`spec_variants.title_one_variant`'s `model`).

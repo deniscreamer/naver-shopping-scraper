@@ -3273,3 +3273,76 @@ def test_a_flat_home_scents_stated_size_sets_its_box(pid, sides, source):
         assert got == sides
         assert pk["package_length_mm"]["source"] == source
         assert pk["package_height_mm"]["source"] == "category_default"
+
+
+# ---- the Home Scents pilot of 30 (2026-12-11, job chouxcandles-50003356-20261211T103850Z): the real lines in
+# fixtures/candle_collected/, their sidecars in fixtures/candle_ocr/ -----------------------------------------------
+
+def _sides_of(v):
+    pk = v["package"]
+    return tuple((pk[f].get("value") or {}).get("max", pk[f].get("central"))
+                 for f in ("package_length_mm", "package_width_mm", "package_height_mm"))
+
+
+def test_a_sellers_pick_badge_leaves_the_option_value():
+    """OPTATUM 8719908880 "화이트 선샤인(V's pick)" went out "White Sunshine (V's pick)": a celebrity's endorsement,
+    never the scent's name; the order tuple keeps the raw value."""
+    p = _choux_real("8719908880", paid=True)
+    assert p["product"]["options"][0]["values_ko"] == ["화이트 선샤인", "해피니스 부스터"]
+    assert "V's pick" in p["product"]["variants"][0]["source_id"]
+    assert transform._without_notes(["S(up추천)", "M(up추천)"]) is None          # a fit advice stays (5611833883)
+    assert transform._without_notes(["레드 (MD추천)", "블루 [BEST]"]) == ["레드", "블루"]
+
+
+def test_a_home_scents_model_name_weighs_the_piece_when_the_title_does_not():
+    """OPTATUM 8719908880: 모델명 "옵타움 향기 오브제 선샤인 사쉐 40g", its title no grams: packed as the 30 g default."""
+    for v in _choux_real("8719908880", paid=True)["product"]["variants"]:
+        pkg = v["package"]["package_weight_g"]
+        assert pkg["value"]["max"] == 55 and pkg["parts"]["piece_from"] == "model_name"
+
+
+@pytest.mark.parametrize("pid, sides, source", [
+    # FAQ "1.용량 및 사이즈가 어떻게 되나요?" / "30g/115 x 160(mm)입니다.": the size word on the question's row
+    ("12085305882", (170, 125, 20), transform.COMPOSED),
+    # "15g | 폭10cm | 높이13cm | 2-3 month": two labelled cells (was the 130 x 90 default, narrower than the sachet)
+    ("10187184809", (140, 110, 20), transform.COMPOSED),
+    # "PACKAGE SIZE : 125  x 130  x 30 (mm)": the bracketed unit read (was 1300 x 1250 x 300, its height refused)
+    ("8895664535", (130, 125, 30), "description_image"),
+])
+def test_a_home_scents_stated_size_in_other_shapes_sets_its_box(pid, sides, source):
+    for v in _choux_real(pid, paid=True)["product"]["variants"]:
+        assert _sides_of(v) == sides
+        assert v["package"]["package_length_mm"]["source"] == source
+
+
+def test_a_packs_stated_total_is_its_pieces_weight():
+    """PRESH 11489761520 "미니 사쉐 5종 세트 (8gx5개)", notice "8g x 5개입": the server's 40 g (scope set, multiplied)
+    was refused above one sachet's 30 g box before _packs counted the pack; the 5 x 15 g default went out."""
+    v = _choux_real("11489761520", paid=True)["product"]["variants"][0]
+    prod, pkg = v["package"]["product_weight_g"], v["package"]["package_weight_g"]
+    assert v["pack"]["count"] == 5
+    assert prod["value"]["max"] == 40 and prod["source"] == "source_stated" and "pack_total_per_piece" in prod["flags"]
+    assert pkg["value"]["max"] == 55
+
+
+def test_a_parking_number_plate_variant_is_made_to_order():
+    """Allure 12167547213 "주차번호판(선첨)": the plate a paid add-on left out, the buyer's phone number asked in the
+    delivery message; the plain 선첨 / 후첨 / 마그넷 kept."""
+    p = _choux_real("12167547213", paid=True)
+    assert p["status"] == "ready"
+    assert {"code": "made_to_order_left_out", "detail": "8 variants: 주차번호판(선첨)"} in p["notes"]
+    assert {v["options_ko"][0] for v in p["product"]["variants"]} == {"선첨", "후첨", "마그넷(후첨)"}
+
+
+def test_a_free_service_axis_keeps_its_no_choice_rows():
+    """Honey Flamingo 10737900440 "스탬핑서비스: 없음 / 있음 (베송메시지에기입해주세요-상세페이지참고)", both +0 KRW: every
+    order tuple named the stamping (the 없음 rows dropped as a version axis' are)."""
+    p = _choux_real("10737900440", paid=True)
+    assert all(v["source_id"].endswith('"없음"]') for v in p["product"]["variants"])
+    assert not [f for f in p["product"].get("facts") or [] if f["label_ko"] == "스탬핑서비스"]
+    rows = [{"options": [s, x], "price": 9000, "is_available": True} for s in ("A", "B") for x in ("없음", "있음")]
+    keep, left, said = transform._drop_no_choice(["향", "스탬핑서비스"], [0, 1], rows)
+    assert keep == [0] and [r["options"][1] for r in left] == ["없음", "없음"] and "a free service" in said
+    keep, left, _ = transform._drop_no_choice(["버전", "용량"], [0, 1], [{**r, "options": [r["options"][0], r["options"][1]]}
+                                                                    for r in rows])
+    assert keep == [0, 1] and [r["options"][1] for r in left] == ["있음", "있음"]   # not a service: the version's rule

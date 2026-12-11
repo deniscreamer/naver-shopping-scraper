@@ -40,8 +40,22 @@ def value(n: int, seller_set: bool = False) -> str:
 
 
 def seller_set(product: Mapping[str, Any]) -> bool:
-    """The product is the seller's own set (attributes.kind seller_set): its sets are counted in sets."""
-    return ((product.get("attributes") or {}).get("kind") or {}).get("value") == "seller_set"
+    """The product is the seller's own set (attributes.kind seller_set): its sets are counted in sets. A category with
+    no kind attribute (the Home Scents leaves, one section) by its packages: every variant's package kind seller_set
+    (2026-12-11, the Home Scents pilot of 30: NOO 3464370020 "모란도방향제 Set", a gift box of two tablets, was sold
+    "Single / Set of 2 / Set of 3" with "You receive 1, 2 or 3 pieces" while 2, 4 or 6 tablets ship)."""
+    kind = (product.get("attributes") or {}).get("kind")
+    if kind:
+        return kind.get("value") == "seller_set"
+    kinds = {_package_kind(v.get("package") or {}) for v in product.get("variants") or []}
+    return kinds == {"seller_set"}
+
+
+def _package_kind(package: Mapping[str, Any]) -> str | None:
+    """The measures kind a variant's package weight was taken from (its default's, or its composed parts')."""
+    weight = package.get("package_weight_g") or {}
+    parts = weight.get("parts")
+    return weight.get("kind") or (parts.get("kind") if isinstance(parts, dict) else None)
 
 
 def korea_krw(delivery: Mapping[str, Any] | None, goods_krw: int, n: int) -> int:
@@ -142,11 +156,14 @@ def _as_listed(product: Mapping[str, Any]) -> bool:
 
 def ladders(rule: SetRule, every: int) -> list[tuple[int, ...]]:
     """The rule's ladders whose sets are whole multiples of `every` (a pack of 2: (2, 4, 6) and (6, 12, 18), not
-    (3, 6, 9)), then the pack's own (p, 2p, 3p) and (p, 2p)."""
+    (3, 6, 9)), then the pack's own (p, 2p, 3p) and (p, 2p), then its larger ones (2p, 4p, 6p), (3p, 6p, 9p), (4p, 8p,
+    12p): a cheap pack whose smaller sets are too little goods (sizes' `fits`, 2026-12-11)."""
     if every == 1:
         return list(rule.ladders)
     own = [x for x in rule.ladders if all(n % every == 0 for n in x)]
-    return own + [x for x in ((every, 2 * every, 3 * every), (every, 2 * every)) if x not in own]
+    more = [(every, 2 * every, 3 * every), (every, 2 * every),
+            *((k * every, 2 * k * every, 3 * k * every) for k in (2, 3, 4))]
+    return own + [x for i, x in enumerate(more) if x not in own and x not in more[:i]]
 
 
 def _most(product: Mapping[str, Any]) -> int | None:
@@ -171,17 +188,23 @@ def sizes(product: Mapping[str, Any], pricing: Policy, rule: SetRule, category_i
     every = step(product)
     most, delivery = _most(product), product.get("delivery")
 
-    def worst(n: int) -> tuple[int, Decimal]:
-        quotes = [pricing.quote(_set(v, delivery, n, rule), dict(product), category_id) for v in product["variants"]]
-        return (max(q.price for q in quotes), max(Decimal((q.breakdown or {})["box"]["billableKg"]) for q in quotes))
+    def worst(n: int) -> tuple[int, Decimal, Decimal]:
+        """The dearest variant's price, the heaviest parcel and the goods' least share of a price, for sets of n."""
+        made = [_set(v, delivery, n, rule) for v in product["variants"]]
+        quotes = [pricing.quote(m, dict(product), category_id) for m in made]
+        return (max(q.price for q in quotes), max(Decimal((q.breakdown or {})["box"]["billableKg"]) for q in quotes),
+                min(Decimal(m["price_krw"]) / pricing.krw_per_usd / q.price for m, q in zip(made, quotes)))
 
     def fits(ladder: Sequence[int], slack: Decimal) -> bool:
         try:
-            first, (top, kg) = worst(ladder[0])[0], worst(ladder[-1])
+            (first, _, share), (top, kg, _) = worst(ladder[0]), worst(ladder[-1])
         except PriceError:                              # a parcel over the tariff: the next ladder
             return False
+        # the goods' share of the smallest set is a limit too (2026-12-11, the Home Scents pilot of 30: Aronica's
+        # 6-sachet pack of 7,900 KRW 10759741529 / 9031139890 / 9031139591 took (6, 12, 24) by the price caps, then
+        # expand held it, one pack of 6 at $114 being 6.9 % goods): a pack's larger ladders come next (`ladders`)
         return (first <= rule.smallest_max_usd * slack and top <= rule.largest_max_usd * slack
-                and kg <= rule.max_parcel_kg * slack)
+                and kg <= rule.max_parcel_kg * slack and share >= rule.min_goods_share)
 
     # the ledger's sizes may be a ladder a low stock cut: the whole ladder is kept, its sets come back with the stock
     kept = tuple(keep or ())
@@ -283,6 +306,9 @@ def _pack_words(pack: int) -> re.Pattern[str]:
     n = str(pack)
     return re.compile(rf"(?i)(?:,\s*|\s+)?(?:\b1(?:\s*\+\s*1){{{pack - 1}}}\b(?!\s*\+)"
                       rf"|(?<=\dg)\s*[x×]\s*{n}\s*(?:pcs|pieces|ea)\b|(?<=\d g)\s*[x×]\s*{n}\s*(?:pcs|pieces|ea)\b"
+                      # a bare count after the piece's weight, "Mini Scented Sachet 8gx5 5-Pack" (2026-12-11, the
+                      # Home Scents pilot of 30: PRESH 11489761520 went out "... 8gx5, Set of 10, 20 or 30")
+                      rf"|(?<=\dg)\s*[x×]\s*{n}(?![\d.,A-Za-z])|(?<=\d g)\s*[x×]\s*{n}(?![\d.,A-Za-z])"
                       rf"|\b{n}\s*-?\s*(?:pack|pcs|pieces|ea(?:\s*/\s*box)?|count|ct)\b\.?|\bset of {n}\b)")
 
 

@@ -539,6 +539,9 @@ def packet(prepared: dict[str, Any], translated: dict[str, Any], blocks: list[di
             "\"a | b | c\")")
         add("image_tables", tables)
     return {"message": "\n".join(lines), "title": title, "brand": brand, "origin": country,
+            "no_claims": str((prepared.get("source") or {}).get("category_id")) in shop_pricing.CHOUX_HOME_SCENTS,
+            "option_names": option_names([v["name"] for o in (sp._options(product, en)[0] if product.get("options")
+                                                             else []) for v in o["values"]]),
             "origin_note": origin_note, "dropped": dropped,
             "battery_ships": power.battery_ships(prepared["product"].get("power")),
             "batteries": (prepared["product"].get("power") or {}).get("batteries"),
@@ -650,6 +653,23 @@ _NOT_NAME = {"Made", "In", "From", "Of", "The", "Product", "Import", "Imports", 
              "Club", "Clubs", "Genuine", "Original", "Domestic", "Direct", "Driver", "Drivers", "Wood", "Woods",
              "Putter", "Putters", "Wedge", "Wedges", "Hybrid", "Hybrids", "Utility", "Shaft", "Shafts", "Head", "Cover",
              "Travel", "Shoes", "Gloves", "Ball", "Balls"}
+
+
+# ... and a scent or option name of the product's own holding one, "Type C (American Laundry)" (2026-12-11, the Home
+# Scents pilot of 30: Ohzeti 10187184809's scents line "Type A Love Rum Pum Pum, Type C American Laundry, ..." was cut
+# as "origin: USA"): the country word with the capitalised words beside it, two words at least
+_CAPITALISED = r"(?:[A-Z][\w'&.-]*\s+){0,3}"
+
+
+def option_names(values: list[str]) -> list[str]:
+    """The phrases of the product's option values that hold a country word as part of a name (problems' `names`)."""
+    out: list[str] = []
+    for value in values:
+        for rx in _NAMED_RE.values():
+            for m in re.finditer(_CAPITALISED + rf"(?:{rx.pattern})" + r"(?:\s+[A-Z][\w'&.-]*){0,3}", value):
+                if " " in m.group(0).strip() and not re.match(r"(?i)(?:made|product|from|in|of)\b", m.group(0)):
+                    out.append(m.group(0).strip())
+    return out
 
 
 def title_names(title: str) -> list[str]:
@@ -775,6 +795,18 @@ def batteries_included(text: str, in_box: bool = False) -> str | None:
     return None
 
 
+# a pest or health claim, never a store's to make (2026-12-11, the Home Scents pilot of 30: AN.J 4466842492's highlight
+# "Designed to repel insects, purify air and remove moisture.", copied from the seller's 벌레퇴치,공기정화,습기제거; the
+# Home Scents briefs forbid insect or mosquito repelling, air purifying, dehumidifying, rhinitis, asthma). Read in the
+# Home Scents leaves only (packet's `no_claims`): a golf towel "absorbs moisture", an insole is "antibacterial"
+_CLAIM_RE = re.compile(
+    r"\brepel\w*\b[^.;!?]{0,40}?\b(?:insects?|bugs?|mosquito\w*|moths?|flies|pests?|ticks?)\b"
+    r"|\b(?:insect|bug|mosquito|moth|pest)s?[- ](?:repell\w*|control|killer)\b"
+    r"|\bpurif(?:y|ies|ying|ication|iers?)\b[^.;!?]{0,20}?\bair\b|\bair[- ]purif\w*"
+    r"|\bdehumidif\w*|\b(?:remov|absorb|eliminat)\w*\s+(?:excess\s+|the\s+)?(?:moisture|humidity)\b"
+    r"|\b(?:rhinitis|asthma|allerg(?:y|ies|ens?)|antibacterial|anti-bacterial|antiviral|sterili[sz]\w*)\b", re.I)
+
+
 def packet_free_problems(text: str, in_box: bool = False, battery_ships: bool = False,
                          batteries: str | None = None) -> list[str]:
     """The part of problems() that needs nothing the model was given: not English, a link / phone / price / markup
@@ -801,11 +833,14 @@ def packet_free_problems(text: str, in_box: bool = False, battery_ships: bool = 
 
 def problems(text: str, numbers: set[str], country: str | None, counts: set[str] | None = None,
              names: list[str] | None = None, in_box: bool = False, battery_ships: bool = False,
-             batteries: str | None = None) -> list[str]:
+             batteries: str | None = None, no_claims: bool = False) -> list[str]:
     """Why this sentence or list item cannot be shown ([]: it can). `counts` (set_counts): a set's piece count,
     given only inside a count phrase. `names` (title_names): the title's names that hold a country word. `in_box`:
-    an item of the "What's included" list. `battery_ships`, `batteries`: packet_free_problems."""
+    an item of the "What's included" list. `battery_ships`, `batteries`: packet_free_problems. `no_claims`: a health
+    or pest claim is cut (_CLAIM_RE, the Home Scents leaves)."""
     out = packet_free_problems(text, in_box, battery_ships, batteries)
+    if no_claims and (claim := _CLAIM_RE.search(text)):
+        out.append(f"health or pest claim: {claim.group(0)}")                         # 4466842492 (2026-12-11)
     counted = text
     for n in counts or ():
         counted = _count_phrase(n).sub(" ", counted)
@@ -834,14 +869,15 @@ def settle(answer: Any, profile: dict[str, Any], pkt: dict[str, Any]) -> dict[st
     answer = answer if isinstance(answer, dict) else {}
     numbers, country = allowed_numbers(pkt["message"]), pkt["origin"]
     counts = set_counts(pkt["message"]) if profile.get("set_count") else set()
-    names = title_names(pkt["title"])
+    names = title_names(pkt["title"]) + list(pkt.get("option_names") or [])
     dropped: list[dict[str, Any]] = []
 
     def bad(where: str, text: str) -> bool:
         if profile.get("imported") and not country and text.strip().rstrip(".").lower() == "imported":
             return False                            # the origin line of a garment whose country is not decided
         why = problems(text, numbers, country, counts, names, in_box=where == "included",
-                       battery_ships=bool(pkt.get("battery_ships")), batteries=pkt.get("batteries")) or (
+                       battery_ships=bool(pkt.get("battery_ships")), batteries=pkt.get("batteries"),
+                       no_claims=bool(pkt.get("no_claims"))) or (
             ["too long"] if len(text) > (INTRO_MAX if where == "intro" else ITEM_MAX) else [])
         if not why and profile.get("no_measures") and (m := _MEASURE_RE.search(text)):
             why = [f"a size or a measurement: {m.group(0)}"]

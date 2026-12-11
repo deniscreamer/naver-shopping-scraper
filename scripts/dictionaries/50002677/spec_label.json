@@ -1,13 +1,14 @@
 {
  "format": "dictionary/1",
  "kind": "spec_label",
- "backed_up": "2026-12-11T10:28:20Z",
+ "backed_up": "2026-12-11T11:47:10Z",
  "entries": {
   "구성": "Contents",
   "모델명": "Model Name",
   "브랜드": "Brand",
   "용량": "Capacity",
   "원산지": "Country of Origin",
+  "유통기한": "Expiration Date",
   "제조사": "Manufacturer",
   "중량": "Weight",
   "형태": "Type"

@@ -344,7 +344,10 @@ _AXIS = r"(?:(?<![A-Za-z])[WDHL](?![A-Za-z])|가로|세로|높이|폭|길이|깊
 _UNIT = r"(?:cm|mm|인치|inch|in\b|\")"
 _AFTER = r"(?:\s*[(（]\s*(?:가로|세로|높이|폭|길이|깊이|[WHDL])\s*[)）]|(?<=[a-z\"치])\s*[WHDL](?![A-Za-z]))?"
 _TRIPLE_RE = re.compile(_AXIS + _NUM + r"\s*" + _UNIT + "?" + _AFTER + r"\s*[x×X*]\s*" + _AXIS + _NUM + r"\s*" + _UNIT
-                        + "?" + _AFTER + r"\s*[x×X*]\s*" + _AXIS + _NUM + r"\s*(cm|mm|inch|인치|in\b|\")?", re.I)
+                        + "?" + _AFTER + r"\s*[x×X*]\s*" + _AXIS + _NUM
+                        + r"\s*(?:\(\s*(?=(?:cm|mm)\s*\)))?(cm|mm|inch|인치|in\b|\")?", re.I)
+# a bracketed unit after the last side, "PACKAGE SIZE : 125  x 130  x 30 (mm)" (2026-12-11, the Home Scents pilot of
+# 30: Honey Flamingo 8895664535's gift box was read 1300 x 1250 x 300 mm, its height refused and left the default's)
 # no unit: cm; "Item Package Dimensions L x W x H | 48.2 x 12.7 x 8.5 inches" (typed, 10639350746); the last number
 # without a unit takes an inch unit of the first ones ("15인치 x 16인치 x 34"), else cm as before
 # a flat piece's two sides with a unit, no third (2026-12-11, the Home Scents pilot of 5): Honey Flamingo 12697926979
@@ -352,6 +355,9 @@ _TRIPLE_RE = re.compile(_AXIS + _NUM + r"\s*" + _UNIT + "?" + _AFTER + r"\s*[x×
 # | 100  x 140 mm"; read only under a size or package word (read_rows `two_sides`)
 _TWO_SIDES_RE = re.compile(r"(?<![\d.,x×X*])(\d{1,3}(?:\.\d)?)\s*(mm|cm)?\s*[x×X*]\s*(\d{1,3}(?:\.\d)?)\s*\(?\s*(mm|cm)\s*\)?"
                            r"(?!\s*[x×X*]\s*\d)", re.I)
+# ... and a flat piece's two sides as labelled cells, "15g | 폭10cm | 높이13cm | 2-3 month" (2026-12-11, the Home
+# Scents pilot of 30: Ohzeti 10187184809, its sachet left in the 130 x 90 mm default box): two axes, no third
+_AXIS_SIDE_RE = re.compile(r"(?<![가-힣])(가로|세로|폭|높이|길이)\s*:?\s*(\d{1,3}(?:\.\d)?)\s*(mm|cm)(?![A-Za-z])", re.I)
 _SIDE_RE = re.compile(_NUM + r"\s*cm\s*\(?\s*(?:세로|가로|폭|높이|길이|깊이)", re.I)   # 91cm(세로)*31cm(폭)*40cm(가로)
 _LENGTH_CELL = re.compile(r"길\s*[이o치]|length|[같집]\s*[이에]\s*\(?\s*(?:i?nch|인치)", re.I)   # "립같이(inch)",
                                                                                          # "집이(nch)" (2026-11-11)   # OCR's 길이: "길o(inch)", "길치(인치)" (13462928946)
@@ -1130,13 +1136,21 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                 facts["packed_boxes"].append({**where, "quote": f"{rows[i - 1]}{sep}{row}"[:200], "mm": box,
                                               "labelled": True, **({} if sure else {"weak": True})})
                 continue
+            # ... or under a question naming the size, its answer the next row: "1.용량 및 사이즈가 어떻게 되나요?" /
+            # "30g/115 x 160(mm)입니다." (2026-12-11, the Home Scents pilot of 30: Mildstone 12085305882's FAQ)
+            asked = bool(i and _SIZE_WORD.search(rows[i - 1]) and not re.search(r"\d\s*(?:mm|cm|x|×)", rows[i - 1]))
             if two_sides and sure and not triple and not other and (pair := _TWO_SIDES_RE.search(row)) \
-                    and (_PACKED_WORD.search(row) or _SIZE_WORD.search(row)):
+                    and (_PACKED_WORD.search(row) or _SIZE_WORD.search(row) or asked):
                 two_mm = sorted((_num(pair.group(k)) * (10 if (pair.group(2) or pair.group(4)).lower() == "cm" else 1)
                              for k in (1, 3)), reverse=True)
                 facts["packed_boxes" if _PACKED_WORD.search(row) else "product_sizes"].append(
                     {**where, "mm": two_mm, "two_sides": True})
                 continue
+            axes = {m.group(1): _num(m.group(2)) * (10 if m.group(3).lower() == "cm" else 1)
+                    for m in _AXIS_SIDE_RE.finditer(row)} if two_sides and sure and not triple and not other else {}
+            if len(axes) == 2 and len(_AXIS_SIDE_RE.findall(row)) == 2 and not _PACKED_WORD.search(row):
+                facts["product_sizes"].append({**where, "mm": sorted(axes.values(), reverse=True), "two_sides": True})
+                # no `continue`: the row's weight is read below ("15g | ...")
             if packed := _PACKED_WORD.search(row):
                 if kgs:
                     facts["packed_weights"].append({**where, "g": max(kgs)})
@@ -1187,7 +1201,11 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
             if own_g and sure and not triple and (cells := _AXIS_CELLS.findall(row)) and len(cells) == 3 \
                     and not other:
                 facts["product_sizes"].append({**where, "mm": sorted((_num(v) * 10 for v in cells), reverse=True)})
-            if not about and triple and (_SIZE_WORD.search(row) or triple.group(4)) and not other:   # not another item's
+            # 2026-12-11: a unit only in brackets after the last side ("125 x 130 x 30 (mm)") stands for a size word
+            # only on the home-scent leaves (two_sides): elsewhere (golf's "W41×H42×D23(cm)") as before, the owner's
+            # "golf untouched"
+            if not about and triple and (_SIZE_WORD.search(row) or (triple.group(4) and (
+                    two_sides or "(" not in triple.group(0)))) and not other:   # not another item's
                 facts["product_sizes"].append({**where, "mm": _sides(triple)})     # "사이즈 60 x 55 x 90cm",
                                                                                     # "W53 X D38 X H62.5 cm"
             if p is None:

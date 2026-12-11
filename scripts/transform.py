@@ -541,6 +541,30 @@ def _paid_addon_axis(keep: list[int], i: int, rows: list[dict[str, Any]], empty:
     return True
 
 
+# 2026-12-11, the Home Scents pilot of 30: Honey Flamingo 10737900440's free "스탬핑서비스: 없음 / 있음 (베송메시지에
+# 기입해주세요-상세페이지참고)", both +0 KRW, lost its 없음 rows (a version axis' rule), so every variant's order tuple
+# asked for the stamping text in the delivery message. A free service axis (its name a service, each tuple one "no
+# choice" row and the rest at its price) goes with the axis keeping its "no choice" rows, as a paid add-on's.
+_SERVICE_AXIS_RE = re.compile(r"서비스|스탬핑|각인|레터링|이니셜|메[세시]지|포장|(?i:service|stamping|engraving)")
+
+
+def _free_service_axis(name: str, keep: list[int], i: int, rows: list[dict[str, Any]],
+                       empty: list[dict[str, Any]]) -> bool:
+    """Axis i, named a service, offers it at no cost: every tuple of the other axes has one "no choice" row and each
+    of its other rows the same price."""
+    if not _SERVICE_AXIS_RE.search(name or ""):
+        return False
+    groups: dict[tuple[str, ...], list[dict[str, Any]]] = {}
+    for r in rows:
+        groups.setdefault(tuple(r["options"][k] for k in keep if k != i), []).append(r)
+    for g in groups.values():
+        none = [r for r in g if any(r is e for e in empty)]
+        rest = [r for r in g if not any(r is e for e in empty)]
+        if len(none) != 1 or not rest or any(r["price"] != none[0]["price"] for r in rest):
+            return False
+    return True
+
+
 def _drop_no_choice(names: list[str], keep: list[int], rows: list[dict[str, Any]], paid_addons: bool = False) \
         -> tuple[list[int], list[dict[str, Any]], str | None]:
     """Axis indexes to keep, the rows left once the "no choice" values are gone, and what went (note
@@ -560,6 +584,12 @@ def _drop_no_choice(names: list[str], keep: list[int], rows: list[dict[str, Any]
             rows = empty
             said.append(f"{_tidy(names[i])}: a paid add-on (\"{_tidy(empty[0]['options'][i])}\" at no extra cost), "
                         f"left out with the axis")
+            continue
+        if len(empty) < len(rows) and _free_service_axis(names[i], keep, i, rows, empty):
+            keep = [k for k in keep if k != i]
+            rows = empty
+            said.append(f"{_tidy(names[i])}: a free service (\"{_tidy(empty[0]['options'][i])}\" kept), left out "
+                        f"with the axis")
             continue
         if len(empty) == len(rows):
             keep = [k for k in keep if k != i]
@@ -593,9 +623,18 @@ _VALUE_NOTE_RE = re.compile(r"\s*[/,\-]?\s*[(\[]?\s*(?:세금\s*미\s*포함|부
                             r"(?:오늘|당일|즉시)\s*(?:출발|출고|발송))\s*[)\]]?\s*")
 
 
+# ... and a seller's pick or recommendation badge in brackets (2026-12-11, the Home Scents pilot of 30: OPTATUM
+# 8719908880 / 9385718381 "화이트 선샤인(V's pick)" went out "White Sunshine (V's pick)", a celebrity's endorsement the
+# title also carries, never the scent's name): "(V's pick)", "(MD pick)", "(MD추천)", "(추천)", "(BEST)", "(베스트)",
+# "(인기)". Never a fit advice "(up추천)", "(66~77추천)" (fairwardgolf's sizes): a whole badge only
+_BADGE_NOTE_RE = re.compile(r"\s*[(\[【]\s*(?:(?:[A-Za-z]{1,10}'s\s*|MD\s*)?pick|(?:MD|강력|직원|사장님)?\s*추천|best|베스트|"
+                            r"인기)\s*[)\]】]\s*", re.I)
+
+
 def _without_notes(values: list[str]) -> list[str] | None:
-    """The values without a seller's note, when one carries it, none is left empty and they stay different."""
-    out = [_VALUE_NOTE_RE.sub(" ", v).strip(" /-") for v in values]
+    """The values without a seller's note or badge, when one carries it, none is left empty and they stay
+    different."""
+    out = [_BADGE_NOTE_RE.sub(" ", _VALUE_NOTE_RE.sub(" ", v)).strip(" /-") for v in values]
     if out == values or not all(out) or len(set(out)) != len(out):
         return None
     return out
@@ -2656,10 +2695,17 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         # the title's one weight when nothing else states one (2026-12-09: "아이엠캔들 600g" 7444407686, "르미에 캔들
         # 570g 블랙체리" 12304952365 sat on the 450 g default); a set's named parts, summed, raise its own
         titled = _one_weight(title, lo, hi, scent) if not packed and not own_g_not.search(title or "") else None
+        # a home scent's 모델명 row stands for its title when the title weighs nothing (2026-12-11, the Home Scents
+        # pilot of 30: OPTATUM 8719908880 "옵타움 향기 오브제 선샤인 사쉐 40g", its 40 g sachet packed as the 30 g default)
+        model = next((w.split(" ", 1)[1] for w in specs if w.startswith("모델명 ")), "")     # "label value"
+        modelled = _one_weight(model, lo, hi, scent) if scent and titled is None and not packed \
+            and _one_weight(title, 0, float("inf"), scent) is None and not own_g_not.search(model) else None
         summed = _sum_weight(title, lo, hi) if (kind or {}).get("kind") in _RAISE_ONLY_KINDS else None
         best = max([*loose, *([said] if said is not None else []), *([summed] if summed else [])], default=None)
         if best is None and titled is not None:
             best = titled
+        if best is None and modelled is not None:
+            best = modelled
         waxed = _wax_of(t, title, lines, lo, hi) if jar and best is None and not own else None
         if waxed:                                   # ounces, a jar-size line's weight (2026-12-09)
             best = waxed[0]
@@ -2671,7 +2717,8 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         name = (kind or {}).get("kind")
         from_ = "title_sum" if summed and weight == summed else prod.get("source") if own \
             else waxed[1] if waxed else "variant_name" if said is not None \
-            else "title" if best == titled and not loose else "stated_unbound"
+            else "title" if best == titled and not loose \
+            else "model_name" if modelled is not None and best == modelled and not loose else "stated_unbound"
         if jar:                                     # a jar: its wax + its vessel, lower than the default too
             rest = _jar_set_rest(kind_name, block, title, t, texts, lines, set_found) if from_ != "title_sum" else None
             def jarred(w: float, src: str) -> dict[str, Any] | None:
@@ -2702,6 +2749,29 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
             "compared": {"value": pkg["central"], "source": "category_default", "confidence": 1}}}
 
 
+# 2026-12-11, the Home Scents pilot of 30: PRESH 11489761520 "미니 사쉐 5종 세트 (8gx5개)", notice "8g x 5개입": the
+# server's whole-pack weight (scope set, "multiplied", 40 g) was held against one sachet's 30 g default box before
+# _packs counted the pack, refused above_package, and the 5 x 15 g default sold instead. A stated pack total whose count
+# is the variant's pack count is that pack's: its piece (40 / 5 = 8 g) is the product weight _packs multiplies.
+def _pack_total_to_piece(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str]) -> None:
+    """A home scent's (SCENT_PIECES) stated set-scope weight of n pieces, n its pack count -> the piece's weight."""
+    for v, t in zip(ov["variants"], texts):
+        prod = (v.get("package") or {}).get("product_weight_g") or {}
+        if prod.get("source") != "source_stated" or "value" not in prod or not (
+                "multiplied" in (prod.get("flags") or []) or prod.get("scope") == "set"):
+            continue
+        counted = pack_count(row, title, t, alone=len(texts) == 1)
+        n = int(prod.get("count") or 0)
+        if not counted or counted[0] < 2 or counted[0] != n:
+            continue
+        piece = round(prod["value"]["max"] / n, 1)
+        piece = int(piece) if float(piece).is_integer() else piece
+        v["package"] = {**v["package"], "product_weight_g": {
+            **{k: x for k, x in prod.items() if k not in ("flags", "scope")}, "value": {"min": piece, "max": piece},
+            "scope": "unit", "flags": [*(f for f in prod.get("flags") or [] if f != "multiplied"), "pack_total_per_piece"],
+            "how": f"the pack's stated {prod['value']['max']:g} g over its {n} pieces"}}
+
+
 def _over_package(ov: dict[str, Any], row: dict[str, Any], profile: Any, title: str, texts: list[str],
                   counts: dict[int, tuple[int, dict[str, Any] | None] | None], lines: list[str] | None = None) -> None:
     """No product weight above the package's (D2, description_measures.product_over_package), every variant; in a
@@ -2709,6 +2779,8 @@ def _over_package(ov: dict[str, Any], row: dict[str, Any], profile: Any, title: 
     if not row:
         return
     limits = bands(row.get("plausible"), profile)
+    if str(row.get("category_id")) in SCENT_PIECES:
+        _pack_total_to_piece(ov, row, title, texts)
     if str(row.get("category_id")) in PIECE_G:
         _packed_from_piece(ov, row, title, texts, limits, lines)
     limit = limits["package_weight_g"]
@@ -3163,7 +3235,10 @@ _MADE_TO_ORDER_RE = re.compile(
     r"(?:이름|성함|문구|네임|사진|포토)\s*(?:각인|새김|인쇄|프린팅|자수)|이니셜\s*(?:각인|새김|입력|자수|인쇄|프린팅)"
     r"|(?:원하는|주문|개인|커스텀|맞춤)\s*(?:[가-힣a-z]{1,4}\s*)?(?:각인|새김)"
     r"|(?:각인|새김)\s*[(\[]?\s*(?:서비스|가능|추가|문의|신청|주문|제작|있음|o(?![a-z])|\+)"
-    r"|(?:사진|포토)\s*인쇄|레이저\s*마킹", re.I)
+    r"|(?:사진|포토)\s*인쇄|레이저\s*마킹"
+    # a car's parking number plate, made with the buyer's phone number (2026-12-11, the Home Scents pilot of 30: Allure
+    # 12167547213 "주차번호판(선첨)", the plate a paid add-on, the number asked in the delivery message)
+    r"|주차\s*번호판", re.I)
 # The usual no-engraving values, read out before _MADE_TO_ORDER_RE (review 2026-11-28: "각인(없음)" beside "각인 추가"
 # held the whole product): 무각인 (13736756215) / 미각인 / 비각인 / 노각인, 각인 (선택 / 신청 / 여부) 없음 / 안 함 /
 # 불가 / 불필요 / 필요없음 / X / NO, 각인없이, 이니셜 없음.

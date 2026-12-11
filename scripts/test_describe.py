@@ -1276,3 +1276,33 @@ def test_the_mileseey_pf260_battery_line_against_its_power_on_the_real_packet():
     assert D.battery_contradiction("Battery sold separately", "built_in") == "Battery sold separately"
     # no power known: nothing is checked
     assert D.battery_contradiction("Takes one CR2 3V battery (not included)", None) is None
+
+
+def test_a_country_word_in_an_option_name_is_no_origin():
+    """2026-12-11, the Home Scents pilot of 30: Ohzeti 10187184809 (made in Korea) "Scents: Type A Love Rum Pum Pum,
+    Type C American Laundry, Type F Sleepless or Type I." was cut as "origin: USA": American Laundry is its scent
+    (option "Type C (American Laundry)"), never where it is made."""
+    line = "Scents: Type A Love Rum Pum Pum, Type C American Laundry, Type F Sleepless or Type I."
+    names = D.option_names(["Type A (Love Rum Pum Pum)", "Type C (American Laundry)"])
+    assert names == ["American Laundry"]
+    assert D.problems(line, set(), "Korea", names=names) == []
+    assert D.problems(line, set(), "Korea") == ["origin: USA"]
+    assert D.problems("Made in the USA.", set(), "Korea", names=names) == ["origin: USA"]
+    assert D.option_names(["USA", "Japan"]) == []                    # a bare country stays a claim
+
+
+@pytest.mark.parametrize("text, said", [
+    ("Designed to repel insects, purify air and remove moisture.", "repel insects"),     # AN.J 4466842492
+    ("Mosquito-repellent cinnamon sticks.", "Mosquito-repellent"),
+    ("A natural insect repellent for closets.", "insect repellent"),
+    ("Helps purify the air in small rooms.", "purify the air"),
+    ("Works as a dehumidifier in the closet.", "dehumidifier"),
+    ("A soft cinnamon scent for closets, kitchens and living rooms.", None),
+])
+def test_a_home_scents_health_or_pest_claim_is_cut(text, said):
+    """2026-12-11, the Home Scents pilot of 30: AN.J 4466842492's highlight "Designed to repel insects, purify air and
+    remove moisture." (the seller's 벌레퇴치, 공기정화, 습기제거) went to the store; the Home Scents briefs forbid it. Only
+    there (`no_claims`): a golf towel's "absorbs moisture" stays."""
+    got = [w for w in D.problems(text, set(), None, no_claims=True) if w.startswith("health or pest claim")]
+    assert got == ([f"health or pest claim: {said}"] if said else [])
+    assert not [w for w in D.problems(text, set(), None) if w.startswith("health")]

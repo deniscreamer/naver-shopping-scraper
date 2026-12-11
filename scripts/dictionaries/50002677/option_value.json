@@ -1,13 +1,19 @@
 {
  "format": "dictionary/1",
  "kind": "option_value",
- "backed_up": "2026-12-11T10:28:20Z",
+ "backed_up": "2026-12-11T11:47:10Z",
  "entries": {
+  "A타입(러브럼펌펌)": "Type A (Love Rum Pum Pum)",
+  "C타입(아메리칸런드리)": "Type C (American Laundry)",
+  "F타입(슬립리스)": "Type F (Sleepless)",
+  "I타입(체리필링)": "Type I (Cherry Filling)",
+  "런더리데이": "Laundry Day",
   "럽스 플로럴 (LOVES FLORAL)": "LOVES FLORAL",
   "몽파리 프룻 (MONPARIS FRUITS)": "MONPARIS FRUITS",
   "소프트로제 앤 코튼 (SOFTROSE)": "Soft Rose & Cotton (SOFTROSE)",
   "우디 피그 (WOODY FIG)": "WOODY FIG",
   "인텐스 (INTENSE)": "INTENSE",
+  "자스민가든": "Jasmine Garden",
   "캐롤 (CAROL)": "CAROL"
  }
 }

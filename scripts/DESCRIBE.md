@@ -84,6 +84,13 @@ the answer needs the sources compared and the clubs added up ("Which model" belo
   market or product word (VOLVIK Marvel Captain America 10655682668 fell back to the title on "origin: USA"; VOLVIK
   Korea National Team Edition 11178849743). "Japan Import", "Set Japan Model", "Chinese Brand", "Pron Japan" stay
   claims (2026-11-28: any capitalised neighbour had taken 19 phrases of the shop's 4500 titles, 3 are names).
+  A country word with capitalised words beside it in the product's own option values is a name too (`option_names`,
+  2026-12-11, the Home Scents pilot of 30: Ohzeti 10187184809's scent "Type C (American Laundry)" had cut the scents
+  line as "origin: USA"); a bare country value ("USA") stays a claim.
+  In the six Home Scents leaves (packet `no_claims`, `_CLAIM_RE`, 2026-12-11: AN.J 4466842492 "Designed to repel
+  insects, purify air and remove moisture.") a health or pest claim is cut: insect / mosquito / moth repelling, air
+  purifying, dehumidifying, removing moisture, rhinitis, asthma, allergies, antibacterial, sterilising (the briefs'
+  rule; elsewhere a golf towel "absorbs moisture", an insole is "antibacterial": 40 such fairwardgolf descriptions).
   A part's made-in is no origin (the rangefinders' pilot of 30, 2026-11-30: R2G MATE PRO 8210800246, row 기타국가,
   the OCR row "디스플레이 화면 | 2 Color OLED (Red & Green) | MADE IN JAPAN" had said "It is made in Japan."): a bare
   "made in" with a component (디스플레이, 렌즈, 패널, 화면, 센서, 원단, 소재, display, lens, panel) before it on its line,

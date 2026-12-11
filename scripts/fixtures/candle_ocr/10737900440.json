@@ -1,0 +1,1355 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 5227471,
+   "height": 10029,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_23/1791718577285O4U6j_JPEG/%EC%97%85%EB%A1%9C%EB%93%9C1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.931,
+       "text": "I'LL PRESENT YOU WITH A FRAGRANCE / WILL YOU HANG ME ON WHERE YOU WANT?",
+       "y": 584
+      },
+      {
+       "conf": 0.998,
+       "text": "Citrus Seabreeze",
+       "y": 729
+      },
+      {
+       "conf": 0.781,
+       "text": "SNTEP",
+       "y": 675
+      },
+      {
+       "conf": 0.976,
+       "text": "2015 honeyflamingo / Copyright © / riahts reserved.",
+       "y": 990
+      }
+     ],
+     "y0": 0,
+     "y1": 1792
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.974,
+       "text": "ILL PRESENT YOU WITH A FRACRANCE",
+       "y": 769
+      },
+      {
+       "conf": 0.974,
+       "text": "WHEREVER YOU ARE, WHENEVER YOU NEED.",
+       "y": 781
+      },
+      {
+       "conf": 0.967,
+       "text": "WILL YOU HANC ME ON WHERE YOU WANT?",
+       "y": 792
+      },
+      {
+       "conf": 0.973,
+       "text": "Mystic Dusk",
+       "y": 836
+      },
+      {
+       "conf": 0.996,
+       "text": "SCENTED",
+       "y": 913
+      },
+      {
+       "conf": 0.988,
+       "text": "SACHET",
+       "y": 968
+      },
+      {
+       "conf": 0.941,
+       "text": "2015 honeylamingo / Copyright ©",
+       "y": 1040
+      },
+      {
+       "conf": 0.778,
+       "text": "All rights reserved.",
+       "y": 1068
+      }
+     ],
+     "y0": 1792,
+     "y1": 3334
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.62,
+       "text": "©",
+       "y": 912
+      },
+      {
+       "conf": 0.992,
+       "text": "Mystic Dusk",
+       "y": 1017
+      },
+      {
+       "conf": 0.743,
+       "text": "SCENTEP",
+       "y": 1021
+      },
+      {
+       "conf": 0.894,
+       "text": "ight ©",
+       "y": 1191
+      },
+      {
+       "conf": 0.999,
+       "text": "2015",
+       "y": 1252
+      }
+     ],
+     "y0": 3334,
+     "y1": 4985
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "SCENTED SACHET",
+       "y": 392
+      },
+      {
+       "conf": 0.955,
+       "text": "사쉐 (sachet)는 프랑스어로 향기를 담는 작은 주머니를 말합니다.",
+       "y": 509
+      },
+      {
+       "conf": 0.984,
+       "text": "SACHET? / 사쉐스톤에 향을 입혀 고급 종이 패키지에 담아 완성하였습니다.",
+       "y": 546
+      },
+      {
+       "conf": 0.988,
+       "text": "옷장,차량 내부,욕실,문고리 등 향기가 필요한 곳에 걸어서 사용해 주세요.",
+       "y": 579
+      },
+      {
+       "conf": 0.971,
+       "text": "기분 좋은 향기가 은은하게 공간을 채워줄 것입니다.",
+       "y": 609
+      },
+      {
+       "conf": 0.933,
+       "text": "우리집에 향기가 필요한 순간",
+       "y": 872
+      },
+      {
+       "conf": 1.0,
+       "text": "일상생활에서",
+       "y": 916
+      },
+      {
+       "conf": 0.991,
+       "text": "허니플라밍고의 사쉐를",
+       "y": 950
+      },
+      {
+       "conf": 0.994,
+       "text": "사용하는 방법",
+       "y": 984
+      },
+      {
+       "conf": 0.991,
+       "text": "BATHROOM / DRESSROOM / ENTRANCE",
+       "y": 1201
+      },
+      {
+       "conf": 0.93,
+       "text": "습하고냄새가 나는 / 드레스룸에 걸어주시면 / 누군가나의 공간에왔을때,",
+       "y": 1240
+      },
+      {
+       "conf": 0.914,
+       "text": "화장실에 걸어주세요 / 옷들 사이로은은한향이 느껴집니다. / 향은좋은첫인상을주는",
+       "y": 1259
+      },
+      {
+       "conf": 0.917,
+       "text": "중요한 요소 중 하나입니다.",
+       "y": 1283
+      }
+     ],
+     "y0": 4985,
+     "y1": 6429
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "74317/61",
+       "y": 450
+      },
+      {
+       "conf": 0.805,
+       "text": "230V-",
+       "y": 472
+      },
+      {
+       "conf": 0.919,
+       "text": "ILL PRESENT YOU WITH A FRAGRANCE",
+       "y": 961
+      },
+      {
+       "conf": 0.92,
+       "text": "WILL YOU HANG ME ON WHERE YOU WANT?",
+       "y": 977
+      },
+      {
+       "conf": 0.928,
+       "text": "Mystic Dusk",
+       "y": 1014
+      },
+      {
+       "conf": 0.996,
+       "text": "SCENTED",
+       "y": 1066
+      },
+      {
+       "conf": 0.934,
+       "text": "SACHET",
+       "y": 1105
+      },
+      {
+       "conf": 0.923,
+       "text": "2015 honeyiamingo / Copyright ©",
+       "y": 1160
+      }
+     ],
+     "y0": 6429,
+     "y1": 8309
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.917,
+       "text": "NET WT.",
+       "y": 925
+      },
+      {
+       "conf": 0.948,
+       "text": "WHEREVER YOU ARE, WHENEVER YOU NEED. / ILL PRESENT YOU WITH A FRACRANCE",
+       "y": 954
+      },
+      {
+       "conf": 0.967,
+       "text": "WILL YOU HANG ME ON WHERE YOU WANT?",
+       "y": 975
+      },
+      {
+       "conf": 0.97,
+       "text": "Citrus Seabreeze",
+       "y": 1027
+      },
+      {
+       "conf": 0.739,
+       "text": "SAENTEP",
+       "y": 1061
+      },
+      {
+       "conf": 0.936,
+       "text": "2015 honeyflamingo / Copyright ©",
+       "y": 1210
+      },
+      {
+       "conf": 0.982,
+       "text": "All rights reserved.",
+       "y": 1241
+      }
+     ],
+     "y0": 8149,
+     "y1": 10029
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 4745498,
+   "height": 9880,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_180/17917185771658alBz_JPEG/%EC%97%85%EB%A1%9C%EB%93%9C2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "INFORMATION",
+       "y": 104
+      },
+      {
+       "conf": 0.957,
+       "text": "SACHET SIZE : 120 x 150 (mm)",
+       "y": 169
+      },
+      {
+       "conf": 0.957,
+       "text": "WEIGHT : Net wt. 30g",
+       "y": 198
+      },
+      {
+       "conf": 0.953,
+       "text": "INGREDIENT : Sachet stone, fragrance oil",
+       "y": 228
+      },
+      {
+       "conf": 0.985,
+       "text": "사쉐향은 약 3개월 정도 지속된 후 은은하게 유지됩니다.",
+       "y": 290
+      },
+      {
+       "conf": 0.956,
+       "text": "비교적 좁은 공간에서 더욱 진한 발향을 느끼실 수 있습니다.",
+       "y": 319
+      },
+      {
+       "conf": 0.998,
+       "text": "(향의 지속력은 온도,습도,공간의 크기에 따라 차이가 있을 수 있습니다.)",
+       "y": 348
+      },
+      {
+       "conf": 0.929,
+       "text": "FLL PRESENT YOU WITH A FRACRANCE",
+       "y": 1185
+      },
+      {
+       "conf": 0.959,
+       "text": "WHEREVER YOU ARE WHENEVER YOU NEED.",
+       "y": 1198
+      },
+      {
+       "conf": 0.992,
+       "text": "Mystic Dusk",
+       "y": 1247
+      },
+      {
+       "conf": 0.995,
+       "text": "SCENTED",
+       "y": 1319
+      },
+      {
+       "conf": 0.981,
+       "text": "SACHET",
+       "y": 1362
+      },
+      {
+       "conf": 0.945,
+       "text": "Copyright ©",
+       "y": 1426
+      },
+      {
+       "conf": 0.944,
+       "text": "2015 honeyflamingo",
+       "y": 1438
+      },
+      {
+       "conf": 0.904,
+       "text": "All rights reserved.",
+       "y": 1459
+      }
+     ],
+     "y0": 0,
+     "y1": 1627
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.849,
+       "text": "1",
+       "y": 200
+      },
+      {
+       "conf": 0.942,
+       "text": "ILL PRESENT YOU WITH A FRAGRANCE",
+       "y": 1474
+      },
+      {
+       "conf": 0.956,
+       "text": "WHEREVER YOU ARE, WHENEVER YOU NEED.",
+       "y": 1483
+      },
+      {
+       "conf": 0.958,
+       "text": "WILL YOU HANC ME ON WHERE YOU WANT?",
+       "y": 1495
+      },
+      {
+       "conf": 0.996,
+       "text": "Mystic Dusk",
+       "y": 1534
+      },
+      {
+       "conf": 0.997,
+       "text": "SCENTED",
+       "y": 1606
+      },
+      {
+       "conf": 0.852,
+       "text": "SACHET",
+       "y": 1649
+      },
+      {
+       "conf": 0.957,
+       "text": "Copyright ©",
+       "y": 1714
+      },
+      {
+       "conf": 0.587,
+       "text": "2015 honeytiamingo / l ihts esened.",
+       "y": 1727
+      }
+     ],
+     "y0": 1627,
+     "y1": 3614
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "About the Sachet",
+       "y": 458
+      },
+      {
+       "conf": 0.976,
+       "text": "of honey flamingo.",
+       "y": 488
+      },
+      {
+       "conf": 0.972,
+       "text": "허니플라밍고의 사쉐는요.",
+       "y": 533
+      },
+      {
+       "conf": 0.921,
+       "text": "1.허니플라밍고의 제조 기법으로 진하고 오래 지속되는 향",
+       "y": 631
+      },
+      {
+       "conf": 0.949,
+       "text": "LL PRESENT YOU WITH A FRACRANCE / 2.심플하고감성적인사쉐디자인",
+       "y": 699
+      },
+      {
+       "conf": 0.917,
+       "text": "WILL YOU HANG ME ON WHERE YOU WANT?",
+       "y": 727
+      },
+      {
+       "conf": 0.987,
+       "text": "Citrus Seabreeze",
+       "y": 763
+      },
+      {
+       "conf": 0.934,
+       "text": "3.선물하기에도 좋은 감각적인 패키지",
+       "y": 771
+      },
+      {
+       "conf": 0.974,
+       "text": "SCENTED / 4. / 자유롭게원하는곳에걸어둘수있는 편리성",
+       "y": 823
+      },
+      {
+       "conf": 0.976,
+       "text": "SACHET",
+       "y": 863
+      },
+      {
+       "conf": 0.965,
+       "text": "Copyright ©",
+       "y": 916
+      },
+      {
+       "conf": 0.954,
+       "text": "2015 honeyflamingo / All rights reserved.",
+       "y": 930
+      }
+     ],
+     "y0": 3614,
+     "y1": 5052
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.693,
+       "text": "MT WT",
+       "y": 415
+      },
+      {
+       "conf": 0.882,
+       "text": "IL PRESENT YOU WITHAFRAGRANCE / IL PRESENT YOU WITHA FRACRANCE",
+       "y": 453
+      },
+      {
+       "conf": 0.902,
+       "text": "TLLPRESENT YOU WITHA FRACRANCE",
+       "y": 467
+      },
+      {
+       "conf": 0.809,
+       "text": "WLLVOUHANC ME ON WHERE VOU WANIT",
+       "y": 482
+      },
+      {
+       "conf": 0.952,
+       "text": "Citrus Soabreeze / Mystilc Dusk",
+       "y": 506
+      },
+      {
+       "conf": 0.974,
+       "text": "In tho Forest",
+       "y": 516
+      },
+      {
+       "conf": 0.964,
+       "text": "SCENTED / SCENTED / SCENTED",
+       "y": 560
+      },
+      {
+       "conf": 0.948,
+       "text": "SACHET / SACHET / SACHET",
+       "y": 590
+      },
+      {
+       "conf": 0.97,
+       "text": "Copyright © / Copyright ©",
+       "y": 643
+      },
+      {
+       "conf": 0.951,
+       "text": "2015 honeyflamingo / 2015 honeyfiamingo / Copyright ©",
+       "y": 658
+      },
+      {
+       "conf": 0.92,
+       "text": "All rights reserved. / All rights reserved. / 2015 honeyflamingo",
+       "y": 671
+      },
+      {
+       "conf": 0.895,
+       "text": "All rights reseorved.",
+       "y": 687
+      },
+      {
+       "conf": 0.937,
+       "text": "mijung",
+       "y": 712
+      }
+     ],
+     "y0": 5052,
+     "y1": 6564
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.746,
+       "text": "WIL OU HANG ME ON WHERE YOU WANT? / HLL PRESENT YOU WITH A FRAGRANCE",
+       "y": 570
+      },
+      {
+       "conf": 0.991,
+       "text": "Citrus Seabreeze",
+       "y": 661
+      },
+      {
+       "conf": 0.779,
+       "text": "SAENTEP",
+       "y": 671
+      },
+      {
+       "conf": 0.707,
+       "text": "©",
+       "y": 847
+      },
+      {
+       "conf": 0.859,
+       "text": "2015 honeyflamingo / All rights reserved. / Copyright ",
+       "y": 847
+      }
+     ],
+     "y0": 6564,
+     "y1": 8231
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "SCENT 향",
+       "y": 54
+      },
+      {
+       "conf": 0.999,
+       "text": "Recommend",
+       "y": 161
+      },
+      {
+       "conf": 0.927,
+       "text": "MYSTIC DUSK 미스틱 더스크",
+       "y": 203
+      },
+      {
+       "conf": 0.992,
+       "text": "저녁 노을이 짙어지는 시간대의 신비로운 분위기와 아름다움을 상상하게 합니다.",
+       "y": 266
+      },
+      {
+       "conf": 0.982,
+       "text": "깊고 은은한 스모키 노트와 플로럴 노트가 우아하고 매혹적인 분위기를 전달하여",
+       "y": 300
+      },
+      {
+       "conf": 0.998,
+       "text": "마치 마법의 순간에 놓인 듯한 느낌의 향입니다.",
+       "y": 333
+      },
+      {
+       "conf": 1.0,
+       "text": "Best",
+       "y": 435
+      },
+      {
+       "conf": 0.959,
+       "text": "WARMREST 웜레스트",
+       "y": 453
+      },
+      {
+       "conf": 0.989,
+       "text": "수증기가 가득한 공간에서 느껴지는 촉촉한 공기와 함께 은은한 비누향이",
+       "y": 516
+      },
+      {
+       "conf": 0.998,
+       "text": "하루의 끝을 포근히 감싸는 위로의 향입니다.",
+       "y": 549
+      },
+      {
+       "conf": 0.986,
+       "text": "포근한 이불 속에 몸을 맡기는 잠들기 전의 평온한 순간을 상상하게 합니다.",
+       "y": 582
+      },
+      {
+       "conf": 0.963,
+       "text": "CITRUS SEABREEZE 시트러스 씨브리즈",
+       "y": 704
+      },
+      {
+       "conf": 0.977,
+       "text": "신선한 시트러스의 상큼한 느낌과 함께 바다의 시원함을 담은 향입니다.",
+       "y": 763
+      },
+      {
+       "conf": 0.993,
+       "text": "상쾌한 과일향이 어우러진 바다 바람의 향기는 시원한 여름의 해변을 거니는",
+       "y": 795
+      },
+      {
+       "conf": 0.996,
+       "text": "모습을 떠올리게 합니다.",
+       "y": 826
+      },
+      {
+       "conf": 0.915,
+       "text": "FIG 피그",
+       "y": 938
+      },
+      {
+       "conf": 0.961,
+       "text": "달콤한 무화과의 과육과 나뭇잎의 향기를 담았습니다.",
+       "y": 992
+      },
+      {
+       "conf": 0.983,
+       "text": "화이트 시더우드 그리고 바닐라가 더해져 차분하고 따스한 무드의 향입니다.",
+       "y": 1025
+      },
+      {
+       "conf": 0.926,
+       "text": "MORNING GRASS 모닝 그라스",
+       "y": 1145
+      },
+      {
+       "conf": 0.99,
+       "text": "버드나무 잎,로즈마리,그린노트의 조합으로 자연의 풀 내음과 싱그러움을",
+       "y": 1206
+      },
+      {
+       "conf": 0.981,
+       "text": "가득 담았습니다.이슬을 머금은 푸르른 정원을 유유히 거니는 기분을 느껴보세요.",
+       "y": 1238
+      },
+      {
+       "conf": 1.0,
+       "text": "Best",
+       "y": 1336
+      },
+      {
+       "conf": 0.956,
+       "text": "IN THE FOREST 인더 포레스트",
+       "y": 1357
+      },
+      {
+       "conf": 0.964,
+       "text": "깊은 나무의 향,따스한 햇살이 비치는 고요한 숲의 모습을 표현했습니다.",
+       "y": 1405
+      },
+      {
+       "conf": 0.99,
+       "text": "아이비와 오크모스에 앰버의 잔향을 더해 유니크하고 깊이 있는 우디타입의 향입니다.",
+       "y": 1443
+      }
+     ],
+     "y0": 8231,
+     "y1": 9880
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 5689070,
+   "height": 11319,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_58/1791718577800HPGQe_JPEG/%EC%97%85%EB%A1%9C%EB%93%9C3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.895,
+       "text": "NET WT.",
+       "y": 765
+      },
+      {
+       "conf": 0.985,
+       "text": "30g",
+       "y": 775
+      },
+      {
+       "conf": 0.954,
+       "text": "WHEREVER YOU ARE, WHENEVER YOU NEED. / ILL PRESENT YOU WITH A FRACRANCE",
+       "y": 821
+      },
+      {
+       "conf": 0.964,
+       "text": "WILL YOU HANC ME ON WHERE YOU WANT?",
+       "y": 843
+      },
+      {
+       "conf": 0.963,
+       "text": "Citrus Seabreeze",
+       "y": 894
+      },
+      {
+       "conf": 0.938,
+       "text": "SCENTED / SACHET",
+       "y": 961
+      },
+      {
+       "conf": 0.941,
+       "text": "2015 honeyflamingo / Copyright ©",
+       "y": 1091
+      },
+      {
+       "conf": 0.933,
+       "text": "All rights resered.",
+       "y": 1126
+      },
+      {
+       "conf": 0.899,
+       "text": "mijune",
+       "y": 1181
+      }
+     ],
+     "y0": 0,
+     "y1": 1995
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "ILL PRESENT YOU WITH A FRACRANCE",
+       "y": 642
+      },
+      {
+       "conf": 0.959,
+       "text": "WHEREVER YOU ARE, WHENEVER YOU NEED.",
+       "y": 652
+      },
+      {
+       "conf": 0.97,
+       "text": "WILL YOU HANC ME ON WHERE YOU WANT?",
+       "y": 667
+      },
+      {
+       "conf": 0.892,
+       "text": "Mystic Dusk / SCENTED",
+       "y": 713
+      },
+      {
+       "conf": 0.998,
+       "text": "SACHET",
+       "y": 752
+      },
+      {
+       "conf": 0.979,
+       "text": "SCENTED / Copyright ©",
+       "y": 815
+      },
+      {
+       "conf": 0.979,
+       "text": "2015 honeyflamingo",
+       "y": 834
+      },
+      {
+       "conf": 0.964,
+       "text": "All rights reeerved.",
+       "y": 855
+      },
+      {
+       "conf": 0.982,
+       "text": "SACHET",
+       "y": 847
+      },
+      {
+       "conf": 0.971,
+       "text": "Copyright ©",
+       "y": 922
+      },
+      {
+       "conf": 0.99,
+       "text": "2015 honeyflamingo",
+       "y": 943
+      },
+      {
+       "conf": 0.967,
+       "text": "All rights reserved.",
+       "y": 956
+      }
+     ],
+     "y0": 1995,
+     "y1": 3444
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.957,
+       "text": "Mystic Dusk",
+       "y": 998
+      },
+      {
+       "conf": 0.878,
+       "text": "SCENTED / SAEHET",
+       "y": 1041
+      },
+      {
+       "conf": 0.868,
+       "text": "Copyright ©",
+       "y": 1127
+      },
+      {
+       "conf": 0.922,
+       "text": "famingo",
+       "y": 1148
+      }
+     ],
+     "y0": 3444,
+     "y1": 5301
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.962,
+       "text": "“사랑하는 이를 위한 또는 나를 위한 특별한 스탬핑 서비스를 선사합니다.”",
+       "y": 65
+      },
+      {
+       "conf": 0.937,
+       "text": "공백 포함 7자 이하영문대문자,슷자,아래의 기호만 가능합니다.",
+       "y": 262
+      },
+      {
+       "conf": 0.97,
+       "text": "ILL PRESENT YOU WITH A FRAGRANCE / (7자 이상 욕설,선정적 내용 기입 시 스템핑없이 출고됩니다.)",
+       "y": 301
+      },
+      {
+       "conf": 0.937,
+       "text": "WHEREVER YOU ARE, WHENEVER YOU NEED.",
+       "y": 310
+      },
+      {
+       "conf": 0.982,
+       "text": "WILL YOU HANG ME ON WHERE YOU WANT?",
+       "y": 323
+      },
+      {
+       "conf": 0.996,
+       "text": "ABCDEFGHIJKLMN",
+       "y": 371
+      },
+      {
+       "conf": 0.996,
+       "text": "SCENTED / OPQRSTUVWXYZ",
+       "y": 431
+      },
+      {
+       "conf": 0.997,
+       "text": "SACHET / 1234567890",
+       "y": 498
+      },
+      {
+       "conf": 0.981,
+       "text": "Copyright ©",
+       "y": 559
+      },
+      {
+       "conf": 0.962,
+       "text": "2015 honeyflamingo",
+       "y": 577
+      },
+      {
+       "conf": 0.969,
+       "text": "All rights reserved.",
+       "y": 596
+      },
+      {
+       "conf": 0.822,
+       "text": "- ! ?&",
+       "y": 600
+      },
+      {
+       "conf": 0.858,
+       "text": "스탬핑 위치",
+       "y": 648
+      },
+      {
+       "conf": 0.958,
+       "text": "WHEREVER YOU",
+       "y": 1471
+      },
+      {
+       "conf": 0.969,
+       "text": "Citrus Seabreeze",
+       "y": 1536
+      },
+      {
+       "conf": 0.887,
+       "text": "SCENTEP",
+       "y": 1566
+      },
+      {
+       "conf": 0.975,
+       "text": "2015 honeyflamingo / Copyright ©",
+       "y": 1715
+      },
+      {
+       "conf": 0.995,
+       "text": "All rights reserved.",
+       "y": 1745
+      }
+     ],
+     "y0": 5301,
+     "y1": 7424
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.931,
+       "text": "I'LL PRESENT YOU WITH A FRACRANCE",
+       "y": 1252
+      },
+      {
+       "conf": 0.94,
+       "text": "WHEREVER YOU ARE, WHENEVER YOU NEED.",
+       "y": 1266
+      },
+      {
+       "conf": 0.978,
+       "text": "WILL YOU HANC ME ON WHERE YOU WANT?",
+       "y": 1281
+      },
+      {
+       "conf": 0.992,
+       "text": "Mystic Dusk",
+       "y": 1325
+      },
+      {
+       "conf": 0.998,
+       "text": "SCENTED",
+       "y": 1401
+      },
+      {
+       "conf": 0.998,
+       "text": "SACHET",
+       "y": 1457
+      },
+      {
+       "conf": 0.921,
+       "text": "2015 honeyflamingo / Copyright ©",
+       "y": 1528
+      },
+      {
+       "conf": 0.932,
+       "text": "All rights reserved.",
+       "y": 1564
+      }
+     ],
+     "y0": 7424,
+     "y1": 9370
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.838,
+       "text": "NET WT",
+       "y": 1072
+      },
+      {
+       "conf": 0.926,
+       "text": "ILL PRESENT YOU WITH A FRACRANCE",
+       "y": 1127
+      },
+      {
+       "conf": 0.951,
+       "text": "WHEREVER YOU ARE, WHENEVER YOU NEED.",
+       "y": 1135
+      },
+      {
+       "conf": 0.94,
+       "text": "WILL YOU HANG ME ON WHERE YOU WANT?",
+       "y": 1147
+      },
+      {
+       "conf": 0.997,
+       "text": "Mystic Dusk",
+       "y": 1193
+      },
+      {
+       "conf": 0.928,
+       "text": "SCENTED / RENTEP",
+       "y": 1193
+      },
+      {
+       "conf": 0.961,
+       "text": "Copyright ©",
+       "y": 1321
+      },
+      {
+       "conf": 0.969,
+       "text": "SACHET / 2015 honeyflamingo",
+       "y": 1338
+      },
+      {
+       "conf": 0.981,
+       "text": "All rights reserved.",
+       "y": 1358
+      },
+      {
+       "conf": 0.956,
+       "text": "Copyright ©",
+       "y": 1389
+      },
+      {
+       "conf": 0.959,
+       "text": "2015 honeyflamingo",
+       "y": 1408
+      },
+      {
+       "conf": 0.963,
+       "text": "All rights reserved.",
+       "y": 1422
+      },
+      {
+       "conf": 0.939,
+       "text": "1",
+       "y": 1791
+      }
+     ],
+     "y0": 9370,
+     "y1": 11319
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 109640,
+   "height": 556,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_3/1791718576840jmOSw_JPEG/1000-4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.946,
+       "text": "사쉐 주의사항",
+       "y": 97
+      },
+      {
+       "conf": 0.906,
+       "text": "·구매 후 빠른 시일 내에 사용해 주세요",
+       "y": 137
+      },
+      {
+       "conf": 0.949,
+       "text": "CAUTION / ·방향용 외에 다른 용도로 사용하지 마세요.",
+       "y": 153
+      },
+      {
+       "conf": 0.922,
+       "text": "·애완동물,영유아, 어린이의 손에 닿지 않는 곳에서 사용및 보관해 주세요",
+       "y": 183
+      },
+      {
+       "conf": 0.961,
+       "text": "·섬유나 가구,가죽제품 등에 닿으면 제품 손상 및",
+       "y": 208
+      },
+      {
+       "conf": 0.964,
+       "text": "오염이 될 수 있으므로 주의해 주세요.",
+       "y": 233
+      },
+      {
+       "conf": 0.982,
+       "text": "·밀폐된 공간에서 사용 시 주기적으로 환기를 해주세요.",
+       "y": 256
+      },
+      {
+       "conf": 0.98,
+       "text": "허니플라밍고의 모든 디자인과 이미지는 지식재산권 및 디자인보호법에 의해 보호받고 있습니다.",
+       "y": 338
+      },
+      {
+       "conf": 0.931,
+       "text": "무단으로이미지를 사용하거나 유사한 디자인의 제품을 제조,판매할 경우민,형사상의 처벌을 받을 수있습니다.",
+       "y": 358
+      },
+      {
+       "conf": 0.982,
+       "text": "All designs and images of honeyflamingo are protected by intellectual property rights and design protection laws.",
+       "y": 378
+      },
+      {
+       "conf": 0.985,
+       "text": "Unauthorized use of images or manufacture or sale of similar designs may result in civil or criminal penalties.",
+       "y": 400
+      }
+     ],
+     "y0": 0,
+     "y1": 556
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 200713,
+   "height": 488,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_91/1791718576923SfQ46_JPEG/%ED%95%98%EB%8B%A8%ED%91%9C%EC%8B%9C%EC%82%AC%ED%95%AD_26%EB%85%84_%EB%B3%80%EA%B2%BD.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.915,
+       "text": "안전학인대상생활화학제품표시사항 / 안전확인대상생활화학제품표시사항 / 안전확인대상생활화학제품 표시사항",
+       "y": 31
+      },
+      {
+       "conf": 0.939,
+       "text": "신고번호:EB26-12-0189 / 신고변호:EB26-12-0189 / 신고번호:EB26-12-0189",
+       "y": 43
+      },
+      {
+       "conf": 0.877,
+       "text": "품목:방합제 제품명:허니플라밍고 사웨2(모닝그라스) / 품목:방향제제품명:허니플라밍고사쉐2 (피그) / 품목:방향제제품명:허니플라밍고사쉐2 (인더포레스트)",
+       "y": 55
+      },
+      {
+       "conf": 0.698,
+       "text": "확인 / 용도:자동차용(실내용), 일반용(실내공간용),일반용(섬유용), / 용도:자동차용(실내용), 일반용(실내공간용),일반용(섬유용), / 용도:자동차용(실내용), 일반용(실내공간용),일반용(섬유용),",
+       "y": 65
+      },
+      {
+       "conf": 0.883,
+       "text": "일반용(가죽용) 제형:함침물형 제조연월:별도표기 / 확인 / 일반용(가죽용) 제형:항침물형 제조연월:별도표기 / 일반용(가죽용) 제형:항침물형 제조연월:별도표기",
+       "y": 76
+      },
+      {
+       "conf": 0.896,
+       "text": "유통기한:해당없음표준사용량:해당없음중량:30g / 유동기한:해당없음 표준사용랑:해당없음중량:30g / 유통기한:해당없음표준사용량:해당없음중량:30g",
+       "y": 87
+      },
+      {
+       "conf": 0.934,
+       "text": "제조자,주소,연락처:허니 플라잉고(Honey Flamingo), / 제조자,주소,연락처:허니플라밍고 (Honey Flamingo), / 제조자,주소,연락처:허니플라밍고 (Honey Flamingo),",
+       "y": 99
+      },
+      {
+       "conf": 0.89,
+       "text": "(18127)경기도 오산시 늙새로5-1,1층(누읍동, 좋은집), / (18127)경기도 오산시놓새로5-1,1층(누옵동, 종은집), / (18127)경기도 오산시 높새로 5-1,1층(누읍동, 좋은집),",
+       "y": 111
+      },
+      {
+       "conf": 0.987,
+       "text": "010-4118-8341 / 010-4118-8341 / 010-4118-8341",
+       "y": 122
+      },
+      {
+       "conf": 0.964,
+       "text": "사용물질 / 사용물질 / 사용물질",
+       "y": 135
+      },
+      {
+       "conf": 0.844,
+       "text": "주요물질:질석,향료(벤조산벤질등) / 주요물질:질석,항료(2-메탈-2,4-면탄다이을 등) / 주요물질: 질석,향료(3-메독시-3-에탈-1-부탄올등)",
+       "y": 147
+      },
+      {
+       "conf": 0.881,
+       "text": "알레르기물질:리날로을,벤조산벤질 / 알레르기물질:리날로을,벤조산벤질,부릴페닐메칠프로피오날,구마린, / 알레르기물질:벤조산벤질,부틸메닐에칠프로피오날",
+       "y": 157
+      },
+      {
+       "conf": 0.875,
+       "text": "사용상주의사항 / 핵실신남알 / 사용상주의사항",
+       "y": 168
+      },
+      {
+       "conf": 0.901,
+       "text": "피부가민감하거나 손상된사람은 제품을 장기간 접촉하지 않도록 주의하시오. / 사용상주의사항 / 피부가민감하거나 손상된사람은 제품을 장기간 접촉하지 않도록 주의하시오",
+       "y": 179
+      },
+      {
+       "conf": 0.908,
+       "text": "응급처치 / 피부가 민감하거나손상된사람은 제품을 장기간접족하지 않도록 주의하시오 / 응급처치",
+       "y": 190
+      },
+      {
+       "conf": 0.899,
+       "text": "피부자극 반음 또는붉은반점이 나타나면의학적 조치를받으시오 / 응급처치 / 피부자극 반음 또는붉은반점이 나타나면의학적 조치를 받으시오",
+       "y": 201
+      },
+      {
+       "conf": 0.915,
+       "text": "피부자극 반응 또는붉은반점이 나타나면의학적 조치를받으시오",
+       "y": 213
+      },
+      {
+       "conf": 0.94,
+       "text": "안전학인대상생활화학제품 표시사항 / 안전확인대상생활화학제품표시사항 / 안전학인대상생활화학제품표시사항",
+       "y": 255
+      },
+      {
+       "conf": 0.956,
+       "text": "신고번호:EB26-12-0189 / 신고번호:EB26-12-0189 / 신고변호:EB26-12-0189",
+       "y": 266
+      },
+      {
+       "conf": 0.821,
+       "text": "풍목:방향제 제품명:허니플라밍고사에2(원레스트] / 풍목:방향제 제품명:허니플라밍고사웨2 (미스틱더스크) / 품목:방항제 제품명:허니플라밍고 사웨2 (시트러스씨브리즈]",
+       "y": 277
+      },
+      {
+       "conf": 0.583,
+       "text": "용도:자동차용(실내용), 일반용(실내공간용),일반용(섬유용), / 용도:자동차용(실내용), 일반용(실내공간용),일반용(성유용), / 박인 / 용도:자동차용(실내용),일반용(실내공간용),일반용(성유용),",
+       "y": 288
+      },
+      {
+       "conf": 0.849,
+       "text": "확인 / 일반용(가죽용) 지형:함침물형 제조연월:별도표기 / 일반용(가죽용)제형:함칭물행 지조연월:별도표기 / 일반용(가죽용) 제형:함침물형제조연월:별도표기",
+       "y": 297
+      },
+      {
+       "conf": 0.857,
+       "text": "유통기한:당없음표준사용량:해당없음종량:30g / 유통기한:해당없음표준사용량:해당없음중량:30g / 유통기한:해당없음표준사용랑:해당없음 중랑:30g",
+       "y": 308
+      },
+      {
+       "conf": 0.887,
+       "text": "제조자,주소,연락처:허니플라잉고(Honey Flamingo), / 제조자,주소,연락처:하니플라잉고(Honey Flamingo), / 제조자,주소,연락처:하니 플라명고 (Honey Flamingo),",
+       "y": 320
+      },
+      {
+       "conf": 0.89,
+       "text": "(18127)경기도 오산시 놓새로5-1,1층(누읍동, 좋은집). / (18127)경기도 오산시능새로5-1,1층(누읍동, 좋은집), / (18127)경기도 오산시높새로5-1,1층(누음동, 좋은집),",
+       "y": 330
+      },
+      {
+       "conf": 0.985,
+       "text": "010-4118-3341 / 010-4118-8341 / 010-4118-8341",
+       "y": 343
+      },
+      {
+       "conf": 0.965,
+       "text": "사용물질 / 사용물질 / 사용물질",
+       "y": 355
+      },
+      {
+       "conf": 0.886,
+       "text": "주요물질:질석,향료(아이소프로필미리스테이트등) / 주요물질: 질석, 항료(디(2-에틸핵실) 아디페이트,디옥틸아디제이트 등) / 주요물질:질석,향료(백실신남알등)",
+       "y": 367
+      },
+      {
+       "conf": 0.884,
+       "text": "알레르기물질:리날로을,벤조산벤질, 시트로널를,얼파-이소메칠이오논, / 알레르기물질:시트로넬몸, 알파-이소머칠이오는,하이드록시시트로널알 / 알레르기물질:리날로을,리모넨,벤조산벤질,시트탈, 시트로널을,",
+       "y": 378
+      },
+      {
+       "conf": 0.855,
+       "text": "지라니올,핵실신남일 / 사용상주의사항 / 알파-이소메칠이오는,쿠마린,핵실신남말",
+       "y": 390
+      },
+      {
+       "conf": 0.917,
+       "text": "사용상주의사항 / 피부가민감하거나 손상된사람은 제품을 장기간접촉하지 않도록 주의하시오 / 사용상주의사항",
+       "y": 400
+      },
+      {
+       "conf": 0.913,
+       "text": "피부가민감하거나 손상된사람은 제품을 장기간 접족하지않도록 주의하시오 / 응급처치 / 피부가민감하거나 손상된사람은 제품을 장기간접촉하지않도록 주의하시오",
+       "y": 411
+      },
+      {
+       "conf": 0.915,
+       "text": "응급처치 / 피부자극 반음또는붉은반점이 나타나면 의학적 조치를받으시오 / 응급처치",
+       "y": 422
+      },
+      {
+       "conf": 0.854,
+       "text": "피부자극 반을 또는 붉은반점이 나타니면 의학적 조치를 받으시오. / 피부자극 반음 또는붉은반점이 나타나면의학적 조치를 받으시오",
+       "y": 432
+      }
+     ],
+     "y0": 0,
+     "y1": 488
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  }
+ ],
+ "key": "chouxcandles:naver:500102315:10737900440",
+ "links_sha256": "984c81f3e72f9f96d0b70d39f3fd68ff8a43085cb34143130d9a5e21060338c7",
+ "product_id": "10737900440",
+ "seconds": 19.2,
+ "skipped": []
+}

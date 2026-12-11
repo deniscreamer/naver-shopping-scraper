@@ -752,3 +752,20 @@ def test_a_single_candles_gift_phrase_is_no_set(tmp_path):
     assert _answer(item, "Yeseoldam Christmas Tree Candle Gift Set")[0] == "Yeseoldam Christmas Tree Candle"
     assert "gift packaging" not in (item_of("크리스마스 트리 캔들 선물세트", "seller_set").get("context") or "")
     assert "gift packaging" not in (item_of("크리스마스 트리 캔들 2종 선물세트").get("context") or "")
+
+
+def test_a_single_home_scents_gift_phrase_is_no_set(tmp_path):
+    """The Home Scents pilot of 30 (2026-12-11): toanne 9595899408 "걸이용 천사 석고방향제 결혼 웨딩 답례품 조문 퇴사
+    선물세트" ([기본구성] 석고방향제1p + 설명카드) went out "toanne Hanging Scented Plaster Angel Set, Set of 6, 12 or 24":
+    the six Home Scents leaves read 선물세트 as the candles' leaf does (TITLE_GIFT_SET_LEAVES)."""
+    import translation_dicts as D
+    dicts = D.Dictionaries(str(tmp_path / "live"), str(tmp_path / "none"))
+    title = "걸이용 천사 석고방향제 결혼 웨딩 답례품 조문 퇴사 선물세트"
+    for leaf in ("50003356", "50000968", "50002677"):
+        prepared = {"key": "chouxcandles:naver:100696532:9595899408", "source": {"category_id": leaf}, "notes": [],
+                    "product": {"title_ko": title, "options": []},
+                    "texts": [{"id": "title:t", "kind": "title", "ko": title}]}
+        item = next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+        assert "gift packaging of one piece" in item["context"]
+        assert _answer(item, "toanne Hanging Scented Plaster Angel Set")[0] == "toanne Hanging Scented Plaster Angel"
+    assert T.TITLE_GIFT_SET_LEAVES >= {"50003353", "50003356", "50000968", "50003357", "50002677", "50002682", "50006997"}
