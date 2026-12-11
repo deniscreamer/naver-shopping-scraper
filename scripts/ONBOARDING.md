@@ -296,7 +296,7 @@ candles not joined. The live probe stopped at a Naver login gate on its first pa
 a leaf, the same numbers, kinds seller_set, sachet, perfume_tag, solid, potpourri, wax_tablet) and the title screen
 (A14: liquids, car-only fresheners (a car-only plaster too, the review of 2026-12-11), warmers and lamps, candles, matches, incense and decor out; the three decor and
 favour leaves require a home-scent word) were written offline, the screen read on the 193 saved titles of the six
-leaves (74 kept, 119 out, no fit out); the package defaults confidence 1, restamped the same day from the live probe of
+leaves (74 kept, 119 out, no fit out; the pilot of 5's review, 2026-12-11: `not_solid` too, a liquid or gel whatever solid word the title has (a reed diffuser + sachet set, 비즈방향제, 젤형, a volume in ml), one more of 195 out, and transform's `not_solid` hold by the rows); the package defaults confidence 1, restamped the same day from the live probe of
 eight pages (research/home-scents/probe.md; a one-variant title's bare "2개" now a pack, `title_bare`), to restamp on
 the pilot of 5. Code beyond
 the rows: `PIECE_G` (2, 1500) for the six, a tablet's and a refill's own grams the product's there

@@ -920,6 +920,24 @@ def test_home_scents_take_solid_home_fragrance_only(category, title, code):
     assert title_rule(title, title_rules(category)) == code
 
 
+@pytest.mark.parametrize("category, title, code", [
+    # the pilot's own (2026-12-11): a reed diffuser with a sachet, saved by liquid's 사쉐 exception (11697687030)
+    ("50003356", "르미에 디퓨저 스프링 가든 퍼퓸사쉐 향기 세트 (+35cm 블랙섬유리드 추가증정)", "title:not_solid"),
+    ("50002677", "아로니카 센티드 비즈방향제 고체 200g", "title:not_solid"),        # the bead jar's own name
+    ("50002677", "젤형 고체 방향제 사쉐", "title:not_solid"),
+    ("50003356", "퍼퓸 사쉐 + 리필 오일 10ml", "title:not_solid"),                 # a volume beside a sachet word
+    # kept: Naver's picklist "ml(g)", a reed word inside another (그리드, 브리드), the pilot's sachets
+    ("50002677", "라피네르 크라프트 퍼퓸 샤쉐 실내 종이방향제 사쉐 실내 방향제 디퓨저 집들이선물", None),   # 9455050849
+    ("50003356", "하트사쉐 2컬러, 세 가지 향", None),                                                       # 12697926979
+    ("50003356", "사쉐 74ml(g) 우디피그", None),
+    ("50003356", "그리드 패턴 석고방향제", None),
+])
+def test_home_scents_leave_out_a_liquid_or_gel_whatever_solid_word(category, title, code):
+    """2026-12-11, the Home Scents pilot of 5: Lemier's diffuser + sachet set went to the drafts through liquid's
+    사쉐 exception; not_solid has none. Measured on the 195 saved titles of the six leaves: one more out (that set)."""
+    assert title_rule(title, title_rules(category)) == code
+
+
 def test_the_six_home_scent_leaves_are_one_job():
     """`together` both ways (the owner 2026-12-11, PLAN.md Q4), the candles not joined; the same rules, the decor and
     favour leaves requiring a home-scent word."""
@@ -928,6 +946,7 @@ def test_the_six_home_scent_leaves_are_one_job():
         assert sorted([leaf, *together(leaf)]) == sorted(HOME_SCENTS)
         assert "50003353" not in together(leaf)
         codes = [r["code"] for r in title_rules(leaf)]
-        assert codes[:6] == ["liquid", "car_freshener", "warmer_lamp", "candle", "fire_starter", "not_a_scent"]
-        assert (codes[6:] == ["no_scent_word"]) == (leaf in ("50000968", "50003357", "50006997"))
+        assert codes[:7] == ["liquid", "not_solid", "car_freshener", "warmer_lamp", "candle", "fire_starter",
+                             "not_a_scent"]
+        assert (codes[7:] == ["no_scent_word"]) == (leaf in ("50000968", "50003357", "50006997"))
     assert together("50003353") == []

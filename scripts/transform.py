@@ -155,6 +155,10 @@ _CHOOSE_TAG_RE = re.compile(r"^\s*[\[(]\s*(?:선택|필수|옵션)\s*[\])]\s*")
 # bag's colour, not the device's): out of the shown name; _random_said reads no random there either
 _PACKAGING_WORD = r"쇼핑\s*백|포장지|선물\s*포장|봉투"
 _PACKAGING_NOTE_RE = re.compile(r"\s*[(\[][^)\]]*(?:" + _PACKAGING_WORD + r")[^)\]]*[)\]]\s*")
+# a seller's promotion in an option name (2026-12-11, the Home Scents pilot of 5: Raffineur 9455050849 "향기 선택 (2개
+# 이상 구매시 할인)" shown as "Scent (Discount on 2+ pcs)"): the Naver store's multi-buy discount, which our store does not
+# give, out of the shown name
+_PROMO_NOTE_RE = re.compile(r"\s*[(\[][^)\]]*(?:할인|이상\s*구매|무료\s*배송|적립|쿠폰)[^)\]]*[)\]]\s*")
 _COUNT_ROW_RE = re.compile(r"^\s*(\d{1,2})\s*개")                    # 총클럽개수 "3개"
 _POINTS_RE = re.compile(r"포인트|적립|쿠폰|할인|페이|마일리지|캐시")     # a promotion, not a thing in the box
 _AREA_WORD_RE = re.compile(r"제주|도서|산간|지역|섬")
@@ -714,6 +718,7 @@ def _axis_name(name: str) -> str:
     name = _tidy(_PHONE_RE.sub("", _CONTACT_PAREN_RE.sub("", name or ""))) or _tidy(name)   # a phone note goes
     name = _tidy(_ITEM_NO_MARK_RE.sub(" ", name)) or name                 # the item number's mark (2026-11-27)
     name = _tidy(_PACKAGING_NOTE_RE.sub(" ", name)) or name              # "(쇼핑백 랜덤 출고)" (2026-11-30)
+    name = _tidy(_PROMO_NOTE_RE.sub(" ", name)) or name                  # "(2개 이상 구매시 할인)" (2026-12-11)
     return _CHOOSE_TAG_RE.sub("", name) or name
 
 
@@ -2221,6 +2226,41 @@ _OWN_G_NOT = re.compile(r"증정|추가|사은|리필|오일|타블렛|샘플|[x
 # are the product, never a candle's gift ("[산타마리아노벨라]1221 왁스 타블렛 - 프리지아", "포푸리 백 100g (리필용)"
 # 8595938334, "리필용 사쉐"): their own grams count; a gift, an add-on, an oil, a sample or a count still do not
 SCENT_PIECES = frozenset(CHOUX_HOME_SCENTS)
+# 2026-12-11, the Home Scents pilot of 5 (the owner 2026-12-06: solid home fragrance only, PLAN.md section 0): a
+# liquid or a gel whose title says it nowhere is held `not_solid` by what its labelled rows state. Aronica 12373884160
+# ("[1+1] 화장실방향제 욕실방향제 고체 200g", 50002677): its images' safety label "제품명 / 아로니카센티드비즈방향제",
+# "제 형 / 에멀션형(젤형)", water and ethanol in beads (drafted as "Solid"); Lemier 11697687030 ("르미에 디퓨저 스프링
+# 가든 퍼퓸사쉐 향기 세트", 50003356): spec 구성 "디퓨저, 스틱", notice "디퓨저 500ml & 사쉐 15g", images "중량 /
+# 디퓨저500ML/사쉐15G". Read are the spec and notice rows and the images' "label / value" rows, never prose (a
+# sachet's page names the seller's diffuser and spray as other products: Aronica's FAQ, Lumie's line-up): a 제형 that
+# says gel, emulsion or liquid and not solid (Ion's plaster comes with an oil vial: "고체, 오일" stays); a name,
+# contents or weight row naming a bead or gel freshener, or a diffuser (not a paper, solid or perfume-tag one:
+# Lumie's 종이디퓨저 sachet) with its volume in ml or its sticks / reeds.
+_FORM_LABEL_RE = re.compile(r"제형")
+_NOT_SOLID_FORM_RE = re.compile(r"젤|겔|에멀[션젼]|액상|액체|리퀴드|(?i:gel|liquid|emulsion)")
+_PART_LABEL_RE = re.compile(r"제품명|품목|품명|구성|중량|용량|매수|크기")
+_BEAD_GEL_RE = re.compile(r"비즈방향제|젤방향제|겔방향제|워터비즈|젤리방향제")
+_DIFFUSER_RE = re.compile(r"(?<!종이)(?<!페이퍼)(?<!고체)디퓨[저져]")
+_DIFFUSER_LIQUID_RE = re.compile(r"\d\s*ml(?!\s*\(\s*g)|스틱|리드|(?i:reed)", re.I)
+_ML_OR_G_RE = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*ml\s*\(\s*g\s*\)\s*$", re.I)   # 용량 "74ml(g)" (Naver's unit)
+_IMAGE_LABEL_ROW_RE = re.compile(r"^\s*([가-힣·\s]{2,12}?)\s*[/|:：]\s*(.+)$")
+
+
+def not_solid(spec_rows: Sequence[Mapping[str, Any]], notice_rows: Sequence[Mapping[str, Any]],
+              image_lines: Sequence[str]) -> str | None:
+    """A home scent's labelled rows that say it is a liquid or a gel (SCENT_PIECES; held `not_solid`) -> the row, else
+    None. `image_lines`: the description images' rows ("제 형 / 에멀션형(젤형)")."""
+    pairs = [(str(r.get("label") or ""), str(r.get("value") or ""), "spec") for r in spec_rows] \
+        + [(str(r.get("label") or ""), str(r.get("value") or ""), "notice") for r in notice_rows] \
+        + [(m.group(1), m.group(2), "image") for line in image_lines if (m := _IMAGE_LABEL_ROW_RE.match(str(line)))]
+    for label, value, where in pairs:
+        lab, val = re.sub(r"\s+", "", label), re.sub(r"\s+", "", value)
+        if _FORM_LABEL_RE.search(lab) and _NOT_SOLID_FORM_RE.search(val) and "고체" not in val:
+            return f"{where}: {label.strip()} {value.strip()}"[:200]
+        if _PART_LABEL_RE.search(lab) and (_BEAD_GEL_RE.search(val)
+                                           or _DIFFUSER_RE.search(val) and _DIFFUSER_LIQUID_RE.search(val)):
+            return f"{where}: {label.strip()} {value.strip()}"[:200]
+    return None
 _OWN_G_NOT_SCENT = re.compile(r"증정|추가|사은|오일|샘플|[x×*]\s*\d", re.I)
 # a pack's piece: the weight the count follows ("570gx3개", "630gX3개", "570g 2개", "630g (6EA/BOX)"), or the one
 # weight beside a count of its own ("630g ... 1+1+1 총3개", "1+1+1 ... 150g"); never a total ("총 150g") nor an
@@ -2819,7 +2859,9 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
                                       # one piece's grams (a candle, 2026-12-06: the source of its sets)
                                       piece_g=PIECE_G.get(str(category_id)),
                                       # another item's rows: not this product's (2026-11-28, the owner's yes)
-                                      other_item=OTHER_ITEMS.get(str(category_id)))
+                                      other_item=OTHER_ITEMS.get(str(category_id)),
+                                      # a flat home scent's "PACKAGE SIZE : 150 x 200 (mm)" (2026-12-11)
+                                      two_sides=str(category_id) in SCENT_PIECES)
     pair = row.get("pair_of")                        # a pair of shoes: its pair's weight alone (2026-11-27)
     if pair:
         texts = [" / ".join(v.get("options_ko") or []) for v in ov["variants"]]
@@ -2915,6 +2957,8 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
             if made:
                 v["package"] = {**v["package"], "product_weight_g": made}
                 taken["product_weight_g"] = taken.get("product_weight_g", 0) + 1
+    if str(category_id) in SCENT_PIECES:
+        _scent_size_floor(ov, facts)
     _over_package(ov, row, profile, title, texts, counts,
                   typed_lines + [f"{r.get('label') or ''} {r.get('value') or ''}" for r in spec_rows_raw]
                   + [r if isinstance(r, str) else r[0] for rows in images for r in rows
@@ -2927,6 +2971,36 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
         return bind_notes
     return [{"code": "measures_from_images", "detail": ", ".join(
         f"{n} {c}/{len(ov['variants'])}" for n, c in sorted(taken.items()))}] + bind_notes
+
+
+# a flat home scent's stated size bounds its box from below (2026-12-11, the Home Scents pilot of 5): Raffineur
+# 9455050849's "본품 사이즈 | 100 x 140 mm" sachet sat in the sachet row's 130 x 90 mm default box, Honey Flamingo
+# 12697926979's "SACHET SIZE : 130 x 125 (mm)" too (its "PACKAGE SIZE : 150 x 200 (mm)" bag is the box, read as a
+# statement). One size stated (all its rows agree), two sides only: each default side at least that side + the wrap;
+# the height stays the row's; never a seller's value nor a statement.
+SCENT_WRAP_MM = 10
+
+
+def _scent_size_floor(ov: dict[str, Any], facts: dict[str, Any]) -> None:
+    sizes = {tuple(f["mm"][:2]) for f in facts.get("product_sizes") or [] if f.get("two_sides")}
+    if len(sizes) != 1:
+        return
+    size = sizes.pop()
+    quote = next(f for f in facts["product_sizes"] if f.get("two_sides"))
+    for v in ov["variants"]:
+        pkg = v.get("package") or {}
+        for field, side in zip(("package_length_mm", "package_width_mm"), size):
+            f = pkg.get(field) or {}
+            floor = round(side + SCENT_WRAP_MM)
+            if f.get("source") != "category_default" or "value" in f or floor <= (f.get("central") or 0):
+                continue
+            pkg[field] = {"value": {"min": floor, "max": floor}, "source": COMPOSED, "confidence": 2,
+                          "how": "the product's stated size + the wrap (a home scent's floor)",
+                          "parts": {"product_mm": side, "wrap_mm": SCENT_WRAP_MM},
+                          "quote": quote["quote"],
+                          "compared": {"value": f.get("central"), "source": "category_default", "confidence": 1}}
+        if pkg:
+            v["package"] = pkg
 
 
 def _pack_piece_facts(facts: dict[str, Any], row: dict[str, Any], title: str, v: dict[str, Any],
@@ -3994,6 +4068,12 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
            for e in (stated.get("gender") or {}).get("evidence") or []):
         # the 성별 row the title overrules shows what the product is (10714810361, 2026-11-27): 남녀공용
         shown_specs = [{**r, "value_ko": "남녀공용"} if r.get("label_ko") == "성별" else r for r in shown_specs]
+    if str(category.get("id")) in SCENT_PIECES:
+        # Naver's picklist unit "ml(g)" on a solid home scent is its weight (2026-12-11, the Home Scents pilot of 5:
+        # Raffineur 9455050849 용량 "74ml(g)", its label "중량 | 74g", a zeolite sachet, shown "Capacity: 74ml(g)")
+        shown_specs = [{**r, "label_ko": "중량", "value_ko": m.group(1) + "g"}
+                       if r.get("label_ko") == "용량" and (m := _ML_OR_G_RE.match(str(r.get("value_ko") or "")))
+                       else r for r in shown_specs]
     notes += checked["notes"]
     if ov.get("axes_repeated"):                     # Amazon's two axes saying one thing: the agreeing rows (C56)
         notes.append({"code": "axes_repeated", "detail": ov["axes_repeated"]})
@@ -4179,6 +4259,11 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                                 specs.get("specs") or [], (details.get("notice") or {}).get("items") or [],
                                 [r for rows in image_rows(images_text if current(images_text, line) else None)
                                  for r in rows], (cleaned["text"] or "").splitlines())
+    # a home scent that is a liquid or a gel by its rows (not_solid above; the Home Scents pilot of 5, 2026-12-11)
+    if str(category.get("id")) in SCENT_PIECES and (solid_said := not_solid(
+            specs.get("specs") or [], (details.get("notice") or {}).get("items") or [],
+            [r for rows in image_rows(images_text if current(images_text, line) else None) for r in rows])):
+        held.append({"code": "not_solid", "detail": solid_said})
     if fire:
         notes.append({"code": "fire_starters_removed", "detail": "; ".join(
             f"{e['where']}: {e['text']}" for e in fire["evidence"])[:200]})

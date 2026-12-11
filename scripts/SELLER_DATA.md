@@ -197,6 +197,13 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
   (`transform._OWN_G_NOT_SCENT`, a pack's piece `_ADD_ON_SCENT`); a piece of one digit of grams too ("(8gx5개)" PRESH
   11489761520 -> 8 g a sachet, ", 3g, 5개" Lumie 12305565236 -> 3 g a tag; `transform._OWN_G_SCENT`,
   `_PIECE_TIMES_SCENT`); a gift, an add-on, an oil or a sample still not. The candles' rows unchanged.
+- A home scent's two stated sides (the Home Scents pilot of 5, 2026-12-11): "PACKAGE SIZE : 150  x 200 (mm)" (Honey
+  Flamingo 12697926979) -> the box's length and width; "본품 사이즈 | 100  x 140 mm" (Raffineur 9455050849) -> the
+  default box at least the piece + 10 mm (`description_measures._TWO_SIDES_RE`, `transform._scent_size_floor`).
+- A home scent's labelled rows saying liquid or gel (the Home Scents pilot of 5, 2026-12-11): "제 형 / 에멀션형(젤형)",
+  "제품명 / 아로니카센티드비즈방향제" (Aronica 12373884160, titled "고체 200g"), spec 구성 "디퓨저, 스틱" / notice
+  "디퓨저 500ml & 사쉐 15g" (Lemier 11697687030) -> held `not_solid` (`transform.not_solid`; never prose, a 종이디퓨저,
+  a 제형 also saying 고체). Naver's picklist 용량 "74ml(g)" there -> shown 중량 "74g" (Raffineur 9455050849).
 - A box under its label (Honey Flamingo, 2026-12-10, the Sculptural 100 review): "PACKAGE" alone over "138  x 81  x 40
   (mm)" (8895581188, its pack of 7 inside) and "105  x 105  x 77 (mm)" (13762507811) -> the package's three sides, kept
   whole on a pack (`description_measures._labelled_box`, kind packed; candles only). Not "PACKAGE" over "기본패키지" or
@@ -309,6 +316,9 @@ Code: `transform.options_and_variants`.
   (`transform._colours_only`).
 - A note about the packaging in an axis name ("색상 (쇼핑백 랜덤 출고)", 13076632750, 2026-11-30: the shopping bag's
   colour is random, the device's two are named) leaves the name and holds nothing (`transform._PACKAGING_NOTE_RE`).
+- A seller's promotion in an axis name ("향기 선택 (2개 이상 구매시 할인)", Raffineur 9455050849, 2026-12-11: the Naver
+  store's multi-buy discount, shown "Scent (Discount on 2+ pcs)") leaves the name (`transform._PROMO_NOTE_RE`:
+  할인, N개 이상 구매, 무료배송, 적립, 쿠폰 in a bracket).
 - A model number with a letter and without it sold side by side ("Coolshot 20i" / "Coolshot 20", Nikon 5535728774,
   2026-11-30): the letter is no title word of one variant (`spec_variants._model_suffix`); a colour inside a model
   word of the 모델명 row ("블랙이글", Welsense 13430456197) is no colour (`spec_variants.title_one_variant`'s `model`).

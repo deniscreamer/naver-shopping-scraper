@@ -926,7 +926,7 @@ or a refill's own grams count as the product's ("포푸리 백 100g (리필용)"
 as on the candles' row (`transform._OWN_G_NOT_SCENT`, `_ADD_ON_SCENT`; a gift, an add-on, an oil, a sample or a count
 still never); the title's and the variant's readers there take a piece of one digit of grams too ("(8gx5개)" PRESH
 11489761520 -> 8 g, ", 3g, 5개" Lumie 12305565236 -> 3 g; `transform._OWN_G_SCENT`, `_PIECE_TIMES_SCENT`, 2026-12-11, the
-review: they had billed a 5-pack as 5 x the kind's default piece). Packs: the row's `pack` block (above, "A multi-pack": light_g, comma_g, p, title_bare; max 24). Priced offline
+review: they had billed a 5-pack as 5 x the kind's default piece). Packs: the row's `pack` block (above, "A multi-pack": light_g, comma_g, p, title_bare; max 24). A flat piece's two sides (2026-12-11, the pilot of 5's review; `description_measures.read_rows(two_sides=True)`, `_TWO_SIDES_RE`): "PACKAGE SIZE : 150 x 200 (mm)" (Honey Flamingo 12697926979's zipper bag) is the box's length and width, a statement at confidence 4, the height the row's; "본품 사이즈 | 100 x 140 mm" / "SACHET SIZE : 130 x 125 (mm)" (Raffineur 9455050849) raises a default length or width to the side + 10 mm wrap (composed, confidence 2: `transform._scent_size_floor`, one size stated only); the A1 numbers unchanged (the stated size bounds a large sachet, 74 g / 14 x 10 cm, without moving every sachet's default). A row with no size word (Aronica's "비즈방향제 | 70mm x 85mm") gives nothing. Priced offline
 on the probe's boxes (probe.md "Price check", the eight pages): every smallest set $119-174, under the $185 cap, the
 probe moving a price $0-10; Lumie's tag counted as 2 is $124-134 for 10 where one tag a piece was $164.
 

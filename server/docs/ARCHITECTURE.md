@@ -448,6 +448,9 @@ surfaces.
   `parsers.parse_notice` comment.
 - A seller's regional fee can be text only, `deliveryInfo.differentialFeeByArea` ("제주 도서산간 10,000", "8000"),
   with `area2ExtraFee` / `area3ExtraFee` empty (seen 2026-11-06, 3 of 40 sets). -> `parsers._delivery` comment.
+- A 용량 spec row's picklist unit "ml(g)" ("74ml(g)") is volume or weight, the seller's choice unsaid; on a solid
+  home scent it is the weight (seen 2026-12-11, Raffineur 9455050849, its label "중량 74g"). -> `transform._ML_OR_G_RE`
+  comment.
 
 ### 13.4 Upstream restrictions
 

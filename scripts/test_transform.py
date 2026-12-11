@@ -3200,3 +3200,76 @@ def test_a_home_scents_pack_is_multiplied_up_to_the_rows_own_max():
     notes = transform._packs(ov, "사쉐방향제 18g x 25P 샤쉐", "50003356")
     assert [n["code"] for n in notes] == ["multi_pack", "multi_pack_large"] and "over 24" in notes[1]["detail"]
     assert ov["variants"][0]["package"]["product_weight_g"]["central"] == 15
+
+
+# ---- the Home Scents pilot of 5 (2026-12-11, job chouxcandles-50003356-20261211T100430Z): the real lines in
+# fixtures/candle_collected/, their sidecars in fixtures/candle_ocr/ -----------------------------------------------
+
+@pytest.mark.parametrize("pid, said", [
+    # Lemier's reed diffuser + sachet (50003356): spec 구성 "디퓨저, 스틱", notice "디퓨저 500ml & 사쉐 15g"
+    ("11697687030", "spec: 구성 디퓨저, 스틱"),
+    # Aronica's scented-bead jar (50002677), titled "고체 200g": its images' "제품명 / 아로니카센티드비즈방향제",
+    # "제 형 / 에멀션형(젤형)"
+    ("12373884160", "image: 제품명 아로니카센티드비즈방향제"),
+])
+def test_a_home_scent_that_is_a_liquid_or_gel_by_its_rows_is_held(pid, said):
+    """2026-12-11, the pilot's review: both were drafted in Home Scents (the owner 2026-12-06: solid only)."""
+    p = _choux_real(pid, paid=True)
+    assert p["status"] == "held"
+    assert {"code": "not_solid", "detail": said} in p["held"]
+
+
+@pytest.mark.parametrize("pid", ["9455050849", "12697926979"])
+def test_a_solid_sachet_naming_a_diffuser_or_ml_g_is_not_held(pid):
+    """Raffineur's kraft sachet ("... 종이방향제 사쉐 ... 디퓨저", 용량 "74ml(g)"), Honey Flamingo's heart sachet."""
+    assert _choux_real(pid, paid=True)["status"] == "ready"
+
+
+@pytest.mark.parametrize("spec, notice, image, said", [
+    ([], [], ["제 형 / 에멀션형(젤형)"], "image: 제 형 에멀션형(젤형)"),
+    ([], [{"label": "표시사항(용도 및 제형)", "value": "실내용, 액체형"}], [], "notice: 표시사항(용도 및 제형) 실내용, 액체형"),
+    ([], [{"label": "표시사항(중량·용량·매수·크기)", "value": "디퓨저 500ml & 사쉐 15g"}], [],
+     "notice: 표시사항(중량·용량·매수·크기) 디퓨저 500ml & 사쉐 15g"),
+    ([], [], ["중량 / 디퓨저500ML/사쉐15G"], "image: 중량 디퓨저500ML/사쉐15G"),
+    # kept: a plaster's oil vial beside its solid form, a paper diffuser, a picklist ml(g), the seller's other
+    # products in prose
+    ([], [], ["제형 / 고체, 오일"], None),
+    ([{"label": "구성", "value": "퍼퓸 사쉐, 종이디퓨저 스틱"}], [], [], None),
+    ([{"label": "용량", "value": "74ml(g)"}], [], [], None),
+    ([], [], ["더 강한 발향을 원하신다면 센티드 디퓨저,스프레이 등"], None),
+])
+def test_not_solid_reads_labelled_rows_only(spec, notice, image, said):
+    assert transform.not_solid(spec, notice, image) == said
+
+
+def test_a_sellers_discount_note_leaves_the_option_name():
+    """Raffineur 9455050849 "향기 선택 (2개 이상 구매시 할인)" was shown "Scent (Discount on 2+ pcs)": the Naver store's
+    multi-buy discount, not ours (2026-12-11)."""
+    p = _choux_real("9455050849", paid=True)
+    assert [o["name_ko"] for o in p["product"]["options"]] == ["향기 선택"]
+    assert transform._axis_name("컬러 (무료배송)") == "컬러"
+    assert transform._axis_name("사이즈 (S/M/L)") == "사이즈 (S/M/L)"
+
+
+def test_a_solid_home_scents_ml_g_row_is_its_weight():
+    """Raffineur 9455050849 용량 "74ml(g)" (Naver's picklist unit), its label "중량 | 74g": shown 중량 74g, not
+    "Capacity: 74ml(g)" on a zeolite sachet (2026-12-11)."""
+    rows = [(r["label_ko"], r["value_ko"]) for r in _choux_real("9455050849", paid=True)["product"]["specs"]]
+    assert ("중량", "74g") in rows and not [r for r in rows if r[0] == "용량"]
+
+
+@pytest.mark.parametrize("pid, sides, source", [
+    # "PACKAGE SIZE : 150  x 200 (mm)", its zipper bag: the box (was the sachet row's 130 x 90)
+    ("12697926979", (200, 150, 20), "description_image"),
+    # "본품 사이즈 | 100  x 140 mm": the default box raised to the sachet + 10 mm wrap, the height the row's
+    ("9455050849", (150, 110, 20), transform.COMPOSED),
+])
+def test_a_flat_home_scents_stated_size_sets_its_box(pid, sides, source):
+    """2026-12-11, the Home Scents pilot of 5: two sides read under a size or package word (read_rows two_sides)."""
+    for v in _choux_real(pid, paid=True)["product"]["variants"]:
+        pk = v["package"]
+        got = tuple((pk[f].get("value") or {}).get("max", pk[f].get("central"))
+                    for f in ("package_length_mm", "package_width_mm", "package_height_mm"))
+        assert got == sides
+        assert pk["package_length_mm"]["source"] == source
+        assert pk["package_height_mm"]["source"] == "category_default"

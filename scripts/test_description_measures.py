@@ -2625,3 +2625,17 @@ def test_a_box_under_a_gift_package_heading():
     assert D._labelled_box(rows, 2) == [220, 175, 70]
     assert D._labelled_box(["4.선물패키지", "2개 구성", "가로22×세로17.5x높이7(cm)"], 2) is None   # a digit between
     assert D._labelled_box(["3.성냥", "성냥이 들어있습니다.", "가로5.5×세로3.5x높이3.5 (cm)"], 2) is None
+
+
+def test_a_flat_pieces_two_sides_are_read_under_a_size_word_only():
+    """2026-12-11, the Home Scents pilot of 5 (read_rows two_sides: transform's SCENT_PIECES): Honey Flamingo
+    12697926979 "SACHET SIZE : 130  x 125 (mm)" / "PACKAGE SIZE : 150  x 200 (mm)", Raffineur 9455050849 "본품 사이즈 |
+    100  x 140 mm"; a bare "70mm x 85mm" (Aronica's jar, no size word) and the off default give nothing."""
+    rows = [["SACHET SIZE : 130  x 125 (mm)", "PACKAGE SIZE : 150  x 200 (mm)", "본품 사이즈 | 100  x 140 mm",
+             "CLEAN | 8.5cm | 비즈방향제 | 70mm x 85mm", "사이즈 12 x 9 cm"]]
+    f = D.read_rows(rows, two_sides=True)
+    assert [b["mm"] for b in f["packed_boxes"]] == [[200, 150]]
+    assert [s["mm"] for s in f["product_sizes"]] == [[130, 125], [140, 100], [120, 90]]
+    assert D.guess(f)["package_length_mm"]["value"]["max"] == 200 and "package_height_mm" not in D.guess(f)
+    off = D.read_rows(rows)
+    assert not off["packed_boxes"] and not off["product_sizes"]

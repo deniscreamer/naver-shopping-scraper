@@ -347,6 +347,11 @@ _TRIPLE_RE = re.compile(_AXIS + _NUM + r"\s*" + _UNIT + "?" + _AFTER + r"\s*[x×
                         + "?" + _AFTER + r"\s*[x×X*]\s*" + _AXIS + _NUM + r"\s*(cm|mm|inch|인치|in\b|\")?", re.I)
 # no unit: cm; "Item Package Dimensions L x W x H | 48.2 x 12.7 x 8.5 inches" (typed, 10639350746); the last number
 # without a unit takes an inch unit of the first ones ("15인치 x 16인치 x 34"), else cm as before
+# a flat piece's two sides with a unit, no third (2026-12-11, the Home Scents pilot of 5): Honey Flamingo 12697926979
+# "SACHET SIZE : 130  x 125 (mm)" / "PACKAGE SIZE : 150  x 200 (mm)" (its zipper bag), Raffineur 9455050849 "본품 사이즈
+# | 100  x 140 mm"; read only under a size or package word (read_rows `two_sides`)
+_TWO_SIDES_RE = re.compile(r"(?<![\d.,x×X*])(\d{1,3}(?:\.\d)?)\s*(mm|cm)?\s*[x×X*]\s*(\d{1,3}(?:\.\d)?)\s*\(?\s*(mm|cm)\s*\)?"
+                           r"(?!\s*[x×X*]\s*\d)", re.I)
 _SIDE_RE = re.compile(_NUM + r"\s*cm\s*\(?\s*(?:세로|가로|폭|높이|길이|깊이)", re.I)   # 91cm(세로)*31cm(폭)*40cm(가로)
 _LENGTH_CELL = re.compile(r"길\s*[이o치]|length|[같집]\s*[이에]\s*\(?\s*(?:i?nch|인치)", re.I)   # "립같이(inch)",
                                                                                          # "집이(nch)" (2026-11-11)   # OCR's 길이: "길o(inch)", "길치(인치)" (13462928946)
@@ -1055,7 +1060,8 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
               own_g: tuple[float, float] | None = None,
               own_item_g: tuple[float, float] | None = None,
               piece_g: tuple[float, float] | None = None,
-              other_item: re.Pattern[str] | None = None) -> dict[str, Any]:
+              other_item: re.Pattern[str] | None = None,
+              two_sides: bool = False) -> dict[str, Any]:
     """Facts from the OCR rows of each image (the core's, plus the profile's parts when one is given). A row is its
     text, or (text, OCR confidence): a row read below NUMBER_CONF gives no single value (a box, a set / product
     weight or size, the container's), only its words and the items' weights and lengths (an item's value is held
@@ -1068,7 +1074,9 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
     W / H / D cells (_AXIS_CELLS), and a typed label line is joined to its value line (joined_lines). own_item_g: the
     band of a category of OWN_ITEM (a travel cover, 2026-11-28): its own weight read in grams too (_labelled_grams).
     other_item: the category's other-item words (OTHER_ITEMS): a row that, or one of the 3 rows above which, names
-    one gives no own weight on any path (the core's kg row, own_g, own_item_g) and no product size (_names_other)."""
+    one gives no own weight on any path (the core's kg row, own_g, own_item_g) and no product size (_names_other).
+    two_sides: a flat piece's "W x H (mm)" under a size word (transform: a home scent, SCENT_PIECES, 2026-12-11) is read too, a
+    package's as a box of two sides (its height stays the default's), a product's as its two sides (_TWO_SIDES_RE)."""
     facts: dict[str, Any] = {k: [] for k in KEYS}
     typed = joined_lines(typed) if typed and (long_units or own_g) else typed   # own_g: "무게" over "6.5파운드"
     p = profile
@@ -1121,6 +1129,13 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                     and (box := _labelled_box(rows, i)):                  # "PACKAGE" over "138 x 81 x 40 (mm)"
                 facts["packed_boxes"].append({**where, "quote": f"{rows[i - 1]}{sep}{row}"[:200], "mm": box,
                                               "labelled": True, **({} if sure else {"weak": True})})
+                continue
+            if two_sides and sure and not triple and not other and (pair := _TWO_SIDES_RE.search(row)) \
+                    and (_PACKED_WORD.search(row) or _SIZE_WORD.search(row)):
+                two_mm = sorted((_num(pair.group(k)) * (10 if (pair.group(2) or pair.group(4)).lower() == "cm" else 1)
+                             for k in (1, 3)), reverse=True)
+                facts["packed_boxes" if _PACKED_WORD.search(row) else "product_sizes"].append(
+                    {**where, "mm": two_mm, "two_sides": True})
                 continue
             if packed := _PACKED_WORD.search(row):
                 if kgs:

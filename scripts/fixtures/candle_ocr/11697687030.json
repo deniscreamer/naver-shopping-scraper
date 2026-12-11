@@ -1,0 +1,559 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 332115,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_286/17441859230595FAAN_JPEG/p-11643385941-s-1-A-0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "향기,그 순간의 기억",
+       "y": 111
+      },
+      {
+       "conf": 0.933,
+       "text": "LUMIE PERFUME",
+       "y": 179
+      },
+      {
+       "conf": 0.992,
+       "text": "DIFFUSER & SACHET SET",
+       "y": 315
+      },
+      {
+       "conf": 0.914,
+       "text": "A scent that will heal your daily libe",
+       "y": 459
+      },
+      {
+       "conf": 0.889,
+       "text": "LUMIE\"",
+       "y": 1013
+      },
+      {
+       "conf": 0.668,
+       "text": "RACRANCE TYE / perre dte",
+       "y": 1048
+      },
+      {
+       "conf": 0.877,
+       "text": "CITRUS",
+       "y": 1071
+      },
+      {
+       "conf": 0.872,
+       "text": "HERBWOODY / RASE/MUSR, CRDARWOOD",
+       "y": 1083
+      },
+      {
+       "conf": 0.994,
+       "text": "Sparkling / Citrus",
+       "y": 1103
+      },
+      {
+       "conf": 0.876,
+       "text": "정원 / of LUMIE Difr",
+       "y": 1106
+      },
+      {
+       "conf": 0.817,
+       "text": "HME DFUSER/ CTRUS HER WOODY",
+       "y": 1172
+      }
+     ],
+     "y0": 0,
+     "y1": 1528
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "CHECK POINT",
+       "y": 155
+      },
+      {
+       "conf": 0.579,
+       "text": "약인",
+       "y": 757
+      },
+      {
+       "conf": 0.869,
+       "text": "화학인",
+       "y": 864
+      }
+     ],
+     "y0": 1528,
+     "y1": 2963
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.857,
+       "text": "LUMIE' / LUMIE\"",
+       "y": 386
+      },
+      {
+       "conf": 0.546,
+       "text": "RAGRANCE TYPE / BNCAANTE TVPE",
+       "y": 419
+      },
+      {
+       "conf": 0.654,
+       "text": "CITRUS / TOP/ LMON UCAYTTS",
+       "y": 441
+      },
+      {
+       "conf": 0.924,
+       "text": "WHTE / HERBWOODY",
+       "y": 449
+      },
+      {
+       "conf": 0.727,
+       "text": "RASE/MUSR, CENARU",
+       "y": 454
+      },
+      {
+       "conf": 0.853,
+       "text": "Sparkling Citrus / Sparkling Citrus / 몸의 정원",
+       "y": 450
+      },
+      {
+       "conf": 0.975,
+       "text": "Sweet Floral",
+       "y": 474
+      },
+      {
+       "conf": 0.917,
+       "text": "정원",
+       "y": 1024
+      },
+      {
+       "conf": 0.886,
+       "text": "LUMIE\"",
+       "y": 1211
+      },
+      {
+       "conf": 0.869,
+       "text": "LUMIE\"",
+       "y": 1230
+      },
+      {
+       "conf": 0.678,
+       "text": "HORL / Sparkling / Citrus / 몸의정원",
+       "y": 1269
+      },
+      {
+       "conf": 0.745,
+       "text": "RANE /SANT",
+       "y": 1293
+      },
+      {
+       "conf": 0.925,
+       "text": "Sparkling Citrus",
+       "y": 1301
+      }
+     ],
+     "y0": 2963,
+     "y1": 4542
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.961,
+       "text": "“기분 좋은 청량감\"",
+       "y": 143
+      },
+      {
+       "conf": 0.967,
+       "text": "르미에 디퓨저",
+       "y": 201
+      },
+      {
+       "conf": 0.994,
+       "text": "스파클링 시트러스",
+       "y": 267
+      },
+      {
+       "conf": 0.997,
+       "text": "에너지가 넘치는 분위기를 연출",
+       "y": 625
+      },
+      {
+       "conf": 0.996,
+       "text": "해,기분 전환을 할 때 사용하기",
+       "y": 657
+      },
+      {
+       "conf": 0.97,
+       "text": "좋습니다.향곳하면서도 청감이",
+       "y": 690
+      },
+      {
+       "conf": 0.953,
+       "text": "있어 많은 사람들이 좋아하는 향",
+       "y": 726
+      },
+      {
+       "conf": 0.975,
+       "text": "기 중 하나 입니다.",
+       "y": 759
+      },
+      {
+       "conf": 0.966,
+       "text": "LUMIE",
+       "y": 1065
+      }
+     ],
+     "y0": 4542,
+     "y1": 6013
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.96,
+       "text": "“우아하고 세련된 향”",
+       "y": 177
+      },
+      {
+       "conf": 0.929,
+       "text": "르미에 퍼품사쉐",
+       "y": 241
+      },
+      {
+       "conf": 0.985,
+       "text": "봄의 정원",
+       "y": 306
+      },
+      {
+       "conf": 0.997,
+       "text": "꽃의 부드럽고 우아한 향과 나무",
+       "y": 651
+      },
+      {
+       "conf": 0.99,
+       "text": "의 깊고 따뜻한 향이 조화를 이",
+       "y": 683
+      },
+      {
+       "conf": 0.989,
+       "text": "루는 은은하면서도 관능적인 매",
+       "y": 720
+      },
+      {
+       "conf": 0.988,
+       "text": "력을 전달 하는 고급스러운 향기",
+       "y": 753
+      },
+      {
+       "conf": 0.996,
+       "text": "입니다.",
+       "y": 786
+      },
+      {
+       "conf": 0.958,
+       "text": "몸의",
+       "y": 939
+      },
+      {
+       "conf": 0.99,
+       "text": "정원",
+       "y": 1003
+      },
+      {
+       "conf": 0.844,
+       "text": "봄의정원",
+       "y": 1136
+      }
+     ],
+     "y0": 6013,
+     "y1": 7502
+    },
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "제품정보",
+       "y": 80
+      },
+      {
+       "conf": 0.975,
+       "text": "구성 / 르미에 디퓨저+퍼품사쉐 봄의 정원",
+       "y": 199
+      },
+      {
+       "conf": 0.983,
+       "text": "품목 / 방향제",
+       "y": 288
+      },
+      {
+       "conf": 0.992,
+       "text": "용도 / 일반(실내공간용),자동차(실내용)",
+       "y": 378
+      },
+      {
+       "conf": 0.991,
+       "text": "신고번호 / CB21-12-1976/CB23-12-2041",
+       "y": 468
+      },
+      {
+       "conf": 1.0,
+       "text": "제조국",
+       "y": 556
+      },
+      {
+       "conf": 0.973,
+       "text": "대한민국/주식회사 아이엠캔들",
+       "y": 575
+      },
+      {
+       "conf": 0.999,
+       "text": "제조사",
+       "y": 586
+      },
+      {
+       "conf": 0.987,
+       "text": "상담실 / 032-817-4537",
+       "y": 666
+      },
+      {
+       "conf": 0.967,
+       "text": "소재지 / 인천시 남동구 남동서로 236번길 13 1F",
+       "y": 756
+      },
+      {
+       "conf": 0.989,
+       "text": "중량 / 디퓨저500ML/사쉐15G",
+       "y": 846
+      },
+      {
+       "conf": 0.993,
+       "text": "본 제품은 공정거래위원회 고시 소비자 분쟁 해결 기준에",
+       "y": 948
+      },
+      {
+       "conf": 0.954,
+       "text": "의거 교환 또는 보상 받으실 수 있습니다.",
+       "y": 987
+      },
+      {
+       "conf": 0.999,
+       "text": "사용상의 주의사항",
+       "y": 1140
+      },
+      {
+       "conf": 0.961,
+       "text": "·사용하기전에표시사항을확인하시오",
+       "y": 1234
+      },
+      {
+       "conf": 0.876,
+       "text": "·내용물이 눈에 닿지않도록 하시오.",
+       "y": 1272
+      },
+      {
+       "conf": 0.91,
+       "text": "·내용물이눈이나피부에 접촉되지않도록 하시오.",
+       "y": 1307
+      },
+      {
+       "conf": 0.981,
+       "text": "밀폐된공간에서사용시환기를충분히하시오",
+       "y": 1346
+      },
+      {
+       "conf": 0.958,
+       "text": "·표시사항에기재된제품의용도외에는사용하지 마시오",
+       "y": 1380
+      },
+      {
+       "conf": 0.955,
+       "text": "·화기를가까이하지마시오",
+       "y": 1417
+      },
+      {
+       "conf": 0.961,
+       "text": "·직사광선이나열기에노출시키지마시오",
+       "y": 1455
+      },
+      {
+       "conf": 0.919,
+       "text": "·화재 가능성이 있으니주의하시오",
+       "y": 1492
+      },
+      {
+       "conf": 0.96,
+       "text": "·용기를떨어뜨리는등충격을가하지마시오",
+       "y": 1529
+      },
+      {
+       "conf": 0.962,
+       "text": "·넘어지거나기울어진상태로사용하지마시오",
+       "y": 1567
+      },
+      {
+       "conf": 0.931,
+       "text": "·제품의용기를억지로 분리하거나강한충격을 가하지마시오.",
+       "y": 1604
+      },
+      {
+       "conf": 0.938,
+       "text": "·화기 또는열기가없는곳에보관하시오",
+       "y": 1638
+      },
+      {
+       "conf": 0.943,
+       "text": "·직사광선을피해서늘한곳에 보관하시오",
+       "y": 1675
+      },
+      {
+       "conf": 0.922,
+       "text": "·뚜껑으로불을끄지마시오",
+       "y": 1713
+      },
+      {
+       "conf": 0.969,
+       "text": "·제품을임의로변경하거나재사용하지마시오",
+       "y": 1752
+      }
+     ],
+     "y0": 7502,
+     "y1": 9346
+    },
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "응급처치",
+       "y": 64
+      },
+      {
+       "conf": 0.951,
+       "text": "·내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시오.",
+       "y": 158
+      },
+      {
+       "conf": 0.909,
+       "text": "·피부에 묻으면 다량의 물과 비누로씻으시오",
+       "y": 193
+      },
+      {
+       "conf": 0.933,
+       "text": "·눈에 들어갔을 때는 즉시씻어내시오",
+       "y": 231
+      },
+      {
+       "conf": 0.887,
+       "text": "눈이나 피부에 묻으면 깨끗한 물로 씻고 이상이 있을 경우 의사와 상의하시오.",
+       "y": 269
+      },
+      {
+       "conf": 0.922,
+       "text": "·흡입하여 호흡이 어려워지면,신선한공기가있는곳으로 이동하여 호흡하기쉬운자세로",
+       "y": 304
+      },
+      {
+       "conf": 0.948,
+       "text": "안정을 취하시오.",
+       "y": 333
+      }
+     ],
+     "y0": 9346,
+     "y1": 9867
+    }
+   ],
+   "status": "read",
+   "width": 945
+  },
+  {
+   "bytes": 294415,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_7/1744185923056d67Tq_JPEG/p-11643385941-s-1-A-1.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 400304,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_166/1744185923059Be7M1_JPEG/p-11643385941-s-1-A-2.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 489916,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_11/17441859231845nTw3_JPEG/p-11643385941-s-1-A-3.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 311079,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_40/1744185923057CRGKA_JPEG/p-11643385941-s-1-A-4.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 333057,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_189/1744185923129I4w7U_JPEG/p-11643385941-s-1-A-5.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 280289,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_22/1744185923058f10yW_JPEG/p-11643385941-s-1-A-6.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 208887,
+   "height": 1134,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_48/17441859230577j7St_JPEG/p-11643385941-s-1-A-7.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  },
+  {
+   "bytes": 143169,
+   "height": 795,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250409_55/1744185923053pcyM8_JPEG/p-11643385941-s-1-A-8.jpg",
+   "slices": [],
+   "status": "stitched",
+   "width": 945
+  }
+ ],
+ "key": "chouxcandles:naver:500016181:11697687030",
+ "links_sha256": "f25c5212fb0fd68b165b7330f249012b0a744abcc9aeb9ef33fe6c623539922f",
+ "product_id": "11697687030",
+ "seconds": 11.6,
+ "skipped": []
+}
