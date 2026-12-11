@@ -874,6 +874,26 @@ moved, 718 variants: 22 products / 700 variants lighter (400 g -> 195-340 g), 3 
 (6708429357 200 -> 545 g, 10 variants, now boxed 170 x 150 x 100 and placed in Gifts; 12256725771 400 -> 410 g, 7;
 4564330932 400 -> 585 g, 1). In the store: 23 published (20 active, 3 drafts: 10609540789, 11282571442,
 12256725771), 1 withdrawn (12253799863), 1 not in the store (4564330932): not resent, the owner decides.
+Since 2026-12-11 (the Gifts pilot review) the parts are read in more shapes (`set_parts`): several on one row with
+their sides ("사이즈/용량 캔들5*5*4.5cm/53g 글라스돔 10*10*9.5cm/251g", 12426503876) or one a row ("신부님 4.0cm X 3cm
+X 5.6cm / 28g"), each keeping its sides (`mm`); a name before its grams and sizes ("미니 캐니스터 캔들(럭키참)90g
+폭6cm", "클로버 캔들 / 60g폭5cm"; never a 세트 row); a heading "brand / name" over "Size." and "Weight. / 140g"
+(9430649140). A part named by the candle word alone ("캔들") is the "+" piece that names a candle no other part names
+(`_set_match`). A summed set's default box is at least its largest stated part + 15 mm a side (`_set_box_floor`, raise
+only: the glass dome's 95 mm -> 110 mm high). A jar in a seller's set with every part weighed (exactly one part names
+a vessel) weighs its wax + its vessel (`jar_measures`) + the other parts, in the seller's set's box, not the jar's
+(`_jar_set_rest`, `picked_by: jar_and_parts`: 11457589242 90 + 38 + 60 g, 188 / 338 g, was the canister alone 128 /
+278 g in 75 mm); a set whose sum leaves the row's bands is read as if no parts were found (its stated piece, 2026-12-11).
+A row whose sided cells name a variant's choice or its packaging (단품, 포함, 박스, 패키지, 옵션, 타입, "향 A") gives no
+parts (`_PART_OPTION_NAME`, 2026-12-11: the candle alone vs. with its gift box, scent A vs. B, are no two-part set). A part no page weighs (a keyring, a ceramic plate) is left out. A piece's "용량" alone over "약 45g"
+is its weight (the "g" required: a 용량 is often ml; `_PIECE_VOL_HEAD`, Siwolhyang's typed label-over-value block),
+and a numbered gift package heading ("4.선물패키지"), a sentence without a digit, then "가로22×세로17.5x높이7(cm)" is
+the package's box like "PACKAGE" (`_labelled_box`, 10899136809: 220 x 175 x 70). At the change (a clone against the
+prepared state before it) 34 products moved, all published, not resent (the owner decides): 27 Siwolhyang figures by
+their 용량 (22 lighter, 140 -> 45-95 g or the mini's 50 -> 20-45 g; 7853302622, 9345623550, 9555586739 140 -> 165
+g; the taper 4801251021 55 -> 60 g; the 3 oz tin 9406349177 123 -> 111 g by its stated 75 g wax); sets 12426503876 250 ->
+304 g (110 mm high), 12437255725 250 -> 208 g, 9430649140 120 / 250 -> 260 g, 13912888123 250 -> 95 g, 11147543281 55
+-> 110 g, 11457589242 128 -> 188 g; 10899136809's box 170 x 150 x 100 -> 220 x 175 x 70.
 At the change 3 live products moved (9718342214 by its title's 630 g, 4826013542's 2-pack, 7738693152's "60g 2개"
 now a pack): not resent, the owner decides. The sides stay the
 kind's. At the change, 53 live products: 49 lighter (a 50 g candle 110 g), 4 heavier; 2 prices fell
@@ -885,11 +905,13 @@ $5-15, the rest unchanged (light candles bill by volume).
 폭8.5cm 높이7.5cm", "90g (용기 제외)"), so a jar's package was its wax + 100 g: Lumie's 630 g large jar billed as 730 g,
 about half of it. The row's `vessel` block (50003353) weighs the jar of the kinds it lists (container 100 g of packing,
 small_jar 70 g, seller_set 150 g only when its words name a vessel): package = wax + vessel + packing, the vessel
-`base_g + per_wax x wax` by its class, read from the title, the variant and the spec rows, in the block's order:
+`base_g + per_wax x wax` by its class, read from the title and the variant, else (2026-12-11, the Gifts pilot review)
+the spec rows too (PRESH 7738242337's 모델명 "통조림 캔들"; never a 브랜드 row "르미에" over a title's 홈캔들), in the
+block's order:
 
 | Class | Words | Vessel | Check |
 |---|---|---|---|
-| tin | 틴, 틴케이스, tin, 캐니스터 (Ohzeti's paint cans), 스틸, 깡통 | 25 g + 0.15 x wax | 240 g: 61 g |
+| tin | 틴, 틴케이스, 틴캔, tin, 캐니스터 (Ohzeti's paint cans), 스틸, 깡통, 통조림 (2026-12-11: PRESH's steel tins) | 25 g + 0.15 x wax | 240 g: 61 g |
 | ceramic | 도자기, 세라믹 | 80 g + 0.8 x wax | 370 g: 376 g |
 | thick_jar | 라지자 / 미듐자 / 스몰자 / 미니자, a glass lid, jar, 양키, 아이엠캔들, 르미에 (not its 컵캔들 / 홈캔들) | 90 g + 0.65 x wax | Yankee's 623 g Large Jar: 1.13-1.16 kg boxed, 10.7 x 10.7 x 16.8 cm (its retailers, read 2026-12-09) -> 1.21 kg, 10.5 x 16.4 cm |
 | glass (the default) | a plain tumbler, 컵캔들, 홈캔들, 텀블러 | 60 g + 0.45 x wax | Ein.D's 460 g in 7 x 13 cm: 267 g |
@@ -919,7 +941,15 @@ under its box's label row ("BOX SIZE" / "15cm x 15cm x 10cm"). A row naming its 
 theirs over the weight handed in (`jar_measures.design_wax`; "(확스 130)", a labelled wax closing its bracket, is
 grams; 2026-12-10: the 선인장 variants 130 g, 248 / 348 g in a 115 mm cube, were the page's 100 g, 205 / 305 in the
 shape's 99 x 74 x 74); a size whose own line states this wax is the jar's even under a fifth full (the plaster
-cactus stands above its pot: 18 % of its 10 cm cube); a package over 2.5 kg keeps its number and carries the flag
+cactus stands above its pot: 18 % of its 10 cm cube); a size labelled as the product's (사이즈, 크기, size, on its line
+or the label row above), the page's one size inside the limits, its line stating no other wax, that the wax fits
+in but fills under a fifth and at least a tenth of (`vessel.limits.floor_fill`), is a floor under the jar's shape:
+each side at least it, the vessel the class's for the wax that size holds by its shape (`jar_measures.floor_size`,
+`held_wax`; `size_from: stated_floor`, the sides confidence 2; 2026-12-11, the Gifts pilot review: Pepe Mood
+11864142184's glass pumpkin box "사이즈(cm) | 8.5 x 8.5 x 11.5", 95 g filling 16 %, 306 / 406 g in 130 x 100 x 100
+mm, was 198 / 298 g in 97 x 73 x 73; a stated whole keeps its vessel, a set's parts take no floor). At the change
+(table version 45, measured on a copy of the shop's 521 products) only the two products of the review moved: PRESH
+7738242337 441 / 541 -> 282 / 382 g, 198 x 88 x 66 -> 195 x 68 x 68 mm, and 11864142184. A package over 2.5 kg keeps its number and carries the flag
 `jar_heavy` to look at; a wax outside the limits keeps the kind's own packing and its raise (a 2 kg candle is never
 left at 750 g). 세로 is the height only where no 높이 is written (가로 x 세로 x 높이: a depth). A jar size word is a
 word of its own (미니자, 라지자캔들; never 미니 자몽, 라지 자스민). A seller's set of named parts weighs each part in the

@@ -1,0 +1,1903 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 1346509,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250419_290/1745067472280uDakb_JPEG/KakaoTalk_20250419_212116639_02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.534,
+       "text": "YaM IT / gmoo",
+       "y": 254
+      },
+      {
+       "conf": 0.986,
+       "text": "I Remarkable ride of the days",
+       "y": 414
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1645881,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250419_125/1745067641554B1gai_JPEG/KakaoTalk_20250419_212252454.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.53,
+       "text": "aey",
+       "y": 124
+      },
+      {
+       "conf": 0.609,
+       "text": "IMIV / qJno",
+       "y": 214
+      },
+      {
+       "conf": 0.993,
+       "text": "I Remarkable ride of the days",
+       "y": 456
+      },
+      {
+       "conf": 0.571,
+       "text": "ellarmo Caandle",
+       "y": 760
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 480060,
+   "height": 1276,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240714_179/1720938412886a5NLj_JPEG/51725583260930866_802370089.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.5,
+       "text": "TASTE / Teddar!",
+       "y": 11
+      },
+      {
+       "conf": 0.994,
+       "text": "SOME",
+       "y": 98
+      },
+      {
+       "conf": 0.578,
+       "text": "INKY VOURL SWIT TIME / Prentun fraaranee ols / Handaade",
+       "y": 121
+      },
+      {
+       "conf": 0.963,
+       "text": "SWEET",
+       "y": 117
+      },
+      {
+       "conf": 0.554,
+       "text": "ALL YOU NEED / Teudy / band candode",
+       "y": 150
+      },
+      {
+       "conf": 0.997,
+       "text": "cellarmoon candle",
+       "y": 752
+      }
+     ],
+     "y0": 0,
+     "y1": 1276
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 401052,
+   "height": 1263,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240714_110/1720938412917SY7tl_JPEG/522113969123628_560041361.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1263
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1028157,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_108/1698229118320EK3Fg_JPEG/KakaoTalk_20231025_113001082_12.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.764,
+       "text": "COTCBER",
+       "y": 358
+      },
+      {
+       "conf": 0.532,
+       "text": "D / 0 / 4",
+       "y": 388
+      },
+      {
+       "conf": 0.97,
+       "text": "10 / 11 / 12 / 13 / 14",
+       "y": 407
+      },
+      {
+       "conf": 0.794,
+       "text": "10 / 10 / 17 / 18 / 10 / 20 / 21",
+       "y": 422
+      },
+      {
+       "conf": 0.771,
+       "text": "23 / 24 / 20 / 20 / 27 / 28",
+       "y": 437
+      },
+      {
+       "conf": 0.81,
+       "text": "20 / 30 / 31",
+       "y": 451
+      },
+      {
+       "conf": 0.629,
+       "text": "CET KA TME",
+       "y": 484
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 704226,
+   "height": 892,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230731_71/1690740568805zXkfz_PNG/%EC%BA%A1%EC%B2%98.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "5",
+       "y": 12
+      },
+      {
+       "conf": 0.924,
+       "text": "orti****·22.07.13. | 신고",
+       "y": 34
+      },
+      {
+       "conf": 0.983,
+       "text": "컬러:브라운/향:스위트피/포장:손잡이 화이트box 포장(1개씩 개별포장)",
+       "y": 68
+      },
+      {
+       "conf": 0.981,
+       "text": "BEST / 세상에이게 무슨 일이죠",
+       "y": 106
+      },
+      {
+       "conf": 0.98,
+       "text": "사장님이 세심하게 디테일 하나하나 신경 쓴게 보입니다.",
+       "y": 133
+      },
+      {
+       "conf": 0.989,
+       "text": "01.첫번째 사진 보시다시피 같은 테디베어 모양의 캔들인데 타사의 캔들은 입꼬리 부분 모양까지 그대로 본 떠져서 너무 아쉬웠던 반면 셀",
+       "y": 158
+      },
+      {
+       "conf": 0.957,
+       "text": "라문 캔들은 사장님이 이 부분을 캐치해서 보완한게 보입니다.(타사를 비하 할 의도는 전혀 없습니다) 눈,코,입 모두 부족할 게 없네요.#찐",
+       "y": 187
+      },
+      {
+       "conf": 0.996,
+       "text": "테디베어스",
+       "y": 213
+      },
+      {
+       "conf": 0.991,
+       "text": "02.고객 주문 건수가 많을텐데 그럼에도 불구하고 손수 쪽지 메모를 남긴 걸 보니 재구매를 결심하게 됩니다.고객들은 작은 것 하나에도 감",
+       "y": 271
+      },
+      {
+       "conf": 0.95,
+       "text": "동합니다.심지어 캔들 너무 귀여원",
+       "y": 297
+      },
+      {
+       "conf": 0.978,
+       "text": "+선물용으로 구매한 아이인데 조만간 제 것도 다시 재구매 할 예정입니다.작은 세심함, 디테일한 정성이 들어간 캔들을 원한다면 셀라문에",
+       "y": 349
+      },
+      {
+       "conf": 0.927,
+       "text": "서 주문하세요소",
+       "y": 377
+      },
+      {
+       "conf": 0.805,
+       "text": "접기^",
+       "y": 415
+      },
+      {
+       "conf": 0.965,
+       "text": "타 업체의 테디베어캔들 / 셀라문캔들의 테디베어캔들",
+       "y": 422
+      }
+     ],
+     "y0": 0,
+     "y1": 892
+    }
+   ],
+   "status": "read",
+   "width": 1081
+  },
+  {
+   "bytes": 891131,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_192/1698228600346RhTor_JPEG/KakaoTalk_20231025_113001082_07.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.844,
+       "text": "December",
+       "y": 416
+      },
+      {
+       "conf": 0.697,
+       "text": "(2",
+       "y": 537
+      },
+      {
+       "conf": 0.852,
+       "text": "Tue / cellarmoon candle",
+       "y": 501
+      },
+      {
+       "conf": 0.606,
+       "text": "Wed / ohow",
+       "y": 585
+      },
+      {
+       "conf": 0.838,
+       "text": "Tlu / 3",
+       "y": 615
+      },
+      {
+       "conf": 0.994,
+       "text": "Fri",
+       "y": 634
+      },
+      {
+       "conf": 0.64,
+       "text": "2",
+       "y": 651
+      },
+      {
+       "conf": 0.84,
+       "text": "8",
+       "y": 657
+      },
+      {
+       "conf": 0.882,
+       "text": "did.",
+       "y": 796
+      },
+      {
+       "conf": 0.62,
+       "text": "ihinw",
+       "y": 817
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1174606,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_65/1698228338528j4gXq_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.96,
+       "text": "cellarmoon candle",
+       "y": 603
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1436108,
+   "height": 1530,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_226/1698228614774F8yAC_JPEG/KakaoTalk_20231025_113001082_08.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.841,
+       "text": "MEWMSWBRAM STAMP",
+       "y": 193
+      },
+      {
+       "conf": 0.972,
+       "text": "cellarmoon candle",
+       "y": 665
+      },
+      {
+       "conf": 0.646,
+       "text": "Sㄷo으-.-4±©-",
+       "y": 1181
+      },
+      {
+       "conf": 0.65,
+       "text": "00",
+       "y": 1223
+      }
+     ],
+     "y0": 0,
+     "y1": 1530
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1051392,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_275/1698229095823nTtnI_JPEG/KakaoTalk_20231025_113001082_06.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.971,
+       "text": "structlon",
+       "y": 24
+      },
+      {
+       "conf": 0.929,
+       "text": "ples. The",
+       "y": 42
+      },
+      {
+       "conf": 0.815,
+       "text": "drills,",
+       "y": 63
+      },
+      {
+       "conf": 0.977,
+       "text": "ding to",
+       "y": 87
+      },
+      {
+       "conf": 0.733,
+       "text": "OUIS",
+       "y": 128
+      },
+      {
+       "conf": 0.991,
+       "text": "ust too",
+       "y": 148
+      },
+      {
+       "conf": 0.847,
+       "text": "king.If it",
+       "y": 168
+      },
+      {
+       "conf": 0.994,
+       "text": "es.",
+       "y": 190
+      },
+      {
+       "conf": 0.892,
+       "text": "dab power.",
+       "y": 209
+      },
+      {
+       "conf": 0.995,
+       "text": "The only",
+       "y": 229
+      },
+      {
+       "conf": 0.877,
+       "text": "ige lines.",
+       "y": 248
+      },
+      {
+       "conf": 0.913,
+       "text": ",we're",
+       "y": 270
+      },
+      {
+       "conf": 0.972,
+       "text": "p down the / them, and she'll never",
+       "y": 242
+      },
+      {
+       "conf": 0.862,
+       "text": "ut I'n sure",
+       "y": 326
+      },
+      {
+       "conf": 0.609,
+       "text": "a purapuno / 'suopeur",
+       "y": 322
+      },
+      {
+       "conf": 0.751,
+       "text": "orrow. Can't imagine / odjeu",
+       "y": 373
+      },
+      {
+       "conf": 0.975,
+       "text": "cellarmoon candle",
+       "y": 495
+      },
+      {
+       "conf": 0.827,
+       "text": "21",
+       "y": 873
+      },
+      {
+       "conf": 0.582,
+       "text": "paumpa / o..",
+       "y": 874
+      },
+      {
+       "conf": 0.741,
+       "text": "w",
+       "y": 910
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1048330,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_174/1698228746996w1GTG_JPEG/KakaoTalk_20231025_113001082_04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.722,
+       "text": "'suoneutdaad",
+       "y": 71
+      },
+      {
+       "conf": 0.663,
+       "text": "cellamoon Caredle",
+       "y": 368
+      },
+      {
+       "conf": 0.952,
+       "text": "cellarmoon candle",
+       "y": 568
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 848103,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_211/1698228732462avBuh_JPEG/KakaoTalk_20231025_185324638.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.79,
+       "text": "cellar",
+       "y": 359
+      },
+      {
+       "conf": 0.96,
+       "text": "cellarmoon candle",
+       "y": 668
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1105728,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_130/16982286230412uL8w_JPEG/KakaoTalk_20231025_113001082_14.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.739,
+       "text": "pBueT",
+       "y": 872
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 392765,
+   "height": 1759,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_176/16982287944084hjXi_PNG/1_%EC%84%A4%EB%AA%85.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "Soywax / Premium fragrance oil / Handmade",
+       "y": 119
+      },
+      {
+       "conf": 0.996,
+       "text": "Cellarmoon candle studio",
+       "y": 251
+      },
+      {
+       "conf": 0.984,
+       "text": "cellarmoon / Teddy bear candle",
+       "y": 309
+      },
+      {
+       "conf": 0.943,
+       "text": "candle / Size. / W 6.5cm * H 9.5cm",
+       "y": 440
+      },
+      {
+       "conf": 0.995,
+       "text": "Weight. / 140g",
+       "y": 520
+      },
+      {
+       "conf": 0.961,
+       "text": "Color. / White, Vanilla, Beige, Butter,",
+       "y": 566
+      },
+      {
+       "conf": 0.99,
+       "text": "Pink, Brown",
+       "y": 603
+      },
+      {
+       "conf": 0.982,
+       "text": "Component. / 100% natural soywax, Beeswax,",
+       "y": 646
+      },
+      {
+       "conf": 0.982,
+       "text": "Premium fragrances oil",
+       "y": 682
+      },
+      {
+       "conf": 0.991,
+       "text": "Cellarmoon candle studio",
+       "y": 871
+      },
+      {
+       "conf": 0.998,
+       "text": "Cube candle",
+       "y": 934
+      },
+      {
+       "conf": 0.959,
+       "text": "Size. / W 5.8cm * H 5.5cm",
+       "y": 1098
+      },
+      {
+       "conf": 0.973,
+       "text": "Weight. / 120g",
+       "y": 1143
+      },
+      {
+       "conf": 0.976,
+       "text": "cel / Color. / White, Vanilla, Cream yellow,",
+       "y": 1189
+      },
+      {
+       "conf": 0.961,
+       "text": "Beige, Nude pink",
+       "y": 1225
+      },
+      {
+       "conf": 0.993,
+       "text": "llarmoon / Component. / 100% natural soywax, Beeswax,",
+       "y": 1231
+      },
+      {
+       "conf": 0.99,
+       "text": "Premium fragrances oil",
+       "y": 1303
+      },
+      {
+       "conf": 0.99,
+       "text": "candle",
+       "y": 1329
+      },
+      {
+       "conf": 0.983,
+       "text": "copyright ©Cellarmoon candle all right reserved.",
+       "y": 1641
+      }
+     ],
+     "y0": 0,
+     "y1": 1759
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1274853,
+   "height": 1779,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261204_231/179636560713665MPw_JPEG/%ED%96%A5_6%EA%B0%80%EC%A7%80_%ED%99%94%EC%9D%B4%ED%8A%B8_%EB%AA%A8%EB%91%90_%EC%82%AC%EC%9A%A9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "• / • / • / • / •",
+       "y": 65
+      },
+      {
+       "conf": 0.961,
+       "text": "향, 6가지 type",
+       "y": 143
+      },
+      {
+       "conf": 0.999,
+       "text": "1.블랑쉬",
+       "y": 332
+      },
+      {
+       "conf": 0.905,
+       "text": "Musk / #파우더리/화이트 로즈/알데하이드I향의 강도··O지속력·OO",
+       "y": 365
+      },
+      {
+       "conf": 0.985,
+       "text": "type / 은은하게 퍼지는 순수하고 고급스러운 비누향으로,알데하이드의 깨끗한",
+       "y": 415
+      },
+      {
+       "conf": 0.989,
+       "text": "비누노트와 화이트 머스크 향이 조화를 이루는 향",
+       "y": 466
+      },
+      {
+       "conf": 0.996,
+       "text": "2.페이지(교보문고향)",
+       "y": 600
+      },
+      {
+       "conf": 0.913,
+       "text": "#우디/유칼립투스/종이향/편백나무I향의 강도√·O지속력√OO",
+       "y": 652
+      },
+      {
+       "conf": 0.986,
+       "text": "Woody / 정신을 고양시키는'유칼립투스'와 치유와 위로의'편백나무'기반으로 조향",
+       "y": 668
+      },
+      {
+       "conf": 0.979,
+       "text": "type / 된 향.실제 책을 읽는 집중력을 고양시키기 위해 만들어진 향으로 새 책에서",
+       "y": 719
+      },
+      {
+       "conf": 0.966,
+       "text": "느껴지는 잔잔하면서 시원한 느낌의 나무 향",
+       "y": 780
+      },
+      {
+       "conf": 1.0,
+       "text": "3.피오니&블러쉬스웨이드",
+       "y": 885
+      },
+      {
+       "conf": 0.992,
+       "text": "#로즈&일랑일랑/바닐라/머스크|향의 강도 / 지속력",
+       "y": 935
+      },
+      {
+       "conf": 0.975,
+       "text": "화사하면서도 달달하고 향곳한 꽃향이 진하게 느껴지는 포근하고",
+       "y": 971
+      },
+      {
+       "conf": 0.981,
+       "text": "파우더리한 향",
+       "y": 1016
+      },
+      {
+       "conf": 1.0,
+       "text": "4.수선화",
+       "y": 1085
+      },
+      {
+       "conf": 0.901,
+       "text": "Floral / #수선화/로즈&자스민I향의 강도√O지속력·C",
+       "y": 1126
+      },
+      {
+       "conf": 0.99,
+       "text": "type / 수선화,로즈,자스민,오렌지 등의 향이 블랜딩된 플로럴 계열의 싱그러운 향",
+       "y": 1178
+      },
+      {
+       "conf": 0.935,
+       "text": "5.플라워 샵",
+       "y": 1253
+      },
+      {
+       "conf": 0.921,
+       "text": "#유칼립투스/로즈&자스민/우디I향의 강도···지속력·C",
+       "y": 1304
+      },
+      {
+       "conf": 0.985,
+       "text": "꽃시장에 온 듯한 기분좋은 꽃 향기와 풀내음이 조화를 이룬 향",
+       "y": 1341
+      },
+      {
+       "conf": 0.976,
+       "text": "집들이 선물용으로도 좋은 발향이 진한 그린 허브 계열의 생화 향",
+       "y": 1386
+      },
+      {
+       "conf": 0.992,
+       "text": "6.러브스펠",
+       "y": 1500
+      },
+      {
+       "conf": 0.924,
+       "text": "Fruity / #프루티/레드 애플/자스민/보랫빛I향의 강도···지속력··O",
+       "y": 1531
+      },
+      {
+       "conf": 0.993,
+       "text": "type / 빅토리아 시크릿 type으로,매혹적이면서 신비로운 느낌으로 사랑받",
+       "y": 1583
+      },
+      {
+       "conf": 0.985,
+       "text": "는 향으로,체리블라섬과 레드 애플의 조화로 시원하고 상콤달콤한 향",
+       "y": 1636
+      }
+     ],
+     "y0": 0,
+     "y1": 1779
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1201866,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250419_96/1745067595169RL2NC_JPEG/KakaoTalk_20250419_212116639_03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.768,
+       "text": "ar!",
+       "y": 64
+      },
+      {
+       "conf": 0.547,
+       "text": "Y01)",
+       "y": 121
+      },
+      {
+       "conf": 0.555,
+       "text": "mndle / fnan.",
+       "y": 150
+      },
+      {
+       "conf": 0.876,
+       "text": "te.",
+       "y": 162
+      },
+      {
+       "conf": 0.998,
+       "text": "L",
+       "y": 323
+      },
+      {
+       "conf": 0.977,
+       "text": "ays",
+       "y": 342
+      },
+      {
+       "conf": 0.997,
+       "text": "4",
+       "y": 467
+      },
+      {
+       "conf": 0.696,
+       "text": "IM",
+       "y": 481
+      },
+      {
+       "conf": 0.513,
+       "text": "PAA",
+       "y": 492
+      },
+      {
+       "conf": 0.602,
+       "text": "vnite. / wite.",
+       "y": 539
+      },
+      {
+       "conf": 0.533,
+       "text": "Fior Ue bopirctonqf yor lo / arc",
+       "y": 525
+      },
+      {
+       "conf": 0.554,
+       "text": "yen Candl",
+       "y": 600
+      },
+      {
+       "conf": 0.505,
+       "text": "wy",
+       "y": 726
+      },
+      {
+       "conf": 0.859,
+       "text": "Cellamooncandle",
+       "y": 717
+      },
+      {
+       "conf": 0.735,
+       "text": "Tar!",
+       "y": 840
+      },
+      {
+       "conf": 0.849,
+       "text": "Handaade",
+       "y": 908
+      },
+      {
+       "conf": 0.788,
+       "text": "rance all",
+       "y": 927
+      },
+      {
+       "conf": 0.888,
+       "text": "Prenlun / /Butter.",
+       "y": 948
+      },
+      {
+       "conf": 0.735,
+       "text": "Soywax / andle / belge.",
+       "y": 967
+      },
+      {
+       "conf": 0.768,
+       "text": "Teddy bear / Cube cal 1le/",
+       "y": 980
+      },
+      {
+       "conf": 0.868,
+       "text": "Peon",
+       "y": 1019
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1559979,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_200/1698229516345Qfo6T_JPEG/SE-26c0bc5c-6731-4d7e-8f1a-c9200f9f73d3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.82,
+       "text": "cellarmoom con",
+       "y": 149
+      },
+      {
+       "conf": 0.98,
+       "text": "reator s",
+       "y": 468
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2634197,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_243/1698229498530Wwx6V_JPEG/8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.602,
+       "text": "cllrmionCcandle",
+       "y": 870
+      },
+      {
+       "conf": 0.973,
+       "text": "cellarmoon candle",
+       "y": 1116
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2411791,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_73/1698229464376sri3y_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "FEBRUARY",
+       "y": 386
+      },
+      {
+       "conf": 1.0,
+       "text": "16",
+       "y": 400
+      },
+      {
+       "conf": 0.992,
+       "text": "WEDNESDAY",
+       "y": 481
+      },
+      {
+       "conf": 0.77,
+       "text": "cellamon candl",
+       "y": 913
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2838961,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_87/1698229431090QO6Qr_JPEG/6.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.835,
+       "text": "hat",
+       "y": 7
+      },
+      {
+       "conf": 0.648,
+       "text": "16 Tuit. 44",
+       "y": 31
+      },
+      {
+       "conf": 0.945,
+       "text": "2s Pommes,1944",
+       "y": 236
+      },
+      {
+       "conf": 1.0,
+       "text": "44",
+       "y": 319
+      },
+      {
+       "conf": 0.691,
+       "text": "adror / 2. / M",
+       "y": 335
+      },
+      {
+       "conf": 0.863,
+       "text": "Signe / en bas",
+       "y": 344
+      },
+      {
+       "conf": 0.938,
+       "text": "cellarmoon candle",
+       "y": 573
+      },
+      {
+       "conf": 0.579,
+       "text": " uSInS",
+       "y": 741
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 884668,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_120/1698229803749cWD2J_JPEG/KakaoTalk_20231025_113001082_10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "suppose.",
+       "y": 602
+      },
+      {
+       "conf": 0.862,
+       "text": "What /  that,",
+       "y": 635
+      },
+      {
+       "conf": 0.979,
+       "text": "the",
+       "y": 662
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 796905,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_234/1698229895896OJCth_JPEG/KakaoTalk_20231025_113001082.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.768,
+       "text": "cellarmom Candle",
+       "y": 460
+      },
+      {
+       "conf": 0.87,
+       "text": "cellamoon candle",
+       "y": 649
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2121053,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_44/1698229809857ipIGD_JPEG/KakaoTalk_20231025_113001082_09.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.705,
+       "text": "'Bunonung uos",
+       "y": 11
+      },
+      {
+       "conf": 0.716,
+       "text": "Sㄷo으--4+©ㄴㅈ",
+       "y": 214
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1532678,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_245/1698229948629uBwUL_JPEG/SE-ee7a9233-7480-469a-acc7-01c0a761832e.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.914,
+       "text": "holes in a line, then chisel out the remalning chunks",
+       "y": 0
+      },
+      {
+       "conf": 0.878,
+       "text": "btlween them.",
+       "y": 21
+      },
+      {
+       "conf": 0.708,
+       "text": "theholes wll be0.5tmapatt,andthelengthotthe total / Thopeouke tiing.The ll bitls1cm wlde",
+       "y": 27
+      },
+      {
+       "conf": 0.868,
+       "text": "(ut Is 11.4m.That's760 holes.And each one tates 160",
+       "y": 58
+      },
+      {
+       "conf": 0.789,
+       "text": "seconds to dtill. / Problem:The dtlls weten't designd tor constutlon",
+       "y": 85
+      },
+      {
+       "conf": 0.776,
+       "text": "ptoes.TheywereIntendedtor qulctocsmples.The / battetles only1ast240 seconds.You do have two dils,",
+       "y": 104
+      },
+      {
+       "conf": 0.68,
+       "text": "butyodstll nset hle done bette eding to / recharge. And zecharging takes 41 minutes.",
+       "y": 137
+      },
+      {
+       "conf": 0.756,
+       "text": "pet day.That's 21days of deilng.and thal's Justob / Tht's 173 huts of wotk,mlte to 8 EYA hoets",
+       "y": 168
+      },
+      {
+       "conf": 0.572,
+       "text": "Iong.lltegeotcwi / desn't, we need tIme to come up wlth new ons.",
+       "y": 195
+      },
+      {
+       "conf": 0.742,
+       "text": "Sowewantyou towitea dril diretlyto ab powet. / The dtll expecis 28. V and pulls 9amps.The oly",
+       "y": 228
+      },
+      {
+       "conf": 0.723,
+       "text": "Unes thatcan hande that ate theIover Tetharge lInes. / They'e 3v.10 amp max.SInce you have two,we'te",
+       "y": 257
+      },
+      {
+       "conf": 0.714,
+       "text": "comloable with you modilyIng one. / We'l sendyoInstrutons onhow 10stepdonthe",
+       "y": 292
+      },
+      {
+       "conf": 0.519,
+       "text": "voletw be Ithnbutsere",
+       "y": 315
+      },
+      {
+       "conf": 0.901,
+       "text": "you alteady kow how.",
+       "y": 342
+      },
+      {
+       "conf": 0.923,
+       "text": "anything going wrong with that!",
+       "y": 382
+      },
+      {
+       "conf": 0.952,
+       "text": "218 ANDYWEIR",
+       "y": 416
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 982315,
+   "height": 1488,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_33/1698228889598Ggmsh_JPEG/KakaoTalk_20231025_113001082_03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.688,
+       "text": "cellarmoo candle",
+       "y": 579
+      },
+      {
+       "conf": 0.812,
+       "text": "cellarmoon cande",
+       "y": 876
+      }
+     ],
+     "y0": 0,
+     "y1": 1488
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 17976515,
+   "height": 4105,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231025_265/1698228916708MBVK6_PNG/%EC%B6%94%EA%B0%80%EC%83%81%ED%92%88.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "추가 상품 옵션",
+       "y": 101
+      },
+      {
+       "conf": 0.891,
+       "text": "1.빈티지 / 영문 / 페이퍼x5p",
+       "y": 271
+      },
+      {
+       "conf": 0.969,
+       "text": "감성 무드",
+       "y": 312
+      },
+      {
+       "conf": 0.947,
+       "text": "shes were the marshes, the river the river, and so / INTRODUCTION / 'upon",
+       "y": 506
+      },
+      {
+       "conf": 0.707,
+       "text": "algeter a new thig,but rather thigpeeled / shirt-",
+       "y": 520
+      },
+      {
+       "conf": 0.977,
+       "text": "Iandscape Pip has inhabited since birth.A / rava-",
+       "y": 539
+      },
+      {
+       "conf": 0.98,
+       "text": "ed in water, and smothered in mud, and / ants,",
+       "y": 559
+      },
+      {
+       "conf": 0.829,
+       "text": "sis), that- /  fints, and stung by netles, and torn by / vered, and glared and growled;and whose / 246",
+       "y": 562
+      },
+      {
+       "conf": 0.802,
+       "text": "i as he seized me by the chin' (p. 4). / ld",
+       "y": 610
+      },
+      {
+       "conf": 0.93,
+       "text": "a condition, not a moral dilemma. He / ne. By the river stands a gibbet, with / which had once held a pirate. Pip's last / he",
+       "y": 599
+      },
+      {
+       "conf": 0.921,
+       "text": "1g",
+       "y": 651
+      },
+      {
+       "conf": 0.877,
+       "text": "Break the / frst encounter, is of him limping on / re the pirate come to life, and come / f",
+       "y": 664
+      },
+      {
+       "conf": 0.757,
+       "text": "4I6 I Dan Brown / bottm of the basin thrust with force tht left no doubt / himself up again' (p.7). / Pip's sister, Mrs Joe Gargery, who,",
+       "y": 632
+      },
+      {
+       "conf": 0.941,
+       "text": "that it intended to kill. / nvincing of his abori- / to be a blacksmith's",
+       "y": 716
+      },
+      {
+       "conf": 0.851,
+       "text": "Langdon / 's mother (p. 9). / suaded him that",
+       "y": 754
+      },
+      {
+       "conf": 0.895,
+       "text": "Marshaling / 'y reawakened / 'oppressed'",
+       "y": 786
+      },
+      {
+       "conf": 0.848,
+       "text": "This damn / own feet beneath him. / tying to surface. If you can' go noth,go ast. / It was then that Langdon knew he was not coming up. / ard butterily / apter II. / re",
+       "y": 753
+      },
+      {
+       "conf": 0.894,
+       "text": "ake / the / been a / 'ent",
+       "y": 839
+      },
+      {
+       "conf": 0.711,
+       "text": "seem inter / playingLa / Waiting / ing one arm... / d his",
+       "y": 842
+      },
+      {
+       "conf": 0.82,
+       "text": "rhe",
+       "y": 885
+      },
+      {
+       "conf": 0.807,
+       "text": "He / and pulle his ams beneath him in ap / directir / INTR",
+       "y": 885
+      },
+      {
+       "conf": 0.637,
+       "text": "stroke. His body lurched forward. / ein hn. / TI",
+       "y": 924
+      },
+      {
+       "conf": 0.74,
+       "text": "suddenly / for. He's / The sudden switch in  / ghsleer / dually",
+       "y": 934
+      },
+      {
+       "conf": 0.589,
+       "text": "0",
+       "y": 955
+      },
+      {
+       "conf": 0.844,
+       "text": "by a sur / enough / as Pip'se / tasize",
+       "y": 949
+      },
+      {
+       "conf": 0.501,
+       "text": "move. / The / paques uopuer / inversion",
+       "y": 978
+      },
+      {
+       "conf": 0.729,
+       "text": "ing / aga / uble. Dickens knew",
+       "y": 1031
+      },
+      {
+       "conf": 0.886,
+       "text": "tablei / bled to plant his feet beneath him but the Hassin / he fulflment of",
+       "y": 1037
+      },
+      {
+       "conf": 0.7,
+       "text": "S9 / free.",
+       "y": 1066
+      },
+      {
+       "conf": 0.925,
+       "text": "was / torchl",
+       "y": 1068
+      },
+      {
+       "conf": 0.967,
+       "text": "of",
+       "y": 1095
+      },
+      {
+       "conf": 0.911,
+       "text": "the / table / swung out, cutting Langdon down. / Langdon's muscles burned as he twisted beneath the / i vers",
+       "y": 1102
+      },
+      {
+       "conf": 0.829,
+       "text": "the / instig / He went under again.",
+       "y": 1130
+      },
+      {
+       "conf": 0.877,
+       "text": "dong / here.A blinding ligh fashed in his face as thekiler wres-",
+       "y": 1160
+      },
+      {
+       "conf": 0.799,
+       "text": "thecanister.It was hot.Langon triedto pullhimself free",
+       "y": 1149
+      }
+     ],
+     "y0": 0,
+     "y1": 1485
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.948,
+       "text": "2.생일 카드",
+       "y": 47
+      },
+      {
+       "conf": 0.951,
+       "text": "카드 뒷면에 메시지를 적을 수있어요/가로6cm,세로8cm",
+       "y": 98
+      },
+      {
+       "conf": 0.999,
+       "text": "TASTE",
+       "y": 319
+      },
+      {
+       "conf": 0.999,
+       "text": "SOME",
+       "y": 383
+      },
+      {
+       "conf": 0.886,
+       "text": "SWEE / HAPp",
+       "y": 444
+      },
+      {
+       "conf": 0.993,
+       "text": "IT'S FOR YOU!",
+       "y": 872
+      },
+      {
+       "conf": 0.974,
+       "text": "YOU ALL THAT YOUR HEART DESIRES! / HOPE YOUR SPECIAL DAY BRINGS",
+       "y": 912
+      },
+      {
+       "conf": 0.97,
+       "text": "FULL OF PLEASANT SURPRISES! / HERE'S WISHING YOU A DAY",
+       "y": 956
+      },
+      {
+       "conf": 0.995,
+       "text": "3.선물용 손잡이 종이 쇼핑백",
+       "y": 1323
+      },
+      {
+       "conf": 0.986,
+       "text": "크라프트 쇼핑백_M/가로25cm,세로32cm",
+       "y": 1376
+      }
+     ],
+     "y0": 1485,
+     "y1": 2926
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.554,
+       "text": "S",
+       "y": 820
+      },
+      {
+       "conf": 0.648,
+       "text": "Teddy bear can",
+       "y": 849
+      },
+      {
+       "conf": 0.539,
+       "text": "ank",
+       "y": 924
+      }
+     ],
+     "y0": 2926,
+     "y1": 4105
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 490191,
+   "height": 1600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230604_231/1685839677644OA1sr_JPEG/86974609607981625_1995091762.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.735,
+       "text": "fpaciced geour",
+       "y": 790
+      },
+      {
+       "conf": 0.629,
+       "text": "unla / peE. / Ncaly",
+       "y": 806
+      },
+      {
+       "conf": 0.755,
+       "text": "Lyed more than",
+       "y": 835
+      }
+     ],
+     "y0": 0,
+     "y1": 1600
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 191240,
+   "height": 1125,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220529_159/1653801331492USqOD_JPEG/50823219579085443_1740299341.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.795,
+       "text": "Handmade",
+       "y": 123
+      },
+      {
+       "conf": 0.918,
+       "text": "Premiun fragrance o11",
+       "y": 136
+      },
+      {
+       "conf": 0.804,
+       "text": "Soyuax",
+       "y": 169
+      },
+      {
+       "conf": 0.955,
+       "text": "The lady's statue candle. / Vase candle.",
+       "y": 176
+      },
+      {
+       "conf": 0.959,
+       "text": "Scent; Blanche.",
+       "y": 233
+      },
+      {
+       "conf": 0.717,
+       "text": "F / Cellarmoon candle",
+       "y": 293
+      },
+      {
+       "conf": 0.889,
+       "text": "Handmade",
+       "y": 321
+      },
+      {
+       "conf": 0.73,
+       "text": "Premdum fragrance o12 / HADDY",
+       "y": 343
+      },
+      {
+       "conf": 0.762,
+       "text": "Soywax / Bear muffin candle /Pink. / Binthday",
+       "y": 382
+      },
+      {
+       "conf": 0.76,
+       "text": "pr / Hand",
+       "y": 433
+      },
+      {
+       "conf": 0.577,
+       "text": "Soywax / Scent; Love spell. / Beande / Premium [ragrance o11",
+       "y": 440
+      },
+      {
+       "conf": 0.865,
+       "text": "Scywax",
+       "y": 473
+      },
+      {
+       "conf": 0.92,
+       "text": "Bear m / Premium fragrance / Heart Cake Candle.",
+       "y": 474
+      },
+      {
+       "conf": 0.826,
+       "text": "sce / Scywax",
+       "y": 512
+      },
+      {
+       "conf": 0.959,
+       "text": "Scent; / Glorious mandarin frag",
+       "y": 538
+      },
+      {
+       "conf": 0.741,
+       "text": "/",
+       "y": 556
+      },
+      {
+       "conf": 0.729,
+       "text": "/",
+       "y": 561
+      },
+      {
+       "conf": 0.638,
+       "text": "Teddy bear candl / Scent; Sandlewo / 0",
+       "y": 547
+      },
+      {
+       "conf": 0.953,
+       "text": "Cellarmoon candle",
+       "y": 598
+      },
+      {
+       "conf": 0.961,
+       "text": "Handmade",
+       "y": 649
+      },
+      {
+       "conf": 0.683,
+       "text": "Premlum fragrance o11 / Bene!",
+       "y": 685
+      },
+      {
+       "conf": 0.919,
+       "text": "Handaade",
+       "y": 775
+      },
+      {
+       "conf": 0.941,
+       "text": "Premium fragrance o11 / white & Brown.",
+       "y": 809
+      },
+      {
+       "conf": 0.856,
+       "text": "Soywax / weddingday.",
+       "y": 895
+      },
+      {
+       "conf": 0.992,
+       "text": "candle",
+       "y": 922
+      },
+      {
+       "conf": 0.973,
+       "text": "Teddy bear / Scent;",
+       "y": 949
+      }
+     ],
+     "y0": 0,
+     "y1": 1125
+    }
+   ],
+   "status": "read",
+   "width": 1126
+  },
+  {
+   "bytes": 443792,
+   "height": 1546,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230611_42/1686416253837nyEBR_PNG/_%ED%95%98%EB%8B%A8%EC%84%A4%EB%AA%85_%EB%84%A4%EC%9D%B4%EB%B2%84%EC%8A%A4%ED%86%A0%EC%96%B4.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "Q.가장 빠른 배송일이 궁금해요",
+       "y": 81
+      },
+      {
+       "conf": 0.991,
+       "text": "주문 주신 날짜부터 최소 3~4일 이후(주말,공휴일 제외)",
+       "y": 150
+      },
+      {
+       "conf": 0.985,
+       "text": "에 받아 보실 수 있습니다.주문량에 따라 변동이 있을 수 있습니다",
+       "y": 198
+      },
+      {
+       "conf": 0.988,
+       "text": "Q.주문 하기전 체크해야 하는게 있을까요?",
+       "y": 321
+      },
+      {
+       "conf": 0.995,
+       "text": "선택해주신 컬러와 선물 포장 옵션으로 주문 주신 후 바로 오더 메이드 제작되는 향초입니다.",
+       "y": 377
+      },
+      {
+       "conf": 0.984,
+       "text": "상품 개봉 후 포장이 웨손되어 상품가치가 상실된 경우,반품 요청 기간이 지난 경우,고객 주문",
+       "y": 419
+      },
+      {
+       "conf": 0.982,
+       "text": "확인 후 상품제작에 들어가는 주문제작 상품일 경우,구매자의 사용 또는 일부 소비에 의해",
+       "y": 465
+      },
+      {
+       "conf": 0.993,
+       "text": "상품 가치가 감소된 경우,반품/교환이 불가능 할 수있습니다.",
+       "y": 509
+      },
+      {
+       "conf": 0.987,
+       "text": "Q.캔들 사용시, 주의사항이 있을까요?",
+       "y": 604
+      },
+      {
+       "conf": 0.995,
+       "text": "1.직사광선을 피해 보관해주시면 좀 더 깨끗한 발색의 상태로 오래 유지됩니다",
+       "y": 675
+      },
+      {
+       "conf": 0.992,
+       "text": "2.캔들에 장식되어 있는 리본,실,네임 텍,데코 등을 떼어내고 연소시켜주세요",
+       "y": 721
+      },
+      {
+       "conf": 0.973,
+       "text": "4.연소 시,불에 타지 않는 받침대를 놓고 심지를 5mm로 잘라",
+       "y": 764
+      },
+      {
+       "conf": 0.979,
+       "text": "불을 붙여주세요",
+       "y": 808
+      },
+      {
+       "conf": 0.995,
+       "text": "5.심지가 긴 상태로 연소가 지속되면 검은 그을음이 생깁니다",
+       "y": 851
+      },
+      {
+       "conf": 0.992,
+       "text": "연소를 잠시 멈추시고 심지를 다시 5mm로 잘라 연소시켜주세요",
+       "y": 895
+      },
+      {
+       "conf": 0.976,
+       "text": "Q.추가 상담을 원해요.어디로 문의해야 하나요?",
+       "y": 997
+      },
+      {
+       "conf": 0.982,
+       "text": "배송일 문의,향 문의,오배송 또는 제품 불량 및 하자 기타 등등 문의는",
+       "y": 1066
+      },
+      {
+       "conf": 0.963,
+       "text": "네이버 톡톡 or 문의 게시판을 이용해주세요",
+       "y": 1111
+      },
+      {
+       "conf": 0.978,
+       "text": "*셀라문 캔들은 100% 콩에서 추출한 순 식물성 소이확스와 프리미엄 프래그런스 오일을 사용하여 제작됩니다*",
+       "y": 1221
+      },
+      {
+       "conf": 0.975,
+       "text": "소이 캔들은,천연 왁스의 특성상 온도,습도 환경등의 영향에 따라 표면이 매끄럽지 못하거나",
+       "y": 1268
+      },
+      {
+       "conf": 0.998,
+       "text": "수축현상,작은크랙,이슬맺침 현상 등이 생길 수 있습니다.이는 불량이 아니며 환불의 사유가 되지 않습니다",
+       "y": 1316
+      },
+      {
+       "conf": 0.986,
+       "text": "셀라문캔들은 생활화학 관리시스템에서 안전인증을 받은 제품만을 사용합니다",
+       "y": 1365
+      },
+      {
+       "conf": 0.998,
+       "text": "Cellarmoon candle",
+       "y": 1456
+      }
+     ],
+     "y0": 0,
+     "y1": 1546
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100915662:9430649140",
+ "links_sha256": "e5228dd9a4bc194702242d21f341963bf8299f290b0241b94b9b68ec29013170",
+ "product_id": "9430649140",
+ "seconds": 56.8,
+ "skipped": []
+}

@@ -807,7 +807,7 @@ The owner (2026-12-07): matches and lighters are never shipped abroad (ShopNShip
   care line or the seller's own matches sold apart ("성냥길이 7.5cm, 성냥 45개"; 2026-12-07, the pilot of 30: Ryublyu
   6040874781 and Ohzeti 5224132664 named theirs only there). Found: `product.fire_starters` ({items: matches |
   lighter, evidence}), note `fire_starters_removed`; describe's hint never lets the model say they are included; the
-  payload appends `FIRE_STARTER_NOTE` (PUBLISH.md). A variant whose option value adds them (성냥 추가, 캔들+성냥) is left
+  payload appends `FIRE_STARTER_NOTE` and drops the model's own sentence saying so (PUBLISH.md, 2026-12-11). A variant whose option value adds them (성냥 추가, 캔들+성냥) is left
   out when another remains, note `fire_starter_variants_left_out`.
 - Not a lighter: 티라이터 (a tealight misspelt, "캔들 티라이터 홀더"), 하이라이터; the English "lighter" only as a candle, gas,
   arc, electric or USB lighter.

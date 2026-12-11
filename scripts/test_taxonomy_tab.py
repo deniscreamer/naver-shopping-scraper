@@ -168,6 +168,10 @@ def test_a_section_with_only_a_not_screens_every_source():
     ("크리스마스 스노우맨 캔들 + 모자 SET", False),
     ("블랙 조각상 오브제 캔들 모던 인테리어 집들이 선물 세트 방향제", False),
     ("트리 캔들 크리스마스 기본 조명소품 겨울 선물세트", False),
+    # 답례품 선물 세트 in a run (the Gifts pilot review, 2026-12-11: Dear my candle 10486438966, one bear of "animal");
+    # a real set beside a 답례품 run stays one (siwol_hyang)
+    ("귀여운 곰돌이 베어 캔들 향초 집들이 퇴사 답례품 선물 세트 인테리어 소품 크림 클린코튼", False),
+    ("곰돌이+데이지 캔들 선물세트 플라워 오브제 인테리어 집들이 개업 생일 이사 답례품 피오니", True),
     # the review of 2026-12-11 (all 2,002 survey titles): a jar and its lid, one design named "X&Y", a 라이트패키지
     ("[산타마리아노벨라] 26홀리데이 나탈레 그린 글라스 캔들 & 레드 리드 250g", False),
     ("Vermeer 버미어 크리스마스캔들 2025 호두까기인형 넛크래커 킹&솔져 캔들", False),

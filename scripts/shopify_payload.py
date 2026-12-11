@@ -22,7 +22,7 @@ The owner's rules:
   the same values as an earlier one, which no price depends on, is one option (the owner, 2026-11-09).
 - The description from describe.py when there is one, then BATTERY_NOTE when the batteries are taken out (power.py,
   the owner 2026-11-28: removable or of a kind no text tells), then FIRE_STARTER_NOTE when matches or a lighter
-  come with it (fire_starters.py, the owner 2026-12-07), then an apparel size chart; no HS / origin codes, no delivery data as such (the delivery
+  come with it (fire_starters.py, the owner 2026-12-07; describe's own sentence saying so dropped, 2026-12-11), then an apparel size chart; no HS / origin codes, no delivery data as such (the delivery
   is inside the price; the variant's fairwardgolf.price says how), no facts, no gender metafield
   (the gender places the product: tags and type come from placement.py).
 - Photos: the product's gallery, alt "<brand> <title> - photo N" (the brand once when the title starts with it); a
@@ -71,6 +71,28 @@ BATTERY_NOTE = ("<p><strong>Batteries not included.</strong> The batteries are t
 # product is taken out at the warehouse and the description says so, built by code as BATTERY_NOTE
 FIRE_STARTER_NOTE = ("<p><strong>Matches and lighters not included.</strong> Matches and lighters cannot be shipped "
                      "internationally, so any that come with this set are taken out before it ships.</p>")
+# 2026-12-11, the chouxcandles Gifts pilot review (PRESH 7738242337, Honey Flamingo tealights 13657556379): describe's
+# hint ("never say they are included") let the model write "Matches and lighters are not included." as a highlight,
+# and the note said it again below. With the note, a description sentence or list item that says matches or a lighter
+# are not there (not included, excluded, taken out, sold separately, without ...) is dropped, sentence by sentence
+# (Ohzeti 8007886481's item "Includes 1 retro bunny card and 2 brochures. Matches and lighters are not included."
+# keeps its first); a list left empty goes with its heading. Over the shops' 5266 descriptions: 4 changed, all
+# chouxcandles candles with fire_starters (7738242337, 7491452264, 13657556379, 8007886481), 0 fairwardgolf. A sentence that only names them ("light it with a match") stays.
+_FIRE_WORD = r"\b(?:matches|matchsticks?|match\s*box(?:es)?|(?<!high)lighters?)"
+# The negation's subject is the fire word itself ("Matches and lighters are not included", "a lighter is sold
+# separately"), or its pronoun after a "but" ("The images show matches, but they are not included"), never a verb a
+# few words on ("Use a long lighter and keep the lid removed" stays; the 2026-12-11 review).
+_FIRE_SAID_RE = re.compile(
+    _FIRE_WORD + r"(?:\s*(?:,|and|or|&|/)\s*" + _FIRE_WORD + r")*\s+(?:(?:is|are|will|must|may|have|has)\s+)?"
+    r"(?:also\s+)?(?:(?:be|been|being)\s+)?"
+    r"(?:not\s+(?:be\s+)?(?:included|supplied|provided|shipped|sent)"
+    r"|excluded|removed|taken\s+out|sold\s+separately|cannot\s+be\s+shipped|can't\s+be\s+shipped)\b"
+    r"|" + _FIRE_WORD + r"\b[^.;!?]{0,40}?,?\s+but\s+(?:(?:it|they|the\s+" + _FIRE_WORD[2:] + r")\s+)?(?:is|are)\s+"
+    r"(?:not\s+(?:included|supplied|provided|shipped|sent)|excluded|removed|taken\s+out)\b"
+    r"|\b(?:without|excluding|excludes?|no)\s+(?:any\s+|the\s+)?(?:[\w-]+\s+){0,1}" + _FIRE_WORD + r"\b"
+    r"|\b(?:does\s+not|doesn't|do\s+not|don't)\s+(?:include|come\s+with)\b[^.;!?]{0,30}?" + _FIRE_WORD + r"\b",
+    re.I)
+_SENTENCE_END_RE = re.compile(r"(?<=[.!?])\s+")
 PURCHASE_TOPICS = {"seller", "packing", "shipping", "gift"}   # review_clean's cut topics that tell of the delivery
 # the text of a review that is photos only (or whose every sentence was cut): one of these, picked by the review's id
 # (the owner, 2026-11-09: the photo is worth showing, a row needs words); none says more than that there are photos
@@ -728,15 +750,21 @@ def _text_label(text: str) -> str:
 # job: Cellarmoon 5979540595 asked "희망도착일(최소 4일이후/주말&공휴일제외)", a required arrival date the shop's FedEx
 # delivery cannot keep, blocking checkout until filled)
 _DELIVERY_FIELD_RE = re.compile(r"(?:희망|원하는)\s*(?:도착|수령|배송|발송|출고)\s*(?:일|날짜)|(?:도착|수령|배송|발송|출고)\s*희망\s*(?:일|날짜)")
+# a seller's review event, never the buyer's text on the product (2026-12-11, the chouxcandles Gifts pilot: store ohzeti
+# 11457589242, 11457610614, 11483657277 asked a required "리뷰 작성 이벤트 (참여시 캔들라이터 증정)", a lighter for a
+# Naver review the shop's buyer never writes). Review (리뷰 / 후기) with event, gift or points only: a golf seller's
+# "사은품 장갑사이즈" (the glove size of a gift that ships with the order) is the buyer's and stays.
+_REVIEW_EVENT_RE = re.compile(r"(?:리뷰|후기).{0,20}?(?:이벤트|증정|사은품|적립)|(?:이벤트|증정|사은품|적립).{0,20}?(?:리뷰|후기)")
 
 
 def personalization(prepared: dict[str, Any], en: English) -> dict[str, Any] | None:
     """custom.personalization_fields as the site reads it: a field without an English label is left out, and a
-    length limit only when the seller set one; a delivery-date field never (_DELIVERY_FIELD_RE)."""
+    length limit only when the seller set one; a delivery-date field (_DELIVERY_FIELD_RE) or a review event
+    (_REVIEW_EVENT_RE) never."""
     fields: list[dict[str, Any]] = []
     taken: set[str] = set()
     for t in prepared["product"].get("personalization") or []:
-        if _DELIVERY_FIELD_RE.search(t.get("label_ko") or ""):
+        if _DELIVERY_FIELD_RE.search(t.get("label_ko") or "") or _REVIEW_EVENT_RE.search(t.get("label_ko") or ""):
             continue
         label = _text_label(en("text_label", t.get("label_ko")))
         if not label or len(fields) >= PERSONALIZATION_MAX_FIELDS:
@@ -821,6 +849,23 @@ def _placement(placement: dict[str, Any]) -> tuple[str, list[str]]:
     return primary["product_type"], tags
 
 
+def without_fire_starter_talk(description_html: str) -> str:
+    """describe's HTML without what FIRE_STARTER_NOTE says (2026-12-11): each sentence of a paragraph or a list item
+    saying matches or a lighter are not included ("Includes 1 card. Matches and lighters are not included." keeps
+    its first sentence); an item or paragraph left empty goes, a list left empty with its heading."""
+    if not _FIRE_SAID_RE.search(description_html or ""):
+        return description_html
+
+    def block(m: re.Match[str]) -> str:                 # m: (the line break before, the tag, its text)
+        kept = [s for s in _SENTENCE_END_RE.split(m.group(3)) if s and not _FIRE_SAID_RE.search(s)]
+        return f"{m.group(1)}<{m.group(2)}>{' '.join(kept)}</{m.group(2)}>" if kept else ""
+
+    out = re.sub(r"(\n?)<(li)>(.*?)</li>", block, description_html, flags=re.S)
+    out = re.sub(r"(\n?)<(p)>((?:(?!<strong>).)*?)</p>", block, out, flags=re.S)
+    out = re.sub(r"(?:<h3>[^<]*</h3>\n?)?<ul>\s*</ul>", "", out)
+    return re.sub(r"\n{2,}", "\n", out).strip("\n")
+
+
 def product_input(prepared: dict[str, Any], translated: dict[str, Any], placement: dict[str, Any],
                   pricing: Policy, location_id: str, photos: list[dict[str, Any]], feed_url: str | None = None,
                   rows: list[dict[str, Any]] | None = None, handle_override: str | None = None,
@@ -899,7 +944,7 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     if power_removed(power):
         description_html += BATTERY_NOTE
     if fire_removed(product.get("fire_starters")):
-        description_html += FIRE_STARTER_NOTE
+        description_html = without_fire_starter_talk(description_html) + FIRE_STARTER_NOTE
     sizes = product.get("sizes")
     if sizes and (sizes.get("values") or sizes.get("chart") or sizes.get("fact")):   # apparel: US -> the Korean value
                                                                                        # on Naver, and the chart

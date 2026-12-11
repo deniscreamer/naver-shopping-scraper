@@ -2586,3 +2586,42 @@ def test_piece_grams_times_after_g():
     assert D._piece_grams("용량 / 60g x 2", band) == [120]                          # unchanged
     assert D._piece_grams_times("무게-80g", band) == [(80, 1)]
     assert D._piece_grams("중량:23gram", band) == [] and D._piece_grams("중량:230gxl", band) == []
+
+
+# ---- stated parts and boxes (2026-12-11, the Gifts pilot review) -----------------------------------------------
+
+def test_set_parts_with_their_sides_and_before_their_sizes():
+    """Parts with their sides on one row (12426503876) or a row each (11626285975), each keeping its sides; parts
+    named before their grams and sizes (11457589242); a heading "brand / name" over "Size." and "Weight." (9430649140)."""
+    band = D.PIECE_G["50003353"]
+    t = D.set_parts(["사이즈/용량 캔들5*5*4.5cm/53g 글라스돔 10*10*9.5cm/251g"], band)["tables"]
+    assert [[(p["name"], p["g"], p["mm"]) for p in x] for x in t] == [
+        [("캔들", 53, [50, 50, 45]), ("글라스돔", 251, [100, 100, 95])]]
+    assert _parts(["SIZE", "신부님 4.0cm X 3cm X 5.6cm / 28g", "신랑님 4.3cm X 2.9cm X 5.8cm / 25g"]) == [
+        [("신부님", 28), ("신랑님", 25)]]
+    assert _parts(["미니 캐니스터 캔들(럭키참)90g 폭6cm / 높이6cm / 20hr", "클로버 캔들 / 60g폭5cm / 높이5cm / 1.5hr"]) == [
+        [("미니 캐니스터 캔들", 90), ("클로버 캔들", 60)]]
+    assert _parts(["cellarmoon / Teddy bear candle", "candle / Size. / W 6.5cm * H 9.5cm", "Weight. / 140g",
+                   "Color. / White", "Cube candle", "Size. / W 5.8cm * H 5.5cm", "Weight. / 120g"]) == [
+        [("Teddy bear candle", 140), ("Cube candle", 120)]]
+    assert _parts(["세트 300g 폭8cm", "곰돌이 캔들 50g 폭5cm"]) == []           # a set's own row is no part
+    assert _parts(["캔들 세트 5*5*5cm/300g 글라스돔 10*10*9.5cm/251g"]) == []
+    # a variant's choices or its packaging are no set's parts (2026-12-11, the review of the sided rule)
+    assert _parts(["캔들 단품 8x8x9cm/200g 선물 박스 포함 10x10x12cm/350g"]) == []
+    assert _parts(["향 A 7x7x8cm/200g 향 B 7x7x8cm/200g"]) == []
+    assert D.set_parts(["향 A 7x7x8cm/200g", "향 B 7x7x8cm/200g"], band) == {"tables": [], "each": []}
+
+
+def test_a_volume_label_over_grams_is_the_piece_but_never_millilitres():
+    band = D.PIECE_G["50003353"]
+    assert D._piece_grams("약 45g", band, "용량", "크기") == [45]
+    assert D._piece_grams("약 200ml", band, "용량", "크기") == []
+    assert D._piece_grams("200", band, "용량", "크기") == []
+    assert D._piece_grams("약 45g", band, "용량", "약 60g") == []                 # two values: a set's parts
+
+
+def test_a_box_under_a_gift_package_heading():
+    rows = ["4.선물패키지", "고급스러운 선물용 패키지입니다.", "가로22×세로17.5x높이7(cm)"]
+    assert D._labelled_box(rows, 2) == [220, 175, 70]
+    assert D._labelled_box(["4.선물패키지", "2개 구성", "가로22×세로17.5x높이7(cm)"], 2) is None   # a digit between
+    assert D._labelled_box(["3.성냥", "성냥이 들어있습니다.", "가로5.5×세로3.5x높이3.5 (cm)"], 2) is None

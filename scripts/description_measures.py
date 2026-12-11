@@ -594,6 +594,11 @@ _PIECE_BARE = re.compile(r"^\s*(?:무\s*게|중\s*량|weight)\s*[/:：|]\s*(?:�
 # images. Only this shape, under a size row, passes read_rows' confidence gate (PIECE_G: candles only, never golf)
 _PIECE_BARE_G = re.compile(r"^\s*weight\s*/\s*(\d{3})\s*/\s*8\s*$", re.I)
 _PIECE_UNDER = re.compile(r"^[^\d]{0,12}?(?:±|약)?\s*(\d{1,4}(?:\.\d)?)\s*(?:g|그램)?\s*(?:내외|정도|가량|전후)?\s*$", re.I)
+# "용량" alone over "약 45g" (2026-12-11, the Gifts pilot review: Siwolhyang 11635666303's typed 컬러 / 용량 / 크기 /
+# 성분 / 구성 block, each label on its own line over its value): a volume label gives a weight only with its "g"
+# (a 용량 is often ml); one value under it, as under _PIECE_HEAD
+_PIECE_VOL_HEAD = re.compile(r"^\s*(?:캔들|제품|상품)?\s*용\s*량\s*[:：]?\s*$")
+_PIECE_UNDER_G = re.compile(r"^\s*(?:±|약)?\s*(\d{1,4}(?:\.\d)?)\s*(?:g|그램)\s*(?:내외|정도|가량|전후)?\s*$", re.I)
 # a box under its label (2026-12-10, the Sculptural 100 review): "PACKAGE" alone over "138  x 81  x 40 (mm)" (Honey
 # Flamingo 8895581188; "105  x 105  x 77 (mm)", 13762507811, 13762515233) is the package's three sides. Candles
 # only (PIECE_G), the label row nothing but the word, the box row nothing but the sides and their unit in brackets;
@@ -607,10 +612,20 @@ _BOX_ROW = re.compile(r"^\s*" + _NUM + r"\s*[x×X*]\s*" + _NUM + r"\s*[x×X*]\s*
                       re.I)
 
 
+# 2026-12-11 (the Gifts pilot review): a numbered heading of the gift package alone, one sentence under it, then
+# its box "가로22×세로17.5x높이7(cm)" (Honey Flamingo 10899136809: "4.선물패키지" / "고급스러운 선물용 패키지입니다."):
+# the same box; the sentence holds no digit, the axes are named in the order 가로, 세로, 높이
+_BOX_HEADING = re.compile(r"^\s*(?:\d{1,2}\s*[.)]\s*)?(?:선물\s*용?\s*)?(?:패키지|package)\s*$", re.I)
+_BOX_AXES_ROW = re.compile(r"^\s*가로\s*" + _NUM + r"\s*[x×X*]\s*세로\s*" + _NUM + r"\s*[x×X*]\s*높이\s*" + _NUM
+                           + r"\s*[(（]\s*(mm|cm)\s*[)）]\s*$", re.I)
+
+
 def _labelled_box(rows: list[str], i: int) -> list[float] | None:
-    """The sides of a box row under its bare "PACKAGE" label (_BOX_LABEL, _BOX_ROW), longest first, in mm."""
-    m = _BOX_ROW.match(rows[i])
-    if not m or not i or not _BOX_LABEL.match(rows[i - 1]):
+    """The sides of a box row under its bare "PACKAGE" label (_BOX_LABEL, _BOX_ROW), or two rows under a gift
+    package's heading (_BOX_HEADING, a sentence between), longest first, in mm."""
+    m = _BOX_ROW.match(rows[i]) or _BOX_AXES_ROW.match(rows[i])
+    if not m or not i or not (_BOX_LABEL.match(rows[i - 1])
+                              or i >= 2 and _BOX_HEADING.match(rows[i - 2]) and not re.search(r"\d", rows[i - 1])):
         return None
     scale = 1 if m.group(4).lower() == "mm" else 10
     return sorted((_num(m.group(k)) * scale for k in (1, 2, 3)), reverse=True)
@@ -685,6 +700,8 @@ def _piece_grams_times(row: str, band: tuple[float, float], above: str = "",
     """_piece_grams with each value's count: "중량:23gX7개입" (161, 7), "용량 / 60g x 2" (120, 2), "무게-80g" (80, 1)."""
     if _PIECE_HEAD.match(above) and (under := _PIECE_UNDER.match(row)):
         return [(g, 1) for g in [_num(under.group(1))] if _in(g, band)] if not _PIECE_UNDER.match(below) else []
+    if _PIECE_VOL_HEAD.match(above) and (under := _PIECE_UNDER_G.match(row)):
+        return [(g, 1) for g in [_num(under.group(1))] if _in(g, band)] if not _PIECE_UNDER.match(below) else []
     if _SIZE_WORD.search(above) and (bare := _PIECE_BARE.match(row) or _PIECE_BARE_G.match(row)):
         return [(g, 1) for g in [_num(bare.group(1))] if _in(g, band)]
     label = _PIECE_LABEL.search(row)
@@ -754,7 +771,26 @@ _PART_NAME_ROW = re.compile(r"^\s*[•·*\-]?\s*([^\d]{2,20}?)\s*$")
 _PART_VALUE_ROW = re.compile(r"^\s*(?:±|약)?\s*(\d{2,4}(?:\.\d)?)\s*(?:g|그램)\s*(?:내외|정도|가량)?\s*$", re.I)
 _PART_NAMED = re.compile(r"^\s*[•·*\-]?\s*" + _PART_NAME + r"\s*[:：/]\s*(?=.*(?:\d\s*\)?\s*(?:cm|mm)|무게|중량))"
                          r".*?(?<![\d.])(\d{2,4}(?:\.\d)?)\s*g\s*$", re.I)
-_PART_WEIGHT_ROW = re.compile(r"(?:무\s*게|중\s*량)\s*[:：\-]?\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g\s*$", re.I)
+_PART_WEIGHT_ROW = re.compile(r"(?:무\s*게|중\s*량|(?<![a-z])weight\.?)\s*[:：\-/]?\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g\s*$",
+                              re.I)
+# 2026-12-11 (the Gifts pilot review). A row of several parts, each its name, its sides and its grams: "사이즈/용량
+# 캔들5*5*4.5cm/53g 글라스돔 10*10*9.5cm/251g" (12426503876), one part a row: "신부님 4.0cm X 3cm X 5.6cm / 28g"
+# (11626285975); each part keeps its sides (`mm`, longest first). A part named before its grams and its sides:
+# "미니 캐니스터 캔들(럭키참)90g 폭6cm / 높이6cm" over "클로버 캔들 / 60g폭5cm / 높이5cm" (11457589242), never a
+# set's own row ("세트 300g 폭8cm"). A heading "brand / name" names its last cell ("cellarmoon / Teddy bear candle",
+# over "Size. / W 6.5cm * H 9.5cm" and "Weight. / 140g": Cellarmoon 9430649140).
+_SIDE = r"(\d{1,3}(?:\.\d)?)\s*(?:cm|mm)?"
+_PART_SIDED = re.compile(r"([가-힣A-Za-z][^\d/|:：]{0,19}?)\s*" + _SIDE + r"\s*[x×X*]\s*" + _SIDE
+                         + r"(?:\s*[x×X*]\s*" + _SIDE + r")?\s*(cm|mm)\s*/\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g(?![a-z])",
+                         re.I)
+# A row whose sided cells name a variant's choice or its packaging, not a set's part ("캔들 단품 8x8x9cm/200g 선물 박스
+# 포함 10x10x12cm/350g", "향 A 7x7x8cm/200g 향 B 7x7x8cm/200g"): no parts (2026-12-11, the review of the sided rule).
+_PART_OPTION_NAME = re.compile(r"단품|포함|박스|패키지|케이스|쇼핑백|옵션|선택|타입|(?<![a-z])(?:box|package|option|type)(?![a-z])"
+                               r"|^\s*(?:향|scent)\s*[A-Za-z0-9]?\s*$|^\s*[A-Za-z]\s*$", re.I)
+_PART_SIDED_LABEL = re.compile(r"^\s*(?:(?:사이즈|크기|size)\s*/?\s*)?(?:(?:용\s*량|무\s*게|중\s*량)\s*)?", re.I)
+_PART_BEFORE_SIZE = re.compile(r"^\s*[•·*\-]?\s*([^\d/|:：()（）]{2,20}?)\s*(?:[(（][^\d()（）]{1,10}[)）])?\s*/?\s*"
+                               r"(\d{2,4}(?:\.\d)?)\s*g\s*/?\s*(?:폭|높이|지름|직경|가로|세로)", re.I)
+_PART_SET_NAME = re.compile(r"세트|셋트|(?<![a-z])set(?![a-z])", re.I)
 _PART_SIZED = re.compile(r"^\s*(?:(?:크기|사이즈|size)\s*[|:：]?\s*)?" + _PART_NAME
                          + r"\s+(?:지름|직경|가로|세로|높이|폭)\s*[:：]?\s*±?\s*\d[^/]*/\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g\s*$",
                          re.I)
@@ -799,12 +835,25 @@ def set_parts(lines: list[str], band: tuple[float, float]) -> dict[str, Any]:
         if (t := _table(parts, band)) is not None:
             tables.append(t)
     named = [(i, _set_part(m.group(1), _num(m.group(2)), row)) for i, row in enumerate(rows)
-             if (m := _PART_NAMED.match(row) or _PART_SIZED.match(row))
-             and not _PART_LABEL.search(m.group(1))]                                           # named rows
+             if (m := _PART_NAMED.match(row) or _PART_SIZED.match(row) or _PART_BEFORE_SIZE.match(row))
+             and not _PART_LABEL.search(m.group(1)) and not _PART_SET_NAME.search(m.group(1))]  # named rows
+    for i, row in enumerate(rows):                      # parts with their sides (2026-12-11)
+        sided = [{**_set_part(_PART_SIDED_LABEL.sub("", m.group(1)), _num(m.group(6)), row),
+                  "mm": sorted((_num(m.group(k)) * (10 if m.group(5).lower() == "cm" else 1)
+                                for k in (2, 3, 4) if m.group(k)), reverse=True)}
+                 for m in _PART_SIDED.finditer(row)]
+        if any(not p["name"] or _PART_SET_NAME.search(p["name"]) or _PART_OPTION_NAME.search(p["name"]) for p in sided):
+            continue
+        if len(sided) >= 2 and (t := _table(sided, band)) is not None:
+            tables.append(t)
+        elif len(sided) == 1 and not any(k == i for k, _ in named):
+            named.append((i, sided[0]))
+    named.sort(key=lambda found: found[0])
     headed: list[tuple[int, dict[str, Any]]] = []
     unweighed: list[int] = []
     for i, row in enumerate(rows[:-1]):                 # a heading, its weight (on its size row or under it)
-        if not (n := _PART_NAME_ROW.match(row)) or _PART_LABEL.search(n.group(1)):
+        n = _PART_NAME_ROW.match(row) or (_PART_NAME_ROW.match(row.rsplit(" / ", 1)[-1]) if " / " in row else None)
+        if not n or _PART_LABEL.search(n.group(1)):
             continue
         if w := _PART_WEIGHT_ROW.search(rows[i + 1]):
             headed.append((i, _set_part(n.group(1), _num(w.group(1)), f"{row} / {rows[i + 1]}")))

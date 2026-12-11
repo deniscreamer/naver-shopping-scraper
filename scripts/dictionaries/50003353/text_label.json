@@ -1,11 +1,12 @@
 {
  "format": "dictionary/1",
  "kind": "text_label",
- "backed_up": "2026-12-11T05:55:44Z",
+ "backed_up": "2026-12-11T08:44:55Z",
  "entries": {
   "라벨 문구": "Label Text",
   "레터링 한줄or두줄(' / '로 표기해주세요)": "Lettering: 1 or 2 Lines, Separated by /",
   "리뷰 작성 이벤트 (참여시 캔들라이터 증정)": "Review Event (Free Candle Lighter)",
+  "예시1) H♥F 예시2) LUV": "Example 1: H♥F, Example 2: LUV",
   "추가로 원하시는 향을 입력해주세요(1)": "Enter Your Additional Scent (1)",
   "추가로 원하시는 향을 입력해주세요(2)": "Enter Your Additional Scent (2)",
   "희망도착일(주문후 4일이후부터가능/주말제외)": "Desired Arrival Date (4 Days After Ordering, Excluding Weekends)",

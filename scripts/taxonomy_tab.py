@@ -55,7 +55,7 @@ SECTION_WORDS: dict[tuple[str, str], str] = {
     # sellers' keyword stuffing (선물 in 39% of all titles, 92-100% of siwol_hyang, dearmycandle, blowing, unbutter,
     # alazyscents; 답례 in 83% of siwol_hyang's; 선물용 on 84% of Vermeer's; any gift word keeps 385 of the 514 cards):
     # a seller's set or a gift word proper, a wedding design, a luck / New Year word, a carnation design (Parents' /
-    # Teachers' Day). 218 of the 514 kept, 20% of all 2,002 titles (no store over 47%); of the survey's 56 gifts
+    # Teachers' Day). 217 of the 514 kept (218 before 답례품 선물 세트 was read as a run, 2026-12-11), 20% of all 2,002 titles (no store over 47%); of the survey's 56 gifts
     # (product-themes.jsonl) 45 of the 83 kept, all 27 Gift Sets and all 15 Lunar New Year & Good Luck items
     ("chouxcandles", "gifts"): r"선물\s*세트|기프트\s*세트|gift\s*set|기프트|(?<![a-z])gift(?![a-z])|선물\s*set"
                                r"|선물\s*[2-5]\s*종|세트(?!\s*상품)|(?<![a-z])set(?![a-z])|[2-5]\s*종\s*(?:세트|set|구성)"
@@ -147,7 +147,11 @@ SECTION_GIFT: dict[tuple[str, str], str] = {
                                r"|어린이|졸업|입학|수능|응원|개업|이사|기념일|캔들|향초|오브제|꽃|플라워|발렌타인데이|화이트데이"
                                r"|기념일이벤트|이벤트|설날명절)\s*선물(?!\s*세트)"
                                r"|(?<![가-힣])선물(?=\s*(?:답례품|대량|소품|감사|홈데코|인테리어|캔들|향초|오브제|$))"
-                               r"|(?:돌|결혼식|웨딩|대량|어린이집|회사|단체)?\s*답례품?(?:\s*(?:주문|대량|선물))?|대량\s*(?:주문|선물)?"
+                               # ... 답례품 선물 세트 in a run too (2026-12-11, the Gifts pilot review: Dear my candle
+                               # 10486438966 "귀여운 곰돌이 베어 캔들 향초 집들이 퇴사 답례품 선물 세트 ...", one 8,900
+                               # KRW bear of its "animal" category)
+                               r"|(?:돌|결혼식|웨딩|대량|어린이집|회사|단체)?\s*답례품?(?:\s*(?:주문|대량|선물(?:\s*(?:세트|set))?))?"
+                               r"|대량\s*(?:주문|선물)?"
                                r"|(?:집들이|인테리어|소품|감성|홈데코|겨울|연말)\s*선물\s*(?:세트|set)"
                                r"|세트\s*상품|모자\s*set|목도리\s*set|털모자\s*set|고깔\s*세트|\+\s*모자\s*set|모자\s*세트",
 }

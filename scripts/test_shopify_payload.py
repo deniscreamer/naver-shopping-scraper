@@ -65,6 +65,32 @@ def test_a_sellers_delivery_date_field_is_no_personalization():
                              lambda kind, ko: "x") is None
 
 
+def test_a_sellers_review_event_is_no_personalization():
+    """2026-12-11, the chouxcandles Gifts pilot: store ohzeti 11457589242's required "리뷰 작성 이벤트 (참여시 캔들라이터
+    증정)" (its real line and sidecar, fixtures/candle_collected/, candle_ocr/) went out as a required text field; a
+    golf seller's gift field ("사은품 장갑사이즈", the size of a glove that ships with the order) stays."""
+    import json, os
+    import shopify_payload as P
+    from transform import prepare
+    from transform_shops import rules_for, without_paid
+    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
+    with open(os.path.join(here, "candle_collected", "11457589242.json"), encoding="utf-8") as f:
+        line = json.load(f)
+    with open(os.path.join(here, "candle_ocr", "11457589242.json"), encoding="utf-8") as f:
+        sidecar = json.load(f)
+    prepared = prepare(line, without_paid(rules_for("chouxcandles")), "r", 1, sidecar)
+    assert [t["label_ko"] for t in prepared["product"]["personalization"]] == ["리뷰 작성 이벤트 (참여시 캔들라이터 증정)"]
+    assert P.personalization(prepared, lambda kind, ko: "Review Event (Candle Lighter Gift)") is None
+    for label in ("포토후기 작성시 적립금 증정", "후기 이벤트 참여 여부"):
+        assert P.personalization({"key": "k", "product": {"personalization": [
+            {"label_ko": label, "required": True}]}}, lambda kind, ko: "x") is None
+    kept = [{"label_ko": "사은품 장갑사이즈(18~21)", "required": True}, {"label_ko": "사은품 보스턴백 (블루/핑크) 색상기재",
+                                                                    "required": True},
+            {"label_ko": "레터링 한줄or두줄(' / '로 표기해주세요)", "required": True}]
+    out = P.personalization({"key": "k", "product": {"personalization": kept}}, lambda kind, ko: ko)
+    assert [f["label"] for f in out["fields"]] == [t["label_ko"] for t in kept]
+
+
 def test_a_sellers_lowercase_latin_option_name_is_capitalised():
     """2026-12-07, the full Christmas job: AN.J's option "color" went out lowercase beside every other "Color"."""
     import shopify_payload as P

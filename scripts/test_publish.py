@@ -193,6 +193,41 @@ def test_matches_and_lighters_taken_out_add_their_note():
     assert _build(prepared, translated, placement, description_html="<p>A.</p>")["descriptionHtml"] == "<p>A.</p>"
 
 
+def test_the_models_own_no_matches_sentence_goes_with_the_note():
+    """2026-12-11, the chouxcandles Gifts pilot review: PRESH 7738242337, the Honey Flamingo tealights 13657556379 and
+    Ohzeti 8007886481 (their stored describe HTML and fire_starters, fixtures/fire_notes/) said "Matches and lighters
+    are not included." above FIRE_STARTER_NOTE: the model's sentence goes, the rest of its item stays; without the
+    note (no fire_starters) nothing is cut."""
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "fire_notes", "descriptions.json"),
+              encoding="utf-8") as f:
+        real = {p["key"].rsplit(":", 1)[1]: p for p in json.load(f)["products"]}
+    prepared, translated, placement = _product()
+    for pid, fx in real.items():
+        prepared["product"]["fire_starters"] = fx["fire_starters"]
+        out = _build(prepared, translated, placement, description_html=fx["description_html"])["descriptionHtml"]
+        body = out.removesuffix(sp.FIRE_STARTER_NOTE)
+        assert body != out and "not included" not in body and "Made in Korea." in body, pid
+    presh = sp.without_fire_starter_talk(real["7738242337"]["description_html"])
+    assert presh.count("<li>") == 3 and "<li>Made in Korea.</li>" in presh and presh.startswith("<p>PRESH")
+    ohzeti = sp.without_fire_starter_talk(real["8007886481"]["description_html"])
+    assert "<li>Includes 1 retro bunny card and 2 brochures.</li>" in ohzeti
+    # a list left empty goes with its heading; a sentence that only names them stays; a paragraph sentence goes
+    assert sp.without_fire_starter_talk("<p>A set.</p>\n<h3>Highlights</h3>\n<ul>\n<li>No matches included.</li>\n"
+                                        "</ul>") == "<p>A set.</p>"
+    for kept in ("<p>Light it with a match or a long lighter.</p>", "<p>It matches any room.</p>",
+                 "<ul>\n<li>A highlighter pen is not included.</li>\n</ul>",
+                 "<p>Use a long lighter and keep the lid removed while burning.</p>",   # the verb is the lid's
+                 "<p>Light it with a lighter, but the lid is removed first.</p>"):
+        assert sp.without_fire_starter_talk(kept) == kept
+    assert sp.without_fire_starter_talk("<p>A candle. It does not come with matches.</p>") == "<p>A candle.</p>"
+    # the model's conflicts' wording (9824649512, 10899136809): the fire word's pronoun after a "but"
+    assert sp.without_fire_starter_talk("<p>A set. The images show matches, but they are not included.</p>") \
+        == "<p>A set.</p>"
+    del prepared["product"]["fire_starters"]
+    pid_html = real["7738242337"]["description_html"]
+    assert _build(prepared, translated, placement, description_html=pid_html)["descriptionHtml"] == pid_html
+
+
 @pytest.mark.parametrize("batteries", ["removable"])
 def test_batteries_taken_out_add_the_note_and_the_power_field(batteries):
     """The owner 2026-11-28 (power.py): the warehouse takes the batteries out; the description says so in code's

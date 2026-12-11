@@ -1,0 +1,1762 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 55341,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_59/1742886006414i69wQ_PNG/tmp1504852858293845069.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "siwolhyang",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "HANDMADE SCENTED / CANDLE",
+       "y": 290
+      },
+      {
+       "conf": 0.99,
+       "text": "our / motto / is to / present you a 1 / fragrant day.",
+       "y": 378
+      },
+      {
+       "conf": 0.945,
+       "text": "we make / handmade / scented  / candles",
+       "y": 408
+      },
+      {
+       "conf": 0.846,
+       "text": "with natural / wax  / and / high / quality / fragrance oil.",
+       "y": 441
+      },
+      {
+       "conf": 0.958,
+       "text": "SINCE 2018",
+       "y": 525
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 2663887,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_89/1742886006561Y6vFR_PNG/tmp6205444032297123718.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "siwolhyang",
+       "y": 213
+      },
+      {
+       "conf": 0.952,
+       "text": "콩에서 추출한 식물성 원료 소이왁스(NO 파라핀)",
+       "y": 644
+      },
+      {
+       "conf": 0.977,
+       "text": "벌집에서추출한 비즈(밀랍)왁스",
+       "y": 769
+      },
+      {
+       "conf": 0.974,
+       "text": "프리미엄 향수에 쓰이는 높은 등급의 고급",
+       "y": 901
+      },
+      {
+       "conf": 0.962,
+       "text": "프래그런스오일(프탈레이트 FREE)",
+       "y": 957
+      },
+      {
+       "conf": 0.999,
+       "text": "안전기준 적합 확인을 완료한 믿을 수 있는 제품",
+       "y": 1085
+      },
+      {
+       "conf": 0.991,
+       "text": "왁스 최대치의 향료를 넣어 풍부한 발향",
+       "y": 1213
+      },
+      {
+       "conf": 0.971,
+       "text": "주문 후 즉시 제작하는1:1 오더메이드",
+       "y": 1343
+      },
+      {
+       "conf": 0.994,
+       "text": "모든 제품 추가 비용 없이 개별 선물포장",
+       "y": 1475
+      },
+      {
+       "conf": 0.902,
+       "text": "made sceny",
+       "y": 1743
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 2133438,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_289/1742886016984AqIPf_JPEG/tmp4175110527016136514.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.59,
+       "text": "Aivu / rave you",
+       "y": 103
+      },
+      {
+       "conf": 0.721,
+       "text": "Tanl foa everything",
+       "y": 157
+      },
+      {
+       "conf": 0.54,
+       "text": "ne  e / Opoupuy aeu n",
+       "y": 630
+      },
+      {
+       "conf": 0.537,
+       "text": "Aep iues",
+       "y": 766
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2085816,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240331_82/1711897129412YgIe2_JPEG/tmp929474743786942964.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "LOVE YOU",
+       "y": 70
+      },
+      {
+       "conf": 0.933,
+       "text": "Thank yol / NK / siwolhyang",
+       "y": 151
+      },
+      {
+       "conf": 0.635,
+       "text": "Leav",
+       "y": 256
+      },
+      {
+       "conf": 0.836,
+       "text": "YO",
+       "y": 417
+      },
+      {
+       "conf": 0.808,
+       "text": "Always / ove",
+       "y": 431
+      },
+      {
+       "conf": 0.867,
+       "text": "thank / me with love",
+       "y": 462
+      },
+      {
+       "conf": 0.949,
+       "text": "ALWAYS, ILOVE YOU / HAVEAGOOD DAY",
+       "y": 466
+      },
+      {
+       "conf": 0.997,
+       "text": "Love",
+       "y": 471
+      },
+      {
+       "conf": 0.999,
+       "text": "siwolhyang",
+       "y": 566
+      },
+      {
+       "conf": 0.646,
+       "text": "Kos [emu uy sa",
+       "y": 750
+      },
+      {
+       "conf": 0.582,
+       "text": "Aep",
+       "y": 868
+      },
+      {
+       "conf": 0.809,
+       "text": "pur",
+       "y": 880
+      },
+      {
+       "conf": 0.999,
+       "text": "Thanks!",
+       "y": 959
+      },
+      {
+       "conf": 0.719,
+       "text": "시aud / Thanks!",
+       "y": 1007
+      },
+      {
+       "conf": 0.75,
+       "text": "ODeaue",
+       "y": 1109
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2163006,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_145/1712728697395weH2i_JPEG/tmp5832250569571229834.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "Thank you",
+       "y": 56
+      },
+      {
+       "conf": 0.981,
+       "text": "LOVE YOU",
+       "y": 134
+      },
+      {
+       "conf": 0.975,
+       "text": "NK / siwolhyang",
+       "y": 184
+      },
+      {
+       "conf": 0.905,
+       "text": "당신의 세월. 존경하고 감사합니다.",
+       "y": 203
+      },
+      {
+       "conf": 0.988,
+       "text": "Thank you for",
+       "y": 361
+      },
+      {
+       "conf": 0.954,
+       "text": "ALWAYS,I",
+       "y": 372
+      },
+      {
+       "conf": 0.989,
+       "text": "You",
+       "y": 434
+      },
+      {
+       "conf": 0.832,
+       "text": "Always / ave",
+       "y": 438
+      },
+      {
+       "conf": 0.952,
+       "text": "Love / HAVE AGOOD DAY",
+       "y": 459
+      },
+      {
+       "conf": 0.932,
+       "text": "NK",
+       "y": 579
+      },
+      {
+       "conf": 0.998,
+       "text": "siwolhyang",
+       "y": 603
+      },
+      {
+       "conf": 0.822,
+       "text": "Deqr",
+       "y": 822
+      },
+      {
+       "conf": 0.99,
+       "text": "You",
+       "y": 860
+      },
+      {
+       "conf": 0.515,
+       "text": "Sueuloms",
+       "y": 820
+      },
+      {
+       "conf": 0.676,
+       "text": "JU",
+       "y": 972
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2360288,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_75/1742886251489vcqMg_JPEG/tmp9002249301100901690.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "존경하는 선생님 / Your teachings will aways",
+       "y": 0
+      },
+      {
+       "conf": 0.87,
+       "text": "스승의 은혜에 감사드립니다 / be etched in my mind",
+       "y": 9
+      },
+      {
+       "conf": 0.727,
+       "text": "Tave you",
+       "y": 190
+      },
+      {
+       "conf": 0.802,
+       "text": "Thank yoay everything",
+       "y": 221
+      },
+      {
+       "conf": 0.746,
+       "text": "mupueu",
+       "y": 699
+      },
+      {
+       "conf": 0.672,
+       "text": "BueAyoMIs",
+       "y": 727
+      },
+      {
+       "conf": 0.818,
+       "text": "HAVEAGO",
+       "y": 859
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3503723,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_105/17428862515659zwz7_JPEG/tmp3979965783792160156.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.865,
+       "text": "ve you",
+       "y": 109
+      },
+      {
+       "conf": 0.645,
+       "text": "Thanke yoA everyghing",
+       "y": 115
+      },
+      {
+       "conf": 0.973,
+       "text": "HAVEAGOODDAY",
+       "y": 959
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2431795,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_32/1742886251348AfOYO_JPEG/tmp5549366962837342401.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.956,
+       "text": "EACHERS DA",
+       "y": 653
+      },
+      {
+       "conf": 0.922,
+       "text": "언제나 사랑합니다 / 존경하는 나의 선생님",
+       "y": 756
+      },
+      {
+       "conf": 0.953,
+       "text": "그리고 감사합니다",
+       "y": 793
+      },
+      {
+       "conf": 0.792,
+       "text": "THIANES AND LOVE / BAOT GNY SXNYILL",
+       "y": 795
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2932146,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_217/1742886252456pu7nS_JPEG/tmp6552181101371429089.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.536,
+       "text": "Yvay / Tave you",
+       "y": 90
+      },
+      {
+       "conf": 0.662,
+       "text": "Tanke yany everythin",
+       "y": 151
+      },
+      {
+       "conf": 0.816,
+       "text": "Aways / You",
+       "y": 846
+      },
+      {
+       "conf": 0.767,
+       "text": "ave",
+       "y": 876
+      },
+      {
+       "conf": 0.983,
+       "text": "HAVEAGOOD DAY",
+       "y": 908
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2675072,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_150/1742886251610ww0kL_JPEG/tmp7394691391890604292.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "Parents' Day / Happy",
+       "y": 897
+      },
+      {
+       "conf": 0.946,
+       "text": "Love You!",
+       "y": 943
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2564764,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_245/1742886251495xYITy_JPEG/tmp6000453772096241125.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.677,
+       "text": "for l",
+       "y": 688
+      },
+      {
+       "conf": 0.702,
+       "text": "Aaays",
+       "y": 1066
+      },
+      {
+       "conf": 0.945,
+       "text": "HAVEAGOODD",
+       "y": 1129
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2587600,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_148/1742886252732dfSyD_JPEG/tmp5402918909949293815.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.816,
+       "text": "Lovevou",
+       "y": 589
+      },
+      {
+       "conf": 0.776,
+       "text": "mmy parenlse",
+       "y": 644
+      },
+      {
+       "conf": 0.829,
+       "text": "y everything thian",
+       "y": 835
+      },
+      {
+       "conf": 0.816,
+       "text": "grythingy",
+       "y": 853
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2838734,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_152/17428862527514oqpT_JPEG/tmp5459170268915500974.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.71,
+       "text": "rave you",
+       "y": 15
+      },
+      {
+       "conf": 0.68,
+       "text": "Tanli yoeverygthin",
+       "y": 20
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3673642,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_116/1742886251697CbShB_JPEG/tmp5085286860455942297.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.848,
+       "text": "4",
+       "y": 500
+      },
+      {
+       "conf": 0.896,
+       "text": "for (",
+       "y": 666
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3012688,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_160/1742886284938Vjsip_JPEG/tmp2865362713700400323.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.626,
+       "text": "yiva / rave you",
+       "y": 73
+      },
+      {
+       "conf": 0.733,
+       "text": "Tank fa everything",
+       "y": 124
+      },
+      {
+       "conf": 0.74,
+       "text": "SueAuoM!s / 2M",
+       "y": 751
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2532676,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_22/1742886284846MJfOa_JPEG/tmp6449595264600336239.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "존경하는 선생님 / Your teachings wil aiways",
+       "y": 14
+      },
+      {
+       "conf": 0.907,
+       "text": "스승의 은혜에 감사드립니다 / be etched in my mind",
+       "y": 42
+      },
+      {
+       "conf": 0.907,
+       "text": "veyou",
+       "y": 287
+      },
+      {
+       "conf": 0.644,
+       "text": "Thanle yon /  everyhing",
+       "y": 327
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2668780,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_40/1742886284911CYPhb_JPEG/tmp2689001812829599444.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.611,
+       "text": "SueAupoMIs",
+       "y": 502
+      },
+      {
+       "conf": 0.631,
+       "text": "pu",
+       "y": 775
+      },
+      {
+       "conf": 0.571,
+       "text": "BueAuomts",
+       "y": 727
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2373860,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_264/17428862849161LleU_JPEG/tmp2807409431431888098.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.534,
+       "text": "Suelyoms",
+       "y": 582
+      },
+      {
+       "conf": 0.558,
+       "text": "Ahwas",
+       "y": 816
+      },
+      {
+       "conf": 0.949,
+       "text": "HAVEAGO",
+       "y": 851
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2720536,
+   "height": 981,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260502_81/1777702884949qn0qe_JPEG/tmp4143928064463190770.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "ove",
+       "y": 0
+      },
+      {
+       "conf": 0.726,
+       "text": "|LOVE YOU / 당신의 세월, 존경하고 감사합니다 / YOVF",
+       "y": 99
+      },
+      {
+       "conf": 0.998,
+       "text": "Love",
+       "y": 258
+      },
+      {
+       "conf": 0.975,
+       "text": "Thank you",
+       "y": 249
+      },
+      {
+       "conf": 0.782,
+       "text": "Thankyofor raisingmup.Alwaysyhealhy. / LOVE LOVE",
+       "y": 461
+      },
+      {
+       "conf": 0.967,
+       "text": "Thank you for your precious heart.",
+       "y": 576
+      },
+      {
+       "conf": 0.93,
+       "text": "ALWAYS, ILOVE YOU / Love / Thanks. / may ever know.",
+       "y": 568
+      },
+      {
+       "conf": 0.985,
+       "text": "HAPPY",
+       "y": 730
+      },
+      {
+       "conf": 0.894,
+       "text": "THANKS / ALWAYS LOVE YOU",
+       "y": 773
+      },
+      {
+       "conf": 0.579,
+       "text": "LcK",
+       "y": 882
+      },
+      {
+       "conf": 0.935,
+       "text": "제나 감사합니다.그리고사람합니다 / HAPPY",
+       "y": 896
+      },
+      {
+       "conf": 0.986,
+       "text": "YOU",
+       "y": 941
+      }
+     ],
+     "y0": 0,
+     "y1": 981
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2781571,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_233/1742886404432DErqv_JPEG/tmp6736383140728737895.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.92,
+       "text": "존경하는 선생님 / Yourteachings wl always",
+       "y": 12
+      },
+      {
+       "conf": 0.886,
+       "text": "스승의 은혜에 감사드럽니다 / be etched in my mind",
+       "y": 29
+      },
+      {
+       "conf": 0.687,
+       "text": "Yva / ave you",
+       "y": 190
+      },
+      {
+       "conf": 0.586,
+       "text": "Tank yaA everyhin",
+       "y": 240
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3251422,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_205/17428864304711zfHs_JPEG/tmp7611455489275482365.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.514,
+       "text": "NIRS",
+       "y": 502
+      },
+      {
+       "conf": 0.847,
+       "text": "for (",
+       "y": 798
+      },
+      {
+       "conf": 0.894,
+       "text": "You",
+       "y": 1025
+      },
+      {
+       "conf": 0.763,
+       "text": "Awas / Lave",
+       "y": 1032
+      },
+      {
+       "conf": 0.957,
+       "text": "HAVEAGOOD DAY",
+       "y": 1082
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2515782,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_139/1742886468626sPjRj_JPEG/tmp4585967571114004513.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.795,
+       "text": "ave you",
+       "y": 49
+      },
+      {
+       "conf": 0.759,
+       "text": "Tanki yo everythin",
+       "y": 65
+      },
+      {
+       "conf": 0.585,
+       "text": "Buefyoms",
+       "y": 684
+      },
+      {
+       "conf": 0.526,
+       "text": "AGAOOI",
+       "y": 1170
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3198465,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_73/1742886468794WWBrP_JPEG/tmp1467763240627533801.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.697,
+       "text": "Buefuoms",
+       "y": 862
+      },
+      {
+       "conf": 0.934,
+       "text": "Always",
+       "y": 1096
+      },
+      {
+       "conf": 0.986,
+       "text": "You",
+       "y": 1118
+      },
+      {
+       "conf": 0.628,
+       "text": "HAVEAGOODDAY / oue",
+       "y": 1123
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1306677,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_112/17428865429628i9ok_PNG/tmp555527712822124597.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "SCENT LIST",
+       "y": 60
+      },
+      {
+       "conf": 0.999,
+       "text": "유칼립투스",
+       "y": 144
+      },
+      {
+       "conf": 0.966,
+       "text": "Lemon, Floral Ozone Accord",
+       "y": 216
+      },
+      {
+       "conf": 0.984,
+       "text": "Lily,Cotton / Blossom, / Coumarin",
+       "y": 262
+      },
+      {
+       "conf": 0.963,
+       "text": "Oakmoss, / Eucalyptus, / Pine",
+       "y": 309
+      },
+      {
+       "conf": 0.912,
+       "text": "나무가 우거진 / 청명한숲 / 숲 속에 있는 것 같이",
+       "y": 352
+      },
+      {
+       "conf": 0.942,
+       "text": "기분을 맑고 상쾌하게 ㅎ / 해주는 향",
+       "y": 396
+      },
+      {
+       "conf": 0.999,
+       "text": "라임바질만다린",
+       "y": 478
+      },
+      {
+       "conf": 0.925,
+       "text": "Lime, / , Mandarin",
+       "y": 545
+      },
+      {
+       "conf": 0.999,
+       "text": "White / Thyme,Basil",
+       "y": 594
+      },
+      {
+       "conf": 0.988,
+       "text": "Oakmoss",
+       "y": 638
+      },
+      {
+       "conf": 0.988,
+       "text": "상큼한 라임과 / 만다린,독특한 바질향이",
+       "y": 684
+      },
+      {
+       "conf": 0.986,
+       "text": "어우러져 생기 넘치는 느낌의 시트러스 향",
+       "y": 727
+      },
+      {
+       "conf": 1.0,
+       "text": "잉글리쉬페어앤프리지아",
+       "y": 806
+      },
+      {
+       "conf": 0.983,
+       "text": "Pear, / Bergamot, Rose",
+       "y": 879
+      },
+      {
+       "conf": 0.961,
+       "text": "Oud, / Quince, Berry / Blossom",
+       "y": 925
+      },
+      {
+       "conf": 0.985,
+       "text": "Vetiver, Musk, Vanilla",
+       "y": 966
+      },
+      {
+       "conf": 0.994,
+       "text": "잘익은 / 배의 달달함과 프리지아의 / 싱그러운",
+       "y": 1011
+      },
+      {
+       "conf": 0.97,
+       "text": "플로럴 / 향이 / 조화를 이루는 깨끗한 향",
+       "y": 1062
+      },
+      {
+       "conf": 1.0,
+       "text": "피오니",
+       "y": 1137
+      },
+      {
+       "conf": 0.985,
+       "text": "White Citrus, Pink Peony",
+       "y": 1205
+      },
+      {
+       "conf": 0.969,
+       "text": "Muguet, Ylang, / Rose, Raspberry",
+       "y": 1254
+      },
+      {
+       "conf": 0.967,
+       "text": "Maple Leaves, / Balsam",
+       "y": 1299
+      },
+      {
+       "conf": 0.996,
+       "text": "소담한 / 핑크빛 / 작약을 / 연상시키는 은은하고",
+       "y": 1345
+      },
+      {
+       "conf": 0.998,
+       "text": "우아한 / 여성스러운 플로럴 향",
+       "y": 1390
+      },
+      {
+       "conf": 1.0,
+       "text": "화이트머스크",
+       "y": 1465
+      },
+      {
+       "conf": 0.949,
+       "text": "Lemon, White( / Orchid",
+       "y": 1537
+      },
+      {
+       "conf": 0.965,
+       "text": "Carnation, / Night Jasmine",
+       "y": 1585
+      },
+      {
+       "conf": 0.998,
+       "text": "Almond Blossom",
+       "y": 1629
+      },
+      {
+       "conf": 0.971,
+       "text": "Musk, Oakmoss",
+       "y": 1675
+      },
+      {
+       "conf": 0.87,
+       "text": "부드러운 / 머스크 형 / 향이 따뜻하고 포근한 느낌",
+       "y": 1719
+      },
+      {
+       "conf": 0.951,
+       "text": "을 주는 중성적인 / 파우더리 향",
+       "y": 1762
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 825939,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_198/1742886542938XxYj9_PNG/tmp1654380394526304324.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.957,
+       "text": "Package - box",
+       "y": 74
+      },
+      {
+       "conf": 0.687,
+       "text": "wiwolhyang",
+       "y": 162
+      },
+      {
+       "conf": 0.842,
+       "text": "siwolhyar",
+       "y": 276
+      },
+      {
+       "conf": 0.584,
+       "text": "언니 / 시월향 / Yrur tay is thegearl",
+       "y": 311
+      },
+      {
+       "conf": 0.714,
+       "text": "항상",
+       "y": 327
+      },
+      {
+       "conf": 0.686,
+       "text": "siwolhyang / xisothya",
+       "y": 367
+      },
+      {
+       "conf": 1.0,
+       "text": "기본 패키지는 선물박스 포장이에요",
+       "y": 554
+      },
+      {
+       "conf": 0.951,
+       "text": "Package - bag",
+       "y": 698
+      },
+      {
+       "conf": 0.947,
+       "text": "hyang",
+       "y": 764
+      },
+      {
+       "conf": 0.999,
+       "text": "필요하시면 추가상품에서",
+       "y": 768
+      },
+      {
+       "conf": 1.0,
+       "text": "구매해주세요",
+       "y": 819
+      },
+      {
+       "conf": 1.0,
+       "text": "종이봉투|종이쇼핑백",
+       "y": 925
+      },
+      {
+       "conf": 0.963,
+       "text": "12*22*6cm 18*23*9cm",
+       "y": 968
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 411378,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_190/1742886542866iGBml_PNG/tmp6160805607739480095.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "안전기준 / 안전확인대상생활화학제품 표시사항",
+       "y": 53
+      },
+      {
+       "conf": 0.994,
+       "text": "확인",
+       "y": 67
+      },
+      {
+       "conf": 0.949,
+       "text": "신고번호: HB21-26-1472 품목: 초 용도: 방향용 제형: 연소형 제조연월:",
+       "y": 213
+      },
+      {
+       "conf": 0.989,
+       "text": "별도표기 중량:상세페이지참고 제조자,주소,연락처:시월향,경기도 고양시",
+       "y": 254
+      },
+      {
+       "conf": 0.98,
+       "text": "일산동구 백석로 119 백송마을 211동 1502호,010-7340-6066",
+       "y": 297
+      },
+      {
+       "conf": 0.993,
+       "text": "제품명:시월향 소이캔들(유칼립투스)",
+       "y": 380
+      },
+      {
+       "conf": 0.994,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 422
+      },
+      {
+       "conf": 0.987,
+       "text": "알레르기물질 리모넷,벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 465
+      },
+      {
+       "conf": 0.998,
+       "text": "기타물질1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 507
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 546
+      },
+      {
+       "conf": 0.999,
+       "text": "제품명:시월향 소이캔들(라임바질)",
+       "y": 629
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 674
+      },
+      {
+       "conf": 0.998,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,알파-이소",
+       "y": 717
+      },
+      {
+       "conf": 0.999,
+       "text": "메칠이오논,하이드록시시트로넬알,헥실신남알",
+       "y": 758
+      },
+      {
+       "conf": 0.965,
+       "text": "제품명:시월향 소이캔들(잉글리쉬)",
+       "y": 842
+      },
+      {
+       "conf": 0.992,
+       "text": "사용물질:주요물질 소이왁스,향료(부틸페닐메칠프로피오날 등)",
+       "y": 882
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 부틸페닐메칠프로피오날",
+       "y": 927
+      },
+      {
+       "conf": 0.979,
+       "text": "제품명:시월향 소이캔들(피오니)",
+       "y": 1010
+      },
+      {
+       "conf": 0.994,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 1052
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,이소유제놀,",
+       "y": 1093
+      },
+      {
+       "conf": 0.999,
+       "text": "제라니올",
+       "y": 1133
+      },
+      {
+       "conf": 0.999,
+       "text": "제품명:시월향 소이캔들(머스크)",
+       "y": 1218
+      },
+      {
+       "conf": 0.993,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 1262
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 1305
+      },
+      {
+       "conf": 0.988,
+       "text": "기타물질 1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 1346
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 1386
+      },
+      {
+       "conf": 0.995,
+       "text": "제품명:시월향 필라캔들(유칼립투스)",
+       "y": 1472
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 1512
+      },
+      {
+       "conf": 0.986,
+       "text": "알레르기물질:리모넷,벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 1555
+      },
+      {
+       "conf": 0.994,
+       "text": "기타물질:1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 1600
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 1638
+      },
+      {
+       "conf": 0.988,
+       "text": "제품명:시월향 필라캔들(라임바질)",
+       "y": 1724
+      },
+      {
+       "conf": 0.988,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 1766
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,알파-이소",
+       "y": 1809
+      },
+      {
+       "conf": 0.999,
+       "text": "메칠이오논,하이드록시시트로넬알,헥실신남알",
+       "y": 1849
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 425726,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_224/17428865429002AW6f_PNG/tmp9145851327459993079.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "제품명:시월향 필라캔들(잉글리쉬)",
+       "y": 29
+      },
+      {
+       "conf": 0.99,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(부틸페닐메칠프로피오",
+       "y": 69
+      },
+      {
+       "conf": 0.998,
+       "text": "날등)",
+       "y": 109
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 부틸페닐메칠프로피오날",
+       "y": 153
+      },
+      {
+       "conf": 0.963,
+       "text": "제품명:시월향 필라캔들(피오니)",
+       "y": 237
+      },
+      {
+       "conf": 0.993,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 277
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,이소유제놀,",
+       "y": 320
+      },
+      {
+       "conf": 0.999,
+       "text": "제라니올",
+       "y": 360
+      },
+      {
+       "conf": 0.967,
+       "text": "제품명:시월향 필라캔들(머스크)",
+       "y": 447
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 488
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 533
+      },
+      {
+       "conf": 0.998,
+       "text": "기타물질1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 574
+      },
+      {
+       "conf": 0.992,
+       "text": "[g]-2-벤조피란",
+       "y": 613
+      },
+      {
+       "conf": 1.0,
+       "text": "사용방법",
+       "y": 694
+      },
+      {
+       "conf": 0.952,
+       "text": "-심지를 5mm이하로 잘라 연소시켜 주시오.",
+       "y": 737
+      },
+      {
+       "conf": 0.992,
+       "text": "사용상 주의사항",
+       "y": 821
+      },
+      {
+       "conf": 0.963,
+       "text": "-불에 타지 않는 초 받침대를 사용하시오.",
+       "y": 865
+      },
+      {
+       "conf": 0.996,
+       "text": "-반려동물 및 어린이의 손이 닿지 않는 곳에 보관해 주시오.",
+       "y": 903
+      },
+      {
+       "conf": 0.959,
+       "text": "-용기를 던지거나 떨어뜨리지 마시오.",
+       "y": 949
+      },
+      {
+       "conf": 0.977,
+       "text": "-화재의 위험이 있으니 취침 및 부재시에는 반드시 불을 꺼주시오.",
+       "y": 990
+      },
+      {
+       "conf": 0.995,
+       "text": "-사용시 충분한 환기를 해주시고 용도 이외에는 사용하지 마시오.",
+       "y": 1029
+      },
+      {
+       "conf": 0.994,
+       "text": "피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.",
+       "y": 1074
+      },
+      {
+       "conf": 1.0,
+       "text": "응급처치",
+       "y": 1155
+      },
+      {
+       "conf": 0.985,
+       "text": "-내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시오.",
+       "y": 1197
+      },
+      {
+       "conf": 0.996,
+       "text": "-피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 1241
+      },
+      {
+       "conf": 0.994,
+       "text": "연번 / 확인항목 / 단위 / 확인기준 / 확인결과 / 판정 / 비고",
+       "y": 1361
+      },
+      {
+       "conf": 0.918,
+       "text": "납(1) / mg/kg / 600 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1403
+      },
+      {
+       "conf": 1.0,
+       "text": "1",
+       "y": 1420
+      },
+      {
+       "conf": 0.995,
+       "text": "(함유)",
+       "y": 1430
+      },
+      {
+       "conf": 0.92,
+       "text": "2 / 폼알데하이드 / mg/kg / 12 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1462
+      },
+      {
+       "conf": 0.986,
+       "text": "(함유)",
+       "y": 1489
+      },
+      {
+       "conf": 0.909,
+       "text": "3 / 글리옥살 / mg/kg / 30 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1520
+      },
+      {
+       "conf": 0.995,
+       "text": "(함유)",
+       "y": 1547
+      },
+      {
+       "conf": 0.944,
+       "text": "함유금지물질 / mg/kg / 비함유 / 비함유 / 적합 / 비함유·비사용",
+       "y": 1578
+      },
+      {
+       "conf": 0.991,
+       "text": "4 / 확약서제출",
+       "y": 1595
+      },
+      {
+       "conf": 0.959,
+       "text": "5 / 함량제한물질(사용물질) / 해당없음 / 해당없음 / 해당없음 / 비함유·비사용",
+       "y": 1636
+      },
+      {
+       "conf": 0.99,
+       "text": "확약서제출",
+       "y": 1660
+      },
+      {
+       "conf": 0.995,
+       "text": "[안전확인대상생활화학제품 안전기준 적합확인 완료]",
+       "y": 1726
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 194604,
+   "height": 908,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250325_205/1742886542835AjAGJ_PNG/tmp4134352303163515574.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "배송/교환/반품 안내",
+       "y": 37
+      },
+      {
+       "conf": 0.967,
+       "text": "소이캔들은 직사광선,온도나 습도 등 환경요인에 매우 민감합니다.캔들",
+       "y": 126
+      },
+      {
+       "conf": 0.983,
+       "text": "표면이 매끄럽지 않거나 수축 또는 갈라지거나 이슬이 맺히거나,용기와",
+       "y": 173
+      },
+      {
+       "conf": 0.993,
+       "text": "왁스 사이가 들뜨거나 캔들이 하얗게 변하는 등의 현상이 나타날 수 있습",
+       "y": 217
+      },
+      {
+       "conf": 0.972,
+       "text": "니다.또한 화이트 컬러 캔들의 경우 향료에 따라 시간이 지나면서 변색이",
+       "y": 263
+      },
+      {
+       "conf": 0.984,
+       "text": "될 수 있습니다.이런 점들은 불량이 아니라 보조제 등의 화학성분이 들어",
+       "y": 309
+      },
+      {
+       "conf": 0.988,
+       "text": "가지 않은 소이캔들의 자연스러운 특성이므로 참고해주세요.",
+       "y": 356
+      },
+      {
+       "conf": 0.997,
+       "text": "시월향 캔들은 주문 후 제작하는 오더메이드 방식으로 일반적으로 주문",
+       "y": 445
+      },
+      {
+       "conf": 0.957,
+       "text": "후 발송까지 약 3일 정도 소요됩니다(주말 및 공휴일 제외).",
+       "y": 491
+      },
+      {
+       "conf": 0.988,
+       "text": "대량주문은 제작시간이 더 소요되므로 필요하신 날로부터 최소한 2-3주",
+       "y": 541
+      },
+      {
+       "conf": 0.997,
+       "text": "전 여유있게 문의 및 주문 부탁드립니다.최대한 안전하고 빠르게 받아보",
+       "y": 586
+      },
+      {
+       "conf": 0.966,
+       "text": "실 수 있도록 노력하니 조금만 기다려주세요.",
+       "y": 628
+      },
+      {
+       "conf": 0.986,
+       "text": "제품 파손이나 오배송인 경우에는 제품을 받으신 즉시 연락주시면 빠르게",
+       "y": 678
+      },
+      {
+       "conf": 0.998,
+       "text": "처리 도와드리겠습니다.",
+       "y": 721
+      }
+     ],
+     "y0": 0,
+     "y1": 908
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  }
+ ],
+ "key": "chouxcandles:naver:100212142:11635666303",
+ "links_sha256": "1834b42a8ec148501d575eccf8ed0138e2115411334a536c60799d0388a0a9a0",
+ "product_id": "11635666303",
+ "seconds": 33.8,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20260306_104/1772804840168HiJ3I_JPEG/tmp6929322410737868739.jpg?type=w848",
+   "rule": "link_banner"
+  }
+ ]
+}

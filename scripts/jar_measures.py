@@ -7,8 +7,9 @@ Jar weighs 1.13-1.16 kg boxed and measures 10.7 x 10.7 x 16.8 cm, its retailers'
 as 730 g instead of about 1.2 kg. The rows of category_measures.json (`vessel` of the row) give, per vessel class,
 the vessel's weight as `base_g + per_wax * wax` (a jar's glass grows slower than its wax: Yankee's small jar of 104 g
 about 150 g of glass, its large of 623 g about 480 g) and its shape; the class is read from the words (TITLE, the
-variant, the spec rows): a tin (틴, 캐니스터 = Ohzeti's paint cans, 스틸), a ceramic (도자기), a thick jar (라지자 /
-미듐자 / 스몰자, a glass lid), else a plain glass tumbler (Ein.D's, a wooden lid).
+variant, the spec rows when those two name none): a tin (틴, 틴캔, 캐니스터 = Ohzeti's paint cans, 스틸, 통조림 = PRESH's
+steel tins, 2026-12-11), a ceramic (도자기), a thick jar (라지자 / 미듐자 / 스몰자, a glass lid), else a plain glass
+tumbler (Ein.D's, a wooden lid).
 
 The seller's numbers read here, beyond the title's weight (transform._packed_from_piece): ounces ("3온즈", "4oz": the
 wax's, x 28.35 g), and the jar's size from the description's text and images, in one line ("240g 폭8.5cm 높이7.5cm",
@@ -18,7 +19,9 @@ candle's weight beside that wax ("240g(용기포함) 왁스중량120g") is the p
 (2026-12-10, the Sculptural 100 review), else the vessel is estimated. Limits (the row's `vessel.limits`): a wax outside wax_g is never used (the kind's default stays, the note
 asks); a size outside diameter_mm / height_mm, or one the wax cannot fit in or would fill less than a fifth of
 (the size of a bag, a box, another jar of the page), is never used, the size then comes from the wax by the class's
-shape; a package over ask_package_g keeps its number and the note asks the owner.
+shape; a size labelled as the product's, the page's one, that the wax fills under a fifth but at least floor_fill of
+(Pepe Mood's glass pumpkin box, 2026-12-11) bounds the box from below, its vessel weighed as that size's
+(floor_size, held_wax); a package over ask_package_g keeps its number and the note asks the owner.
 
 Pure functions, no file and no network.
 """
@@ -93,6 +96,11 @@ def vessel_g(cls: Mapping[str, Any], wax_g: float) -> int:
 def sizes(lines: Sequence[str]) -> list[dict[str, Any]]:
     """The jar sizes the lines state: [{diameter_mm, height_mm, wax_g?, design?}], a line's weight beside its size,
     the design a line names before "_"."""
+    return [size for size, _ in _sized_lines(lines)]
+
+
+def _sized_lines(lines: Sequence[str]) -> list[tuple[dict[str, Any], bool]]:
+    """sizes(), each with whether its line, or the label row above it, labels it a size (_SIZE_LABEL)."""
     out, before = [], ""
     for line in (part for text in lines for part in (text or "").split("\n")):
         above, before = before, line or before
@@ -117,9 +125,10 @@ def sizes(lines: Sequence[str]) -> list[dict[str, Any]]:
         labelled = {float(g) for g in _WAX_G.findall(line)}
         found = labelled if len(labelled) == 1 else {float(g) for g in _G.findall(line)}
         design = _DESIGN.search(line)
-        out.append({"diameter_mm": diameter * 10, "height_mm": height * 10,
-                    **({"wax_g": found.pop()} if len(found) == 1 else {}),
-                    **({"design": design.group(1)} if design else {})})
+        out.append(({"diameter_mm": diameter * 10, "height_mm": height * 10,
+                     **({"wax_g": found.pop()} if len(found) == 1 else {}),
+                     **({"design": design.group(1)} if design else {})},
+                    bool(_SIZE_LABEL.search(line) or (_SIZE_LABEL.search(above) and _BOX_LABEL.match(above)))))
     return out
 
 
@@ -188,6 +197,37 @@ def jar_size(lines: Sequence[str], wax_g: float, limits: Mapping[str, Any], vari
     return found[0] if len(alone) == 1 and len({(s["diameter_mm"], s["height_mm"]) for s in found}) == 1 else None
 
 
+def floor_size(lines: Sequence[str], wax_g: float, limits: Mapping[str, Any], variant: str = "") -> dict[str, Any] | None:
+    """The product's stated size that bounds the jar's box from below though it is no jar of this wax by fits()
+    (2026-12-11, the Gifts pilot review: Pepe Mood 11864142184's glass pumpkin jewellery box with a lid, "사이즈(cm) |
+    8.5 x 8.5 x 11.5" over "중량(g) | 95g", 95 g of wax filling 16 % of it, was boxed by the wax's shape, 97 x 73 x 73
+    mm, smaller than the product): the page's one size inside the limits (of the variant's design), labelled a size
+    (사이즈, 크기, size, on its line or the label row above), its line stating no other wax, the wax inside it and
+    filling `floor_fill` of it at least (a tenth; "지름 15cm 높이 20cm" for 100 g, 3 %, stays no size of this jar)."""
+    lo_d, hi_d = limits["diameter_mm"]
+    lo_h, hi_h = limits["height_mm"]
+    rows = [(s, labelled) for s, labelled in _sized_lines(lines)
+            if lo_d <= s["diameter_mm"] <= hi_d and lo_h <= s["height_mm"] <= hi_h]
+    kept = _by_design([s for s, _ in rows], variant)
+    rows = [(s, labelled) for s, labelled in rows if any(s is k for k in kept)]
+    if len({(s["diameter_mm"], s["height_mm"]) for s, _ in rows}) != 1:
+        return None
+    size, labelled = next((r for r in rows if r[1]), rows[0])
+    if not labelled or size.get("wax_g", wax_g) != wax_g:
+        return None
+    volume_ml = math.pi * (size["diameter_mm"] / 20) ** 2 * (size["height_mm"] / 10)
+    wax_ml = wax_g / WAX_G_PER_ML
+    return size if volume_ml >= wax_ml * 0.9 and wax_ml >= volume_ml * limits["floor_fill"] else None
+
+
+def held_wax(cls: Mapping[str, Any], size: Mapping[str, float]) -> float:
+    """The wax a vessel of this outside size holds by the class's shape (its walls, its lid, its fill): the wax its
+    vessel weighs as (2026-12-11: a glass box's weight grows with its size, not with the little wax poured in it)."""
+    inside_d = max(size["diameter_mm"] - 2 * cls["wall_mm"], 0) / 10
+    inside_h = max(size["height_mm"] - cls["lid_mm"], 0) / 10
+    return math.pi * (inside_d / 2) ** 2 * inside_h * cls["fill"] * WAX_G_PER_ML
+
+
 def shaped(cls: Mapping[str, Any], wax_g: float) -> dict[str, float]:
     """The jar's outside size from its wax by the class's shape: the wax fills `fill` of the inside, a cylinder
     `aspect` times as high as wide, with walls and a lid."""
@@ -218,6 +258,14 @@ def package(block: Mapping[str, Any], wax_g: float, texts: Sequence[str], lines:
         else round(whole[1] - wax_g) if whole else vessel_g(cls, wax_g)
     stated = jar_size(lines, wax_g, limits, variant)
     size = stated or shaped(cls, wax_g)
+    # a stated product size no jar of this wax by fits(), the box at least that size and the vessel weighing as one
+    # (floor_size, 2026-12-11, the Gifts pilot review); a stated whole or a set's parts keep their vessel
+    floor = None if stated or len(parts) > 1 else floor_size(lines, wax_g, limits, variant)
+    if floor:
+        size = {"diameter_mm": max(size["diameter_mm"], floor["diameter_mm"]),
+                "height_mm": max(size["height_mm"], floor["height_mm"])}
+        if not whole:
+            glass = max(glass, vessel_g(cls, held_wax(cls, floor)))
     box = block["box_mm"]
     side = round(size["diameter_mm"] + box)
     weight = round(wax_g + glass + packing_g)
@@ -227,6 +275,6 @@ def package(block: Mapping[str, Any], wax_g: float, texts: Sequence[str], lines:
     length, width, height = sorted((round(size["height_mm"] + box), side, side), reverse=True)
     return {"weight_g": weight, "length_mm": length, "width_mm": width, "height_mm": height,
             "parts": {"wax_g": wax_g, "vessel_g": glass, "packing_g": packing_g, "vessel": cls["class"],
-                      "size_from": "stated" if stated else "shape", "diameter_mm": round(size["diameter_mm"]),
+                      "size_from": "stated" if stated else "stated_floor" if floor else "shape", "diameter_mm": round(size["diameter_mm"]),
                       "jar_height_mm": round(size["height_mm"]), **({"whole_g": whole[1]} if whole else {})},
             "notes": notes}

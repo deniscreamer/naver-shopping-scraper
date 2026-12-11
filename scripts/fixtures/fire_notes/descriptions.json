@@ -1,0 +1,50 @@
+{
+ "_about": "2026-12-11, the chouxcandles Gifts pilot review: describe.py's stored HTML (descriptions.jsonl, the last row) and product.fire_starters of three candles whose model text said matches and lighters are not included, as shopify_payload.FIRE_STARTER_NOTE does (test_publish.py, test_the_models_own_no_matches_sentence_goes_with_the_note)",
+ "products": [
+  {
+   "key": "chouxcandles:naver:100232914:7738242337",
+   "fire_starters": {
+    "evidence": [
+     {
+      "text": "8cm성냥약180개비",
+      "where": "image"
+     }
+    ],
+    "items": [
+     "matches"
+    ]
+   },
+   "description_html": "<p>PRESH Small Soy Scented Candles 60 g 3-Pack contains 3 candles per pack. The small candles are suitable for travel.</p>\n<h3>Highlights</h3>\n<ul>\n<li>Choose from RELAXING, DELICIOUS, PEACEFUL, SUMMER, WINTER or PICNIC sets.</li>\n<li>100% natural soy wax in steel cans, with cotton wicks and about 12 hours of burn time per candle.</li>\n<li>Matches and lighters are not included.</li>\n<li>Made in Korea.</li>\n</ul>"
+  },
+  {
+   "key": "chouxcandles:naver:500102315:13657556379",
+   "fire_starters": {
+    "evidence": [
+     {
+      "text": "티라이트 캔들 & 미니성냥 세트",
+      "where": "title"
+     }
+    ],
+    "items": [
+     "matches"
+    ]
+   },
+   "description_html": "<p>Honey Flamingo Tealight Candles are scented tealights for moments of reading, tea or evening relaxation.</p>\n<h3>Highlights</h3>\n<ul>\n<li>15g candles made with soy wax and fragrance oil.</li>\n<li>Smoky and floral scent notes.</li>\n<li>Matches and lighters are not included.</li>\n<li>Made in Korea.</li>\n</ul>"
+  },
+  {
+   "key": "chouxcandles:naver:100706271:8007886481",
+   "fire_starters": {
+    "evidence": [
+     {
+      "text": "오제티 롱 라이터 1개",
+      "where": "image"
+     }
+    ],
+    "items": [
+     "lighter"
+    ]
+   },
+   "description_html": "<p>The Ohzeti Candle Brown Container Soy Candle with Wooden Wick L is a soy wax candle in a container. It is for scenting a space.</p>\n<h3>Highlights</h3>\n<ul>\n<li>Large size: 205g with a 35-hour burn time.</li>\n<li>Includes 1 retro bunny card and 2 brochures. Matches and lighters are not included.</li>\n<li>Made in Korea.</li>\n</ul>"
+  }
+ ]
+}

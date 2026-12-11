@@ -193,6 +193,14 @@ The owner's rules (`shopify_payload.py`):
   lighters"): a product with `fire_starters` (they come with it: a candle set "성냥 포함") gets `FIRE_STARTER_NOTE` after
   the battery note ("Matches and lighters not included. Matches and lighters cannot be shipped internationally, so any
   that come with this set are taken out before it ships."), built here, never by the model. No product had it before.
+  With the note, describe's own sentence saying the same goes (`without_fire_starter_talk`, 2026-12-11, the
+  chouxcandles Gifts pilot review: PRESH 7738242337 and the Honey Flamingo tealights 13657556379 had the highlight
+  "Matches and lighters are not included." above it): sentence by sentence in a paragraph or a list item ("Includes 1
+  card. Matches and lighters are not included." keeps the first), a list left empty with its heading; a sentence
+  only naming them stays, and so does one whose "not included / removed" belongs to something else: the negation's
+  subject is the fire word ("Matches and lighters are not included") or its pronoun after a "but" ("..., but they are
+  not included"), never a verb a few words on ("Use a long lighter and keep the lid removed" stays). 4 of the shops' 5266 descriptions change, all chouxcandles products already in the store
+  (their resend waits for the owner); no `VERSION` bump.
 - **Title clean-up** (`clean_title`): "(Parallel Import)", a word written twice in a row (a short name the Korean
   doubles stays, not the brand's word: "Choo Choo Cat" of 츄츄, 2026-12-02), a model code written twice. SEO title = the title (the site's page `<title>`), cut at a whole word within 70 characters.
 - **Title length** (`fit_title`): at most 150 characters, Google Merchant Center's limit for `title` (a longer one
@@ -243,6 +251,8 @@ Storefront (`custom.*`, the site reads them, the harvester's formats kept): `rev
 images, verified false, source, createdAt), `reviews_feed_url` (the JSON feed, every row, `date` instead of
 `createdAt`), `personalization_fields` (product-personalization/v1; a field without an English label is left out, a seller's
 delivery-date field (희망도착일, 2026-12-07: Cellarmoon 5979540595) never,
+a seller's review event (리뷰 / 후기 with 이벤트, 증정, 사은품 or 적립: "리뷰 작성 이벤트 (참여시 캔들라이터 증정)",
+2026-12-11: ohzeti 11457589242) never, a gift's own choice ("사은품 장갑사이즈", golf) kept,
 `maxLength` only when the seller set one), `optional_addons` (product-optional-addons/v1: complimentary choices
 only, `{key, label, priceKrw: 0}` and nothing more; never a seller's buy-N-get-one group, "2+1구매시/컬러선택", which
 showed a free candle the shop never gives: 2026-12-07, 7902487729). The site reads these through strict schemas (naver-harvester

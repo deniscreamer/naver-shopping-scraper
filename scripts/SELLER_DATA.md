@@ -732,8 +732,36 @@ Research 2026-11-07 on the 50 fixture products, then the runs dated below. Code:
   round 2). Its "(확스 130)" labels the wax without a unit: a labelled wax closing its bracket is grams (`_WAX_G`;
   never "왁스 100%"), and a design's row gives the variants naming it its own wax (`jar_measures.design_wax`,
   2026-12-10: the 선인장 variants 130 g in their 10 cm cube, 248 / 348 g, 11.5 cm a side; they had the page's 100 g).
+- A candle's vessel named only in a spec row, a product size far over its wax (2026-12-11, the Gifts pilot review):
+  PRESH 7738242337's title "소이캔들 향초 스몰(60g) 3P세트" names no vessel, its 모델명 "PRESH 통조림 캔들 향초 SMALL 3P
+  세트" (steel tins, "스틸캔으로 제작된" in its images) -> tin (통조림, 틴캔 are tin words; the spec rows are read only
+  when the title and the variant name no vessel, so Lemier's 브랜드 row "르미에" is no thick jar of its 홈캔들;
+  `transform._packed_from_piece`, `ov["spec_words"]`): 3 x 94 g, 282 / 382 g (was glass, 441 / 541). Pepe Mood
+  11864142184's glass pumpkin jewellery box, "사이즈(cm) | 8.5 x 8.5 x 11.5" over "중량(g) | 95g": 95 g fills 16 % of
+  it, no jar of that wax, but the page's one labelled size bounds the box from below and the vessel weighs as that
+  size's glass (`jar_measures.floor_size`, `held_wax`; `size_from: stated_floor`): 306 / 406 g in 130 x 100 x 100 mm
+  (was 198 / 298 g in 97 x 73 x 73, smaller than the product).
+- Stated weights and parts of candle gifts (2026-12-11, the Gifts pilot review; `description_measures.set_parts`,
+  `_piece_grams_times`, `_labelled_box`, `transform._set_match`, `_set_box_floor`, `_jar_set_rest`; PACKAGE.md "One
+  piece, the source of the sets"): Siwolhyang's typed spec block puts each label on its line over its value, "용량"
+  over "약 45g" (11635666303 and 26 more of the seller's figures: the piece, only with its "g", `_PIECE_VOL_HEAD`);
+  several parts with their sides on one row, "사이즈/용량 캔들5*5*4.5cm/53g 글라스돔 10*10*9.5cm/251g" (12426503876,
+  12437255725; a part named by the candle word alone is the "+" piece naming a candle), or a row each, "신부님 4.0cm X
+  3cm X 5.6cm / 28g" (11626285975), each part keeping its sides (the set's default box at least its largest part +
+  15 mm); a part named before its grams and sizes, "미니 캐니스터 캔들(럭키참)90g 폭6cm" over "클로버 캔들 / 60g폭5cm"
+  (오제티캔들 11457589242, 13912888123, 11147543281; never "세트 300g 폭8cm"); a heading "brand / name" over "Size."
+  and "Weight. / 140g" (Cellarmoon 9430649140: teddy 140 g + cube 120 g, 260 g, not the 120 g bound to the
+  White variants); a jar in such a set weighs its wax + its vessel + the other parts, in the set's box (11457589242:
+  90 + 38 + 60 g); a numbered "4.선물패키지" heading, a sentence, then "가로22×세로17.5x높이7(cm)" is the package's
+  box (Honey Flamingo 10899136809).
 
 ## Not handled yet (known)
+- A candle gift's weight that is the whole of parts the variants add to (2026-12-11, the Gifts pilot review):
+  디어마이캔들 11626285975 "[ 무게 ] 60g" over the bride's 28 g and the groom's 25 g, its variants "웨딩캔들만구매"
+  and "풍선세트(캔들+풍선장식+박스)" (a balloon decoration no page weighs): the 60 g stays a raise-only stated weight
+  (the figure's 140 g default stands); which variants the 60 g is, and the balloons' weight, are unstated. A gift
+  set's part no page weighs (Honey Flamingo 10899136809's ceramic plate, 12.5 x 3.5 cm; 11457589242's keyring) is
+  left out of its sum: the seller's set's default (400 g) or the sum of the weighed parts stands.
 - A builder's laser meter whose title names neither its maker nor a builder's word ('적외선 레이저 거리측정기 휴대용
   골프거리측정기', Murray BD-40 5449895381, 2026-11-30: 40 m, area and volume, Pythagoras on the page, published in
   laser-rangefinders): no title word tells it (적외선 is every laser's); the screen does not read the brand row.

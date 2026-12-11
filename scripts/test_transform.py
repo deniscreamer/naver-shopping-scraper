@@ -2980,3 +2980,105 @@ def test_a_times_count_without_a_pack_keeps_the_total():
     p = _choux_real("12282463203")
     assert _weights(p) == {(458, 608, None): [""]}
     assert p["product"]["variants"][0]["package"]["product_weight_g"]["parts"]["wax_g"] == 210
+
+
+# ---- the Gifts pilot review (2026-12-11): a tin named only by its 모델명, a product size over its wax's jar ---------
+
+def test_a_tin_its_model_row_names_and_a_stated_size_under_the_box():
+    """PRESH 7738242337 "소이캔들 향초 스몰(60g) 3P세트", 모델명 "PRESH 통조림 캔들 향초 SMALL 3P 세트" (steel tins):
+    three 60 g candles in tins, 94 g each (was glass, 147 g each: 441 / 541); its title names no vessel, so the spec
+    rows are read. Pepe Mood 11864142184's glass pumpkin box, "사이즈(cm) | 8.5 x 8.5 x 11.5" over "중량(g) | 95g":
+    the box at least that size, 130 x 100 x 100, the vessel the glass of that size (was 97 x 73 x 73, 198 / 298)."""
+    for pid, weights, sides, vessel, size_from in (
+            ("7738242337", (282, 382), (195, 68, 68), ("tin", 34), "shape"),
+            ("11864142184", (306, 406), (130, 100, 100), ("glass", 211), "stated_floor")):
+        p = _choux_real(pid)
+        for v in p["product"]["variants"]:
+            pk = v["package"]
+            got = lambda f: pk[f]["value"]["max"]
+            assert (got("product_weight_g"), got("package_weight_g")) == weights, pid
+            assert (got("package_length_mm"), got("package_width_mm"), got("package_height_mm")) == sides, pid
+            parts = pk["package_weight_g"]["parts"]
+            assert ((parts["vessel"], parts["vessel_g"]), parts["size_from"]) == (vessel, size_from), pid
+    pk = _choux_real("11864142184")["product"]["variants"][0]["package"]
+    assert pk["package_length_mm"]["confidence"] == 2
+    assert pk["package_length_mm"]["how"] == \
+        "the jar's shape from its wax, at least the product's stated size + the box's margin"
+
+
+def test_a_brand_row_names_no_vessel_over_the_titles():
+    """Lemier 6310231485 "르미에 홈캔들 365g": its 브랜드 / 제조사 rows "르미에" are no thick jar; the title's 홈캔들 is
+    glass (the spec rows are read only when the title and the variant name no vessel)."""
+    for v in _choux_real("6310231485")["product"]["variants"]:
+        assert v["package"]["package_weight_g"]["parts"]["vessel"] == "glass"
+
+
+# ---- stated weights and sets (2026-12-11, the Gifts pilot review): real lines and sidecars in candle_collected /
+# candle_ocr ------------------------------------------------------------------------------------------------------
+
+def test_a_volume_label_over_its_grams_is_the_pieces_weight():
+    """Siwolhyang 11635666303's typed block "용량" over "약 45g" (each label on its own line over its value): the
+    rabbit weighs 45 g, packed 105 g (was the figure's 140 / 200 g default)."""
+    p = _choux_real("11635666303")
+    assert set(_weights(p)) == {(45, 105, None)} and len(p["product"]["variants"]) == 20
+    pk = p["product"]["variants"][0]["package"]
+    assert pk["package_weight_g"]["parts"]["piece_from"] == "description_image"
+
+
+@pytest.mark.parametrize("pid, weights", [
+    ("12426503876", {(304, 454, "named")}),       # "사이즈/용량 캔들5*5*4.5cm/53g 글라스돔 10*10*9.5cm/251g", one row
+    ("12437255725", {(208, 358, "named")}),       # the same seller's "캔들 ... /53g 고블렛잔7*7*11cm/155g"
+    ("9430649140", {(260, 410, "every_part")}),   # "Teddy bear candle" ... "Weight. / 140g", "Cube candle" ... 120g
+    ("13912888123", {(95, 245, "named")}),        # "크리스마스 트리 캔들 45g / 폭.." + "햄스터 캔들50g 폭 .."
+    ("11147543281", {(110, 260, "every_part")}),  # two mini snowmen, "...캔들55g폭5.2cm" each
+])
+def test_a_sets_stated_parts_are_summed(pid, weights):
+    p = _choux_real(pid)
+    assert set(_weights(p)) == weights
+    assert not [n for n in p["notes"] if n["code"] in ("weights_bound", "weights_unbound")]
+    assert [n["code"] for n in p["notes"]].count("set_parts_sum") == 1
+
+
+def test_a_sets_box_holds_its_largest_stated_part():
+    """12426503876's glass dome 10 x 10 x 9.5 cm: the seller's set's 100 mm high box is 110 mm (+ 15 mm), the
+    other sides stay the default's 170 x 150."""
+    pk = _choux_real("12426503876")["product"]["variants"][0]["package"]
+    assert pk["package_height_mm"]["value"]["max"] == 110 and pk["package_height_mm"]["source"] == transform.COMPOSED
+    assert [(pk[f]["central"], pk[f]["source"]) for f in ("package_length_mm", "package_width_mm")] == [
+        (170, "category_default"), (150, "category_default")]
+
+
+def test_a_jar_in_a_set_weighs_with_the_sets_other_parts():
+    """오제티캔들 11457589242 "럭키참 캐니스터 우드심지 캔들+클로버 캔들 세트": the tin's 90 g wax + its 38 g tin + the
+    clover candle's 60 g (was the canister alone, 128 / 278 g in a 75 mm jar's box); the seller's set's box."""
+    p = _choux_real("11457589242")
+    assert set(_weights(p)) == {(188, 338, "jar_and_parts")}
+    pk = p["product"]["variants"][0]["package"]
+    parts = pk["package_weight_g"]["parts"]
+    assert (parts["wax_g"], parts["vessel_g"], parts["other_parts_g"], parts["vessel"]) == (90, 38, 60, "tin")
+    assert [pk[f]["central"] for f in ("package_length_mm", "package_width_mm", "package_height_mm")] == [170, 150, 100]
+    assert all(pk[f]["source"] == "category_default" for f in ("package_length_mm", "package_width_mm",
+                                                                 "package_height_mm"))
+
+
+def test_a_gift_packages_stated_box_is_the_package():
+    """Honey Flamingo 10899136809 "4.선물패키지" / "고급스러운 선물용 패키지입니다." / "가로22×세로17.5x높이7(cm)": the
+    package's sides, as sent (was the seller's set's 170 x 150 x 100 default); the candle's 133 g stays its weight."""
+    pk = _choux_real("10899136809")["product"]["variants"][0]["package"]
+    assert [pk[f]["value"]["max"] for f in ("package_length_mm", "package_width_mm", "package_height_mm")] == [
+        220, 175, 70]
+    assert pk["package_length_mm"]["kind"] == "packed" and pk["package_length_mm"]["confidence"] == 4
+    assert pk["product_weight_g"]["value"]["max"] == 133
+
+
+def test_a_jar_set_outside_the_bands_is_read_as_before_the_set_rule(monkeypatch):
+    """2026-12-11, the review of the jar-and-parts rule: when the set's sum leaves the row's bands (_jar_set_package
+    None) the jar is read as if no parts were found: 오제티캔들 11457589242 is its tin's 90 g wax + 38 g tin from its
+    stated piece (128 / 278 g, as before the rule), never the jar part's wax plus the plain packing as "parts_sum"."""
+    monkeypatch.setattr(transform, "_jar_set_package", lambda *a, **k: None)
+    p = _choux_real("11457589242")
+    assert set(_weights(p)) == {(128, 278, None)}
+    for v in p["product"]["variants"]:
+        parts = v["package"]["package_weight_g"]["parts"]
+        assert (parts["wax_g"], parts["vessel_g"], parts["vessel"]) == (90, 38, "tin")
+        assert parts["piece_from"] != "parts_sum" and "other_parts_g" not in parts

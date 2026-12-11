@@ -1,0 +1,2499 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 358601,
+   "height": 400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_300/1712822929061i02Hr_JPEG/20240411_2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "2023-2024",
+       "y": 23
+      },
+      {
+       "conf": 0.916,
+       "text": "'2년 연속 수상' / 한민국 / 우수",
+       "y": 82
+      },
+      {
+       "conf": 0.992,
+       "text": "2024대한민국우수 브랜드대상 / 2024",
+       "y": 166
+      },
+      {
+       "conf": 0.988,
+       "text": "2023 / KSBA",
+       "y": 184
+      },
+      {
+       "conf": 0.971,
+       "text": "KOREA SUPERB BRAND AWARDS / KSBA",
+       "y": 197
+      },
+      {
+       "conf": 0.905,
+       "text": "고객 여러분들의 성원에 힘입어 대한민국 우수 브랜드대상에선정 되었습니다 / AWARDS",
+       "y": 228
+      },
+      {
+       "conf": 0.897,
+       "text": "더욱노력하는 자세로고객들께 보답.할수 있도록 최선을다하겠습니다. / BRAND",
+       "y": 242
+      },
+      {
+       "conf": 0.992,
+       "text": "KSBA / KSBA",
+       "y": 307
+      },
+      {
+       "conf": 0.998,
+       "text": "2023 / 2024",
+       "y": 335
+      },
+      {
+       "conf": 0.967,
+       "text": "KOREA SUPERB / KOREA SUPERB",
+       "y": 344
+      },
+      {
+       "conf": 0.966,
+       "text": "BRAND AWARDS / BRAND AWAROS",
+       "y": 354
+      },
+      {
+       "conf": 0.916,
+       "text": "(주)마이엠캔들",
+       "y": 365
+      }
+     ],
+     "y0": 0,
+     "y1": 400
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 800308,
+   "height": 1746,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_176/1712822980677Y1Vrw_PNG/01.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "HOME CANDLE / LUMIE CANDLE",
+       "y": 86
+      },
+      {
+       "conf": 0.997,
+       "text": "HOME",
+       "y": 239
+      },
+      {
+       "conf": 0.966,
+       "text": "르미에 홈캔들",
+       "y": 354
+      },
+      {
+       "conf": 0.998,
+       "text": "CANDLE",
+       "y": 401
+      },
+      {
+       "conf": 0.994,
+       "text": "르미에 홈캔들과 함께",
+       "y": 538
+      },
+      {
+       "conf": 0.981,
+       "text": "365일 향기로운 일상을 즐겨보세요.",
+       "y": 580
+      },
+      {
+       "conf": 0.985,
+       "text": "LUMIECANDLE",
+       "y": 1182
+      },
+      {
+       "conf": 0.984,
+       "text": "LUMIECANDLE",
+       "y": 1234
+      },
+      {
+       "conf": 0.975,
+       "text": "SUNKISSED",
+       "y": 1252
+      },
+      {
+       "conf": 0.997,
+       "text": "APPLE",
+       "y": 1275
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 1300
+      },
+      {
+       "conf": 0.881,
+       "text": "LEMON",
+       "y": 1309
+      },
+      {
+       "conf": 0.785,
+       "text": "ENDERA",
+       "y": 1329
+      }
+     ],
+     "y0": 0,
+     "y1": 1746
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 847484,
+   "height": 2120,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_151/171282298069844tiv_PNG/02.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.942,
+       "text": "Premium / 이i",
+       "y": 102
+      },
+      {
+       "conf": 0.975,
+       "text": "POINT 01",
+       "y": 366
+      },
+      {
+       "conf": 1.0,
+       "text": "프리미엄 / 향료",
+       "y": 450
+      },
+      {
+       "conf": 1.0,
+       "text": "풍부한향",
+       "y": 536
+      },
+      {
+       "conf": 0.965,
+       "text": "LUMIECANDLE",
+       "y": 1038
+      },
+      {
+       "conf": 0.997,
+       "text": "BLACK",
+       "y": 1138
+      },
+      {
+       "conf": 0.993,
+       "text": "CHERRY",
+       "y": 1157
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 1194
+      },
+      {
+       "conf": 0.965,
+       "text": "East Austin",
+       "y": 1285
+      },
+      {
+       "conf": 0.903,
+       "text": "OLD CH.",
+       "y": 1336
+      },
+      {
+       "conf": 0.693,
+       "text": "at Home / OOK.",
+       "y": 1373
+      },
+      {
+       "conf": 0.512,
+       "text": "oWn / Simplicity",
+       "y": 1364
+      }
+     ],
+     "y0": 0,
+     "y1": 1674
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "유럽 각국에서 수입한 프리미엄 프레그런스 오일이며",
+       "y": 70
+      },
+      {
+       "conf": 0.979,
+       "text": "국제향료협회(IFRA)기준 안전 인증된 고품질 향료로",
+       "y": 131
+      },
+      {
+       "conf": 0.992,
+       "text": "풍부한 향을 즐기실 수 있습니다.",
+       "y": 188
+      }
+     ],
+     "y0": 1674,
+     "y1": 2120
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 771420,
+   "height": 2041,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_44/1712822980713cusfF_PNG/03.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Rich / Scent",
+       "y": 186
+      },
+      {
+       "conf": 0.992,
+       "text": "POINT 02",
+       "y": 445
+      },
+      {
+       "conf": 0.995,
+       "text": "그을음 최소화",
+       "y": 530
+      },
+      {
+       "conf": 0.997,
+       "text": "깨끗한 연소",
+       "y": 615
+      },
+      {
+       "conf": 0.969,
+       "text": "LUMIECANDLE",
+       "y": 1187
+      },
+      {
+       "conf": 0.99,
+       "text": "EUCALYPTUS",
+       "y": 1277
+      },
+      {
+       "conf": 0.996,
+       "text": "GLOBULUS",
+       "y": 1301
+      },
+      {
+       "conf": 0.972,
+       "text": "HOME CANDLE",
+       "y": 1324
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 1338
+      },
+      {
+       "conf": 0.953,
+       "text": "불순물 없는 완전 경 / 정제된 파라핀 왁스로",
+       "y": 1828
+      },
+      {
+       "conf": 0.99,
+       "text": "그을음을 최소화하여 깨끗하게 연소합니다.",
+       "y": 1887
+      }
+     ],
+     "y0": 0,
+     "y1": 2041
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 736577,
+   "height": 2299,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_183/17128229806976yiI9_PNG/04.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "Safety",
+       "y": 156
+      },
+      {
+       "conf": 0.993,
+       "text": "Certification",
+       "y": 280
+      },
+      {
+       "conf": 0.934,
+       "text": "POINT 03",
+       "y": 535
+      },
+      {
+       "conf": 1.0,
+       "text": "안전기준 / 검사",
+       "y": 618
+      },
+      {
+       "conf": 0.989,
+       "text": "인증 완료",
+       "y": 704
+      },
+      {
+       "conf": 0.942,
+       "text": "KCL",
+       "y": 889
+      },
+      {
+       "conf": 0.634,
+       "text": "2 0800-21-0897 / 안전확인대상생활화학제품 확인결과서",
+       "y": 902
+      },
+      {
+       "conf": 0.934,
+       "text": "안전기준적합확인 신고증명서",
+       "y": 922
+      },
+      {
+       "conf": 0.59,
+       "text": "t",
+       "y": 935
+      },
+      {
+       "conf": 0.53,
+       "text": "()",
+       "y": 942
+      },
+      {
+       "conf": 0.642,
+       "text": "정(대표지) / 002-817-4537",
+       "y": 965
+      },
+      {
+       "conf": 0.602,
+       "text": "선2번 / 월84 / 884",
+       "y": 975
+      },
+      {
+       "conf": 0.744,
+       "text": "소재지(사)",
+       "y": 990
+      },
+      {
+       "conf": 0.538,
+       "text": "(2100)시구동(24-73층44일 /  04 / M0",
+       "y": 999
+      },
+      {
+       "conf": 0.962,
+       "text": "RASSED / PASSED",
+       "y": 1028
+      },
+      {
+       "conf": 0.52,
+       "text": "2시B",
+       "y": 1094
+      },
+      {
+       "conf": 0.557,
+       "text": "기패시항2 / 1",
+       "y": 1101
+      },
+      {
+       "conf": 0.504,
+       "text": "41 m -",
+       "y": 1135
+      },
+      {
+       "conf": 0.502,
+       "text": "-",
+       "y": 1159
+      },
+      {
+       "conf": 0.689,
+       "text": "220년07 월0일",
+       "y": 1182
+      },
+      {
+       "conf": 0.856,
+       "text": "한국건설성활환경시청연구원",
+       "y": 1189
+      },
+      {
+       "conf": 0.992,
+       "text": "한국환경산업기술원장",
+       "y": 1208
+      },
+      {
+       "conf": 0.982,
+       "text": "안전기준 적합확인 신고증명서 / 안전확인대상생활화학제품 확인결과서",
+       "y": 1278
+      },
+      {
+       "conf": 0.523,
+       "text": "KGL / GL",
+       "y": 1366
+      },
+      {
+       "conf": 0.521,
+       "text": "시험성적서 / 104",
+       "y": 1388
+      },
+      {
+       "conf": 0.518,
+       "text": "2.",
+       "y": 1420
+      },
+      {
+       "conf": 0.527,
+       "text": "202204% 0일",
+       "y": 1444
+      },
+      {
+       "conf": 0.564,
+       "text": "5A",
+       "y": 1456
+      },
+      {
+       "conf": 0.863,
+       "text": "6. / 납(심지 및 몸통의 총 함유량으로서) / 불검출",
+       "y": 1464
+      },
+      {
+       "conf": 0.585,
+       "text": "7.2",
+       "y": 1483
+      },
+      {
+       "conf": 0.988,
+       "text": "폼알데하이드 / 불검출",
+       "y": 1489
+      },
+      {
+       "conf": 0.899,
+       "text": "PASSED / 글리옥살 / PASSED / 불검출",
+       "y": 1503
+      },
+      {
+       "conf": 0.575,
+       "text": "사영항목 / 항유금지물질 / 비항유",
+       "y": 1551
+      },
+      {
+       "conf": 0.998,
+       "text": "시험결과",
+       "y": 1564
+      },
+      {
+       "conf": 0.6,
+       "text": "2",
+       "y": 1585
+      },
+      {
+       "conf": 0.892,
+       "text": "메틸이소티아졸리논(MIT) / 물검출",
+       "y": 1595
+      },
+      {
+       "conf": 0.822,
+       "text": "(정량한계 / 1)",
+       "y": 1611
+      },
+      {
+       "conf": 0.826,
+       "text": "5-클로로메틸이소티아졸리논(에MIT) / 불검출",
+       "y": 1624
+      },
+      {
+       "conf": 0.762,
+       "text": "(정량하계 / 10",
+       "y": 1641
+      },
+      {
+       "conf": 0.995,
+       "text": "안전기준 시험성적서 / 안전기준 시험성적서",
+       "y": 1762
+      }
+     ],
+     "y0": 0,
+     "y1": 1814
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "CMIT(5-클로로메틸이소티아졸리논) / 납,폼알데하이드",
+       "y": 136
+      },
+      {
+       "conf": 0.996,
+       "text": "MIT(메틸이소티아졸리논) / 글리옥살",
+       "y": 176
+      },
+      {
+       "conf": 0.999,
+       "text": "불검출 / 불검출",
+       "y": 215
+      },
+      {
+       "conf": 0.997,
+       "text": "환경부 안전확인대상 생활화학제품",
+       "y": 337
+      },
+      {
+       "conf": 0.989,
+       "text": "신고번호 제CB20-26-0897호",
+       "y": 385
+      }
+     ],
+     "y0": 1814,
+     "y1": 2299
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 674445,
+   "height": 1783,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_110/1712822980675BXgTA_PNG/05.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.929,
+       "text": "LUMIE'CANDLE",
+       "y": 581
+      },
+      {
+       "conf": 0.992,
+       "text": "MIDNIGHT",
+       "y": 658
+      },
+      {
+       "conf": 0.994,
+       "text": "JASMINE",
+       "y": 674
+      },
+      {
+       "conf": 0.945,
+       "text": "ANYWHER E",
+       "y": 1364
+      },
+      {
+       "conf": 0.882,
+       "text": "EV ER Y D A Y",
+       "y": 1443
+      },
+      {
+       "conf": 0.94,
+       "text": "ENJOY A FRAGRANT LIFE WITH ANOTHER CANDLE MADE BY LUMIE",
+       "y": 1537
+      }
+     ],
+     "y0": 0,
+     "y1": 1783
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 645020,
+   "height": 1714,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_232/1712822980709dV0QM_PNG/06.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.95,
+       "text": "HOME CANDLE / LUMIE CANDLE",
+       "y": 77
+      },
+      {
+       "conf": 1.0,
+       "text": "Fragrance",
+       "y": 199
+      },
+      {
+       "conf": 0.96,
+       "text": "르미에 홈캔들 12가지 향",
+       "y": 323
+      },
+      {
+       "conf": 0.999,
+       "text": "Sweet",
+       "y": 622
+      },
+      {
+       "conf": 0.998,
+       "text": "Musk",
+       "y": 649
+      },
+      {
+       "conf": 0.999,
+       "text": "Fruity",
+       "y": 777
+      },
+      {
+       "conf": 0.923,
+       "text": "LUMIE'CANDLE",
+       "y": 944
+      },
+      {
+       "conf": 0.732,
+       "text": "Black Chenno",
+       "y": 966
+      },
+      {
+       "conf": 0.994,
+       "text": "BLACK",
+       "y": 1024
+      },
+      {
+       "conf": 0.912,
+       "text": "CHERR",
+       "y": 1038
+      },
+      {
+       "conf": 0.84,
+       "text": "HOME CANI",
+       "y": 1060
+      },
+      {
+       "conf": 0.998,
+       "text": "365",
+       "y": 1069
+      },
+      {
+       "conf": 0.934,
+       "text": "블랙 체리",
+       "y": 1098
+      },
+      {
+       "conf": 0.969,
+       "text": "따사로운 봄 햇살을 듬뿐 머금고 자라는 블랙체리를 한데",
+       "y": 1226
+      },
+      {
+       "conf": 0.997,
+       "text": "모아둔 풍부한 향으로 달콤하고 진한 향기를 좋아하시는",
+       "y": 1285
+      },
+      {
+       "conf": 0.997,
+       "text": "분께 추천합니다.",
+       "y": 1346
+      },
+      {
+       "conf": 0.948,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1489
+      },
+      {
+       "conf": 0.983,
+       "text": "BLACK CHERRY / BLACK CHERRY / MUSK",
+       "y": 1541
+      },
+      {
+       "conf": 0.998,
+       "text": "VANILLA",
+       "y": 1573
+      }
+     ],
+     "y0": 0,
+     "y1": 1714
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 680351,
+   "height": 1261,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_92/1712822980810rq6m1_PNG/07.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Sweet",
+       "y": 190
+      },
+      {
+       "conf": 0.999,
+       "text": "Citrus",
+       "y": 334
+      },
+      {
+       "conf": 1.0,
+       "text": "Fresh",
+       "y": 400
+      },
+      {
+       "conf": 1.0,
+       "text": "Herbal",
+       "y": 501
+      },
+      {
+       "conf": 0.933,
+       "text": "lemon lavenden",
+       "y": 573
+      },
+      {
+       "conf": 0.983,
+       "text": "END",
+       "y": 635
+      },
+      {
+       "conf": 0.996,
+       "text": "365",
+       "y": 663
+      },
+      {
+       "conf": 0.969,
+       "text": "레몬 라벤더",
+       "y": 703
+      },
+      {
+       "conf": 0.989,
+       "text": "상큼한 레몬과 허브의 라벤더가 아름답게 블렌딩되어",
+       "y": 828
+      },
+      {
+       "conf": 0.985,
+       "text": "활력과 편안함을 동시에 연출합니다.",
+       "y": 890
+      },
+      {
+       "conf": 0.997,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1039
+      },
+      {
+       "conf": 0.988,
+       "text": "LEMON / LAVENDER / SUGAR SWEET",
+       "y": 1089
+      },
+      {
+       "conf": 0.998,
+       "text": "EUCALYPTUS",
+       "y": 1124
+      }
+     ],
+     "y0": 0,
+     "y1": 1261
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 534413,
+   "height": 1319,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_93/1712822980861o93xM_PNG/08.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "Citrus",
+       "y": 189
+      },
+      {
+       "conf": 0.938,
+       "text": "Balsamic",
+       "y": 237
+      },
+      {
+       "conf": 1.0,
+       "text": "Herbal",
+       "y": 312
+      },
+      {
+       "conf": 0.998,
+       "text": "Floral",
+       "y": 345
+      },
+      {
+       "conf": 0.981,
+       "text": "FRESH",
+       "y": 623
+      },
+      {
+       "conf": 0.971,
+       "text": "AIR",
+       "y": 640
+      },
+      {
+       "conf": 0.621,
+       "text": "RDME CANO",
+       "y": 662
+      },
+      {
+       "conf": 0.99,
+       "text": "365",
+       "y": 674
+      },
+      {
+       "conf": 0.942,
+       "text": "후레시 에어",
+       "y": 702
+      },
+      {
+       "conf": 0.983,
+       "text": "담배 냄새제거에 효과적인 베르가못과 벤조인,가이아",
+       "y": 833
+      },
+      {
+       "conf": 0.972,
+       "text": "우디향으로 불쾌한 담배 냄새를 빠르게 마스킹 하여",
+       "y": 893
+      },
+      {
+       "conf": 0.993,
+       "text": "상쾌한 분위기를 연출합니다.",
+       "y": 953
+      },
+      {
+       "conf": 0.857,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1096
+      },
+      {
+       "conf": 0.997,
+       "text": "ORANGE / ROSE / BENZOIN",
+       "y": 1148
+      },
+      {
+       "conf": 0.998,
+       "text": "BERGAMOT / LAVENDER / GUAIACWOOD",
+       "y": 1182
+      }
+     ],
+     "y0": 0,
+     "y1": 1319
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 711113,
+   "height": 1366,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_108/1712822981051qJsT3_PNG/09.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.942,
+       "text": "Herbal",
+       "y": 310
+      },
+      {
+       "conf": 0.999,
+       "text": "Fresh",
+       "y": 352
+      },
+      {
+       "conf": 0.999,
+       "text": "Aromatic",
+       "y": 417
+      },
+      {
+       "conf": 0.987,
+       "text": "LUMIECANDLE",
+       "y": 562
+      },
+      {
+       "conf": 0.9,
+       "text": "Inthe moonlicht",
+       "y": 575
+      },
+      {
+       "conf": 0.998,
+       "text": "INTHE",
+       "y": 640
+      },
+      {
+       "conf": 0.943,
+       "text": "MOONLIGHT",
+       "y": 653
+      },
+      {
+       "conf": 0.99,
+       "text": "HOMECAN",
+       "y": 678
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 687
+      },
+      {
+       "conf": 0.978,
+       "text": "인더 문라이트",
+       "y": 716
+      },
+      {
+       "conf": 0.999,
+       "text": "유칼립투스와 파인향,세이지향이 오렌지 플라워 향과",
+       "y": 843
+      },
+      {
+       "conf": 0.976,
+       "text": "어울려 한여름밤 시원한 느낌을 담아낸 향으로 한밤중에",
+       "y": 901
+      },
+      {
+       "conf": 0.995,
+       "text": "환이 비치는 신비한 달처럼 멋진 향입니다.",
+       "y": 961
+      },
+      {
+       "conf": 0.985,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1108
+      },
+      {
+       "conf": 0.997,
+       "text": "EUCALYPTUS / LAVENDER / COUMARINE",
+       "y": 1160
+      },
+      {
+       "conf": 0.975,
+       "text": "PINE / ORANGEFLOWER / VANILLA",
+       "y": 1191
+      },
+      {
+       "conf": 0.999,
+       "text": "SAGE",
+       "y": 1222
+      }
+     ],
+     "y0": 0,
+     "y1": 1366
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 720836,
+   "height": 1292,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_150/1712822981078EuswK_PNG/10.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "Floral",
+       "y": 201
+      },
+      {
+       "conf": 0.997,
+       "text": "Sweet",
+       "y": 281
+      },
+      {
+       "conf": 0.954,
+       "text": "Fruity",
+       "y": 353
+      },
+      {
+       "conf": 0.962,
+       "text": "LUMIE'CANDLE",
+       "y": 551
+      },
+      {
+       "conf": 0.865,
+       "text": "Sunkissedanple",
+       "y": 571
+      },
+      {
+       "conf": 0.995,
+       "text": "SUNKISSED",
+       "y": 631
+      },
+      {
+       "conf": 0.973,
+       "text": "APPL",
+       "y": 647
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 677
+      },
+      {
+       "conf": 0.988,
+       "text": "썬키스드 애플",
+       "y": 711
+      },
+      {
+       "conf": 0.954,
+       "text": "햇빛을 많이 받아 빨같게 잘 익은 사과향기처럼 풋풋하고",
+       "y": 837
+      },
+      {
+       "conf": 0.989,
+       "text": "상큼한 향이 나며 기분전환에 도움이 됩니다.",
+       "y": 898
+      },
+      {
+       "conf": 0.998,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1034
+      },
+      {
+       "conf": 0.963,
+       "text": "APPLE / MUGUET / SUGAR SWEET",
+       "y": 1083
+      },
+      {
+       "conf": 0.999,
+       "text": "PEACH / VANILLA",
+       "y": 1115
+      },
+      {
+       "conf": 0.999,
+       "text": "STRAWBERRY",
+       "y": 1151
+      }
+     ],
+     "y0": 0,
+     "y1": 1292
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 571783,
+   "height": 1295,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_172/1712822981083Gs4H9_PNG/11.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Sweet",
+       "y": 206
+      },
+      {
+       "conf": 0.999,
+       "text": "Floral",
+       "y": 263
+      },
+      {
+       "conf": 0.999,
+       "text": "Fruity",
+       "y": 405
+      },
+      {
+       "conf": 0.958,
+       "text": "LUMIE'CANDLE",
+       "y": 551
+      },
+      {
+       "conf": 0.918,
+       "text": "Midnichtas",
+       "y": 583
+      },
+      {
+       "conf": 0.947,
+       "text": "MIDNIGHT",
+       "y": 633
+      },
+      {
+       "conf": 0.991,
+       "text": "JASMINE",
+       "y": 648
+      },
+      {
+       "conf": 0.837,
+       "text": "HONE CANDLE",
+       "y": 671
+      },
+      {
+       "conf": 0.713,
+       "text": "365",
+       "y": 681
+      },
+      {
+       "conf": 0.998,
+       "text": "미드나잇 자스민",
+       "y": 712
+      },
+      {
+       "conf": 0.989,
+       "text": "밤에 피는 자스민처럼 신비하고 은은한 향으로 맑은",
+       "y": 840
+      },
+      {
+       "conf": 0.989,
+       "text": "정신과 편안한 분위기를 연출합니다.",
+       "y": 899
+      },
+      {
+       "conf": 0.987,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1036
+      },
+      {
+       "conf": 0.998,
+       "text": "APPLE / JASMIN / ORANGEFLOWER",
+       "y": 1082
+      },
+      {
+       "conf": 0.982,
+       "text": "HONEY SUCKLE / CARNATION",
+       "y": 1119
+      },
+      {
+       "conf": 0.999,
+       "text": "LILY",
+       "y": 1149
+      }
+     ],
+     "y0": 0,
+     "y1": 1295
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 576870,
+   "height": 1292,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_81/1712822981128hVm3l_PNG/12.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Sweet",
+       "y": 125
+      },
+      {
+       "conf": 1.0,
+       "text": "Fruity",
+       "y": 292
+      },
+      {
+       "conf": 0.999,
+       "text": "Citrus",
+       "y": 409
+      },
+      {
+       "conf": 0.97,
+       "text": "ANDLE",
+       "y": 557
+      },
+      {
+       "conf": 0.577,
+       "text": "geel / ManCo",
+       "y": 602
+      },
+      {
+       "conf": 0.996,
+       "text": "SWEET",
+       "y": 632
+      },
+      {
+       "conf": 0.993,
+       "text": "MANGO",
+       "y": 649
+      },
+      {
+       "conf": 0.932,
+       "text": "HOME CAND",
+       "y": 673
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 680
+      },
+      {
+       "conf": 0.929,
+       "text": "스위트 망고",
+       "y": 711
+      },
+      {
+       "conf": 0.972,
+       "text": "이국적인 달콤한 망고 향으로 지친 몸과 마음을",
+       "y": 839
+      },
+      {
+       "conf": 0.998,
+       "text": "휴양지로 이끄는 향입니다.",
+       "y": 897
+      },
+      {
+       "conf": 0.994,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1035
+      },
+      {
+       "conf": 0.997,
+       "text": "ORANGE / MANGO / COCONUT",
+       "y": 1087
+      },
+      {
+       "conf": 0.998,
+       "text": "LEMON / PEACH / VANILLA",
+       "y": 1117
+      },
+      {
+       "conf": 0.987,
+       "text": "SUGAR SWEET",
+       "y": 1150
+      }
+     ],
+     "y0": 0,
+     "y1": 1292
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 632959,
+   "height": 1252,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_206/1712822981184SNhLN_PNG/13.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Woody",
+       "y": 314
+      },
+      {
+       "conf": 0.998,
+       "text": "Aromatic",
+       "y": 376
+      },
+      {
+       "conf": 0.95,
+       "text": "oral",
+       "y": 465
+      },
+      {
+       "conf": 0.995,
+       "text": "Fresh",
+       "y": 483
+      },
+      {
+       "conf": 0.923,
+       "text": "LUMIE'CANDLE",
+       "y": 551
+      },
+      {
+       "conf": 0.76,
+       "text": "iceroane",
+       "y": 604
+      },
+      {
+       "conf": 0.942,
+       "text": "KITCHEN",
+       "y": 635
+      },
+      {
+       "conf": 0.969,
+       "text": "CARE",
+       "y": 648
+      },
+      {
+       "conf": 0.998,
+       "text": "365",
+       "y": 682
+      },
+      {
+       "conf": 0.966,
+       "text": "키친 케어",
+       "y": 711
+      },
+      {
+       "conf": 0.978,
+       "text": "주방에서 나는 잡냄새를 제거하기 위한 세더리프와",
+       "y": 839
+      },
+      {
+       "conf": 0.965,
+       "text": "파인 향이 자스민,로즈와 어울린 최상의 향 조합입니다.",
+       "y": 897
+      },
+      {
+       "conf": 0.895,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1033
+      },
+      {
+       "conf": 0.995,
+       "text": "CEDARLEAF / JASMINE / CEDARWOOD",
+       "y": 1085
+      },
+      {
+       "conf": 0.988,
+       "text": "PINE / ROSE",
+       "y": 1116
+      }
+     ],
+     "y0": 0,
+     "y1": 1252
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 661872,
+   "height": 1325,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_106/1712822981084852va_PNG/14.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Fruity",
+       "y": 171
+      },
+      {
+       "conf": 0.999,
+       "text": "Floral",
+       "y": 209
+      },
+      {
+       "conf": 0.999,
+       "text": "Citrus",
+       "y": 345
+      },
+      {
+       "conf": 0.947,
+       "text": "LUMIECANDLE",
+       "y": 544
+      },
+      {
+       "conf": 0.776,
+       "text": "Fnuil",
+       "y": 588
+      },
+      {
+       "conf": 0.959,
+       "text": "FRUITY",
+       "y": 625
+      },
+      {
+       "conf": 0.886,
+       "text": "BREEZE",
+       "y": 646
+      },
+      {
+       "conf": 0.941,
+       "text": "HOME CAN",
+       "y": 670
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 679
+      },
+      {
+       "conf": 0.93,
+       "text": "후르티 브리즈",
+       "y": 712
+      },
+      {
+       "conf": 0.969,
+       "text": "새콤달콤한 과일들의 풍부한 향을 가득 담아",
+       "y": 840
+      },
+      {
+       "conf": 0.997,
+       "text": "생기 넘치는 기분으로 만들어 드립니다.",
+       "y": 897
+      },
+      {
+       "conf": 0.971,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1035
+      },
+      {
+       "conf": 0.957,
+       "text": "ORANGE / PEACH / ROSE",
+       "y": 1087
+      },
+      {
+       "conf": 0.998,
+       "text": "LEMON / COCONUT",
+       "y": 1119
+      },
+      {
+       "conf": 0.998,
+       "text": "APPLE",
+       "y": 1149
+      },
+      {
+       "conf": 0.976,
+       "text": "PLUM",
+       "y": 1182
+      }
+     ],
+     "y0": 0,
+     "y1": 1325
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 892772,
+   "height": 1321,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_105/1712822981519N84Q9_PNG/15.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.955,
+       "text": "Floral",
+       "y": 180
+      },
+      {
+       "conf": 0.998,
+       "text": "Fresh",
+       "y": 328
+      },
+      {
+       "conf": 0.985,
+       "text": "Aromatic",
+       "y": 368
+      },
+      {
+       "conf": 0.956,
+       "text": "LUMIE'CANDLE",
+       "y": 555
+      },
+      {
+       "conf": 0.986,
+       "text": "EUCALYPTUS",
+       "y": 634
+      },
+      {
+       "conf": 0.983,
+       "text": "GLOBULUS",
+       "y": 654
+      },
+      {
+       "conf": 0.908,
+       "text": "HOMICAN",
+       "y": 680
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 690
+      },
+      {
+       "conf": 1.0,
+       "text": "유칼립투스",
+       "y": 713
+      },
+      {
+       "conf": 0.978,
+       "text": "유칼립투스는 그린 노트의 상쾌함과 박하 느낌의",
+       "y": 840
+      },
+      {
+       "conf": 0.972,
+       "text": "페퍼민트가 어우러져 우울하고 무거운 기분을 상쾌하게",
+       "y": 900
+      },
+      {
+       "conf": 0.997,
+       "text": "만들어 드립니다.",
+       "y": 962
+      },
+      {
+       "conf": 0.985,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1098
+      },
+      {
+       "conf": 0.998,
+       "text": "EUCALYPTUS / LILAC / VANILLA",
+       "y": 1149
+      },
+      {
+       "conf": 0.999,
+       "text": "SAGE",
+       "y": 1181
+      }
+     ],
+     "y0": 0,
+     "y1": 1321
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 760761,
+   "height": 1267,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_97/1712822981548rcJLw_PNG/16.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.931,
+       "text": "LUMIE'CANDLE",
+       "y": 548
+      },
+      {
+       "conf": 0.99,
+       "text": "FRESH",
+       "y": 634
+      },
+      {
+       "conf": 0.994,
+       "text": "ROSE",
+       "y": 651
+      },
+      {
+       "conf": 0.578,
+       "text": "TONEZA",
+       "y": 673
+      },
+      {
+       "conf": 0.998,
+       "text": "365",
+       "y": 683
+      },
+      {
+       "conf": 0.981,
+       "text": "프레쉬 로즈",
+       "y": 716
+      },
+      {
+       "conf": 0.97,
+       "text": "우울하고 스트레스로 지쳐있을 때 활력을 되찾고",
+       "y": 842
+      },
+      {
+       "conf": 0.975,
+       "text": "힘이 되는 장미 생화의 신선한 향입니다.",
+       "y": 903
+      },
+      {
+       "conf": 0.971,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1039
+      },
+      {
+       "conf": 0.998,
+       "text": "APPLE / ROSE / GERANIUM",
+       "y": 1093
+      },
+      {
+       "conf": 0.999,
+       "text": "STRAWBERRY",
+       "y": 1123
+      }
+     ],
+     "y0": 0,
+     "y1": 1267
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 758312,
+   "height": 1311,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_295/1712822981579HaCLh_PNG/17.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "Sweet",
+       "y": 135
+      },
+      {
+       "conf": 0.999,
+       "text": "Fruity",
+       "y": 241
+      },
+      {
+       "conf": 0.925,
+       "text": "LUMIE'CANDLE",
+       "y": 535
+      },
+      {
+       "conf": 0.913,
+       "text": "Shinemuscal",
+       "y": 571
+      },
+      {
+       "conf": 0.93,
+       "text": "SHINE",
+       "y": 620
+      },
+      {
+       "conf": 0.969,
+       "text": "MUSCA",
+       "y": 639
+      },
+      {
+       "conf": 0.71,
+       "text": "ROME CAND",
+       "y": 660
+      },
+      {
+       "conf": 0.995,
+       "text": "365",
+       "y": 672
+      },
+      {
+       "conf": 0.969,
+       "text": "샤인 머스켓",
+       "y": 706
+      },
+      {
+       "conf": 0.991,
+       "text": "지금이라도 과즙이 팡팡 터질 것 같은 상큼함으로",
+       "y": 834
+      },
+      {
+       "conf": 0.987,
+       "text": "풍부한 청포도 향이 활력과 생기를 동시에 연출합니다.",
+       "y": 895
+      },
+      {
+       "conf": 0.895,
+       "text": "TOP / MIDDLE / BASE",
+       "y": 1034
+      },
+      {
+       "conf": 0.966,
+       "text": "LIME / MUSCAT / SUGAR SWEET",
+       "y": 1086
+      },
+      {
+       "conf": 0.999,
+       "text": "CASSIS",
+       "y": 1119
+      }
+     ],
+     "y0": 0,
+     "y1": 1311
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 1610591,
+   "height": 2182,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_230/1712822981430zt7a6_PNG/18.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "UMIE",
+       "y": 658
+      },
+      {
+       "conf": 0.986,
+       "text": "EMON",
+       "y": 745
+      },
+      {
+       "conf": 0.932,
+       "text": "ENDER",
+       "y": 767
+      },
+      {
+       "conf": 0.892,
+       "text": "N",
+       "y": 943
+      },
+      {
+       "conf": 0.964,
+       "text": "ANYWHERE, EVERY DAY,",
+       "y": 1346
+      },
+      {
+       "conf": 0.971,
+       "text": "FRAGRANTLY LUMIE HOME CANDLE",
+       "y": 1371
+      }
+     ],
+     "y0": 0,
+     "y1": 1420
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.972,
+       "text": "LUMIECANDLE",
+       "y": 322
+      },
+      {
+       "conf": 0.978,
+       "text": "LUMIECANDLE",
+       "y": 342
+      },
+      {
+       "conf": 0.999,
+       "text": "MON",
+       "y": 386
+      },
+      {
+       "conf": 0.984,
+       "text": "ENDER",
+       "y": 398
+      },
+      {
+       "conf": 0.99,
+       "text": "EUCALYPTUS",
+       "y": 399
+      },
+      {
+       "conf": 0.987,
+       "text": "GLOBULUS",
+       "y": 411
+      }
+     ],
+     "y0": 1420,
+     "y1": 2182
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 1219968,
+   "height": 2245,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_199/1712822981806f3qat_PNG/19.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "CHANGE",
+       "y": 279
+      },
+      {
+       "conf": 0.911,
+       "text": "OMIECANDLE",
+       "y": 348
+      },
+      {
+       "conf": 0.986,
+       "text": "OF MOOD",
+       "y": 351
+      },
+      {
+       "conf": 0.998,
+       "text": "HEALING",
+       "y": 757
+      },
+      {
+       "conf": 0.994,
+       "text": "REST",
+       "y": 825
+      },
+      {
+       "conf": 0.97,
+       "text": "LUMIECANDLE",
+       "y": 907
+      },
+      {
+       "conf": 0.965,
+       "text": "IT'S MADE USING PURE",
+       "y": 932
+      },
+      {
+       "conf": 0.987,
+       "text": "ESSENTIAL AND PREMIUM / SUNKISSED",
+       "y": 955
+      },
+      {
+       "conf": 0.959,
+       "text": "FRAGRANCE OILS / APPLE",
+       "y": 979
+      },
+      {
+       "conf": 0.985,
+       "text": "LUMIECANDLE",
+       "y": 1840
+      },
+      {
+       "conf": 0.927,
+       "text": "LUMIE CANDLE",
+       "y": 1856
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.925,
+       "text": "LUMIE CANDLE",
+       "y": 120
+      },
+      {
+       "conf": 0.988,
+       "text": "LUMIECANDLE",
+       "y": 138
+      },
+      {
+       "conf": 0.898,
+       "text": "SHINE",
+       "y": 185
+      },
+      {
+       "conf": 0.791,
+       "text": "HHMINV / MUSCAT / SWEET",
+       "y": 199
+      },
+      {
+       "conf": 0.995,
+       "text": "MANGO",
+       "y": 215
+      },
+      {
+       "conf": 0.826,
+       "text": "CAHDLE",
+       "y": 233
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 241
+      }
+     ],
+     "y0": 1720,
+     "y1": 2245
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 731799,
+   "height": 1400,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_285/1712822981602kKC6o_PNG/20.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "JMIE'CANDLE",
+       "y": 342
+      },
+      {
+       "conf": 0.983,
+       "text": "UMIECANDLE",
+       "y": 776
+      },
+      {
+       "conf": 0.984,
+       "text": "UMIECANDLE",
+       "y": 795
+      },
+      {
+       "conf": 0.997,
+       "text": "INTHE",
+       "y": 833
+      },
+      {
+       "conf": 0.891,
+       "text": "MOON UGHT",
+       "y": 837
+      },
+      {
+       "conf": 0.975,
+       "text": "THE TOUCH",
+       "y": 937
+      },
+      {
+       "conf": 0.977,
+       "text": "UNION\"",
+       "y": 981
+      },
+      {
+       "conf": 0.864,
+       "text": "ST R O N G",
+       "y": 1183
+      },
+      {
+       "conf": 0.995,
+       "text": "SCENT",
+       "y": 1255
+      },
+      {
+       "conf": 0.94,
+       "text": "LUMIE CANDLE CONTAINING THE SCENT OF NATURE",
+       "y": 1338
+      }
+     ],
+     "y0": 0,
+     "y1": 1400
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 1017162,
+   "height": 1226,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_60/1712822981682yJmpr_PNG/21.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "LUMIECAN",
+       "y": 622
+      },
+      {
+       "conf": 0.991,
+       "text": "BLACK",
+       "y": 703
+      },
+      {
+       "conf": 0.968,
+       "text": "CHERRY",
+       "y": 718
+      },
+      {
+       "conf": 0.999,
+       "text": "365",
+       "y": 750
+      },
+      {
+       "conf": 0.984,
+       "text": "Silver Lake",
+       "y": 1035
+      }
+     ],
+     "y0": 0,
+     "y1": 1226
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 854280,
+   "height": 1939,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_45/1712822981913sUCgb_PNG/22.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "100%",
+       "y": 203
+      },
+      {
+       "conf": 0.98,
+       "text": "im",
+       "y": 243
+      },
+      {
+       "conf": 0.992,
+       "text": "IMCANDLE",
+       "y": 286
+      },
+      {
+       "conf": 0.993,
+       "text": "CANDLE&DIFFUSER",
+       "y": 318
+      },
+      {
+       "conf": 0.999,
+       "text": "IMCANDLE",
+       "y": 377
+      },
+      {
+       "conf": 0.982,
+       "text": "캔들&디퓨저 제조 전문기업",
+       "y": 481
+      },
+      {
+       "conf": 0.99,
+       "text": "20년 이상 축적된 노하우를 바탕으로",
+       "y": 588
+      },
+      {
+       "conf": 0.993,
+       "text": "최적의 캔들&디퓨저를 구현합니다.",
+       "y": 625
+      },
+      {
+       "conf": 0.999,
+       "text": "AP",
+       "y": 1076
+      },
+      {
+       "conf": 0.988,
+       "text": "엄선된 원료만을 선별하여 철저한 검수와 품질관리를 거친",
+       "y": 1264
+      },
+      {
+       "conf": 0.982,
+       "text": "믿을 수 있는 100% 국내 생산으로 안심하고 사용하실 수 있습니다.",
+       "y": 1300
+      },
+      {
+       "conf": 0.998,
+       "text": "IMCANDLE",
+       "y": 1491
+      },
+      {
+       "conf": 0.933,
+       "text": "candle",
+       "y": 1531
+      },
+      {
+       "conf": 0.982,
+       "text": "diffuser",
+       "y": 1549
+      },
+      {
+       "conf": 0.998,
+       "text": "perfume",
+       "y": 1576
+      },
+      {
+       "conf": 0.87,
+       "text": "주아이엠캔들",
+       "y": 1695
+      }
+     ],
+     "y0": 0,
+     "y1": 1939
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 493558,
+   "height": 1736,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_205/1712822981893fPMd1_PNG/23.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.987,
+       "text": "안전확인대상 생활화학제품 표시사항",
+       "y": 85
+      },
+      {
+       "conf": 0.988,
+       "text": "신고번호 / 제CB20-26-0897호",
+       "y": 184
+      },
+      {
+       "conf": 0.997,
+       "text": "품목 / 초",
+       "y": 233
+      },
+      {
+       "conf": 0.872,
+       "text": "제품명 / 르미에 홈캔들",
+       "y": 277
+      },
+      {
+       "conf": 0.94,
+       "text": "용도 / 방향용",
+       "y": 322
+      },
+      {
+       "conf": 0.998,
+       "text": "제형 / 연소형",
+       "y": 369
+      },
+      {
+       "conf": 0.998,
+       "text": "제조연월 / 별도표기",
+       "y": 416
+      },
+      {
+       "conf": 0.996,
+       "text": "중량 / 365g",
+       "y": 462
+      },
+      {
+       "conf": 0.999,
+       "text": "제조국 / 대한민국",
+       "y": 508
+      },
+      {
+       "conf": 0.961,
+       "text": "제조자 / (주)아이엠캔들/인천 남동구 남동서로113번길45",
+       "y": 554
+      },
+      {
+       "conf": 0.982,
+       "text": "고객센터 / 032-817-4537",
+       "y": 601
+      },
+      {
+       "conf": 0.896,
+       "text": "사용물질 / [블랙체리]주요물질:파라핀와스,향료(벤즈알데하이드등)/알레르기물질:",
+       "y": 646
+      },
+      {
+       "conf": 0.934,
+       "text": "리날로울,벤질벤조에이트,부틸페닐메칠프로피오날/기타물질:1,3,4,6,7,8-헥사",
+       "y": 674
+      },
+      {
+       "conf": 0.937,
+       "text": "하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타 [g]-2-벤조피란",
+       "y": 698
+      },
+      {
+       "conf": 0.856,
+       "text": "[레몬라벤더] 주요물질:파라핀와스향료(리나릴 아세트산등)/알레르기",
+       "y": 746
+      },
+      {
+       "conf": 0.863,
+       "text": "물질:리날로울,시트람,스트로넬롤,쿠마린,헥실신남알",
+       "y": 775
+      },
+      {
+       "conf": 0.894,
+       "text": "[유칼립투스]주요물질:파라핀확스,향료(펜에틸알코을 등)/알레르기물",
+       "y": 825
+      },
+      {
+       "conf": 0.841,
+       "text": "질:신나밀알코을, 신남알,아밀신남알,유제놀,제라니올,쿠마린,헥실신남",
+       "y": 848
+      },
+      {
+       "conf": 0.911,
+       "text": "[후레쉬에어]주요물질:파라핀와스향료(벤질벤조에이트등)/알레르기",
+       "y": 899
+      },
+      {
+       "conf": 0.868,
+       "text": "물질:리날로을리모넷,벤질벤조에이트,벤질살리실레이트, 시트람, 시트로넬,",
+       "y": 924
+      },
+      {
+       "conf": 0.908,
+       "text": "제라니올 쿠마린",
+       "y": 949
+      },
+      {
+       "conf": 0.907,
+       "text": "[인더문라이트]주요물질:파라핀와스,향료(2,6-디메틸옥트-7-엔-2-",
+       "y": 997
+      },
+      {
+       "conf": 0.881,
+       "text": "올등)/알레르기물질:리날로을,벤질살리실레이트유제놀,쿠마린,하이드록시",
+       "y": 1022
+      },
+      {
+       "conf": 0.981,
+       "text": "시트로넬알",
+       "y": 1048
+      },
+      {
+       "conf": 0.925,
+       "text": "[미드나잇자스민]주요물질:파라핀와스,향료(3-옥소-2-펜틴사이클로펜탄아세",
+       "y": 1099
+      },
+      {
+       "conf": 0.882,
+       "text": "트산메틸에스터등)/알레르기물질:리날로을벤질살리실레이트,부틸페닐메칠",
+       "y": 1124
+      },
+      {
+       "conf": 0.89,
+       "text": "프로피오날유제놀, 하이드록시시트로넬알,핵실신남",
+       "y": 1146
+      },
+      {
+       "conf": 0.88,
+       "text": "[프레쉬로즈]주요물질:파라핀와스향료(펜에틸알코을등)/알레르기물질:리날",
+       "y": 1198
+      },
+      {
+       "conf": 0.889,
+       "text": "로올,리모넨벤질벤조에이트,시트로넬롤, 유제놀,제라니올",
+       "y": 1225
+      },
+      {
+       "conf": 0.881,
+       "text": "[키친케어]주요물질:파라핀왁스향료(비스(2-에틸헥실) 아디페이트등)/알레",
+       "y": 1274
+      },
+      {
+       "conf": 0.835,
+       "text": "르기물질:리날로을,벤질벤조에이트, 시트로넬, 아밀신남알 제라니올,핵실",
+       "y": 1296
+      },
+      {
+       "conf": 0.974,
+       "text": "신남알",
+       "y": 1322
+      },
+      {
+       "conf": 0.852,
+       "text": "[스위트 망고] 주요물질:파라핀와스향료(디옥틸아디페이트등)/알레르기물질:",
+       "y": 1371
+      },
+      {
+       "conf": 0.797,
+       "text": "리날로을, 시트로넬롤,헥실신남알",
+       "y": 1398
+      },
+      {
+       "conf": 0.913,
+       "text": "[썬키스드애플]주요물질:파라핀와스향료(버독스등)/알레르기물질:리날로을",
+       "y": 1448
+      },
+      {
+       "conf": 0.961,
+       "text": "벤질살리실레이트,하이드록시이소헥실3-사이클로헥센카복스알데하이드,헥실",
+       "y": 1474
+      },
+      {
+       "conf": 0.973,
+       "text": "신남알",
+       "y": 1497
+      },
+      {
+       "conf": 0.867,
+       "text": "[샤인머스켓]주요물질:파라핀와스,향료/기타물질:1,3,4,6,7,8-핵사 하이",
+       "y": 1547
+      },
+      {
+       "conf": 0.926,
+       "text": "드로-4,6,6,7,8,8-헥사메틸 사이클로펜타 [g] -2-벤조피란",
+       "y": 1574
+      },
+      {
+       "conf": 0.908,
+       "text": "[후르티브리즈]주요물질:파라핀와스,향료(벤질벤조에이트등)/알레르기물질:",
+       "y": 1622
+      },
+      {
+       "conf": 0.906,
+       "text": "리날로을,벤질벤조에이트,벤질살리실레이트",
+       "y": 1648
+      }
+     ],
+     "y0": 0,
+     "y1": 1736
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 131723,
+   "height": 1162,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240411_25/17128229818403BS8p_PNG/24.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "사용상의 주의사항",
+       "y": 44
+      },
+      {
+       "conf": 0.98,
+       "text": "·사용하기전에표시사항을확인하시오",
+       "y": 138
+      },
+      {
+       "conf": 0.883,
+       "text": "·내용물이 눈에 닿지 않도록 하시오",
+       "y": 173
+      },
+      {
+       "conf": 0.922,
+       "text": "·내용물이 눈이나 피부에 접촉되지 않도록 하시오.",
+       "y": 211
+      },
+      {
+       "conf": 0.961,
+       "text": "밀폐된공간에서사용시환기를충분히 하시오",
+       "y": 248
+      },
+      {
+       "conf": 0.944,
+       "text": "표시사항에 기재된제품의용도외에는 사용하지 마시오",
+       "y": 285
+      },
+      {
+       "conf": 0.925,
+       "text": "화기를가까이 하지 마시오",
+       "y": 324
+      },
+      {
+       "conf": 0.949,
+       "text": "·직사광선이나열기에 노출시키지 마시오.",
+       "y": 358
+      },
+      {
+       "conf": 0.928,
+       "text": "·화재가능성이 있으니주의하시오.",
+       "y": 395
+      },
+      {
+       "conf": 0.953,
+       "text": "용기를 떨어뜨리는등충격을 가하지마시오",
+       "y": 436
+      },
+      {
+       "conf": 0.954,
+       "text": "넘어지거나 기울어진 상태로 사용하지 마시오",
+       "y": 473
+      },
+      {
+       "conf": 0.924,
+       "text": "·제품의 용기를 억지로 분리하거나 강한 충격을 가하지 마시오.",
+       "y": 507
+      },
+      {
+       "conf": 0.957,
+       "text": "·화기 또는 열기가 없는 곳에 보관하시오.",
+       "y": 544
+      },
+      {
+       "conf": 0.917,
+       "text": "·직사광선을 피해 서늘한 곳에 보관하시오.",
+       "y": 582
+      },
+      {
+       "conf": 0.909,
+       "text": "·뚜껑으로불을끄지 마시오",
+       "y": 618
+      },
+      {
+       "conf": 0.987,
+       "text": "·제품을임의로변경하거나재사용하지마시오",
+       "y": 656
+      },
+      {
+       "conf": 1.0,
+       "text": "응급처치",
+       "y": 811
+      },
+      {
+       "conf": 0.97,
+       "text": "·내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시오.",
+       "y": 904
+      },
+      {
+       "conf": 0.912,
+       "text": "·피부에묻으면 다량의물과 비누로씻으시오",
+       "y": 938
+      },
+      {
+       "conf": 0.917,
+       "text": "눈에 들어갔을 때는 즉시 씻어내시오",
+       "y": 976
+      },
+      {
+       "conf": 0.921,
+       "text": "눈이나 피부에 묻으면 깨끗한 물로 씻고 이상이 있을 경우 의사와 상의하시오",
+       "y": 1014
+      },
+      {
+       "conf": 0.924,
+       "text": "흡입하여호흡이 어려워지면,신선한 공기가있는곳으로 이동하여 호흡하기 쉬운 자세로",
+       "y": 1050
+      },
+      {
+       "conf": 0.954,
+       "text": "안정을 취하시오",
+       "y": 1078
+      }
+     ],
+     "y0": 0,
+     "y1": 1162
+    }
+   ],
+   "status": "read",
+   "width": 860
+  }
+ ],
+ "key": "chouxcandles:naver:500016181:6310231485",
+ "links_sha256": "89f6c664a5da6866d15ded2cf57fd2f087b958700b0e5d0124412638cc23f4b5",
+ "product_id": "6310231485",
+ "seconds": 43.8,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20240411_35/1712822946345PrsYb_JPEG/delivery.jpg?type=w848",
+   "rule": "boilerplate_name"
+  }
+ ]
+}

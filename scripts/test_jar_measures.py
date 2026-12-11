@@ -167,3 +167,30 @@ def test_a_range_a_bags_depth_or_a_box_row_is_no_jar():
                   ["BOX SIZE", "15cm x 15cm x 10cm"], ["BOX SIZE", "", "15cm x 15cm x 10cm"]):
         assert J.sizes(lines) == [], lines
     assert J.sizes(["사이즈", "15cm x 15cm x 10cm"]) == [{"diameter_mm": 150, "height_mm": 100}]
+
+
+def test_tin_words_and_a_stated_size_under_the_box():
+    """2026-12-11, the Gifts pilot review: PRESH 7738242337's steel tins ("통조림 캔들" in its 모델명) are tins, and
+    틴캔 too; Pepe Mood 11864142184's glass pumpkin box "사이즈(cm) | 8.5 x 8.5 x 11.5" over "중량(g) | 95g", 95 g
+    filling 16 % of it, is a floor under the shape's 58 x 82 mm jar: the box 130 x 100 x 100 and the vessel the
+    glass of what that size holds (211 g), not the 97 x 73 x 73 box and the 103 g of 95 g's tumbler."""
+    cls = lambda t: J.vessel_class(BLOCK, [t])["class"]
+    assert cls("모델명 PRESH 통조림 캔들 향초 SMALL 3P 세트") == "tin" and cls("틴캔 소이캔들") == "tin"
+    assert cls("틴 캔 캔들") == "tin" and cls("틴트 컬러 캔들") == "glass"
+    lim = BLOCK["limits"]
+    pumpkin = ["사이즈(cm) | 8.5 x 8.5 x 11.5", "중량(g) | 95g"]
+    assert J.jar_size(pumpkin, 95, lim) is None                                 # under a fifth: no jar of 95 g
+    assert J.floor_size(pumpkin, 95, lim) == {"diameter_mm": 85, "height_mm": 115}
+    got = J.package(BLOCK, 95, ["펌킨 소이 캔들"], pumpkin, 100)
+    assert (got["parts"]["size_from"], got["parts"]["diameter_mm"], got["parts"]["jar_height_mm"]) == (
+        "stated_floor", 85, 115)
+    assert (got["weight_g"], got["parts"]["vessel_g"], got["length_mm"], got["width_mm"], got["height_mm"]) == (
+        406, 211, 130, 100, 100)
+    assert J.floor_size(["사이즈", "8.5 x 8.5 x 11.5cm"], 95, lim) is not None  # the label row above
+    # no floor: an unlabelled size, a tenth not filled, another wax on its line, two sizes, a size the wax overflows
+    assert J.floor_size(["지름 15cm 높이 20cm"], 100, lim) is None
+    assert J.floor_size(["사이즈 15 x 15 x 20cm"], 100, lim) is None             # 3 %
+    assert J.floor_size(["사이즈 8.5 x 8.5 x 11.5 / 200g"], 95, lim) is None
+    assert J.floor_size(["사이즈(cm) | 8.5 x 8.5 x 11.5", "크기 지름 9cm 높이 12cm"], 95, lim) is None
+    assert J.floor_size(["사이즈 5 x 5 x 5cm"], 460, lim) is None
+    assert J.package(BLOCK, 100, ["캔들"], ["지름 15cm 높이 20cm"], 100)["parts"]["size_from"] == "shape"

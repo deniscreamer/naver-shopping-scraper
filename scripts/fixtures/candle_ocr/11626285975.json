@@ -1,0 +1,1700 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 310407,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_121/1742696766920z8UxP_JPEG/KakaoTalk_20250323_000105610_02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "To decline is to accept the other alternative. .",
+       "y": 0
+      },
+      {
+       "conf": 0.957,
+       "text": "Are you nearer to your port today than you were yesterday?",
+       "y": 28
+      },
+      {
+       "conf": 0.912,
+       "text": "\"Let's run through the rain !\"She repeated. / Yes,you must be a litte nearer to some port or other;",
+       "y": 44
+      },
+      {
+       "conf": 0.915,
+       "text": "for since your ship was launched upon the sea of life,",
+       "y": 60
+      },
+      {
+       "conf": 0.953,
+       "text": "We all stood there under the awning and just inside the door / you have never been sill for a single moment- the sea",
+       "y": 76
+      },
+      {
+       "conf": 0.951,
+       "text": "of the Wal-Mart. We waited, some patiently, others irritated / is too deep; you could not find an anchorage if you would;",
+       "y": 93
+      },
+      {
+       "conf": 0.963,
+       "text": "because nature messed up their hurried day. I am always / there can be no pause until you come into port.",
+       "y": 110
+      },
+      {
+       "conf": 0.961,
+       "text": "mesmerized by rainfall. I get lost in the sound and sight of t",
+       "y": 126
+      },
+      {
+       "conf": 0.947,
+       "text": "he heavens washing away the dirt and dust of the world. / Run Through the Rain",
+       "y": 143
+      },
+      {
+       "conf": 0.97,
+       "text": "Memories of running, splashing so carefree as a child come / She had been shopping with her Mom in Wal-Mart.",
+       "y": 161
+      },
+      {
+       "conf": 0.953,
+       "text": "pouring in as a welcome reprieve from the worries of my day. / She must have been 6 years old, this beautiful brown haired,",
+       "y": 173
+      },
+      {
+       "conf": 0.974,
+       "text": "freckle-faced image ofinnocence. It was pouring outside.",
+       "y": 191
+      },
+      {
+       "conf": 0.961,
+       "text": "-seven design- / DICK HAYMES",
+       "y": 257
+      },
+      {
+       "conf": 0.926,
+       "text": "of course!",
+       "y": 735
+      },
+      {
+       "conf": 0.717,
+       "text": "0666666665",
+       "y": 1146
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 561750,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_173/1742697242462CpCfP_JPEG/01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.756,
+       "text": "'그리도 / 헤맸지만",
+       "y": 205
+      },
+      {
+       "conf": 0.593,
+       "text": "이/",
+       "y": 308
+      },
+      {
+       "conf": 0.947,
+       "text": "Of course!",
+       "y": 543
+      },
+      {
+       "conf": 0.953,
+       "text": "the light in me. / can you see",
+       "y": 710
+      },
+      {
+       "conf": 0.992,
+       "text": "baby lover / baby lover~ / 비로소",
+       "y": 1135
+      },
+      {
+       "conf": 0.806,
+       "text": "제길을 줄 / 찾았지.",
+       "y": 1144
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 932514,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_95/1742697272170vacVs_JPEG/02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "다른아침에도 우리함께라면",
+       "y": 531
+      },
+      {
+       "conf": 0.954,
+       "text": "TOO CUTE! / Think th",
+       "y": 904
+      },
+      {
+       "conf": 0.943,
+       "text": "of people, / connecti",
+       "y": 955
+      },
+      {
+       "conf": 0.946,
+       "text": "ISN'T IT? / and objec",
+       "y": 975
+      },
+      {
+       "conf": 0.821,
+       "text": "VV",
+       "y": 1033
+      },
+      {
+       "conf": 0.978,
+       "text": "세상 하늘을 다 끌어안고 모두에게 이 기쁨을 선물할 텐데.",
+       "y": 1166
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 639933,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_205/1742697285573dIotc_JPEG/03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "날울리던 널 버리던",
+       "y": 181
+      },
+      {
+       "conf": 0.958,
+       "text": "슬픈 애긴 하지 마요.",
+       "y": 254
+      },
+      {
+       "conf": 0.848,
+       "text": "•",
+       "y": 306
+      },
+      {
+       "conf": 0.854,
+       "text": "will you",
+       "y": 399
+      },
+      {
+       "conf": 0.989,
+       "text": "Of course",
+       "y": 450
+      },
+      {
+       "conf": 0.943,
+       "text": "우리 둘이홀로 아름다웠던",
+       "y": 1069
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 772157,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_102/1742697294265nkE2M_JPEG/04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.986,
+       "text": "이 세상에",
+       "y": 203
+      },
+      {
+       "conf": 0.971,
+       "text": "내 날들은 너의 밤들은",
+       "y": 239
+      },
+      {
+       "conf": 0.965,
+       "text": "같은 끝을 향해있죠.",
+       "y": 273
+      },
+      {
+       "conf": 0.973,
+       "text": "of course!",
+       "y": 683
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 416569,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_258/17426974589958XSun_JPEG/KakaoTalk_20250323_021648253_%EB%B3%B5%EC%82%AC.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.642,
+       "text": "2:16 / \" / 92",
+       "y": 32
+      },
+      {
+       "conf": 0.999,
+       "text": "Aa",
+       "y": 133
+      },
+      {
+       "conf": 0.586,
+       "text": "그미요",
+       "y": 458
+      },
+      {
+       "conf": 0.927,
+       "text": "marry me? / will you",
+       "y": 495
+      },
+      {
+       "conf": 0.954,
+       "text": "Of course!",
+       "y": 515
+      },
+      {
+       "conf": 0.996,
+       "text": "baby lover",
+       "y": 961
+      },
+      {
+       "conf": 0.955,
+       "text": "함께 잠이들어요",
+       "y": 994
+      },
+      {
+       "conf": 0.913,
+       "text": "내 스토리 / 친한친구",
+       "y": 1323
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 665
+  },
+  {
+   "bytes": 391016,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_108/1742697490595AaOnF_JPEG/KakaoTalk_20250323_000105610_22.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.937,
+       "text": "ictovia",
+       "y": 686
+      },
+      {
+       "conf": 0.676,
+       "text": "plthe cand)e, youl be",
+       "y": 902
+      },
+      {
+       "conf": 0.752,
+       "text": "She tevel place yot",
+       "y": 918
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 558023,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_231/1742697935405Hq46I_JPEG/KakaoTalk_20250323_000105610_24.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.894,
+       "text": "teat V",
+       "y": 147
+      },
+      {
+       "conf": 0.977,
+       "text": "VIES",
+       "y": 218
+      },
+      {
+       "conf": 0.933,
+       "text": "orebeatratior",
+       "y": 331
+      },
+      {
+       "conf": 0.533,
+       "text": "DN Sot.Ma. hn",
+       "y": 381
+      },
+      {
+       "conf": 0.646,
+       "text": "he guums alnl celd as",
+       "y": 397
+      },
+      {
+       "conf": 0.505,
+       "text": "wormo am,alw",
+       "y": 439
+      },
+      {
+       "conf": 0.727,
+       "text": "hiog in which you sn",
+       "y": 453
+      },
+      {
+       "conf": 0.755,
+       "text": "all the motnenns ofn",
+       "y": 469
+      },
+      {
+       "conf": 0.705,
+       "text": "e on w jouiy Our]",
+       "y": 485
+      },
+      {
+       "conf": 0.794,
+       "text": "rds un umeen goal",
+       "y": 512
+      },
+      {
+       "conf": 0.721,
+       "text": "Momething",
+       "y": 531
+      },
+      {
+       "conf": 0.786,
+       "text": "baracter soon it teu",
+       "y": 541
+      },
+      {
+       "conf": 0.8,
+       "text": "hging for the roe",
+       "y": 557
+      },
+      {
+       "conf": 0.806,
+       "text": "nor the saane thing to",
+       "y": 598
+      },
+      {
+       "conf": 0.805,
+       "text": "ary and In Fuly The s",
+       "y": 614
+      },
+      {
+       "conf": 0.776,
+       "text": "Himitations that are cl",
+       "y": 628
+      },
+      {
+       "conf": 0.796,
+       "text": "o ntan Boorytlung le",
+       "y": 643
+      },
+      {
+       "conf": 0.575,
+       "text": "di sets us fonwed o / mother Ren the Satu",
+       "y": 657
+      },
+      {
+       "conf": 0.715,
+       "text": "tive pole of s Tragne / u.of the positive pole",
+       "y": 684
+      },
+      {
+       "conf": 0.734,
+       "text": "lecline is to 4rospt the / ofcoarset",
+       "y": 715
+      },
+      {
+       "conf": 0.791,
+       "text": "os mearer toyour pou",
+       "y": 747
+      },
+      {
+       "conf": 0.763,
+       "text": "you must be o hnes",
+       "y": 760
+      },
+      {
+       "conf": 0.767,
+       "text": "haw never boen st / since yuur ship wa lar",
+       "y": 773
+      },
+      {
+       "conf": 0.673,
+       "text": "to deep,wu coskl na",
+       "y": 801
+      },
+      {
+       "conf": 0.91,
+       "text": "sm be no pause unt / WE CARRY OUT",
+       "y": 817
+      },
+      {
+       "conf": 0.94,
+       "text": "WORK FOR NAPPY",
+       "y": 842
+      },
+      {
+       "conf": 0.824,
+       "text": "Tuagh the Fialn / MAKE YOUR DA",
+       "y": 850
+      },
+      {
+       "conf": 0.729,
+       "text": "had been shopping w / mus haw boen t yoa / BETTER WITH SU",
+       "y": 862
+      },
+      {
+       "conf": 0.663,
+       "text": "ce-taced sagn a inn / @SUSU__STUD",
+       "y": 889
+      },
+      {
+       "conf": 0.967,
+       "text": "Loving Vincent",
+       "y": 1161
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 712511,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_254/1742697949193rQ7OM_JPEG/KakaoTalk_20250323_000105610_25.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.938,
+       "text": "willyou",
+       "y": 566
+      },
+      {
+       "conf": 0.97,
+       "text": "marry me?",
+       "y": 588
+      },
+      {
+       "conf": 0.97,
+       "text": "of course!",
+       "y": 600
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 494042,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_248/1742697965244Kjzp3_JPEG/KakaoTalk_20250323_000119857_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.96,
+       "text": "will you / me?",
+       "y": 255
+      },
+      {
+       "conf": 0.784,
+       "text": "marzy",
+       "y": 292
+      },
+      {
+       "conf": 0.942,
+       "text": "of course!",
+       "y": 318
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 611165,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_245/1742698141122kBNiP_JPEG/KakaoTalk_20250323_000119857_02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "of course!",
+       "y": 691
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 683162,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_67/1742698255927tviVm_JPEG/KakaoTalk_20250323_000105610_11.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.537,
+       "text": "aarry / wllYoue",
+       "y": 750
+      },
+      {
+       "conf": 0.909,
+       "text": "Of course!",
+       "y": 784
+      },
+      {
+       "conf": 0.841,
+       "text": "K",
+       "y": 1293
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 435270,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_228/1742698271169SV4Ov_JPEG/KakaoTalk_20250323_000119857_03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Mood",
+       "y": 92
+      },
+      {
+       "conf": 0.933,
+       "text": "MILANO, ROME FLORENCE VENICE MAJORCA PORTO. / PARIS, LONDON, BERUIN,ZAGREB, DUBROVNIK SPLT.",
+       "y": 140
+      },
+      {
+       "conf": 0.894,
+       "text": "NEWYORK LOS ANGELES, CALIFON- / HELSINKI, STOCKHOLM.TO",
+       "y": 176
+      },
+      {
+       "conf": 0.917,
+       "text": "CATTLE",
+       "y": 205
+      },
+      {
+       "conf": 0.851,
+       "text": "iwant tnv",
+       "y": 226
+      },
+      {
+       "conf": 0.925,
+       "text": "0",
+       "y": 417
+      },
+      {
+       "conf": 0.922,
+       "text": "fouth",
+       "y": 422
+      },
+      {
+       "conf": 0.752,
+       "text": "24day i'n?zani:nEurope / two girlelrer",
+       "y": 461
+      },
+      {
+       "conf": 0.929,
+       "text": "nation",
+       "y": 545
+      },
+      {
+       "conf": 0.902,
+       "text": "marry me? / willyou",
+       "y": 607
+      },
+      {
+       "conf": 0.932,
+       "text": "Of course!",
+       "y": 644
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 496081,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_161/1742698281431Gjzf4_JPEG/KakaoTalk_20250323_000119857_04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.929,
+       "text": "PARIS, LONDON, BERLIN, ZAGREB, DUBROVNIK, SPLIT,",
+       "y": 22
+      },
+      {
+       "conf": 0.962,
+       "text": "MILANO,ROME,FLORENCE, VENICE,MAJORCA, PORTO.",
+       "y": 53
+      },
+      {
+       "conf": 0.96,
+       "text": "NEWYORK LOS ANGELES, CALIFORNIA CEATTLE,",
+       "y": 80
+      },
+      {
+       "conf": 0.962,
+       "text": "HELSINKI, STOCKHOLM,TOKYr",
+       "y": 111
+      },
+      {
+       "conf": 0.928,
+       "text": "iwant to wa",
+       "y": 148
+      },
+      {
+       "conf": 0.745,
+       "text": "in thir",
+       "y": 200
+      },
+      {
+       "conf": 0.798,
+       "text": "24day itier cyii. Europe",
+       "y": 545
+      },
+      {
+       "conf": 0.926,
+       "text": "will you",
+       "y": 782
+      },
+      {
+       "conf": 0.906,
+       "text": "marxy me? / of course!",
+       "y": 796
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 282608,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_213/1742698329953RI9j6_JPEG/KakaoTalk_20250323_000119857_05.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "will you / me?",
+       "y": 382
+      },
+      {
+       "conf": 0.97,
+       "text": "marry / Of course!",
+       "y": 430
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 467187,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_176/1742698349252V0OzL_JPEG/KakaoTalk_20250323_000105610_09.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.939,
+       "text": "Of course!",
+       "y": 683
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 618788,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_31/174269848698623Muu_JPEG/KakaoTalk_20250323_000105610_17.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.937,
+       "text": "Think the-",
+       "y": 658
+      },
+      {
+       "conf": 0.705,
+       "text": "ond objict.",
+       "y": 683
+      },
+      {
+       "conf": 0.896,
+       "text": "ROMETOCC",
+       "y": 748
+      },
+      {
+       "conf": 0.753,
+       "text": "unlab",
+       "y": 1045
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 628887,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_165/1742698731833ow7YS_JPEG/KakaoTalk_20250323_000105610_16.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.508,
+       "text": "myou / Of course!",
+       "y": 681
+      },
+      {
+       "conf": 0.716,
+       "text": "e tavel pilaco you",
+       "y": 882
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 445792,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_233/1742698592312uRwVu_JPEG/KakaoTalk_20250323_000105610_26.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 508200,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_140/1742698749725wG2cL_JPEG/KakaoTalk_20250323_000105610_21.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.79,
+       "text": "Of course!",
+       "y": 568
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 637221,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250323_52/1742698761619DsiXc_JPEG/KakaoTalk_20250323_000105610_18.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.972,
+       "text": "Will you / me?",
+       "y": 337
+      },
+      {
+       "conf": 0.999,
+       "text": "marry",
+       "y": 373
+      },
+      {
+       "conf": 0.93,
+       "text": "of course!",
+       "y": 464
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 492603,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250324_285/1742803320332TlCTs_JPEG/KakaoTalk_20250324_165810763_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.741,
+       "text": "Her sr",
+       "y": 5
+      },
+      {
+       "conf": 0.735,
+       "text": "we were alcaught in, Mom. / Itis not the same thing to hane a bare held in",
+       "y": 13
+      },
+      {
+       "conf": 0.84,
+       "text": "nuary and in Jabs The season makes the diferemce",
+       "y": 25
+      },
+      {
+       "conf": 0.767,
+       "text": "lets run throu / ch the rain,\"she soid / The limitutions that are cheldike in the child are chadish",
+       "y": 38
+      },
+      {
+       "conf": 0.74,
+       "text": "\"What Mom asked. / in the an Eerthing that wede is a sep inone direton",
+       "y": 48
+      },
+      {
+       "conf": 0.748,
+       "text": "\"No,bones, wellwait untlit soms",
+       "y": 59
+      },
+      {
+       "conf": 0.814,
+       "text": "dorwm a bit,\"Mom replie / ded It sets ts forwand ar bacward The action of the",
+       "y": 73
+      },
+      {
+       "conf": 0.732,
+       "text": "Be is best as mal as th",
+       "y": 88
+      },
+      {
+       "conf": 0.818,
+       "text": "\"Let's rum theras",
+       "y": 150
+      },
+      {
+       "conf": 0.738,
+       "text": "없기때문이다.혁,내정신종화.요즘일기너루",
+       "y": 204
+      },
+      {
+       "conf": 0.774,
+       "text": "것같은데?하고일기장을멜치면길어이2-3일 / 게이할 수 있도록 말이다.",
+       "y": 228
+      },
+      {
+       "conf": 0.609,
+       "text": "의공백만이 플끄러이드러나 좋어지 하이 / 와중에 한 달에 읽기를세 번만 쓴 여름이 발생했다.",
+       "y": 245
+      },
+      {
+       "conf": 0.608,
+       "text": "(있기를아무리오때빠도일기를리는게민간이구나 / 30일 중3일만 됐다는 게 아니라. 없좋께 일기를 밀려",
+       "y": 264
+      },
+      {
+       "conf": 0.768,
+       "text": "했다는 소리다.줄지어 늘어선 민간에 일린하루대신",
+       "y": 283
+      },
+      {
+       "conf": 0.79,
+       "text": "이곡한일기장을질수있는건이좋은간국 / 전혀 다른이야기를 쓰기 시작한 것은 그때부터였다.",
+       "y": 303
+      },
+      {
+       "conf": 0.753,
+       "text": "문일 것이다.지나처버 날의 실마리를 찾기는 / 모든 날들을재편집할자신도 없었을 뿐어려,눈입에",
+       "y": 323
+      },
+      {
+       "conf": 0.694,
+       "text": "대른사진집이나 인스타그램 스토리 보관합을 / 펼저지는 삶의 중위가 너무두터워서일까.에써모으",
+       "y": 342
+      },
+      {
+       "conf": 0.78,
+       "text": "는대신그날그때미오르는아무말아무생각을적 / 이어불인 날들이 그럼뜻하기보다좋누더기 같기도하",
+       "y": 362
+      },
+      {
+       "conf": 0.829,
+       "text": "분다는 정도 그렇게이도저도아닌제 어긋난기 / 고금어만든 부스럽처럼 보였기때문이다.강박으로",
+       "y": 380
+      },
+      {
+       "conf": 0.587,
+       "text": "한나로살아낸하루가 아니라내가 만들어낸하서 / 기록한 하루가 나에게 무슨의미가 있을까 싶기도",
+       "y": 400
+      },
+      {
+       "conf": 0.718,
+       "text": "되므로입기를 밀려 있다기보다 아주 짧은 이야기요 / 다.이런 열심은 벌명한 오늘아저도 질리게 만들 변데",
+       "y": 421
+      },
+      {
+       "conf": 0.822,
+       "text": "쓴것같다. / 그럼에도 공백을 그대로 두고볼 수 있는 인간은아",
+       "y": 440
+      },
+      {
+       "conf": 0.837,
+       "text": "니어서,두서없는 마움을 들어낸것이다.그건 내가아",
+       "y": 459
+      },
+      {
+       "conf": 0.757,
+       "text": "일기를 쓴다는 건 오늘이 지니면 사라질 노선을적게 / 직일기를 쓰지않았던 시정로무터 오기도하고앞으",
+       "y": 478
+      },
+      {
+       "conf": 0.758,
+       "text": "막으로 운하는 잃이라고 생각한다.그래서 이왔이를 / 로씨야 말 날들로부터 오기도 하며,내가 없는 세계에",
+       "y": 498
+      },
+      {
+       "conf": 0.798,
+       "text": "운전사가 되고 싶다가까워지는 첫4 / 서 오기도 했다.어느날,어느곳,내가 아닌누구의일",
+       "y": 517
+      },
+      {
+       "conf": 0.749,
+       "text": "장에기다리는 사람이 없어 보여도 습며시속도를 / 기에라도 깊다 불일 수 있을법한 이야기가 생용았게",
+       "y": 536
+      },
+      {
+       "conf": 0.68,
+       "text": "고골목에서 일데법에 위어나을지도 모를누군가를기 / 끼어 있다는 게 마움에 들었다.나는일상의 많은 부분",
+       "y": 555
+      },
+      {
+       "conf": 0.822,
+       "text": "예서 예외나 의외보다전험적인 것을 좋아하는데.가장",
+       "y": 575
+      },
+      {
+       "conf": 0.515,
+       "text": "wllyo",
+       "y": 753
+      },
+      {
+       "conf": 0.991,
+       "text": "ACKWING",
+       "y": 853
+      },
+      {
+       "conf": 0.925,
+       "text": "GUNS, GERMS, AND STEEL",
+       "y": 992
+      },
+      {
+       "conf": 0.987,
+       "text": "JARED DIAMOND / 총균쇠",
+       "y": 1017
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 540504,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250324_256/1742803439390yXG64_JPEG/KakaoTalk_20250324_165810763_02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.717,
+       "text": "'×만 기록은 / 모씨기 때문",
+       "y": 0
+      },
+      {
+       "conf": 0.92,
+       "text": "하루가아니라내가만들어낸 하루가 / 기록한 하루가 나에게무슨 의미가있을",
+       "y": 0
+      },
+      {
+       "conf": 0.86,
+       "text": "쓴것같다. / 되므로,일기를 밀려 썼다기보다 아주 짧은이야기를 / 다.이런열심은멀정한오늘마저도질리게",
+       "y": 21
+      },
+      {
+       "conf": 0.982,
+       "text": "그럼에도공백을그대로두고볼수있는",
+       "y": 82
+      },
+      {
+       "conf": 0.916,
+       "text": "일기를쓴다는건오늘이지나면사라질노선을마지 / 니어서,두서없는 마음을 풀어낸것이다.그",
+       "y": 120
+      },
+      {
+       "conf": 0.88,
+       "text": "막으로운행하는일이라고생각한다.그래서이왕이면 / 직 일기를 쓰지 않았던 시절로부터 오기도",
+       "y": 158
+      },
+      {
+       "conf": 0.911,
+       "text": "로써야할날들로부터 오기도하며,내가없",
+       "y": 195
+      },
+      {
+       "conf": 0.904,
+       "text": "장에기다리는사람이없어 보여도슬며시 속도를 늦추 / 운전사가 되고싶다.가까워지는 정류 / 서오기도 했다.어느날,어느곳,내가 아닌",
+       "y": 224
+      },
+      {
+       "conf": 0.902,
+       "text": "고골목에서 헐레벌떡 뛰어나을지도모를누군가를기 / 기에라도갖다붙일 수있을 법한 이야기가",
+       "y": 270
+      },
+      {
+       "conf": 0.915,
+       "text": "끼어있다는게마음에들었다. 나는일상의",
+       "y": 308
+      },
+      {
+       "conf": 0.934,
+       "text": "에서 예외나의외보다 전형적인것을 좋아하는",
+       "y": 344
+      },
+      {
+       "conf": 0.918,
+       "text": "will you",
+       "y": 687
+      },
+      {
+       "conf": 0.888,
+       "text": "marky me?",
+       "y": 703
+      },
+      {
+       "conf": 0.862,
+       "text": "of course!",
+       "y": 727
+      },
+      {
+       "conf": 0.938,
+       "text": "GUNS, GERMS,AND STEEL / JARED DIAMOND",
+       "y": 1072
+      },
+      {
+       "conf": 0.774,
+       "text": "인간 사의의 문명에",
+       "y": 1190
+      },
+      {
+       "conf": 0.828,
+       "text": "총균시",
+       "y": 1211
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 640792,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250324_175/1742803451846X4g7n_JPEG/KakaoTalk_20250324_165810763.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "will you / me?",
+       "y": 561
+      },
+      {
+       "conf": 0.964,
+       "text": "marry",
+       "y": 583
+      },
+      {
+       "conf": 0.94,
+       "text": "of course!",
+       "y": 611
+      },
+      {
+       "conf": 0.936,
+       "text": "H",
+       "y": 658
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 277816,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250114_113/1736855933826K1DPs_JPEG/KakaoTalk_20250114_202151136.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "↓",
+       "y": 273
+      },
+      {
+       "conf": 0.852,
+       "text": "J",
+       "y": 730
+      },
+      {
+       "conf": 0.998,
+       "text": "J",
+       "y": 827
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 372571,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250111_208/1736586857340jAUq9_JPEG/KakaoTalk_20250111_165353805_20.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.961,
+       "text": "let's run through the rain,\"she said. / The limitations that are childlike in the child are childish",
+       "y": 1
+      },
+      {
+       "conf": 0.964,
+       "text": "\"What?\"Mom asked. / in the man.Everything that we do is a step in one direction",
+       "y": 16
+      },
+      {
+       "conf": 0.945,
+       "text": "\"No, honey, well wait until it slows / or another. Even the failure to do something is in itself a",
+       "y": 26
+      },
+      {
+       "conf": 0.964,
+       "text": "down a bit,\"Mom replied. / deed. It sets us forward or backward. The action of the",
+       "y": 47
+      },
+      {
+       "conf": 0.967,
+       "text": "negative pole of a magnetic needle is just as real as the",
+       "y": 59
+      },
+      {
+       "conf": 0.981,
+       "text": "action of the positive pole.",
+       "y": 79
+      },
+      {
+       "conf": 0.978,
+       "text": "To decline is to accept the other alternative.",
+       "y": 90
+      },
+      {
+       "conf": 0.952,
+       "text": "Are you nearer to your port today than you were yesterday?",
+       "y": 117
+      },
+      {
+       "conf": 0.949,
+       "text": "\"Let's run through the rain !mShe repeated. / Yes, you must be a little nearer to some port or other;",
+       "y": 136
+      },
+      {
+       "conf": 0.972,
+       "text": "for since your ship was launched upon the sea of life,",
+       "y": 149
+      },
+      {
+       "conf": 0.945,
+       "text": "We allstood there under the awning and just inside the door / you have never been stillfor a single moment- the sea",
+       "y": 164
+      },
+      {
+       "conf": 0.926,
+       "text": "of the Wal-Mart. We waited, some patiently,others irritated / is too deep; you could not find an anchorage if you would;",
+       "y": 177
+      },
+      {
+       "conf": 0.964,
+       "text": "because nature messed up their hurried day. I am always / there can be no pause until you come into port.\"",
+       "y": 195
+      },
+      {
+       "conf": 0.966,
+       "text": "mesmerized by rainfall. I get lost in the sound and sight of t",
+       "y": 213
+      },
+      {
+       "conf": 0.955,
+       "text": "he heavens washing away the dirt and dust of the world. / Run Through the Rain",
+       "y": 225
+      },
+      {
+       "conf": 0.95,
+       "text": "Memories of running, splashing so carefree as a child come / She had been shopping with her Mom in Wal-Mart. / She must have been 6 years old, this beautiful brown haired,",
+       "y": 239
+      },
+      {
+       "conf": 0.974,
+       "text": "pouring in as a welcome reprieve from the worries of my day. / freckle-faced image ofinnocence. It was pouring outside.",
+       "y": 270
+      },
+      {
+       "conf": 0.926,
+       "text": "seven design- / DICK HAYMES",
+       "y": 332
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 448210,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250226_162/17405362118761HwCX_JPEG/KakaoTalk_20250125_192008913_13.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 16662,
+   "height": 80,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210616_275/1623773021347UiavJ_JPEG/information.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "INFORMATION",
+       "y": 13
+      }
+     ],
+     "y0": 0,
+     "y1": 80
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 849345,
+   "height": 2200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240223_254/1708615198807SCmvI_JPEG/2024new%ED%96%A5%EB%A6%AC%EC%8A%A4%ED%8A%B8.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "fragrance.",
+       "y": 105
+      },
+      {
+       "conf": 0.983,
+       "text": "CLEAN COTTON/클린코튼 *BEST",
+       "y": 317
+      },
+      {
+       "conf": 0.965,
+       "text": "세탁물을 햇살에 말렸을 때 느껴지는 은은한 향기라고 생각하시면 좋습니다.",
+       "y": 369
+      },
+      {
+       "conf": 0.996,
+       "text": "섬유 유연제처럼 과하지않게 일상에서 맡으면 좋을만한 향입니다.",
+       "y": 395
+      },
+      {
+       "conf": 0.97,
+       "text": "뽀송뽀송하고 파우더리한 타올 향 같은 향으로 양*캔들의 클린코튼을 떠올리시면 됩니다.",
+       "y": 422
+      },
+      {
+       "conf": 0.996,
+       "text": "선물용으로 향을 고르기가 어려우시다거나 머리가 아픈 진한 향은 부담스러운 분이시라면",
+       "y": 448
+      },
+      {
+       "conf": 0.981,
+       "text": "클린코튼 향을 적극 추천 드리고 싶습니다.",
+       "y": 475
+      },
+      {
+       "conf": 0.983,
+       "text": "*향이 아주 은은하기 때문에 발향이 약하게 느껴지실 수 있습니다.",
+       "y": 525
+      },
+      {
+       "conf": 0.972,
+       "text": "답하고 진한 향을 원하시는 분께는 추천하지 않아요!",
+       "y": 555
+      },
+      {
+       "conf": 0.956,
+       "text": "BAIES /베이",
+       "y": 648
+      },
+      {
+       "conf": 0.971,
+       "text": "유명 브랜드 딥티*의 베이 향기와 아주 흡사합니다.",
+       "y": 700
+      },
+      {
+       "conf": 0.984,
+       "text": "진한 장미향 같은 플라워 향에 달달함이 더해진 향입니다.",
+       "y": 727
+      },
+      {
+       "conf": 0.996,
+       "text": "클린코튼 향만큼이나 대중적이고 무난하지만",
+       "y": 754
+      },
+      {
+       "conf": 0.986,
+       "text": "달달한 향으로 호불호가 갈릴 수 있으며,코튼 향보다는 진한 편입니다.",
+       "y": 781
+      },
+      {
+       "conf": 0.98,
+       "text": "FREESIA/ 프리지아 *BEST",
+       "y": 874
+      },
+      {
+       "conf": 0.971,
+       "text": "유명 브랜드 산타마리아*의 프리지아 타입의 향기와 거의 흡사합니다.",
+       "y": 929
+      },
+      {
+       "conf": 0.992,
+       "text": "화사하고 밝은 핑크 플로럴 향으로 은은하면서 우아함이 느껴지는 향입니다.",
+       "y": 956
+      },
+      {
+       "conf": 0.998,
+       "text": "과하지 않고,달달함보다는 은은하고 부담스럽지 않아서",
+       "y": 981
+      },
+      {
+       "conf": 0.988,
+       "text": "꽃향을 좋아하시는 분께 적극 추천드리고 싶은 향입니다.",
+       "y": 1007
+      },
+      {
+       "conf": 0.99,
+       "text": "클린코튼 향만큼이나 호불호없이 좋아하실만한 무난한 플라워 향입니다.",
+       "y": 1035
+      },
+      {
+       "conf": 0.997,
+       "text": "SANTAL/상탈",
+       "y": 1133
+      },
+      {
+       "conf": 0.987,
+       "text": "샌달 우드를 마치 린넨이나 코튼처럼 얇고 부드럽게 만들어서",
+       "y": 1187
+      },
+      {
+       "conf": 0.975,
+       "text": "사람의 피부에 살며시 입혀 놓은듯한 센슈얼한 향기입니다.",
+       "y": 1214
+      },
+      {
+       "conf": 0.97,
+       "text": "우드함과 시원한 풀 향이 더해진듯한 향으로 계속 맡고싶은 향입니다.",
+       "y": 1240
+      },
+      {
+       "conf": 0.982,
+       "text": "클린코튼의 파우더리함과 샌달 우드의 밀키한 잔향이 더해진듯합니다.",
+       "y": 1267
+      },
+      {
+       "conf": 0.972,
+       "text": "은은하지만 적당히 딥해서 향이 잘 느껴집니다.",
+       "y": 1292
+      },
+      {
+       "conf": 0.978,
+       "text": "르라*의 살탈33 향기와 흡사합니다.",
+       "y": 1317
+      },
+      {
+       "conf": 0.973,
+       "text": "THE NOIR/떼누아",
+       "y": 1421
+      },
+      {
+       "conf": 0.977,
+       "text": "오랫동안 숙성시킨 홍차와 베르가못,무화과 향이 어우러진",
+       "y": 1475
+      },
+      {
+       "conf": 0.999,
+       "text": "진중하고 고급스러운 느낌의 향입니다.",
+       "y": 1501
+      },
+      {
+       "conf": 0.967,
+       "text": "중성적이면서도 색시함을 느낄 수 있는 지속력 좋은 향입니다.",
+       "y": 1528
+      },
+      {
+       "conf": 0.99,
+       "text": "시크하지만 달달함이 더해져있고 오묘한 분위기마져 느껴집니다.",
+       "y": 1552
+      },
+      {
+       "conf": 0.981,
+       "text": "르라*브랜드의 떼누아29 향기와 흡사하게 제작된 향입니다.",
+       "y": 1581
+      }
+     ],
+     "y0": 0,
+     "y1": 1646
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.915,
+       "text": "FLEUR DE PEAU/플레르 드뽀",
+       "y": 38
+      },
+      {
+       "conf": 0.972,
+       "text": "유명 브랜드 딥디*의 플레르드뽀 향을 모티브로 제작된 향입니다.",
+       "y": 89
+      },
+      {
+       "conf": 0.994,
+       "text": "머스크와 아이리스가 어우러진 포근한 살내음을 연상시컵니다.",
+       "y": 120
+      },
+      {
+       "conf": 0.986,
+       "text": "아이리스와 터키산 로즈 향이 우아하고 고급스럽게 어우러진 향입니다.",
+       "y": 144
+      },
+      {
+       "conf": 0.975,
+       "text": "은근히 진하고,지속력도 좋은 편이지만",
+       "y": 171
+      },
+      {
+       "conf": 0.989,
+       "text": "부담스럽거나 과하지 않아서 향에 예민하신 분도 꽤나 좋아하실 향입니다.",
+       "y": 199
+      },
+      {
+       "conf": 0.988,
+       "text": "ANOTHER/어나더",
+       "y": 297
+      },
+      {
+       "conf": 0.956,
+       "text": "앨버-머스크를 메인으로 은은하고 달큼하면서도 포근한 우디 베이스의",
+       "y": 350
+      },
+      {
+       "conf": 0.954,
+       "text": "암브레트 향기를 느낄 수 있는 르라* 브랜드의 어나더13 향과 흡사합니다.",
+       "y": 376
+      },
+      {
+       "conf": 0.963,
+       "text": "머스크 느낌이 너무 가볍지 않도록 중심을 잡아주는 앨버와",
+       "y": 401
+      },
+      {
+       "conf": 0.991,
+       "text": "시더우드 향취에 부드러운 자스민과 모스의 섬세한 터치로 센슈얼한 느낌입니다.",
+       "y": 427
+      },
+      {
+       "conf": 0.996,
+       "text": "은은한 향으로 향에 예민하시거나 진한 향이 싫은 분께 추천드립니다.",
+       "y": 455
+      }
+     ],
+     "y0": 1646,
+     "y1": 2200
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  }
+ ],
+ "key": "chouxcandles:naver:101058047:11626285975",
+ "links_sha256": "e213abb5492a5c87803b73269cfe226237fffd37b7cb19f7cb321b9919797bec",
+ "product_id": "11626285975",
+ "seconds": 38.8,
+ "skipped": []
+}

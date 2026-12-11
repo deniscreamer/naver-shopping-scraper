@@ -2237,10 +2237,12 @@ def _jar_package(package: dict[str, Any], block: dict[str, Any], wax: float, wor
                        ("package_height_mm", "height_mm")):
         side = package.get(field) or {}
         if side.get("source") == "category_default":
+            # a stated size the jar's, or the floor under its shape (jar_measures.floor_size, 2026-12-11)
             out[field] = {"value": {"min": made[key], "max": made[key]}, "source": COMPOSED,
-                          "confidence": 2 if parts["size_from"] == "stated" else 1, "parts": parts,
-                          "how": f"the jar's {'stated size' if parts['size_from'] == 'stated' else 'shape from its wax'}"
-                                 " + the box's margin",
+                          "confidence": 2 if parts["size_from"] in ("stated", "stated_floor") else 1, "parts": parts,
+                          "how": {"stated": "the jar's stated size",
+                                  "stated_floor": "the jar's shape from its wax, at least the product's stated size"}
+                          .get(parts["size_from"], "the jar's shape from its wax") + " + the box's margin",
                           "compared": {"value": side.get("central"), "source": "category_default", "confidence": 1}}
     return out
 
@@ -2336,6 +2338,11 @@ def _set_match(piece: str, table: list[dict[str, Any]], t: str) -> dict[str, Any
                 if len(w := ([_set_norm(x) for x in part["name"].split() if _set_norm(x)] or [""])[-1]) >= 2 and w in p]
         if len(last) == 1:
             return last[0]
+        # a part named by the candle word alone ("캔들5*5*4.5cm/53g" beside "글라스돔 10*10*9.5cm/251g") is the
+        # piece that names a candle no other part names ("라넌큘러스 캔들 + 글라스돔 세트": 12426503876, 2026-12-11)
+        bare = [part for n, part in names if not n]
+        if not last and len(bare) == 1 and re.search(r"캔들|candle", piece, re.I):
+            return bare[0]
     return True if not inside and not around and _SET_ACCESSORY.search(piece) else None
 
 
@@ -2378,6 +2385,77 @@ def _parts_sum(kind_name: str, title: str, t: str, texts: list[str], lines: list
     return None
 
 
+SET_BOX_MARGIN_MM = 15
+
+
+def _jar_set_rest(kind_name: str, block: dict[str, Any], title: str, t: str, texts: list[str], lines: list[str],
+                  found: dict[str, Any] | None) -> tuple[float, list[dict[str, Any]], list[dict[str, Any]]] | None:
+    """A seller's set of a jar and other candles, every part weighed (2026-12-11, the Gifts pilot review: 오제티캔들
+    11457589242 "럭키참 캐니스터 우드심지 캔들+클로버 캔들 세트" over "미니 캐니스터 캔들(럭키참)90g 폭6cm" and
+    "클로버 캔들 / 60g폭5cm" was packed as the 90 g canister alone) -> (the jar's wax, its other parts, every part);
+    None: not such a set (no complete sum, or not exactly one part naming a vessel)."""
+    if kind_name != "seller_set" or not found:
+        return None
+    summed = _parts_sum(kind_name, title, t, texts, lines, found)
+    if not summed:
+        return None
+    parts = summed[1]
+    jars = [p for p in parts if jar_measures.named_class(block, [p["name"]]) is not None]
+    if len(jars) != 1:
+        return None
+    return jars[0]["g"], [p for p in parts if p is not jars[0]], parts
+
+
+def _jar_set_package(boxed: dict[str, Any], package: dict[str, Any],
+                     rest: tuple[float, list[dict[str, Any]], list[dict[str, Any]]],
+                     limits: dict[str, tuple[float, float]]) -> dict[str, Any] | None:
+    """The jar's package (_jar_package) with the set's other parts added to its weights; the box stays the seller's
+    set's (the jar's own box holds the jar alone). None: outside the row's bands (the caller reads the jar as if no
+    parts were found, from its stated piece, 2026-12-11)."""
+    extra = sum(p["g"] for p in rest[1])
+    extra = int(extra) if float(extra).is_integer() else extra
+    prod, pkg = boxed["product_weight_g"], boxed["package_weight_g"]
+    g, made = prod["value"]["max"] + extra, round(pkg["value"]["max"] + extra)
+    if not (limits["product_weight_g"][0] <= g <= limits["product_weight_g"][1]
+            and limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]):
+        return None
+    parts = {**pkg["parts"], "piece_g": g, "other_parts_g": extra, "picked_by": "jar_and_parts",
+             "set_parts": [{"name": p["name"], "g": p["g"], "quote": p["quote"][:80]} for p in rest[2]]}
+    out = {**boxed,
+           "product_weight_g": {**prod, "value": {"min": g, "max": g}, "parts": parts,
+                                "how": "the jar (its wax + its vessel, jar_measures) + the set's other parts"},
+           "package_weight_g": {**pkg, "value": {"min": made, "max": made}, "parts": parts,
+                                "how": "the jar + the set's other parts + a seller's set's packing"}}
+    for f in ("package_length_mm", "package_width_mm", "package_height_mm"):
+        if f in package:
+            out[f] = package[f]
+    return out
+
+
+def _set_box_floor(v: dict[str, Any], parts: list[dict[str, Any]], margin: float) -> None:
+    """A set's default box is at least its largest stated part + the box's margin on each side (2026-12-11, the Gifts
+    pilot review: 12426503876's glass dome "10*10*9.5cm/251g" is 110 mm high in the seller's set's 100 mm box);
+    only sides still the category default, raised, never lowered."""
+    sized = [p["mm"] for p in parts if len(p.get("mm") or []) == 3]
+    if not sized:
+        return
+    floor = [round(max(mm[k] for mm in sized) + margin) for k in range(3)]
+    package = v["package"]
+    fields = ("package_length_mm", "package_width_mm", "package_height_mm")
+    sides = [package.get(f) or {} for f in fields]
+    if any(s.get("source") != "category_default" or "central" not in s for s in sides):
+        return
+    order = sorted(range(3), key=lambda k: -sides[k]["central"])     # the longest side holds the longest part's
+    for rank, k in enumerate(order):
+        f, n, low = fields[k], sides[k]["central"], floor[rank]
+        if low <= n:
+            continue
+        package[f] = {"value": {"min": low, "max": low}, "source": COMPOSED, "confidence": 2,
+                      "how": "the set's default box, at least its largest stated part + the box's margin",
+                      "parts": {"part_mm": max(sized, key=lambda mm: mm[0] * mm[1] * mm[2]), "margin_mm": margin},
+                      "compared": {"value": n, "source": "category_default", "confidence": 1}}
+
+
 def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str],
                        limits: dict[str, tuple[float, float]], lines: list[str] | None = None) -> None:
     """Each variant's default package weight -> the seller's weight plus the kind's packing (source composed): the
@@ -2390,7 +2468,8 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
     lo, hi = limits["product_weight_g"]
     loose = [w for w in ov.get("stated_g") or [] if w > 0 and lo <= w <= hi]
     block, lines = row.get("vessel") or {}, list(lines or [])
-    specs = [f"{r.get('label_ko') or ''} {r.get('value_ko') or ''}" for r in ov.get("specs") or [] if isinstance(r, dict)]
+    specs = [f"{r.get('label_ko') or ''} {r.get('value_ko') or ''}" for r in ov.get("specs") or [] if isinstance(r, dict)] \
+        or list(ov.get("spec_words") or [])
     # a set's parts summed, packed as a seller's set (_parts_sum, 2026-12-10, the Sculptural 100 review)
     set_kind = next((k for k in row.get("kinds") or [] if k.get("kind") == "seller_set"), None)
     set_packing = float(default_field(row, set_kind, version, "package_weight_g")["central"]
@@ -2406,7 +2485,9 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         kind = package_kind(row, package, title, t, texts)
         packing = default_field(row, kind, version, "package_weight_g")["central"] \
             - default_field(row, kind, version, "product_weight_g")["central"]
-        words = [title, t, *specs]
+        # the spec rows only when the title and the variant name no vessel (2026-12-11, the Gifts pilot review: a
+        # 브랜드 / 제조사 row "르미에" is no thick jar of Lemier's 컵캔들 / 홈캔들 its title names)
+        words = [title, t] if block and jar_measures.named_class(block, [title, t]) is not None else [title, t, *specs]
         kind_name = str((kind or {}).get("kind") or "")
         jar = kind_name in (block.get("kinds") or {}) and (
             kind_name != "seller_set" or jar_measures.named_class(block, words) is not None)
@@ -2437,6 +2518,7 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
                 "value": {"min": made, "max": made}, "source": COMPOSED, "confidence": 2, "parts": sum_parts,
                 "how": "the set's parts summed + a seller's set's packing (the row's package less its product central)",
                 "compared": {"value": pkg["central"], "source": "category_default", "confidence": 1}}}
+            _set_box_floor(v, set_list, float(block.get("box_mm") or SET_BOX_MARGIN_MM))
             continue
         if packed and not own and (piece := _pack_piece_g(t, title, lo, hi)
                                    or (_wax_of(t, title, lines, lo, hi) if jar else None)) and packing >= 0:
@@ -2487,11 +2569,20 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
             else waxed[1] if waxed else "variant_name" if said is not None \
             else "title" if best == titled and not loose else "stated_unbound"
         if jar:                                     # a jar: its wax + its vessel, lower than the default too
-            boxed = _jar_package(package, block, weight, words, lines, jar_packing, "the stated wax + its vessel + "
-                                 "the kind's packing (jar_measures)", str(from_), limits,
-                                 [(float(w.group(1)), part) for part in m.group(0).split("+")
-                                  if (w := re.search(r"(\d{2,4})\s*g", part))]
-                                 if from_ == "title_sum" and (m := _SUM_G.search(title)) else (), t)
+            rest = _jar_set_rest(kind_name, block, title, t, texts, lines, set_found) if from_ != "title_sum" else None
+            def jarred(w: float, src: str) -> dict[str, Any] | None:
+                return _jar_package(package, block, w, words, lines, jar_packing, "the stated wax + its vessel + "
+                                    "the kind's packing (jar_measures)", src, limits,
+                                    [(float(g.group(1)), part) for part in m.group(0).split("+")
+                                     if (g := re.search(r"(\d{2,4})\s*g", part))]
+                                    if src == "title_sum" and (m := _SUM_G.search(title)) else (), t)
+            boxed = None
+            if rest:                                # 2026-12-11, the review: a set whose sum leaves the row's bands
+                jar_g = int(rest[0]) if float(rest[0]).is_integer() else rest[0]    # is read as if no parts were
+                boxed = jarred(jar_g, "parts_sum")                                  # found (its stated piece)
+                boxed = _jar_set_package(boxed, package, rest, limits) if boxed else None
+            if not boxed:
+                boxed = jarred(weight, str(from_))
             if boxed:
                 if boxed["package_weight_g"]["value"]["max"] != pkg["central"]:
                     v["package"] = boxed
@@ -3864,6 +3955,11 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     elif count and 0 < int(count.group(1)) <= 5:    # 총클럽개수 3개: driver + wood + hybrid (13302492097)
         notes.append({"code": "few_pieces", "detail": f"총클럽개수 {count.group(1)}개"})
     ov["weight_rows"] = [c.get("quote") or "" for c in (specs.get("measures") or {}).get("weights") or []]  # _pair_of
+    # the 상품정보 rows, "label value", among the words a jar's vessel is read from (_packed_from_piece; 2026-12-11,
+    # the Gifts pilot review: ov has no "specs" yet there, so PRESH 7738242337's "모델명 PRESH 통조림 캔들 향초 SMALL
+    # 3P 세트" was never read and its steel tins weighed as glass)
+    ov["spec_words"] = [f"{r.get('label') or ''} {r.get('value') or ''}" for r in specs.get("specs") or []
+                        if isinstance(r, dict)]
     # the grams the page states of the whole product ("60g x 3p": its count's times, unless the server multiplied
     # them already): _packed_from_piece's floor (2026-12-08); a value of the context or of some variants is not
     ov["stated_g"] = [c["value"]["max"] * (c["count"] if c.get("count") and "multiplied" not in (c.get("flags") or [])

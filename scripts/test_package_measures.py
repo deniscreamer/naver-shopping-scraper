@@ -213,7 +213,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 44 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 45 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -332,9 +332,10 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     head covers) to 34, its own defaults_version 34; 2026-12-02 its pilot of 5: the driver box and kind small_cover,
     to 35; its pilot of 30: single iron covers, the alone small cover and kind plush, to 36; 2026-12-03 its pilot of
     100: the row's own box the plush one, kind flat_driver, to 37. 2026-12-06: the row of 50003353 (candles, one piece
-    for a shared carton) to 38, its own defaults_version 38."""
+    for a shared carton) to 38, its own defaults_version 38. 2026-12-11 (the Gifts pilot review): its vessel's tin words
+    and floor_fill, no default moved, to 45, its defaults_version kept 43."""
     table = load_table()
-    assert table["version"] == 44 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 45 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
