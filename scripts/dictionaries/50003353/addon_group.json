@@ -1,12 +1,14 @@
 {
  "format": "dictionary/1",
  "kind": "addon_group",
- "backed_up": "2026-12-09T15:19:31Z",
+ "backed_up": "2026-12-11T05:55:44Z",
  "entries": {
   "2+1구매시/컬러선택": "2+1 Purchase / Color Selection",
   "2+1구매시/향선택": "2+1 Purchase / Scent Selection",
   "C or D세트선택시/MZ산타컬러선택": "For Set C or D/MZ Santa Color",
   "E or F세트선택시/론리산타컬러선택": "For Set E or F/Lonely Santa Color",
+  "Satin리본": "Satin Ribbon",
+  "선물포장": "Gift Wrapping",
   "트위스트캔들[1]/향": "Twist Candle [1] Scent",
   "포장": "Packaging"
  }
