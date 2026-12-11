@@ -136,6 +136,11 @@ PROFILES: dict[str, dict[str, Any]] = {
               "lists": (("materials", "Materials & care", 4), ("highlights", "Highlights", 4)),
               "no_measures": True,
               "imported": True},
+    # Choux Candles' Home Scents, the six leaves of one section (2026-12-11): default's list with a brief of its own,
+    # which carries the category brief's rules the description needs (prompts/categories/50003356.md reaches only the
+    # translation): never for a car (sellers put 차량용 in titles and model names as a search word, the pilot of 30:
+    # 18 of 25 drafts named cars, AN.J 12334073986), no health or pest claim, one piece described under sets
+    "home_scent": {"categories": shop_pricing.CHOUX_HOME_SCENTS, "lists": (("highlights", "Highlights", 4),)},
     "default": {"categories": (), "lists": (("highlights", "Highlights", 4),)},
 }
 
@@ -509,9 +514,12 @@ def packet(prepared: dict[str, Any], translated: dict[str, Any], blocks: list[di
         if shop_pricing.set_rule(str(prepared.get("shop") or ""), prepared["source"].get("category_id")):
             # 2026-12-10: a shop that sells a pack in sets of whole packs (set_pricing; Pray 5866192445 "One order
             # brings 2 jars" under "You receive 2, 4 or 6 pieces"): the store's line above says what one order brings
-            add("pack", f"One pack holds {n} pieces: say so in the intro, and list the {n} pieces in `included` when "
-                "the lists have it. Never write how many pieces or packs one order brings: the store states it above "
-                "the description (the buyer picks a set of whole packs).")
+            # 2026-12-11 (the Home Scents pilot of 30): "AN.J ... 5-Pack contains 5 scented sachets" under "You receive
+            # 15, 30 or 45 pieces" read as two counts; the intro describes one piece (set_pricing.piece_intro cuts a
+            # count the model still writes)
+            add("pack", f"One pack holds {n} pieces; the store sells the pieces in sets and states above the "
+                "description how many one order brings. Describe one piece: never write how many pieces a pack or an "
+                "order holds, and never call the product a pack or a single piece.")
         else:
             add("pack", f"Pieces per order: {n}. The buyer receives {n} of the item in one order: say so in the "
                 f"intro, and list the {n} pieces in `included` when the lists have it.")
@@ -807,6 +815,32 @@ _CLAIM_RE = re.compile(
     r"|\b(?:rhinitis|asthma|allerg(?:y|ies|ens?)|antibacterial|anti-bacterial|antiviral|sterili[sz]\w*)\b", re.I)
 
 
+# a car as a use of a home scent (2026-12-11, the Home Scents pilot of 30: 18 of 25 drafts, "an air freshener for
+# closets, cars, bathrooms and kitchens", AN.J 12334073986, its model name 차량용): the shop sells no car freshener (the
+# category brief 50003356.md, the listing filter's car_freshener). Read in the Home Scents leaves only (`no_claims`): a
+# golf travel cover fits "in a car boot"
+_CAR_RE = re.compile(r"\b(?:cars?|vehicles?|automobiles?|automotive|dashboards?|air vents?|rear-?view mirrors?)\b",
+                     re.I)
+# ... never a warning ("not suitable for vehicles": a wax's melting point, 3464370020), and a car that is one item of a
+# list of places leaves the list, the sentence stays ("an air freshener for closets, cars, bathrooms and kitchens"):
+# uncar() before the check (2026-12-11, the review of the car check)
+_CAR_WORDS = r"(?:car\s+interiors?|cars?|vehicles?)"
+_CAR_WARNING_RE = re.compile(
+    rf"\bnot\s+(?:suitable|recommended|made|meant|intended)\s+(?:for\s+use\s+)?(?:for|in)\s+(?:a\s+|the\s+)?{_CAR_WORDS}"
+    rf"|\bkeep\s+(?:it\s+|them\s+)?(?:away\s+from|out\s+of)\s+(?:a\s+|the\s+|hot\s+|parked\s+)*{_CAR_WORDS}"
+    rf"|\b(?:do\s+not|don't|never)\s+(?:leave|use|hang|place|keep|store)\b[^.;]{{0,40}}?\b{_CAR_WORDS}", re.I)
+_CAR_ITEM_RE = re.compile(
+    rf",\s*(?:the\s+|a\s+|your\s+)?{_CAR_WORDS}(?=\s*(?:,|\band\b|\bor\b))"
+    rf"|,?\s+(?:and|or)\s+(?:in\s+)?(?:the\s+|a\s+|your\s+)?{_CAR_WORDS}\b"
+    rf"|\b{_CAR_WORDS}\s*,\s*(?=\w)", re.I)
+
+
+def uncar(text: str) -> str:
+    """A home scent's sentence without a car named as one place of a list (above); the rest as it was."""
+    out = _CAR_ITEM_RE.sub("", text)
+    return re.sub(r"\s{2,}", " ", out) if out != text else text
+
+
 def packet_free_problems(text: str, in_box: bool = False, battery_ships: bool = False,
                          batteries: str | None = None) -> list[str]:
     """The part of problems() that needs nothing the model was given: not English, a link / phone / price / markup
@@ -837,10 +871,12 @@ def problems(text: str, numbers: set[str], country: str | None, counts: set[str]
     """Why this sentence or list item cannot be shown ([]: it can). `counts` (set_counts): a set's piece count,
     given only inside a count phrase. `names` (title_names): the title's names that hold a country word. `in_box`:
     an item of the "What's included" list. `battery_ships`, `batteries`: packet_free_problems. `no_claims`: a health
-    or pest claim is cut (_CLAIM_RE, the Home Scents leaves)."""
+    or pest claim and a car as a use are cut (_CLAIM_RE, _CAR_RE, the Home Scents leaves)."""
     out = packet_free_problems(text, in_box, battery_ships, batteries)
     if no_claims and (claim := _CLAIM_RE.search(text)):
         out.append(f"health or pest claim: {claim.group(0)}")                         # 4466842492 (2026-12-11)
+    if no_claims and (car := _CAR_RE.search(_CAR_WARNING_RE.sub(" ", text))):
+        out.append(f"for a car: {car.group(0)}")                                      # 12334073986 (2026-12-11)
     counted = text
     for n in counts or ():
         counted = _count_phrase(n).sub(" ", counted)
@@ -887,6 +923,8 @@ def settle(answer: Any, profile: dict[str, Any], pkt: dict[str, Any]) -> dict[st
 
     intro: list[str] = []
     sentences = [s for s in _SENTENCE_RE.split(_clean(answer.get("intro"))) if s]
+    if pkt.get("no_claims"):                        # a car as one place of a list leaves it (uncar, 2026-12-11)
+        sentences = [uncar(s) for s in sentences]
     for s in sentences:
         if bad("intro", s):
             continue
@@ -903,6 +941,7 @@ def settle(answer: Any, profile: dict[str, Any], pkt: dict[str, Any]) -> dict[st
     for key, _, most in profile["lists"]:
         raw = answer.get(key)
         items = [x for x in map(_clean, raw if isinstance(raw, list) else []) if x]
+        items = [uncar(x) for x in items] if pkt.get("no_claims") else items
         if key == "highlights":
             kept = [x for x in items if not bad(key, x)]
         else:                                       # one bad item: the list is not shown (a partial list misleads)

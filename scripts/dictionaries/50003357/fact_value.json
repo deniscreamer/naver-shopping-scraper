@@ -1,0 +1,11 @@
+{
+ "format": "dictionary/1",
+ "kind": "fact_value",
+ "backed_up": "2026-12-11T15:04:28Z",
+ "entries": {
+  "그린": "Green",
+  "레드": "Red",
+  "브릭": "Brick",
+  "블루": "Blue"
+ }
+}

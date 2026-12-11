@@ -316,8 +316,15 @@ def title(text: str, chosen: Sequence[int], seller_set: bool = False, pack: int 
     """The title says it is a set when no single piece is sold; the seller's own "Set of N" then reads "N-Piece Set";
     a seller's own set is counted in sets ("..., 2, 4 or 6 Sets"). Sets of a seller's pack (`pack` pieces) drop the
     title's pack count: the sets name the pieces."""
+    own, sets = title_parts(text, chosen, seller_set, pack)
+    return own + sets
+
+
+def title_parts(text: str, chosen: Sequence[int], seller_set: bool = False, pack: int = 1) -> tuple[str, str]:
+    """title() in two parts: (the product's own words, our sets: ", Set of 10, 20 or 30" | ", 2, 4 or 6 Sets" | "").
+    The page's SEO title fits the own words and keeps the sets whole (shopify_payload.product_input, 2026-12-11)."""
     if not (chosen and chosen[0] > 1):
-        return text
+        return text, ""
     if pack > 1:
         # the same weight written once a piece ("198 g+198 g", Pray 5866192445): one piece's weight
         text = re.sub(r"(?i)\b(\d+(?:\.\d+)?\s*g)(?:\s*\+\s*\1\b){%d}" % (pack - 1), r"\1", text)
@@ -328,7 +335,7 @@ def title(text: str, chosen: Sequence[int], seller_set: bool = False, pack: int 
         bare = re.sub(r"\s*,\s*,", ",", _pack_words(pack).sub("", text)).strip(" ,")
         text = bare or text
     own = _OWN_SET_RE.sub(lambda m: f'{m.group(1)}-Piece Set', text)
-    return f"{own}, {_counts(chosen)} Sets" if seller_set else f"{own}, Set of {_counts(chosen)}"
+    return own, f", {_counts(chosen)} Sets" if seller_set else f", Set of {_counts(chosen)}"
 
 
 NOTE_RE = re.compile(rf"^<p>You receive [^<]* (?:pieces|of the sets? described below)(?:, as you choose under "
@@ -344,3 +351,71 @@ def note_html(chosen: Sequence[int], seller_set: bool = False) -> str:
     what = "of the sets described below" if seller_set else "pieces"
     choose = f", as you choose under {OPTION}" if len(chosen) > 1 else ""      # one size: no choice to name (2026-12-08)
     return f"<p>You receive {_counts(chosen)} {what}{choose}.</p>"
+
+
+# The description's intro under sets of pieces (2026-12-11, the Home Scents pilot of 30): describe.py writes the
+# Naver unit's count ("The pack contains 1 sachet.", "AN.J Large Cotton Scented Sachet 5-Pack contains 5 scented
+# sachets", "Each pack holds 5 pieces.") and note_html says above it "You receive 15, 30 or 45 pieces": two counts of
+# one order (Aronica 8040609844, 8040611055 "is a single scented sachet", AN.J 11003045789). Under sets the intro
+# speaks of one piece: a sentence that only counts the pack goes, the pack count in the product's name goes, "N-Pack
+# contains N sachets" and "a set of N candles" read "a sachet", "a candle", "a single" reads "a". Only the seller's
+# own pack count (`pack`) is touched: a count of anything else stays.
+_WORDS = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+          "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty")
+_INTRO_RE = re.compile(r"^<p>(.*?)</p>", re.S)
+_SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
+_HOLDS = r"(?:contains?|holds?|includes?|has|brings?|comes with)"
+_UNIT = r"(?:pack|set|box|bag|order|pouch)"
+_AFTER_NOUN = r"(?=\s+(?:for|in|to|with|from|made|that|which|of|per)\b|[,.;]|$)"
+
+
+def _count(n: int) -> str:
+    words = [str(n)] + ([_WORDS[n]] if n < len(_WORDS) else []) + (["a single"] if n == 1 else [])
+    return "(?:" + "|".join(words) + ")"
+
+
+def _one(noun_phrase: str) -> str:
+    """"5 scented sachets" -> "a scented sachet": the last word singular, an article in front."""
+    *head, last = noun_phrase.split()
+    if re.search(r"(?:ch|sh|x|ss)es$", last):
+        last = last[:-2]
+    elif last.endswith("ies") and len(last) > 4:
+        last = last[:-3] + "y"
+    elif last.endswith("s") and not last.endswith("ss"):
+        last = last[:-1]
+    words = " ".join([*head, last])
+    return ("an " if words[:1].lower() in "aeiou" else "a ") + words
+
+
+def piece_intro(description_html: str, pack: int = 1) -> str:
+    """The description's first paragraph (describe.py's intro) of a product sold in sets of pieces, its pack count
+    taken out (above). Nothing else of the description changes; an intro with nothing left goes."""
+    m = _INTRO_RE.match(description_html)
+    if not m:
+        return description_html
+    n = _count(pack)
+    only_count = re.compile(rf"(?i)^(?:each|the|one|this|every|a|per)\s+{_UNIT}\s+{_HOLDS}\s+{n}\b"
+                            rf"(?:(?!,\s+and\s)[^.!?])*(?:,\s+and\s+(?P<rest>[^.!?]+))?[.!?]$")
+    count_clause = re.compile(rf"(?i),?\s+(?:and|so)\s+(?:each|the|one|this|every)\s+{_UNIT}\s+{_HOLDS}\s+{n}\b"
+                              rf"[^.!?]*(?=[.!?]$)")
+    contains = re.compile(rf"(?i)\s+(?:{pack}-Pack|Pack of {pack}|Set of {n}|{pack}-Piece Set|{pack} Pack)\s+"
+                          rf"{_HOLDS}\s+{n}\s+(?P<np>[^.,;]+?){_AFTER_NOUN}")
+    set_of = re.compile(rf"(?i)\b(?:is|are) an? (?:set|pack) of {n}\s+(?P<np>[^.,;]+?){_AFTER_NOUN}")
+    name_count = re.compile(rf"(?i)\s+(?:{pack}-Pack|Pack of {pack})(?=\s+(?:is|are|contains?|holds?|includes?)\b)")
+    kept = []
+    for s in _SENTENCE_END.split(m.group(1).strip()):
+        if m_only := only_count.match(s):           # "One pack holds 2 candles, and the scent is chosen ..." (Pray)
+            if m_only.group("rest"):
+                kept.append(m_only.group("rest")[0].upper() + m_only.group("rest")[1:] + s[-1])
+            continue
+        s = count_clause.sub("", s)                 # "..., and one order brings 2 candles." (Dear My Candle)
+        s = contains.sub(lambda x: f" is {_one(x.group('np'))}", s)
+        s = set_of.sub(lambda x: f"is {_one(x.group('np'))}", s)
+        s = name_count.sub("", s)
+        if pack > 1:                               # "8gx5 is ..." (the name's count after the piece's weight)
+            s = re.sub(rf"(?i)(?<=\dg)\s*[x×]\s*{pack}(?=\s+(?:is|are)\b)", "", s)
+        s = re.sub(r"(?i)\b(is|are) a single\s+", r"\1 a ", s)
+        s = re.sub(r"(?i)\s+per pack(?=[.!?]$)", "", s)
+        kept.append(s)
+    intro, rest = " ".join(kept), description_html[m.end():]
+    return f"<p>{intro}</p>{rest}" if intro else rest.lstrip("\n")

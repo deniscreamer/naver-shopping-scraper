@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "spec_label",
- "backed_up": "2026-12-11T11:47:10Z",
+ "backed_up": "2026-12-11T15:04:28Z",
  "entries": {
   "구성": "Contents",
   "모델명": "Model Name",
@@ -10,6 +10,7 @@
   "원산지": "Country of Origin",
   "유통기한": "Expiration Date",
   "제조사": "Manufacturer",
+  "향 계열": "Scent Family",
   "형태": "Type"
  }
 }

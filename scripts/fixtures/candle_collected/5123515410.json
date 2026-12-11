@@ -1,0 +1,1085 @@
+{
+ "key": "chouxcandles:naver:500174043:5123515410",
+ "listing": {
+  "product_id": "5123515410",
+  "link": "https://smartstore.naver.com/aronica/products/5123515410",
+  "name": "옷장방향제 옷장탈취제 걸이형방향제 18g 10개 세트 냄새제거 샤쉐",
+  "store": {
+   "name": "아로니카",
+   "slug": "aronica",
+   "link": "https://smartstore.naver.com/aronica",
+   "channel_no": "500174043"
+  },
+  "pricing": {
+   "sale_price": 42000,
+   "discounted_price": 19900,
+   "discount_ratio": 52,
+   "seller_discount": 22100,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 199,
+    "text_review": 300,
+    "photo_video_review": 500,
+    "after_use_text_review": 50,
+    "after_use_photo_video_review": 150,
+    "store_member_review": 150
+   }
+  },
+  "category_id": "50002682",
+  "reviews": {
+   "count": 70,
+   "average_score": 4.83,
+   "premium_count": 0
+  },
+  "stock_quantity": 3991,
+  "image": "https://shop-phinf.pstatic.net/20230306_128/1678086214472Uc4FB_JPEG/8eozl_100524_1.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/aronica/category/6935876eafd54bb9a605d71152b6c930",
+   "id": "6935876eafd54bb9a605d71152b6c930",
+   "name": "옷장방향제",
+   "store": "aronica",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:500174043:5123515410"
+ },
+ "details": {
+  "id": "5123515410",
+  "origin_product_id": "5104645005",
+  "name": "옷장방향제 옷장탈취제 걸이형방향제 18g 10개 세트 냄새제거 샤쉐",
+  "link": "https://smartstore.naver.com/aronica/products/5123515410",
+  "catalog_id": "82668035899",
+  "catalog_link": "https://search.shopping.naver.com/catalog/82668035899",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 42000,
+   "discounted_price": 19900,
+   "discount_ratio": 52,
+   "seller_discount": 22100,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 199,
+    "text_review": 300,
+    "photo_video_review": 500,
+    "after_use_text_review": 50,
+    "after_use_photo_video_review": 150,
+    "store_member_review": 150
+   }
+  },
+  "stock_quantity": 3991,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20230306_128/1678086214472Uc4FB_JPEG/8eozl_100524_1.jpg",
+   "https://shop-phinf.pstatic.net/20230203_267/1675395729628RYTUd_JPEG/76531557454779384_427513849.jpg",
+   "https://shop-phinf.pstatic.net/20230203_284/1675395729490iACtY_JPEG/76531557315929444_1125091768.jpg",
+   "https://shop-phinf.pstatic.net/20260123_264/17691581512796zdVy_JPEG/23848007247958222_1755400357.jpg",
+   "https://shop-phinf.pstatic.net/20260115_63/1768467268244Ft1I0_JPEG/11481846073302897_2095663931.jpg",
+   "https://shop-phinf.pstatic.net/20260115_271/1768467275179d5Tx6_JPEG/102600138284090199_1486409311.jpg",
+   "https://shop-phinf.pstatic.net/20260122_6/17690406194916CO7V_JPEG/5078386317449662_1659062213.jpg",
+   "https://shop-phinf.pstatic.net/20260122_269/17690408583265nk2e_JPEG/79171320033617521_1522404572.jpg"
+  ],
+  "category": {
+   "id": "50002682",
+   "name": "옷장탈취제",
+   "path": [
+    "생활/건강",
+    "생활용품",
+    "제습/방향/탈취",
+    "옷장탈취제"
+   ],
+   "path_ids": [
+    "50000008",
+    "50000078",
+    "50000913",
+    "50002682"
+   ]
+  },
+  "brand": "아로니카",
+  "brand_id": "154827",
+  "manufacturer": "허브패밀리",
+  "model_name": "샤쉐 18g x 10P /  향 9종",
+  "tags": [
+   "사쉐",
+   "샤쉐",
+   "옷장방향제",
+   "냄새제거방향제",
+   "걸이형방향제",
+   "냄새좋은방향제",
+   "방향탈취제",
+   "옷장냄새제거",
+   "옷장사쉐",
+   "옷장샤쉐"
+  ],
+  "page_title": "아로니카 쾌쾌했던 옷장&드레스룸 공간이 향기로워지는 가장 쉬운방법!",
+  "reviews": {
+   "count": 70,
+   "average_score": 4.83,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": "제주지역 3,000원 그외 도서산간지역 추가배송비 별도"
+  },
+  "is_free_delivery": true,
+  "is_today_delivery": true,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<!--=허브패밀리공지=--> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/common.jpg\"  /> <!--=아로니카공지=--> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/event.jpg\"  /> <!--=상세페이지=--> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/2017/sachet/dayfeelday_sachet_01.jpg\"  /> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/2017/sachet/dayfeelday_sachet_02.jpg\"  /> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/2017/sachet/dayfeelday_sachet_03.jpg\"  /> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/2017/sachet/dayfeelday_sachet_04.jpg\"  /> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/2017/sachet/dayfeelday_sachet_05.jpg\"  /> <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/2017/sachet/dayfeelday_sachet_06.jpg\"  /> \n <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/2017/sachet/dayfeelday_sachet_07.jpg\"  /><!--=브랜드스토리=--><img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://img.aronica.net/brandstory.jpg\"  />",
+   "text": null,
+   "editor_type": "NONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20250924_262/17586949953477iknj_JPEG/p-5104645005-s-20-A-0.jpg",
+    "https://shop-phinf.pstatic.net/20250924_272/1758694995246oRqR8_JPEG/p-5104645005-s-20-A-1.jpg",
+    "https://shop-phinf.pstatic.net/20250924_152/17586949953328VQJL_JPEG/p-5104645005-s-20-A-2.jpg",
+    "https://shop-phinf.pstatic.net/20250924_269/1758694995335KE7fp_JPEG/p-5104645005-s-20-A-3.jpg",
+    "https://shop-phinf.pstatic.net/20250924_62/1758694995668n0bJa_JPEG/p-5104645005-s-20-A-4.jpg",
+    "https://shop-phinf.pstatic.net/20250924_8/1758694995664keqkH_JPEG/p-5104645005-s-20-A-5.jpg",
+    "https://shop-phinf.pstatic.net/20250924_180/1758694995682YlEpl_JPEG/p-5104645005-s-20-A-6.jpg",
+    "https://shop-phinf.pstatic.net/20250924_87/17586949956856683T_JPEG/p-5104645005-s-20-A-7.jpg",
+    "https://shop-phinf.pstatic.net/20250924_243/1758694995741V2u8m_JPEG/p-5104645005-s-20-A-8.jpg",
+    "https://shop-phinf.pstatic.net/20250924_77/1758694995755YPiGh_JPEG/p-5104645005-s-20-A-9.jpg",
+    "https://shop-phinf.pstatic.net/20250924_279/1758694995331SRWnn_JPEG/p-5104645005-s-20-A-10.jpg",
+    "https://shop-phinf.pstatic.net/20250924_93/1758694995339U8wqU_JPEG/p-5104645005-s-20-A-11.jpg",
+    "https://shop-phinf.pstatic.net/20250924_236/1758694995339lu0CP_JPEG/p-5104645005-s-20-A-12.jpg",
+    "https://shop-phinf.pstatic.net/20250924_283/1758694995350Y4qRb_JPEG/p-5104645005-s-20-A-13.jpg",
+    "https://shop-phinf.pstatic.net/20250924_277/1758694995643YQLmM_JPEG/p-5104645005-s-20-A-14.jpg",
+    "https://shop-phinf.pstatic.net/20250924_8/1758694995642Uvdja_JPEG/p-5104645005-s-20-A-15.jpg",
+    "https://shop-phinf.pstatic.net/20250924_271/17586949956516bglm_JPEG/p-5104645005-s-20-A-16.jpg",
+    "https://shop-phinf.pstatic.net/20250924_196/1758694995749G0nTn_JPEG/p-5104645005-s-20-A-17.jpg",
+    "https://shop-phinf.pstatic.net/20250924_24/17586949957601oynw_JPEG/p-5104645005-s-20-A-18.jpg",
+    "https://shop-phinf.pstatic.net/20250924_300/17586949956527rOH9_JPEG/p-5104645005-s-20-A-19.jpg",
+    "https://shop-phinf.pstatic.net/20250924_238/17586949956602nQ2j_JPEG/p-5104645005-s-20-A-20.jpg",
+    "https://shop-phinf.pstatic.net/20250924_191/17586949956550mwfc_JPEG/p-5104645005-s-20-A-21.jpg"
+   ]
+  },
+  "notice": {
+   "type": "BIOCHEMISTRY",
+   "items": [
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(품목 및 제품명)",
+     "value": "샤쉐 18g x 10P /  향 9종",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(용도 및 제형)",
+     "value": "자동차용-실내용,일반용-섬유용,일반용-실내공간용 / 비분사형-함침물형",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조연월)",
+     "value": "제품별도표기",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(유통기한)",
+     "value": "제품별도표기",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)",
+     "value": "샤쉐 18g x 10P /  향 9종",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(효과•효능)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(수입자)",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조국)",
+     "value": "대한민국",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조자(사))",
+     "value": "허브패밀리",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(어린이 보호포장 대상 제품유무)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제품에 사용된 화학 물질 명칭)",
+     "value": "질석,향료(3-옥소-2-펜틴사이클로펜탄아세트산 메틸 에스터 등) 그외 제품 상세페이지 참고",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(사용상 주의사항)",
+     "value": "1. 영, 유아 및 어린이나 반려동물의 손에 닿지 않는 곳에 보관하시오.\n2. 가연성 제품이므로 직사광선이나 고온, 화기에 노출하지 마시오.\n그외 제품상세페이지 참고",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(안전기준적합확인신고번호 또는 안전확인대상 생활화학제품승인번호)",
+     "value": "CB20-12-0039",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "아로니카",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "허브패밀리",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "샤쉐 18g x 10P /  향 9종",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "대한민국",
+    "source": "notice:생활화학제품에 관한 법률에 따른 표시사항(제조국)"
+   }
+  },
+  "store": {
+   "id": "500174043",
+   "uid": "2sWDvtktzw57fjP9Oufoq",
+   "name": "아로니카",
+   "slug": "aronica",
+   "link": "https://smartstore.naver.com/aronica",
+   "type": "smart_store",
+   "grade": "THIRD",
+   "sale_count": 231,
+   "merchant_id": "500174043",
+   "business": {
+    "legal_name": "(주)허브패밀리",
+    "representative": "이용우",
+    "type": "CORPORATION",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "5123515410",
+  "name": "옷장방향제 옷장탈취제 걸이형방향제 18g 10개 세트 냄새제거 샤쉐",
+  "link": "https://smartstore.naver.com/aronica/products/5123515410",
+  "query": null,
+  "category": {
+   "id": "50002682",
+   "name": "옷장탈취제",
+   "path": [
+    "생활/건강",
+    "생활용품",
+    "제습/방향/탈취",
+    "옷장탈취제"
+   ],
+   "path_ids": [
+    "50000008",
+    "50000078",
+    "50000913",
+    "50002682"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "5123515410"
+   },
+   {
+    "label": "제조사",
+    "value": "허브패밀리"
+   },
+   {
+    "label": "브랜드",
+    "value": "아로니카(자체제작 상품)"
+   },
+   {
+    "label": "모델명",
+    "value": "샤쉐 18g x 10P / 향 9종"
+   },
+   {
+    "label": "원산지",
+    "value": "국산(충청북도 음성군)"
+   },
+   {
+    "label": "구성",
+    "value": "본품"
+   },
+   {
+    "label": "형태",
+    "value": "걸이형"
+   },
+   {
+    "label": "용량",
+    "value": "18ml(g)"
+   },
+   {
+    "label": "유통기한",
+    "value": "제품별도표기"
+   },
+   {
+    "label": "인증정보",
+    "value": "판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "아로니카(자체제작 상품)",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "허브패밀리",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "샤쉐 18g x 10P / 향 9종",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "국산(충청북도 음성군)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 3991,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "4400816570",
+     "name": "향선택",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "15280163633",
+     "name": "대10p-시더우드",
+     "options": [
+      "대10p-시더우드"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 999,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2020-09-18"
+    },
+    {
+     "id": "18594032227",
+     "name": "대10p-엣플라워마켓",
+     "options": [
+      "대10p-엣플라워마켓"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 998,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2021-07-08"
+    },
+    {
+     "id": "31192584002",
+     "name": "대10p-앤티크로즈",
+     "options": [
+      "대10p-앤티크로즈"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 999,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2023-04-26"
+    },
+    {
+     "id": "31459242401",
+     "name": "대10p-체리쥬빌레",
+     "options": [
+      "대10p-체리쥬빌레"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 995,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2023-05-08"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "20,000원 이상 구매 시 무료 / 제주 추가 3,000원, 제주 외 도서지역 추가 8,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": true,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 8000,
+   "extra_fee_text": "제주지역 3,000원 그외 도서산간지역 추가배송비 별도",
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.5166667,
+    "product_average_days": null,
+    "today_cutoff": "13:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.16.(수)",
+    "arrival_probability": 97,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": true,
+   "weights": [
+    {
+     "value": {
+      "min": 18.0,
+      "max": 18.0
+     },
+     "unit": "g",
+     "matched": "18g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 샤쉐 18g x 10P /  향 9종",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "binding": {
+      "scope": "context",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-11T14:14:35Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 19900,
+  "variants": [
+   {
+    "id": "15280163633",
+    "name": "대10p-시더우드",
+    "options": [
+     "대10p-시더우드"
+    ],
+    "extra_price": 0,
+    "price": 19900,
+    "price_in_name": null,
+    "stock_quantity": 999,
+    "is_available": true
+   },
+   {
+    "id": "18594032227",
+    "name": "대10p-엣플라워마켓",
+    "options": [
+     "대10p-엣플라워마켓"
+    ],
+    "extra_price": 0,
+    "price": 19900,
+    "price_in_name": null,
+    "stock_quantity": 998,
+    "is_available": true
+   },
+   {
+    "id": "31192584002",
+    "name": "대10p-앤티크로즈",
+    "options": [
+     "대10p-앤티크로즈"
+    ],
+    "extra_price": 0,
+    "price": 19900,
+    "price_in_name": null,
+    "stock_quantity": 999,
+    "is_available": true
+   },
+   {
+    "id": "31459242401",
+    "name": "대10p-체리쥬빌레",
+    "options": [
+     "대10p-체리쥬빌레"
+    ],
+    "extra_price": 0,
+    "price": 19900,
+    "price_in_name": null,
+    "stock_quantity": 995,
+    "is_available": true
+   }
+  ],
+  "available": 4,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "15280163633",
+   "fields": {
+    "product_weight_g": {
+     "low": 5,
+     "central": 15,
+     "high": 45,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 12,
+     "central": 30,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 10,
+     "central": 20,
+     "high": 40,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "18594032227",
+   "fields": {
+    "product_weight_g": {
+     "low": 5,
+     "central": 15,
+     "high": 45,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 12,
+     "central": 30,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 10,
+     "central": 20,
+     "high": 40,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "31192584002",
+   "fields": {
+    "product_weight_g": {
+     "low": 5,
+     "central": 15,
+     "high": 45,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 12,
+     "central": 30,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 10,
+     "central": 20,
+     "high": 40,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "31459242401",
+   "fields": {
+    "product_weight_g": {
+     "low": 5,
+     "central": 15,
+     "high": 45,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 12,
+     "central": 30,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 10,
+     "central": 20,
+     "high": 40,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "sachet",
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "5123515410",
+   "name": "옷장방향제 옷장탈취제 걸이형방향제 18g 10개 세트 냄새제거 샤쉐",
+   "link": "https://smartstore.naver.com/aronica/products/5123515410"
+  },
+  "summary": null,
+  "mode": "quality",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "photo_video",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   },
+   {
+    "media": "text",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 8,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230306_128/1678086214472Uc4FB_JPEG/8eozl_100524_1.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230306_128/1678086214472Uc4FB_JPEG/8eozl_100524_1.jpg",
+    "source_sha256": "292ad9d373fbd8cd280413164f3ba8440e03505ca17f9064346192db84dd6989",
+    "source_bytes": 542888,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T131342Z/tmp/5123515410/images/5123515410/chouxcandles-5123515410-001-a43db55a6aa586b9.webp",
+    "sha256": "a43db55a6aa586b92c3ea9d0bcc4f8bcee039afa0f95c920651d047ab0c5933e",
+    "bytes": 41128,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230203_267/1675395729628RYTUd_JPEG/76531557454779384_427513849.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230203_267/1675395729628RYTUd_JPEG/76531557454779384_427513849.jpg",
+    "source_sha256": "68ad16d4724f84aa1899818dab13aa4e3ee15ab7498163d32600ddf6572e8a69",
+    "source_bytes": 209193,
+    "source_format": "JPEG",
+    "source_width": 600,
+    "source_height": 600,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T131342Z/tmp/5123515410/images/5123515410/chouxcandles-5123515410-002-2cd96fddbdb8285d.webp",
+    "sha256": "2cd96fddbdb8285d6f7eb5d8a25f108eb2210579a431a7d6908177d79580b45a",
+    "bytes": 22488,
+    "width": 600,
+    "height": 600,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230203_284/1675395729490iACtY_JPEG/76531557315929444_1125091768.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230203_284/1675395729490iACtY_JPEG/76531557315929444_1125091768.jpg",
+    "source_sha256": "56f1a55016df8289ab069562dca1ebefa45ba2ef71072d4f9221fc2a33178367",
+    "source_bytes": 218202,
+    "source_format": "JPEG",
+    "source_width": 600,
+    "source_height": 600,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T131342Z/tmp/5123515410/images/5123515410/chouxcandles-5123515410-003-1371a2ed9f395b94.webp",
+    "sha256": "1371a2ed9f395b94bf411602a270c9ab6dfc2eb3824067114884b14e349579af",
+    "bytes": 34042,
+    "width": 600,
+    "height": 600,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260123_264/17691581512796zdVy_JPEG/23848007247958222_1755400357.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260123_264/17691581512796zdVy_JPEG/23848007247958222_1755400357.jpg",
+    "source_sha256": "212e1669419d84899f049a33fe50aeb2244eab0d32bf6ff351fca50adea1053c",
+    "source_bytes": 146056,
+    "source_format": "JPEG",
+    "source_width": 600,
+    "source_height": 750,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T131342Z/tmp/5123515410/images/5123515410/chouxcandles-5123515410-004-f96752c8bfa3fc20.webp",
+    "sha256": "f96752c8bfa3fc20908c813726a24edd82a21c6055e3038e37be24c79e76e0aa",
+    "bytes": 11838,
+    "width": 600,
+    "height": 750,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260115_63/1768467268244Ft1I0_JPEG/11481846073302897_2095663931.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260115_63/1768467268244Ft1I0_JPEG/11481846073302897_2095663931.jpg",
+    "source_sha256": "29a469b9da6631547876c74cfdd85d38035facf2cd010eb3e3fea0e4b2c49948",
+    "source_bytes": 167360,
+    "source_format": "JPEG",
+    "source_width": 600,
+    "source_height": 600,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T131342Z/tmp/5123515410/images/5123515410/chouxcandles-5123515410-005-6accd4143d8f5cde.webp",
+    "sha256": "6accd4143d8f5cde7e334d01ceb7b3c7008ea6343f3ff27dd1ea795d4e290a0d",
+    "bytes": 15736,
+    "width": 600,
+    "height": 600,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260115_271/1768467275179d5Tx6_JPEG/102600138284090199_1486409311.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260115_271/1768467275179d5Tx6_JPEG/102600138284090199_1486409311.jpg",
+    "source_sha256": "68ad16d4724f84aa1899818dab13aa4e3ee15ab7498163d32600ddf6572e8a69",
+    "source_bytes": 209193,
+    "source_format": "JPEG",
+    "source_width": 600,
+    "source_height": 600,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T131342Z/tmp/5123515410/images/5123515410/chouxcandles-5123515410-006-2cd96fddbdb8285d.webp",
+    "sha256": "2cd96fddbdb8285d6f7eb5d8a25f108eb2210579a431a7d6908177d79580b45a",
+    "bytes": 22488,
+    "width": 600,
+    "height": 600,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260122_6/17690406194916CO7V_JPEG/5078386317449662_1659062213.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260122_6/17690406194916CO7V_JPEG/5078386317449662_1659062213.jpg",
+    "source_sha256": "a7c88b6f534fdee00786ae31ee1b3cd24c7fbb0596ef0465be6a0f535fd9b5ff",
+    "source_bytes": 94318,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T131342Z/tmp/5123515410/images/5123515410/chouxcandles-5123515410-007-7914e6c09d43a0f1.webp",
+    "sha256": "7914e6c09d43a0f171b782179ab29f33b2afd655697c297796051f376a945012",
+    "bytes": 45488,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260122_269/17690408583265nk2e_JPEG/79171320033617521_1522404572.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260122_269/17690408583265nk2e_JPEG/79171320033617521_1522404572.jpg",
+    "source_sha256": "63b3b3d50023a93d8a106ce90601fcd75dd18d34d4e6c46ba5f0e93ae1b5ccde",
+    "source_bytes": 12836,
+    "source_format": "JPEG",
+    "source_width": 400,
+    "source_height": 400,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T131342Z/tmp/5123515410/images/5123515410/chouxcandles-5123515410-008-4626eeeab4e5a681.webp",
+    "sha256": "4626eeeab4e5a6812eb95c1b8390ac8a1b5c70d4c7c212f80405d77c76929b63",
+    "bytes": 6996,
+    "width": 400,
+    "height": 400,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 8
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

@@ -669,6 +669,96 @@ def title_gift_set(item: dict[str, Any], product: dict[str, Any]) -> None:
                "gift set")
 
 
+# A home scent title's count of the scents on offer ("8가지 향") is the Scent option's (2026-12-11, the Home Scents
+# review): AN.J sachets 13719993892, 12580517003, 12334073986 write "[4+1] ... 8가지 향" over a 향기 axis of 9 values
+# and went out "AN.J ... Scented Sachet 5-Pack, 8 Scents" (13882190135, 8 values, was right). Where the product has
+# one scent axis (SCENT_AXIS_KO by its Korean name, or its English Scent / Fragrance) and the Korean title counts its
+# scents (SCENT_COUNT_KO), the count is the axis's values: told to the model, the Korean count freed from the check,
+# verify wants the axis's count, and home_scent_clean writes it over a kept English (an axis of one value: no count).
+# The six Home Scents leaves only (CHOUX_HOME_SCENTS); golf has no scent axis, the candles' leaf is not asked.
+SCENT_COUNT_LEAVES = frozenset(CHOUX_HOME_SCENTS)
+SCENT_AXIS_KO = re.compile(r"(?:기본\s*)?향(?:기)?(?:\s*선택)?(?:\s*\d+)?")
+SCENT_AXIS_EN = re.compile(r"(?i)scents?|fragrances?")
+SCENT_COUNT_KO = re.compile(r"\d+\s*가지\s*(?:의\s*)?향(?:기)?")
+SCENT_COUNT_EN = re.compile(r"(?<![\w-])(\d+)[\s-]+(?:Scents?|Fragrances?)(?![\w-])", re.I)
+
+
+def scent_axis_count(prepared: dict[str, Any], en: dict[str, str] | None = None) -> int | None:
+    """The number of values of a home scent's one scent axis (SCENT_COUNT_LEAVES): its Korean name SCENT_AXIS_KO or
+    its English (`en`, by text id) Scent / Fragrance. None outside those leaves, with no such axis or with two
+    ("향기 선택 1" / "향기 선택 2": a pick of two)."""
+    if str((prepared.get("source") or {}).get("category_id")) not in SCENT_COUNT_LEAVES:
+        return None
+    from transform import text_id
+    axes = [o for o in (prepared.get("product") or {}).get("options") or []
+            if SCENT_AXIS_KO.fullmatch(str(o.get("name_ko") or "").strip())
+            or SCENT_AXIS_EN.fullmatch((en or {}).get(text_id("option_name", o.get("name_ko") or ""), "").strip())]
+    if len(axes) != 1:
+        return None
+    return len(dict.fromkeys(axes[0].get("values_ko") or []))
+
+
+def title_scent_count(item: dict[str, Any], prepared: dict[str, Any], en: dict[str, str]) -> None:
+    """A home scent title counting its scents (SCENT_COUNT_KO): the count is the scent axis's values (told, checked
+    by verify: item["scents"]), the Korean count freed from the number check."""
+    said = [m.group(0) for m in SCENT_COUNT_KO.finditer(item["source"])]
+    n = scent_axis_count(prepared, en) if said else None
+    if n is None:
+        return
+    item["drop"] = [*(item.get("drop") or []), *said]
+    item["scents"] = n
+    if n >= 2:
+        _say(item, f"{' / '.join(said)}: the Scent option sells {n} scents: if the title counts them, write "
+                   f"'{n} Scents', never another count")
+    else:
+        _say(item, f"{' / '.join(said)}: the Scent option sells one scent: write no scent count")
+
+
+def scent_count_problem(item: dict[str, Any], out: str) -> str | None:
+    """verify's check of a scent count (title_scent_count): every 'N Scents' says the axis's count, none when 1."""
+    n = item.get("scents")
+    if n is None:
+        return None
+    wrong = [m.group(0) for m in SCENT_COUNT_EN.finditer(out) if n < 2 or int(m.group(1)) != n]
+    if not wrong:
+        return None
+    return (f"the scent count: the Scent option sells {n} scents: write '{n} Scents', not " + ", ".join(wrong)
+            if n >= 2 else "the scent count: one scent is sold: write no scent count")
+
+
+# A weight or volume unit after a number is lower case in a home scent's English (2026-12-11, the Home Scents review:
+# Aronica 12669131693 went out "Aronica Solid Wardrobe Deodorizer 40G 2-Pack", its option name "Scent, 40G 2P Set"):
+# 40G -> 40g, 100ML -> 100ml, 1KG -> 1kg, 5MG -> 5mg; L (litre) stays. Titles, option names and values of the six
+# Home Scents leaves only (CHOUX_HOME_SCENTS): golf's English keeps its 11 such texts ("46G" shafts) as they are.
+UNIT_CASE_LEAVES = frozenset(CHOUX_HOME_SCENTS)
+UNIT_CASE_KINDS = ("title", "option_name", "option_value")
+UNIT_UPPER = re.compile(r"(?<![\w.])(\d+(?:[.,]\d+)?)(\s?)(KG|Kg|kG|MG|Mg|mG|ML|Ml|mL|G)(?![A-Za-z])")
+
+
+def unit_case(text: str) -> str:
+    """'40G' -> '40g', '100 ML' -> '100 ml' (UNIT_UPPER)."""
+    return UNIT_UPPER.sub(lambda m: m.group(1) + m.group(2) + m.group(3).lower(), text)
+
+
+def home_scent_clean(prepared: dict[str, Any], en: dict[str, str]) -> None:
+    """A home scent's English as kept or answered, in place (SCENT_COUNT_LEAVES, UNIT_CASE_LEAVES): a title's scent
+    count set to the scent axis's (title_scent_count's rule, so a title kept from before is right too), the units
+    lower case (unit_case). Every other leaf untouched."""
+    category = str((prepared.get("source") or {}).get("category_id"))
+    if category not in SCENT_COUNT_LEAVES and category not in UNIT_CASE_LEAVES:
+        return
+    texts = {t["id"]: t for t in prepared.get("texts") or []}
+    n = scent_axis_count(prepared, en)
+    for tid, text in list(en.items()):
+        kind = (texts.get(tid) or {}).get("kind")
+        if kind == "title" and n is not None and category in SCENT_COUNT_LEAVES \
+                and SCENT_COUNT_KO.search(str(texts[tid].get("ko") or "")):
+            text = SCENT_COUNT_EN.sub(f"{n} Scents", text) if n >= 2 else strip_words(text, [SCENT_COUNT_EN.pattern])
+        if kind in UNIT_CASE_KINDS and category in UNIT_CASE_LEAVES:
+            text = unit_case(text)
+        en[tid] = text
+
+
 def title_fire_starters(item: dict[str, Any]) -> None:
     """A title's parts naming matches or a lighter (fire_starters.items_in): dropped from the check, told to the
     model."""
@@ -965,6 +1055,7 @@ def plan(prepared: dict[str, Any], dicts: Dictionaries, store: dict[tuple[str, s
                 title_offer(item)                   # "2+1 ... 2개구매시1개더드림" (2026-12-07)
             if str(category) in TITLE_GIFT_SET_LEAVES:
                 title_gift_set(item, product)       # "선물세트" on one candle (2026-12-07) or home scent (2026-12-11)
+            title_scent_count(item, prepared, en)   # "8가지 향" over 9 scents (home scents, 2026-12-11)
             title_other_brand(item, str(category), product.get("brand_ko") or "")   # 보이스캐디 as a search word
         if kind == "title" and str(category) in TITLE_SIZES:
             sizes = TITLE_SIZES[str(category)].findall(item["source"])
@@ -1158,6 +1249,9 @@ def verify(items: list[dict[str, Any]], text: str) -> tuple[dict[str, str], list
             problems.append("a choice of styles (N종 택1) is no pack: leave it out of the title, no pcs / Choose")
         if item.get("pack") and not re.search(rf"(?i)(?<![\w-]){re.escape(item['pack'])}(?![\w-])", out):
             problems.append(f"the pack count: write '{item['pack']}' once")
+        scents = scent_count_problem(item, out)       # "8 Scents" over a Scent option of 9 (2026-12-11)
+        if scents:
+            problems.append(scents)
         if item.get("models") and "+" not in out:
             problems.append(f"two models in the pack: name both, '{item['models'][0]} + {item['models'][1]}' in "
                             "English")
@@ -1338,6 +1432,7 @@ def translate_product(prepared: dict[str, Any], dicts: Dictionaries, store: dict
             new_texts.append(row)
         else:
             dicts.add(t["kind"], t["ko"], en[t["id"]], (prepared.get("source") or {}).get("category_id"))
+    home_scent_clean(prepared, en)                    # a home scent's scent count and units, kept or new (2026-12-11)
     missing = [t["id"] for t in prepared.get("texts") or [] if t["id"] not in en]
     collide = collisions(prepared, en)
     if collide:

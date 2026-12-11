@@ -3294,6 +3294,63 @@ def test_plant_said_reads_the_title_and_the_name_rows(name, spec, said):
     assert transform.plant_said(name, spec, []) == said
 
 
+# ---- the Home Scents expansion review (2026-12-11): a plaster's refill, an order event, the pack in an option ----
+
+@pytest.mark.parametrize("pid, said", [
+    # Yeseoldam's plasters: "구성: 본품+리필" with the images' "향 오일 ... 3~5방울"; "구성: 리필" with "용량: 5ml"
+    ("13462037568", "a liquid in the kit: spec: 구성 본품+리필"),
+    ("12016934183", "a liquid in the kit: spec: 구성 리필"),
+])
+def test_a_plasters_refill_in_its_contents_row_is_a_liquid_in_the_kit(pid, said):
+    p = _choux_real(pid, paid=True)
+    assert p["status"] == "held" and {"code": "not_solid", "detail": said} in p["held"]
+
+
+@pytest.mark.parametrize("spec, lines, said", [
+    ([{"label": "구성", "value": "리필"}, {"label": "용량", "value": "5ml"}], [], "a liquid in the kit: spec: 구성 리필"),
+    ([{"label": "구성", "value": "본품+리필"}], ["향 오일은 석고 뒷면에 3~5방울"], "a liquid in the kit: spec: 구성 본품+리필"),
+    # kept: a refill without a volume or an oil said, a solid refill, a refill not included
+    ([{"label": "구성", "value": "본품+리필"}], ["옷장에 걸어 사용하세요"], None),
+    ([{"label": "구성", "value": "리필 사쉐 3개"}, {"label": "용량", "value": "5ml"}], ["오일"], None),
+    ([{"label": "구성", "value": "본품 (리필 미포함)"}, {"label": "용량", "value": "5ml"}], [], None),
+])
+def test_refill_said_reads_the_contents_row(spec, lines, said):
+    assert transform.refill_said(spec, [], lines) == said
+
+
+def test_a_titles_order_event_is_not_a_pack():
+    """2026-12-11, AN.J 11003045789 "[4+1]친환경 대용량 면 사쉐": the images say "4개 구매시,1개 무료증정 이벤트"; one unit
+    is one sachet at 7,900 KRW, sold as a 5-pack (sets of 15 / 30 / 45 for 3 / 6 / 9 sachets) before."""
+    p = _choux_real("11003045789", paid=True)
+    assert p["status"] == "ready" and p["product"].get("pack") is None
+    assert not p["product"]["title_ko"].startswith("[4+1]")
+    assert {"code": "order_event", "detail": "not a pack: 4개 구매시,1개 무료증정"} in p["notes"]
+    assert transform.order_event("[4+1] 사쉐", ["4개 구매시, 1개 무료 증정"]) == ("사쉐", "4개 구매시, 1개 무료 증정")
+    assert transform.order_event("[1+1] 사쉐", ["1+1 이벤트"]) is None             # a 1+1 the images do not explain
+    assert transform.order_event("[4+1] 사쉐", ["2개 구매시 1개 증정"]) is None        # another deal
+
+
+@pytest.mark.parametrize("pid, name, values", [
+    # "(신제품)18gx15P 앤티크로즈" beside "Set of 30": the badge and the title's pack out of the scent
+    ("2354838725", "향기", ["앤티크로즈", "체리쥬빌레", "엣플라워마켓", "시더우드"]),
+    # "대10p-시더우드", the title "18g 10개 세트"
+    ("5123515410", "향선택", ["시더우드", "엣플라워마켓", "앤티크로즈", "체리쥬빌레"]),
+])
+def test_a_home_scents_values_lose_the_pack_the_title_states(pid, name, values):
+    p = _choux_real(pid, paid=True)
+    assert [(o["name_ko"], o["values_ko"]) for o in p["product"]["options"]] == [(name, values)]
+    assert p["product"]["pack"]["count"] in (10, 15)
+
+
+def test_an_axis_named_by_its_pack_is_named_from_its_values():
+    """Aronica 12669131693: the scent axis "40g 2P세트" went out as an option name beside "Set Size"."""
+    p = _choux_real("12669131693", paid=True)
+    assert {"code": "option_name_placeholder", "detail": "40g 2P세트"} in p["notes"]
+    assert [bool(transform._PACK_AXIS_NAME_RE.match(x)) for x in ["40g 2P세트", "10gx3개", "향기", "색상", "S"]] \
+        == [True, True, False, False, False]
+    assert transform._without_pack_head(["10개 블랙", "10개 화이트"], "블랙 화이트 세트") is None   # no count in the title
+
+
 def test_a_home_scent_of_three_options_folds_a_free_one_into_a_text_field(monkeypatch):
     monkeypatch.setattr(transform, "FOLD_ON", True)   # off until the site carries the field (2026-12-11)
     """2026-12-11, the owner ("Давай"): Allure 12095064312 (type 4 x colour 3 x scent 10, every value +0) filled

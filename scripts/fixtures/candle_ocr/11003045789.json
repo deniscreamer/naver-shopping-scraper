@@ -1,0 +1,1725 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 170742,
+   "height": 1389,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241015_6/1728980515049n7y4L_JPEG/%EC%82%AC%EC%89%90%EC%83%81%EC%84%B8000.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.962,
+       "text": "4+1",
+       "y": 311
+      },
+      {
+       "conf": 0.996,
+       "text": "EVENT",
+       "y": 410
+      },
+      {
+       "conf": 0.946,
+       "text": "프리미엄 사쉐 오픈 이벤트",
+       "y": 573
+      },
+      {
+       "conf": 0.992,
+       "text": "4개 구매시,1개 무료증정 이벤트",
+       "y": 1036
+      },
+      {
+       "conf": 0.98,
+       "text": "배송메세지에 원하시는 타입을 남겨주세요.",
+       "y": 1124
+      },
+      {
+       "conf": 0.962,
+       "text": "(미기재시 / 랜덤발송 됩니다.)",
+       "y": 1183
+      }
+     ],
+     "y0": 0,
+     "y1": 1389
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 416529,
+   "height": 4868,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241015_42/1728980528147Iu8Jh_JPEG/%EC%82%AC%EC%89%90%EC%83%81%EC%84%B800.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "ANJ SHOP",
+       "y": 120
+      },
+      {
+       "conf": 0.963,
+       "text": "an.j_shop / 팔로우",
+       "y": 385
+      },
+      {
+       "conf": 0.96,
+       "text": "We hope your space will be filled with happiness. / come from your favorite scent!",
+       "y": 781
+      },
+      {
+       "conf": 0.876,
+       "text": "ANJ",
+       "y": 993
+      },
+      {
+       "conf": 0.822,
+       "text": "Q / V",
+       "y": 1478
+      }
+     ],
+     "y0": 0,
+     "y1": 1662
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "안제이 사쉐실내방향제8가지향",
+       "y": 79
+      },
+      {
+       "conf": 0.973,
+       "text": "Indoor Air freshener 8 scents",
+       "y": 172
+      },
+      {
+       "conf": 0.97,
+       "text": "IMAGINA / ELPASADO / 'CULTURA / \"IBEROS",
+       "y": 285
+      },
+      {
+       "conf": 0.803,
+       "text": "VAI / CANI",
+       "y": 587
+      },
+      {
+       "conf": 0.943,
+       "text": "We hope your space will be filled with happiness.",
+       "y": 674
+      },
+      {
+       "conf": 0.973,
+       "text": "Such happiness can be your favorite color, / AN.J",
+       "y": 999
+      },
+      {
+       "conf": 0.992,
+       "text": "AN.J",
+       "y": 1359
+      }
+     ],
+     "y0": 1662,
+     "y1": 3366
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.914,
+       "text": "co",
+       "y": 163
+      },
+      {
+       "conf": 0.997,
+       "text": "favorite",
+       "y": 169
+      },
+      {
+       "conf": 0.969,
+       "text": "Such happiness can be your f / or it can come from your favorite scer",
+       "y": 178
+      },
+      {
+       "conf": 0.916,
+       "text": "or it can come from your favorite scent! / Such happiness can be your favorite color. / We hope your space wll be illed with happiness.",
+       "y": 520
+      },
+      {
+       "conf": 0.966,
+       "text": "Louis poulsen PH-5",
+       "y": 708
+      },
+      {
+       "conf": 0.972,
+       "text": "식물성소재로제작된면망에담긴퍼품방향제입니다",
+       "y": 1103
+      },
+      {
+       "conf": 0.975,
+       "text": "고급스러운안제이택으로마무리된디자인으로",
+       "y": 1178
+      },
+      {
+       "conf": 0.943,
+       "text": "옷장/차량/화장실/주방등향기가필요한곳어디든배치해주세요",
+       "y": 1260
+      },
+      {
+       "conf": 0.971,
+       "text": "센스있는선물용으로도추천드립니다",
+       "y": 1340
+      }
+     ],
+     "y0": 3366,
+     "y1": 4868
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2472069,
+   "height": 9289,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241015_7/1728980529111vuV2E_JPEG/%EC%82%AC%EC%89%90%EC%83%81%EC%84%B801.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.946,
+       "text": "AN.J CANDLE",
+       "y": 294
+      },
+      {
+       "conf": 0.92,
+       "text": "CANDL / ANJ",
+       "y": 920
+      },
+      {
+       "conf": 0.562,
+       "text": "or it can / Suc / We hope your",
+       "y": 1367
+      },
+      {
+       "conf": 0.638,
+       "text": "PNV",
+       "y": 1399
+      },
+      {
+       "conf": 0.997,
+       "text": "come",
+       "y": 1446
+      },
+      {
+       "conf": 0.991,
+       "text": "can",
+       "y": 1490
+      },
+      {
+       "conf": 0.892,
+       "text": "from your / eyour / will be",
+       "y": 1482
+      },
+      {
+       "conf": 0.875,
+       "text": "favorite / filled with I",
+       "y": 1560
+      },
+      {
+       "conf": 0.995,
+       "text": "scent!",
+       "y": 1624
+      },
+      {
+       "conf": 0.91,
+       "text": "AN.J",
+       "y": 1696
+      }
+     ],
+     "y0": 0,
+     "y1": 2140
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.947,
+       "text": "We hope your space will be filled with happiness.",
+       "y": 274
+      },
+      {
+       "conf": 0.927,
+       "text": "Such happiness can be vobir fayorite color,",
+       "y": 319
+      },
+      {
+       "conf": 0.953,
+       "text": "or it can come from your favorite scent! / AN.J",
+       "y": 356
+      },
+      {
+       "conf": 0.867,
+       "text": "Such / Ne hope!",
+       "y": 1034
+      },
+      {
+       "conf": 0.992,
+       "text": "happ",
+       "y": 1077
+      },
+      {
+       "conf": 0.982,
+       "text": "color,",
+       "y": 1337
+      },
+      {
+       "conf": 0.999,
+       "text": "happiness",
+       "y": 1351
+      }
+     ],
+     "y0": 2140,
+     "y1": 3971
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.923,
+       "text": "COZ",
+       "y": 107
+      },
+      {
+       "conf": 0.997,
+       "text": "SACHE",
+       "y": 206
+      },
+      {
+       "conf": 0.899,
+       "text": "or it can come from your favorite scent! / Such happiness can be your favorite color., / We hope your space will be flled with happiness",
+       "y": 1063
+      },
+      {
+       "conf": 0.913,
+       "text": "ANJ",
+       "y": 1342
+      }
+     ],
+     "y0": 3971,
+     "y1": 5459
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.547,
+       "text": "“ / There is something special / \"",
+       "y": 29
+      },
+      {
+       "conf": 0.986,
+       "text": "about the space full of scents.",
+       "y": 68
+      },
+      {
+       "conf": 0.945,
+       "text": "or it can come from your favorite scent! / Such happiness can be your favorite color. / We hope your space will be filled with happiness.",
+       "y": 825
+      },
+      {
+       "conf": 0.99,
+       "text": "AN.J",
+       "y": 1110
+      },
+      {
+       "conf": 0.986,
+       "text": "CANDLE / ANJ",
+       "y": 1570
+      },
+      {
+       "conf": 0.864,
+       "text": "or itcancome / Suchhappines / We tope your",
+       "y": 1802
+      }
+     ],
+     "y0": 5459,
+     "y1": 7339
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.729,
+       "text": "\"ANN",
+       "y": 278
+      },
+      {
+       "conf": 0.732,
+       "text": "PNV",
+       "y": 305
+      },
+      {
+       "conf": 0.655,
+       "text": "30",
+       "y": 389
+      },
+      {
+       "conf": 0.745,
+       "text": "D",
+       "y": 401
+      },
+      {
+       "conf": 0.994,
+       "text": "AN.J sashet.",
+       "y": 685
+      },
+      {
+       "conf": 0.97,
+       "text": "7",
+       "y": 999
+      },
+      {
+       "conf": 0.834,
+       "text": "8 / G",
+       "y": 1151
+      },
+      {
+       "conf": 0.771,
+       "text": "2",
+       "y": 1258
+      }
+     ],
+     "y0": 7179,
+     "y1": 9059
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.674,
+       "text": "12",
+       "y": 336
+      },
+      {
+       "conf": 0.711,
+       "text": "20",
+       "y": 349
+      }
+     ],
+     "y0": 8899,
+     "y1": 9289
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2522598,
+   "height": 9533,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241015_133/1728980529020MDpMD_JPEG/%EC%82%AC%EC%89%90%EC%83%81%EC%84%B802.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "Where you",
+       "y": 254
+      },
+      {
+       "conf": 0.972,
+       "text": "need a sachet ?",
+       "y": 321
+      },
+      {
+       "conf": 0.98,
+       "text": "for,",
+       "y": 567
+      },
+      {
+       "conf": 0.99,
+       "text": "Wherever you need a scent",
+       "y": 664
+      },
+      {
+       "conf": 0.92,
+       "text": "car / Shoe / Closet / Toilet",
+       "y": 959
+      },
+      {
+       "conf": 0.99,
+       "text": "AN.J sashet.",
+       "y": 1165
+      },
+      {
+       "conf": 0.978,
+       "text": "향기가 필요한 곳 어디에나,",
+       "y": 1261
+      },
+      {
+       "conf": 0.984,
+       "text": "나만의 무드 가득히 채워보세요.",
+       "y": 1308
+      },
+      {
+       "conf": 0.868,
+       "text": "r space will be filled wit /  favorit",
+       "y": 1563
+      },
+      {
+       "conf": 0.723,
+       "text": " can be your",
+       "y": 1591
+      },
+      {
+       "conf": 0.917,
+       "text": "Such happiness / or it can come f",
+       "y": 1636
+      },
+      {
+       "conf": 0.529,
+       "text": "D",
+       "y": 1759
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.501,
+       "text": "47.",
+       "y": 27
+      },
+      {
+       "conf": 0.781,
+       "text": "ANL.",
+       "y": 145
+      },
+      {
+       "conf": 0.966,
+       "text": "ANJ",
+       "y": 152
+      },
+      {
+       "conf": 0.54,
+       "text": "VJ",
+       "y": 574
+      },
+      {
+       "conf": 0.844,
+       "text": "\"AN",
+       "y": 676
+      },
+      {
+       "conf": 0.825,
+       "text": "'MAKE NY MODD AN.J'",
+       "y": 742
+      },
+      {
+       "conf": 0.991,
+       "text": "It makes your space pleasant.",
+       "y": 910
+      },
+      {
+       "conf": 0.995,
+       "text": "습기제거 / 방향&탈취효과",
+       "y": 1222
+      },
+      {
+       "conf": 0.514,
+       "text": "Wehna / hap",
+       "y": 1354
+      },
+      {
+       "conf": 0.973,
+       "text": "Such",
+       "y": 1383
+      },
+      {
+       "conf": 0.952,
+       "text": "PREMIUM",
+       "y": 1530
+      }
+     ],
+     "y0": 1720,
+     "y1": 3600
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.657,
+       "text": "RURW",
+       "y": 0
+      },
+      {
+       "conf": 0.553,
+       "text": "Suchl / 4",
+       "y": 56
+      },
+      {
+       "conf": 0.62,
+       "text": "97",
+       "y": 85
+      },
+      {
+       "conf": 0.667,
+       "text": "lhapl",
+       "y": 85
+      },
+      {
+       "conf": 0.969,
+       "text": "piness",
+       "y": 118
+      },
+      {
+       "conf": 0.746,
+       "text": "2",
+       "y": 210
+      },
+      {
+       "conf": 0.608,
+       "text": "s can be y / TP",
+       "y": 176
+      },
+      {
+       "conf": 0.918,
+       "text": "2",
+       "y": 247
+      },
+      {
+       "conf": 0.513,
+       "text": "2r7",
+       "y": 273
+      }
+     ],
+     "y0": 3440,
+     "y1": 5320
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.856,
+       "text": "or it can / Such hap / We hope ",
+       "y": 126
+      },
+      {
+       "conf": 0.829,
+       "text": "AN.",
+       "y": 273
+      },
+      {
+       "conf": 0.998,
+       "text": "CAND",
+       "y": 314
+      },
+      {
+       "conf": 0.908,
+       "text": "e",
+       "y": 453
+      },
+      {
+       "conf": 0.973,
+       "text": "scent / te color,",
+       "y": 468
+      },
+      {
+       "conf": 0.998,
+       "text": "happiness.",
+       "y": 512
+      },
+      {
+       "conf": 0.954,
+       "text": "We hope your space will be filled with ha / Such happiness can be your favorite  / or it can come from your favorite sc",
+       "y": 595
+      },
+      {
+       "conf": 0.959,
+       "text": "'MAKE MY MOOD AN.J'",
+       "y": 683
+      },
+      {
+       "conf": 0.919,
+       "text": "Such happiness",
+       "y": 915
+      },
+      {
+       "conf": 0.903,
+       "text": "'AN",
+       "y": 1078
+      },
+      {
+       "conf": 0.885,
+       "text": "or it can come from your favorite scent! / We hope your space wil be tillel with happiness.",
+       "y": 1068
+      },
+      {
+       "conf": 0.882,
+       "text": "Louis poulsen PH-5",
+       "y": 1185
+      },
+      {
+       "conf": 0.857,
+       "text": "ANJ",
+       "y": 1255
+      }
+     ],
+     "y0": 5160,
+     "y1": 6663
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.938,
+       "text": "IMAGINA / ELPASADO / Y CULTURA / \"IBEROS",
+       "y": 87
+      },
+      {
+       "conf": 0.828,
+       "text": "CAND / Z",
+       "y": 367
+      },
+      {
+       "conf": 0.979,
+       "text": "or",
+       "y": 454
+      },
+      {
+       "conf": 0.843,
+       "text": "VAI",
+       "y": 406
+      },
+      {
+       "conf": 0.967,
+       "text": "We hope your space will be filled with happiness.",
+       "y": 442
+      },
+      {
+       "conf": 0.968,
+       "text": "Such happiness can be your favorite color, / AN.J",
+       "y": 738
+      },
+      {
+       "conf": 0.979,
+       "text": "AN.J",
+       "y": 1072
+      }
+     ],
+     "y0": 6663,
+     "y1": 8543
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.934,
+       "text": "or it can come from your favorite scent! / Such happiness can be your favorite color,",
+       "y": 391
+      },
+      {
+       "conf": 0.881,
+       "text": "AN.J",
+       "y": 741
+      },
+      {
+       "conf": 0.933,
+       "text": "ir space will be filled with happiness.",
+       "y": 798
+      },
+      {
+       "conf": 0.954,
+       "text": "biness can be your favorite color,",
+       "y": 817
+      },
+      {
+       "conf": 0.962,
+       "text": "come from your favorite scent!",
+       "y": 831
+      },
+      {
+       "conf": 0.909,
+       "text": "MAKE MY MOOD AN.J '",
+       "y": 864
+      },
+      {
+       "conf": 0.968,
+       "text": "Ahereveryouneedoscent",
+       "y": 1049
+      }
+     ],
+     "y0": 8383,
+     "y1": 9533
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4148549,
+   "height": 11378,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250604_231/1749016165821WwvWt_JPEG/%ED%96%A5%EA%B8%B0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.96,
+       "text": "[향기 선택9 scent]",
+       "y": 153
+      },
+      {
+       "conf": 0.94,
+       "text": "clnnamon / 계피의 시원한 향",
+       "y": 1444
+      },
+      {
+       "conf": 0.998,
+       "text": "벌레퇴치,습기제거,공기정화에",
+       "y": 1523
+      },
+      {
+       "conf": 0.991,
+       "text": "/시나몬/",
+       "y": 1536
+      },
+      {
+       "conf": 0.988,
+       "text": "효과적인 계피 향기입니다.",
+       "y": 1577
+      }
+     ],
+     "y0": 0,
+     "y1": 1656
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "청순한플로럴계열",
+       "y": 1015
+      },
+      {
+       "conf": 0.94,
+       "text": "PeonY",
+       "y": 1019
+      },
+      {
+       "conf": 0.996,
+       "text": "꽃밭의 향기를 연상시키는 싱그러운 피오니 작약 향기입니다.",
+       "y": 1101
+      },
+      {
+       "conf": 0.973,
+       "text": "/피오니작약/ / 마치 꽃집에 온듯한 생기넘치는 향기로 공간을 채워줍니다.",
+       "y": 1123
+      }
+     ],
+     "y0": 1656,
+     "y1": 3846
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.945,
+       "text": "CHLoe / 은은하게 피어난 장미향",
+       "y": 74
+      },
+      {
+       "conf": 0.949,
+       "text": "/끌로에/ / 우아하게 피어난 장미를 연상시키는 차분한 향 입니다.",
+       "y": 164
+      },
+      {
+       "conf": 0.972,
+       "text": "분홍빛 장미가 연상되는 고급스러운 향기로 공간을 채워줍니다.",
+       "y": 208
+      },
+      {
+       "conf": 0.97,
+       "text": "청정제주에서 온 향기",
+       "y": 1269
+      },
+      {
+       "conf": 0.857,
+       "text": "JeJu FOResT",
+       "y": 1277
+      },
+      {
+       "conf": 0.961,
+       "text": "제주도 사려니숲길의 시원한 숲 속 향기입니다.",
+       "y": 1357
+      },
+      {
+       "conf": 0.977,
+       "text": "/제주 사려니숲/ / 잎들의 싱그러운 향과 비온뒤의 달큰한 흙내음으로",
+       "y": 1381
+      },
+      {
+       "conf": 0.984,
+       "text": "공간을 채워줍니다.",
+       "y": 1446
+      }
+     ],
+     "y0": 3846,
+     "y1": 5370
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.934,
+       "text": "AQUA KISS / 시원하고 달콤한 향",
+       "y": 974
+      },
+      {
+       "conf": 0.985,
+       "text": "여름의 바다를 연상시키는 시원한 바다향기와",
+       "y": 1063
+      },
+      {
+       "conf": 0.981,
+       "text": "/아쿠아키스/ / 약간의 달콤함이 섞인 로맨틱한 향기로 공간을 채워줍니다.",
+       "y": 1075
+      },
+      {
+       "conf": 0.873,
+       "text": "]",
+       "y": 1856
+      }
+     ],
+     "y0": 5370,
+     "y1": 7425
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "WOD SAGE / 중성적이고 편안한 우드향",
+       "y": 36
+      },
+      {
+       "conf": 0.99,
+       "text": "/우드세이지/ / 조x론의 우드세이지와 동일한 향으로,",
+       "y": 124
+      },
+      {
+       "conf": 0.98,
+       "text": "심신이 안정되는 편안한 우드향으로 공간을 채워줍니다.",
+       "y": 170
+      },
+      {
+       "conf": 0.912,
+       "text": "VeRBena / 깨끗한 허브의 프레쉬한 향",
+       "y": 1265
+      },
+      {
+       "conf": 0.973,
+       "text": "/버베나/ / 아로마틱한 느낌의 버베나와 프레쉬한 느낌의 향입니다",
+       "y": 1353
+      },
+      {
+       "conf": 0.99,
+       "text": "깨끗한 허브느낌의 향으로 공간을 채워줍니다.",
+       "y": 1398
+      }
+     ],
+     "y0": 7425,
+     "y1": 8898
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.919,
+       "text": "IEMON&LIME / 상쾌한 느낌의 가볍고 신선한 향",
+       "y": 866
+      },
+      {
+       "conf": 0.975,
+       "text": "레몬과 라임이 어우러진 상쾌한 느낌의 향입니다",
+       "y": 955
+      },
+      {
+       "conf": 0.995,
+       "text": "/레몬라임/",
+       "y": 965
+      },
+      {
+       "conf": 0.958,
+       "text": "달콤하면서도 시트러스한 향으로 공간을 채워줍니다.",
+       "y": 999
+      }
+     ],
+     "y0": 8898,
+     "y1": 11002
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.962,
+       "text": "CIEAN COTTON / 보송보송한 느낌의 파우더향",
+       "y": 49
+      },
+      {
+       "conf": 0.974,
+       "text": "클린코튼/ / 뽀송하면서도 머스크파우더리한 타올향입니다.",
+       "y": 137
+      },
+      {
+       "conf": 0.984,
+       "text": "익숙하면서도 부드러운 향으로 공간을 채워줍니다.",
+       "y": 184
+      }
+     ],
+     "y0": 11002,
+     "y1": 11378
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 722208,
+   "height": 3421,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241015_267/1728980529003WADlO_JPEG/%EC%82%AC%EC%89%90%EC%83%81%EC%84%B804.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.978,
+       "text": "소중한 사람에게 마음을 표현해보세요",
+       "y": 216
+      },
+      {
+       "conf": 0.962,
+       "text": "GIFT BOX OPTION.",
+       "y": 302
+      },
+      {
+       "conf": 0.794,
+       "text": "Such happinessc / We hope your",
+       "y": 962
+      },
+      {
+       "conf": 0.691,
+       "text": "cal / AVJ",
+       "y": 1100
+      },
+      {
+       "conf": 0.987,
+       "text": "CAVDLE",
+       "y": 1104
+      },
+      {
+       "conf": 0.882,
+       "text": "favorite scent! / your favorite color, / ll be filled with happiness.",
+       "y": 1151
+      },
+      {
+       "conf": 0.914,
+       "text": "AN.J / We hope your space wil be filed with happiness.",
+       "y": 1313
+      },
+      {
+       "conf": 0.939,
+       "text": "Sudh happness can be your favorite color, / or it can come from your favorite scent!",
+       "y": 1336
+      },
+      {
+       "conf": 0.913,
+       "text": "'MAKE MV MOOD AN.J'",
+       "y": 1392
+      }
+     ],
+     "y0": 0,
+     "y1": 1680
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.778,
+       "text": "I / hope / your / space / is / full of / scent, / \"",
+       "y": 63
+      },
+      {
+       "conf": 0.998,
+       "text": "too",
+       "y": 103
+      },
+      {
+       "conf": 0.994,
+       "text": "HANDLEI",
+       "y": 239
+      },
+      {
+       "conf": 0.974,
+       "text": "BOX|",
+       "y": 311
+      },
+      {
+       "conf": 0.983,
+       "text": "CANDLE / ANJ / 선물포장 옵션 선택시,",
+       "y": 369
+      },
+      {
+       "conf": 0.982,
+       "text": "핸들 박스에 포장되어",
+       "y": 495
+      },
+      {
+       "conf": 0.947,
+       "text": "or it can come from your favorite seent! / Such happiness can be your favorilte color. / 감성가득히 / 발송됩니다.",
+       "y": 567
+      },
+      {
+       "conf": 0.853,
+       "text": "We hope your space will be filled wit happiness.",
+       "y": 498
+      },
+      {
+       "conf": 0.827,
+       "text": "'AN.J",
+       "y": 727
+      },
+      {
+       "conf": 0.993,
+       "text": "CANDLE / ANJ",
+       "y": 969
+      },
+      {
+       "conf": 0.939,
+       "text": "CANDL / ANJ",
+       "y": 1035
+      },
+      {
+       "conf": 0.521,
+       "text": "AR",
+       "y": 1265
+      },
+      {
+       "conf": 0.513,
+       "text": "42",
+       "y": 1333
+      }
+     ],
+     "y0": 1680,
+     "y1": 3421
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 522353,
+   "height": 6808,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241015_40/1728980529138J6BFE_JPEG/%EC%82%AC%EC%89%90%EC%83%81%EC%84%B805.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "사쉐와 함께 사용하기좋은 추가 상품",
+       "y": 129
+      },
+      {
+       "conf": 0.911,
+       "text": "or it can come from your favorite scent! / Such happiness can be your fayorite color. / We hope your space will be filled with happiness. / AVDLE",
+       "y": 784
+      },
+      {
+       "conf": 0.898,
+       "text": "'ANJ / We hope your space wil be fied with happiness.",
+       "y": 1084
+      },
+      {
+       "conf": 0.945,
+       "text": "Such happness can be your favorte color. / o t can come from your favorite scentl",
+       "y": 1109
+      },
+      {
+       "conf": 0.954,
+       "text": "MAKE MY MOOD AN.J'",
+       "y": 1155
+      },
+      {
+       "conf": 0.931,
+       "text": "핸들선물 박스포장",
+       "y": 1399
+      }
+     ],
+     "y0": 0,
+     "y1": 1529
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.766,
+       "text": "0",
+       "y": 413
+      },
+      {
+       "conf": 0.559,
+       "text": "OVT / y ",
+       "y": 685
+      },
+      {
+       "conf": 0.601,
+       "text": "Yanlee / sud / 5",
+       "y": 716
+      },
+      {
+       "conf": 0.715,
+       "text": "+",
+       "y": 776
+      },
+      {
+       "conf": 0.669,
+       "text": "98 / 4·",
+       "y": 774
+      },
+      {
+       "conf": 0.555,
+       "text": "n / 5",
+       "y": 803
+      },
+      {
+       "conf": 0.614,
+       "text": "0",
+       "y": 814
+      },
+      {
+       "conf": 0.513,
+       "text": "had / tie / oud",
+       "y": 830
+      },
+      {
+       "conf": 0.778,
+       "text": "3",
+       "y": 878
+      },
+      {
+       "conf": 0.53,
+       "text": "iut / Seilers / from / and / its,tne / after",
+       "y": 896
+      },
+      {
+       "conf": 0.66,
+       "text": "Holme, / on / and",
+       "y": 924
+      },
+      {
+       "conf": 0.726,
+       "text": "amd / thie",
+       "y": 958
+      },
+      {
+       "conf": 0.904,
+       "text": "led to",
+       "y": 967
+      },
+      {
+       "conf": 0.949,
+       "text": "was",
+       "y": 993
+      },
+      {
+       "conf": 0.827,
+       "text": "wert / Bur",
+       "y": 1007
+      },
+      {
+       "conf": 0.842,
+       "text": "Sims / Bur / was on. / called",
+       "y": 1021
+      },
+      {
+       "conf": 0.712,
+       "text": "uher",
+       "y": 1052
+      },
+      {
+       "conf": 0.98,
+       "text": "영문페이퍼7장",
+       "y": 1121
+      },
+      {
+       "conf": 0.997,
+       "text": "(사이즈랜덤)",
+       "y": 1186
+      }
+     ],
+     "y0": 1529,
+     "y1": 2954
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "우드코스터",
+       "y": 1018
+      },
+      {
+       "conf": 0.998,
+       "text": "(사이즈랜덤)",
+       "y": 1082
+      },
+      {
+       "conf": 0.844,
+       "text": "ben o.w.b. / Was Born",
+       "y": 1285
+      },
+      {
+       "conf": 0.98,
+       "text": "89",
+       "y": 1369
+      },
+      {
+       "conf": 0.909,
+       "text": "hat autumn. They named / mes, born October 2o,",
+       "y": 1390
+      },
+      {
+       "conf": 0.952,
+       "text": "very busy. Holmes / more verses The",
+       "y": 1440
+      },
+      {
+       "conf": 0.933,
+       "text": "sion. The town / had established",
+       "y": 1480
+      },
+      {
+       "conf": 0.905,
+       "text": "dinner, given / on a chair to",
+       "y": 1520
+      },
+      {
+       "conf": 0.832,
+       "text": "pis adulation; / at. \"I shan't",
+       "y": 1561
+      },
+      {
+       "conf": 0.808,
+       "text": "y.\"I can't / irer a mar",
+       "y": 1599
+      },
+      {
+       "conf": 0.669,
+       "text": "3",
+       "y": 1655
+      },
+      {
+       "conf": 0.841,
+       "text": "ked",
+       "y": 1660
+      },
+      {
+       "conf": 0.557,
+       "text": "re wro / v had r",
+       "y": 1769
+      },
+      {
+       "conf": 0.707,
+       "text": "irves every hour / Place. They / awuut thr / was",
+       "y": 1791
+      },
+      {
+       "conf": 0.853,
+       "text": "traighr fun / path / iccompl",
+       "y": 1815
+      },
+      {
+       "conf": 0.658,
+       "text": "Wind / 101",
+       "y": 1852
+      }
+     ],
+     "y0": 2954,
+     "y1": 4834
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.67,
+       "text": "qnd / been",
+       "y": 2
+      },
+      {
+       "conf": 0.617,
+       "text": "e wror / v had r",
+       "y": 48
+      },
+      {
+       "conf": 0.692,
+       "text": "urves every hour / Place. They / aouut thr / was",
+       "y": 69
+      },
+      {
+       "conf": 0.803,
+       "text": "traighr fun / path: / of A",
+       "y": 99
+      },
+      {
+       "conf": 0.603,
+       "text": "wind was iavop / grew / wo boys / g / ins",
+       "y": 144
+      },
+      {
+       "conf": 0.838,
+       "text": "retched / Ted.H",
+       "y": 146
+      },
+      {
+       "conf": 0.546,
+       "text": "aring wind, / MBI4 6q Br",
+       "y": 311
+      },
+      {
+       "conf": 0.611,
+       "text": "A",
+       "y": 460
+      },
+      {
+       "conf": 0.546,
+       "text": "2 / M",
+       "y": 511
+      },
+      {
+       "conf": 0.903,
+       "text": "시나몬스틱 한 묶음",
+       "y": 584
+      },
+      {
+       "conf": 0.809,
+       "text": "The World amd",
+       "y": 1484
+      },
+      {
+       "conf": 0.967,
+       "text": "CHINA-",
+       "y": 1506
+      },
+      {
+       "conf": 0.987,
+       "text": "SPINELLI",
+       "y": 1576
+      }
+     ],
+     "y0": 4674,
+     "y1": 6554
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.936,
+       "text": "클래식 레이스매트",
+       "y": 197
+      },
+      {
+       "conf": 0.905,
+       "text": "30 x 20 cm",
+       "y": 261
+      }
+     ],
+     "y0": 6394,
+     "y1": 6808
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 488537,
+   "height": 5540,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241015_161/1728980528726gAth0_JPEG/%EC%82%AC%EC%89%90%EC%83%81%EC%84%B806.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.793,
+       "text": "an",
+       "y": 163
+      },
+      {
+       "conf": 0.901,
+       "text": "일상 포토 엽서10장 SET",
+       "y": 1173
+      },
+      {
+       "conf": 0.86,
+       "text": "10 x 15 cm",
+       "y": 1235
+      },
+      {
+       "conf": 0.535,
+       "text": "T80",
+       "y": 1396
+      },
+      {
+       "conf": 0.97,
+       "text": "EWE",
+       "y": 1375
+      },
+      {
+       "conf": 0.927,
+       "text": "Jrbånlike",
+       "y": 1403
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.953,
+       "text": "투명아크릴트레이",
+       "y": 752
+      },
+      {
+       "conf": 0.903,
+       "text": "18 × 16 cm",
+       "y": 817
+      },
+      {
+       "conf": 0.511,
+       "text": "9uploA",
+       "y": 1329
+      },
+      {
+       "conf": 0.659,
+       "text": "Pu.",
+       "y": 1361
+      },
+      {
+       "conf": 0.803,
+       "text": "Dunom",
+       "y": 1383
+      }
+     ],
+     "y0": 1720,
+     "y1": 3739
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.987,
+       "text": "플리츠요거트볼",
+       "y": 23
+      },
+      {
+       "conf": 0.834,
+       "text": "9 x8 cm",
+       "y": 86
+      },
+      {
+       "conf": 0.901,
+       "text": "don't b",
+       "y": 452
+      },
+      {
+       "conf": 0.92,
+       "text": "ang you",
+       "y": 480
+      },
+      {
+       "conf": 0.94,
+       "text": "that's al",
+       "y": 504
+      },
+      {
+       "conf": 0.958,
+       "text": "The World and Ideas of Ernst Freund",
+       "y": 505
+      },
+      {
+       "conf": 0.887,
+       "text": "Kranes",
+       "y": 631
+      },
+      {
+       "conf": 0.622,
+       "text": "spu ous vasdn tam",
+       "y": 948
+      },
+      {
+       "conf": 0.503,
+       "text": "6g6c6 10 / Helokahswahattatem / 1 / ndpeuR us6 1202 / uonepunoy spurs aus se aejiuuo / on pue ojod Aan sous syoa",
+       "y": 983
+      },
+      {
+       "conf": 0.501,
+       "text": "esunuba / ous uou api la ops sanlosino 1o soo / ou oo umop is o saxew pue son",
+       "y": 1004
+      },
+      {
+       "conf": 0.731,
+       "text": "pno",
+       "y": 1103
+      },
+      {
+       "conf": 0.93,
+       "text": "앤틱 크리스탈보석함",
+       "y": 1338
+      },
+      {
+       "conf": 0.927,
+       "text": "10 x 12 cm",
+       "y": 1403
+      },
+      {
+       "conf": 0.99,
+       "text": "ANJ SHOP",
+       "y": 1587
+      }
+     ],
+     "y0": 3739,
+     "y1": 5540
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 891950,
+   "height": 2226,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241015_73/17289805524900z368_JPEG/%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "주문 전 확인해 주세요!",
+       "y": 157
+      },
+      {
+       "conf": 0.998,
+       "text": "NOTICE",
+       "y": 250
+      },
+      {
+       "conf": 0.97,
+       "text": "캔들 사용시 주의사항",
+       "y": 505
+      },
+      {
+       "conf": 0.973,
+       "text": "* 안제이는 천연 소이왁스를 사용하며,이러한 제품의 특성상",
+       "y": 602
+      },
+      {
+       "conf": 0.934,
+       "text": "연소시간이 타 왁스에비해 빠를 수있습니다.",
+       "y": 652
+      },
+      {
+       "conf": 0.974,
+       "text": "* 용기가 따로 없는 오브제 캔들은 꼭 촛농을 받쳐줄 소품위에 올린 후 사용해 주세요.",
+       "y": 746
+      },
+      {
+       "conf": 0.964,
+       "text": "* 캔들을 태우기전,심지를3mm 정도로 짧게 잘라주신 후사용해주세요.",
+       "y": 841
+      },
+      {
+       "conf": 0.987,
+       "text": "*불을 사용하는 캔들의 특성상,취침 혹은 부재중에 절대 사용하지 마세요.",
+       "y": 937
+      },
+      {
+       "conf": 0.988,
+       "text": "* 대용량 캔들 첫 연소시,표면 전체가 고르게 녹을 수 있도록2시간 이상 태워 녹여주세요.",
+       "y": 1035
+      },
+      {
+       "conf": 0.991,
+       "text": "교환/환불 불가사유 안내",
+       "y": 1179
+      },
+      {
+       "conf": 0.967,
+       "text": "* 안제이는 천연왁스를 사용하는 천연캔들입니다.",
+       "y": 1277
+      },
+      {
+       "conf": 0.979,
+       "text": "이러한 원료의 특성상 표면이 다소 매끄럽지 못하거나 작은 갈라짐,",
+       "y": 1327
+      },
+      {
+       "conf": 0.988,
+       "text": "수축현상이 발생할 수 있습니다.",
+       "y": 1377
+      },
+      {
+       "conf": 0.985,
+       "text": "* 주문 후 제작되는 핸드메이드 제품으로,모양 및 사이즈,컬러가 조금씩 차이 날 수 있습니다.",
+       "y": 1472
+      },
+      {
+       "conf": 0.971,
+       "text": "* 주문 제작 제품특성상,단순변심에 의한 교환/환불이 불가하니 신중한 구매 부탁드립니다.",
+       "y": 1567
+      }
+     ],
+     "y0": 0,
+     "y1": 1666
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "제품 누락/파손건",
+       "y": 52
+      },
+      {
+       "conf": 0.991,
+       "text": "택배수령시 상품이 누락,혹은 파손되어 도착한 경우,",
+       "y": 157
+      },
+      {
+       "conf": 0.987,
+       "text": "수령 후 24시간 내에패킹되어온 박스와 제품사진을 첨부하여 기재된 as번호로 문의해주세요.",
+       "y": 207
+      },
+      {
+       "conf": 0.976,
+       "text": "24시간 경과 후 파손/ 누락건은 악용되는 사례를 방지하기 위해 처리가 불가능합니다.",
+       "y": 256
+      }
+     ],
+     "y0": 1666,
+     "y1": 2226
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100242545:11003045789",
+ "links_sha256": "49b049c852c961f2f73bdff973d044594ce5b34fb343cbee622c11cf3778907d",
+ "product_id": "11003045789",
+ "seconds": 18.1,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20241015_101/1728980494302uFpd5_GIF/%EC%97%90%EB%B8%94%EC%8D%B8.gif",
+   "rule": "gif_animated"
+  }
+ ]
+}

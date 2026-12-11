@@ -132,6 +132,10 @@ def _contact_only(text: str) -> bool:
 _LABEL_DECOR_RE = re.compile(r"[★☆※]+|\(\s*필수\s*(?:선택)?\s*\)")             # "(필수)", "(필수선택)"
 _REQUIRED_RE = re.compile(r"필수")
 # "선택2", "옵션선택", "옵션+아이언커버.하프백" (2026-11-06): the name says nothing, the values do
+# an axis named by the pack it sells, its values the scents (2026-12-11, the Home Scents expansion review: Aronica
+# 12669131693 "40g 2P세트", 12727741503 "10gx3개" went out as option names beside "Set Size"): named from its values
+_PACK_AXIS_NAME_RE = re.compile(r"^\s*\d+(?:\.\d+)?\s*(?:g|ml|ML|G)\s*(?:[x×*]?\s*\d+\s*(?:P|p|개입?|EA|ea|입))?\s*"
+                                r"(?:세트|set|SET)?\s*$")
 _PLACEHOLDER_NAME_RE = re.compile(r"^(?:선택|옵션)(?:사항|선택)?\s*\d*(?:\s*[+/].*)?$")
 _BRACKETS_RE = re.compile(r"\s*[(\[][^()\[\]]*[)\]]")          # innermost: 원산지 "중국산((주)위스트OEM)"
 _HEDGE_BRACKET_RE = re.compile(r"\(([^()]*제\s*3\s*국[^()]*)\)")    # 원산지 "미국산(미국 외 제3국)": the bracket hedges
@@ -702,8 +706,29 @@ _VALUE_NOTE_RE = re.compile(r"\s*[/,\-]?\s*[(\[]?\s*(?:세금\s*미\s*포함|부
 # 8719908880 / 9385718381 "화이트 선샤인(V's pick)" went out "White Sunshine (V's pick)", a celebrity's endorsement the
 # title also carries, never the scent's name): "(V's pick)", "(MD pick)", "(MD추천)", "(추천)", "(BEST)", "(베스트)",
 # "(인기)". Never a fit advice "(up추천)", "(66~77추천)" (fairwardgolf's sizes): a whole badge only
+# ... and "(신제품)" / "(신상)" (2026-12-11, the Home Scents expansion review: Aronica 2354838725 "(신제품)18gx15P 앤티크로즈"
+# went out "(New) 18gx15P Antique Rose")
 _BADGE_NOTE_RE = re.compile(r"\s*[(\[【]\s*(?:(?:[A-Za-z]{1,10}'s\s*|MD\s*)?pick|(?:MD|강력|직원|사장님)?\s*추천|best|베스트|"
-                            r"인기)\s*[)\]】]\s*", re.I)
+                            r"인기|신제품|신상품?)\s*[)\]】]\s*", re.I)
+
+
+# a pack every value of a home scent's axis starts with, the title's own count (2026-12-11, the Home Scents expansion
+# review: Aronica 2354838725 "18gx15P 앤티크로즈" beside "Set of 30" read as 30 packs of 15, 5123515410 "대10p-시더우드"):
+# the pack is the title's ("18g x 15P", "18g 10개 세트"), the value is the scent
+_PACK_HEAD_RE = re.compile(r"^\s*(?:[대중소]\s*)?(?:\d+(?:\.\d+)?\s*g\s*[x×*]\s*)?(\d{1,3})\s*(?:P|p|개입?|EA|ea|입)"
+                           r"(?![가-힣A-Za-z])\s*[-:/]?\s*")
+
+
+def _without_pack_head(values: list[str], title: str) -> list[str] | None:
+    """The values without one pack every value starts with, when the title states that count (above); None else."""
+    heads = [_PACK_HEAD_RE.match(v) for v in values]
+    if not values or not all(heads) or len({re.sub(r"\s+", "", h.group(0)).strip("-:/") for h in heads if h}) != 1:
+        return None
+    n = heads[0].group(1) if heads[0] else ""
+    if not re.search(rf"(?<!\d){n}\s*(?:P|p|개|EA|ea|입)|[x×*]\s*{n}(?!\d)", title or ""):
+        return None
+    out = [v[h.end():].strip() for v, h in zip(values, heads) if h]
+    return out if all(out) and len(set(out)) == len(out) else None
 
 
 def _without_notes(values: list[str]) -> list[str] | None:
@@ -1752,6 +1777,11 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         if bare:
             shown[i] = {raw: dict(zip(values[i], bare))[v] for raw, v in shown[i].items()}
             values[i] = bare
+        bare = _without_pack_head(values[i], line["details"].get("name") or "") \
+            if category_id in SCENT_PIECES else None    # "18gx15P 앤티크로즈" -> "앤티크로즈" (2026-12-11)
+        if bare:
+            shown[i] = {raw: dict(zip(values[i], bare))[v] for raw, v in shown[i].items()}
+            values[i] = bare
         plain = _without_price_hints(values[i])   # "골프거리측정기 단품(+0)" -> "골프거리측정기 단품" (11863876681)
         if plain:
             shown[i] = {raw: dict(zip(values[i], plain))[v] for raw, v in shown[i].items()}
@@ -2404,6 +2434,30 @@ _PLANT_NAME_LABEL_RE = re.compile(r"모델명|품명|제품명")
 _SOLID_PIECE_RE = re.compile(r"석고|왁스|사쉐|샤쉐|사셰|타블렛|타블릿|퍼퓸택|캔들|향초")
 
 
+# ... and a plaster's refill named in its 구성 row (2026-12-11, the Home Scents expansion review: Yeseoldam 13462037568
+# "구성: 본품+리필" with the images' "향 오일은 석고 뒷면에 3~5방울", 12016934183 / 11978631729 / 12562453715 "구성: 리필"
+# with "용량: 5ml"): a plaster's refill is its oil. A liquid only beside a volume in ml (a 용량 row) or an oil word on a
+# description line or image row; never a solid refill ("리필 사쉐", "석고 리필").
+_REFILL_RE = re.compile(r"리필")
+_ML_ROW_RE = re.compile(r"\d\s*m(?:l|ℓ)\b", re.I)
+
+
+def refill_said(spec_rows: Sequence[Mapping[str, Any]], notice_rows: Sequence[Mapping[str, Any]],
+                text_lines: Sequence[str]) -> str | None:
+    """A 구성 row naming a refill, with a volume in ml or an oil said beside it (above) -> "a liquid in the kit: ...",
+    else None."""
+    rows = [(where, str(r.get("label") or ""), str(r.get("value") or ""))
+            for where, rows_ in (("spec", spec_rows), ("notice", notice_rows)) for r in rows_]
+    refill = next((f"{where}: {label.strip()} {value.strip()}" for where, label, value in rows
+                   if re.sub(r"\s+", "", label) == "구성" and _REFILL_RE.search(value)
+                   and not _SOLID_PIECE_RE.search(value) and not _KIT_NOT_RE.search(value)), None)
+    if not refill:
+        return None
+    ml = any(_ML_ROW_RE.search(value) for _, label, value in rows if re.sub(r"\s+", "", label) == "용량")
+    oil = any(_KIT_OIL_RE.search(str(x)) and not _KIT_NOT_RE.search(str(x)) for x in text_lines)
+    return f"a liquid in the kit: {refill}"[:200] if ml or oil else None
+
+
 def kit_said(text_lines: Sequence[str]) -> str | None:
     """A home scent's description line or image row saying a liquid or a car clip ships in the kit (the owner
     2026-12-11, above) -> "a liquid in the kit: <line>" / "a car freshener: <line>", else None."""
@@ -2450,7 +2504,8 @@ def not_solid(spec_rows: Sequence[Mapping[str, Any]], notice_rows: Sequence[Mapp
         if _PART_LABEL_RE.search(lab) and (_BEAD_GEL_RE.search(val)
                                            or _DIFFUSER_RE.search(val) and _DIFFUSER_LIQUID_RE.search(val)):
             return f"{where}: {label.strip()} {value.strip()}"[:200]
-    return kit_said(text_lines) or plant_said(name, spec_rows, notice_rows)
+    return kit_said(text_lines) or refill_said(spec_rows, notice_rows, text_lines) \
+        or plant_said(name, spec_rows, notice_rows)
 _OWN_G_NOT_SCENT = re.compile(r"증정|추가|사은|오일|샘플|[x×*]\s*\d", re.I)
 # a pack's piece: the weight the count follows ("570gx3개", "630gX3개", "570g 2개", "630g (6EA/BOX)"), or the one
 # weight beside a count of its own ("630g ... 1+1+1 총3개", "1+1+1 ... 150g"); never a total ("총 150g") nor an
@@ -2962,6 +3017,27 @@ def _after_a_gift(title: str, said: str) -> bool:
         if not (before.isdigit() and after.isdigit()):
             return True
     return False
+
+
+# A title's "[4+1]" that the images call an order event, not a pack (2026-12-11, the Home Scents expansion review: AN.J's
+# eight sachets "[4+1] ... 사쉐", one sachet a unit at 7,900 KRW, the images "4+1 EVENT", "4개 구매시,1개 무료증정
+# 이벤트", "배송메세지에 원하시는 타입을 남겨주세요" went out as 5-packs, sets of 15 / 30 / 45 for 3 / 6 / 9 sachets): one
+# unit is one piece; the deal's token leaves the title (note order_event). Only when a row says "N개 (이상) 구매 시
+# M개 (무료) 증정" with the title's N and M; a "1+1" the images do not explain stays a pack (the owner 2026-11-28).
+_EVENT_TITLE_RE = re.compile(r"[\[(【]?\s*(\d{1,2})\s*\+\s*(\d{1,2})\s*[\])】]?")
+_EVENT_ROW_RE = re.compile(r"(\d{1,2})\s*개\s*(?:이상\s*)?구매\s*(?:시|하시면|하면)?\s*[,.]?\s*(\d{1,2})\s*개\s*"
+                           r"(?:무료\s*|추가\s*|더\s*)?(?:증정|드립니다|무료|추가\s*증정)")
+
+
+def order_event(title: str, rows: Sequence[str]) -> tuple[str, str] | None:
+    """The title without its "[N+M]" when a row calls it an order event (above) -> (title, the row), else None."""
+    for m in _EVENT_TITLE_RE.finditer(title or ""):
+        n, extra = m.group(1), m.group(2)
+        for row in rows:
+            said = _EVENT_ROW_RE.search(re.sub(r"\s+", " ", str(row)))
+            if said and (said.group(1), said.group(2)) == (n, extra):
+                return _tidy(title[:m.start()] + " " + title[m.end():]), _tidy(said.group(0))
+    return None
 
 
 def _packs(ov: dict[str, Any], title: str, category_id: str | None) -> list[dict[str, str]]:
@@ -4140,6 +4216,14 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                 "notes": notes, "source": source, "product": {}, "texts": []}
     category = specs.get("category") or {}
     cat = rules.category(category.get("id"), category.get("name"))
+    # a title's "[4+1]" the images call an order event: one unit is one piece (order_event, 2026-12-11)
+    if (event := order_event(details.get("name") or "", [r for rows in image_rows(
+            images_text if current(images_text, line) else None) for r in rows]
+            + ((details.get("description") or {}).get("text") or "").splitlines())):
+        details, line = copy.copy(details), copy.copy(line)
+        details["name"] = event[0]
+        line["details"] = details
+        notes.append({"code": "order_event", "detail": f"not a pack: {event[1]}"[:200]})
     # the typed description and the description images' text: a contents line naming a seller's set (_measures_kind)
     contents_text = "\n".join([(details.get("description") or {}).get("text") or ""]
                               + [r for rows in image_rows(images_text if current(images_text, line) else None)
@@ -4364,6 +4448,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     notes += _packs(ov, details["name"], category.get("id"))     # a multi-pack, sold as listed (2026-11-28)
     nouns = _PRODUCT_NOUN_AXES.get(str(category.get("id")))
     vague = [o["name_ko"] for o in ov["options"] if _PLACEHOLDER_NAME_RE.match(o["name_ko"])
+             or _PACK_AXIS_NAME_RE.match(o["name_ko"])     # "40g 2P세트", "10gx3개" (2026-12-11)
              or nouns and nouns.match(o["name_ko"])
              or _AMAZON_AXIS_RE.match(o["name_ko"]) or _axis_misnamed(o["name_ko"], o["values_ko"])
              or _model_code_axis(o["name_ko"], specs.get("specs") or [], details["name"])   # "T200" (11863876681)

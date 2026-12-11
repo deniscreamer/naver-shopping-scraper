@@ -23,6 +23,7 @@ import describe as D
 import publish as PB
 import shopify_payload as sp
 import translate
+import shop_pricing
 from shop_pricing import policy
 from test_publish import FakeFiles, FakeProducts, IDS
 
@@ -1182,8 +1183,11 @@ def test_a_pack_sold_in_sets_never_says_what_one_order_brings():
     prepared = {**fx["prepared"], "shop": "chouxcandles", "source": {**fx["prepared"]["source"], "category_id": "50003353"},
                 "product": {**fx["prepared"]["product"], "pack": {"count": 2, "from": "title 1+1"}}}
     pkt = D.packet(prepared, fx["translated"], fx["blocks"], None, "Choux Candles")
-    assert pkt["parts"]["pack"].startswith("One pack holds 2 pieces") and "Never write how many" in pkt["parts"]["pack"]
+    assert pkt["parts"]["pack"].startswith("One pack holds 2 pieces") and "never write how many" in pkt["parts"]["pack"]
     assert "Pieces per order" not in pkt["message"]
+    # 2026-12-11 (the Home Scents pilot of 30, AN.J 11003045789 "5-Pack contains 5 scented sachets" under "You receive
+    # 15, 30 or 45 pieces"): one piece is described, the intro never says what a pack holds
+    assert "Describe one piece" in pkt["parts"]["pack"] and "say so in the intro" not in pkt["parts"]["pack"]
 
 
 # ---- the rangefinders' pilot of 30 (50002814), 2026-11-30 -----------------------------------------------------------
@@ -1306,3 +1310,68 @@ def test_a_home_scents_health_or_pest_claim_is_cut(text, said):
     got = [w for w in D.problems(text, set(), None, no_claims=True) if w.startswith("health or pest claim")]
     assert got == ([f"health or pest claim: {said}"] if said else [])
     assert not [w for w in D.problems(text, set(), None) if w.startswith("health")]
+
+
+@pytest.mark.parametrize("text, said", [
+    ("The AN.J Lace Cotton Scented Sachet is an air freshener for closets, cars, bathrooms and kitchens.", "cars"),
+    ("It can also be used in car interiors.", "car"),                                    # Aronica 8040611055
+    ("It is a fragrance set for gifting or use in indoor spaces and vehicles.", "vehicles"),
+    ("Choose Magnet, Short Car Clip or Long Car Clip.", "Car"),
+    ("Hangs from a rear-view mirror or an air vent.", "rear-view mirror"),
+    ("A scented sachet for closets, wardrobes and shoe cabinets.", None),
+    ("Careful hand-made carving, with a card for caring notes.", None),                  # car- inside a word
+])
+def test_a_home_scent_is_never_for_a_car(text, said):
+    """2026-12-11, the Home Scents pilot of 30: 18 of 25 drafts named a car as a use (AN.J 12334073986, 차량용 in its
+    model name: "an air freshener for closets, cars, bathrooms and kitchens"); the shop sells no car freshener. Only in
+    the Home Scents leaves (`no_claims`): a golf travel cover fits in a car."""
+    got = [w for w in D.problems(text, set(), None, no_claims=True) if w.startswith("for a car")]
+    assert got == ([f"for a car: {said}"] if said else [])
+    assert not [w for w in D.problems(text, set(), None) if w.startswith("for a car")]
+
+
+def test_a_home_scents_car_sentence_is_cut_from_the_answer():
+    """settle cuts the car sentence and keeps the rest (Aronica 8040611055's intro)."""
+    profile = D.PROFILES["home_scent"]
+    pkt = {"message": "Title: Aronica Cedarwood Scented Sachet 18g", "title": "Aronica Cedarwood Scented Sachet 18g",
+           "origin": None, "no_claims": True}
+    answer = {"intro": "Aronica Cedarwood Scented Sachet 18g is a scented sachet for closets. It can also be used in car "
+                       "interiors.", "highlights": ["Cedar base note.", "For wardrobes and cars."], "conflicts": []}
+    done = D.settle(answer, profile, pkt)
+    assert done["fields"] == {"intro": "Aronica Cedarwood Scented Sachet 18g is a scented sachet for closets.",
+                              "highlights": ["Cedar base note.", "For wardrobes."]}   # a car of a list leaves it
+    assert [d["why"] for d in done["dropped"]] == [["for a car: car"]]
+
+
+@pytest.mark.parametrize("text, kept", [
+    ("The AN.J Lace Cotton Scented Sachet is an air freshener for closets, cars, bathrooms and kitchens.",
+     "The AN.J Lace Cotton Scented Sachet is an air freshener for closets, bathrooms and kitchens."),
+    ("Suitable for cars, closets and bathrooms.", "Suitable for closets and bathrooms."),
+    ("Hang it in closets and cars.", "Hang it in closets."),
+    ("It can also be used in car interiors.", "It can also be used in car interiors."),   # the whole sentence: cut
+])
+def test_uncar_takes_a_car_out_of_a_list_of_places(text, kept):
+    """2026-12-11, the review of the car check: 22 intros named the product and listed a car among its places; the
+    sentence stays without the car."""
+    assert D.uncar(text) == kept
+
+
+def test_a_warning_about_a_car_is_no_car_use():
+    """3464370020 (50000968): "not suitable for vehicles", a wax's melting point, stays."""
+    for text in ("Wax may melt in heat; not suitable for vehicles.", "Keep out of hot cars.",
+                 "Do not leave it in a parked car."):
+        assert not [w for w in D.problems(text, set(), None, no_claims=True) if w.startswith("for a car")]
+
+
+def test_the_home_scents_leaves_have_their_own_brief():
+    """2026-12-11: the category brief (prompts/categories/50003356.md: never a car air freshener, no health or pest
+    claim) reaches the translation only; the description of the six leaves gets the same rules from its own brief."""
+    assert set(D.PROFILES["home_scent"]["categories"]) == {"50003356", "50000968", "50003357", "50002677", "50002682",
+                                                           "50006997"} == set(shop_pricing.CHOUX_HOME_SCENTS)
+    for leaf in shop_pricing.CHOUX_HOME_SCENTS:
+        assert D.profile_of(leaf)[0] == "home_scent"
+    brief = D.system_prompt("home_scent")
+    assert "Never present it for a car" in brief and "Never a health or pest claim" in brief
+    assert "Describe one piece" in brief
+    assert D.PROFILES["home_scent"]["lists"] == D.PROFILES["default"]["lists"]
+    assert D.profile_of("50002788")[0] == "golf_set" and D.profile_of("50000167")[0] == "default"

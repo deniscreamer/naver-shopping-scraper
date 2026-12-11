@@ -1,0 +1,212 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 39578,
+   "height": 500,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250625_8/17508267102590uSeT_JPEG/%EC%98%88%EC%84%A4%EB%8B%B4_%EB%B8%8C%EB%9E%9C%EB%93%9C%EB%AA%85.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.861,
+       "text": "D A M",
+       "y": 93
+      },
+      {
+       "conf": 0.975,
+       "text": ":예쁜설레임을담다",
+       "y": 166
+      },
+      {
+       "conf": 0.977,
+       "text": "예설담의모든제품이",
+       "y": 228
+      },
+      {
+       "conf": 0.933,
+       "text": "고객님들에게 예쁜설레임으로",
+       "y": 254
+      },
+      {
+       "conf": 0.968,
+       "text": "다가가길바라는예설담의",
+       "y": 282
+      },
+      {
+       "conf": 0.974,
+       "text": "바램이담긴상호입니다",
+       "y": 307
+      }
+     ],
+     "y0": 0,
+     "y1": 500
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 303814,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250625_136/1750827208141BllzC_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.918,
+       "text": "내새우!",
+       "y": 616
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 382755,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250625_35/1750827298964c7pFi_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.76,
+       "text": "·o",
+       "y": 716
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 386801,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250625_204/1750827605142Uvttz_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.806,
+       "text": "O",
+       "y": 838
+      },
+      {
+       "conf": 0.544,
+       "text": "마 / o",
+       "y": 868
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 663932,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250625_31/175082769809321CjS_JPEG/4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.584,
+       "text": "정신 / 체리자! / N체",
+       "y": 582
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 281112,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250625_256/1750827742063LuyDl_JPEG/5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.784,
+       "text": "내새우 / 체리자!",
+       "y": 458
+      },
+      {
+       "conf": 0.997,
+       "text": "정신",
+       "y": 614
+      },
+      {
+       "conf": 0.665,
+       "text": "S",
+       "y": 819
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 472058,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250625_189/1750827759218Qns7s_JPEG/6.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.958,
+       "text": "내새우!",
+       "y": 674
+      },
+      {
+       "conf": 0.52,
+       "text": "1o0",
+       "y": 893
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:101796726:12016934183",
+ "links_sha256": "7f36dab44ef645a4148adc5a8b94f3e0aa852d0c8d79a829c09256dd2e9eae4f",
+ "product_id": "12016934183",
+ "seconds": 11.5,
+ "skipped": []
+}

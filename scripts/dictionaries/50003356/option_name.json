@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-12-11T11:47:10Z",
+ "backed_up": "2026-12-11T15:04:28Z",
  "entries": {
   "기본 향선택": "Scent",
   "디자인 선택": "Design",
@@ -12,6 +12,8 @@
   "포장 리본 선택": "Packaging Ribbon",
   "향": "Scent",
   "향 선택": "Scent",
-  "향기 선택": "Scent"
+  "향기": "Scent",
+  "향기 선택": "Scent",
+  "향선택": "Scent"
  }
 }

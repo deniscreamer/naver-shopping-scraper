@@ -202,7 +202,7 @@ The owner's rules (`shopify_payload.py`):
   not included"), never a verb a few words on ("Use a long lighter and keep the lid removed" stays). 4 of the shops' 5266 descriptions change, all chouxcandles products already in the store
   (their resend waits for the owner); no `VERSION` bump.
 - **Title clean-up** (`clean_title`): "(Parallel Import)", a word written twice in a row (a short name the Korean
-  doubles stays, not the brand's word: "Choo Choo Cat" of 츄츄, 2026-12-02), a model code written twice. SEO title = the title (the site's page `<title>`), cut at a whole word within 70 characters.
+  doubles stays, not the brand's word: "Choo Choo Cat" of 츄츄, 2026-12-02), a model code written twice. SEO title = the title (the site's page `<title>`), cut at a whole word within 70 characters; a product sold in sets gets the title with its sets, the sets kept whole ("..., Set of 15, 30 or 45", `set_pricing.title_parts`, 2026-12-11).
 - **Title length** (`fit_title`): at most 150 characters, Google Merchant Center's limit for `title` (a longer one
   is an item issue there; Shopify itself takes 255). The translation already asks the model again for a title over
   100 (TRANSLATION.md); this is the last guard, with the brand put in front counted: the facts after a comma go

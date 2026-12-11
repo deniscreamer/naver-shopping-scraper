@@ -342,7 +342,18 @@ Ion 5200183412 the ribbon and the design, 9 scents, 10 / 20 / 30 at $164 / $224 
 free choices (TRANSFORM.md "Free choices", 2026-12-08) keeps up to 100 variants and takes the first sizes of the ladder
 that fit in Shopify's 100 (95 colour x scent variants: one size, 40: two), never fewer choices. A seller's own "Set of N"
 in the title reads "N-Piece Set" before ours ("... 2-Piece Set, Set of 2, 4 or 6"; a `seller_set` "... 2-Piece Set, 2, 4 or
-6 Sets", `set_pricing.title`). One size alone: the first line names no choice ("You receive 6 pieces.").
+6 Sets", `set_pricing.title`). One size alone: the first line names no choice ("You receive 6 pieces."). Under sets of
+pieces (not a `seller_set`) of a home scent (the six Home Scents leaves; the candles' intros not yet: "is a container
+candle. They are ..." read wrong) the description's intro speaks of one piece (`set_pricing.piece_intro`, at publication,
+2026-12-11, the Home Scents pilot of 30: "You receive 10, 20 or 30 pieces" above "The pack contains 1 sachet." of
+Aronica 8040609844, "is a single scented sachet" of 8040611055, "AN.J Large Cotton Scented Sachet 5-Pack contains 5
+scented sachets" of 11003045789): a sentence that only counts the pack ("Each pack holds 5 pieces.") goes, what follows its ", and" stays
+(Pray 5866192445 "..., and the scent is chosen for each candle."), a clause ", and one order brings 2 candles" goes, "N-Pack
+contains N sachets" and "is a set of N candles" read "is a sachet", "is a candle", the pack count after the name goes,
+"a single" reads "a"; only the seller's own pack count is touched. The page's SEO title is the title with its sets
+(`set_pricing.title_parts`: the product's own words fitted to 70 characters less the sets, the sets kept whole;
+before, "AN.J Large Cotton Scented Sachet 5-Pack, 9 Scents" above "..., Set of 15, 30 or 45"). Neither moves a
+publication digest (`payload/10` unchanged): products already in the store get it when they are sent again.
 
 Another shop: a `SetRule` with its own numbers in its `Delivered.sets`. Tests and the owner's examples:
 `test_set_pricing.py`, `fixtures/sets/candles.json`.

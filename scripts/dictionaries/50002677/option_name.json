@@ -1,11 +1,17 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-12-11T11:47:10Z",
+ "backed_up": "2026-12-11T15:04:28Z",
  "entries": {
   "메세지카드": "Message Card",
+  "사이즈 선택": "Size",
+  "색상": "Color",
   "향": "Scent",
+  "향 선택": "Scent",
+  "향기": "Scent",
   "향기 선택": "Scent",
-  "향기 선택 (2개 이상 구매시 할인)": "Scent (Discount on 2+ pcs)"
+  "향기 선택 (2개 이상 구매시 할인)": "Scent (Discount on 2+ pcs)",
+  "향기 선택 1": "Scent 1",
+  "향기 선택 2": "Scent 2"
  }
 }

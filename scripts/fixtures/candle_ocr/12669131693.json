@@ -1,0 +1,1310 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 647357,
+   "height": 2810,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251209_259/1765258025845G5v6t_JPEG/deo_sachet2_02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "2 IN1",
+       "y": 126
+      },
+      {
+       "conf": 0.999,
+       "text": "FRAGRANCE",
+       "y": 187
+      },
+      {
+       "conf": 0.998,
+       "text": "DEODORIZER",
+       "y": 357
+      },
+      {
+       "conf": 0.959,
+       "text": "아로니카 탈취 방향 샤쉐",
+       "y": 476
+      },
+      {
+       "conf": 0.999,
+       "text": "CHERRY",
+       "y": 713
+      },
+      {
+       "conf": 0.999,
+       "text": "CHERRY",
+       "y": 735
+      },
+      {
+       "conf": 0.971,
+       "text": "EVERY DAY MAY NOT BE GOOD,",
+       "y": 808
+      },
+      {
+       "conf": 0.96,
+       "text": "BUT THERE'S SOMETHING GOOD IN EVERY DAY.",
+       "y": 820
+      },
+      {
+       "conf": 0.984,
+       "text": "EVERY DAY MAY NOT BE GOOD,",
+       "y": 876
+      },
+      {
+       "conf": 0.961,
+       "text": "BUT THERE'S SOMETHING GOOD IN EVERY DAY.",
+       "y": 887
+      },
+      {
+       "conf": 0.998,
+       "text": "FRAGRANCE",
+       "y": 919
+      },
+      {
+       "conf": 1.0,
+       "text": "&",
+       "y": 962
+      },
+      {
+       "conf": 0.999,
+       "text": "CHERRY / CHERRY",
+       "y": 983
+      },
+      {
+       "conf": 0.998,
+       "text": "DEODORIZER",
+       "y": 987
+      },
+      {
+       "conf": 0.895,
+       "text": "40g× 2EA",
+       "y": 1039
+      },
+      {
+       "conf": 0.949,
+       "text": "FRAGRANCE & DEODORIZER",
+       "y": 1086
+      },
+      {
+       "conf": 0.944,
+       "text": "[ CHERRY CHERRY J FRUTY, SWEET DESSERT, SWEET",
+       "y": 1098
+      },
+      {
+       "conf": 0.996,
+       "text": "ARONICA",
+       "y": 1222
+      },
+      {
+       "conf": 0.997,
+       "text": "ARONICA",
+       "y": 1241
+      },
+      {
+       "conf": 0.998,
+       "text": "ARONICA",
+       "y": 1445
+      }
+     ],
+     "y0": 0,
+     "y1": 1647
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "PRODUCT",
+       "y": 61
+      },
+      {
+       "conf": 0.856,
+       "text": "CL / SOAP / CLE / SOAP",
+       "y": 295
+      },
+      {
+       "conf": 0.787,
+       "text": "DEA DEODORZER",
+       "y": 342
+      },
+      {
+       "conf": 0.992,
+       "text": "ARONICA / ARONICA",
+       "y": 407
+      },
+      {
+       "conf": 0.978,
+       "text": "탈취 방향 샤쉐 본품 2개",
+       "y": 462
+      },
+      {
+       "conf": 0.941,
+       "text": "본품 40g (Blue ver.) + 본품 40g (White ver.)",
+       "y": 508
+      },
+      {
+       "conf": 0.96,
+       "text": "[6가지 향 중 택1]",
+       "y": 553
+      },
+      {
+       "conf": 0.998,
+       "text": "클린숍/체리체리/화이트릴리/브론즈우드/우디포레스트/마이버건디",
+       "y": 576
+      },
+      {
+       "conf": 0.729,
+       "text": "SUAN",
+       "y": 724
+      },
+      {
+       "conf": 0.995,
+       "text": "FRAGRANCE",
+       "y": 796
+      },
+      {
+       "conf": 0.996,
+       "text": "&",
+       "y": 810
+      },
+      {
+       "conf": 0.995,
+       "text": "DEODORIZER",
+       "y": 816
+      },
+      {
+       "conf": 0.993,
+       "text": "ARONICA",
+       "y": 824
+      },
+      {
+       "conf": 0.892,
+       "text": "AONCA",
+       "y": 895
+      },
+      {
+       "conf": 0.955,
+       "text": "기프트 에디션 / 기프트백",
+       "y": 950
+      },
+      {
+       "conf": 0.978,
+       "text": "전용 패키지",
+       "y": 995
+      }
+     ],
+     "y0": 1647,
+     "y1": 2810
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "bytes": 658913,
+   "height": 2855,
+   "host": "seller",
+   "link": "https://img.aronica.net/2025/aronica/deo_sachet_03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "ARONICA / DEODORIZING FRAGRANCE SACHET",
+       "y": 26
+      },
+      {
+       "conf": 0.982,
+       "text": "CLEAN",
+       "y": 191
+      },
+      {
+       "conf": 0.983,
+       "text": "SOAP",
+       "y": 203
+      },
+      {
+       "conf": 0.842,
+       "text": "BUT TFDFED GONETHERR COGO W BVIORY OAY.",
+       "y": 252
+      },
+      {
+       "conf": 0.996,
+       "text": "FRAGRANCE",
+       "y": 309
+      },
+      {
+       "conf": 1.0,
+       "text": "&",
+       "y": 333
+      },
+      {
+       "conf": 0.996,
+       "text": "DEODORIZER",
+       "y": 348
+      },
+      {
+       "conf": 0.994,
+       "text": "CLEAN SOAP",
+       "y": 440
+      },
+      {
+       "conf": 0.996,
+       "text": "ARONICA",
+       "y": 497
+      },
+      {
+       "conf": 0.996,
+       "text": "CLEAN SOAP",
+       "y": 506
+      },
+      {
+       "conf": 0.694,
+       "text": "PRARRANCE aGNTOONRION",
+       "y": 571
+      },
+      {
+       "conf": 0.994,
+       "text": "ARONICA",
+       "y": 654
+      },
+      {
+       "conf": 0.903,
+       "text": "악취대 / 따로, / 향기 따로",
+       "y": 829
+      },
+      {
+       "conf": 0.81,
+       "text": "지속되는 / 꼽꼽함",
+       "y": 898
+      },
+      {
+       "conf": 0.993,
+       "text": "더 강한 향기만을 찾으시나요?",
+       "y": 993
+      },
+      {
+       "conf": 0.992,
+       "text": "CHECK POINT",
+       "y": 1359
+      }
+     ],
+     "y0": 0,
+     "y1": 1446
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "탈취+방향 / 독자개발 / 레시피",
+       "y": 103
+      },
+      {
+       "conf": 0.997,
+       "text": "제올라이트 황토볼",
+       "y": 164
+      },
+      {
+       "conf": 0.968,
+       "text": "공간과 무드에 따라 / 선택하는",
+       "y": 338
+      },
+      {
+       "conf": 0.996,
+       "text": "6가지 시그니처 향",
+       "y": 402
+      },
+      {
+       "conf": 0.967,
+       "text": "일반샤쉐 / 3~4개 / 용량을 / 하나로",
+       "y": 575
+      },
+      {
+       "conf": 0.926,
+       "text": "40g 초 대용량 샤쉐",
+       "y": 633
+      },
+      {
+       "conf": 0.923,
+       "text": "악취 성분 확실 케어",
+       "y": 812
+      },
+      {
+       "conf": 0.977,
+       "text": "탈취력 인증",
+       "y": 876
+      },
+      {
+       "conf": 0.883,
+       "text": "국내 개발&= / 국내생산",
+       "y": 1041
+      },
+      {
+       "conf": 0.974,
+       "text": "ALL Made in Korea",
+       "y": 1111
+      }
+     ],
+     "y0": 1446,
+     "y1": 2855
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "bytes": 617650,
+   "height": 2078,
+   "host": "seller",
+   "link": "https://img.aronica.net/2025/aronica/deo_sachet_05.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "NATURAL BLEND",
+       "y": 109
+      },
+      {
+       "conf": 0.994,
+       "text": "제올라이트",
+       "y": 231
+      },
+      {
+       "conf": 0.956,
+       "text": "황토(국내산)",
+       "y": 229
+      },
+      {
+       "conf": 0.828,
+       "text": "에올라이트 / 황토볼",
+       "y": 452
+      },
+      {
+       "conf": 0.967,
+       "text": "국내산 황토와 제올라이트를 블렌딩해 구워낸",
+       "y": 610
+      },
+      {
+       "conf": 0.981,
+       "text": "아로니카만의 독자 개발 고체 발향체입니다.",
+       "y": 660
+      },
+      {
+       "conf": 0.981,
+       "text": "탈취가 필요한 곳에 두어",
+       "y": 751
+      },
+      {
+       "conf": 0.985,
+       "text": "냄새를 흡착하고 깨끗한 향기를 선사합니다.",
+       "y": 803
+      },
+      {
+       "conf": 0.997,
+       "text": "BRONZE",
+       "y": 1095
+      },
+      {
+       "conf": 0.95,
+       "text": "WOOD",
+       "y": 1115
+      },
+      {
+       "conf": 0.974,
+       "text": "EVERY DAY MAY NOT BE GOOD,",
+       "y": 1193
+      },
+      {
+       "conf": 0.968,
+       "text": "BUT THERE'S SOMETHING GOOD IN EVERY DAY.",
+       "y": 1206
+      },
+      {
+       "conf": 0.998,
+       "text": "FRAGRANCE",
+       "y": 1314
+      },
+      {
+       "conf": 0.78,
+       "text": "&",
+       "y": 1349
+      },
+      {
+       "conf": 0.998,
+       "text": "DEODORIZER",
+       "y": 1387
+      },
+      {
+       "conf": 0.904,
+       "text": "40g × 2EA",
+       "y": 1438
+      },
+      {
+       "conf": 0.998,
+       "text": "ARONICA",
+       "y": 1661
+      },
+      {
+       "conf": 0.997,
+       "text": "ARONICA",
+       "y": 1733
+      },
+      {
+       "conf": 0.996,
+       "text": "ARONICA",
+       "y": 1830
+      },
+      {
+       "conf": 0.998,
+       "text": "ARONICA",
+       "y": 1937
+      }
+     ],
+     "y0": 0,
+     "y1": 2078
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "bytes": 1045356,
+   "height": 2185,
+   "host": "seller",
+   "link": "https://img.aronica.net/2025/aronica/deo_sachet_06.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "ARONICA / FRAGRANCE LINE-UP",
+       "y": 28
+      },
+      {
+       "conf": 0.999,
+       "text": "CLEAN / SOAP / CHERRY / CHERRY",
+       "y": 121
+      },
+      {
+       "conf": 0.991,
+       "text": "TOP / Aldehydes, / Orange / TOP / Apple, Black Cherry",
+       "y": 199
+      },
+      {
+       "conf": 0.956,
+       "text": "HEART / Cotton, / Peony / HEART / Sour Cherry, Jasmine, Violet",
+       "y": 241
+      },
+      {
+       "conf": 0.978,
+       "text": "BASE / Musk, / Sandalwood / BASE / Vanilla, / Cedarwood",
+       "y": 281
+      },
+      {
+       "conf": 0.973,
+       "text": "WHITE / LILY / BRONZE / WOOD",
+       "y": 822
+      },
+      {
+       "conf": 0.998,
+       "text": "TOP / Orange, / Lime / TOP / Black Pepper, / Spices",
+       "y": 898
+      },
+      {
+       "conf": 0.993,
+       "text": "HEART / Muguet, / Freesia, Rose / HEART / Cinnamon, / Geranium",
+       "y": 941
+      },
+      {
+       "conf": 0.99,
+       "text": "BASE / Ylang ylang, / Powdery / BASE / Patchouli, / Tonka Bean, / Moss",
+       "y": 981
+      },
+      {
+       "conf": 0.981,
+       "text": "WOODY / FOREST / MY BURGUNDY",
+       "y": 1522
+      },
+      {
+       "conf": 0.993,
+       "text": "TOP / Mandarin, / Bergamot / TOP / Bergamot, Tuberose",
+       "y": 1600
+      },
+      {
+       "conf": 0.934,
+       "text": "HEART / Moss, / Rose, / Green / HEART / Rose, Jasmine, / Vanilla",
+       "y": 1641
+      },
+      {
+       "conf": 0.959,
+       "text": "BASE / Cedarwood, / White Musk / BASE / Sandalwood, Musk, Amber",
+       "y": 1681
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [],
+     "y0": 1720,
+     "y1": 2185
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "bytes": 1432556,
+   "height": 3205,
+   "host": "seller",
+   "link": "https://img.aronica.net/2025/aronica/deo_sachet_07.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "ARONICA / 3-STEP DEODORIZING SYSTEM",
+       "y": 23
+      },
+      {
+       "conf": 0.974,
+       "text": "흡착·분해·발향",
+       "y": 187
+      },
+      {
+       "conf": 0.963,
+       "text": "3단계로 완성되는 시스템",
+       "y": 279
+      },
+      {
+       "conf": 0.998,
+       "text": "자연광물의 물리·화학적 작용으로",
+       "y": 394
+      },
+      {
+       "conf": 0.997,
+       "text": "냄새를 잡고,깨끗한 향으로 채웁니다.",
+       "y": 447
+      },
+      {
+       "conf": 1.0,
+       "text": "분해",
+       "y": 645
+      },
+      {
+       "conf": 0.954,
+       "text": "EVERY DAY MAY NOT BE GOOD,",
+       "y": 876
+      },
+      {
+       "conf": 0.974,
+       "text": "BUT THERE'S SOMETHING GOOD IN EVERY DAY.",
+       "y": 884
+      },
+      {
+       "conf": 0.997,
+       "text": "CLEAN SOAP",
+       "y": 954
+      },
+      {
+       "conf": 0.998,
+       "text": "흡착 / 발향",
+       "y": 970
+      },
+      {
+       "conf": 0.941,
+       "text": "FRAGRANCE & DEODORIZER",
+       "y": 1032
+      },
+      {
+       "conf": 0.995,
+       "text": "ARONICA",
+       "y": 1135
+      },
+      {
+       "conf": 1.0,
+       "text": "제올라이트",
+       "y": 1288
+      },
+      {
+       "conf": 1.0,
+       "text": "황토볼",
+       "y": 1332
+      },
+      {
+       "conf": 0.976,
+       "text": "흡착 / 미세다공 구조가 냄새 입자를 빠르게 포집",
+       "y": 1466
+      },
+      {
+       "conf": 0.957,
+       "text": "분해 / 자연 미네랄 반응으로 냄새 원인 물질을 중화",
+       "y": 1531
+      },
+      {
+       "conf": 0.987,
+       "text": "발향 / 은은한 향 성분이 공간에 지속적으로 확산",
+       "y": 1591
+      }
+     ],
+     "y0": 0,
+     "y1": 1803
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "탈취력 인증",
+       "y": 45
+      },
+      {
+       "conf": 0.998,
+       "text": "생활공간의 공기를",
+       "y": 102
+      },
+      {
+       "conf": 0.993,
+       "text": "한결 더 맑게",
+       "y": 193
+      },
+      {
+       "conf": 0.993,
+       "text": "ODOR REDUCTION TEST RESULT",
+       "y": 295
+      },
+      {
+       "conf": 0.991,
+       "text": "WOODY FOREST",
+       "y": 458
+      },
+      {
+       "conf": 0.972,
+       "text": "ARONICA",
+       "y": 638
+      },
+      {
+       "conf": 0.59,
+       "text": "경기도안시",
+       "y": 857
+      },
+      {
+       "conf": 0.655,
+       "text": "Katri / > / T: 001-56-5000F / 01--0 F:1-6-5%0",
+       "y": 870
+      },
+      {
+       "conf": 0.77,
+       "text": "시험성적서 / KATRI NO: / SBH024-00002460 / KATR: N0 : 9026-00002480 / KATRI N0 : SBHe24-00002460",
+       "y": 927
+      },
+      {
+       "conf": 0.79,
+       "text": "PACE(S) / PACE(S) / :3/4 / PACE(S) : 4/4",
+       "y": 935
+      },
+      {
+       "conf": 0.517,
+       "text": "KATRI M0 / : 58H024-00002480 / 시 월 a / 시 장월 a",
+       "y": 951
+      },
+      {
+       "conf": 0.564,
+       "text": ":2 20 (2억) / N1 / /#1",
+       "y": 957
+      },
+      {
+       "conf": 0.713,
+       "text": "PAZ($) / : 1 / 4",
+       "y": 982
+      },
+      {
+       "conf": 0.514,
+       "text": "1: 아니 청시-시그니2한",
+       "y": 987
+      },
+      {
+       "conf": 0.633,
+       "text": "시 / 시8 2 / 8 8 z 8",
+       "y": 998
+      },
+      {
+       "conf": 0.681,
+       "text": "NI1",
+       "y": 1019
+      },
+      {
+       "conf": 0.617,
+       "text": "달해 (s) : 2스경지관",
+       "y": 1029
+      },
+      {
+       "conf": 0.7,
+       "text": "<N시>",
+       "y": 1042
+      },
+      {
+       "conf": 0.584,
+       "text": "8 Q z R",
+       "y": 1049
+      },
+      {
+       "conf": 0.788,
+       "text": "120m",
+       "y": 1072
+      },
+      {
+       "conf": 0.819,
+       "text": "1 s R,H, / s R,H,",
+       "y": 1079
+      },
+      {
+       "conf": 0.677,
+       "text": "주) 1.시 / /B1akO스도] × 100 / 1ak스도] × 100",
+       "y": 1083
+      },
+      {
+       "conf": 0.715,
+       "text": "1: 1 (1 -20 0)",
+       "y": 1090
+      },
+      {
+       "conf": 0.728,
+       "text": "2)0 (000)",
+       "y": 1099
+      },
+      {
+       "conf": 0.604,
+       "text": "3",
+       "y": 1105
+      },
+      {
+       "conf": 0.796,
+       "text": "4):1.5",
+       "y": 1114
+      },
+      {
+       "conf": 0.621,
+       "text": "5)3",
+       "y": 1122
+      },
+      {
+       "conf": 0.726,
+       "text": "2.  5 (20 ± 2) .도 (4) ± 5) S R",
+       "y": 1129
+      },
+      {
+       "conf": 0.653,
+       "text": "3. (%) = [(81e1S-a01e가스2S)/81k22S1 × 100",
+       "y": 1138
+      },
+      {
+       "conf": 0.716,
+       "text": "-X-",
+       "y": 1157
+      },
+      {
+       "conf": 0.869,
+       "text": "KATRI시험연구원장 / KATRI",
+       "y": 1233
+      },
+      {
+       "conf": 0.54,
+       "text": "N 청R : 2도 8 / 기술적원자:집지연",
+       "y": 1259
+      }
+     ],
+     "y0": 1803,
+     "y1": 3205
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "bytes": 625696,
+   "height": 1665,
+   "host": "seller",
+   "link": "https://img.aronica.net/2025/aronica/deo_sachet_09.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.958,
+       "text": "어디에 두어도",
+       "y": 100
+      },
+      {
+       "conf": 0.987,
+       "text": "향기로운 공간 완성",
+       "y": 190
+      },
+      {
+       "conf": 0.975,
+       "text": "옷장,신발장 등 냄새가 걱정되는 / 공간에 두면",
+       "y": 310
+      },
+      {
+       "conf": 0.967,
+       "text": "은은한 향이 공간을 채워줍니다.",
+       "y": 363
+      },
+      {
+       "conf": 0.975,
+       "text": "EVERY DAY MAY NOT BE GOOD,",
+       "y": 628
+      },
+      {
+       "conf": 0.96,
+       "text": "BUT THERE'S SOMETHING GOOD IN EVERY DAY.",
+       "y": 639
+      },
+      {
+       "conf": 0.973,
+       "text": "BRONZE / WOOD",
+       "y": 726
+      },
+      {
+       "conf": 0.946,
+       "text": "FRAGRANCE & DEODORIZER",
+       "y": 822
+      },
+      {
+       "conf": 0.92,
+       "text": "[BRONZE WOOO j WOOOY, AUTUMN, VNTAGE",
+       "y": 833
+      },
+      {
+       "conf": 0.997,
+       "text": "ARONICA",
+       "y": 953
+      },
+      {
+       "conf": 0.995,
+       "text": "HOW TO USE",
+       "y": 1211
+      },
+      {
+       "conf": 0.967,
+       "text": "밀봉되어 있는 비닐 / 포장을 / 제거하고,",
+       "y": 1301
+      },
+      {
+       "conf": 0.977,
+       "text": "직사광선을 피해 / 사용해 / 주세요.",
+       "y": 1359
+      },
+      {
+       "conf": 0.98,
+       "text": "Tip! / 탈취와 향기가 필요한 곳 어디든 사용 가능하며",
+       "y": 1467
+      },
+      {
+       "conf": 0.985,
+       "text": "밀폐된 공간에 사용하면 향을 더 오래 즐길수 있어요.",
+       "y": 1520
+      }
+     ],
+     "y0": 0,
+     "y1": 1665
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "bytes": 1403821,
+   "height": 2827,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20251113_142/17630176160894jHcB_JPEG/deo_sachet2_10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "ARONICA / FRAGRANCE",
+       "y": 112
+      },
+      {
+       "conf": 0.999,
+       "text": "&DEODORIZER",
+       "y": 151
+      },
+      {
+       "conf": 0.925,
+       "text": "For YOU",
+       "y": 240
+      },
+      {
+       "conf": 0.946,
+       "text": "ARONICA GIFT SET",
+       "y": 329
+      },
+      {
+       "conf": 0.992,
+       "text": "향으로 전하는 작은 휴식,",
+       "y": 425
+      },
+      {
+       "conf": 0.997,
+       "text": "소중한 분께 따뜻한 마음을 전하세요.",
+       "y": 474
+      },
+      {
+       "conf": 0.995,
+       "text": "BRONZE",
+       "y": 698
+      },
+      {
+       "conf": 0.963,
+       "text": "WOOD",
+       "y": 709
+      },
+      {
+       "conf": 0.943,
+       "text": "EVERY DAY MAY NOT BE GOOD,",
+       "y": 749
+      },
+      {
+       "conf": 0.941,
+       "text": "BUT THERE'S SOMETHING GOOD IN EVERY DAY.",
+       "y": 756
+      },
+      {
+       "conf": 0.554,
+       "text": "BUTTHENLAYMNOTEOYDAY",
+       "y": 794
+      },
+      {
+       "conf": 0.997,
+       "text": "FRAGRANCE",
+       "y": 811
+      },
+      {
+       "conf": 1.0,
+       "text": "&",
+       "y": 834
+      },
+      {
+       "conf": 0.978,
+       "text": "BRONZE WOOD / DEODORIZER / BRONZE WOOD",
+       "y": 851
+      },
+      {
+       "conf": 0.917,
+       "text": "FRAGRANCE 6 DEODORIZER / FRAGRANCE A DEODORIZER",
+       "y": 917
+      },
+      {
+       "conf": 0.917,
+       "text": "9",
+       "y": 938
+      },
+      {
+       "conf": 0.784,
+       "text": "D / D",
+       "y": 954
+      },
+      {
+       "conf": 0.997,
+       "text": "ARONICA",
+       "y": 986
+      },
+      {
+       "conf": 0.677,
+       "text": "ARONICA / B / ARONICA",
+       "y": 993
+      },
+      {
+       "conf": 0.997,
+       "text": "안전확인대상 생활화학제품 표시사항",
+       "y": 1223
+      },
+      {
+       "conf": 0.999,
+       "text": "[신고번호]DB25-12-0018",
+       "y": 1304
+      },
+      {
+       "conf": 0.965,
+       "text": "[품목] 방향제,탈취제",
+       "y": 1328
+      },
+      {
+       "conf": 0.954,
+       "text": "[용도] 방향제 - 일반용(실내공간용,섬유용,가죽용),자동차용(실내용),",
+       "y": 1352
+      },
+      {
+       "conf": 0.958,
+       "text": "탈취제- 일반용(실내공간용, 물체용, 밀폐공간용(수납공간용),자동차용(실내용)",
+       "y": 1374
+      },
+      {
+       "conf": 0.985,
+       "text": "[제형]함침물형",
+       "y": 1399
+      },
+      {
+       "conf": 0.996,
+       "text": "[제조연월]별도표기",
+       "y": 1422
+      },
+      {
+       "conf": 0.994,
+       "text": "[중량]40g",
+       "y": 1444
+      },
+      {
+       "conf": 0.954,
+       "text": "[제조자, 주소,연락처](주)허브패밀리, 충북 음성군삼성면 금일로965번길20,02-6481-9378",
+       "y": 1469
+      },
+      {
+       "conf": 0.999,
+       "text": "[사용방법]",
+       "y": 1515
+      },
+      {
+       "conf": 0.975,
+       "text": "1.비닐을제거하고사용하십시오.",
+       "y": 1540
+      },
+      {
+       "conf": 0.909,
+       "text": "2.동봉된 리본 혹은 걸이가 있을 경우 봉투 상단 구명에 끼워 사용하십시오.",
+       "y": 1564
+      },
+      {
+       "conf": 0.916,
+       "text": "3.자동차 실내, 옷장 또는 방이나 거실 등 향이 필요한 공간에 걸어 사용하십시오.",
+       "y": 1587
+      },
+      {
+       "conf": 0.933,
+       "text": "※종이봉투를 절대 뜯지 마십시오.",
+       "y": 1612
+      }
+     ],
+     "y0": 0,
+     "y1": 1647
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "[사용상 주의사항]",
+       "y": 14
+      },
+      {
+       "conf": 0.955,
+       "text": "* 사용전 표시사항을 확인하시고 용도 외에는 사용하지 마시오.",
+       "y": 39
+      },
+      {
+       "conf": 0.989,
+       "text": "1.영,유아 및 어린이나 반려동물의 손에 닿지 않는 곳에 보관해 주시오.",
+       "y": 62
+      },
+      {
+       "conf": 0.974,
+       "text": "2.가연성 제품이므로 직사광선이나 고온,화기에 노출하지 마시오.",
+       "y": 86
+      },
+      {
+       "conf": 0.991,
+       "text": "3.내용물이 가죽,페인트,니스,플라스틱,의류 등의 손상을 줄 수 있으니 변색 및 탈색에 주의하시오.",
+       "y": 112
+      },
+      {
+       "conf": 0.94,
+       "text": "4.향에 따라 방향제의 색상이 변색 될 수 있습니다.",
+       "y": 135
+      },
+      {
+       "conf": 0.975,
+       "text": "5.주변환경에 따라 내용물이 묻어 변색이 될 수 있으니 직접 닿는 부분은 주의하시오.",
+       "y": 159
+      },
+      {
+       "conf": 0.96,
+       "text": "6.피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.",
+       "y": 183
+      },
+      {
+       "conf": 0.934,
+       "text": "7.사람 또는동물에 직접 사용(분사)하지 마시오.",
+       "y": 207
+      },
+      {
+       "conf": 0.998,
+       "text": "[응급처치]",
+       "y": 254
+      },
+      {
+       "conf": 0.969,
+       "text": "1.피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 279
+      },
+      {
+       "conf": 0.96,
+       "text": "2.내용물이 눈이나 피부에 닿으면 깨끗한 물로 씻고 이상이 있을 경우 의사와 상의하시오.",
+       "y": 301
+      },
+      {
+       "conf": 0.973,
+       "text": "3.만일 삼켰을 경우 즉시 뱉어내고 입 안을 씻어낸 후 즉시 의사의 진료를 받으시오.",
+       "y": 328
+      },
+      {
+       "conf": 0.939,
+       "text": "[제품명] 아로니카 탈취방향샤웨_클린숍",
+       "y": 376
+      },
+      {
+       "conf": 0.968,
+       "text": "[사용 물질] 주요물질:제올라이트,향료(다이프로필렌글라이콜 등),황토",
+       "y": 400
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질:부틸페닐메칠프로피오날",
+       "y": 424
+      },
+      {
+       "conf": 0.962,
+       "text": "기타물질:리모넷",
+       "y": 447
+      },
+      {
+       "conf": 0.958,
+       "text": "[제품명] 아로니카 탈취방향샤쉐_마이버건디",
+       "y": 494
+      },
+      {
+       "conf": 0.924,
+       "text": "[사용 물질] 주요물질:제올라이트,향료(에틸렌브라실레이트 등), 황토",
+       "y": 517
+      },
+      {
+       "conf": 0.958,
+       "text": "알레르기물질:리날로올,리모넨,시트로넬롤,제라니올",
+       "y": 541
+      },
+      {
+       "conf": 0.973,
+       "text": "[제품명] 아로니카 탈취방향샤쉐_브론즈우드",
+       "y": 592
+      },
+      {
+       "conf": 0.956,
+       "text": "[사용 물질] 주요물질:제올라이트,향료(다이프로필렌글라이콜 등),황토",
+       "y": 616
+      },
+      {
+       "conf": 0.991,
+       "text": "알레르기물질:리날로올,벤조산벤질,벤질살리실레이트,신남알,유제놀,쿠마린,하이드록시시트로넬알",
+       "y": 640
+      },
+      {
+       "conf": 0.959,
+       "text": "[제품명] 아로니카 탈취방향샤쉬_우디포레스트",
+       "y": 687
+      },
+      {
+       "conf": 0.979,
+       "text": "[사용 물질] 주요물질:제올라이트,향료(헤디온 등),황토",
+       "y": 712
+      },
+      {
+       "conf": 0.992,
+       "text": "알레르기물질:리날로올,리모넷,시트랄,유제놀,제라니올,헥실신남알",
+       "y": 736
+      },
+      {
+       "conf": 0.965,
+       "text": "[제품명]아로니카 탈취방향샤쉐_체리체리",
+       "y": 782
+      },
+      {
+       "conf": 0.946,
+       "text": "[사용 물질]주요물질:제올라이트,향료(벤즈알데하이드 등),황토",
+       "y": 805
+      },
+      {
+       "conf": 0.969,
+       "text": "알레르기물질:리날로올,리모넷,유제놀,쿠마린",
+       "y": 830
+      },
+      {
+       "conf": 0.97,
+       "text": "[제품명] 아로니카 탈취방향샤쉐_화이트릴리",
+       "y": 880
+      },
+      {
+       "conf": 0.913,
+       "text": "[사용 물질]주요물질:제올라이트,향료(펜에탄을 등), 황토",
+       "y": 901
+      },
+      {
+       "conf": 0.969,
+       "text": "알레르기물질:리날로올,리모넨,벤조산벤질,부틸페닐메칠프로피오날,시트랄,시트로넬롤,알파-이소메칠이오논,",
+       "y": 925
+      },
+      {
+       "conf": 0.996,
+       "text": "제라니올,쿠마린,하이드록시시트로넬알,하이드록시이소헥실3-사이클로헥센카복스알데하이드",
+       "y": 952
+      },
+      {
+       "conf": 0.994,
+       "text": "기타물질:1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타[g]-2-벤조피란",
+       "y": 975
+      }
+     ],
+     "y0": 1647,
+     "y1": 2827
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "error": "as_given: HTTP 404",
+   "host": "seller",
+   "link": "https://img.aronica.net/brandstory.jpg",
+   "status": "gone"
+  }
+ ],
+ "key": "chouxcandles:naver:500174043:12669131693",
+ "links_sha256": "ee53e4c360c302d4cbdefe01c4ef4ab3286bbf4656ee2fd823dc4fd867797a08",
+ "product_id": "12669131693",
+ "seconds": 48.2,
+ "skipped": [
+  {
+   "link": "https://img.aronica.net/event.jpg",
+   "rule": "boilerplate_name"
+  },
+  {
+   "link": "https://img.aronica.net/2025/aronica/deo_sachet_01.gif",
+   "rule": "gif_animated"
+  },
+  {
+   "link": "https://img.aronica.net/2025/aronica/deo_sachet_08.gif",
+   "rule": "gif_animated"
+  }
+ ]
+}

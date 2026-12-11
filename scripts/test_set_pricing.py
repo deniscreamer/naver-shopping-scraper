@@ -244,7 +244,8 @@ def test_the_store_gets_the_sets_and_the_warehouse_what_to_buy():
     source = json.loads(large["metafields"][0]["value"])
     assert (source["setCount"], source["unitPriceKrw"], source["priceKrw"]) == (12, 9000, 108000)
     assert source["optionsKo"] == ["빨강", "1번"]                                          # the seller's own, no "Set of"
-    assert out["title"].endswith(", Set of 4, 8 or 12") and "Set of" not in out["seo"]["title"]
+    # the page's SEO title is the title the page shows, its sets whole (2026-12-11: AN.J 11003045789's said "5-Pack")
+    assert out["title"].endswith(", Set of 4, 8 or 12") and out["seo"]["title"] == out["title"]
     assert out["descriptionHtml"] == "<p>You receive 4, 8 or 12 pieces, as you choose under Set Size.</p><p>Text.</p>"
     assert S.sizes_of(out) == [4, 8, 12]
     assert sweep.text_of(out["descriptionHtml"]) == ["Text."]             # sweep judges the model's text alone
@@ -467,3 +468,73 @@ def test_the_order_record_names_a_folded_options_choices():
     sources = [json.loads(v["metafields"][0]["value"]) for v in out["variants"]]
     assert sources and all(s["foldedKo"] == folded and s["naverVariantId"] is None for s in sources)
     assert "foldedKo" not in json.loads(_payload(extras=False)["variants"][0]["metafields"][0]["value"])
+
+
+@pytest.mark.parametrize("pack, intro, want", [
+    # Aronica 8040609844, sold 10, 20 or 30: the sentence that counts the Naver unit goes
+    (1, "Aronica Scented At Flower Market Wardrobe Sachet 18g is a hanging air freshener for wardrobes. The pack "
+        "contains 1 sachet.", "Aronica Scented At Flower Market Wardrobe Sachet 18g is a hanging air freshener for "
+        "wardrobes."),
+    # Aronica 8040611055: "a single" piece under sets of 10, 20 or 30
+    (1, "Aronica Cedarwood Scented Sachet 18g is a single scented sachet for closets and indoor spaces.",
+        "Aronica Cedarwood Scented Sachet 18g is a scented sachet for closets and indoor spaces."),
+    # AN.J 11003045789, a 5-pack sold 15, 30 or 45
+    (5, "AN.J Large Cotton Scented Sachet 5-Pack contains 5 scented sachets for indoor spaces.",
+        "AN.J Large Cotton Scented Sachet is a scented sachet for indoor spaces."),
+    (5, "AN.J Cozy Perfumed Sachet is an indoor air freshener. Each pack holds 5 pieces.",
+        "AN.J Cozy Perfumed Sachet is an indoor air freshener."),
+    (5, "The PRESH Flower Shop Mini Scented Sachet 8gx5 5-Pack contains 5 mini scented sachets.",
+        "The PRESH Flower Shop Mini Scented Sachet 8g is a mini scented sachet."),                # 11489761520
+    (2, "Aronica Solid Wardrobe Deodorizer 40G 2-Pack is a solid deodorizing sachet. Each pack contains 2 pieces.",
+        "Aronica Solid Wardrobe Deodorizer 40G is a solid deodorizing sachet."),                   # 12669131693
+    (3, "PRESH Small Soy Scented Candles 60 g 3-Pack contains 3 candles per pack.",
+        "PRESH Small Soy Scented Candles 60 g is a candle."),                                      # 7738242337
+    (2, "PRESH Christmas Soy Candle Set is a set of two 60 g scented soy candles in small steel cans.",
+        "PRESH Christmas Soy Candle Set is a 60 g scented soy candle in small steel cans."),        # 7738693152
+    # the pack's count goes, what follows it stays (Pray 5866192445, Dear My Candle 13842313244)
+    (2, "Pray Light Jar Candle is a jar candle. One pack holds 2 candles of 198 g each, and the scent is chosen for "
+        "each candle.", "Pray Light Jar Candle is a jar candle. The scent is chosen for each candle."),
+    (2, "Each candle comes in its own box, and one order brings 2 candles.", "Each candle comes in its own box."),
+    # a count that is not the pack's stays: 6 sachets is not a pack of 15
+    (15, "Each pack contains 6 sachets.", "Each pack contains 6 sachets."),
+    (1, "It comes in three scents: Rose, Musk or Cotton.", "It comes in three scents: Rose, Musk or Cotton."),
+])
+def test_the_intro_under_sets_of_pieces_speaks_of_one_piece(pack, intro, want):
+    """2026-12-11, the Home Scents pilot of 30: "You receive 15, 30 or 45 pieces" above "AN.J Large Cotton Scented
+    Sachet 5-Pack contains 5 scented sachets" (11003045789), above "The pack contains 1 sachet." (8040609844) and "is a
+    single scented sachet" (8040611055): the intro's own count of the Naver unit goes, the rest stays."""
+    rest = "\n<h3>Highlights</h3>\n<ul>\n<li>Made in Korea.</li>\n</ul>"
+    assert S.piece_intro(f"<p>{intro}</p>{rest}", pack) == f"<p>{want}</p>{rest}"
+
+
+def test_an_intro_of_only_the_pack_count_goes_whole():
+    assert S.piece_intro("<p>Each pack holds 5 pieces.</p>\n<h3>Highlights</h3>", 5) == "<h3>Highlights</h3>"
+    assert S.piece_intro("", 5) == "" and S.piece_intro("<h3>H</h3>", 5) == "<h3>H</h3>"
+
+
+def test_the_payload_under_sets_drops_the_packs_count_and_its_seo_title_has_the_sets():
+    """Only a product sold in sets of pieces: its intro, and its SEO title from the final title (AN.J 11003045789's
+    SEO title was "AN.J Large Cotton Scented Sachet 5-Pack, 9 Scents" above "..., Set of 15, 30 or 45")."""
+    prepared, translated, placement = _product(extras=False)[:3]
+    key = "chouxcandles:naver:100:557"
+    prepared = {**prepared, "key": key, "source": {**prepared["source"], "category_id": "50003356"}}   # Home Scents
+    unit = candle(9000, 250, (90, 90, 90))["variants"][0]
+    prepared["product"] = {**prepared["product"], "delivery": {"fee_type": "PAID", "base_fee": 3000}, "variants": [
+        {**v, "price_krw": 9000, "package": unit["package"]} for v in prepared["product"]["variants"]]}
+    intro = "<p>The candle is a single scented candle. The pack contains 1 candle.</p>"
+    out = sp.product_input(prepared, {**translated, "key": key}, placement, SHOP, "L", [], description_html=intro)
+    assert out["descriptionHtml"] == ("<p>You receive 3, 6 or 9 pieces, as you choose under Set Size.</p>"
+                                      "<p>The candle is a scented candle.</p>")
+    assert out["seo"]["title"] == out["title"] and out["title"].endswith(", Set of 3, 6 or 9")
+    # a candle (LEAF) keeps its intro: piece_intro reads only the home scents yet ("is a container candle. They are")
+    candles = sp.product_input({**prepared, "source": {**prepared["source"], "category_id": LEAF}},
+                               {**translated, "key": key}, placement, SHOP, "L", [], description_html=intro)
+    assert candles["descriptionHtml"].endswith(intro) and candles["seo"]["title"] == candles["title"]
+    # a long title: its own words are cut, the sets stay whole
+    own, sets = S.title_parts("Very Long " * 12 + "Candle", (4, 8, 12))
+    assert sets == ", Set of 4, 8 or 12" and own + sets == S.title("Very Long " * 12 + "Candle", (4, 8, 12))
+    seo = sp.fit_title(own, sp.SEO_TITLE_MAX - len(sets)) + sets
+    assert len(seo) <= sp.SEO_TITLE_MAX and seo.endswith(", Set of 4, 8 or 12")
+    # a shop without sets: the description and the SEO title as before
+    golf = sp.product_input(*_product(extras=False)[:3], policy("fairwardgolf"), "L", [], description_html=intro)
+    assert golf["descriptionHtml"] == intro and golf["seo"]["title"] == sp.fit_title(golf["title"], sp.SEO_TITLE_MAX)

@@ -523,6 +523,9 @@ Code: `transform.options_and_variants`.
   fleece one slim 5979440160); "와이드 밴딩" a wide waistband on a straight leg (6689446962); "면" with a 소재 row of
   폴리에스테르, 나일론 (8269563762); "HG1712 HG1713 HG1715" with HG1713 / HG1715 sold (8772595840); "25 FW",
   "2026년 SS시즌", "인기 BEST", "2스타일", "3XL", "30-46size". `translate.garment_title` (strip), `TITLE_SIZE_RUN`.
+- A home scent title counting the scents on offer ("[4+1] ... 사쉐 ... 8가지 향", AN.J 13719993892, 12580517003,
+  12334073986; 2026-12-11) while its 향기 axis sells 9: the seller kept the title when a scent was added. The
+  English count is the axis's (`translate.title_scent_count`, `home_scent_clean`; TRANSLATION.md "Decisions").
 - A letter marker before every option value, "A:그레이" / "B:레드" (PGM 12276073493, 2026-11-27): stripped when every value has one and the letters run A, B, C ... (`transform._unnumbered`).
 - Stand bags: the option named with the shop keyword 캐디백 / 골프백 / 스탠드백 over colour values (Bushnell 13822857342) is a colour axis; the seller's item number in every value when the name marks 상품 번호 ("Navy / Single (3295)", 13454840028) is dropped from the shown value; a colour axis of bare numbers 01-06 (PGM 6035160323) holds the product `option_values_unnamed` (2026-11-27).
 - A candle title offering N colours with no option at all ("글로우캔들 - 4컬러", Honey Flamingo 10525455038; the colours

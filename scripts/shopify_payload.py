@@ -20,7 +20,9 @@ The owner's rules:
   2026-11-09: the site opens buying later); `available` in the variant's fairwardgolf.source says which it is.
 - A seller's "1+1" listing repeats one option (two sets, one flex each): an option with the same English name and
   the same values as an earlier one, which no price depends on, is one option (the owner, 2026-11-09).
-- The description from describe.py when there is one, then BATTERY_NOTE when the batteries are taken out (power.py,
+- The description from describe.py when there is one (a product sold in sets of pieces: set_pricing.note_html's "You
+  receive ..." first and the intro's own count of the Naver unit taken out, set_pricing.piece_intro, 2026-12-11), then
+  BATTERY_NOTE when the batteries are taken out (power.py,
   the owner 2026-11-28: removable or of a kind no text tells), then FIRE_STARTER_NOTE when matches or a lighter
   come with it (fire_starters.py, the owner 2026-12-07; describe's own sentence saying so dropped, 2026-12-11), then an apparel size chart; no HS / origin codes, no delivery data as such (the delivery
   is inside the price; the variant's fairwardgolf.price says how), no facts, no gender metafield
@@ -44,7 +46,7 @@ import set_pricing
 from fire_starters import removed as fire_removed
 from power import batteries_removed as power_removed
 from review_clean import cut_english
-from shop_pricing import Policy, PriceError, money
+from shop_pricing import CHOUX_HOME_SCENTS, Policy, PriceError, money
 from transform import text_id
 
 VERSION = "payload/10"                         # bump on a change of what this module builds: every product is sent again
@@ -889,7 +891,12 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
     variants = _variants({**prepared, "product": sold}, options, values_en, pricing, location_id)
     set_sizes = set_pricing.sizes_of({"variants": variants})
     sets_of_sets = set_pricing.seller_set(product) and set_pricing.pack_of(sold) == 1
+    if set_sizes and not sets_of_sets and str(prepared["source"].get("category_id")) in CHOUX_HOME_SCENTS:
+        # sets of pieces of a home scent: the intro speaks of one piece, the note above counts (2026-12-11; the
+        # candles' intros not yet: "is a container candle. They are ..." read wrong, the review of piece_intro)
+        description_html = set_pricing.piece_intro(description_html, set_pricing.pack_of(sold))
     description_html = set_pricing.note_html(set_sizes, seller_set=sets_of_sets) + description_html
+    own_title, sets_title = set_pricing.title_parts(title, set_sizes, sets_of_sets, set_pricing.pack_of(sold))
     personal, (extra, extra_all, must) = personalization(prepared, en), addons(prepared, en, pricing)
     for r in product.get("reviews") or []:
         en("review", r.get("text_ko"))
@@ -960,12 +967,13 @@ def product_input(prepared: dict[str, Any], translated: dict[str, Any], placemen
             "mergedKo": sizes.get("merged") or {}, "chartCm": (sizes.get("chart") or {}).get("rows") or []})})
         description_html += apparel_sizes.chart_html(sizes, section_en=lambda ko: _value(en("option_value", ko)))
     return {
-        "title": set_pricing.title(title, set_sizes, sets_of_sets, set_pricing.pack_of(sold)), "handle": handle_override or handle(title, brand), "vendor": brand,
+        "title": own_title + sets_title, "handle": handle_override or handle(title, brand), "vendor": brand,
         "productType": product_type, "tags": tags, "status": "ACTIVE",    # 2026-11-16: publish_one sets the
                                                                     # status it sends (draft first); output with ACTIVE
         "descriptionHtml": description_html,
-        "seo": {"title": fit_title(title, SEO_TITLE_MAX), "description": ""},            # the site's <title> (2026-11-09: "Fairward Golf |
-                                                                     # Fairward Golf" on every product page)
+        # the site's <title> (2026-11-09: "Fairward Golf | Fairward Golf" on every product page): the title the page
+        # shows, its sets kept whole (2026-12-11: AN.J 11003045789's said "5-Pack" above "Set of 15, 30 or 45")
+        "seo": {"title": fit_title(own_title, SEO_TITLE_MAX - len(sets_title)) + sets_title, "description": ""},
         "productOptions": options, "variants": variants, "files": files, "metafields": metafields,
     }
 

@@ -1616,3 +1616,71 @@ def test_a_shop_may_have_its_own_base_prompt():
 def test_a_candles_numbers_are_no_sizes_lofts_or_pieces(ko, out):
     """50003353, 2026-12-03: a scent's number, a temperature, a choice of scents."""
     assert sanitize("option_value", ko, "Choux Candles", "50003353") == out
+
+
+# ---- the Home Scents review (chouxcandles, 2026-12-11): the scent count, the units' case -------------------------
+
+AN_J_SCENTS = ["피오니작약", "끌로에", "사려니숲", "아쿠아키스", "우드세이지", "버베나", "레몬라임", "클린코튼", "시나몬"]
+
+
+def _home_scent(title, options, category="50002682", brand="안제이"):
+    p = small(options=[{"name_ko": n, "values_ko": list(v)} for n, v in options], title=title, brand=brand)
+    return {**p, "key": "chouxcandles:naver:100242545:1", "source": {"category_id": category}}
+
+
+def test_a_home_scents_scent_count_is_its_scent_options(tmp_path):
+    """AN.J 13719993892 "[4+1] 실버 메탈릭 퍼퓸 사쉐 실내 방향제 8가지 향 ..." sells 9 scents (향기) and went out "AN.J
+    Silver Metallic Scented Sachet 5-Pack, 8 Scents" (also 12580517003, 12334073986)."""
+    title = "[4+1] 실버 메탈릭 퍼퓸 사쉐 실내 방향제 8가지 향 탈취제 냄새 습기 제거 차량용"
+    p = _home_scent(title, [("향기", AN_J_SCENTS)])
+    item = _title_item(T.plan(p, dicts(tmp_path), {}, "Choux Candles")[2])
+    assert item["scents"] == 9 and "'9 Scents', never another count" in item["context"]
+    ask = lambda en: T.verify([item], json.dumps({"items": [{"id": item["id"], "en": en}]}))     # noqa: E731
+    _, failed = ask("AN.J Silver Metallic Scented Sachet 5-Pack, 8 Scents")
+    assert "the scent count: the Scent option sells 9 scents: write '9 Scents', not 8 Scents" in failed[0]["problems"]
+    for en in ("AN.J Silver Metallic Scented Sachet 5-Pack, 9 Scents", "AN.J Silver Metallic Scented Sachet 5-Pack"):
+        assert ask(en)[1] == []                       # the title's 8 is freed from the number check
+    # a title kept from before is set to the axis's count with no model (translate --offline)
+    old = "AN.J Silver Metallic Scented Sachet 5-Pack, 8 Scents"
+    out = T.translate_product(p, dicts(tmp_path), {(p["key"], item["id"]): old}, "Choux Candles", None, "t")
+    assert out.record["en"][item["id"]] == "AN.J Silver Metallic Scented Sachet 5-Pack, 9 Scents"
+    # 13882190135 says 8 over 8 values: unchanged
+    eight = _home_scent(title, [("향기", AN_J_SCENTS[:8])])
+    out = T.translate_product(eight, dicts(tmp_path), {(eight["key"], item["id"]): old}, "Choux Candles", None, "t")
+    assert out.record["en"][item["id"]] == old
+
+
+@pytest.mark.parametrize("category, options, title_en, out", [
+    # one scent sold: no count
+    ("50002682", [("향 선택", ["피오니작약"])], "AN.J Scented Sachet, 8 Scents", "AN.J Scented Sachet"),
+    # a pick of two scents (향기 선택 1 / 2): not one axis, as kept
+    ("50002682", [("향기 선택 1", AN_J_SCENTS), ("향기 선택 2", AN_J_SCENTS)], "AN.J Scented Sachet, 8 Scents",
+     "AN.J Scented Sachet, 8 Scents"),
+    # no scent axis: as kept
+    ("50002682", [("컬러", ["레드", "블루"])], "AN.J Scented Sachet, 8 Scents", "AN.J Scented Sachet, 8 Scents"),
+    # the candles' leaf and golf: never
+    ("50003353", [("향기", AN_J_SCENTS)], "AN.J Candle, 8 Scents", "AN.J Candle, 8 Scents"),
+    ("50002788", [("향기", AN_J_SCENTS)], "AN.J Sachet, 8 Scents", "AN.J Sachet, 8 Scents"),
+])
+def test_the_scent_count_only_over_one_home_scent_axis(tmp_path, category, options, title_en, out):
+    p = _home_scent("[4+1] 레이스 면 사쉐 8가지 향", options, category)
+    tid = text_id("title", p["product"]["title_ko"])
+    got = T.translate_product(p, dicts(tmp_path), {(p["key"], tid): title_en}, "Choux Candles", None, "t")
+    assert got.record["en"][tid] == out
+
+
+def test_a_home_scents_units_are_lower_case(tmp_path):
+    """Aronica 12669131693 went out "Aronica Solid Wardrobe Deodorizer 40G 2-Pack", its option "Scent, 40G 2P Set"."""
+    assert T.unit_case("Aronica Solid Wardrobe Deodorizer 40G 2-Pack") == "Aronica Solid Wardrobe Deodorizer 40g 2-Pack"
+    assert T.unit_case("Diffuser Refill 100ML, 1.5 KG, 5Mg") == "Diffuser Refill 100ml, 1.5 kg, 5mg"
+    for kept in ("Room Spray 1L", "G440 Driver", "40GX3", "Size 40g", "v1.5G"):     # a litre, codes, as written
+        assert T.unit_case(kept) == kept
+    p = _home_scent("아로니카 고체 옷장 탈취제 40g 2P", [("40g 2P세트", ["라벤더", "코튼"])], brand="아로니카")
+    title, name = text_id("title", p["product"]["title_ko"]), text_id("option_name", "40g 2P세트")
+    store = {(p["key"], title): "Aronica Solid Wardrobe Deodorizer 40G 2-Pack", (p["key"], name): "Scent, 40G 2P Set"}
+    en = T.translate_product(p, dicts(tmp_path), dict(store), "Choux Candles", None, "t").record["en"]
+    assert en[title] == "Aronica Solid Wardrobe Deodorizer 40g 2-Pack" and en[name] == "Scent, 40g 2P Set"
+    # golf keeps its English as it is ("46G" shafts: 11 live texts)
+    golf = {**p, "source": {"category_id": "50002788"}}
+    en = T.translate_product(golf, dicts(tmp_path), dict(store), "Choux Candles", None, "t").record["en"]
+    assert en[title] == "Aronica Solid Wardrobe Deodorizer 40G 2-Pack" and en[name] == "Scent, 40G 2P Set"

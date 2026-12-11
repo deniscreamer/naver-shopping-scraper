@@ -1,8 +1,16 @@
 {
  "format": "dictionary/1",
  "kind": "spec_value",
- "backed_up": "2026-12-11T11:47:10Z",
+ "backed_up": "2026-12-11T15:04:28Z",
  "entries": {
-  "국산": "South Korea"
+  "국산": "South Korea",
+  "아로마인센스": "Aroma Incense",
+  "왁스타블렛": "Scented Wax Tablet",
+  "유통기한이 10개월 이상 남은 제품으로 발송해드립니다.": "Ships with at least 10 months remaining before expiration.",
+  "이탈리아": "Italy",
+  "이탈리아산": "Made in Italy",
+  "제조연월: 별도표시 유통기한: 해당없음": "Manufacture Date: Marked Separately; Expiration Date: N/A",
+  "필라형": "Pillar",
+  "해당없음": "Not Applicable"
  }
 }
