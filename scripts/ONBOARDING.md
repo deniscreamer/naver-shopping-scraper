@@ -291,7 +291,7 @@ only: no price or pricing digest moved, no product sent again). All 15 categorie
 six Naver leaves of solid home fragrance, 50003356, 50000968, 50003357, 50002677, 50002682, 50006997, one section
 `home-scents` (the collection existed), no split, the tab's Christmas and Gifts added (A3); each leaf the candles'
 A2 (paid variants, no paid add-ons, the images read, gift axis and "no choice" out, free choices, maker brand,
-`power_ok=()`, not reviewed); A5 was already the shop's rule in sets (2026-12-06); one job of the six (`together`), the
+`power_ok=()`, not reviewed until the owner's word 2026-12-11 after the pilots of 5 and 30: reviewed=True, 13 activated, 9 withdrawn; ShopNShip takes wax and the solid scents, the owner the same day; with it Sculptural Candles left `draft_leaves`); A5 was already the shop's rule in sets (2026-12-06); one job of the six (`together`), the
 candles not joined. The live probe stopped at a Naver login gate on its first page, so A1 (table version 46, one row
 a leaf, the same numbers, kinds seller_set, sachet, perfume_tag, solid, potpourri, wax_tablet) and the title screen
 (A14: liquids, car-only fresheners (a car-only plaster too, the review of 2026-12-11), warmers and lamps, candles, matches, incense and decor out; the three decor and
@@ -303,7 +303,12 @@ the rows: `PIECE_G` (2, 1500) for the six, a tablet's and a refill's own grams t
 (`transform._OWN_G_NOT_SCENT`), the row's own pack counts and max (`pack`), a walled side no thicker than its walls
 stacked whole (`pack_of`), `listing_lens` reading the price rule from `shop_pricing.priced`; a translation brief a leaf
 (A7). Left out for now: the three wax tablets filed as candles (50003353), incense (ShopNShip), and ShopNShip's "Wax"
-question before the pilot of 30 is activated. The candles' prepared products unchanged (521 of 521).
+question before the pilot of 30 is activated. The candles' prepared products unchanged (521 of 521). After the nine
+withdrawn of 2026-12-11 (the owner: "Убираем из продажи такие товары"): a kit shipping a liquid (a free or included oil
+vial), a car freshener (a vent clip in the kit; 차꾸미기 / 주차번호판 titles) and dried plants sold as the product are
+held `not_solid` or screened (TRANSFORM.md); a home scent of three free options folds one into a text field so Set
+Size fits ("Давай", PRICE.md "Sets"); Aronica's "15g, 6개" is six sachets (the owner's word). Moved: 9 of 30 held
+(Ion 3, Toanne 3, Allure 2, AN.J 1), the candles and golf unchanged.
 
 ### Learned on the first new category (50002787, 2026-11-11)
 

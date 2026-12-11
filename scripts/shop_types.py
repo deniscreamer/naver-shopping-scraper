@@ -73,6 +73,9 @@ class _PreparedVariantNative(TypedDict, total=False):
     pack: PreparedPack                 # a multi-pack variant (2026-11-28): its package is n pieces' (a piece row)
     simple_ko: list[dict[str, str]]    # the seller's SIMPLE choices this variant is ([{group, value}], as written;
                                        # CategoryRules.free_choices, 2026-12-08): the owner picks them on Naver
+    folded_ko: list[dict[str, Any]]    # a home scent's options folded into the buyer's text fields ([{group, values}],
+                                       # the values on sale; transform.fold_free_options, 2026-12-11): the variant
+                                       # names no one Naver variant, the owner picks the buyer's value on Naver
 
 
 class PreparedVariant(_PreparedVariantNative):

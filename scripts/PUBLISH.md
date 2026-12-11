@@ -218,6 +218,9 @@ The owner's rules (`shopify_payload.py`):
   2026-12-08 (`configurationBlocksPurchase`): a product with `required_selections`, or a required personalization
   field, shows no add-to-cart at all, no cart path carries the input yet; so a seller's free scent or colour is sold
   as variants instead (TRANSFORM.md "Free choices"), its Naver pick in the variant's `source.simpleKo`.
+  A home scent's option folded into a required text field (2026-12-11, TRANSFORM.md) lists the buyer's choices in
+  the variant's `source.foldedKo` ([{group, values}]); by the read above such a product shows no add-to-cart until the
+  site carries a required field's input.
 - **Reviews**: a review the cleaning cut mid-sentence and the English ends on "and" is closed ("Lightweight.").
   Text-field labels take one wording ("(e.g., John Doe)").
 - **Reviews**: a sentence of the English about the price or the value, or naming another platform or a buying

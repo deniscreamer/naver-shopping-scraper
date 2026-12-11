@@ -517,7 +517,8 @@ PACK_CHAIN = re.compile(r"(?<![\d+])1(?:\s*\+\s*1){2,4}(?![\d+])")
 # a row's own count words (its optional `pack` block, `words`; 2026-12-11, Choux Home Scents: the sellers of sachets,
 # tags and tablets write the count as the candles' sellers do not): light_g a one-digit weight's count ("8gx5개" Presh
 # 11489761520, "3g, 5개" Lumie 12305565236), comma_g a comma between the weight and its count (", 15g, 6개" Aronica
-# 9031140868), p a count in P ("40G 2P세트" 12669131693, "15P"; never "2PSET", "3Pcs", "2PM": a letter after the P)
+# 9031140868; the owner 2026-12-11: Aronica's "15g, 6개" is six sachets a unit, 10759741529 / 9031139890 / 9031139591
+# sold by the pack of 6, sets of 18 / 36 / 54), p a count in P ("40G 2P세트" 12669131693, "15P"; never "2PSET", "3Pcs", "2PM": a letter after the P)
 PACK_ROW_WORDS: dict[str, re.Pattern[str]] = {
     "light_g": re.compile(r"(?<![\d.,])\d(?:\.\d+)?\s*(?:g|ml)\s*(?:[x×*]\s*(\d{1,2})(?!\d)\s*(?:개|ea|pcs?|p(?![a-z]))?"
                           r"|,?\s*(\d{1,2})\s*개(?![가-힣A-Za-z]))", re.I),

@@ -873,7 +873,6 @@ HOME_SCENTS = ("50003356", "50000968", "50003357", "50002677", "50002682", "5000
 
 @pytest.mark.parametrize("category, title, code", [
     # kept: plaster, wax tablets, sachets, paper tags, potpourri, solids, whose keywords may name a diffuser or a car
-    ("50003356", "충성곰돌이 커플 석고방향제 군인선물 답례품 신차 주차번호판 디퓨저 무료선물포장 진급 승진", None),
     ("50003356", "르미에 에테르 퍼퓸 사쉐 옷장 차량용 방향제 종이디퓨저 선물 향기 8종 15g 2개", None),
     ("50003356", "르미에 아이엠퍼퓸택 종이 방향제 2개 실내용 차량용 걸이형 냄새제거 페이퍼 디퓨저", None),
     ("50003356", "[10+1] 사쉐방향제 샤쉐 퍼퓸샤쉐 방향제 향수 향 15g 18g 신발장 서랍장", None),
@@ -903,6 +902,14 @@ HOME_SCENTS = ("50003356", "50000968", "50003357", "50002677", "50002682", "5000
     ("50003356", "눈사람 석고방향제 차량용방향제 클린코튼 퇴사 개업 연말선물 크리스마스답례품", "title:car_freshener"),  # 13907753327
     ("50003356", "[1+1] 차량용고체방향제 차량고체방향제 200g 자동차 실내용 냄새제거", "title:car_freshener"),  # 12662963535
     ("50003356", "차량용 석고방향제 송풍구 클립", "title:car_freshener"),
+    # a car decoration (the owner 2026-12-11: Allure 12167547213 withdrawn, its plasters ship with a vent clip)
+    ("50003356", "충성곰돌이 커플 석고방향제 군인선물 답례품 신차 주차번호판 디퓨저 무료선물포장 진급 승진",
+     "title:car_freshener"),                                                                       # 11554783328
+    ("50003356", "액막이 명태 북어 석고방향제 차꾸미기 주차번호판 신차선물 답례품 돌잔치 결혼식 퇴사", "title:car_freshener"),
+    # dried plant material sold as the product (the owner 2026-12-11: AN.J 4466842492 withdrawn); decorated solids stay
+    ("50000968", "벌레퇴치 시나몬스틱 계피 천연방향제 모기기피 가랜드 실내 방향제", "title:dried_plant"),      # 4466842492
+    ("50003356", "벌레퇴치 시나몬 가든 글라스 SET 천연 계피 실내 방향제 습기제거 공기정화 집들이 선물", "title:dried_plant"),
+    ("50003356", "시나몬스틱 장식 석고방향제", None),
     ("50003357", "캔들워머 왁스 타블렛", "title:warmer_lamp"),
     ("50003357", "프레이 캔들워머용 할로겐전구 5개 220V 35W", "title:warmer_lamp"),
     ("50003357", "에인디 아르볼 캔들워머 블랙 우드 타이머 100% 아로마 리얼 유칼립투스 캔들460g 세트", "title:warmer_lamp"),
@@ -916,7 +923,9 @@ HOME_SCENTS = ("50003356", "50000968", "50003357", "50002677", "50002682", "5000
     ("50006997", "돌잔치 답례품 수건 세트", "title:no_scent_word"),
 ])
 def test_home_scents_take_solid_home_fragrance_only(category, title, code):
-    """Read on the 193 saved titles of the six leaves (research/home-scents): 74 kept, 119 out, no fit out."""
+    """Read on the 193 saved titles of the six leaves (research/home-scents): 74 kept, 119 out, no fit out. The
+    owner's word of 2026-12-11 (car decoration, dried plants): 6 more of the 129 saved titles found again out, Allure's
+    four plasters and AN.J's two cinnamon sets."""
     assert title_rule(title, title_rules(category)) == code
 
 
@@ -946,7 +955,7 @@ def test_the_six_home_scent_leaves_are_one_job():
         assert sorted([leaf, *together(leaf)]) == sorted(HOME_SCENTS)
         assert "50003353" not in together(leaf)
         codes = [r["code"] for r in title_rules(leaf)]
-        assert codes[:7] == ["liquid", "not_solid", "car_freshener", "warmer_lamp", "candle", "fire_starter",
-                             "not_a_scent"]
-        assert (codes[7:] == ["no_scent_word"]) == (leaf in ("50000968", "50003357", "50006997"))
+        assert codes[:8] == ["liquid", "not_solid", "car_freshener", "warmer_lamp", "candle", "fire_starter",
+                             "not_a_scent", "dried_plant"]
+        assert (codes[8:] == ["no_scent_word"]) == (leaf in ("50000968", "50003357", "50006997"))
     assert together("50003353") == []

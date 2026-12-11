@@ -565,6 +565,81 @@ def _free_service_axis(name: str, keep: list[int], i: int, rows: list[dict[str, 
     return True
 
 
+# 2026-12-11, the owner ("Давай", the Home Scents pilot of 30): a home scent of three seller options fills Shopify's
+# three, so it had no room for our Set Size option and sold one piece as listed (set_pricing._as_listed), its goods
+# 3-6 % of the price (Ion 5200183412 design x scent x ribbon, Allure 12095064312 type 4 x colour 3 x scent 10). Its
+# free axis (every value at one price for each tuple of the others) with the fewest values (a tie: the later axis, the
+# seller's main choice comes first) becomes a required text field the buyer fills in, its name the label and its
+# values listed in the placeholder; then, while the variants leave room for fewer than the ladder's three sizes (more
+# than 100 // 3), the next one, so every pair stays and the ladder fits whole. Home Scents leaves only (`set_rule` and
+# SCENT_PIECES; the candles and golf unchanged); options_and_variants keeps every pair of such a product (no cap) and
+# prepare folds after shared_title_rules (a random or made-to-order value left out first). A folded variant names
+# no one Naver variant (naver_variant_id None, its stock the page's) and says what the buyer picks from (folded_ko:
+# the source metafield's foldedKo, the owner picks the buyer's on Naver; note axis_folded_to_text). The placeholder
+# lists the values on sale (one sold out on every variant left out) while the Korean stays within
+# FOLD_PLACEHOLDER_KO, then "외 N종" (translate.LIMITS text_placeholder is 80 in English, about twice the Korean;
+# the code review 2026-12-11: Ion 5200183412's six ribbon bears were 53 Korean, about 110 English, never
+# translated). Nothing folded, or still more than the cap: _capped as any product, every value kept.
+FOLD_PLACEHOLDER_KO = 32
+# Off (2026-12-11): a required text field shows no add-to-cart on the site yet (PUBLISH.md "personalization"), so a
+# folded product could not be bought; on once the site carries the field to the cart (the owner's word)
+FOLD_ON = False
+
+
+def _fold_placeholder(values: Sequence[str]) -> str:
+    """The values joined while the text stays within FOLD_PLACEHOLDER_KO, then "외 N종" for the rest."""
+    shown: list[str] = []
+    for k, v in enumerate(values):
+        rest = len(values) - k - 1
+        if len(" / ".join([*shown, v]) + (f" 외 {rest}종" if rest else "")) > FOLD_PLACEHOLDER_KO and shown:
+            return " / ".join(shown) + f" 외 {len(values) - k}종"
+        shown.append(v)
+    return " / ".join(shown)
+def _free_axis(variants: Sequence[Mapping[str, Any]], k: int) -> bool:
+    """Option k costs nothing: for each tuple of the other options its variants are at one price."""
+    prices: dict[tuple[str, ...], set[Any]] = {}
+    for v in variants:
+        opts = list(v.get("options_ko") or [])
+        prices.setdefault(tuple(opts[:k] + opts[k + 1:]), set()).add(v.get("price_krw"))
+    return all(len(p) == 1 for p in prices.values())
+
+
+def fold_free_options(ov: dict[str, Any], rungs: int) -> list[PreparedPersonalization]:
+    """A home scent's free options folded into required text fields (the comment above; `ov` in place: its options and
+    variants, per remaining tuple its first variant, available when any of the tuple is) -> the fields, in the order
+    folded. Run after shared_title_rules, so a random or made-to-order value is already left out (not listed)."""
+    fields: list[PreparedPersonalization] = []
+    while True:
+        options, variants = ov["options"], ov["variants"]
+        varying = [k for k, o in enumerate(options) if len(o.get("values_ko") or []) > 1]
+        if not (len(varying) >= SHOPIFY_MAX_OPTIONS if not fields
+                else len(variants) > SHOPIFY_MAX_VARIANTS // max(1, rungs)):
+            return fields
+        free = [k for k in varying if _free_axis(variants, k)]
+        if not free:
+            return fields
+        k = min(free, key=lambda j: (len(options[j]["values_ko"]), -varying.index(j)))
+        groups: dict[tuple[str, ...], list[dict[str, Any]]] = {}
+        for v in variants:
+            opts = list(v.get("options_ko") or [])
+            groups.setdefault(tuple(opts[:k] + opts[k + 1:]), []).append(v)
+        name = str(options[k]["name_ko"])
+        on_sale = [str(x) for x in options[k]["values_ko"]
+                   if any(v.get("available") is not False and list(v.get("options_ko") or [])[k] == x for v in variants)]
+        on_sale = on_sale or [str(x) for x in options[k]["values_ko"]]
+
+        def merged(t: tuple[str, ...], g: list[dict[str, Any]]) -> dict[str, Any]:
+            values = [str(list(v.get("options_ko") or [])[k]) for v in g
+                      if v.get("available") is not False] or [str(list(v.get("options_ko") or [])[k]) for v in g]
+            return {**g[0], "options_ko": list(t), "available": any(v.get("available") for v in g),
+                    "naver_variant_id": None if len(g) > 1 else g[0].get("naver_variant_id"),
+                    "folded_ko": [*(g[0].get("folded_ko") or []), {"group": name, "values": list(dict.fromkeys(values))}]}
+        ov["variants"] = [merged(t, g) for t, g in groups.items()]
+        ov["options"] = options[:k] + options[k + 1:]
+        fields.append({"label_ko": name, "required": True, "max_length": None,
+                       "placeholder_ko": _fold_placeholder(on_sale)})
+
+
 def _drop_no_choice(names: list[str], keep: list[int], rows: list[dict[str, Any]], paid_addons: bool = False) \
         -> tuple[list[int], list[dict[str, Any]], str | None]:
     """Axis indexes to keep, the rows left once the "no choice" values are gone, and what went (note
@@ -759,6 +834,17 @@ def _axis_name(name: str) -> str:
     name = _tidy(_PACKAGING_NOTE_RE.sub(" ", name)) or name              # "(쇼핑백 랜덤 출고)" (2026-11-30)
     name = _tidy(_PROMO_NOTE_RE.sub(" ", name)) or name                  # "(2개 이상 구매시 할인)" (2026-12-11)
     return _CHOOSE_TAG_RE.sub("", name) or name
+
+
+def _capped_variants(variants: list[dict[str, Any]], cap: int, every_value: bool = True) -> list[dict[str, Any]]:
+    """_capped over prepared variants (options_ko, price_krw, available), their order kept (fold_free_options)."""
+    options = [[str(x) for x in v.get("options_ko") or []] for v in variants]
+    rows: list[dict[str, Any]] = [{"options": o, "price": v.get("price_krw"), "is_available": v.get("available"),
+                                   "_i": i} for i, (v, o) in enumerate(zip(variants, options))]
+    width = max((len(o) for o in options), default=0)
+    axes = [a for a in range(width) if len({_tidy(o[a]) for o in options}) > 1]
+    keep = {r["_i"] for r in _capped(rows, axes, cap, every_value)}
+    return [v for i, v in enumerate(variants) if i in keep]
 
 
 def _capped(rows: list[dict[str, Any]], axes: list[int], cap: int,
@@ -1638,6 +1724,15 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
     if any(names[i] in free_crossed for i in varying):   # a free choice still an axis (not a wrapping dropped):
         cap = max(cap, SHOPIFY_MAX_VARIANTS)       # every pair kept up to Shopify's 100: such a product's sets are
                                                    # fewer sizes (set_pricing.sizes), never fewer choices
+    category_id = str((specs.get("category") or {}).get("id"))
+    fold_rungs, fold_cap = None, None
+    if FOLD_ON and len(varying) >= SHOPIFY_MAX_OPTIONS and category_id in SCENT_PIECES \
+            and (scent_sets := set_rule(rules.shop.value, category_id)) \
+            and any(_free_axis([{"options_ko": [r["options"][i] for i in varying], "price_krw": r["price"]}
+                                for r in rows], k) for k in range(len(varying))):
+        # a home scent of three options with a free one: folded in prepare (fold_free_options, 2026-12-11), every
+        # pair kept until then
+        fold_rungs, fold_cap, cap = max(len(x) for x in scent_sets.ladders), cap, max(cap, len(rows))
     if len(rows) > cap:                            # more than the shop sells: the first ones, every value kept
         capped = f"{len(rows)} -> {cap}"
         rows = _capped(rows, varying, cap, rules.cap_every_value)
@@ -1731,7 +1826,7 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
             "variants": variants, "held": held, "skipped_paid": skipped, "duplicate_values": duplicate,
             "capped": capped, "axes_repeated": repeated, "slot_rows": slots, "gift_axes": gifts, "no_choice": no_choice,
             "free_choices": [_tidy(names[i]) for i in free_axes],
-            "fire_rows": fire_rows,
+            "fire_rows": fire_rows, "fold_rungs": fold_rungs, "fold_cap": fold_cap,
             "slot_axes": [k for k, i in enumerate(axes) if i in slot_axes], "left_out": left_out,
             "left_out_values": left_out_values,
             "mixed_garments": mixed, "model_left_out": model_left_out, "by_owner": by_owner}
@@ -2283,23 +2378,79 @@ _DIFFUSER_RE = re.compile(r"(?<!종이)(?<!페이퍼)(?<!고체)디퓨[저져]")
 _DIFFUSER_LIQUID_RE = re.compile(r"\d\s*ml(?!\s*\(\s*g)|스틱|리드|(?i:reed)", re.I)
 _ML_OR_G_RE = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*ml\s*\(\s*g\s*\)\s*$", re.I)   # 용량 "74ml(g)" (Naver's unit)
 _IMAGE_LABEL_ROW_RE = re.compile(r"^\s*([가-힣·\s]{2,12}?)\s*[/|:：]\s*(.+)$")
+# 2026-12-11, the owner ("Убираем из продажи такие товары", the nine withdrawn that day): a kit that ships a liquid is
+# not sold, a free or included fragrance oil vial too (Toanne 9595899408 / 13165499970 / 13170703338 "제품 2개당 ... 5ml
+# 오일 서비스 1개 제공", Ion 5200183412 / 4385365236 / 4949658506 "장미 방향제 + 5ml리필오일", "√5ml오일기본 구성으로",
+# "동봉된 향 오일을 뿌려 사용합니다", Allure 12167547213 / 12095064312 "구성 : 석고방향제 + 송풍구클립 + 리필오일 5ml"),
+# nor a car freshener (a vent or car clip in the kit: "구성 : 석고방향제 + 송풍구클립", Ion "+차량 클립"), nor dried
+# plant material sold as the product (AN.J 4466842492 "벌레퇴치 시나몬스틱 계피 천연방향제", 13620763184's glass of
+# 시나몬스틱). Read on the description's lines and the images' rows: an oil word with a volume and a kit word, or "동봉된
+# (향 / 리필) 오일"; never an oil "미포함", a paid add-on ("리필오일 5ml (+1,900원)", "[추가구성]", "추가구매"), an ingredient
+# ("라벤더 오일") or usage advice ("남은 향수나 리필 오일 등을", Noo's wax tablets: no volume, no kit word). The plant: in
+# the title or a name row (모델명, 품명, 제품명) without a solid piece's word: dried flowers on a plaster or a wax tablet
+# are the solid piece and stay sold. Measured on the 551 collected lines (2026-12-11): the eight oil kits above, no
+# candle and no other home scent; a candle's "시나몬 스틱 인테리어소품" (6424753128) is no home scent.
+_KIT_OIL_RE = re.compile(r"오일|리필액")
+_KIT_VOLUME_RE = re.compile(r"\d+(?:\.\d+)?\s*m(?:l|ℓ)?(?![a-zA-Z])", re.I)    # "향오일5m": the OCR cut the l
+_KIT_WORD_RE = re.compile(r"구성|동봉|증정|서비스|제공|포함|무료|\+")
+_KIT_ENCLOSED_RE = re.compile(r"동봉(?:된|되어|해)?\s*(?:드리는\s*)?(?:향\s*|리필\s*)?오일")
+_KIT_NOT_RE = re.compile(r"미포함|불포함|포함\s*(?:되지|안|X)|별도|추가\s*구성|추가\s*구매|추가\s*옵션|옵션\s*추가"
+                         r"|\+\s*[\d,]+\s*원|구매\s*가능|판매")
+_CAR_CLIP_RE = re.compile(r"송풍구\s*(?:용\s*)?클립|차량(?:용)?\s*클립")
+_CAR_KIT_RE = re.compile(r"구성|\+")
+_CAR_KIT_NOT_RE = re.compile(r"추가\s*구성|추가\s*구매|추가\s*옵션|\+\s*[\d,]+\s*원|별도")
+_PLANT_RE = re.compile(r"시나몬\s*(?:스틱|망|묶음)|계피\s*(?:스틱|묶음)|통\s*계피|천연\s*계피")
+_PLANT_NAME_LABEL_RE = re.compile(r"모델명|품명|제품명")
+_SOLID_PIECE_RE = re.compile(r"석고|왁스|사쉐|샤쉐|사셰|타블렛|타블릿|퍼퓸택|캔들|향초")
+
+
+def kit_said(text_lines: Sequence[str]) -> str | None:
+    """A home scent's description line or image row saying a liquid or a car clip ships in the kit (the owner
+    2026-12-11, above) -> "a liquid in the kit: <line>" / "a car freshener: <line>", else None."""
+    lines = [re.sub(r"\s+", " ", str(x)).strip() for x in text_lines]
+    for line in lines:
+        if not _KIT_NOT_RE.search(line) and (_KIT_ENCLOSED_RE.search(line) or _KIT_OIL_RE.search(line)
+                                              and _KIT_VOLUME_RE.search(line) and _KIT_WORD_RE.search(line)):
+            return f"a liquid in the kit: {line}"[:200]
+    for line in lines:
+        if _CAR_CLIP_RE.search(line) and _CAR_KIT_RE.search(line) and not _CAR_KIT_NOT_RE.search(line):
+            return f"a car freshener: {line}"[:200]
+    return None
+
+
+def plant_said(name: str, spec_rows: Sequence[Mapping[str, Any]], notice_rows: Sequence[Mapping[str, Any]]) \
+        -> str | None:
+    """Dried plant material sold as the product (the owner 2026-12-11, above): the title or a name row naming
+    cinnamon sticks without a solid piece's word -> "dried plant material: <text>", else None."""
+    names = [("title", name or "")] + [(where, str(r.get("value") or "")) for where, rows in
+                                       (("spec", spec_rows), ("notice", notice_rows)) for r in rows
+                                       if _PLANT_NAME_LABEL_RE.search(re.sub(r"\s+", "", str(r.get("label") or "")))]
+    for where, text in names:
+        if _PLANT_RE.search(text) and not _SOLID_PIECE_RE.search(text):
+            said = re.sub(r"\s+", " ", text).strip()
+            return f"dried plant material: {where}: {said}"[:200]
+    return None
 
 
 def not_solid(spec_rows: Sequence[Mapping[str, Any]], notice_rows: Sequence[Mapping[str, Any]],
-              image_lines: Sequence[str]) -> str | None:
+              image_lines: Sequence[str], text_lines: Sequence[str] = (), name: str = "") -> str | None:
     """A home scent's labelled rows that say it is a liquid or a gel (SCENT_PIECES; held `not_solid`) -> the row, else
-    None. `image_lines`: the description images' rows ("제 형 / 에멀션형(젤형)")."""
+    None. `image_lines`: the description images' rows ("제 형 / 에멀션형(젤형)"); `text_lines`: the description's lines
+    and the images' rows, read for a liquid or a car clip in the kit (kit_said); `name`: the title, read with the name
+    rows for dried plant material (plant_said; both the owner 2026-12-11)."""
     pairs = [(str(r.get("label") or ""), str(r.get("value") or ""), "spec") for r in spec_rows] \
         + [(str(r.get("label") or ""), str(r.get("value") or ""), "notice") for r in notice_rows] \
         + [(m.group(1), m.group(2), "image") for line in image_lines if (m := _IMAGE_LABEL_ROW_RE.match(str(line)))]
     for label, value, where in pairs:
         lab, val = re.sub(r"\s+", "", label), re.sub(r"\s+", "", value)
-        if _FORM_LABEL_RE.search(lab) and _NOT_SOLID_FORM_RE.search(val) and "고체" not in val:
+        # a solid with an oil beside it is a kit that ships a liquid (the owner 2026-12-11): "고체, 오일" held too
+        if _FORM_LABEL_RE.search(lab) and (_NOT_SOLID_FORM_RE.search(val) and "고체" not in val
+                                           or "고체" in val and re.search(r"오일|액체|액상|리퀴드", val)):
             return f"{where}: {label.strip()} {value.strip()}"[:200]
         if _PART_LABEL_RE.search(lab) and (_BEAD_GEL_RE.search(val)
                                            or _DIFFUSER_RE.search(val) and _DIFFUSER_LIQUID_RE.search(val)):
             return f"{where}: {label.strip()} {value.strip()}"[:200]
-    return None
+    return kit_said(text_lines) or plant_said(name, spec_rows, notice_rows)
 _OWN_G_NOT_SCENT = re.compile(r"증정|추가|사은|오일|샘플|[x×*]\s*\d", re.I)
 # a pack's piece: the weight the count follows ("570gx3개", "630gX3개", "570g 2개", "630g (6EA/BOX)"), or the one
 # weight beside a count of its own ("630g ... 1+1+1 총3개", "1+1+1 ... 150g"); never a total ("총 150g") nor an
@@ -4026,6 +4177,14 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     shared_held, shared_notes = shared_title_rules(ov, details.get("name"))   # every category (2026-11-28)
     held += shared_held
     notes += shared_notes
+    folded = fold_free_options(ov, ov["fold_rungs"]) if ov.get("fold_rungs") else []   # a home scent (2026-12-11)
+    for field in folded:
+        notes.append({"code": "axis_folded_to_text", "detail": f"{field['label_ko']}: {field['placeholder_ko']}"[:200]})
+    fold_cap = min(int(ov.get("fold_cap") or SHOPIFY_MAX_VARIANTS), SHOPIFY_MAX_VARIANTS) if not folded \
+        else SHOPIFY_MAX_VARIANTS                   # nothing folded: the cap options_and_variants left off
+    if ov.get("fold_rungs") and len(ov["variants"]) > fold_cap:   # still too many: the shop's cap, every value kept
+        notes.append({"code": "variants_capped", "detail": f"{len(ov['variants'])} -> {fold_cap}"})
+        ov["variants"] = _capped_variants(ov["variants"], fold_cap, rules.cap_every_value)
     if cat.character_ip and (ip_rule := character_ip.rule_of(category.get("id"))):   # 50002819 (2026-12-01)
         ip_held, ip_notes = character_ip_rules(ov, ip_rule, details, specs, images_text if current(images_text, line)
                                                else None)
@@ -4334,10 +4493,13 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
                                 specs.get("specs") or [], (details.get("notice") or {}).get("items") or [],
                                 [r for rows in image_rows(images_text if current(images_text, line) else None)
                                  for r in rows], (cleaned["text"] or "").splitlines())
-    # a home scent that is a liquid or a gel by its rows (not_solid above; the Home Scents pilot of 5, 2026-12-11)
+    # a home scent that is a liquid or a gel by its rows (not_solid above; the Home Scents pilot of 5, 2026-12-11), a
+    # kit shipping a liquid or a car clip, dried plant material (the owner 2026-12-11: kit_said, plant_said)
+    scent_rows = [r for rows in image_rows(images_text if current(images_text, line) else None) for r in rows]
     if str(category.get("id")) in SCENT_PIECES and (solid_said := not_solid(
-            specs.get("specs") or [], (details.get("notice") or {}).get("items") or [],
-            [r for rows in image_rows(images_text if current(images_text, line) else None) for r in rows])):
+            specs.get("specs") or [], (details.get("notice") or {}).get("items") or [], scent_rows,
+            ((details.get("description") or {}).get("text") or "").splitlines() + scent_rows,
+            details.get("name") or "")):
         held.append({"code": "not_solid", "detail": solid_said})
     if fire:
         notes.append({"code": "fire_starters_removed", "detail": "; ".join(
@@ -4470,7 +4632,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         "pricing": {"base_krw": details["pricing"].get("discounted_price"),
                     "original_krw": details["pricing"].get("sale_price"), "krw_per_usd": rules.krw_per_usd,
                     "rounding": "ceil-cent", "taxable": False, "compare_at": None},
-        "specs": shown_specs, "personalization": personalization(specs),
+        "specs": shown_specs, "personalization": personalization(specs) + folded,
         "addons": addons(specs, rules.krw_per_usd, cat.paid_addons),
         "rating": rating, "reviews": picked, "images": imgs,
         "delivery": {**{k: delivery.get(k) for k in ("scope", "fee_type", "base_fee", "is_overseas",

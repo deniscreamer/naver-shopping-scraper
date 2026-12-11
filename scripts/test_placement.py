@@ -597,7 +597,8 @@ def test_home_scents_go_to_one_section(leaf, section, leaves):
 
 def test_the_home_scent_leaves_agree_everywhere():
     """One list of leaves in five files (no import between them): the price's sets, the placement, the transform
-    rules (not reviewed: DRAFT), the piece's band (PIECE_G) and the own-grams guard."""
+    rules (reviewed: ACTIVE, the owner 2026-12-11 "Делай 3" after the pilots of 5 and 30), the piece's band (PIECE_G)
+    and the own-grams guard."""
     import description_measures
     import transform
     from placement_rules import CC_HOME_SCENT_LEAVES
@@ -610,4 +611,4 @@ def test_the_home_scent_leaves_agree_everywhere():
         r = rules[leaf]
         assert (r.paid_variants, r.paid_addons, r.description_images, r.gift_axis_out, r.no_choice_out,
                 r.free_choices, r.maker_brand, r.power_ok, r.reviewed, r.kind_attribute) == \
-            (True, False, True, True, True, True, True, (), False, False)
+            (True, False, True, True, True, True, True, (), True, False)

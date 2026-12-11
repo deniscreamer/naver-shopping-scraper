@@ -450,3 +450,20 @@ def test_a_seller_set_with_no_kind_attribute_is_counted_in_sets():
     assert S.seller_set(composed)
     assert S.note_html((1, 2, 3), S.seller_set(composed)) == (
         "<p>You receive 1, 2 or 3 of the sets described below, as you choose under Set Size.</p>")
+
+
+def test_the_order_record_names_a_folded_options_choices():
+    """2026-12-11 (transform.fold_free_options, the code review): a home scent's option folded into the buyer's text
+    field names no one Naver variant; foldedKo lists what the buyer picks from, every set size carries it."""
+    prepared, translated, placement = _product(options=False, available=(True,), extras=False)[:3]
+    key = "chouxcandles:naver:100:557"
+    prepared = {**prepared, "key": key, "source": {**prepared["source"], "category_id": LEAF}}
+    unit = candle(9000, 250, (90, 90, 90))["variants"][0]
+    folded = [{"group": "컬러", "values": ["베이지", "버터"]}]
+    prepared["product"] = {**prepared["product"], "delivery": {"fee_type": "PAID", "base_fee": 3000}, "variants": [
+        {**v, "price_krw": 9000, "package": unit["package"], "naver_variant_id": None, "folded_ko": folded}
+        for v in prepared["product"]["variants"]]}
+    out = sp.product_input(prepared, {**translated, "key": key}, placement, SHOP, "L", [], description_html="<p>T.</p>")
+    sources = [json.loads(v["metafields"][0]["value"]) for v in out["variants"]]
+    assert sources and all(s["foldedKo"] == folded and s["naverVariantId"] is None for s in sources)
+    assert "foldedKo" not in json.loads(_payload(extras=False)["variants"][0]["metafields"][0]["value"])

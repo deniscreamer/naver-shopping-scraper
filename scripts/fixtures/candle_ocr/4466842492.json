@@ -1,0 +1,2234 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 217416,
+   "height": 1913,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260623_151/1782175941125rfD5f_JPEG/%EC%8B%9C%EB%82%98%EB%AA%AC%ED%86%B5%ED%95%A9%EC%9B%B9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "AN.J Signature Cinnamon Collection",
+       "y": 56
+      },
+      {
+       "conf": 0.997,
+       "text": "Hello,",
+       "y": 400
+      },
+      {
+       "conf": 0.883,
+       "text": "Hello,",
+       "y": 520
+      },
+      {
+       "conf": 0.992,
+       "text": "vintage",
+       "y": 804
+      },
+      {
+       "conf": 0.521,
+       "text": "oanoo",
+       "y": 868
+      },
+      {
+       "conf": 0.958,
+       "text": "SCENT",
+       "y": 1036
+      },
+      {
+       "conf": 0.796,
+       "text": "eau de / Parfun /vapor",
+       "y": 1064
+      },
+      {
+       "conf": 0.703,
+       "text": "UNIGUE",
+       "y": 1138
+      },
+      {
+       "conf": 0.645,
+       "text": "\"1",
+       "y": 1747
+      }
+     ],
+     "y0": 0,
+     "y1": 1913
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2426227,
+   "height": 4334,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210526_241/1621992542844zksa3_JPEG/%EC%B5%9C0.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "make my mood, An.j",
+       "y": 207
+      },
+      {
+       "conf": 0.95,
+       "text": "ben o.ww.b. Was Born",
+       "y": 605
+      },
+      {
+       "conf": 0.954,
+       "text": "whose lives are at stake,until some / 89",
+       "y": 665
+      },
+      {
+       "conf": 0.945,
+       "text": "that autumn. They named / Imes, born October 20,",
+       "y": 743
+      },
+      {
+       "conf": 0.976,
+       "text": "very busy. Holmes / more verses. The",
+       "y": 808
+      },
+      {
+       "conf": 0.571,
+       "text": "ysion. The town / had established / pns",
+       "y": 860
+      },
+      {
+       "conf": 0.982,
+       "text": "dinner,given / on a chair to",
+       "y": 911
+      },
+      {
+       "conf": 0.896,
+       "text": "nt. \"I shan't / is adulation;",
+       "y": 961
+      },
+      {
+       "conf": 0.587,
+       "text": "ter a ma / y.\"I can't / BLU",
+       "y": 1013
+      },
+      {
+       "conf": 0.853,
+       "text": "ked / udunn",
+       "y": 1093
+      },
+      {
+       "conf": 0.753,
+       "text": "Place. They / es every hour / soout th / U1T647,Prer",
+       "y": 1217
+      },
+      {
+       "conf": 0.707,
+       "text": "raighr furi / hag",
+       "y": 1296
+      },
+      {
+       "conf": 0.693,
+       "text": "ere / path",
+       "y": 1318
+      },
+      {
+       "conf": 0.809,
+       "text": "wind was favog / rother: Edwardl / hints",
+       "y": 1335
+      },
+      {
+       "conf": 0.758,
+       "text": "bov / etched",
+       "y": 1380
+      },
+      {
+       "conf": 0.789,
+       "text": "ollins / ring her",
+       "y": 1405
+      },
+      {
+       "conf": 0.723,
+       "text": "ej",
+       "y": 1466
+      },
+      {
+       "conf": 0.706,
+       "text": "g wind, / M814",
+       "y": 1538
+      },
+      {
+       "conf": 0.514,
+       "text": "A",
+       "y": 1754
+      },
+      {
+       "conf": 0.846,
+       "text": ".",
+       "y": 1789
+      }
+     ],
+     "y0": 0,
+     "y1": 1941
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.978,
+       "text": "시나몬 스틱",
+       "y": 91
+      },
+      {
+       "conf": 0.999,
+       "text": "벌레퇴치,공기정화,습기제거에 효과적인 시나몬 묶음",
+       "y": 231
+      },
+      {
+       "conf": 0.996,
+       "text": "영문페이퍼에 돌돌말린 후,프리저브드 포인트까지.",
+       "y": 289
+      },
+      {
+       "conf": 0.979,
+       "text": "침실,주방,옷장,거실 등 어느 공간이든",
+       "y": 409
+      },
+      {
+       "conf": 0.984,
+       "text": "툭툭 놓아주세요.",
+       "y": 473
+      },
+      {
+       "conf": 0.995,
+       "text": "실용성과 감성이 함께하는 안제이 인기 향기 소품",
+       "y": 532
+      },
+      {
+       "conf": 0.994,
+       "text": "Dot / Renewal",
+       "y": 1224
+      },
+      {
+       "conf": 0.991,
+       "text": "objet",
+       "y": 1323
+      },
+      {
+       "conf": 0.86,
+       "text": "andld",
+       "y": 1381
+      },
+      {
+       "conf": 0.629,
+       "text": "cOco",
+       "y": 1516
+      },
+      {
+       "conf": 0.508,
+       "text": "EoAe aymood,An / CHANEL",
+       "y": 1557
+      },
+      {
+       "conf": 0.769,
+       "text": "PARIS",
+       "y": 1581
+      }
+     ],
+     "y0": 1941,
+     "y1": 3821
+    },
+    {
+     "rows": [],
+     "y0": 3661,
+     "y1": 4334
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3519486,
+   "height": 5543,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210526_128/1621992542856dkO2C_JPEG/%EC%B5%9C1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.845,
+       "text": "DELVAPL",
+       "y": 448
+      },
+      {
+       "conf": 0.615,
+       "text": "roox Gra ba",
+       "y": 482
+      },
+      {
+       "conf": 0.721,
+       "text": "lrais pext,",
+       "y": 505
+      },
+      {
+       "conf": 0.622,
+       "text": "mpo / R",
+       "y": 480
+      },
+      {
+       "conf": 0.636,
+       "text": "Aalingofe / uPJo",
+       "y": 542
+      },
+      {
+       "conf": 0.502,
+       "text": " Ts s abe / dn cxn / Je mq ",
+       "y": 563
+      },
+      {
+       "conf": 0.716,
+       "text": "Hreco-ber",
+       "y": 577
+      },
+      {
+       "conf": 0.739,
+       "text": "Sasch ooe",
+       "y": 598
+      },
+      {
+       "conf": 0.552,
+       "text": " Adi / Srafcwq",
+       "y": 609
+      },
+      {
+       "conf": 0.52,
+       "text": "tocrr / I0",
+       "y": 627
+      },
+      {
+       "conf": 0.674,
+       "text": "eurked ca / at unquict",
+       "y": 654
+      },
+      {
+       "conf": 0.528,
+       "text": "Ekau  / Ileedl the B",
+       "y": 691
+      },
+      {
+       "conf": 0.519,
+       "text": "ped them.i",
+       "y": 709
+      },
+      {
+       "conf": 0.778,
+       "text": "et the croo",
+       "y": 729
+      },
+      {
+       "conf": 0.712,
+       "text": "aowded o",
+       "y": 746
+      },
+      {
+       "conf": 0.932,
+       "text": "make my mood, Jn.j",
+       "y": 1674
+      }
+     ],
+     "y0": 0,
+     "y1": 1934
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.556,
+       "text": "gu / e au,",
+       "y": 306
+      },
+      {
+       "conf": 0.71,
+       "text": "amenperi",
+       "y": 352
+      },
+      {
+       "conf": 0.766,
+       "text": "43pue",
+       "y": 378
+      },
+      {
+       "conf": 0.543,
+       "text": " n o / 9 imw Jodea",
+       "y": 425
+      },
+      {
+       "conf": 0.816,
+       "text": "auod oop ou",
+       "y": 451
+      },
+      {
+       "conf": 0.864,
+       "text": "Raise",
+       "y": 627
+      },
+      {
+       "conf": 0.995,
+       "text": "THE",
+       "y": 693
+      },
+      {
+       "conf": 0.976,
+       "text": "BLESSED VIRGIN",
+       "y": 716
+      },
+      {
+       "conf": 0.967,
+       "text": "iees, vales and mountains / laetitiae",
+       "y": 815
+      },
+      {
+       "conf": 0.504,
+       "text": "es / 90",
+       "y": 893
+      },
+      {
+       "conf": 0.982,
+       "text": "Like",
+       "y": 963
+      },
+      {
+       "conf": 0.593,
+       "text": "2 / the / with",
+       "y": 1001
+      },
+      {
+       "conf": 0.787,
+       "text": "moon / mirth- / pruise",
+       "y": 1028
+      },
+      {
+       "conf": 0.889,
+       "text": "ful",
+       "y": 1074
+      },
+      {
+       "conf": 0.905,
+       "text": "prais / per- / sing-ing, / foun-tuins,",
+       "y": 1096
+      },
+      {
+       "conf": 0.837,
+       "text": "Queen / thon / liest / fum-ing",
+       "y": 1137
+      },
+      {
+       "conf": 0.543,
+       "text": "beau- / ap / lad- / Muid_",
+       "y": 1170
+      },
+      {
+       "conf": 0.841,
+       "text": "heur- / en",
+       "y": 1213
+      },
+      {
+       "conf": 0.884,
+       "text": "Oopyrlght 1920 bs N.A.M. / pu",
+       "y": 1249
+      },
+      {
+       "conf": 0.994,
+       "text": "139",
+       "y": 1272
+      },
+      {
+       "conf": 0.925,
+       "text": "paid. / made.",
+       "y": 1328
+      },
+      {
+       "conf": 0.998,
+       "text": "thee",
+       "y": 1375
+      }
+     ],
+     "y0": 1934,
+     "y1": 3451
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "Oinnamon",
+       "y": 89
+      },
+      {
+       "conf": 0.866,
+       "text": "Sticks",
+       "y": 163
+      },
+      {
+       "conf": 0.936,
+       "text": "APTER NIN",
+       "y": 563
+      },
+      {
+       "conf": 0.67,
+       "text": "The uar cad.Holmecs a",
+       "y": 608
+      },
+      {
+       "conf": 0.665,
+       "text": "some pueriour alee al",
+       "y": 628
+      },
+      {
+       "conf": 0.556,
+       "text": "falw C Rope to lalm C",
+       "y": 719
+      },
+      {
+       "conf": 0.523,
+       "text": "BoNToK,",
+       "y": 739
+      },
+      {
+       "conf": 0.657,
+       "text": "Pring or To47, Pras / ges Profesor of An",
+       "y": 779
+      },
+      {
+       "conf": 0.657,
+       "text": "Bigeloviad thr owne in / apr.it was an caomous / L Wenle0 Hoboe",
+       "y": 828
+      },
+      {
+       "conf": 0.748,
+       "text": "ccompisbe / path sno ed",
+       "y": 872
+      },
+      {
+       "conf": 0.824,
+       "text": "The",
+       "y": 911
+      },
+      {
+       "conf": 0.708,
+       "text": "Kother: Aiward Jaiton / wobos now,",
+       "y": 987
+      },
+      {
+       "conf": 0.767,
+       "text": "Two boys nd a git the",
+       "y": 1010
+      },
+      {
+       "conf": 0.957,
+       "text": "grew and",
+       "y": 1061
+      },
+      {
+       "conf": 0.774,
+       "text": "bov",
+       "y": 1107
+      },
+      {
+       "conf": 0.954,
+       "text": "안제이의 대표향기 인기소품 시나몬 스틱은,",
+       "y": 1624
+      },
+      {
+       "conf": 0.991,
+       "text": "은은한 계피향으로 벌레퇴치,공기정화에 좋습니다",
+       "y": 1694
+      },
+      {
+       "conf": 0.976,
+       "text": "자연물 제품으로 컬러,모양,홈파임 등 모양이 조금씩 다릅니다.",
+       "y": 1821
+      }
+     ],
+     "y0": 3451,
+     "y1": 5543
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4877778,
+   "height": 5543,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210526_34/16219925429028vTVt_JPEG/%EC%B5%9C3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.864,
+       "text": "Was Born",
+       "y": 613
+      },
+      {
+       "conf": 0.624,
+       "text": "h2 / that autumn. They named / lives are at stake,until some / 89",
+       "y": 641
+      },
+      {
+       "conf": 0.906,
+       "text": "ind more verses, The / was very busy. Holmes",
+       "y": 717
+      },
+      {
+       "conf": 0.8,
+       "text": "yd on a chair to / eastion. Thie town",
+       "y": 772
+      },
+      {
+       "conf": 0.619,
+       "text": "oprisp saAs / rhis adulation;",
+       "y": 838
+      },
+      {
+       "conf": 0.856,
+       "text": "nt.\"I shan't",
+       "y": 846
+      },
+      {
+       "conf": 0.883,
+       "text": "tera man",
+       "y": 888
+      },
+      {
+       "conf": 0.652,
+       "text": "2 / sked like",
+       "y": 935
+      },
+      {
+       "conf": 0.851,
+       "text": "ton who / It of his",
+       "y": 935
+      },
+      {
+       "conf": 0.517,
+       "text": "sides being / chour the / Europe, / quattr",
+       "y": 965
+      },
+      {
+       "conf": 0.917,
+       "text": "Earvard,= poem",
+       "y": 1008
+      },
+      {
+       "conf": 0.831,
+       "text": "and rolling wave. / thcir",
+       "y": 1077
+      },
+      {
+       "conf": 0.948,
+       "text": "surly slaves!",
+       "y": 1106
+      },
+      {
+       "conf": 0.667,
+       "text": "he roaring wind, / rlca.",
+       "y": 1154
+      },
+      {
+       "conf": 0.506,
+       "text": "Ijo snon / pao aa pinol / ssun",
+       "y": 1217
+      }
+     ],
+     "y0": 0,
+     "y1": 1663
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "Renewal / Edition",
+       "y": 310
+      },
+      {
+       "conf": 0.989,
+       "text": "CONCEPTZINE",
+       "y": 466
+      },
+      {
+       "conf": 0.981,
+       "text": "Renewal / Edition",
+       "y": 486
+      },
+      {
+       "conf": 0.798,
+       "text": "Me'tl be a new",
+       "y": 608
+      },
+      {
+       "conf": 0.976,
+       "text": "향기와 무드가 함께하는",
+       "y": 1479
+      },
+      {
+       "conf": 0.991,
+       "text": "나만의 감성공간",
+       "y": 1548
+      }
+     ],
+     "y0": 1663,
+     "y1": 3355
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.978,
+       "text": "안제이 인기소품 시나몬 시리즈",
+       "y": 1741
+      },
+      {
+       "conf": 0.98,
+       "text": "New/시나몬망/",
+       "y": 1803
+      }
+     ],
+     "y0": 3355,
+     "y1": 5235
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "안제이 인기소품 시나몬 시리즈",
+       "y": 25
+      },
+      {
+       "conf": 0.979,
+       "text": "New/시나몬망/",
+       "y": 85
+      },
+      {
+       "conf": 0.998,
+       "text": "스토어에업로드 되어있습니다",
+       "y": 144
+      }
+     ],
+     "y0": 5075,
+     "y1": 5543
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3540731,
+   "height": 4491,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210526_153/1621992542877mxWzh_JPEG/%EC%B5%9C4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.953,
+       "text": "HEADLINE / ADIPISING ATORA / DURSTOR",
+       "y": 89
+      },
+      {
+       "conf": 0.975,
+       "text": "ISING / DURS",
+       "y": 119
+      },
+      {
+       "conf": 0.517,
+       "text": "eper fapie / ATORASA / your kids! / .dtch",
+       "y": 168
+      },
+      {
+       "conf": 0.589,
+       "text": "Maoris",
+       "y": 232
+      },
+      {
+       "conf": 0.961,
+       "text": "D",
+       "y": 234
+      },
+      {
+       "conf": 0.701,
+       "text": "46",
+       "y": 274
+      },
+      {
+       "conf": 0.964,
+       "text": "THER",
+       "y": 369
+      },
+      {
+       "conf": 0.884,
+       "text": "BA RBE / REALI",
+       "y": 492
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.853,
+       "text": "sele,",
+       "y": 561
+      },
+      {
+       "conf": 0.914,
+       "text": "p e-malling me-a",
+       "y": 573
+      },
+      {
+       "conf": 0.963,
+       "text": "ike to award anoth",
+       "y": 600
+      },
+      {
+       "conf": 0.817,
+       "text": "rst ona wan so w",
+       "y": 629
+      },
+      {
+       "conf": 0.959,
+       "text": "Objet candle decoration",
+       "y": 819
+      },
+      {
+       "conf": 0.655,
+       "text": "inguh / es Proftie ",
+       "y": 1290
+      },
+      {
+       "conf": 0.621,
+       "text": "rhe / path secd",
+       "y": 1374
+      },
+      {
+       "conf": 0.8,
+       "text": "sen.",
+       "y": 1402
+      },
+      {
+       "conf": 0.807,
+       "text": "h",
+       "y": 1472
+      },
+      {
+       "conf": 0.936,
+       "text": "Two boys an",
+       "y": 1474
+      },
+      {
+       "conf": 0.901,
+       "text": "Holmes / on",
+       "y": 1582
+      },
+      {
+       "conf": 0.979,
+       "text": "went",
+       "y": 1598
+      },
+      {
+       "conf": 0.544,
+       "text": "its / p",
+       "y": 1640
+      },
+      {
+       "conf": 0.92,
+       "text": "Street.",
+       "y": 1644
+      },
+      {
+       "conf": 0.861,
+       "text": "yard / r whose / of / schooln",
+       "y": 1680
+      },
+      {
+       "conf": 0.541,
+       "text": "with / 4",
+       "y": 1725
+      },
+      {
+       "conf": 0.787,
+       "text": "trusers every / the / the / s over to Bosto / live / ixwell / They",
+       "y": 1720
+      },
+      {
+       "conf": 0.527,
+       "text": "elms, / within / the / littie / Yank",
+       "y": 1747
+      },
+      {
+       "conf": 0.626,
+       "text": "Hlis / owp",
+       "y": 1781
+      },
+      {
+       "conf": 0.557,
+       "text": "4 / nD'",
+       "y": 1803
+      }
+     ],
+     "y0": 1720,
+     "y1": 3552
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.675,
+       "text": "yied",
+       "y": 401
+      },
+      {
+       "conf": 0.565,
+       "text": "ypryMop / 74.L",
+       "y": 407
+      },
+      {
+       "conf": 0.891,
+       "text": "Fcies",
+       "y": 544
+      },
+      {
+       "conf": 0.838,
+       "text": "was / cme",
+       "y": 573
+      },
+      {
+       "conf": 0.883,
+       "text": "had / fag fcw,h",
+       "y": 580
+      },
+      {
+       "conf": 0.908,
+       "text": "bsentees; and Mrs / - on the parade",
+       "y": 589
+      },
+      {
+       "conf": 0.916,
+       "text": "to callers Trains,",
+       "y": 616
+      },
+      {
+       "conf": 0.549,
+       "text": "IPInoMB- / e puim oo",
+       "y": 643
+      },
+      {
+       "conf": 0.823,
+       "text": "unos jo on",
+       "y": 658
+      },
+      {
+       "conf": 0.621,
+       "text": "xooqpa",
+       "y": 684
+      },
+      {
+       "conf": 0.515,
+       "text": "STPE",
+       "y": 708
+      },
+      {
+       "conf": 0.521,
+       "text": "8) / axx du) s o",
+       "y": 729
+      },
+      {
+       "conf": 0.544,
+       "text": "JSnouu 3nq 'oSu",
+       "y": 747
+      },
+      {
+       "conf": 0.501,
+       "text": "paogo uo",
+       "y": 764
+      },
+      {
+       "conf": 0.98,
+       "text": "cd",
+       "y": 790
+      },
+      {
+       "conf": 0.789,
+       "text": "fnous u / with old lace; Mrs Treacher was / puons, At one sun, uei u the summe",
+       "y": 773
+      }
+     ],
+     "y0": 3552,
+     "y1": 4491
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4144569,
+   "height": 4435,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210526_77/1621992542539lXo9l_JPEG/%EC%B5%9C5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.564,
+       "text": "podded, and in good Englis / Blxk-ves",
+       "y": 174
+      },
+      {
+       "conf": 0.702,
+       "text": "the week beore, wben I could aener / s me walked dhat the village had been",
+       "y": 179
+      },
+      {
+       "conf": 0.761,
+       "text": "helptally. I sid. yes I andentood that mo / \"The night way is by bour -from es",
+       "y": 220
+      },
+      {
+       "conf": 0.824,
+       "text": "to make for ebe ode af'a niver on",
+       "y": 259
+      },
+      {
+       "conf": 0.641,
+       "text": "sxrualy locared / Aree cdofese villg halo",
+       "y": 299
+      },
+      {
+       "conf": 0.65,
+       "text": "inscription on it in Malyand Eog / Braset, was  Viktocan gran",
+       "y": 316
+      },
+      {
+       "conf": 0.507,
+       "text": "bookand copied ebe inxnpcioodow / wo Aad Allomd a, fel saloaa)",
+       "y": 348
+      },
+      {
+       "conf": 0.537,
+       "text": "beae k wat I ee oe erpetd / raue Ar io meuge is reradacd io",
+       "y": 380
+      },
+      {
+       "conf": 0.522,
+       "text": "\"gade\" sutmanciog baed ofme / obrouly came from afar ao Ae i / Courusy, ee teder oored mebeck",
+       "y": 418
+      },
+      {
+       "conf": 0.579,
+       "text": "coreem thar auaooas propery. fcelecar / The teer ind dhe dldre wand mre a",
+       "y": 449
+      },
+      {
+       "conf": 0.971,
+       "text": "7",
+       "y": 521
+      },
+      {
+       "conf": 0.846,
+       "text": "Olympu",
+       "y": 1228
+      }
+     ],
+     "y0": 0,
+     "y1": 1715
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.907,
+       "text": "Colour scleme chart",
+       "y": 271
+      },
+      {
+       "conf": 0.945,
+       "text": "for your handbag",
+       "y": 284
+      },
+      {
+       "conf": 0.981,
+       "text": "What to Wear with What",
+       "y": 304
+      },
+      {
+       "conf": 0.582,
+       "text": "TOCU",
+       "y": 407
+      },
+      {
+       "conf": 0.679,
+       "text": "Hamon",
+       "y": 563
+      }
+     ],
+     "y0": 1715,
+     "y1": 3175
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.735,
+       "text": "rcleg / D",
+       "y": 363
+      },
+      {
+       "conf": 0.667,
+       "text": "ar usn",
+       "y": 401
+      },
+      {
+       "conf": 0.645,
+       "text": "char / 10",
+       "y": 423
+      },
+      {
+       "conf": 0.797,
+       "text": "p",
+       "y": 925
+      },
+      {
+       "conf": 0.98,
+       "text": "make your life more aromatic.",
+       "y": 1039
+      }
+     ],
+     "y0": 3175,
+     "y1": 4435
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 526342,
+   "height": 6113,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260623_193/1782176090342N3upz_JPEG/%EC%8B%9C%EC%8A%A4%EC%B6%94%EA%B0%80.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "NEW CINNAMON COLLECTION",
+       "y": 90
+      },
+      {
+       "conf": 0.934,
+       "text": "LON / NA",
+       "y": 224
+      },
+      {
+       "conf": 0.988,
+       "text": "SCENT",
+       "y": 610
+      },
+      {
+       "conf": 0.628,
+       "text": "n1 / n.cz",
+       "y": 634
+      },
+      {
+       "conf": 0.914,
+       "text": "natural spray",
+       "y": 655
+      },
+      {
+       "conf": 0.795,
+       "text": "Fw",
+       "y": 697
+      },
+      {
+       "conf": 0.785,
+       "text": "UNIOUE",
+       "y": 746
+      },
+      {
+       "conf": 0.905,
+       "text": "m1",
+       "y": 764
+      },
+      {
+       "conf": 0.997,
+       "text": "vintage",
+       "y": 1073
+      },
+      {
+       "conf": 0.763,
+       "text": "ANU",
+       "y": 1204
+      },
+      {
+       "conf": 0.811,
+       "text": "the biahop' ches",
+       "y": 1299
+      },
+      {
+       "conf": 0.924,
+       "text": "could feol",
+       "y": 1322
+      },
+      {
+       "conf": 0.96,
+       "text": "1",
+       "y": 1333
+      },
+      {
+       "conf": 0.995,
+       "text": "SCENT",
+       "y": 1428
+      },
+      {
+       "conf": 0.689,
+       "text": "m1 / FL.O2.",
+       "y": 1454
+      },
+      {
+       "conf": 0.982,
+       "text": "natural spray",
+       "y": 1482
+      },
+      {
+       "conf": 0.883,
+       "text": "Labeled",
+       "y": 1501
+      },
+      {
+       "conf": 0.768,
+       "text": "On",
+       "y": 1518
+      },
+      {
+       "conf": 0.826,
+       "text": "For",
+       "y": 1532
+      },
+      {
+       "conf": 0.537,
+       "text": "a1 / 07.",
+       "y": 1555
+      },
+      {
+       "conf": 0.559,
+       "text": "Me DReteas Dee",
+       "y": 1596
+      }
+     ],
+     "y0": 0,
+     "y1": 1809
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.962,
+       "text": "많은사랑을받고있는안제이시나몬컬렉션이",
+       "y": 33
+      },
+      {
+       "conf": 0.948,
+       "text": "새로운디자인과함께더욱풍성해졌습니다.",
+       "y": 101
+      },
+      {
+       "conf": 0.941,
+       "text": "기존베스트셀러제품은물론,",
+       "y": 231
+      },
+      {
+       "conf": 0.967,
+       "text": "새로운오브제와디테일을더한디자인이추가되어",
+       "y": 300
+      },
+      {
+       "conf": 0.964,
+       "text": "취향에맞는다양한시나몬무드를만나보실수있습니다!",
+       "y": 366
+      },
+      {
+       "conf": 0.998,
+       "text": "공간에향기와감성을더하는",
+       "y": 502
+      },
+      {
+       "conf": 0.956,
+       "text": "안제이만의시그니처시나몬컬렉션.",
+       "y": 568
+      },
+      {
+       "conf": 0.975,
+       "text": "사진속모든제품은안제이에서만나보실수있습니다",
+       "y": 698
+      },
+      {
+       "conf": 0.653,
+       "text": "ur / soun ep",
+       "y": 1152
+      },
+      {
+       "conf": 0.778,
+       "text": "hedue",
+       "y": 1158
+      },
+      {
+       "conf": 0.819,
+       "text": "puo",
+       "y": 1293
+      },
+      {
+       "conf": 0.543,
+       "text": "Duune",
+       "y": 1335
+      },
+      {
+       "conf": 0.524,
+       "text": "TMY",
+       "y": 1451
+      },
+      {
+       "conf": 0.528,
+       "text": "0",
+       "y": 1488
+      },
+      {
+       "conf": 0.506,
+       "text": "es / direrentst / Causo",
+       "y": 1570
+      },
+      {
+       "conf": 0.55,
+       "text": "DoIt",
+       "y": 1597
+      },
+      {
+       "conf": 0.721,
+       "text": "'Tienyou / 1",
+       "y": 1618
+      },
+      {
+       "conf": 0.706,
+       "text": "but survived / Rireltoncey / 0z.",
+       "y": 1630
+      },
+      {
+       "conf": 0.759,
+       "text": "i'sgreatly / west,the By / p the three / so see how th / vou.",
+       "y": 1636
+      },
+      {
+       "conf": 0.694,
+       "text": "handed dow / in the east,",
+       "y": 1669
+      },
+      {
+       "conf": 0.582,
+       "text": "plifted, we / cuiity",
+       "y": 1724
+      },
+      {
+       "conf": 0.839,
+       "text": "wesl, Plalo",
+       "y": 1725
+      },
+      {
+       "conf": 0.752,
+       "text": "0",
+       "y": 1767
+      },
+      {
+       "conf": 0.859,
+       "text": "you",
+       "y": 1799
+      },
+      {
+       "conf": 0.562,
+       "text": "Retono / Candie",
+       "y": 1821
+      },
+      {
+       "conf": 0.575,
+       "text": "Duttoot / Pertume / cotlo2",
+       "y": 1841
+      }
+     ],
+     "y0": 1809,
+     "y1": 3689
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.515,
+       "text": "Mouh / 011 / cu2ity",
+       "y": 3
+      },
+      {
+       "conf": 0.597,
+       "text": "'m / wesl, Plalo",
+       "y": 17
+      },
+      {
+       "conf": 0.626,
+       "text": "21",
+       "y": 34
+      },
+      {
+       "conf": 0.548,
+       "text": "0",
+       "y": 50
+      },
+      {
+       "conf": 0.831,
+       "text": "you",
+       "y": 79
+      },
+      {
+       "conf": 0.525,
+       "text": "ORetfono / Candie / cotia2r",
+       "y": 100
+      },
+      {
+       "conf": 0.596,
+       "text": "Duttoot / Rertume",
+       "y": 120
+      },
+      {
+       "conf": 0.545,
+       "text": "guitItY",
+       "y": 142
+      },
+      {
+       "conf": 0.624,
+       "text": "RoOpEaY",
+       "y": 160
+      },
+      {
+       "conf": 0.696,
+       "text": "02",
+       "y": 198
+      },
+      {
+       "conf": 0.784,
+       "text": "you",
+       "y": 228
+      },
+      {
+       "conf": 0.727,
+       "text": "ettame",
+       "y": 263
+      },
+      {
+       "conf": 0.61,
+       "text": "Dottuno",
+       "y": 283
+      },
+      {
+       "conf": 0.969,
+       "text": "Dear my Love",
+       "y": 281
+      },
+      {
+       "conf": 0.754,
+       "text": "Thankyou as andtlove sou",
+       "y": 306
+      },
+      {
+       "conf": 0.926,
+       "text": "t to uphol / real / De",
+       "y": 589
+      },
+      {
+       "conf": 0.901,
+       "text": "doing so / I'm ha",
+       "y": 643
+      },
+      {
+       "conf": 0.676,
+       "text": "Al",
+       "y": 677
+      },
+      {
+       "conf": 0.86,
+       "text": "a dispu*",
+       "y": 677
+      },
+      {
+       "conf": 0.96,
+       "text": "no ir / Than",
+       "y": 736
+      },
+      {
+       "conf": 0.854,
+       "text": "UN",
+       "y": 766
+      },
+      {
+       "conf": 1.0,
+       "text": "he",
+       "y": 800
+      },
+      {
+       "conf": 0.936,
+       "text": "ded.",
+       "y": 830
+      },
+      {
+       "conf": 0.949,
+       "text": "rure",
+       "y": 1000
+      },
+      {
+       "conf": 0.998,
+       "text": "the",
+       "y": 1043
+      },
+      {
+       "conf": 0.821,
+       "text": "eepir",
+       "y": 1084
+      },
+      {
+       "conf": 0.976,
+       "text": "UNIQUE",
+       "y": 1275
+      },
+      {
+       "conf": 0.854,
+       "text": "m1. / 02.",
+       "y": 1309
+      },
+      {
+       "conf": 0.944,
+       "text": "scent for you. / Home Fragrance of the",
+       "y": 1341
+      },
+      {
+       "conf": 0.961,
+       "text": "SCENT / UNIQU",
+       "y": 1375
+      },
+      {
+       "conf": 0.632,
+       "text": "1aL / Diffuser",
+       "y": 1412
+      },
+      {
+       "conf": 0.818,
+       "text": "FL.OZ. / Perfume Cand",
+       "y": 1418
+      },
+      {
+       "conf": 0.86,
+       "text": "natural spray / 'vaporfsateur / Handmade perfume col / m1.",
+       "y": 1420
+      },
+      {
+       "conf": 0.542,
+       "text": "Ltnled / with the best quility / Home Rra",
+       "y": 1464
+      },
+      {
+       "conf": 0.924,
+       "text": "you. / fragrance oil. / The scea / soent for",
+       "y": 1479
+      },
+      {
+       "conf": 0.986,
+       "text": "Diffuser",
+       "y": 1525
+      },
+      {
+       "conf": 0.974,
+       "text": "with the be / Handmade",
+       "y": 1561
+      },
+      {
+       "conf": 0.984,
+       "text": "you / fragrance oi",
+       "y": 1596
+      }
+     ],
+     "y0": 3529,
+     "y1": 5356
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "더욱강한발향을원하신다면,",
+       "y": 31
+      },
+      {
+       "conf": 0.983,
+       "text": "시나몬향스프레이를함께사용해보세요",
+       "y": 103
+      },
+      {
+       "conf": 0.959,
+       "text": "은은한시나몬향이더욱풍성하게퍼집니다",
+       "y": 162
+      },
+      {
+       "conf": 0.951,
+       "text": "공기정화·벌레기피·향기로운공간연출",
+       "y": 309
+      },
+      {
+       "conf": 0.918,
+       "text": "시나몬스프레이는추가옵션에서구매 가능합니다!",
+       "y": 372
+      },
+      {
+       "conf": 0.994,
+       "text": "ANJSHOP",
+       "y": 576
+      }
+     ],
+     "y0": 5356,
+     "y1": 6113
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 442536,
+   "height": 6810,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260623_150/1782176141730HF8j9_JPEG/%EB%89%B4%EC%8B%9C%EB%82%98%EB%AA%AC%EC%B6%94%EA%B0%801.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "함께 사용하기 좋은,추가 상품",
+       "y": 112
+      },
+      {
+       "conf": 0.857,
+       "text": "tions approvar / if we ne / Dear my Lv.",
+       "y": 332
+      },
+      {
+       "conf": 0.922,
+       "text": "nybody's permission. / ury, Mark, when it / I'm happy to be with you / Always be with me",
+       "y": 352
+      },
+      {
+       "conf": 0.959,
+       "text": "q does not lie in his commitment to uphol / nis comment indicates, Bush's real / one who accepts arbitration in a dispu / Thank you always and I love you",
+       "y": 335
+      },
+      {
+       "conf": 0.801,
+       "text": "a-",
+       "y": 480
+      },
+      {
+       "conf": 0.863,
+       "text": "sion will go his way, but has no ir / not, Bush took his case to the UN / matter what the UN decided. / Being in bad faith on s / ww.hellomor",
+       "y": 454
+      },
+      {
+       "conf": 0.781,
+       "text": "2",
+       "y": 625
+      },
+      {
+       "conf": 0.969,
+       "text": "is a grave ethical failin / -ant",
+       "y": 674
+      },
+      {
+       "conf": 0.933,
+       "text": "to be considered. As / the / inay",
+       "y": 704
+      },
+      {
+       "conf": 0.886,
+       "text": "claims about Sads / the",
+       "y": 727
+      },
+      {
+       "conf": 0.664,
+       "text": "e",
+       "y": 751
+      },
+      {
+       "conf": 0.748,
+       "text": "Aot fe / 'eepir",
+       "y": 740
+      },
+      {
+       "conf": 0.655,
+       "text": "ob / wea / sut",
+       "y": 789
+      },
+      {
+       "conf": 0.934,
+       "text": "nior figures / claims w / -cord-",
+       "y": 781
+      },
+      {
+       "conf": 0.903,
+       "text": "ing in / staff at",
+       "y": 834
+      },
+      {
+       "conf": 0.611,
+       "text": "6",
+       "y": 881
+      },
+      {
+       "conf": 0.9,
+       "text": "UNIQUE",
+       "y": 921
+      },
+      {
+       "conf": 0.928,
+       "text": "m1. / 02.",
+       "y": 951
+      },
+      {
+       "conf": 0.914,
+       "text": "Home Fragrance ot tha / scont for you.",
+       "y": 978
+      },
+      {
+       "conf": 0.932,
+       "text": "Difuser Perfume Ca / UNIQUE",
+       "y": 1020
+      },
+      {
+       "conf": 0.914,
+       "text": "ml.",
+       "y": 1052
+      },
+      {
+       "conf": 0.832,
+       "text": "Handmade perfumo col / Home / 02.",
+       "y": 1073
+      },
+      {
+       "conf": 0.862,
+       "text": "fragrance oil. Tho scem / with the bost qufility / soent for you. / Fragrancet / 64",
+       "y": 1076
+      },
+      {
+       "conf": 0.98,
+       "text": "you.",
+       "y": 1112
+      },
+      {
+       "conf": 0.822,
+       "text": "Handmade petlse / Diffuser Petun",
+       "y": 1130
+      },
+      {
+       "conf": 0.868,
+       "text": "fragrance oll.Tb! / with the best gei",
+       "y": 1176
+      },
+      {
+       "conf": 0.968,
+       "text": "you.",
+       "y": 1209
+      },
+      {
+       "conf": 0.926,
+       "text": "시나몬 스프레이 20m",
+       "y": 1407
+      }
+     ],
+     "y0": 0,
+     "y1": 1562
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "vintage",
+       "y": 195
+      },
+      {
+       "conf": 0.785,
+       "text": "ANLJOUSE",
+       "y": 357
+      },
+      {
+       "conf": 0.921,
+       "text": "225",
+       "y": 475
+      },
+      {
+       "conf": 0.924,
+       "text": "frew bis hand from the bishop's chest",
+       "y": 485
+      },
+      {
+       "conf": 0.869,
+       "text": "s better.\" / \"I could feel",
+       "y": 515
+      },
+      {
+       "conf": 0.797,
+       "text": "on.\"Bishop / you",
+       "y": 533
+      },
+      {
+       "conf": 0.547,
+       "text": "28",
+       "y": 558
+      },
+      {
+       "conf": 0.7,
+       "text": "the",
+       "y": 618
+      },
+      {
+       "conf": 0.957,
+       "text": "h",
+       "y": 650
+      },
+      {
+       "conf": 0.896,
+       "text": "ythe",
+       "y": 675
+      },
+      {
+       "conf": 0.859,
+       "text": "ny hean",
+       "y": 688
+      },
+      {
+       "conf": 0.82,
+       "text": "=in Ogan",
+       "y": 703
+      },
+      {
+       "conf": 0.615,
+       "text": "my Notr",
+       "y": 718
+      },
+      {
+       "conf": 0.977,
+       "text": "ib assured",
+       "y": 737
+      },
+      {
+       "conf": 0.836,
+       "text": "y to help",
+       "y": 754
+      },
+      {
+       "conf": 0.855,
+       "text": "e.\" Tav ins",
+       "y": 786
+      },
+      {
+       "conf": 0.886,
+       "text": "plly startedi",
+       "y": 826
+      },
+      {
+       "conf": 0.964,
+       "text": "shop held u",
+       "y": 844
+      },
+      {
+       "conf": 0.865,
+       "text": "lly's snake.\"",
+       "y": 863
+      },
+      {
+       "conf": 0.945,
+       "text": "not-",
+       "y": 893
+      },
+      {
+       "conf": 0.936,
+       "text": "idressed the bisl / ire You said that fo",
+       "y": 897
+      },
+      {
+       "conf": 0.919,
+       "text": "the snake,\" Karraly",
+       "y": 931
+      },
+      {
+       "conf": 0.942,
+       "text": "레이스  시나몬스틱",
+       "y": 1180
+      }
+     ],
+     "y0": 1562,
+     "y1": 3442
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "시나몬망",
+       "y": 739
+      },
+      {
+       "conf": 0.51,
+       "text": "u de eade e",
+       "y": 968
+      },
+      {
+       "conf": 0.682,
+       "text": "-ty",
+       "y": 1289
+      },
+      {
+       "conf": 0.508,
+       "text": "M / emy",
+       "y": 1571
+      },
+      {
+       "conf": 0.501,
+       "text": "1rom / caha",
+       "y": 1599
+      },
+      {
+       "conf": 0.731,
+       "text": "Yanliee / 54",
+       "y": 1606
+      },
+      {
+       "conf": 0.534,
+       "text": "A / V",
+       "y": 1647
+      },
+      {
+       "conf": 0.54,
+       "text": "dear / An",
+       "y": 1658
+      },
+      {
+       "conf": 0.528,
+       "text": "0",
+       "y": 1702
+      },
+      {
+       "conf": 0.689,
+       "text": "bells / thic",
+       "y": 1730
+      },
+      {
+       "conf": 0.729,
+       "text": "che / cettme",
+       "y": 1779
+      },
+      {
+       "conf": 0.517,
+       "text": "fttc / ap Ar",
+       "y": 1802
+      },
+      {
+       "conf": 0.744,
+       "text": "on / Ithe gor / dros",
+       "y": 1819
+      },
+      {
+       "conf": 0.654,
+       "text": "owner / led to / ctow / spti",
+       "y": 1861
+      },
+      {
+       "conf": 0.779,
+       "text": "werc / this",
+       "y": 1900
+      },
+      {
+       "conf": 0.907,
+       "text": "was on. / ther / Halms",
+       "y": 1925
+      },
+      {
+       "conf": 0.977,
+       "text": "영문페이퍼7장",
+       "y": 2017
+      },
+      {
+       "conf": 0.949,
+       "text": "(사이즈랜덤)",
+       "y": 2078
+      }
+     ],
+     "y0": 3282,
+     "y1": 5447
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "우드코스터",
+       "y": 1171
+      },
+      {
+       "conf": 0.997,
+       "text": "(사이즈랜덤)",
+       "y": 1236
+      }
+     ],
+     "y0": 5447,
+     "y1": 6810
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 439514,
+   "height": 5831,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260623_260/1782176141774roT6d_JPEG/%EB%89%B4%EC%8B%9C%EB%82%98%EB%AA%AC%EC%B6%94%EA%B0%802.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Hello,",
+       "y": 400
+      },
+      {
+       "conf": 0.999,
+       "text": "Hello,",
+       "y": 612
+      },
+      {
+       "conf": 0.978,
+       "text": "브라운 시나몬 글라스",
+       "y": 1148
+      },
+      {
+       "conf": 0.998,
+       "text": "[용기+스틱+파블로꽃]",
+       "y": 1217
+      }
+     ],
+     "y0": 0,
+     "y1": 1428
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "SCENT",
+       "y": 584
+      },
+      {
+       "conf": 0.815,
+       "text": "ml / FL.02.",
+       "y": 618
+      },
+      {
+       "conf": 0.937,
+       "text": "eau de parfum/ / vaporisateur",
+       "y": 629
+      },
+      {
+       "conf": 0.99,
+       "text": "natural spray",
+       "y": 654
+      },
+      {
+       "conf": 0.657,
+       "text": "Lobelled:",
+       "y": 679
+      },
+      {
+       "conf": 0.732,
+       "text": "oni",
+       "y": 698
+      },
+      {
+       "conf": 0.741,
+       "text": "For: / TMIOUE",
+       "y": 715
+      },
+      {
+       "conf": 0.629,
+       "text": "al. / 02.",
+       "y": 743
+      },
+      {
+       "conf": 0.937,
+       "text": "가든 시나몬 글라스",
+       "y": 1102
+      },
+      {
+       "conf": 0.997,
+       "text": "[용기+스틱+파블로꽃]",
+       "y": 1172
+      },
+      {
+       "conf": 0.556,
+       "text": "SANVD",
+       "y": 1554
+      }
+     ],
+     "y0": 1428,
+     "y1": 3308
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.702,
+       "text": "iand / cut",
+       "y": 153
+      },
+      {
+       "conf": 0.762,
+       "text": "orld and / airko the",
+       "y": 160
+      },
+      {
+       "conf": 0.734,
+       "text": "INA / xor we hat / suriace",
+       "y": 195
+      },
+      {
+       "conf": 0.989,
+       "text": "클래식레이스매트",
+       "y": 721
+      },
+      {
+       "conf": 0.975,
+       "text": "[28 x 16 cm]",
+       "y": 794
+      },
+      {
+       "conf": 0.994,
+       "text": "Kraines",
+       "y": 1271
+      },
+      {
+       "conf": 0.993,
+       "text": "Freund",
+       "y": 1323
+      },
+      {
+       "conf": 0.847,
+       "text": "st",
+       "y": 1361
+      },
+      {
+       "conf": 0.989,
+       "text": "Ide",
+       "y": 1394
+      }
+     ],
+     "y0": 3148,
+     "y1": 5180
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "앤틱 크리스탈 보석함",
+       "y": 42
+      },
+      {
+       "conf": 0.996,
+       "text": "[뚜껑포함]",
+       "y": 110
+      },
+      {
+       "conf": 0.978,
+       "text": "AN.J CANDLE",
+       "y": 440
+      }
+     ],
+     "y0": 5180,
+     "y1": 5831
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 306110,
+   "height": 1085,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230807_195/1691389389524A8CXF_JPEG/%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.882,
+       "text": "시나몬 스프레이 사용방법 / √",
+       "y": 135
+      },
+      {
+       "conf": 0.997,
+       "text": "시나몬 스프레이는 반드시 함께 판매되고 있는",
+       "y": 293
+      },
+      {
+       "conf": 0.99,
+       "text": "시나몬 스틱/망/디퓨져/캔들에만 분사하여 사용해주세요",
+       "y": 378
+      },
+      {
+       "conf": 0.997,
+       "text": "발향 목적으로 제작 된 스프레이는,",
+       "y": 452
+      },
+      {
+       "conf": 0.984,
+       "text": "프래스런스 오일/천연 발효 베이스를 혼합하여 제작하고 있습니다.",
+       "y": 540
+      },
+      {
+       "conf": 0.968,
+       "text": "인체에 해로운 물질이 들어있지 않은 원료만 선별하여 제작하고 있지만",
+       "y": 616
+      },
+      {
+       "conf": 0.982,
+       "text": "사람마다 알레르기 반응이 모두 다르기 때문에,",
+       "y": 690
+      },
+      {
+       "conf": 0.974,
+       "text": "피부에 직접 접촉하는 패브릭/ 물건에는 분사를 하지 마세요,",
+       "y": 772
+      },
+      {
+       "conf": 0.963,
+       "text": "해당 내용 꼭 확인 후 올바르게 사용해주세요!",
+       "y": 859
+      }
+     ],
+     "y0": 0,
+     "y1": 1085
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100242545:4466842492",
+ "links_sha256": "1abc574acdeaa7eead55709dd06952fccdd092c33efe13d32b015ae6d21a47e7",
+ "product_id": "4466842492",
+ "seconds": 34.1,
+ "skipped": []
+}

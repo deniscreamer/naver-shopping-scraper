@@ -7803,7 +7803,7 @@
    },
    {
     "code": "car_freshener",
-    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out). 2026-12-11, the owner ('Убираем из продажи такие товары': Allure 12167547213 withdrawn, a car freshener with a refill oil): a car decoration's words 차꾸미기 and 주차번호판 (Allure room's plasters ship with a vent clip, '구성 : 석고방향제 + 송풍구클립'; 11554783328, 8992761237, 12167547213, 12095064312 of the saved titles, none of them naming a room).",
     "unless": [
      "옷장",
      "서랍",
@@ -7848,6 +7848,16 @@
       "notFollowedBy": [],
       "notPrecededBy": [],
       "boundary": "latin-word"
+     },
+     {
+      "text": "차꾸미기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "주차번호판",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ]
    },
@@ -8042,6 +8052,51 @@
      },
      {
       "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "dried_plant",
+    "why": "2026-12-11, the owner ('Убираем из продажи такие товары': AN.J 4466842492 withdrawn, dried cinnamon sticks, plant material): cinnamon sticks or bark sold as the product (시나몬스틱, 시나몬망, 계피스틱, 통계피, 천연계피: AN.J's garland 4466842492 and glass set 13620763184 of the saved titles); a solid piece decorated with dried plants stays (the solid words as not_a_scent's unless). Potpourri is not this rule's: the owner's question. The page's name rows: transform's not_solid hold (plant_said).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "시나몬스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "시나몬망",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "계피스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "통계피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "천연계피",
       "notFollowedBy": [],
       "notPrecededBy": []
      }
@@ -8292,7 +8347,7 @@
    },
    {
     "code": "car_freshener",
-    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out). 2026-12-11, the owner ('Убираем из продажи такие товары': Allure 12167547213 withdrawn, a car freshener with a refill oil): a car decoration's words 차꾸미기 and 주차번호판 (Allure room's plasters ship with a vent clip, '구성 : 석고방향제 + 송풍구클립'; 11554783328, 8992761237, 12167547213, 12095064312 of the saved titles, none of them naming a room).",
     "unless": [
      "옷장",
      "서랍",
@@ -8337,6 +8392,16 @@
       "notFollowedBy": [],
       "notPrecededBy": [],
       "boundary": "latin-word"
+     },
+     {
+      "text": "차꾸미기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "주차번호판",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ]
    },
@@ -8531,6 +8596,51 @@
      },
      {
       "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "dried_plant",
+    "why": "2026-12-11, the owner ('Убираем из продажи такие товары': AN.J 4466842492 withdrawn, dried cinnamon sticks, plant material): cinnamon sticks or bark sold as the product (시나몬스틱, 시나몬망, 계피스틱, 통계피, 천연계피: AN.J's garland 4466842492 and glass set 13620763184 of the saved titles); a solid piece decorated with dried plants stays (the solid words as not_a_scent's unless). Potpourri is not this rule's: the owner's question. The page's name rows: transform's not_solid hold (plant_said).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "시나몬스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "시나몬망",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "계피스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "통계피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "천연계피",
       "notFollowedBy": [],
       "notPrecededBy": []
      }
@@ -8804,7 +8914,7 @@
    },
    {
     "code": "car_freshener",
-    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out). 2026-12-11, the owner ('Убираем из продажи такие товары': Allure 12167547213 withdrawn, a car freshener with a refill oil): a car decoration's words 차꾸미기 and 주차번호판 (Allure room's plasters ship with a vent clip, '구성 : 석고방향제 + 송풍구클립'; 11554783328, 8992761237, 12167547213, 12095064312 of the saved titles, none of them naming a room).",
     "unless": [
      "옷장",
      "서랍",
@@ -8849,6 +8959,16 @@
       "notFollowedBy": [],
       "notPrecededBy": [],
       "boundary": "latin-word"
+     },
+     {
+      "text": "차꾸미기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "주차번호판",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ]
    },
@@ -9043,6 +9163,51 @@
      },
      {
       "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "dried_plant",
+    "why": "2026-12-11, the owner ('Убираем из продажи такие товары': AN.J 4466842492 withdrawn, dried cinnamon sticks, plant material): cinnamon sticks or bark sold as the product (시나몬스틱, 시나몬망, 계피스틱, 통계피, 천연계피: AN.J's garland 4466842492 and glass set 13620763184 of the saved titles); a solid piece decorated with dried plants stays (the solid words as not_a_scent's unless). Potpourri is not this rule's: the owner's question. The page's name rows: transform's not_solid hold (plant_said).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "시나몬스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "시나몬망",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "계피스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "통계피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "천연계피",
       "notFollowedBy": [],
       "notPrecededBy": []
      }
@@ -9316,7 +9481,7 @@
    },
    {
     "code": "car_freshener",
-    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out). 2026-12-11, the owner ('Убираем из продажи такие товары': Allure 12167547213 withdrawn, a car freshener with a refill oil): a car decoration's words 차꾸미기 and 주차번호판 (Allure room's plasters ship with a vent clip, '구성 : 석고방향제 + 송풍구클립'; 11554783328, 8992761237, 12167547213, 12095064312 of the saved titles, none of them naming a room).",
     "unless": [
      "옷장",
      "서랍",
@@ -9361,6 +9526,16 @@
       "notFollowedBy": [],
       "notPrecededBy": [],
       "boundary": "latin-word"
+     },
+     {
+      "text": "차꾸미기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "주차번호판",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ]
    },
@@ -9555,6 +9730,51 @@
      },
      {
       "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "dried_plant",
+    "why": "2026-12-11, the owner ('Убираем из продажи такие товары': AN.J 4466842492 withdrawn, dried cinnamon sticks, plant material): cinnamon sticks or bark sold as the product (시나몬스틱, 시나몬망, 계피스틱, 통계피, 천연계피: AN.J's garland 4466842492 and glass set 13620763184 of the saved titles); a solid piece decorated with dried plants stays (the solid words as not_a_scent's unless). Potpourri is not this rule's: the owner's question. The page's name rows: transform's not_solid hold (plant_said).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "시나몬스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "시나몬망",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "계피스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "통계피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "천연계피",
       "notFollowedBy": [],
       "notPrecededBy": []
      }
@@ -9805,7 +10025,7 @@
    },
    {
     "code": "car_freshener",
-    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out). 2026-12-11, the owner ('Убираем из продажи такие товары': Allure 12167547213 withdrawn, a car freshener with a refill oil): a car decoration's words 차꾸미기 and 주차번호판 (Allure room's plasters ship with a vent clip, '구성 : 석고방향제 + 송풍구클립'; 11554783328, 8992761237, 12167547213, 12095064312 of the saved titles, none of them naming a room).",
     "unless": [
      "옷장",
      "서랍",
@@ -9850,6 +10070,16 @@
       "notFollowedBy": [],
       "notPrecededBy": [],
       "boundary": "latin-word"
+     },
+     {
+      "text": "차꾸미기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "주차번호판",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ]
    },
@@ -10044,6 +10274,51 @@
      },
      {
       "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "dried_plant",
+    "why": "2026-12-11, the owner ('Убираем из продажи такие товары': AN.J 4466842492 withdrawn, dried cinnamon sticks, plant material): cinnamon sticks or bark sold as the product (시나몬스틱, 시나몬망, 계피스틱, 통계피, 천연계피: AN.J's garland 4466842492 and glass set 13620763184 of the saved titles); a solid piece decorated with dried plants stays (the solid words as not_a_scent's unless). Potpourri is not this rule's: the owner's question. The page's name rows: transform's not_solid hold (plant_said).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "시나몬스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "시나몬망",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "계피스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "통계피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "천연계피",
       "notFollowedBy": [],
       "notPrecededBy": []
      }
@@ -10294,7 +10569,7 @@
    },
    {
     "code": "car_freshener",
-    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out).",
+    "why": "2026-12-11 (Choux Candles Home Scents, research/home-scents: the 193 distinct saved titles of the six leaves in the catalog survey (research/candle-catalog norm and per-store-normalized) and the saved store pages (server/output/ext-store), each read; the owner 2026-12-06: solid home fragrance only): a car-only freshener (50014980 is no leaf of the section; the owner 2026-12-06: car fresheners out even when solid): 차량용, 차량 방향제, 자동차 방향제, 카프레쉬너, a vent clip; a sachet, tag or plaster for the room or the wardrobe as well ('실내용 차량용', '옷장 차량용', '차량용·옷장용') stays; a plaster for the car only does not (석고 names the material, not the place; '자동차 실내용', '차량 실내' is the car's inside: 2026-12-11, the review: '미니 헬로얼굴고양이 차량용석고방향제' 5326708874, '눈사람 석고방향제 차량용방향제' 13907753327, '차량용고체방향제 ... 자동차 실내용' 12662963535 out). 2026-12-11, the owner ('Убираем из продажи такие товары': Allure 12167547213 withdrawn, a car freshener with a refill oil): a car decoration's words 차꾸미기 and 주차번호판 (Allure room's plasters ship with a vent clip, '구성 : 석고방향제 + 송풍구클립'; 11554783328, 8992761237, 12167547213, 12095064312 of the saved titles, none of them naming a room).",
     "unless": [
      "옷장",
      "서랍",
@@ -10339,6 +10614,16 @@
       "notFollowedBy": [],
       "notPrecededBy": [],
       "boundary": "latin-word"
+     },
+     {
+      "text": "차꾸미기",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "주차번호판",
+      "notFollowedBy": [],
+      "notPrecededBy": []
      }
     ]
    },
@@ -10533,6 +10818,51 @@
      },
      {
       "text": "제습제",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     }
+    ]
+   },
+   {
+    "code": "dried_plant",
+    "why": "2026-12-11, the owner ('Убираем из продажи такие товары': AN.J 4466842492 withdrawn, dried cinnamon sticks, plant material): cinnamon sticks or bark sold as the product (시나몬스틱, 시나몬망, 계피스틱, 통계피, 천연계피: AN.J's garland 4466842492 and glass set 13620763184 of the saved titles); a solid piece decorated with dried plants stays (the solid words as not_a_scent's unless). Potpourri is not this rule's: the owner's question. The page's name rows: transform's not_solid hold (plant_said).",
+    "unless": [
+     "석고방향제",
+     "사쉐",
+     "샤쉐",
+     "사셰",
+     "퍼퓸택",
+     "고체",
+     "왁스방향제",
+     "왁스타블렛",
+     "왁스타블릿",
+     "종이방향제",
+     "페이퍼방향제",
+     "포푸리"
+    ],
+    "tokens": [
+     {
+      "text": "시나몬스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "시나몬망",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "계피스틱",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "통계피",
+      "notFollowedBy": [],
+      "notPrecededBy": []
+     },
+     {
+      "text": "천연계피",
       "notFollowedBy": [],
       "notPrecededBy": []
      }

@@ -1,0 +1,863 @@
+{
+ "key": "chouxcandles:naver:100242545:4466842492",
+ "listing": {
+  "product_id": "4466842492",
+  "link": "https://smartstore.naver.com/anj_artworks/products/4466842492",
+  "name": "벌레퇴치 시나몬스틱 계피 천연방향제 모기기피 가랜드 실내 방향제",
+  "store": {
+   "name": "안제이",
+   "slug": "anj_artworks",
+   "link": "https://smartstore.naver.com/anj_artworks",
+   "channel_no": "100242545"
+  },
+  "pricing": {
+   "sale_price": 4500,
+   "discounted_price": 4500,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 45,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50000968",
+  "reviews": {
+   "count": 219,
+   "average_score": 4.73,
+   "premium_count": 0
+  },
+  "stock_quantity": 337,
+  "image": "https://shop-phinf.pstatic.net/20190425_61/anj_artworks_1556167434413jgsJN_JPEG/38798614059418616_1178695445.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/anj_artworks/category/d76c53d15ceb4234947869c4f85f6d76",
+   "id": "d76c53d15ceb4234947869c4f85f6d76",
+   "name": "벌레퇴치시나몬!",
+   "store": "anj_artworks",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:100242545:4466842492",
+  "section": "home-scents"
+ },
+ "details": {
+  "id": "4466842492",
+  "origin_product_id": "4457933453",
+  "name": "벌레퇴치 시나몬스틱 계피 천연방향제 모기기피 가랜드 실내 방향제",
+  "link": "https://smartstore.naver.com/anj_artworks/products/4466842492",
+  "catalog_id": "82011365396",
+  "catalog_link": "https://search.shopping.naver.com/catalog/82011365396",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 4500,
+   "discounted_price": 4500,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 45,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 337,
+  "has_options": false,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20190425_61/anj_artworks_1556167434413jgsJN_JPEG/38798614059418616_1178695445.jpg",
+   "https://shop-phinf.pstatic.net/20190729_249/anj_artworks_1564388047237IrHWv_JPEG/1747881794000473_897073965.jpg",
+   "https://shop-phinf.pstatic.net/20190425_141/anj_artworks_1556167438343HWKg8_JPEG/38798617993659956_128944947.jpg",
+   "https://shop-phinf.pstatic.net/20190425_151/anj_artworks_1556167442024vbqs5_JPEG/38798621669176118_1917776751.jpg",
+   "https://shop-phinf.pstatic.net/20190425_203/anj_artworks_15561674457834PvWe_JPEG/38798625426130165_107813516.jpg",
+   "https://shop-phinf.pstatic.net/20190425_10/anj_artworks_1556167451885kx3Rx_JPEG/38798631528295958_2072232641.jpg",
+   "https://shop-phinf.pstatic.net/20190425_202/anj_artworks_15561674561157OgwY_JPEG/38798635762217031_1095652238.jpg",
+   "https://shop-phinf.pstatic.net/20190425_280/anj_artworks_1556167459572oFu6F_JPEG/38798639220122991_638475929.jpg",
+   "https://shop-phinf.pstatic.net/20190425_32/anj_artworks_15561674690198Wjha_JPEG/38798648668079974_1178048465.jpg",
+   "https://shop-phinf.pstatic.net/20190410_59/anj_artworks_1554870729692wThf1_JPEG/37501909347172317_1869686679.jpg"
+  ],
+  "category": {
+   "id": "50000968",
+   "name": "기타장식용품",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "기타장식용품"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50000968"
+   ]
+  },
+  "brand": "안제이(AN.J)",
+  "brand_id": null,
+  "manufacturer": "안제이",
+  "model_name": "시나몬스틱",
+  "tags": [
+   "벌레차단",
+   "벌레기피제",
+   "천연방향제",
+   "벌레약",
+   "모기퇴치",
+   "시나몬스틱",
+   "시나몬오일",
+   "계피오일",
+   "계피스틱",
+   "벌레살충"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 219,
+   "average_score": 4.73,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-1d67ae2e-bb6e-4603-8b35-be2f5775c810\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-ca9dce54-5231-4511-9d5a-e3ea3498e72b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8f8dba38-73ca-499b-89ca-b775c6ff0715\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-1d67ae2e-bb6e-4603-8b35-be2f5775c810&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-1699f88e-6219-4f70-9a44-db6454936b7f\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-1699f88e-6219-4f70-9a44-db6454936b7f&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260623_151/1782175941125rfD5f_JPEG/%EC%8B%9C%EB%82%98%EB%AA%AC%ED%86%B5%ED%95%A9%EC%9B%B9.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;2152&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;220235&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260623_151/1782175941125rfD5f_JPEG/%EC%8B%9C%EB%82%98%EB%AA%AC%ED%86%B5%ED%95%A9%EC%9B%B9.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-1699f88e-6219-4f70-9a44-db6454936b7f&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;220235&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-edaa5989-0b8c-41f7-9e02-b1ebcc9a0cef\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-edaa5989-0b8c-41f7-9e02-b1ebcc9a0cef&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20210526_241/1621992542844zksa3_JPEG/%EC%B5%9C0.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;4876&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;2427134&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20210526_241/1621992542844zksa3_JPEG/%EC%B5%9C0.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-edaa5989-0b8c-41f7-9e02-b1ebcc9a0cef&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;2427134&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-0d4883a3-6717-4ada-962b-ccb48eb63bbd\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-0d4883a3-6717-4ada-962b-ccb48eb63bbd&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20210526_128/1621992542856dkO2C_JPEG/%EC%B5%9C1.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;6236&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;3520393&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20210526_128/1621992542856dkO2C_JPEG/%EC%B5%9C1.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-0d4883a3-6717-4ada-962b-ccb48eb63bbd&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;3520393&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-7548fee3-39b6-4e0f-9067-d47e64acb1c2\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-7548fee3-39b6-4e0f-9067-d47e64acb1c2&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20210526_34/16219925429028vTVt_JPEG/%EC%B5%9C3.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;6236&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;4878685&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20210526_34/16219925429028vTVt_JPEG/%EC%B5%9C3.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-7548fee3-39b6-4e0f-9067-d47e64acb1c2&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;4878685&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-96eba556-de27-422e-9f4c-215abd1abd19\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-96eba556-de27-422e-9f4c-215abd1abd19&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20210526_153/1621992542877mxWzh_JPEG/%EC%B5%9C4.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;5052&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;3541638&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20210526_153/1621992542877mxWzh_JPEG/%EC%B5%9C4.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-96eba556-de27-422e-9f4c-215abd1abd19&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;3541638&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-21280e0a-958b-4946-a934-06f600eb08e2\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-21280e0a-958b-4946-a934-06f600eb08e2&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20210526_77/1621992542539lXo9l_JPEG/%EC%B5%9C5.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;4989&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;4145476&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20210526_77/1621992542539lXo9l_JPEG/%EC%B5%9C5.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-21280e0a-958b-4946-a934-06f600eb08e2&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;4145476&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-89737e24-6cf7-4e6a-9207-e90eba664149\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-89737e24-6cf7-4e6a-9207-e90eba664149&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260623_193/1782176090342N3upz_JPEG/%EC%8B%9C%EC%8A%A4%EC%B6%94%EA%B0%80.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;6877&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;529161&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260623_193/1782176090342N3upz_JPEG/%EC%8B%9C%EC%8A%A4%EC%B6%94%EA%B0%80.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-89737e24-6cf7-4e6a-9207-e90eba664149&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;529161&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-e4b29d08-9368-483b-89a7-312f3d63cea6\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7ab0b20f-e077-46c4-88d5-a3a68467ca25\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7f1da81f-1a65-437b-a5ef-2f6479ea5e84\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-e4b29d08-9368-483b-89a7-312f3d63cea6&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-c38da9ae-657d-44e9-b28d-6446185a4a00\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c38da9ae-657d-44e9-b28d-6446185a4a00&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260623_150/1782176141730HF8j9_JPEG/%EB%89%B4%EC%8B%9C%EB%82%98%EB%AA%AC%EC%B6%94%EA%B0%801.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;7661&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;445355&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260623_150/1782176141730HF8j9_JPEG/%EB%89%B4%EC%8B%9C%EB%82%98%EB%AA%AC%EC%B6%94%EA%B0%801.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-c38da9ae-657d-44e9-b28d-6446185a4a00&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;445355&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-8efdd4bb-52d9-439c-a041-d0e945e24e01\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-8efdd4bb-52d9-439c-a041-d0e945e24e01&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260623_260/1782176141774roT6d_JPEG/%EB%89%B4%EC%8B%9C%EB%82%98%EB%AA%AC%EC%B6%94%EA%B0%802.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;6560&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;442333&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260623_260/1782176141774roT6d_JPEG/%EB%89%B4%EC%8B%9C%EB%82%98%EB%AA%AC%EC%B6%94%EA%B0%802.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-8efdd4bb-52d9-439c-a041-d0e945e24e01&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;442333&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-10b13e57-7353-454e-8152-0f2456f3f512\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-33bbca53-5679-47bc-92e3-be7bb86afd5d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d0c401ef-483b-40de-b43e-2c54562ffd93\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-10b13e57-7353-454e-8152-0f2456f3f512&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-11f880d9-2725-4888-8127-c1a8c790b983\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-11f880d9-2725-4888-8127-c1a8c790b983&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230807_195/1691389389524A8CXF_JPEG/%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95.jpg&quot;,&quot;originalWidth&quot;:&quot;1440&quot;,&quot;originalHeight&quot;:&quot;1221&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;325045&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230807_195/1691389389524A8CXF_JPEG/%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-11f880d9-2725-4888-8127-c1a8c790b983&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;325045&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-65234cc6-e515-4021-8a6d-74854c1c1187\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-00c9c385-e709-412b-b47d-c6e4a70d7dc2\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ab19828e-cc25-4e0d-9dd3-efe448a68c65\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ccbbee37-1853-400f-8ad8-b03ed9abddd6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-aeb58524-8dbb-4e4b-8c74-6de2354d1219\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6fafe259-4d38-4a27-8d5f-6a9ff2f0c005\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-828f0e63-4e35-4184-a05a-b037b983ba57\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4fcb0acb-a4e3-4089-b95e-5746ba625f3f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-97f88b5e-204a-4394-b708-849f83508c5c\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-adc740f8-7643-473a-9de3-92074e309f9e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-860a2a52-4f7b-4a4f-b42a-08e53c337b5c\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-18168745-f63a-4b90-a89a-de4bb8aa46ee\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e0cb9d25-d81d-4a6f-bb43-6b559a38a4d3\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4a60d08d-3466-49f6-963e-3119a9f74902\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d0b95f8c-e32e-44ce-bf0a-b2640c9d9e02\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-01258ae4-38c6-4c3a-a421-0b04f2be46d4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d6593085-a8e5-40e0-8fb5-6268a3145a79\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-76ae8946-6f19-48be-b75c-3b13744a5aa6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-158db22b-666b-461b-9c5f-fcf5ac281242\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-3d27b3b7-d489-42ee-8273-44263a1004f8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-938bcb87-168f-4f8c-9979-a199c1bd7680\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-133f738a-e4a9-43e5-865c-25242317a4e2\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a51924dd-0ab0-4afb-aee7-4678a36574a1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-65234cc6-e515-4021-8a6d-74854c1c1187&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": null,
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20260623_151/1782175941125rfD5f_JPEG/%EC%8B%9C%EB%82%98%EB%AA%AC%ED%86%B5%ED%95%A9%EC%9B%B9.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20210526_241/1621992542844zksa3_JPEG/%EC%B5%9C0.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20210526_128/1621992542856dkO2C_JPEG/%EC%B5%9C1.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20210526_34/16219925429028vTVt_JPEG/%EC%B5%9C3.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20210526_153/1621992542877mxWzh_JPEG/%EC%B5%9C4.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20210526_77/1621992542539lXo9l_JPEG/%EC%B5%9C5.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260623_193/1782176090342N3upz_JPEG/%EC%8B%9C%EC%8A%A4%EC%B6%94%EA%B0%80.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260623_150/1782176141730HF8j9_JPEG/%EB%89%B4%EC%8B%9C%EB%82%98%EB%AA%AC%EC%B6%94%EA%B0%801.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260623_260/1782176141774roT6d_JPEG/%EB%89%B4%EC%8B%9C%EB%82%98%EB%AA%AC%EC%B6%94%EA%B0%802.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230807_195/1691389389524A8CXF_JPEG/%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "ETC",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "벌레퇴치 시나몬스틱 계피 천연방향제 모기기피 가랜드 실내 방향제 / 벌레퇴치 시나몬스틱 계피 천연방향제 모기기피 가랜드 실내 방향제",
+     "is_see_description": false
+    },
+    {
+     "label": "법에 의한 인증, 허가 등을 받았음을 확인할 수 있는 경우 그에 대한 사항",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제조자(사)",
+     "value": "안제이(AN.J)",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "베트남산(베트남)",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "안제이(AN.J)",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "안제이",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "시나몬스틱",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "베트남산(베트남)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100242545",
+   "uid": "2sWDxH6hzuu1Qpfo7w6ka",
+   "name": "안제이",
+   "slug": "anj_artworks",
+   "link": "https://smartstore.naver.com/anj_artworks",
+   "type": "smart_store",
+   "grade": "FOURTH",
+   "sale_count": 46,
+   "merchant_id": "510227840",
+   "business": {
+    "legal_name": "안제이(AN.J)",
+    "representative": "안진경",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "4466842492",
+  "name": "벌레퇴치 시나몬스틱 계피 천연방향제 모기기피 가랜드 실내 방향제",
+  "link": "https://smartstore.naver.com/anj_artworks/products/4466842492",
+  "query": null,
+  "category": {
+   "id": "50000968",
+   "name": "기타장식용품",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "기타장식용품"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50000968"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "4466842492"
+   },
+   {
+    "label": "제조사",
+    "value": "안제이"
+   },
+   {
+    "label": "브랜드",
+    "value": "안제이(AN.J)"
+   },
+   {
+    "label": "모델명",
+    "value": "시나몬스틱"
+   },
+   {
+    "label": "원산지",
+    "value": "베트남산(베트남)"
+   },
+   {
+    "label": "인증정보",
+    "value": "판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "안제이(AN.J)",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "안제이",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "시나몬스틱",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "베트남산(베트남)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": false,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 337,
+   "purchase_limit": null,
+   "option_groups": [],
+   "variants": [],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "3713980614",
+     "group": "추가옵션",
+     "name": "시나몬스프레이 20ml",
+     "price": 6900,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    },
+    {
+     "id": "3713980615",
+     "group": "추가옵션",
+     "name": "레이스 시나몬스틱",
+     "price": 5500,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    },
+    {
+     "id": "3713980616",
+     "group": "추가옵션",
+     "name": "시나몬망",
+     "price": 4200,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    },
+    {
+     "id": "3713980617",
+     "group": "추가옵션",
+     "name": "영문페이퍼 7장",
+     "price": 1800,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    },
+    {
+     "id": "3713980618",
+     "group": "추가옵션",
+     "name": "우드코스터",
+     "price": 3400,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    },
+    {
+     "id": "3713980619",
+     "group": "추가옵션",
+     "name": "브라운 시나몬 글라스",
+     "price": 8900,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    },
+    {
+     "id": "3713980620",
+     "group": "추가옵션",
+     "name": "가든 시나몬 글라스",
+     "price": 8900,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    },
+    {
+     "id": "3713980621",
+     "group": "추가옵션",
+     "name": "클래식 레이스 매트",
+     "price": 5900,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    },
+    {
+     "id": "3713980622",
+     "group": "추가옵션",
+     "name": "앤틱 크리스탈 보석함",
+     "price": 5000,
+     "stock_quantity": 1000,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "50,000원 이상 구매 시 무료 / 제주,도서지역 추가 3,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.375,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 88,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-11T11:06:30Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 4500,
+  "variants": [],
+  "available": 0,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "3713980614",
+    "group": "추가옵션",
+    "name": "시나몬스프레이 20ml",
+    "price": 6900,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   },
+   {
+    "id": "3713980615",
+    "group": "추가옵션",
+    "name": "레이스 시나몬스틱",
+    "price": 5500,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   },
+   {
+    "id": "3713980616",
+    "group": "추가옵션",
+    "name": "시나몬망",
+    "price": 4200,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   },
+   {
+    "id": "3713980617",
+    "group": "추가옵션",
+    "name": "영문페이퍼 7장",
+    "price": 1800,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   },
+   {
+    "id": "3713980618",
+    "group": "추가옵션",
+    "name": "우드코스터",
+    "price": 3400,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   },
+   {
+    "id": "3713980619",
+    "group": "추가옵션",
+    "name": "브라운 시나몬 글라스",
+    "price": 8900,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   },
+   {
+    "id": "3713980620",
+    "group": "추가옵션",
+    "name": "가든 시나몬 글라스",
+    "price": 8900,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   },
+   {
+    "id": "3713980621",
+    "group": "추가옵션",
+    "name": "클래식 레이스 매트",
+    "price": 5900,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   },
+   {
+    "id": "3713980622",
+    "group": "추가옵션",
+    "name": "앤틱 크리스탈 보석함",
+    "price": 5000,
+    "stock_quantity": 1000,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": null,
+   "fields": {
+    "product_weight_g": {
+     "low": 30,
+     "central": 60,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 50,
+     "central": 100,
+     "high": 220,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 80,
+     "central": 120,
+     "high": 170,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 90,
+     "high": 120,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 25,
+     "central": 40,
+     "high": 60,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 46,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "4466842492",
+   "name": "벌레퇴치 시나몬스틱 계피 천연방향제 모기기피 가랜드 실내 방향제",
+   "link": "https://smartstore.naver.com/anj_artworks/products/4466842492"
+  },
+  "summary": null,
+  "mode": "quality",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "photo_video",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   },
+   {
+    "media": "text",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 10,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190425_61/anj_artworks_1556167434413jgsJN_JPEG/38798614059418616_1178695445.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190425_61/anj_artworks_1556167434413jgsJN_JPEG/38798614059418616_1178695445.jpg",
+    "source_sha256": "f122bc153ba3a0c7e722951ab0b3ce31941700aca82a64c870674efeef1b25c8",
+    "source_bytes": 607416,
+    "source_format": "JPEG",
+    "source_width": 860,
+    "source_height": 860,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-001-9d084b94fde1ebaa.webp",
+    "sha256": "9d084b94fde1ebaab6b72fa033b270b8447ddaf12a7359c8b126321b42f3731e",
+    "bytes": 132434,
+    "width": 860,
+    "height": 860,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190729_249/anj_artworks_1564388047237IrHWv_JPEG/1747881794000473_897073965.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190729_249/anj_artworks_1564388047237IrHWv_JPEG/1747881794000473_897073965.jpg",
+    "source_sha256": "c096610ab563dc704f21eabe22b840e3974f7107a574b74f2a1dd02757e191ad",
+    "source_bytes": 177338,
+    "source_format": "JPEG",
+    "source_width": 750,
+    "source_height": 743,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-002-1a80294fd4251830.webp",
+    "sha256": "1a80294fd42518306f00d565a88029564fbe6b5cde763d220a315fc738acaceb",
+    "bytes": 160702,
+    "width": 750,
+    "height": 743,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190425_141/anj_artworks_1556167438343HWKg8_JPEG/38798617993659956_128944947.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190425_141/anj_artworks_1556167438343HWKg8_JPEG/38798617993659956_128944947.jpg",
+    "source_sha256": "b50018fadbe1befdf50509368c8a20fdcc8ce5bddca9ad9dbfddee84ab2d89a1",
+    "source_bytes": 335141,
+    "source_format": "JPEG",
+    "source_width": 860,
+    "source_height": 860,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-003-8d0719841d07aa82.webp",
+    "sha256": "8d0719841d07aa8212e1a5bd5006231528d247d711cd655fc5df650856b20fe2",
+    "bytes": 52330,
+    "width": 860,
+    "height": 860,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190425_151/anj_artworks_1556167442024vbqs5_JPEG/38798621669176118_1917776751.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190425_151/anj_artworks_1556167442024vbqs5_JPEG/38798621669176118_1917776751.jpg",
+    "source_sha256": "44af6de017e9bc6632d6079d618026d65a7bac34cf6c616245010394c4e71072",
+    "source_bytes": 512226,
+    "source_format": "JPEG",
+    "source_width": 860,
+    "source_height": 860,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-004-467229144b11803c.webp",
+    "sha256": "467229144b11803cf57057ef4424686cc22f12325c1bb72fb751b8dea67b6c3d",
+    "bytes": 97094,
+    "width": 860,
+    "height": 860,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190425_203/anj_artworks_15561674457834PvWe_JPEG/38798625426130165_107813516.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190425_203/anj_artworks_15561674457834PvWe_JPEG/38798625426130165_107813516.jpg",
+    "source_sha256": "dc898c3fbcba5dfb4d89fe44bbbb9e2b0534e505a17d4d6340e73b316f2377af",
+    "source_bytes": 841311,
+    "source_format": "JPEG",
+    "source_width": 860,
+    "source_height": 860,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-005-c55c8caf8cc43ed9.webp",
+    "sha256": "c55c8caf8cc43ed9460c48edcb2edcd7c876f00d153095b4ba67d4bd797d5a72",
+    "bytes": 196482,
+    "width": 860,
+    "height": 860,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190425_10/anj_artworks_1556167451885kx3Rx_JPEG/38798631528295958_2072232641.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190425_10/anj_artworks_1556167451885kx3Rx_JPEG/38798631528295958_2072232641.jpg",
+    "source_sha256": "ddcf24d602eef5cad9ff78468b9643a70a788bbcf79315ec64ba90f18ec0ff50",
+    "source_bytes": 504799,
+    "source_format": "JPEG",
+    "source_width": 860,
+    "source_height": 860,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-006-0706141dca23d614.webp",
+    "sha256": "0706141dca23d614c2e82c2149265b64a03e13239249dd3ae24bcb460e731ec5",
+    "bytes": 96556,
+    "width": 860,
+    "height": 860,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190425_202/anj_artworks_15561674561157OgwY_JPEG/38798635762217031_1095652238.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190425_202/anj_artworks_15561674561157OgwY_JPEG/38798635762217031_1095652238.jpg",
+    "source_sha256": "db40cff1f25ecc916b860d62b258239a12fd533fe0f00d3ebce0fb44be910943",
+    "source_bytes": 590207,
+    "source_format": "JPEG",
+    "source_width": 860,
+    "source_height": 860,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-007-8b8c5f02759a43fc.webp",
+    "sha256": "8b8c5f02759a43fc6aece794d758258c9ae36cf842f4944597947c690cd3d1e6",
+    "bytes": 115458,
+    "width": 860,
+    "height": 860,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190425_280/anj_artworks_1556167459572oFu6F_JPEG/38798639220122991_638475929.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190425_280/anj_artworks_1556167459572oFu6F_JPEG/38798639220122991_638475929.jpg",
+    "source_sha256": "f5cb61ab6411a9ad90deeebb2b66bf600cdbf1265961e4a05297486f30df82da",
+    "source_bytes": 515897,
+    "source_format": "JPEG",
+    "source_width": 860,
+    "source_height": 860,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-008-8b785d047a3ae395.webp",
+    "sha256": "8b785d047a3ae395eaddfb7b2d328442c6383b382bd5d8655b6eef1f6f558171",
+    "bytes": 108744,
+    "width": 860,
+    "height": 860,
+    "quality": 85
+   },
+   {
+    "position": 8,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190425_32/anj_artworks_15561674690198Wjha_JPEG/38798648668079974_1178048465.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190425_32/anj_artworks_15561674690198Wjha_JPEG/38798648668079974_1178048465.jpg",
+    "source_sha256": "836fd3180ca521c1bfd6095b3823844ab718923a6ed8952c3d5ede67c5758ceb",
+    "source_bytes": 466880,
+    "source_format": "JPEG",
+    "source_width": 860,
+    "source_height": 860,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-009-61a5ca69d2895677.webp",
+    "sha256": "61a5ca69d289567781acf4b065741e16d61f85b8437f646fa24d222a29f07334",
+    "bytes": 77574,
+    "width": 860,
+    "height": 860,
+    "quality": 85
+   },
+   {
+    "position": 9,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190410_59/anj_artworks_1554870729692wThf1_JPEG/37501909347172317_1869686679.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190410_59/anj_artworks_1554870729692wThf1_JPEG/37501909347172317_1869686679.jpg",
+    "source_sha256": "17ac45a74d73b39ca36e69c307e99e930009c057c653f75daebdd3aebe2e5c7b",
+    "source_bytes": 156486,
+    "source_format": "JPEG",
+    "source_width": 961,
+    "source_height": 961,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003356-20261211T103850Z/tmp/4466842492/images/4466842492/chouxcandles-4466842492-010-ec277a3ed45905b1.webp",
+    "sha256": "ec277a3ed45905b1382b06567446f5f98bc9c5eee0da590934e7b8326e65e8da",
+    "bytes": 106354,
+    "width": 961,
+    "height": 961,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 10
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

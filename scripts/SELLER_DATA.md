@@ -204,6 +204,22 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
   "제품명 / 아로니카센티드비즈방향제" (Aronica 12373884160, titled "고체 200g"), spec 구성 "디퓨저, 스틱" / notice
   "디퓨저 500ml & 사쉐 15g" (Lemier 11697687030) -> held `not_solid` (`transform.not_solid`; never prose, a 종이디퓨저,
   a 제형 also saying 고체). Naver's picklist 용량 "74ml(g)" there -> shown 중량 "74g" (Raffineur 9455050849).
+- A home scent's kit that ships a liquid, a car clip, or plant material sold as the product (the owner 2026-12-11,
+  "Убираем из продажи такие товары"; fixtures in `fixtures/candle_collected/` and `candle_ocr/`): "제품 2개당 ... 5ml
+  오일 서비스 1개 제공되며" (Toanne 9595899408, 13165499970, 13170703338), "장미 방향제 + 5ml리필오일", "√5ml오일기본
+  구성으로", "동봉된 향 오일을 뿌려 사용합니다" (Ion 4949658506, 5200183412, 4385365236), "구성 : 석고방향제 +
+  송풍구클립 + 리필오일 5ml" (Allure 12095064312, 12167547213), a 제형 "고체, 오일" -> held `not_solid` ("a liquid in
+  the kit: ..."; `transform.kit_said`; never "(리필오일 미포함)", a paid "리필오일 5ml (+1,900원)" or 추가구성, "남은 향수나
+  리필 오일 등을" on Noo's tablets, "라벤더 오일" as an ingredient); "+ 송풍구클립", "+차량 클립" in the kit -> "a car
+  freshener: ..."; "벌레퇴치 시나몬스틱 계피 천연방향제" (AN.J 4466842492) in the title or a 모델명 / 품명 row without a
+  solid piece's word -> "dried plant material: ..." (`transform.plant_said`; a plaster or tablet with dried flowers
+  stays). The titles: 차꾸미기 / 주차번호판 (car_freshener) and 시나몬스틱 / 시나몬망 / 계피스틱 / 통계피 / 천연계피
+  (dried_plant) in `listing_title_rules.json`.
+- A home scent's three free options (the owner 2026-12-11, "Давай"): Allure 12095064312 타입 x 컬러 x 향, every value
+  +0 -> 컬러 a required text field "베이지 / 버터 / 골드", Set Size the third option (`transform.fold_free_options`;
+  PRICE.md "Sets").
+- Aronica's ", 15g, 6개" (10759741529, 9031139890, 9031139591): six sachets a unit, the owner's word 2026-12-11 (pack
+  6 by `package_measures` comma_g; sets of 18 / 36 / 54).
 - A box under its label (Honey Flamingo, 2026-12-10, the Sculptural 100 review): "PACKAGE" alone over "138  x 81  x 40
   (mm)" (8895581188, its pack of 7 inside) and "105  x 105  x 77 (mm)" (13762507811) -> the package's three sides, kept
   whole on a pack (`description_measures._labelled_box`, kind packed; candles only). Not "PACKAGE" over "기본패키지" or

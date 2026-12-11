@@ -317,7 +317,7 @@ fresheners, mostly liquid). The table below shows the candles' numbers.
 | The price | `Policy.quote` of n pieces: (purchase + delivery in Korea for n pieces + 12.5 % duty + $3 + FedEx x1.10 + profit) / 0.97, ending in 4 or 9; profit $40 + 5 % of the purchase |
 | The strikethrough (`compareAtPrice`) | what as many pieces cost as the smaller sets on the page; none on the smallest. The site must label it "bought as separate sets", never "was": it is no former price |
 | Held | never for candles (the owner 2026-12-07). Home scents: the goods under 15 % of the smallest set's price, for any one variant (a small and a large jar on one page): the owner decides |
-| Sold as listed, one by one | an apparel size, a required choice, three options already |
+| Sold as listed, one by one | an apparel size, a required choice, three options already (a home scent folds one first, below) |
 | A seller's multi-pack (the owner 2026-12-09: "2개 ... 2/4/6") | the pack is the unit bought: only ladders of whole packs (a 2-pack 6/12/18, 4/8/12, 2/4/6; a 3-pack 6/12/18, 3/6/9), then the pack's own p/2p/3p, p/2p, then 2p/4p/6p, 3p/6p/9p, 4p/8p/12p (a cheap pack whose small sets are too little goods: Aronica's 7,900 KRW six sachets sell 18, 36 or 54 at $149, $189, $239, the goods 15.9 % of the smallest, 2026-12-11); none fits: the pack alone, as listed. A set of n pieces buys n / p packs (`set.pack`, `set.buy`; the metafield `setPack`, `setBuy`). The title drops the seller's pack count ("2-Pack", "630gX3 pcs", "1+1+1, 3 pcs", "6EA/BOX", a bare "8gx5" after the piece's weight: PRESH 11489761520, 2026-12-11) before our ", Set of 2, 4 or 6". A product that lists single pieces too ("460g" beside "460g 2개", 4826013542) sells its singles in sets and leaves out the packs of those same pieces (`units`: by the weight, else a name; a pack of a piece not sold single, "570g 2개" beside "460g", stays; their option values too, Shopify drops an unused one). The same weight written once a piece ("198 g+198 g", Pray 5866192445) is a pack and the title keeps one weight. A pack of three option axes has no room for Set Size: sold as listed (9380774756, Shopify refused a fourth option). Packs of several counts (1+1 beside 1+1+1) are sets of their lcm, each with its record; the seller's purchase limit counts the smallest pack; a ladder a low stock cut to (p, 2p) comes back whole; the title keeps a noun of its own ("Gift Set") and drops only the one after the count ("2 pcs Set"; the code review 2026-12-09) |
 | After publication | a product sold in sets keeps its sizes (the ledger's `sets`) until a limit is passed by more than 10 %; the prices move. A low stock takes the bigger sets off until it is back. One sold by the piece gets sets once a ladder fits |
 
@@ -330,7 +330,15 @@ choices to pick beside the variant: [{group, value}] as Naver writes them, 2026-
 row (ONBOARDING.md A1) is one piece as packed for a shared carton, without a carton of its own. Each set variant keeps that piece in `set.unit_package` (the
 owner 2026-12-06): the piece is the source, the set's box, weight and price are computed from it again. With sets the shop's
 `variant_cap` is 100 / 3 = 33 (Shopify's 100 variants); a product of three option axes has no room for Set Size, is
-sold as listed and keeps 100 (2026-12-07, Cellarmoon 7504199588's 80 rows went out as 33). A product of the seller's
+sold as listed and keeps 100 (2026-12-07, Cellarmoon 7504199588's 80 rows went out as 33); a home scent of three
+options folds its free option with the fewest values (every value one price) into a required text field the buyer
+fills in (its name the label, its values the placeholder; note `axis_folded_to_text`), then another while more than
+33 variants are left, so Set Size fits with the whole ladder (the owner 2026-12-11, "Давай"; `transform.fold_free_options`,
+Home Scents leaves only; the variant names no one Naver variant, `source.foldedKo` lists what the buyer picks from, the
+owner picks the buyer's on Naver). No sellable product folds yet: the figures were measured on two products held
+`not_solid` the same day, a measurement, not sold examples (Allure 12095064312 type 3 x colour 3 x scent 10, one
+piece at 6 % goods; folded, the colour a text field, 30 variants, 6 / 12 / 24 at $169 / $224 / $349, the goods 24.9 %;
+Ion 5200183412 the ribbon and the design, 9 scents, 10 / 20 / 30 at $164 / $224 / $284, 20.7 %). A product of the seller's
 free choices (TRANSFORM.md "Free choices", 2026-12-08) keeps up to 100 variants and takes the first sizes of the ladder
 that fit in Shopify's 100 (95 colour x scent variants: one size, 40: two), never fewer choices. A seller's own "Set of N"
 in the title reads "N-Piece Set" before ours ("... 2-Piece Set, Set of 2, 4 or 6"; a `seller_set` "... 2-Piece Set, 2, 4 or

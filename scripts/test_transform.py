@@ -2474,9 +2474,10 @@ def test_choux_candles_reviewed_but_the_unpiloted_sections_draft():
     import transform_shops
     candles = rules_for("chouxcandles").category("50003353")
     assert candles.reviewed and transform_shops.reviewed("chouxcandles", "50003353")
-    assert candles.draft_leaves == ("sculptural-candles", "pillar-taper-candles", "gifts")
+    # the owner 2026-12-11 ("Делай 3"): Sculptural Candles reviewed, Pillar & Taper and Gifts stay DRAFT
+    assert candles.draft_leaves == ("pillar-taper-candles", "gifts")
     draft = lambda *leaves: transform_shops.draft_leaf("chouxcandles", "50003353", list(leaves))   # noqa: E731
-    assert draft("sculptural-candles") and draft("gifts") and draft("pillar-taper-candles", "gifts")
+    assert not draft("sculptural-candles") and draft("gifts") and draft("pillar-taper-candles", "gifts")
     assert not draft("jar-candles") and not draft("christmas")
     assert not draft("christmas", "sculptural-candles") and not draft("gifts", "jar-candles")
     assert not draft() and not draft(None)
@@ -3231,15 +3232,178 @@ def test_a_solid_sachet_naming_a_diffuser_or_ml_g_is_not_held(pid):
     ([], [{"label": "표시사항(중량·용량·매수·크기)", "value": "디퓨저 500ml & 사쉐 15g"}], [],
      "notice: 표시사항(중량·용량·매수·크기) 디퓨저 500ml & 사쉐 15g"),
     ([], [], ["중량 / 디퓨저500ML/사쉐15G"], "image: 중량 디퓨저500ML/사쉐15G"),
-    # kept: a plaster's oil vial beside its solid form, a paper diffuser, a picklist ml(g), the seller's other
-    # products in prose
-    ([], [], ["제형 / 고체, 오일"], None),
+    # a plaster's oil vial beside its solid form: a kit that ships a liquid (the owner 2026-12-11), held
+    ([], [], ["제형 / 고체, 오일"], "image: 제형 고체, 오일"),
+    # kept: a paper diffuser, a picklist ml(g), the seller's other products in prose
     ([{"label": "구성", "value": "퍼퓸 사쉐, 종이디퓨저 스틱"}], [], [], None),
     ([{"label": "용량", "value": "74ml(g)"}], [], [], None),
     ([], [], ["더 강한 발향을 원하신다면 센티드 디퓨저,스프레이 등"], None),
 ])
 def test_not_solid_reads_labelled_rows_only(spec, notice, image, said):
     assert transform.not_solid(spec, notice, image) == said
+
+
+# ---- the owner 2026-12-11 ("Убираем из продажи такие товары", the nine withdrawn that day): a kit that ships a
+# liquid, a car freshener, dried plant material are not sold (transform.kit_said, plant_said through not_solid) ----
+
+@pytest.mark.parametrize("pid, said", [
+    # Toanne's plaster (50003356): a free 5 ml oil vial for every two pieces
+    ("9595899408", "a liquid in the kit: 해당제품은 제품 2개당 (한제품당 7,000원이상제품) 5ml 오일 서비스 1개 제공되며,"),
+    # Ion's plaster (50003356): "기본 구성 / 장미 방향제 + 5ml리필오일"
+    ("4949658506", "a liquid in the kit: 장미 방향제 + 5ml리필오일"),
+    # Allure's plasters (50003356): a vent clip and a 5 ml refill oil, "동봉된 리필오일을 뒷면에 뿌려"
+    ("12095064312", "a liquid in the kit: 동봉된 리필오일을 뒷면에 뿌려"),
+    ("12167547213", "a liquid in the kit: 동봉된 리필오일을 뒷면에 뿌려"),
+    # AN.J's cinnamon stick garland (50000968)
+    ("4466842492", "dried plant material: title: 벌레퇴치 시나몬스틱 계피 천연방향제 모기기피 가랜드 실내 방향제"),
+])
+def test_a_home_scent_kit_with_a_liquid_a_car_clip_or_plant_material_is_held(pid, said):
+    p = _choux_real(pid, paid=True)
+    assert p["status"] == "held" and {"code": "not_solid", "detail": said} in p["held"]
+
+
+@pytest.mark.parametrize("lines, said", [
+    (["구성 : 석고방향제 + 송풍구클립 + 리필오일 5ml"], "a liquid in the kit: 구성 : 석고방향제 + 송풍구클립 + 리필오일 5ml"),
+    (["√5ml오일기본 구성으로,"], "a liquid in the kit: √5ml오일기본 구성으로,"),
+    (["석고방향제+향오일5m+차량&실내용 클립"], "a liquid in the kit: 석고방향제+향오일5m+차량&실내용 클립"),
+    (["동봉된 향 오일을 뿌려 사용합니다."], "a liquid in the kit: 동봉된 향 오일을 뿌려 사용합니다."),
+    (["구성 : 석고방향제 + 송풍구클립 (리필오일 미포함)"], "a car freshener: 구성 : 석고방향제 + 송풍구클립 (리필오일 미포함)"),
+    (["+차량 클립(방향 가로 세로 상관없이 모두 가능)"], "a car freshener: +차량 클립(방향 가로 세로 상관없이 모두 가능)"),
+    # kept: a paid add-on, an oil not included, usage advice (Noo's wax tablets), an ingredient, the sachet's stone,
+    # a car named as a place to hang it, a vent named without a clip in the kit
+    (["리필오일 5ml (+1,900원)", "[추가구성]", "•5ml리필오일 / •15ml리필오일"], None),
+    (["(리필오일 미포함)", "구성 : 주차번호판 + 미끄럼방지 실리콘패드"], None),
+    (["- 방향제의 발향력이 약해졌을 경우,남은 향수나 리필 오일 등을"], None),
+    (["*향 성분: 라벤더 오일(천연 에센셜오일)", "NOPE / 사쉐스톤이머금고있는오일이"], None),
+    (["*A타입(러브럼평펌),차량 헤드레스트에 걸어 풍부한 발향을 경험해보세요."], None),
+    (["송풍구가 두껍고 깊은 차종의 경우", "추가구매 -> 송풍구 클립"], None),
+])
+def test_kit_said_reads_a_liquid_or_a_car_clip_in_the_kit(lines, said):
+    assert transform.kit_said(lines) == said
+
+
+@pytest.mark.parametrize("name, spec, said", [
+    ("벌레퇴치 시나몬스틱 계피 천연방향제", [], "dried plant material: title: 벌레퇴치 시나몬스틱 계피 천연방향제"),
+    ("벌레퇴치 시나몬 가든 글라스 SET 천연 계피", [], "dried plant material: title: 벌레퇴치 시나몬 가든 글라스 SET 천연 계피"),
+    ("글라스 세트", [{"label": "모델명", "value": "시나몬스틱"}], "dried plant material: spec: 시나몬스틱"),
+    # kept: a solid piece decorated with dried plants, a cinnamon scent
+    ("시나몬스틱 장식 석고방향제", [], None),
+    ("드라이플라워 왁스타블렛 시나몬향", [], None),
+])
+def test_plant_said_reads_the_title_and_the_name_rows(name, spec, said):
+    assert transform.plant_said(name, spec, []) == said
+
+
+def test_a_home_scent_of_three_options_folds_a_free_one_into_a_text_field(monkeypatch):
+    monkeypatch.setattr(transform, "FOLD_ON", True)   # off until the site carries the field (2026-12-11)
+    """2026-12-11, the owner ("Давай"): Allure 12095064312 (type 4 x colour 3 x scent 10, every value +0) filled
+    Shopify's three options, so it sold one piece as listed, 6 % goods at $109. Its 주차번호판 type is left out first
+    (made to order), then the colour (3 values; the type's 3 too, a tie: the later axis) a required text field: 30
+    variants, room for the whole ladder (6, 12, 24). Held anyway: its kit ships a refill oil (the test above)."""
+    import set_pricing
+    from shop_pricing import policy
+    p = _choux_real("12095064312", paid=True)
+    product = p["product"]
+    assert [o["name_ko"] for o in product["options"]] == ["타입", "향"] and len(product["variants"]) == 30
+    assert product["personalization"] == [{"label_ko": "컬러", "required": True, "max_length": None,
+                                           "placeholder_ko": "베이지 / 버터 / 골드"}]
+    assert {"code": "axis_folded_to_text", "detail": "컬러: 베이지 / 버터 / 골드"} in p["notes"]
+    v = product["variants"][0]                         # no one colour's Naver variant: the buyer's answer
+    assert v["naver_variant_id"] is None and v["folded_ko"] == [{"group": "컬러", "values": ["베이지", "버터", "골드"]}]
+    assert {"code": "made_to_order_left_out", "detail": "30 variants: 주차번호판(선첨)"} in p["notes"]
+    shop, leaf = policy("chouxcandles"), p["source"]["category_id"]
+    sets = set_pricing.expand(product, shop, leaf)
+    assert sets["options"][0]["name_ko"] == set_pricing.OPTION
+    assert sorted({v["set"]["count"] for v in sets["variants"]}) == [6, 12, 24] and len(sets["variants"]) == 90
+
+
+def test_a_home_scent_folds_until_the_ladder_fits_and_keeps_every_pair(monkeypatch):
+    monkeypatch.setattr(transform, "FOLD_ON", True)   # off until the site carries the field (2026-12-11)
+    """Ion 4949658506 (design x scent x ribbon, all +0, random values left out): the design (2 values) folded; 9 x 3
+    = 27 variants leave room for three sizes, so the ribbon stays an option. Every scent x ribbon pair kept (no cap
+    before the fold)."""
+    import set_pricing
+    from shop_pricing import policy
+    p = _choux_real("4949658506", paid=True)
+    product = p["product"]
+    assert [o["name_ko"] for o in product["options"]] == ["향 선택", "박스 포장 리본 선택"]
+    assert len(product["variants"]) == 27 == len({tuple(v["options_ko"]) for v in product["variants"]})
+    assert product["personalization"][-1] == {"label_ko": "디자인 선택", "required": True, "max_length": None,
+                                              "placeholder_ko": "블랙리본장미 / 화이트리본장미"}
+    sets = set_pricing.expand(product, policy("chouxcandles"), p["source"]["category_id"])
+    assert sorted({v["set"]["count"] for v in sets["variants"]}) == [10, 20, 30]
+
+
+def test_fold_free_options_folds_the_fewest_free_one_and_more_while_the_ladder_does_not_fit():
+    """A paid axis never folds; past 33 variants (100 // 3) a second free one goes."""
+    def ov(sizes, paid=None):
+        import itertools
+        opts = [{"name_ko": f"a{k}", "values_ko": [f"v{k}{j}" for j in range(n)]} for k, n in enumerate(sizes)]
+        variants = [{"options_ko": list(t), "price_krw": 1000 + (100 * int(t[paid][-1]) if paid is not None else 0),
+                     "available": True} for t in itertools.product(*(o["values_ko"] for o in opts))]
+        return {"options": opts, "variants": variants}
+    one = ov((4, 3, 2))                                      # 24 variants: the 2-value axis, then 12 fit
+    assert [f["label_ko"] for f in transform.fold_free_options(one, 3)] == ["a2"] and len(one["variants"]) == 12
+    two = ov((6, 9, 3))                                      # 162 -> 54 (a2) -> 9 (a0)
+    assert [f["label_ko"] for f in transform.fold_free_options(two, 3)] == ["a2", "a0"]
+    assert [o["name_ko"] for o in two["options"]] == ["a1"]
+    paid = ov((4, 3, 2), paid=2)                             # a2 priced: a1 (3 values) goes
+    assert [f["label_ko"] for f in transform.fold_free_options(paid, 3)] == ["a1"]
+    flat = ov((4, 3))                                        # two options: nothing to fold
+    assert transform.fold_free_options(flat, 3) == [] and len(flat["variants"]) == 12
+
+
+def test_a_folded_placeholder_stays_within_the_translation_limit_and_lists_what_is_on_sale():
+    """The code review 2026-12-11: Ion 5200183412's six ribbon bears joined were 53 Korean characters, about 110 in
+    English, over translate.LIMITS text_placeholder (80): never translated, the product stuck Untranslated. The
+    placeholder lists values while within FOLD_PLACEHOLDER_KO, then "외 N종"; a value sold out everywhere is left out;
+    a folded variant names no one Naver variant and says what the buyer picks from (folded_ko)."""
+    import translate
+    bears = ["핑크리본베어", "레드리본베어", "네이비리본베어", "블루리본베어", "연보라리본베어", "블랙리본베어"]
+    text = transform._fold_placeholder(bears)
+    assert text == "핑크리본베어 / 레드리본베어 / 네이비리본베어 외 3종"
+    assert len(text) <= transform.FOLD_PLACEHOLDER_KO and 2 * len(text) <= translate.LIMITS["text_placeholder"]
+    assert transform._fold_placeholder(["베이지", "버터", "골드"]) == "베이지 / 버터 / 골드"
+    opts = [{"name_ko": "향", "values_ko": [f"s{j}" for j in range(4)]},
+            {"name_ko": "타입", "values_ko": ["t0", "t1", "t2"]},
+            {"name_ko": "리본", "values_ko": ["r0", "r1"]}]
+    variants = [{"options_ko": [a, b, c], "price_krw": 1000, "naver_variant_id": f"{a}{b}{c}",
+                 "available": not (c == "r1" or (a, b) == ("s0", "t0") and c == "r0")}
+                for a in opts[0]["values_ko"] for b in opts[1]["values_ko"] for c in opts[2]["values_ko"]]
+    ov = {"options": opts, "variants": variants}
+    fields = transform.fold_free_options(ov, 3)
+    assert fields == [{"label_ko": "리본", "required": True, "max_length": None, "placeholder_ko": "r0"}]
+    first = ov["variants"][0]
+    assert first["naver_variant_id"] is None and first["available"] is False
+    assert first["folded_ko"] == [{"group": "리본", "values": ["r0", "r1"]}]       # none on sale: every value named
+    assert ov["variants"][1]["folded_ko"] == [{"group": "리본", "values": ["r0"]}]
+
+
+def test_a_fold_that_cannot_bring_the_variants_down_caps_with_every_value_kept():
+    """The code review 2026-12-11: a home scent past 100 variants after the fold (or with nothing to fold, a third
+    option gone before it) is capped as any product (_capped, every value kept), never sliced: scent 20 x a priced
+    size 6 = 120 keeps all 20 scents and 6 sizes in 100."""
+    variants = [{"options_ko": [f"향{a:02d}", f"{b}호"], "price_krw": 1000 + 100 * b, "available": True}
+                for a in range(20) for b in range(6)]
+    kept = transform._capped_variants(variants, 100)
+    assert len(kept) == 100 and {v["options_ko"][0] for v in kept} == {f"향{a:02d}" for a in range(20)}
+    assert {v["options_ko"][1] for v in kept} == {f"{b}호" for b in range(6)}
+    assert kept == [v for v in variants if v in kept]                          # page order kept
+    two = {"options": [{"name_ko": "향", "values_ko": ["a", "b"]}, {"name_ko": "타입", "values_ko": ["x", "y"]}],
+           "variants": [{"options_ko": [a, b], "price_krw": 1000, "available": True} for a in "ab" for b in "xy"]}
+    assert transform.fold_free_options(two, 3) == []                           # two options left: nothing folds
+
+
+def test_aronicas_15g_6_is_six_sachets_a_unit():
+    """The owner 2026-12-11: Aronica's "15g, 6개" is six sachets a unit (package_measures comma_g): sold by the pack
+    of 6, sets of 18, 36 and 54 sachets (three, six and nine packs)."""
+    import set_pricing
+    from shop_pricing import policy
+    p = _choux_real("10759741529", paid=True)
+    assert p["status"] == "ready"
+    assert [v["pack"] for v in p["product"]["variants"]] == [{"count": 6, "from": "title 15g, 6개"}]
+    sets = set_pricing.expand(p["product"], policy("chouxcandles"), p["source"]["category_id"])
+    assert [(v["set"]["count"], v["set"]["buy"]) for v in sets["variants"]] == [(18, 3), (36, 6), (54, 9)]
 
 
 def test_a_sellers_discount_note_leaves_the_option_name():
@@ -3327,9 +3491,10 @@ def test_a_packs_stated_total_is_its_pieces_weight():
 
 def test_a_parking_number_plate_variant_is_made_to_order():
     """Allure 12167547213 "주차번호판(선첨)": the plate a paid add-on left out, the buyer's phone number asked in the
-    delivery message; the plain 선첨 / 후첨 / 마그넷 kept."""
+    delivery message; the plain 선첨 / 후첨 / 마그넷 kept. Held since the owner's word of 2026-12-11 by its kit's refill
+    oil (not_solid), never made_to_order."""
     p = _choux_real("12167547213", paid=True)
-    assert p["status"] == "ready"
+    assert [h["code"] for h in p["held"]] == ["not_solid"]
     assert {"code": "made_to_order_left_out", "detail": "8 variants: 주차번호판(선첨)"} in p["notes"]
     assert {v["options_ko"][0] for v in p["product"]["variants"]} == {"선첨", "후첨", "마그넷(후첨)"}
 
@@ -3346,3 +3511,8 @@ def test_a_free_service_axis_keeps_its_no_choice_rows():
     keep, left, _ = transform._drop_no_choice(["버전", "용량"], [0, 1], [{**r, "options": [r["options"][0], r["options"][1]]}
                                                                     for r in rows])
     assert keep == [0, 1] and [r["options"][1] for r in left] == ["있음", "있음"]   # not a service: the version's rule
+
+
+def test_the_fold_is_off_until_the_site_carries_a_required_field_to_the_cart():
+    # 2026-12-11: a required text field shows no add-to-cart (PUBLISH.md), so a folded product could not be bought
+    assert transform.FOLD_ON is False

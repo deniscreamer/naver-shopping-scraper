@@ -1,0 +1,686 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 127991,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201028_90/16038633517131ELHa_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-10-28_%EC%98%A4%ED%9B%84_2.35.48.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 12373,
+   "height": 80,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201028_255/1603863310434FT2RT_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-10-28_%EC%98%A4%ED%9B%84_2.35.08.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 80
+    }
+   ],
+   "status": "read",
+   "width": 500
+  },
+  {
+   "bytes": 6065154,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250712_137/1752324825298Rd4gx_JPEG/7EBD8854-4CF3-4CC9-AB81-B15CA5B41C7A.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3409361,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250712_51/1752325386951keftc_JPEG/IMG_4833.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.517,
+       "text": "으",
+       "y": 993
+      },
+      {
+       "conf": 0.973,
+       "text": "WEARRY OUT FUN",
+       "y": 1116
+      },
+      {
+       "conf": 0.966,
+       "text": "WORK FOR HAPPY LIFE",
+       "y": 1144
+      },
+      {
+       "conf": 0.98,
+       "text": "MAKE YOUR DAY",
+       "y": 1175
+      },
+      {
+       "conf": 0.957,
+       "text": "BETTER WITH SUSU.",
+       "y": 1203
+      },
+      {
+       "conf": 0.977,
+       "text": "@SUSU__STUDIO",
+       "y": 1236
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3895313,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250712_255/1752325427109ffIfM_JPEG/IMG_4827.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.947,
+       "text": "WORK FOR HAPPY LIFE / WE CARRY OUT FUN",
+       "y": 1175
+      },
+      {
+       "conf": 0.959,
+       "text": "BETTER WITH SUSU. / MAKE YOUR DAY",
+       "y": 1251
+      },
+      {
+       "conf": 0.76,
+       "text": "@SUSU_ / -STUDIO",
+       "y": 1316
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3073522,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250712_92/1752325493203bsYuI_JPEG/IMG_4837.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3157354,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250712_38/1752325476021MfAyU_JPEG/IMG_4836.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4108384,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250712_175/1752325455805CiXE0_JPEG/IMG_4835.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 244905,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250712_187/1752325795791FVSXW_JPEG/9324E65E-8D5B-482B-863B-E4D1F3FAD34B.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.933,
+       "text": "WORK FOR HAPPY LIFE / WE CARRY OUT FUN",
+       "y": 899
+      },
+      {
+       "conf": 0.986,
+       "text": "MAKE YOUR DAY",
+       "y": 955
+      },
+      {
+       "conf": 0.997,
+       "text": "BETTER WITH SUSU.",
+       "y": 981
+      },
+      {
+       "conf": 0.995,
+       "text": "@SUSU__STUDIO",
+       "y": 1011
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 301637,
+   "height": 1451,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221015_1/1665766573725OzHxX_JPEG/IMG_2369.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.842,
+       "text": "C",
+       "y": 337
+      },
+      {
+       "conf": 0.976,
+       "text": "A",
+       "y": 463
+      }
+     ],
+     "y0": 0,
+     "y1": 1451
+    }
+   ],
+   "status": "read",
+   "width": 1169
+  },
+  {
+   "bytes": 1503321,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221023_252/1666451380067vvwus_JPEG/IMG_2188.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1936160,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221015_293/1665767211913EODN0_JPEG/IMG_9892.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "010",
+       "y": 441
+      },
+      {
+       "conf": 0.639,
+       "text": "Room",
+       "y": 601
+      },
+      {
+       "conf": 0.833,
+       "text": "allure",
+       "y": 596
+      },
+      {
+       "conf": 0.54,
+       "text": "{?",
+       "y": 778
+      },
+      {
+       "conf": 0.945,
+       "text": "HANDMADE CANDLE BRAND I ALLURE ROOM / YOU HAPPY, IMELT! / N얼루어룸캔들",
+       "y": 879
+      },
+      {
+       "conf": 0.917,
+       "text": "©@allure_room",
+       "y": 996
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 722232,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_73/16685710415625UBuW_JPEG/IMG_2545_2.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "010",
+       "y": 396
+      },
+      {
+       "conf": 0.724,
+       "text": "8252",
+       "y": 495
+      },
+      {
+       "conf": 0.997,
+       "text": "5113",
+       "y": 604
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2606901,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230214_44/1676303457423wgO2q_JPEG/IMG_6002.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "hia Kadohata",
+       "y": 54
+      },
+      {
+       "conf": 0.944,
+       "text": "dard for a hot area in heavy jungle. Boy, he / He still didn't see anything. He looked",
+       "y": 96
+      },
+      {
+       "conf": 0.971,
+       "text": "er would have guessed it would be such hard / She met his eyes, then turned her nose t",
+       "y": 140
+      },
+      {
+       "conf": 0.944,
+       "text": "k just studying his dog. Once in a while she / ground and sniffe lightly without moving",
+       "y": 179
+      },
+      {
+       "conf": 0.947,
+       "text": "ld stop to meet eyes with him. He knew that the / He stared at the ground. Then he sa",
+       "y": 222
+      },
+      {
+       "conf": 0.964,
+       "text": "re company was staring at them. Then, after one / leaf-really only one-didn't quite matcl",
+       "y": 262
+      },
+      {
+       "conf": 0.977,
+       "text": "meeting of eyes, she abruptly sat, almost as if / rounding leaves. He looked around and",
+       "y": 303
+      },
+      {
+       "conf": 0.959,
+       "text": "had commanded her to do so. Rick felt so / bush deeper in the jungle. The leaves of",
+       "y": 346
+      },
+      {
+       "conf": 0.966,
+       "text": "ked, he retched. He hurried to her but made / matched the one on the ground. It co",
+       "y": 385
+      },
+      {
+       "conf": 0.915,
+       "text": "not to pass her. He knel / ould mean only that a leaf fro",
+       "y": 429
+      },
+      {
+       "conf": 0.898,
+       "text": "ker? Whatcha got?\" / had fallen off and, over",
+       "y": 468
+      },
+      {
+       "conf": 0.985,
+       "text": "racker knew exactly / 010 / ght here. Cracker turned to t",
+       "y": 469
+      },
+      {
+       "conf": 0.967,
+       "text": "turned to look at the grou / ffed over it, then turned to",
+       "y": 549
+      },
+      {
+       "conf": 0.982,
+       "text": "turned back patiently to / el forward.",
+       "y": 592
+      },
+      {
+       "conf": 0.947,
+       "text": "ick stared at the ground / C) / 54892 / ked quickly to them, but Ric",
+       "y": 614
+      },
+      {
+       "conf": 0.982,
+       "text": "bunch of dead leaves. / past Cracker. Rafael said,\"",
+       "y": 668
+      },
+      {
+       "conf": 0.938,
+       "text": "he raised his eyes, searc / does she got?\"",
+       "y": 707
+      },
+      {
+       "conf": 0.928,
+       "text": "hat twice but didn't see a / ze. Look at that leaf. It lo",
+       "y": 747
+      },
+      {
+       "conf": 0.941,
+       "text": "to do. He didn't see anytr",
+       "y": 787
+      },
+      {
+       "conf": 0.979,
+       "text": "He even tried sniffing the air, as if that might / d dubious, so Rick said,",
+       "y": 826
+      },
+      {
+       "conf": 0.968,
+       "text": "He wondered whether he should turn and signal",
+       "y": 864
+      },
+      {
+       "conf": 0.951,
+       "text": "Il to come forward. He knew everybody was / d back to tell the lieutenan",
+       "y": 901
+      },
+      {
+       "conf": 0.963,
+       "text": "ing him and Cracker,waiting for a signal from / Cracker and whispered, \"H",
+       "y": 943
+      },
+      {
+       "conf": 0.903,
+       "text": "YOU HAPPY, I MELT! / or we're about to be emba",
+       "y": 979
+      },
+      {
+       "conf": 0.917,
+       "text": "hat should he do?AIll rigbt. All igbt. This time / HANDMADE CANDLE BRAND I ALLURE ROOM",
+       "y": 1012
+      },
+      {
+       "conf": 0.896,
+       "text": "©@allure_room / N얼루어룸 캔들 / nt a soldier whose name",
+       "y": 1035
+      },
+      {
+       "conf": 0.978,
+       "text": "arted out about ten feet in the air,then slowly / even know knelt on the ground beside hi",
+       "y": 1060
+      },
+      {
+       "conf": 0.951,
+       "text": "d his eyes down searching for the trip wire. / see anything,\" the soldier snapped.",
+       "y": 1099
+      },
+      {
+       "conf": 0.999,
+       "text": "150",
+       "y": 1197
+      },
+      {
+       "conf": 0.999,
+       "text": "151",
+       "y": 1215
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1566792,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230214_48/1676303465368RLnv8_JPEG/IMG_2758.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.703,
+       "text": "0010",
+       "y": 609
+      },
+      {
+       "conf": 0.668,
+       "text": "• / 6286",
+       "y": 826
+      },
+      {
+       "conf": 0.544,
+       "text": "0들5",
+       "y": 886
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1792023,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230214_37/1676303494224WgTHT_JPEG/IMG_2522.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "010",
+       "y": 712
+      },
+      {
+       "conf": 0.995,
+       "text": "315",
+       "y": 839
+      },
+      {
+       "conf": 0.837,
+       "text": "052",
+       "y": 972
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1832788,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230214_241/16763035402967UktS_JPEG/IMG_6034.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.887,
+       "text": "HANDMADE CANDLE BRAND I ALLURE ROOM / YOU HAPPY, I MELT !",
+       "y": 162
+      },
+      {
+       "conf": 0.939,
+       "text": "N얼루어룸캔들",
+       "y": 216
+      },
+      {
+       "conf": 0.936,
+       "text": "©@allure_room",
+       "y": 247
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2086799,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230214_112/1676303544454WyN1v_JPEG/IMG_9326.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.946,
+       "text": "HANDMADE CANDLE BRAND I ALLURE ROOM / ©@allure_room / YOU HAPPY, IMELT!",
+       "y": 277
+      },
+      {
+       "conf": 0.991,
+       "text": "N얼루어룸 캔들",
+       "y": 431
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 8176,
+   "height": 169,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201112_230/1605110378929S5boj_JPEG/common.jpeg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "안전기준",
+       "y": 58
+      },
+      {
+       "conf": 0.993,
+       "text": "확인",
+       "y": 73
+      }
+     ],
+     "y0": 0,
+     "y1": 169
+    }
+   ],
+   "status": "read",
+   "width": 212
+  },
+  {
+   "bytes": 1305212,
+   "height": 1090,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201112_232/1605117620292jjgVc_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-11-02_%EC%98%A4%EC%A0%84_1.08.49.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "ALLURE ROOM",
+       "y": 462
+      }
+     ],
+     "y0": 0,
+     "y1": 1090
+    }
+   ],
+   "status": "read",
+   "width": 1090
+  }
+ ],
+ "key": "chouxcandles:naver:100896508:12095064312",
+ "links_sha256": "17f6f6b62b83f5ea7f2cf332e68fd85865db771e16b474517ecb1a5cb9a3088e",
+ "product_id": "12095064312",
+ "seconds": 18.7,
+ "skipped": []
+}

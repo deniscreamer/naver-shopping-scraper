@@ -669,6 +669,8 @@ def _variants(prepared: dict[str, Any], options: list[dict[str, Any]], values_en
                 **({"setPack": made["pack"], "setBuy": made["buy"]} if made and made.get("pack") else {}),
                 # the seller's free choices beside the variant, as Naver writes them ({group, value}, 2026-12-08)
                 **({"simpleKo": v["simple_ko"]} if v.get("simple_ko") else {}),
+                # a home scent's option folded into a text field (2026-12-11): the buyer's answer, one of these values
+                **({"foldedKo": v["folded_ko"]} if v.get("folded_ko") else {}),
                 "priceKrw": krw,
                 "costUsd": float(cost) if cost != int(cost) else int(cost), "priceUsd": price,
                 "available": available})}],
