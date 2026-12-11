@@ -202,6 +202,10 @@ prepared product's `source.section` keep the section the product was collected f
 - **A section of the split's own** (one of `leaves`, by handle) decides only a value the attribute left unknown:
   a candle no kind word names, collected for `jar-candles`, is a jar. A value the attribute states wins (kinds
   `container` and `small_jar` go to Jar Candles).
+- **A theme a value also reaches** (`theme_only`, 2026-12-11: `gifts`, which only a seller's set, kind `seller_set`,
+  makes a form section) never decides an unknown value: a candle of unknown kind collected for Gifts falls to
+  `unresolved` (Sculptural Candles) and gets Gifts as its theme, like a Christmas one. Before, the Gifts pilot of 5
+  went to Gifts alone (`kind unknown: the source section gifts`). `jar-candles`, a form, still decides.
 
 The candles split by `kind`, the measures row's kind (`package_measures.default_kind`, the words the owner approved
 for the measures), written by the transform where `CategoryRules.kind_attribute` asks. `attributes.KIND` has no

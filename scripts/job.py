@@ -596,7 +596,7 @@ def read_seller_categories(api: Any, store: Any, links: list[Any], category: str
             row = seller_row(product, report, store.shopify.namespace, page_of.get(str(product.get("id"))))
             if section:
                 row["section"] = section
-            if not whole and not taxonomy_tab.fits(store.id.value, section or "", row["name"] or ""):
+            if not taxonomy_tab.keeps(store.id.value, section or "", row["name"] or "", whole):
                 screen.counts["not_section"] += 1
                 continue
             key = row["key"]

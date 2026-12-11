@@ -18,7 +18,8 @@ Per product, by its Naver category's placement:
     listed for the owner / the agent; or its fallback section);
   * the taxonomy tab's section the product was collected for (source.section; chouxcandles 2026-12-06): a theme of
     the profile's `source_leaves` is added to the sections above; a section of the attribute's own (`leaves`, by its
-    handle) decides only a value the attribute left unknown, before `unresolved` does;
+    handle) decides only a value the attribute left unknown, before `unresolved` does, but for one of `theme_only`
+    (chouxcandles gifts, 2026-12-11: a theme a seller's set reaches, never a form for an unknown kind);
   * a held product (transform) is not placed; a category with no placement: `no_profile`;
   * a product the owner keeps off the store (<shop>/held_by_owner.json: {"entries": {key: {"why", "at"}}}; the owner
     2026-12-07: two Choux pilot products that are no Christmas candles): `held`, reason `held_by_owner: <why>`, so
@@ -82,7 +83,8 @@ def place(prepared: dict[str, Any], profile: PlacementProfile) -> dict[str, Any]
         return {**out, "status": "no_profile", "reason": str(e)}
     section = (prepared.get("source") or {}).get("section")
     theme = cat.source_leaves.get(section) if section else None           # always added
-    own = next((x for x in cat.leaves.values() if section and x.handle == section), None)   # decides an unknown
+    own = next((x for x in cat.leaves.values() if section and x.handle == section     # decides an unknown, unless
+                and section not in cat.theme_only), None)                                # a theme (gifts, 2026-12-11)
 
     def with_source(leaves: list[dict[str, Any]], **more: Any) -> dict[str, Any]:
         """The tab's section the product was collected for, added (source_leaves): one product, all its sections."""

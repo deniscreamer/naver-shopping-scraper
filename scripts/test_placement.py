@@ -463,6 +463,9 @@ def candle(kind=None, section=None):
     (None, "jar-candles", ["jar-candles"], "Jar Candles"),           # no kind word: the form section it came from
     (None, "christmas", ["sculptural-candles", "christmas"], "Sculptural Candles"),   # a figure, the fallback
     (None, None, ["sculptural-candles"], "Sculptural Candles"),
+    # 2026-12-11: Gifts is a theme, never a form for an unknown kind (the Gifts pilot of 5 went to Gifts alone)
+    (None, "gifts", ["sculptural-candles", "gifts"], "Sculptural Candles"),
+    ("mini", "gifts", ["sculptural-candles", "gifts"], "Sculptural Candles"),
 ])
 def test_candles_go_to_their_kinds_section_and_the_tabs_theme(kind, section, leaves, product_type):
     got = PL.place(candle(kind, section), profile_for("chouxcandles"))
@@ -477,6 +480,24 @@ def test_a_candle_no_kind_names_is_placed_with_its_reason():
     assert PL.place(candle(None, "jar-candles"), profile_for("chouxcandles"))["reason"] == \
         "kind unknown: the source section jar-candles"
     assert PL.place(candle(None, "christmas"), profile_for("chouxcandles"))["reason"] == "fallback: unknown"
+    assert PL.place(candle(None, "gifts"), profile_for("chouxcandles"))["reason"] == "fallback: unknown"
+
+
+def test_a_theme_only_section_never_decides_an_unknown_value_a_form_one_does():
+    """2026-12-11: gifts and jar-candles are both `leaves` and `source_leaves`; gifts is theme_only (a seller's set
+    reaches it), so a candle of unknown kind collected for it falls to unresolved and gets the theme; jar-candles,
+    a form, decides."""
+    cat = profile_for("chouxcandles").category("50003353")
+    assert cat.theme_only == ("gifts",) and {"gifts", "jar-candles"} <= set(cat.source_leaves)
+    assert all(h in {x.handle for x in cat.leaves.values()} and h in cat.source_leaves for h in cat.theme_only)
+    theme, form = Leaf("theme", "Theme"), Leaf("form", "Form")
+    profile = PlacementProfile(StoreId.CHOUXCANDLES, categories={"50003353": CategoryPlacement(
+        parent="p", split_by="kind", unresolved="rest",
+        leaves={"seller_set": theme, "container": form, "mini": Leaf("rest", "Rest")},
+        source_leaves={"theme": theme, "form": form}, theme_only=("theme",))})
+    assert [x["leaf"] for x in PL.place(candle(None, "theme"), profile)["leaves"]] == ["rest", "theme"]
+    assert [x["leaf"] for x in PL.place(candle(None, "form"), profile)["leaves"]] == ["form"]
+    assert [x["leaf"] for x in PL.place(candle("seller_set", "theme"), profile)["leaves"]] == ["theme"]
 
 
 def test_a_section_of_the_tab_is_added_in_a_category_without_a_split():

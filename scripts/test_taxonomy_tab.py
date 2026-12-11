@@ -139,3 +139,58 @@ def test_a_section_with_only_a_not_screens_every_source():
     tsv = "\n".join(["\t".join(HEAD), line(s, "Lumie Candle", "캔들", B), line(s, "Cellarmoon", "곰돌이 오브제", A)])
     ready, _ = T.sources(T.parse(tsv), "chouxcandles", "sculptural-candles")
     assert [s["whole"] for s in ready] == [False, False]
+
+
+@pytest.mark.parametrize("title,fits", [                 # 2026-12-11, the Gifts screen (research/gifts-screen)
+    # the Gifts pilot of 5 (job chouxcandles-50003353-20261211T062017Z): three gifts kept, a tester and a torso not
+    ("5735 캔들 & 홀더 기프트세트 브라운에디션", True),                                       # 13394501396
+    ("라넌큘러스 캔들 + 고블렛잔 세트 (선물 포장, 쇼핑백) 코랄 결혼 스승의날 감사 추석", True),     # 12437255725
+    ("카네이션 소이왁스타블렛 가정의달 어버이날부모님이벤트 스승의날선물 어린이집행사 아카시아향", True),   # 8335173095
+    ("골드 티라이트 캔들 / 테스터 향샘플 블랑쉬향 방향제 소이 캔들 향초", False),                  # 8322161800
+    ("토르소캔들 비너스 조각상 오브제 인테리어소품 홈데코", False),                              # 6054257191
+    # a seller's set, a wedding design, a luck / New Year word
+    ("웨딩 곰돌이 신랑&신부+하트 보석함 세트 / 신혼집선물 프로포즈 신혼부부 선물 블랑쉬", True),
+    ("복 주머니 캔들 - Blue", True), ("[무료포장] 뽀글곰+미니큐브 세트 곰돌이 오브제캔들 인테리어소품 홈데코 생일 집들이 선물", True),
+    ("크리스마스 와인병 모자 목도리 티라이트 캔들 4인 선물세트 개별포장 카드포함 연말 마니또", True),
+    ("행운 복캔들 오브제 병오년 말띠 연말 새해 신년 설 추석 이사 집들이 개업 답례품 피오니", True),
+    ("에그 캔들 + 실버 고블렛 홀더 SET", True), ("청룡캔들 오브제 양초 미니캔들 용띠 애착 인형 임신 출산 선물", True),
+    ("럭키참 캐니스터 우드심지 캔들 / GOOD LUCK C타입 향초 타닥타닥 집들이선물", True),
+    ("카네이션 작은 곰돌이 캔들 가정의달 어버이날 스승의날 부모님 선생님 답례품 유칼립투스", True),
+    # a gift word alone is the sellers' keyword: a wrap phrase, an occasion + 선물, a 답례품 run
+    ("테디베어 곰돌이 캔들 향초 선물 오브제 캔들/ 클린코튼 향 이쁜 선물 포장", False),
+    ("뽀글곰 곰돌이 귀여운 오브제캔들 인테리어소품 홈데코 생일 집들이 퇴사 선물", False),
+    ("선물포장 뽀글곰 곰돌이 캔들 귀여운 인테리어 향초 답례품 선물 크림 클린코튼", False),
+    # NOT: a multipack, a tealight pack, a used piece; a choice of designs; a candle wearing a hat; 선물세트 ending a run
+    ("미니비숑 1+1 강아지캔들 오브제 향초 친구 커플 회사 답례품 선물 클린코튼", False),
+    ("티라이트 소이 캔들 6구 세트 홈파티 테이블 선반 감성 무드 연출", False),
+    ("[중고] [B급] 촬영샘플용 or 디피용 중고 캔들", False),
+    ("[세트상품] 튤립캔들 튤립초 라넌큘러스캔들 오브제캔들 인테리어소품", False),
+    ("크리스마스 스노우맨 캔들 + 모자 SET", False),
+    ("블랙 조각상 오브제 캔들 모던 인테리어 집들이 선물 세트 방향제", False),
+    ("트리 캔들 크리스마스 기본 조명소품 겨울 선물세트", False),
+    # the review of 2026-12-11 (all 2,002 survey titles): a jar and its lid, one design named "X&Y", a 라이트패키지
+    ("[산타마리아노벨라] 26홀리데이 나탈레 그린 글라스 캔들 & 레드 리드 250g", False),
+    ("Vermeer 버미어 크리스마스캔들 2025 호두까기인형 넛크래커 킹&솔져 캔들", False),
+    ("[산타마리아노벨라]바뇨쉬우마 프리지아 라이트패키지 (바디워시) 250ml", False),
+    ("도자기함 & 밀랍 캔들 세트", True), ("티라이트 캔들 & 미니성냥 세트", True),
+])
+def test_a_gift_is_a_set_a_wedding_or_luck_design_never_a_keyword(title, fits):
+    assert T.fits("chouxcandles", "gifts", title) is fits
+
+
+def test_a_gift_named_category_is_taken_whole_but_for_the_sections_not():
+    """2026-12-11: "GIFT", "선물추천", "답례선물", "웨딩,집들이선물 BEST" name no set, yet are the seller's gifts: whole
+    (SECTION_NAME), less a refill pack, a shopping bag sold alone, a 단품 (SECTION_NOT_WHOLE); a general category and a
+    Christmas one ("X-mas") are screened."""
+    gifts = "chouxcandles:leaf:gifts"
+    names = ["선물추천", "GIFT", "답례선물", "웨딩,집들이선물 BEST", "캔들", "♥ X-mas ♥", "소이캔들,티라이트캔들"]
+    tsv = "\n".join(["\t".join(HEAD), *(line(gifts, "s", n, f"{B}{i}") for i, n in enumerate(names))])
+    ready, _ = T.sources(T.parse(tsv), "chouxcandles", "gifts")
+    assert [s["whole"] for s in ready] == [True, True, True, True, False, False, False]
+    assert T.keeps("chouxcandles", "gifts", "복 주머니 캔들 - Ivory", True)              # no set word: whole
+    assert not T.keeps("chouxcandles", "gifts", "5735 리필용 캔들 (7개입) - 세 가지 향", True)
+    assert not T.keeps("chouxcandles", "gifts", "허니플라밍고 쇼핑백", True)
+    assert not T.keeps("chouxcandles", "gifts", "크리스마스 눈꽃 트리 오브제 캔들 우드세이지 씨솔트향 단품 겨울 홈데코", True)
+    assert not T.keeps("chouxcandles", "gifts", "토르소캔들 비너스 조각상 오브제", False)   # general: the words
+    # another section's whole source is never screened by its NOT (Christmas: a birthstone in an X-mas category)
+    assert T.keeps("chouxcandles", "christmas", "7월 탄생석 루비 팜캔들 눈꽃", True)

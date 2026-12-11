@@ -1776,6 +1776,24 @@ def test_a_general_category_gives_only_the_sections_titles(monkeypatch):
     assert [x["whole"] for x in listings] == [True, False]
 
 
+def test_a_whole_gift_category_is_screened_by_the_sections_not(monkeypatch):
+    """2026-12-11, Gifts: a gift-named category is taken whole but for its refill pack and shopping bag sold alone."""
+    import listing_filter
+    import shopify_catalog
+    import deferred_log
+    reports = {TAB_LINK: _category_report([_page_product("1", name="복 주머니 캔들 - Blue"),
+                                           _page_product("2", name="5735 리필용 캔들 (7개입) - 세 가지 향"),
+                                           _page_product("3", name="허니플라밍고 쇼핑백")])}
+    monkeypatch.setattr(J, "category_listing", lambda api, link: reports[link])
+    monkeypatch.setattr(shopify_catalog, "ShopCatalog", lambda store: type("C", (), {"keys": lambda self: set()})())
+    monkeypatch.setattr(deferred_log.DeferredLog, "blocked", lambda self: set())
+    monkeypatch.setattr(listing_filter, "title_rules", lambda category, leaf=None: [])
+    monkeypatch.setattr(listing_filter, "together", lambda category, leaf=None: ())
+    rows, _, counts = J.read_seller_categories(None, _Store, [{"link": TAB_LINK, "whole": True}], "50003353", set(),
+                                               set(), pause=0, section="gifts")
+    assert [r["product_id"] for r in rows] == ["1"] and counts["not_section"] == 2
+
+
 def test_new_section_reads_every_ready_source_of_the_tab(tmp_path, monkeypatch, capsys):
     import naver_api_client
     import taxonomy_tab

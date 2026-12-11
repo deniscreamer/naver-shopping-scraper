@@ -12,7 +12,9 @@ category that feeds the section with a few products ("Candles", "SEASON") gives 
 (`SECTION_MIXED`, Pepe Mood's "X-mas") is read as a general one, a general category whose every product is the
 section's (`SECTION_WHOLE`, 247 candle's "CANDLE" of tins) is taken whole. A section without words takes
 every product of every source, but for the titles of its `SECTION_NOT` when it has one (Sculptural Candles,
-2026-12-10: a figure is named by its shape; a jar, a taper and goods that are no candle are left out).
+2026-12-10: a figure is named by its shape; a jar, a taper and goods that are no candle are left out). A section
+whose own categories are named otherwise than its words (`SECTION_NAME`, Gifts 2026-12-11: "GIFT", "답례선물") takes
+those whole, screened by its NOT as well when in `SECTION_NOT_WHOLE` (a refill pack, a shopping bag sold alone).
 """
 from __future__ import annotations
 
@@ -48,6 +50,25 @@ SECTION_WORDS: dict[tuple[str, str], str] = {
                                      r"|스틸(?=\s*(?:라운드|캔(?!들)|틴|케이스|용기))|도자기"
                                      r"|(?<![\d.])\d+(?:\.\d+)?\s*(?:ml|온즈|oz)(?![a-z])|(?<![\d.])[1-9]\d{2,3}\s*g(?![a-z])"
                                      r"|\bglass\b|\bjars?\b|\btin\b|container|canister",
+    # 2026-12-11, Gifts (research/gifts-screen, offline: the 885 cards of the 26 ready gift sources the pilot of 5
+    # read, 514 unique after the job's title screen, and 2,002 titles of all 45 stores): a gift word alone is the
+    # sellers' keyword stuffing (선물 in 39% of all titles, 92-100% of siwol_hyang, dearmycandle, blowing, unbutter,
+    # alazyscents; 답례 in 83% of siwol_hyang's; 선물용 on 84% of Vermeer's; any gift word keeps 385 of the 514 cards):
+    # a seller's set or a gift word proper, a wedding design, a luck / New Year word, a carnation design (Parents' /
+    # Teachers' Day). 218 of the 514 kept, 20% of all 2,002 titles (no store over 47%); of the survey's 56 gifts
+    # (product-themes.jsonl) 45 of the 83 kept, all 27 Gift Sets and all 15 Lunar New Year & Good Luck items
+    ("chouxcandles", "gifts"): r"선물\s*세트|기프트\s*세트|gift\s*set|기프트|(?<![a-z])gift(?![a-z])|선물\s*set"
+                               r"|선물\s*[2-5]\s*종|세트(?!\s*상품)|(?<![a-z])set(?![a-z])|[2-5]\s*종\s*(?:세트|set|구성)"
+                               r"|\d\s*pcs?(?![a-z])|\d\s*개\s*세트|(?<!라이트)패키지|\d\s*인\s*선물"
+                               # "캔들 & 레드 리드" is one jar and its lid, "킹&솔져 캔들" one design (the survey:
+                               # smnovella, vermeercandle; 2026-12-11 review)
+                               r"|캔들\s*\+|\+\s*\S*\s*캔들|캔들\s*&(?!\s*\S*\s*(?:리드|뚜껑|lid))|\s&\s+\S*\s*캔들|\+\s*(?:미니|작은|천사|눈사람|트리|산타|큐브)"
+                               # a wedding design, never the occasion of a keyword run (Blow "신혼부부집들이선물")
+                               r"|웨딩\s*(?:베어|곰|캔들|부부|촬영)|(?<=곰돌이 )웨딩|웨딩\s*곰돌이|신랑|신부|브라이덜"
+                               r"|부부\s*곰|쀼곰|부부\s*캔들|프로포즈|결혼\s*캔들"
+                               r"|복\s*주머니|(?<![가-힣])복\s*(?:캔들|돼지|들어)|행운|럭키|lucky|good\s*luck|액막이|새해|설날"
+                               r"|신년|뉴이어|[갑을병정무기경신임계]\S년|[쥐소범토용뱀말양닭개돼]띠|청룡|청뱀|소원\s*성취|대박\s*기원|합격"
+                               r"|카네이션",
 }
 
 # a title that names the section's word yet is another kind of product (2026-12-07, the Christmas pilot of 30: Yeseldam
@@ -83,6 +104,15 @@ SECTION_NOT: dict[tuple[str, str], str] = {
                                             # a title naming no candle (Lyublyu 6424753128 "시나몬 스틱 인테리어소품", the
                                             # pilot of 5: cinnamon sticks; all 203 surveyed sculptural titles name one)
                                             r"|^(?![\s\S]*(?:캔들|향초|양초|[가-힣]?초(?![가-힣])|candle))",
+    # 2026-12-11, Gifts (research/gifts-screen): no gift whatever the words, from any source, its gift-named ones too
+    # (SECTION_NOT_WHOLE): a tester or sample (the pilot of 5: Cellarmoon 8322161800 "골드 티라이트 캔들 / 테스터
+    # 향샘플", 1,200 KRW), a refill, a used or B-grade or display piece, one piece of a set sold alone (단품), a 모음전
+    # list, a multipack (1+1, 3+1: sold as is, no gift by itself), N구 / N개입 packs of tealights or refills, a mains
+    # warmer lamp, a diffuser, a mould, a shopping bag sold alone (Honey Flamingo 8890548596 "허니플라밍고 쇼핑백")
+    ("chouxcandles", "gifts"): r"테스터|샘플|리필|중고|b급|디피용|(?<![가-힣])단품|모음전"
+                               r"|워머(?!\s*(?:전용|겸용))|디퓨저|디퓨져|몰드|(?<![a-z])mold"
+                               r"|1\s*\+\s*1|\(\s*\d\s*\+\s*\d\s*\)|\d\s*구\s*세트|\d+\s*개입(?!.*선물)"
+                               r"|^(?![\s\S]*(?:캔들|향초|양초|티라이트|candle))[\s\S]*쇼핑백",
 }
 
 # a general category whose every product is the section's though no title says it (2026-12-08, the Jar Candles
@@ -104,6 +134,22 @@ SECTION_GIFT: dict[tuple[str, str], str] = {
     ("chouxcandles", "christmas"): r"(?:크리스마스|x-?mas|christmas|연말)\s*(?:선물|gifts?)(?![가-힣a-z])"
                                    r"|(?<![가-힣])(?:집들이|돌상)\s+(?:크리스마스|x-?mas)(?![가-힣a-z])"
                                    r"|(?<![가-힣])(?:크리스마스|x-?mas)\s+(?:집들이|돌상)(?![가-힣])",
+    # 2026-12-11, Gifts (research/gifts-screen): read without the gift-wrap phrases (선물포장, 쇼핑백, 박스포장), an
+    # occasion + 선물 (집들이선물, 생일 선물, 연말선물, 크리스마스 선물, 어린이선물 ...), 선물 before another keyword, a
+    # 답례품 / 대량 run, 선물세트 ending a keyword run (anj_artworks "블랙 조각상 오브제 캔들 ... 집들이 선물 세트", Ye sul
+    # dam "트리 캔들 ... 겨울 선물세트": single candles; 17 cards), and a choice among designs or a candle wearing a hat
+    # that says 세트 / SET (Raon Mood "[세트상품] 튤립캔들 ...", "크리스마스 스노우맨 캔들 + 모자 SET")
+    ("chouxcandles", "gifts"): r"(?:고급|무료|이쁜|우아한|레트로)?\s*선물\s*(?:상자)?\s*포장(?:\s*(?:포함|가능|완료|무료))?"
+                               r"|(?:무료|기본|하우스선물)\s*포장|포장\s*완료|선물상자포장|쇼핑백\s*(?:포함|제공)?|박스\s*포장"
+                               r"|전용\s*상자(?:\s*제공)?"
+                               r"|(?:집들이|생일|퇴사|연말|크리스마스|성탄절|새해|설날?|명절|추석|결혼|웨딩|신혼집?|임신|출산|축하|감사"
+                               r"|친구|커플|회사|단체|직장\s*동료|엄마|여성|부모님|선생님|스승의날|어버이날|집사|반려묘|외국인\s*친구"
+                               r"|어린이|졸업|입학|수능|응원|개업|이사|기념일|캔들|향초|오브제|꽃|플라워|발렌타인데이|화이트데이"
+                               r"|기념일이벤트|이벤트|설날명절)\s*선물(?!\s*세트)"
+                               r"|(?<![가-힣])선물(?=\s*(?:답례품|대량|소품|감사|홈데코|인테리어|캔들|향초|오브제|$))"
+                               r"|(?:돌|결혼식|웨딩|대량|어린이집|회사|단체)?\s*답례품?(?:\s*(?:주문|대량|선물))?|대량\s*(?:주문|선물)?"
+                               r"|(?:집들이|인테리어|소품|감성|홈데코|겨울|연말)\s*선물\s*(?:세트|set)"
+                               r"|세트\s*상품|모자\s*set|목도리\s*set|털모자\s*set|고깔\s*세트|\+\s*모자\s*set|모자\s*세트",
 }
 
 
@@ -116,6 +162,19 @@ SECTION_MIXED: dict[tuple[str, str], frozenset[str]] = {
         "https://smartstore.naver.com/pepecandle/category/b610f777715d4ccea4d5746463343efd",   # Pepe Mood "X-mas"
     }),
 }
+
+
+# a source taken whole by a name of its own instead of the section's words (2026-12-11, Gifts: the seller's gift
+# category, "GIFT", "선물추천", "답례선물", "웨딩,집들이선물 BEST", "선물세트", names no set; read by the gift words its
+# whole products are 15 of 15, 12 of 14, 50 of 51, 12 of 12, 5 of 5, screened by the words 3 of 15, 9 of 14, 5 of 12);
+# a section's own category that mixes year-round goods (SECTION_MIXED) is still read as a general one
+SECTION_NAME: dict[tuple[str, str], str] = {
+    ("chouxcandles", "gifts"): r"선물|기프트|gift|답례|웨딩|결혼",
+}
+
+# the sections whose NOT screens a source taken whole too (2026-12-11, Gifts: a gift-named category holds Honey
+# Flamingo's refill pack of 7 "5735 리필용 캔들 (7개입)" and its shopping bag, Pepe Mood's one 단품)
+SECTION_NOT_WHOLE: frozenset[tuple[str, str]] = frozenset({("chouxcandles", "gifts")})
 
 
 class SectionMissing(ValueError):
@@ -169,6 +228,22 @@ def fits(shop: str, section: str, text: str) -> bool:
     return re.search(words, plain, re.IGNORECASE) is not None
 
 
+def keeps(shop: str, section: str, text: str, whole: bool) -> bool:
+    """A title of a source is the section's: a source taken whole gives every title, but one of the section's NOT when
+    the section is in SECTION_NOT_WHOLE; a general source only the titles that fit()."""
+    if not whole:
+        return fits(shop, section, text)
+    not_it = SECTION_NOT.get((shop, section)) if (shop, section) in SECTION_NOT_WHOLE else None
+    return not (not_it and re.search(not_it, unicodedata.normalize("NFKC", text or ""), re.IGNORECASE))
+
+
+def _named(shop: str, section: str, name: str) -> bool:
+    """The category's name is the section's: its SECTION_NAME when it has one, else its words (fits)."""
+    if own := SECTION_NAME.get((shop, section)):
+        return re.search(own, unicodedata.normalize("NFKC", name or ""), re.IGNORECASE) is not None
+    return fits(shop, section, name)
+
+
 def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """(the ready sources, the rows left with their reason) of `<shop>:leaf:<section>`, in the tab's order, one per
     link. A source: link, store, name, whole (taken whole, or only the titles with a section word)."""
@@ -195,5 +270,5 @@ def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[d
             # a section without words is taken whole, unless it has a NOT: then every title is screened by it
             ready.append({**source, "whole": words is None and (shop, section) not in SECTION_NOT
                           or r["link"] in SECTION_WHOLE.get((shop, section), frozenset())
-                          or words is not None and fits(shop, section, r["name"]) and not mixed})
+                          or words is not None and _named(shop, section, r["name"]) and not mixed})
     return ready, left

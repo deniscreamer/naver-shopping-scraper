@@ -78,7 +78,12 @@ class CategoryPlacement:
                                          # figure is in Sculptural and in Christmas). A tab section that is one of
                                          # `leaves` (by handle) is no theme: it decides only a value the attribute
                                          # left unknown (the kind otherwise: a jar read from a sculptural category
-                                         # is a jar)
+                                         # is a jar), unless it is one of `theme_only`
+    theme_only: tuple[str, ...] = ()     # handles of `leaves` that are a theme, not a form: a value reaches one (a
+                                         # seller's set is a gift) but the tab's section of that name never decides a
+                                         # value the attribute left unknown; the product falls to `unresolved` and
+                                         # the theme is added (source_leaves). 2026-12-11, chouxcandles gifts: the
+                                         # pilot of 5's candles of unknown kind went to Gifts alone, no form section
 
 
 @dataclass(frozen=True)
@@ -223,8 +228,9 @@ PROFILES = {
             # tapers', a mini a sculptural (the probe of 2026-12-06: 미니 눈사람 9441646283, a set of mini figures
             # 6016596545), a seller's set (2종, 세트, a candle with its holder) a gift. A candle no kind names (a
             # figure, the row's own fields) goes to sculptural; the section it was collected for decides first when it
-            # is a form section. The tab's christmas and gifts sections are added to the form section (the seller's
-            # X-mas category, or a general one's titles with a Christmas word: taxonomy_tab). Tealights and votives
+            # is a form section (gifts is none: theme_only, 2026-12-11). The tab's christmas and gifts sections are
+            # added to the form section (the seller's X-mas category, or a general one's titles with a Christmas word:
+            # taxonomy_tab). Tealights and votives
             # name no kind yet (no 티라이트 in the measures row): they fall to sculptural, unless collected for
             # pillar-taper-candles.
             "50003353": CategoryPlacement(
@@ -234,7 +240,11 @@ PROFILES = {
                 # 2026-12-08 (the Jar Candles sources): a product collected for Jar Candles is a jar there too, whatever
                 # its kind sends it to as well (a seller's 2-jar gift set: Gifts and Jar; taxonomy_tab's jar words
                 # took only jars from a general category)
-                source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS, "jar-candles": CC_JAR}),
+                source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS, "jar-candles": CC_JAR},
+                # 2026-12-11: Gifts is a theme added on top like Christmas; only a seller's set (kind seller_set) makes
+                # it a form section. A candle of unknown kind collected for gifts is sculptural and a gift (the Gifts
+                # pilot of 5: 13394501396, 12437255725, ... went to Gifts alone); Jar Candles, a form, still decides
+                theme_only=(CC_GIFTS.handle,)),
         },
         tags=("{shop}:leaf:{leaf}", "{shop}:showcase")),
 }
