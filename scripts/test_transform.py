@@ -2193,6 +2193,43 @@ def test_a_contents_line_of_two_candles_makes_a_seller_set(description, kind):
     assert (got or {}).get("value") == kind
 
 
+# 2026-12-11 (the owner): a seller's set shows in Gifts and in its pieces' form section: the set's `pieces`, real
+# chouxcandles titles and their 형태 rows
+_CONTAINER_ROW = [{"label": "형태", "value": "컨테이너형"}]
+
+
+@pytest.mark.parametrize("title, spec_rows, variants, description, pieces", [
+    ("PRESH 소이캔들 향초 스몰(60g) 3P세트 (60g x 3개입) 선물포장", _CONTAINER_ROW,                         # 7738242337
+     ("1 RELAXING SET 릴랙싱 캔들세트", "2 DELICIOUS SET 딜리셔스 캔들세트"), None, "container"),
+    ("크리스마스 산타+틴케이스 캔들 세트 연말 선물 집들이 개업 이사 대량주문 답례품 피오니", _CONTAINER_ROW, (), None,
+     "container"),                                                                                     # 9406377041
+    ("나팔꽃 유리 촛대 + 테이퍼 캔들 레드 그린 2종 세트 (선물포장) 연말 선물 크리스마스",
+     [{"label": "형태", "value": "필라형"}], (), None, "taper"),                                        # 12699755492
+    ("[비현] 미니 눈사람&트리 캔들 세트", [], (), None, "mini"),                                      # 12684638724
+    ("[나만의 오브제 캔들] 알파벳 캔들 세트", [], (), None, None),                                    # 11812002200
+    ("웨딩 부부 캔들 세트 신혼부부 브라이덜샤워 포토테이블 웨딩촬영 집들이 오브제", [], (), None, None),  # 12414681840
+    ("에그 캔들 + 실버 고블렛 홀더 SET", [], (), None, None),                                       # 13263963796
+    # a glass dome over a figure, a ceramic box with beeswax sticks: the candle's part decides, no jar
+    ("라넌큘러스 캔들 + 글라스돔 세트 (선물 포장, 쇼핑백) 코랄 결혼 스승의날 감사 추석",
+     [{"label": "형태", "value": "필라형"}], (), None, None),                                          # 12426503876
+    ("도자기함 & 밀랍 캔들 세트", [{"label": "형태", "value": "보티브형"}], (), None, None),          # 12282463203
+    # Raon Mood terrazzo: 필라 a style word when the contents line names a pyramid, a spiral and a heart
+    ("테라조 캔들 선물 3종 세트 청키 캔들 천연 소이 필라 정크 캔들", [{"label": "형태", "value": "필라형"}], (),
+     "구성\n테라조 오각뿔 + 테라조 나선형 + 테라조 하트 3종 세트", None),                             # 4604741298
+    ("테라조 캔들 선물 3종 세트 청키 캔들 천연 소이 필라 정크 캔들", [], (), None, "pillar"),
+    # the contents line that made the set names the tin (5972841743)
+    ("크리스마스 캔들 선물", [], (), "구성\n크리스마스 틴케이스 캔들 2ea(레드, 그린) + 사용설명서 + 카드", "container"),
+])
+def test_a_seller_set_states_its_pieces_kind(title, spec_rows, variants, description, pieces):
+    got = transform._measures_kind("50003353", title, spec_rows, variants, description)
+    assert got["value"] == "seller_set" and got.get("pieces") == pieces
+    assert [e["value"] for e in got["evidence"]][1:] == ([f"pieces {pieces}"] if pieces else [])
+
+
+def test_only_a_seller_set_states_pieces():
+    assert "pieces" not in transform._measures_kind("50003353", "PRESH 틴 캔들 60g", _CONTAINER_ROW)
+
+
 def test_the_tabs_section_rides_in_the_prepared_source():
     line = {"key": "cc:naver:100:200", "listing": {"section": "christmas"}, "details": None, "specs": None}
     got = prepare(line, rules_for("chouxcandles"), "run", 1)

@@ -84,6 +84,10 @@ class CategoryPlacement:
                                          # value the attribute left unknown; the product falls to `unresolved` and
                                          # the theme is added (source_leaves). 2026-12-11, chouxcandles gifts: the
                                          # pilot of 5's candles of unknown kind went to Gifts alone, no form section
+    pieces_of: tuple[str, ...] = ()      # values whose product also goes to its pieces' section (the attribute's
+                                         # `pieces`, a value of `leaves`; unknown: the source's own section, a form
+                                         # source theme, else `unresolved`). 2026-12-11, the owner: a seller's set
+                                         # of sculptural candles shows in Sculptural Candles too, not in Gifts alone
 
 
 @dataclass(frozen=True)
@@ -226,7 +230,8 @@ PROFILES = {
             # 초/향초 (2026-12-06, the owner's yes on the agent's draft): the candle's kind (transform kind_attribute, the measures row's
             # kinds the owner approved in A1) decides its form section: a container is a jar, a taper or a pillar the
             # tapers', a mini a sculptural (the probe of 2026-12-06: 미니 눈사람 9441646283, a set of mini figures
-            # 6016596545), a seller's set (2종, 세트, a candle with its holder) a gift. A candle no kind names (a
+            # 6016596545), a seller's set (2종, 세트, a candle with its holder) a gift, and in its pieces' form section
+            # too (pieces_of, 2026-12-11). A candle no kind names (a
             # figure, the row's own fields) goes to sculptural; the section it was collected for decides first when it
             # is a form section (gifts is none: theme_only, 2026-12-11). The tab's christmas and gifts sections are
             # added to the form section (the seller's X-mas category, or a general one's titles with a Christmas word:
@@ -244,7 +249,11 @@ PROFILES = {
                 # 2026-12-11: Gifts is a theme added on top like Christmas; only a seller's set (kind seller_set) makes
                 # it a form section. A candle of unknown kind collected for gifts is sculptural and a gift (the Gifts
                 # pilot of 5: 13394501396, 12437255725, ... went to Gifts alone); Jar Candles, a form, still decides
-                theme_only=(CC_GIFTS.handle,)),
+                theme_only=(CC_GIFTS.handle,),
+                # 2026-12-11 (the owner): a seller's set is in Gifts and in its pieces' form section (the transform's
+                # kind `pieces`): tins and jars Jar Candles, pillars and tapers theirs, figures, objets and pieces no
+                # kind names Sculptural Candles (Honey Flamingo 11812002200, Pepe Mood 12426503876 sat in Gifts alone)
+                pieces_of=("seller_set",)),
         },
         tags=("{shop}:leaf:{leaf}", "{shop}:showcase")),
 }

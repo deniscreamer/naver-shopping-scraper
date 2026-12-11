@@ -720,6 +720,13 @@ Research 2026-11-07 on the 50 fixture products, then the runs dated below. Code:
   100 review: single figures, "선물세트로 구성한 제품도 있습니다 / (오브제캔들 3p + ...)" is the set 4564330932's):
   no seller_set kind; `transform._contents_candles` skips a match whose line or the line above says another product
   or a cross-sell head (`_OTHER_LISTING`).
+- What a candle set's pieces are (Choux, 2026-12-11, the owner: a set shows in its pieces' form section too): the
+  title and the 형태 row as for one candle ("PRESH 소이캔들 ... 3P세트", 형태 컨테이너형: jars; "유리 촛대 + 테이퍼
+  캔들 2종 세트": tapers), but a vessel word only from the title's parts that name a candle: "라넌큘러스 캔들 +
+  글라스돔" is a figure under a dome (Pepe Mood 12426503876), "도자기함 & 밀랍 캔들" beeswax sticks with a ceramic box
+  (Honey Flamingo 12282463203), "산타+틴케이스 캔들" a tin (9406377041). A title's 필라 is a style word when the "구성"
+  line names the pieces and no pillar ("테라조 오각뿔 + 테라조 나선형 + 테라조 하트", Raon Mood 4604741298:
+  objets). `transform._pieces_kind`; PLACEMENT.md section 6.
 - A candle jar's own size as a square triple (M_OBJET.STORY / 모카라공방, channel 101704338, 2026-12-10, the
   Sculptural 100 review): "사이즈/중량 / 가로*세로*높이(9*9*9cm) / 240g(용기포함) 왁스중량120g", "(8*8*6cm) / 180g
   (확스중량 100g)" (the OCR's 왁스); the shopping bag on the same page reads "(27*22*10cm)" -> one a x a x b triple is

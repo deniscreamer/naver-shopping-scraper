@@ -20,6 +20,9 @@ Per product, by its Naver category's placement:
     the profile's `source_leaves` is added to the sections above; a section of the attribute's own (`leaves`, by its
     handle) decides only a value the attribute left unknown, before `unresolved` does, but for one of `theme_only`
     (chouxcandles gifts, 2026-12-11: a theme a seller's set reaches, never a form for an unknown kind);
+  * a value of `pieces_of` (chouxcandles seller_set, the owner 2026-12-11) also goes to its pieces' section (the
+    attribute's `pieces`; unknown: the section it was collected for when a form, else `unresolved`'s): a set of
+    figures is in Gifts and in Sculptural Candles, a set of tins in Gifts and in Jar Candles;
   * a held product (transform) is not placed; a category with no placement: `no_profile`;
   * a product the owner keeps off the store (<shop>/held_by_owner.json: {"entries": {key: {"why", "at"}}}; the owner
     2026-12-07: two Choux pilot products that are no Christmas candles): `held`, reason `held_by_owner: <why>`, so
@@ -126,7 +129,19 @@ def place(prepared: dict[str, Any], profile: PlacementProfile) -> dict[str, Any]
             leaves.append(_leaf(profile, cat, key, fit, skus))
     if not leaves:
         return {**out, "status": "unresolved", "reason": f"{cat.split_by} {value}: no variant fits a section"}
+    if value in cat.pieces_of and (piece := _pieces_leaf(cat, stated.get("pieces"), own)) \
+            and piece.handle not in {x["leaf"] for x in leaves}:
+        leaves.append(_leaf(profile, cat, None, skus, skus, piece))      # a seller's set: its pieces' form too
     return with_source(leaves)
+
+
+def _pieces_leaf(cat: CategoryPlacement, pieces: str | None, own: Leaf | None) -> Leaf | None:
+    """The section of a set's pieces (`pieces_of`, chouxcandles 2026-12-11: a seller's set of figures is in Gifts and
+    in Sculptural Candles): the pieces' value's own section; unknown: the section it was collected for when it is a
+    form of `leaves` (a set collected for Jar Candles is a jar), else `unresolved`'s (none for "hold")."""
+    if pieces and pieces in cat.leaves and pieces not in cat.pieces_of:
+        return cat.leaves[pieces]
+    return own or next((x for x in cat.leaves.values() if x.handle == cat.unresolved), None)
 
 
 def held_by_owner(shop: str, shops_root: str = SHOPS_ROOT) -> dict[str, str]:

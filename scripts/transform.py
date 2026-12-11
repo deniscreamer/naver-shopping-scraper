@@ -2117,8 +2117,53 @@ def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str
         kind, text = dict(seller_set), description[max(0, m.start() - 30):m.end()].strip()[:80]
     if not kind:
         return None
-    return {"value": kind["kind"], "variants": {}, "flags": [],
-            "evidence": [{"source": "measures_kind", "value": kind["kind"], "text": text}]}
+    out = {"value": kind["kind"], "variants": {}, "flags": [],
+           "evidence": [{"source": "measures_kind", "value": kind["kind"], "text": text}]}
+    if kind["kind"] == "seller_set" and (pieces := _pieces_kind(row, title, spec_rows, variant_names, text,
+                                                                         description)):
+        out["pieces"] = pieces["kind"]
+        out["evidence"].append({"source": "measures_kind", "value": f"pieces {pieces['kind']}",
+                                "text": pieces["text"]})
+    return out
+
+
+# a set's parts joined by "+" or "&": only the parts that name a candle say the pieces' form (2026-12-11, the owner: a
+# set of sculptural candles shows in Sculptural Candles too): "라넌큘러스 캔들 + 글라스돔" (Pepe Mood 12426503876) is
+# a figure under a glass dome, "도자기함 & 밀랍 캔들" (Honey Flamingo 12282463203) beeswax sticks with a ceramic box,
+# never a jar; "산타+틴케이스 캔들" (9406377041) a tin candle
+_SET_PART = re.compile(r"\s*[+&]\s*")
+_CANDLE_PART = re.compile(r"캔들|향초|(?i:candle)")
+_VESSEL_KINDS = frozenset({"container", "small_jar"})        # a vessel word read from the candle's parts only
+# a contents line naming the set's pieces one by one, "구성 / 테라조 오각뿔 + 테라조 나선형 + 테라조 하트 3종 세트"
+# (Raon Mood 4604741298, 2026-12-11): a title's 필라 is the seller's style word when that line names no pillar
+_CONTENTS_PARTS = re.compile(r"구성(?:품)?\s*[:：/]?[ \t]*\n?([^\n]*\+[^\n]*)")
+
+
+def _pieces_kind(row: Mapping[str, Any], title: str | None, spec_rows: list[dict[str, Any]],
+                 variant_names: Sequence[str], contents: str, description: str | None) -> dict[str, Any] | None:
+    """The form kind of a seller's set's pieces (2026-12-11, the owner: a set shows in Gifts and in its pieces' form
+    section): the row's other kinds read as _measures_kind reads them, the set's own kind left out: the title and
+    the spec rows ("PRESH 소이캔들 3P세트" 형태 컨테이너형: container; "촛대 + 미니 테이퍼 캔들": taper), a vessel
+    only from the title's parts that name a candle (_SET_PART: "산타+틴케이스 캔들" a tin, "캔들 + 글라스돔" none),
+    else every variant naming one kind, else the contents line that made the set ("틴케이스 캔들 2ea"). A pillar the
+    set's contents line (_CONTENTS_PARTS) does not name is none. None: no form named (figures, objets), placement's
+    `unresolved` decides (Sculptural Candles)."""
+    forms = {**row, "kinds": [k for k in row.get("kinds") or [] if k.get("kind") != "seller_set"]}
+    found = default_kind(forms, title, None, variant_names or None, spec_rows=spec_rows)
+    parts = [p for p in _SET_PART.split(title or "") if _CANDLE_PART.search(p)]
+    if found and found["kind"] in _VESSEL_KINDS and 0 < len(parts) < len(_SET_PART.split(title or "")):
+        found = default_kind(forms, " ".join(parts), None, variant_names or None, spec_rows=spec_rows)
+    listed = _CONTENTS_PARTS.search(description or "")
+    if found and found["kind"] == "pillar" and listed and not re.search(found["match"], listed.group(1)):
+        return None
+    if found:
+        return {"kind": found["kind"], "text": (title or "")[:80]}
+    kinds = [default_kind(forms, None, v) for v in variant_names]
+    if kinds and kinds[0] and all(k and k["kind"] == kinds[0]["kind"] for k in kinds):
+        return {"kind": kinds[0]["kind"], "text": f"every variant: {variant_names[0]}"[:80]}
+    if contents != (title or "")[:80] and (found := default_kind(forms, contents, None)):
+        return {"kind": found["kind"], "text": contents}
+    return None
 
 
 def check_pair_row(row: Mapping[str, Any]) -> None:

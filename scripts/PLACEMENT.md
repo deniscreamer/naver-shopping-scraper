@@ -206,6 +206,12 @@ prepared product's `source.section` keep the section the product was collected f
   makes a form section) never decides an unknown value: a candle of unknown kind collected for Gifts falls to
   `unresolved` (Sculptural Candles) and gets Gifts as its theme, like a Christmas one. Before, the Gifts pilot of 5
   went to Gifts alone (`kind unknown: the source section gifts`). `jar-candles`, a form, still decides.
+- **A seller's set is in its pieces' section too** (`pieces_of`, the owner's word 2026-12-11: sets of sculptural
+  candles show in Sculptural Candles, not in Gifts alone): a value of `pieces_of` (`seller_set`) adds the section of
+  the attribute's `pieces` (tins and jars Jar Candles, pillars and tapers Tapers, Pillars & Tealights, minis
+  Sculptural); pieces no kind names (figures, objets) take the section collected for when a form, else `unresolved`
+  (Sculptural Candles). Gifts stays the product type. Measured on the shop: 118 sets moved, none left a section (104
+  + Sculptural, 9 + Jar, 5 + Tapers).
 
 The candles split by `kind`, the measures row's kind (`package_measures.default_kind`, the words the owner approved
 for the measures), written by the transform where `CategoryRules.kind_attribute` asks. `attributes.KIND` has no
@@ -216,6 +222,10 @@ a line after a contents word (구성) joining two different candles, in the type
 ("구성 / 핑쿠베어 캔들+트리 캔들+카드", Pepe Mood 11222645358; never "캔들+캔들 설명서", the leaflet; 2026-12-07), and
 a contents line counting N >= 2 named candles ("구성 / 오브제캔들 3종(큐브, 오각뿔, 계단) + ...", Raon Mood 6708429357:
 Sculptural Candles -> Gifts; its names N, never "중 택1"; 2026-12-10, the Sculptural 100 review, round 2).
+A seller's set also states its pieces' kind (`pieces`, 2026-12-11, `transform._pieces_kind`): the row's other kinds
+read from the title and the 형태 row, a vessel word only from the title's parts that name a candle ("라넌큘러스 캔들 +
+글라스돔" no jar), a pillar only when the "구성" line naming the pieces says one; else every variant's kind, else the
+contents line that made the set. SELLER_DATA.md "What a candle set's pieces are".
 
 ## Tests to add
 

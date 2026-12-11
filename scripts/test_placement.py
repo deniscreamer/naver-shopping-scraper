@@ -452,8 +452,9 @@ def candle(kind=None, section=None):
     ("taper", None, ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),
     ("pillar", "gifts", ["pillar-taper-candles", "gifts"], "Tapers, Pillars & Tealights"),
     ("mini", "christmas", ["sculptural-candles", "christmas"], "Sculptural Candles"),   # mini figures (the probe)
-    ("seller_set", "gifts", ["gifts"], "Gifts"),
-    ("seller_set", "christmas", ["gifts", "christmas"], "Gifts"),
+    # 2026-12-11 (the owner): a set whose pieces no kind names is in Sculptural Candles too (pieces_of)
+    ("seller_set", "gifts", ["gifts", "sculptural-candles"], "Gifts"),
+    ("seller_set", "christmas", ["gifts", "sculptural-candles", "christmas"], "Gifts"),
     ("taper", "sculptural-candles", ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),   # the kind decides
     ("container", "jar-candles", ["jar-candles"], "Jar Candles"),
     ("small_jar", None, ["jar-candles"], "Jar Candles"),              # 2026-12-08: a small jar or tin
@@ -474,6 +475,49 @@ def test_candles_go_to_their_kinds_section_and_the_tabs_theme(kind, section, lea
     assert got["tags"] == [*(f"chouxcandles:leaf:{leaves[0]}", "chouxcandles:showcase"),
                            *(f"chouxcandles:leaf:{x}" for x in leaves[1:])]   # v3: no parent tag
     assert got["start_variants"] == {}                                        # every section shows the whole card
+
+
+def a_set(pieces, section=None):
+    got = candle("seller_set", section)
+    if pieces:
+        got["product"]["attributes"]["kind"]["pieces"] = pieces
+    return got
+
+
+@pytest.mark.parametrize("pieces, section, leaves", [
+    # 2026-12-11 (the owner): a seller's set is in Gifts and in its pieces' form section, Gifts its product type
+    ("container", "gifts", ["gifts", "jar-candles"]),                    # PRESH 3P 7738242337
+    ("container", "christmas", ["gifts", "jar-candles", "christmas"]),   # 산타+틴케이스 9406377041
+    ("small_jar", None, ["gifts", "jar-candles"]),
+    ("taper", "christmas", ["gifts", "pillar-taper-candles", "christmas"]),   # 촛대 + 테이퍼 12699755492
+    ("pillar", None, ["gifts", "pillar-taper-candles"]),
+    ("mini", "christmas", ["gifts", "sculptural-candles", "christmas"]),       # 미니 눈사람&트리 12684638724
+    (None, "gifts", ["gifts", "sculptural-candles"]),                    # Honey Flamingo 알파벳 11812002200
+    (None, "christmas", ["gifts", "sculptural-candles", "christmas"]),
+    (None, "sculptural-candles", ["gifts", "sculptural-candles"]),       # Raon Mood 6708429357
+    (None, "jar-candles", ["gifts", "jar-candles"]),                     # collected for Jar Candles: a jar there
+    ("container", "sculptural-candles", ["gifts", "jar-candles"]),       # the pieces decide, as a value does
+])
+def test_a_sellers_set_also_goes_to_its_pieces_section(pieces, section, leaves):
+    got = PL.place(a_set(pieces, section), profile_for("chouxcandles"))
+    assert got["status"] == "placed" and got["product_type"] == "Gifts"
+    assert [x["leaf"] for x in got["leaves"]] == leaves and got["start_variants"] == {}
+
+
+def test_pieces_reach_a_section_only_for_the_profiles_values():
+    """pieces_of is the profile's: only chouxcandles 50003353 names seller_set; a profile without it, or a value not
+    in it, is placed as before; unknown pieces with unresolved "hold" add nothing."""
+    assert profile_for("chouxcandles").category("50003353").pieces_of == ("seller_set",)
+    assert not any(c.pieces_of for c in profile_for("fairwardgolf").categories.values())
+    leaves = {"seller_set": Leaf("set", "Set"), "container": Leaf("jar", "Jar")}
+    plain = PlacementProfile(StoreId.CHOUXCANDLES, categories={"50003353": CategoryPlacement(
+        parent="p", split_by="kind", leaves=leaves)})
+    assert [x["leaf"] for x in PL.place(a_set("container"), plain)["leaves"]] == ["set"]
+    held = PlacementProfile(StoreId.CHOUXCANDLES, categories={"50003353": CategoryPlacement(
+        parent="p", split_by="kind", leaves=leaves, pieces_of=("seller_set",))})
+    assert [x["leaf"] for x in PL.place(a_set("container"), held)["leaves"]] == ["set", "jar"]
+    assert [x["leaf"] for x in PL.place(a_set(None), held)["leaves"]] == ["set"]
+    assert [x["leaf"] for x in PL.place(a_set("seller_set"), held)["leaves"]] == ["set"]
 
 
 def test_a_candle_no_kind_names_is_placed_with_its_reason():
