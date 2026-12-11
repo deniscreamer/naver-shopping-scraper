@@ -1,0 +1,967 @@
+{
+ "key": "chouxcandles:naver:500102315:8895581188",
+ "listing": {
+  "product_id": "8895581188",
+  "link": "https://smartstore.naver.com/honeyflamingo/products/8895581188",
+  "name": "5735 리필용 캔들 (7개입) - 세 가지 향",
+  "store": {
+   "name": "허니플라밍고",
+   "slug": "honeyflamingo",
+   "link": "https://smartstore.naver.com/honeyflamingo",
+   "channel_no": "500102315"
+  },
+  "pricing": {
+   "sale_price": 19500,
+   "discounted_price": 19500,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 195,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50003353",
+  "reviews": {
+   "count": 1,
+   "average_score": 5.0,
+   "premium_count": 0
+  },
+  "stock_quantity": 59974,
+  "image": "https://shop-phinf.pstatic.net/20230718_50/1689672389931mhD4K_JPEG/22828557950347651_1962019379.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/honeyflamingo/category/262447af194545f6a68097fa02f4a5f8",
+   "id": "262447af194545f6a68097fa02f4a5f8",
+   "name": "선물추천",
+   "store": "honeyflamingo",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:500102315:8895581188",
+  "section": "sculptural-candles"
+ },
+ "details": {
+  "id": "8895581188",
+  "origin_product_id": "8853634585",
+  "name": "5735 리필용 캔들 (7개입) - 세 가지 향",
+  "link": "https://smartstore.naver.com/honeyflamingo/products/8895581188",
+  "catalog_id": "86440081511",
+  "catalog_link": "https://search.shopping.naver.com/catalog/86440081511",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 19500,
+   "discounted_price": 19500,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 195,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 59974,
+  "has_options": true,
+  "has_supplements": false,
+  "images": [
+   "https://shop-phinf.pstatic.net/20230718_50/1689672389931mhD4K_JPEG/22828557950347651_1962019379.jpg",
+   "https://shop-phinf.pstatic.net/20230718_162/1689672401306Mu0Wv_JPEG/1318322076341652_1413797979.jpg",
+   "https://shop-phinf.pstatic.net/20230718_107/1689672406001Pz9LL_JPEG/2189831822058402_1078405054.jpg",
+   "https://shop-phinf.pstatic.net/20230718_182/16896720129614WUMH_JPEG/2203701768761284_147966373.jpg",
+   "https://shop-phinf.pstatic.net/20230718_130/1689672413163xMxCi_JPEG/2204101977486329_1658309890.jpg",
+   "https://shop-phinf.pstatic.net/20230718_121/1689672418353uYa4J_JPEG/526459583620884_1604071836.jpg"
+  ],
+  "category": {
+   "id": "50003353",
+   "name": "초/향초",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "초/향초"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003353"
+   ]
+  },
+  "brand": "허니플라밍고",
+  "brand_id": "1309896",
+  "manufacturer": "허니플라밍고",
+  "model_name": "허니플라밍고캔들",
+  "tags": [
+   "향초캔들",
+   "향초선물",
+   "캔들선물",
+   "집들이선물",
+   "집꾸미기소품",
+   "생일선물",
+   "집들이소품",
+   "도자기캔들",
+   "집들이용",
+   "5735캔들"
+  ],
+  "page_title": "허니플라밍고 5735 리필용 캔들 (7개입) - 세 가지 향",
+  "reviews": {
+   "count": 1,
+   "average_score": 5.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "text_count": 1,
+   "photo_count": 0,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": null
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": "제주/도서 산간 지역 3,000원 배송비가 추가됩니다ㅣ."
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": [
+   {
+    "id": "8131766625",
+    "name": "향",
+    "type": "COMBINATION"
+   }
+  ],
+  "variants": [
+   {
+    "id": "33219958911",
+    "name": "Fig",
+    "options": [
+     "Fig"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 19989,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2023-07-18"
+   },
+   {
+    "id": "33219958912",
+    "name": "In the forest",
+    "options": [
+     "In the forest"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 19995,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2023-07-18"
+   },
+   {
+    "id": "33219958913",
+    "name": "Morning grass",
+    "options": [
+     "Morning grass"
+    ],
+    "extra_price": 0,
+    "stock_quantity": 19990,
+    "is_available": true,
+    "is_today_dispatch": null,
+    "registered_at": "2023-07-18"
+   }
+  ],
+  "supplements": [],
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-4e2e1dbc-55b5-4f2e-ad09-4d4e1d3d61f9\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-4e2e1dbc-55b5-4f2e-ad09-4d4e1d3d61f9&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261011_74/1791717711869HVuSF_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C1.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;6612&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;4420116&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261011_74/1791717711869HVuSF_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C1.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-4e2e1dbc-55b5-4f2e-ad09-4d4e1d3d61f9&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;4420116&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-88f39125-e577-4cee-b246-958c774fdc70\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-88f39125-e577-4cee-b246-958c774fdc70&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261011_46/17917177118703H73V_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C2.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;6330&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;3030137&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261011_46/17917177118703H73V_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C2.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-88f39125-e577-4cee-b246-958c774fdc70&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;3030137&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-7c9190cc-9aa4-4d4f-8f3d-989019677069\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-7c9190cc-9aa4-4d4f-8f3d-989019677069&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261011_73/1791717711865EW0xp_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C3.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;6582&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;3375166&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261011_73/1791717711865EW0xp_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C3.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-7c9190cc-9aa4-4d4f-8f3d-989019677069&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;3375166&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-9f2bded2-acb0-494c-9e55-aac729908f75\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-9f2bded2-acb0-494c-9e55-aac729908f75&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261125_52/1795612471769UjCjn_JPEG/5735%ED%95%98%EB%8B%A8%ED%91%9C%EC%8B%9C%EC%82%AC%ED%95%AD-%EB%8D%B0%EC%9D%BC%EB%A6%AC.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;287&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;221615&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261125_52/1795612471769UjCjn_JPEG/5735%ED%95%98%EB%8B%A8%ED%91%9C%EC%8B%9C%EC%82%AC%ED%95%AD-%EB%8D%B0%EC%9D%BC%EB%A6%AC.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-9f2bded2-acb0-494c-9e55-aac729908f75&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;221615&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-bd4d79b0-66ab-44ca-896d-6507e08c9e31\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-3dc8e7b6-b78d-419b-9d0f-ffdd83b5a7a7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-1ba9baa3-7b46-4f32-b76c-812829f23c67\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-bd4d79b0-66ab-44ca-896d-6507e08c9e31&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": null,
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20261011_74/1791717711869HVuSF_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C1.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20261011_46/17917177118703H73V_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C2.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20261011_73/1791717711865EW0xp_JPEG/%EB%A6%AC%ED%95%84%EC%97%85%EB%A1%9C%EB%93%9C3.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20261125_52/1795612471769UjCjn_JPEG/5735%ED%95%98%EB%8B%A8%ED%91%9C%EC%8B%9C%EC%82%AC%ED%95%AD-%EB%8D%B0%EC%9D%BC%EB%A6%AC.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "BIOCHEMISTRY",
+   "items": [
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(품목 및 제품명)",
+     "value": "허니플라밍고캔들",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(용도 및 제형)",
+     "value": "방향용/현소형",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조연월)",
+     "value": "별도표기",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(유통기한)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)",
+     "value": "25x7개입",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(효과•효능)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(수입자)",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조국)",
+     "value": "한국",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조자(사))",
+     "value": "허니플라밍고",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(어린이 보호포장 대상 제품유무)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제품에 사용된 화학 물질 명칭)",
+     "value": "상세페이지참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(사용상 주의사항)",
+     "value": "상세페이지참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(안전기준적합확인신고번호 또는 안전확인대상 생활화학제품승인번호)",
+     "value": "안전확인대상 생활화학제품 신고번호 CB19-26-1134",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "허니플라밍고",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "허니플라밍고",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "허니플라밍고캔들",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "한국",
+    "source": "notice:생활화학제품에 관한 법률에 따른 표시사항(제조국)"
+   }
+  },
+  "store": {
+   "id": "500102315",
+   "uid": "2sWDvgsXXrgIHiyHn5Fa1",
+   "name": "허니플라밍고",
+   "slug": "honeyflamingo",
+   "link": "https://smartstore.naver.com/honeyflamingo",
+   "type": "smart_store",
+   "grade": "FIFTH",
+   "sale_count": 18,
+   "merchant_id": "500102315",
+   "business": {
+    "legal_name": "허니플라밍고",
+    "representative": "곽미림",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "8895581188",
+  "name": "5735 리필용 캔들 (7개입) - 세 가지 향",
+  "link": "https://smartstore.naver.com/honeyflamingo/products/8895581188",
+  "query": null,
+  "category": {
+   "id": "50003353",
+   "name": "초/향초",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "초/향초"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003353"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "8895581188"
+   },
+   {
+    "label": "제조사",
+    "value": "허니플라밍고"
+   },
+   {
+    "label": "브랜드",
+    "value": "허니플라밍고(자체제작 상품)"
+   },
+   {
+    "label": "모델명",
+    "value": "허니플라밍고캔들"
+   },
+   {
+    "label": "원산지",
+    "value": "국산"
+   },
+   {
+    "label": "형태",
+    "value": "필라형"
+   },
+   {
+    "label": "소재",
+    "value": "소이왁스"
+   },
+   {
+    "label": "연소시간",
+    "value": "35시간"
+   },
+   {
+    "label": "유통기한",
+    "value": "해당없음"
+   },
+   {
+    "label": "인증정보",
+    "value": "판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "허니플라밍고(자체제작 상품)",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "허니플라밍고",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "허니플라밍고캔들",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "국산",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 59974,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "8131766625",
+     "name": "향",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "33219958911",
+     "name": "Fig",
+     "options": [
+      "Fig"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 19989,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2023-07-18"
+    },
+    {
+     "id": "33219958912",
+     "name": "In the forest",
+     "options": [
+      "In the forest"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 19995,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2023-07-18"
+    },
+    {
+     "id": "33219958913",
+     "name": "Morning grass",
+     "options": [
+      "Morning grass"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 19990,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2023-07-18"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": []
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "50,000원 이상 구매 시 무료",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": "제주/도서 산간 지역 3,000원 배송비가 추가됩니다ㅣ.",
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.1818181,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 2,
+    "arrival_date_text": null,
+    "arrival_probability": 100,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": "38802941855",
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-10T10:08:56Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 19500,
+  "variants": [
+   {
+    "id": "33219958911",
+    "name": "Fig",
+    "options": [
+     "Fig"
+    ],
+    "extra_price": 0,
+    "price": 19500,
+    "price_in_name": null,
+    "stock_quantity": 19989,
+    "is_available": true
+   },
+   {
+    "id": "33219958912",
+    "name": "In the forest",
+    "options": [
+     "In the forest"
+    ],
+    "extra_price": 0,
+    "price": 19500,
+    "price_in_name": null,
+    "stock_quantity": 19995,
+    "is_available": true
+   },
+   {
+    "id": "33219958913",
+    "name": "Morning grass",
+    "options": [
+     "Morning grass"
+    ],
+    "extra_price": 0,
+    "price": 19500,
+    "price_in_name": null,
+    "stock_quantity": 19990,
+    "is_available": true
+   }
+  ],
+  "available": 3,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": []
+ },
+ "package": [
+  {
+   "variant_id": "33219958911",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 140,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 200,
+     "high": 350,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 90,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "33219958912",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 140,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 200,
+     "high": 350,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 90,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "33219958913",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 140,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 200,
+     "high": 350,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 90,
+     "central": 130,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 60,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 43,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "8895581188",
+   "name": "5735 리필용 캔들 (7개입) - 세 가지 향",
+   "link": "https://smartstore.naver.com/honeyflamingo/products/8895581188"
+  },
+  "summary": {
+   "count": 1,
+   "average_score": 5.0,
+   "score_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "text_count": 1,
+   "photo_count": 0,
+   "video_count": 0,
+   "after_use_count": 1,
+   "best_count": 0,
+   "recent": null,
+   "evaluations": null,
+   "representative_reviews": null
+  },
+  "mode": "small_source",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 6,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230718_50/1689672389931mhD4K_JPEG/22828557950347651_1962019379.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230718_50/1689672389931mhD4K_JPEG/22828557950347651_1962019379.jpg",
+    "source_sha256": "6b33a9d2d9a6ef6d31972d9e0cbb90b82e922b26a6b97dddcf0e93aa2d135d9a",
+    "source_bytes": 539808,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261210T100252Z/tmp/8895581188/images/8895581188/chouxcandles-8895581188-001-0f81f8095ddc5324.webp",
+    "sha256": "0f81f8095ddc5324dff0a60be9c36e8114e4ba693e846d5979cb98f2021cda16",
+    "bytes": 30012,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230718_162/1689672401306Mu0Wv_JPEG/1318322076341652_1413797979.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230718_162/1689672401306Mu0Wv_JPEG/1318322076341652_1413797979.jpg",
+    "source_sha256": "73a4df9dfc49e244b6e4b19907176e49cc0220dc90c196cd633ebbe161415ab9",
+    "source_bytes": 781311,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261210T100252Z/tmp/8895581188/images/8895581188/chouxcandles-8895581188-002-0d3481ba0d14d7cb.webp",
+    "sha256": "0d3481ba0d14d7cb1340483fc48da274a089c2217b72739c75bd8a5f61e2d3ca",
+    "bytes": 111612,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230718_107/1689672406001Pz9LL_JPEG/2189831822058402_1078405054.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230718_107/1689672406001Pz9LL_JPEG/2189831822058402_1078405054.jpg",
+    "source_sha256": "64dbc39b81b06dac1ef8a115773daa3fddc7c24b48a1b8c09cc88de7a60bda78",
+    "source_bytes": 508047,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261210T100252Z/tmp/8895581188/images/8895581188/chouxcandles-8895581188-003-f501a88528c03741.webp",
+    "sha256": "f501a88528c0374124c403bacb08fda243b089d4486e8835000f9d1d469d0e6a",
+    "bytes": 29628,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230718_182/16896720129614WUMH_JPEG/2203701768761284_147966373.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230718_182/16896720129614WUMH_JPEG/2203701768761284_147966373.jpg",
+    "source_sha256": "3567de72360ba0022c8bbb022d9e8ad3bee200319a60421252a166191ed86a4a",
+    "source_bytes": 541825,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261210T100252Z/tmp/8895581188/images/8895581188/chouxcandles-8895581188-004-17e62b1f642289cc.webp",
+    "sha256": "17e62b1f642289cce34d9a0bad8dcbd2cdfc2f3cd8fae3360b4b373112509edd",
+    "bytes": 21078,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230718_130/1689672413163xMxCi_JPEG/2204101977486329_1658309890.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230718_130/1689672413163xMxCi_JPEG/2204101977486329_1658309890.jpg",
+    "source_sha256": "c64e34a6e1e604250616f312680681b2296375a23cfcf2a1552f5e18c12086c9",
+    "source_bytes": 476611,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261210T100252Z/tmp/8895581188/images/8895581188/chouxcandles-8895581188-005-9e67d5c8ea25f035.webp",
+    "sha256": "9e67d5c8ea25f0357e10a0708f214671581dc27a79bbc8ec158ec9503de0568e",
+    "bytes": 13702,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20230718_121/1689672418353uYa4J_JPEG/526459583620884_1604071836.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20230718_121/1689672418353uYa4J_JPEG/526459583620884_1604071836.jpg",
+    "source_sha256": "5657c0ab1669a3de49562700e475e98b8c67acfb046ff04ec1d23dd33cfdfc8b",
+    "source_bytes": 523116,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261210T100252Z/tmp/8895581188/images/8895581188/chouxcandles-8895581188-006-c3bd1cefc649882a.webp",
+    "sha256": "c3bd1cefc649882a5ad66b59b46f2704a58974aac5efdff3b5ce868770b53192",
+    "bytes": 30036,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 6
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

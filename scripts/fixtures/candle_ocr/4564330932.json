@@ -1,0 +1,825 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 165990,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210201_205/1612147160130gNFc0_JPEG/KakaoTalk_20200619_202136742.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.767,
+       "text": "프리엔마켓 / 아직도 몰라?",
+       "y": 74
+      },
+      {
+       "conf": 0.886,
+       "text": "10 / SNS 대란템 10",
+       "y": 151
+      },
+      {
+       "conf": 0.996,
+       "text": "쇼핑템 완전공개",
+       "y": 271
+      },
+      {
+       "conf": 0.998,
+       "text": "페페무드",
+       "y": 408
+      },
+      {
+       "conf": 0.984,
+       "text": "오브제 / 캔들",
+       "y": 470
+      },
+      {
+       "conf": 1.0,
+       "text": "1만원대",
+       "y": 552
+      },
+      {
+       "conf": 0.89,
+       "text": "* 디자인별 상이",
+       "y": 614
+      },
+      {
+       "conf": 0.972,
+       "text": "SNS 캠성사진 소품으로 필수~!",
+       "y": 650
+      },
+      {
+       "conf": 0.932,
+       "text": "고급지고 우아한 무드로",
+       "y": 717
+      },
+      {
+       "conf": 0.961,
+       "text": "가격:1만원대",
+       "y": 734
+      },
+      {
+       "conf": 0.962,
+       "text": "인테리어 소품으로도 좋고",
+       "y": 753
+      },
+      {
+       "conf": 0.937,
+       "text": "P사 모브제 캔들 / 은은~한 향기의 오브제 효과까지",
+       "y": 761
+      },
+      {
+       "conf": 0.969,
+       "text": "주는 오브제 캔들!",
+       "y": 818
+      }
+     ],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 3480250,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_176/101368327_1561182171917yUISS_JPEG/image_5361346341561181800492.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.981,
+       "text": "STUDIO",
+       "y": 230
+      },
+      {
+       "conf": 0.5,
+       "text": "p y2ua 2e u: / ee p",
+       "y": 357
+      },
+      {
+       "conf": 0.505,
+       "text": "IaaM unoSe K uo uoKuE ol m Bu",
+       "y": 397
+      },
+      {
+       "conf": 0.511,
+       "text": "u a pos pey o pue sed suods",
+       "y": 408
+      },
+      {
+       "conf": 0.515,
+       "text": "nueu / jouon pey ouL m Suqnon f ueom ou",
+       "y": 419
+      },
+      {
+       "conf": 0.516,
+       "text": "719 / uem tou pno ous e es o y pasonbal neaap",
+       "y": 429
+      },
+      {
+       "conf": 0.517,
+       "text": "ssi.    su xs u es  aams",
+       "y": 439
+      },
+      {
+       "conf": 0.549,
+       "text": "uor Opaadey peq yM ao pIo I puV 9o",
+       "y": 469
+      },
+      {
+       "conf": 0.517,
+       "text": "op uu kq uo pn oq / ρ / SCENT STUDIO",
+       "y": 484
+      },
+      {
+       "conf": 0.524,
+       "text": "Tpue pIuns Io mo on Sumnd Kq AJuo / e1",
+       "y": 519
+      },
+      {
+       "conf": 0.503,
+       "text": "ms e  uo ds",
+       "y": 618
+      },
+      {
+       "conf": 0.526,
+       "text": "2  )",
+       "y": 640
+      },
+      {
+       "conf": 0.569,
+       "text": " 08 pnOM / m poxst ous pur '22a 1n0 30",
+       "y": 726
+      },
+      {
+       "conf": 0.6,
+       "text": "op s u mo ",
+       "y": 740
+      },
+      {
+       "conf": 0.56,
+       "text": "asnoya",
+       "y": 774
+      },
+      {
+       "conf": 0.628,
+       "text": "652",
+       "y": 794
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 207202,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_28/101368327_1561181799598yK5DF_JPEG/20190618_094351.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 367411,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_243/101368327_1561181799932f40gf_JPEG/20190622_112321.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.812,
+       "text": "Inatagram, pepe_cande",
+       "y": 675
+      },
+      {
+       "conf": 0.961,
+       "text": "www.pepecandle.com",
+       "y": 689
+      },
+      {
+       "conf": 0.601,
+       "text": "4",
+       "y": 926
+      },
+      {
+       "conf": 0.883,
+       "text": "THE ASPERN PAPERS",
+       "y": 925
+      },
+      {
+       "conf": 0.527,
+       "text": "STUDIO / v25",
+       "y": 969
+      },
+      {
+       "conf": 0.51,
+       "text": "e / en at legth the / rotemeat 2s t / wshe / ther / doobtess",
+       "y": 979
+      },
+      {
+       "conf": 0.68,
+       "text": "cave / Prest",
+       "y": 997
+      },
+      {
+       "conf": 0.562,
+       "text": "ET",
+       "y": 1013
+      },
+      {
+       "conf": 0.617,
+       "text": "RRRB",
+       "y": 1022
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 175255,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_254/101368327_1561181799612Bmgqt_JPEG/20190618_095349.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.877,
+       "text": "천연 소이와스와",
+       "y": 834
+      },
+      {
+       "conf": 0.89,
+       "text": "때는 / PePe",
+       "y": 900
+      },
+      {
+       "conf": 0.849,
+       "text": "취침또는 / 오일로",
+       "y": 917
+      },
+      {
+       "conf": 0.97,
+       "text": "있는 / 향기가나는",
+       "y": 942
+      },
+      {
+       "conf": 0.857,
+       "text": "에서는 / 잘라",
+       "y": 963
+      },
+      {
+       "conf": 0.783,
+       "text": "랜들이 마음에 드셨다면 따뜻한 후기 부탁드릴게요 / 양를",
+       "y": 939
+      },
+      {
+       "conf": 0.694,
+       "text": "‘메페들' 검색해 주세요:)",
+       "y": 1031
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 409902,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_134/101368327_1561181878527ubsQG_JPEG/20190529_145127.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.53,
+       "text": "e",
+       "y": 884
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 352322,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_16/101368327_15611818785315jzmu_JPEG/20190529_145205.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.603,
+       "text": "I",
+       "y": 26
+      },
+      {
+       "conf": 0.731,
+       "text": "STVAIA",
+       "y": 922
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 287690,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_239/101368327_15611817996695JYRk_JPEG/20190619_100659.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.753,
+       "text": "PPeC / PeCue",
+       "y": 521
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 202295,
+   "height": 1258,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200121_48/1579607454373y24FQ_JPEG/%C5%A5%BA%EA.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1258
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 313965,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_77/101368327_1561181799682bGRhK_JPEG/20190622_111146.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 137732,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_174/101368327_1561181799612wtXLc_JPEG/20190622_111243.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2832705,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_240/101368327_15611821850915Jem2_JPEG/image_2475803221561181800494.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.668,
+       "text": "©Inatagre",
+       "y": 561
+      },
+      {
+       "conf": 0.968,
+       "text": "www,pep",
+       "y": 575
+      },
+      {
+       "conf": 0.506,
+       "text": "D",
+       "y": 876
+      },
+      {
+       "conf": 0.633,
+       "text": "\"Well\" / met that way / be wodd lety / She didn't kow / of showing them / Mr. Aspen's papers. / what be mtant by trg / dorderea rsoquested ber",
+       "y": 911
+      },
+      {
+       "conf": 0.83,
+       "text": "ced very sharply, in / wken of his first y / ne wrote to / PAPERS",
+       "y": 922
+      },
+      {
+       "conf": 0.745,
+       "text": "over whay / ith by / 's sake / onily c / iating diplo / er guard, an / game. I can 3 / I should sound / ate, and she has / documents spoken / sell upon your ingepy / communicated it to / est that you must have / xclaimed, \"excuse the im /  dcumeats without bad ni /  id belong to the hou",
+       "y": 972
+      },
+      {
+       "conf": 0.761,
+       "text": "dMs. Prest ater a moment, provokingly, / lone\" I certainldnot want to be / at he was taking about and begged / I had not the reso / back another",
+       "y": 988
+      },
+      {
+       "conf": 0.825,
+       "text": "ayone on any account whatever. / if they had should never think / og them. They had none of / ay that she could not imagine /  lines, by the niece. \"Miss / , and the second had been / Aer. No notice whatever / ad happened to John / then tackle the main / ould do worse sil. / ce. I am sorry for / atic practices. Hy- / A can put her off / e at the papers / at note first I / modemn no- / A: they are",
+       "y": 985
+      },
+      {
+       "conf": 0.83,
+       "text": "The old / which / kgotten / tence",
+       "y": 1068
+      },
+      {
+       "conf": 0.887,
+       "text": "glance / was / ront,",
+       "y": 1132
+      },
+      {
+       "conf": 0.834,
+       "text": "blue Rasper / on by the / hiet smile, / per scorn- / uding / then at",
+       "y": 1142
+      },
+      {
+       "conf": 0.942,
+       "text": " at length the / itement as to / mance of his",
+       "y": 1158
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 311779,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200121_97/1579607508375gn9SK_JPEG/%BC%B1%B9%B0%C6%F7%C0%E5_%BE%C8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "pepe moud / pepe mood",
+       "y": 674
+      },
+      {
+       "conf": 0.923,
+       "text": "SCENT  OBJET  HOMEDECO",
+       "y": 716
+      },
+      {
+       "conf": 0.873,
+       "text": "pepe mood / SCENT I OBJET  HOMEDECO",
+       "y": 726
+      },
+      {
+       "conf": 0.932,
+       "text": "SCENT  OBJET  HOMEDECO",
+       "y": 765
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1684964,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200121_92/1579607508456E2BJa_JPEG/20200121_100109.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.88,
+       "text": "pepe muod",
+       "y": 651
+      },
+      {
+       "conf": 0.981,
+       "text": "페페무드",
+       "y": 689
+      },
+      {
+       "conf": 0.961,
+       "text": "Instagram, pepe, mood / Kakao.페페무드",
+       "y": 926
+      },
+      {
+       "conf": 0.975,
+       "text": "www.pepemood.com",
+       "y": 963
+      },
+      {
+       "conf": 0.993,
+       "text": "Scent/Objet /Homedeco",
+       "y": 994
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 326619,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200121_99/1579607508373LMIBj_JPEG/%BC%EE%C7%CE%B9%E9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.861,
+       "text": "pepe mood",
+       "y": 411
+      },
+      {
+       "conf": 0.954,
+       "text": "페페무드",
+       "y": 444
+      },
+      {
+       "conf": 0.883,
+       "text": "pepe mood",
+       "y": 580
+      },
+      {
+       "conf": 0.877,
+       "text": "페페무드",
+       "y": 612
+      },
+      {
+       "conf": 0.962,
+       "text": "Instagram, pepe,mood",
+       "y": 632
+      },
+      {
+       "conf": 0.825,
+       "text": "Kakao. 페케무드",
+       "y": 643
+      },
+      {
+       "conf": 0.981,
+       "text": "www.pepemood.com",
+       "y": 658
+      },
+      {
+       "conf": 0.981,
+       "text": "Scent/Objet /Homedeco",
+       "y": 684
+      },
+      {
+       "conf": 0.925,
+       "text": "Instagram, pepe, mood",
+       "y": 733
+      },
+      {
+       "conf": 0.808,
+       "text": "Kakao. 페제무드",
+       "y": 747
+      },
+      {
+       "conf": 0.988,
+       "text": "www.pepemood.com",
+       "y": 760
+      },
+      {
+       "conf": 0.884,
+       "text": "Scent/Objet / Homedeco",
+       "y": 782
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 204441,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200121_127/15796075975994nYHB_JPEG/20200110_160006.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4016001,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190622_164/101368327_1561182210842OFkOF_JPEG/image_399127251561180017802.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "dretec",
+       "y": 1197
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 482265,
+   "height": 1199,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240620_241/1718891737926VvwA4_JPEG/%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BA%94%EB%93%A4_%EB%B8%94%EB%9E%9C%EB%94%A9_%EB%A6%AC%EB%89%B4%EC%96%BC_%ED%91%9C%EC%8B%9C%EB%8F%84%EC%95%88.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.815,
+       "text": "안전확인대상 생활화학제품 표시사항 / 안전기준",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "확인",
+       "y": 134
+      },
+      {
+       "conf": 0.956,
+       "text": "[신고번호]HB21-26-1518 [품목] 초 [용도] 방향용 [제형] 연소형",
+       "y": 162
+      },
+      {
+       "conf": 0.975,
+       "text": "[제품명] 블랜딩 블랙베리앤베이",
+       "y": 248
+      },
+      {
+       "conf": 0.979,
+       "text": "[사용 물질] 주요물질:베이스(수소로 처리된 파라핀 왁스(석유)등),향료(디옥틸아디페이트 등)",
+       "y": 290
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질:리날로올",
+       "y": 332
+      },
+      {
+       "conf": 1.0,
+       "text": "[사용방법]",
+       "y": 417
+      },
+      {
+       "conf": 0.975,
+       "text": "1캔들 전용 라이터를 사용해서 불을 붙이시오.",
+       "y": 462
+      },
+      {
+       "conf": 0.996,
+       "text": "[사용상 주의사항]",
+       "y": 549
+      },
+      {
+       "conf": 0.979,
+       "text": "1 초를 태우면 용기가 뜨거워질 수 있으니 주의하시오.",
+       "y": 589
+      },
+      {
+       "conf": 0.97,
+       "text": "2 취침 및 외출 시에는 반드시 불을 꺼주시오.",
+       "y": 633
+      },
+      {
+       "conf": 0.989,
+       "text": "3피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.",
+       "y": 678
+      },
+      {
+       "conf": 0.976,
+       "text": "4밀폐된 공간에서 사용시 환기를 충분히 하시오.",
+       "y": 720
+      },
+      {
+       "conf": 0.993,
+       "text": "⑤화기를 가까이 하지 마시오.",
+       "y": 762
+      },
+      {
+       "conf": 0.978,
+       "text": "6용기를 떨어뜨리는 등 충격을 가하지 마시오.",
+       "y": 806
+      },
+      {
+       "conf": 0.998,
+       "text": "7어린이 및 반려동물의 손에 닿지 않는 곳에 보관해 주시오.",
+       "y": 849
+      },
+      {
+       "conf": 0.995,
+       "text": "8불에 타지 않는 초 받침대를 사용하시오.",
+       "y": 891
+      },
+      {
+       "conf": 1.0,
+       "text": "[응급처치]",
+       "y": 977
+      },
+      {
+       "conf": 0.998,
+       "text": "1내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시오.",
+       "y": 1020
+      },
+      {
+       "conf": 0.984,
+       "text": "2 피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 1063
+      }
+     ],
+     "y0": 0,
+     "y1": 1199
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:4564330932",
+ "links_sha256": "1600405160f8c31a2ef3d795e22e2cd7b9e861491009b9b6dfd55de9b8a6c037",
+ "product_id": "4564330932",
+ "seconds": 17.4,
+ "skipped": []
+}

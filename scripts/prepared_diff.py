@@ -16,7 +16,10 @@ A product is compared by a few summary fields (FIELDS), each a short text:
     price     the variants' price_krw, min-max (pricing.base_krw with no variant)
     variants  each variant's options ("a / b", "[sold out]" when not available)
     package   per package field (package.package_weight_g ...): the variants' values, "min-max (source cN)"; a
-              category default "central of low-high (category_default kind cN)" (2026-11-25)
+              category default "central of low-high (category_default kind cN)" (2026-11-25). Also compared variant
+              by variant (its sku, else naver_variant_id, else options_ko): the same set of values on a product
+              whose values moved between variants is listed as "<values> (per variant: k of n changed)" in the new
+              column, n the variants on both sides (2026-12-10, the Sculptural 100 review)
     images    the count and a digest of the photos' sha256 in order
     other     every other part of the record (source, texts, product.reviews, ...): the names of those that differ,
               once, in the new column (old "-"; a part on one side only: "(old only)" / "(new only)")
@@ -57,6 +60,7 @@ _VARIANT_SUMMARISED = {"options_ko", "available", "price_krw", "package"}
 SHOWN = 10                                   # list items shown a side, then "(+N more)"
 
 Summary = dict[str, Any]                     # field -> str (scalar fields), list[str] (list fields), dict (package)
+_BY_VARIANT = "package_by_variant"           # Summary's extra part: variant id -> package field -> text
 
 
 def _digest(value: Any) -> str:
@@ -90,14 +94,27 @@ def _package_value(field: Any) -> str:
     return f"{value or '-'} ({how})" if how else value or "-"
 
 
+def _variant_ids(variants: list[dict[str, Any]]) -> list[str]:
+    """Each variant's identity: its sku, else naver_variant_id, else its options_ko; a repeat gets "#2", "#3"."""
+    out: list[str] = []
+    for v in variants:
+        base = (f"sku {v['sku']}" if v.get("sku") else f"id {v['naver_variant_id']}" if v.get("naver_variant_id")
+                else "options " + json.dumps(v.get("options_ko") or [], ensure_ascii=False))
+        n = sum(1 for x in out if x == base or x.startswith(base + " #"))
+        out.append(f"{base} #{n + 1}" if n else base)
+    return out
+
+
 def summary(record: dict[str, Any]) -> Summary:
     """The record's FIELDS, each a short comparable text (a list for LIST_FIELDS, field -> text for package)."""
     product = record.get("product") or {}
     variants = [v for v in product.get("variants") or [] if isinstance(v, dict)]
     package: dict[str, list[str]] = {}
-    for v in variants:
+    by_variant: dict[str, dict[str, str]] = {}
+    for vid, v in zip(_variant_ids(variants), variants):
         for name, value in sorted((v.get("package") or {}).items()):
             text = _package_value(value)
+            by_variant.setdefault(vid, {})[name] = text
             if text not in package.setdefault(name, []):
                 package[name].append(text)
     other = {f"{k}": _digest(v) for k, v in record.items() if k not in _SUMMARISED}
@@ -118,6 +135,7 @@ def summary(record: dict[str, Any]) -> Summary:
         "variants": [(" / ".join(_clean(o) for o in v.get("options_ko") or []) or "(no option)")
                      + ("" if v.get("available", True) else " [sold out]") for v in variants],
         "package": {k: ", ".join(v) for k, v in package.items()},
+        _BY_VARIANT: by_variant,
         "images": f"{len(images)} ({_digest(images)})" if images else "0",
         "other": [f"{k}={v}" for k, v in sorted(other.items())],
     }
@@ -140,6 +158,16 @@ def _joined(items: list[str]) -> str:
     return " | ".join(shown + ([f"(+{len(items) - SHOWN} more)"] if len(items) > SHOWN else []))
 
 
+def _moved(old: dict[str, dict[str, str]], new: dict[str, dict[str, str]], name: str) -> str:
+    """"k of n changed": the variants on both sides (n) whose package field `name` reads otherwise (k); "" when none.
+    The distinct values alone miss a value moving between variants (2026-12-10, the Sculptural 100 review:
+    7630803789's 24 variants swapped 205 / 305 g and 350 / 450 g, the same set on both sides, reported as notes only).
+    A variant on one side only is the variants field's."""
+    both = [vid for vid in new if vid in old]
+    k = sum(1 for vid in both if old[vid].get(name, "-") != new[vid].get(name, "-"))
+    return f"{k} of {len(both)} changed" if k else ""
+
+
 def compare(old: Summary, new: Summary, fields: Iterable[str] = FIELDS) -> dict[str, dict[str, str]]:
     """field -> {"old", "new"} for each field that differs (package: one entry a package field, package.<name>)."""
     out: dict[str, dict[str, str]] = {}
@@ -150,6 +178,11 @@ def compare(old: Summary, new: Summary, fields: Iterable[str] = FIELDS) -> dict[
             for name in sorted(set(pa) | set(pb)):
                 if pa.get(name) != pb.get(name):
                     out[f"package.{name}"] = {"old": pa.get(name, "-"), "new": pb.get(name, "-")}
+                else:
+                    moved = _moved(old.get(_BY_VARIANT) or {}, new.get(_BY_VARIANT) or {}, name)
+                    if moved:
+                        out[f"package.{name}"] = {"old": pa.get(name, "-"),
+                                                  "new": f"{pb.get(name, '-')} (per variant: {moved})"}
         elif f == "other":
             if a != b:
                 da, db = dict(x.split("=", 1) for x in a or []), dict(x.split("=", 1) for x in b or [])

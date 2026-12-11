@@ -163,6 +163,46 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
   스탠드백" block (Titleist 7115158598), an English heading for a Korean option ("GO FIGHT! / NEON", WinWin 10046033303)
   -> bound to the variants that name them. -> `description_measures.bind_weights`; PACKAGE.md "Stated weights bound
   to the variants".
+- A candle grid of designs side by side (Lemier, 2026-12-10, the Sculptural 100 review): a name row "001소냥-1호 /
+  002소냥-2호 / 003소냥-3호", a size row, then "중량:±23g / 중량:±32g / 중량:±32g", one weight per column; OCR may
+  slip one syllable of a name ("털찍냥" for 털찐냥) -> each column's weight bound to its design.
+  -> `description_measures._column_facts`, `bind_weights`; PACKAGE.md "Stated weights bound to the variants".
+- A candle's weight with no unit under its size row (Vermeer, 2026-12-10, the Sculptural 100 review): "Dimensions /
+  10 x 10 x 9 cm" over "Weight / 635" (8581301025); the serif "g" in another font is OCR'd as a cell "8" of its own
+  at a weak confidence, "Weight / 351 / 8" (0.781, 8581360018), "Weight / 460 / 8" (0.568, 8581326666) -> the 3-digit
+  value under a size row, that shape alone past the row confidence gate (`description_measures._PIECE_BARE`,
+  `_PIECE_BARE_G`; PACKAGE.md "One piece, the source of the sets").
+- A candle's sizes, each with its weight (Choux, 2026-12-10, the Sculptural 100 review), options 소 / 중 / 대 or
+  S / L -> each size its weight (`description_measures._SIZE_ROW`, `_gram_cells`, `names_value(sizes=True)`;
+  PACKAGE.md "One piece, the source of the sets"):
+  - a size list under a weight head, no unit: "캔들 중량 (±g)" / "소 : 170" / "중 : 290" / "대 : 385" (Pepe Mood
+    5142957966, 5972901517), "중량 (±g)" / "S : 65" / "L : 180" (7911822648);
+  - a size list with its unit: "용량" / "소 / 약 45g" / "대 / 약 100g", "용량 / 크기" / "소 / 약 75g / 약 3.2*12cm"
+    (Siwolhyang 7300453104, 3869193072, 4688470899); "소 / 약 18g" under the 20 g band voids its list (5868798497);
+  - a size heading over its weight: "Small" / "지름 : 6.3cm 높이 : 8cm" / "중량 : 약 50g", the photo captions "레드" /
+    "화이트" above it naming no weight (7579669680, 7579854677, 7583348216);
+  - a column table: "[SINGLE WICK] / [MULTI WICK]" over "410g / 520g" for 싱글심지 / 멀티심지 (Honey Flamingo
+    8890681880; 심지 is a wick, no loanword: the lead 싱글 names it);
+  - not a size: a notice's "배송 중 마찰로", "연소 중 용기가", "2중포장을" (12665392988, 10091863282), "SOY WAX'S",
+    "100% M" -> a short size word names nothing in running text (`_size_named`).
+  - an option axis of weights, "사이즈: 100g / 200g" (Ein.D 7630803789, 7637756360), under a photo caption "LEMON
+    LAVENDER" over "100g / 200g" in the 200 g row's label (and the OCR's "1009" for 100g beside it) -> each variant its
+    own value's weight, before any label (`bind_weights`, `option_value`).
+- A pack's piece times its count after the "g" (Honey Flamingo 8895581188 "(7개입)", 2026-12-10, the Sculptural 100
+  review): "중량:23gX7개입", "23gx7" -> 161 g with its count 7, the 23 g piece on a pack of 7
+  (`description_measures._PIECE_VALUES`, `transform._pack_piece_facts`).
+- A box under its label (Honey Flamingo, 2026-12-10, the Sculptural 100 review): "PACKAGE" alone over "138  x 81  x 40
+  (mm)" (8895581188, its pack of 7 inside) and "105  x 105  x 77 (mm)" (13762507811) -> the package's three sides, kept
+  whole on a pack (`description_measures._labelled_box`, kind packed; candles only). Not "PACKAGE" over "기본패키지" or
+  a sentence; 13762515233's same box row read at 0.895 (under NUMBER_CONF) gives none.
+- A notice copied from a template (AN.J 안제이, channel 100242545, 2026-12-10, the Sculptural 100 review): the row
+  "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)" says 20g or 100g on every listing, whatever the candle
+  (8079329522 a 5.3x5.2x7.5 cm cat at 20g; 8590981135's notice names another product; 9359711957 100g) -> the notice's
+  weights of that channel are not taken, the category default is (`transform._NOTICE_TEMPLATE_CHANNELS`,
+  `_notice_template`); other sellers' notice weights stand (6607234091 20g). AN.J's pages state no weight (round 2,
+  2026-12-10): their [INFORMATION] blocks give colour, size and scent; a gram or ml in their styled photos is a prop's
+  (9359711957's "210g" a Praeventia biscuit box, 8079329522's "750mle" an Acqua Panna bottle, 8590981135's "500g"
+  apple juice), read as nothing.
 - Golf shoes (50001740, the review of 223 live shoes 2026-11-27): a shoe's weight is one shoe's ("무게 : 약 425g(한쪽발
   25.5cm)", "470g (27.5cm 외발)", "(1pcs)", or a value only one shoe can be, 220-470 g) or a pair's ("260한켤레기준", OCR
   한컬레), at a reference size that is no variant's -> the pair for the whole product (x2 for one shoe), the package
@@ -430,6 +470,11 @@ Code: `transform.options_and_variants`.
   "2026년 SS시즌", "인기 BEST", "2스타일", "3XL", "30-46size". `translate.garment_title` (strip), `TITLE_SIZE_RUN`.
 - A letter marker before every option value, "A:그레이" / "B:레드" (PGM 12276073493, 2026-11-27): stripped when every value has one and the letters run A, B, C ... (`transform._unnumbered`).
 - Stand bags: the option named with the shop keyword 캐디백 / 골프백 / 스탠드백 over colour values (Bushnell 13822857342) is a colour axis; the seller's item number in every value when the name marks 상품 번호 ("Navy / Single (3295)", 13454840028) is dropped from the shown value; a colour axis of bare numbers 01-06 (PGM 6035160323) holds the product `option_values_unnamed` (2026-11-27).
+- A candle title offering N colours with no option at all ("글로우캔들 - 4컬러", Honey Flamingo 10525455038; the colours
+  only in the description images, "4COLORS" and four colour-scent rows; 2026-12-10, the Sculptural 100 review): held
+  `choice_in_text_only` (`transform._COLOURS_UNOFFERED_RE`, title and page title only, `free_choices` categories). Not a
+  choice: the same seller's colours with options (13762515233, 8890681880), "2종 세트" titles (sets), an OCR "6 color"
+  row of a no-option product (a cross-sell, coasters 10394074368).
 - A single variant's fact label "1. 선택사항" (12526867458) is no option name: the numbering goes and a bare 선택사항 takes the fallback name (`shopify_payload._single`, 2026-11-27).
 
 ### Spec rows vs variants
@@ -659,6 +704,31 @@ Research 2026-11-07 on the 50 fixture products, then the runs dated below. Code:
   485-549 g, the heaviest wedge 462 g; a table that stops at the SW leaves the putter out (X HOT: ten weights
   of "총 11개 클럽", 8974646004). A club is often weighed by flex, the two values within 2 % ("약252 / 약255" L /
   A, 10816781893); the step between two irons is about as small (343 / 348 / 354).
+- Candle sets (Choux, 2026-12-10, the Sculptural 100 review): a seller's set weighs its parts one by one, never the
+  set: a table under one weight head ("무게(g) / • 큐브 ±130 / • 오각뿔 ±135", "용량 / 러브 곰돌이 캔들 / 약 50g"),
+  named rows ("만세곰 / 크기:48 x 57 x 38(mm)/중량:39g"), a heading over its size and weight row, or "개당54g"; the
+  same table on a one-shape-per-variant page lists the shapes to pick (8472675746), and a size pair ("트리캔들 소 /
+  대") is the variant's pick. Summed by `transform._parts_sum` (PACKAGE.md "One piece, the source of the sets").
+  Round 2 of the review: a name, its sides and "/" its weight on one row ("크기 :산타 캔들 지름 ±5 x 9.5/55g", 비현
+  10941377559, `_PART_SIZED`), a "[heading]" over a size row over a bare weight row ("[일하기 싫은 루돌프] /
+  가로7.5cm.. / 무게-35g", Yeseoldam 12665392988); a part sized and not weighed beside them ("[석고받침]",
+  Yeseoldam 11048116656) leaves no table, nor does an OCR's "83g" read "839" (10940773692, single figures anyway).
+  A "구성" line counting N named candles, "오브제캔들 3종(큐브, 오각뿔, 계단) + ... 쇼핑백" (Raon Mood 6708429357),
+  is a seller's set (`_CONTENTS_CANDLES`), never one to pick ("3종(...) 중 택1") nor a count its names do not make.
+- A contents line under "...제품도 있습니다" names another listing (Pepe Mood 4566936876, 2026-12-10, the Sculptural
+  100 review: single figures, "선물세트로 구성한 제품도 있습니다 / (오브제캔들 3p + ...)" is the set 4564330932's):
+  no seller_set kind; `transform._contents_candles` skips a match whose line or the line above says another product
+  or a cross-sell head (`_OTHER_LISTING`).
+- A candle jar's own size as a square triple (M_OBJET.STORY / 모카라공방, channel 101704338, 2026-12-10, the
+  Sculptural 100 review): "사이즈/중량 / 가로*세로*높이(9*9*9cm) / 240g(용기포함) 왁스중량120g", "(8*8*6cm) / 180g
+  (확스중량 100g)" (the OCR's 왁스); the shopping bag on the same page reads "(27*22*10cm)" -> one a x a x b triple is
+  the jar's diameter x height, the labelled wax its wax (`jar_measures._TRIPLE`, `_WAX_G`; PACKAGE.md "A candle in a
+  vessel"; 8824386665, 11323404314, 11323486384). The weight beside the labelled wax ("180g", "240g(용기포함)") is the
+  whole candle's, the product weight (`jar_measures.stated_whole`, round 2 of the review); the same seller writes
+  the size without a unit on a labelled line, "size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)" (11751482064):
+  cm (`_BARE_TRIPLE`, inside the limits only); its next row "선인장_가로*세로*높이 10*10*10 (확스 130)" names the
+  other design before "_": each row is the jar of the variants naming its design only (`jar_measures._DESIGN`,
+  round 2). Known: "(확스 130)" has no unit, so the 선인장 variants still carry the page's 100 g wax.
 
 ## Not handled yet (known)
 - A builder's laser meter whose title names neither its maker nor a builder's word ('적외선 레이저 거리측정기 휴대용

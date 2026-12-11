@@ -1,0 +1,885 @@
+{
+ "key": "chouxcandles:naver:100053439:5178881915",
+ "listing": {
+  "product_id": "5178881915",
+  "link": "https://smartstore.naver.com/bhyeon/products/5178881915",
+  "name": "[비현]  크리스마스캔들/트리캔들/산타캔들",
+  "store": {
+   "name": "BHYEON 비현",
+   "slug": "bhyeon",
+   "link": "https://smartstore.naver.com/bhyeon",
+   "channel_no": "100053439"
+  },
+  "pricing": {
+   "sale_price": 18000,
+   "discounted_price": 18000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 180,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50003353",
+  "reviews": {
+   "count": 129,
+   "average_score": 4.8,
+   "premium_count": 0
+  },
+  "stock_quantity": 86,
+  "image": "https://shop-phinf.pstatic.net/20211105_242/1636101822187wG9Eh_JPEG/37237720877504217_756142017.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/bhyeon/category/fc5faecf3aac4051b6e4ec2f34b1c1fc",
+   "id": "fc5faecf3aac4051b6e4ec2f34b1c1fc",
+   "name": "candle",
+   "store": "bhyeon",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:100053439:5178881915",
+  "section": "christmas"
+ },
+ "details": {
+  "id": "5178881915",
+  "origin_product_id": "5159273992",
+  "name": "[비현]  크리스마스캔들/트리캔들/산타캔들",
+  "link": "https://smartstore.naver.com/bhyeon/products/5178881915",
+  "catalog_id": "82723403064",
+  "catalog_link": "https://search.shopping.naver.com/catalog/82723403064",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 18000,
+   "discounted_price": 18000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 180,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 86,
+  "has_options": true,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20211105_242/1636101822187wG9Eh_JPEG/37237720877504217_756142017.jpg",
+   "https://shop-phinf.pstatic.net/20221118_177/1668742711753b720S_JPEG/69878557467473867_2074634237.jpg",
+   "https://shop-phinf.pstatic.net/20221118_219/1668742720896jLmlr_JPEG/69878566606438664_1201879133.jpg",
+   "https://shop-phinf.pstatic.net/20221118_6/1668742730690pmKu4_JPEG/69878576406134430_1024867104.jpg",
+   "https://shop-phinf.pstatic.net/20231115_234/1700024453848QtCe6_JPEG/3678535804851222_153962275.jpg"
+  ],
+  "category": {
+   "id": "50003353",
+   "name": "초/향초",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "초/향초"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003353"
+   ]
+  },
+  "brand": null,
+  "brand_id": null,
+  "manufacturer": null,
+  "model_name": "크리스마스캔들 세트",
+  "tags": [
+   "집들이선물",
+   "감성캔들",
+   "인테리어캔들",
+   "오브제캔들",
+   "빈티지캔들",
+   "디저트캔들",
+   "크리스마스캔들",
+   "트리캔들",
+   "산타캔들",
+   "진저맨캔들"
+  ],
+  "page_title": "크리스마스캔들 세트",
+  "reviews": {
+   "count": 129,
+   "average_score": 4.8,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": "제주,도서지역 추가 3,000원"
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-5767b568-8379-42ee-90a9-f6f8fc561d16\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-5767b568-8379-42ee-90a9-f6f8fc561d16&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20231115_92/1700024509140hx8zx_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%851_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg&quot;,&quot;originalWidth&quot;:&quot;2268&quot;,&quot;originalHeight&quot;:&quot;4535&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20231115_92/1700024509140hx8zx_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%851_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-0a8b2270-66fd-4857-bda3-f399eb92bffe\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-0a8b2270-66fd-4857-bda3-f399eb92bffe&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20231115_190/1700024551253DqNIB_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%852_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg&quot;,&quot;originalWidth&quot;:&quot;2268&quot;,&quot;originalHeight&quot;:&quot;4535&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20231115_190/1700024551253DqNIB_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%852_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-09ba34d9-9132-452c-8ca0-e016ddb0b1b3\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-09ba34d9-9132-452c-8ca0-e016ddb0b1b3&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20231115_171/1700024561558dJPnN_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%851-2_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg&quot;,&quot;originalWidth&quot;:&quot;2268&quot;,&quot;originalHeight&quot;:&quot;7229&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20231115_171/1700024561558dJPnN_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%851-2_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-4ce03c79-b244-4625-b291-77092d98c1b6\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-4ce03c79-b244-4625-b291-77092d98c1b6&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20231115_88/17000245729538E1JM_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%853_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg&quot;,&quot;originalWidth&quot;:&quot;2268&quot;,&quot;originalHeight&quot;:&quot;6799&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20231115_88/17000245729538E1JM_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%853_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-c4d15227-1c8a-4253-9915-526aaf7a98f9\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c4d15227-1c8a-4253-9915-526aaf7a98f9&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20231220_238/1703063165384BNCLg_JPEG/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%BA%94%EB%93%A4.jpg&quot;,&quot;originalWidth&quot;:&quot;2268&quot;,&quot;originalHeight&quot;:&quot;3651&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20231220_238/1703063165384BNCLg_JPEG/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%BA%94%EB%93%A4.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-quotation se-l-quotation_line\" id=\"SE-1a2a8697-62fe-4b04-9f86-95f578ccd951\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-quotation se-l-quotation_line\">\n                            <blockquote class=\"se-quotation-container\">\n                                <div class=\"se-module se-module-text se-quote\"><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-81f67dfc-86d0-4ac0-b0da-d7d53bd14dd7\"><span style=\"\" class=\"se-fs-fs16 se-ff-   \" id=\"SE-8b44575d-1cfa-45f4-8bb8-e2478eb41d83\">주문 및 배송</span></p><!-- } SE-TEXT --></div>\n                            </blockquote>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-91f57033-54eb-441a-989a-9b5484afaec0\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b3b01ec7-9706-4c23-a9fd-83b8a7390ff1\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-dc06b22b-f406-4405-9814-e1ba24c5ec60\">1. 제작 및 배송</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-600c8e4e-d4b6-43e6-b302-fd173bd5357a\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-955455b1-ab21-4305-9ee8-2b4e00d45610\">    - 주문과 동시에 제작되는 제품으로 결제 후 배송까지 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-3c3dd089-ece0-4a27-896c-06d5c0ab7a75\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-b37ecaa2-6dd9-4696-8fd3-acd23937be0a\">      5~7일 정도 소요됩니다. (공휴일 제외)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c149c20e-3cd6-4c5f-a52e-9e0a201a6d0f\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-24dcb057-8597-452d-9629-60738488e28b\">2. 배송료</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b78e66a3-bc2d-4f22-8ea8-f92d5f7a7156\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-34c817fc-02fb-409b-b607-f11f79b5c920\">   - 5만원 이상 구매 시 무료 배송이며, 5만원 미만 구매 시 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4b66b740-3176-46af-894e-1b041eb25089\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-3e24a077-f099-4786-9735-56790076a88e\">     배송료 3,000원 추가됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-138ccc92-7542-449a-8400-dd89b9a8f27f\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-496154d5-4d34-47fe-b59b-2a7fd6edab22\">     (제주, 도서 산간지역은 추가 배송료 부과됩니다.)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-188390af-96af-4f9e-bfda-e06c08d0ef5d\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-d57c9926-0963-46e9-80f1-4fcc9ff04bbd\">3. 교환 및 반품</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-82588f94-33e8-422d-adb3-d5cdbdffd35c\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-7be19f50-569c-4a94-8b82-cb1d4249c9fd\">   - 3일 이내 입금 확인이 안될 시 주문은 자동 취소 됩니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-8e4641d4-bfcc-45d7-8e80-680ed52ed7d3\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-1aee7573-d4cc-45d8-a7f2-63f39451c298\">   - 제품의 오배송 및 배송 상 파손에 의한 경우에만 교환이 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-eb62bbf9-f441-40f6-b815-b02e4b67f671\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-6c1834f3-127b-4242-9b37-1148252e7449\">      가능하며, 제품 수령 후 2일 이내 연락주십시오.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-022c42de-daf3-4bf4-8e20-af850829515f\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-2ad02530-b6d3-4481-8591-12570ff60f0e\">   - 주문 제작 상품이기 때문에 주문 후에는 취소가 안되는 점 </span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ee6f8e64-0b4e-4c0c-8c56-7f5da03a2f46\"><span style=\"color:#636363;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-315507e8-8207-4ee8-8189-952e7dadd233\">     양해부탁드립니다. 단순 변심에 의한 교환 및 반품 불가합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-9862ec80-1db9-4fd9-a6ac-89ed9c570f73\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-bb5dc91e-e1c0-4834-a018-b60ebabf827c\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-565ff482-abb6-416f-9066-7f14406b40be\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b6ec7f1a-1e8c-46ca-bb0a-541c500f74a5\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-4d2445a9-348a-472d-88bd-1a7e7888f701\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\" style=\"max-width:822px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-4d2445a9-348a-472d-88bd-1a7e7888f701&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20171018_54/100931299_1508297017085KMqRN_JPEG/2017-10-18_06%3B18%3B17.jpg&quot;,&quot;originalWidth&quot;:&quot;822&quot;,&quot;originalHeight&quot;:&quot;515&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20171018_54/100931299_1508297017085KMqRN_JPEG/2017-10-18_06%3B18%3B17.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ff15996d-fb8c-4155-8189-89a4fc8a6827\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-88027dac-c382-4fdc-a7a8-0cbc22fdd9c6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d606ad78-3fea-400a-80fe-58548bbad855\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b6632620-44fb-417d-a18a-cee4f2b863bd\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c1053999-1573-4367-83a3-19d6df68072d\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-fde14e23-4de4-48f4-81d5-8819be71ac60\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-cea12c2b-3b35-43d0-a61f-aa1fcfad9317\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d6e3e4e6-92a9-4b21-b300-edc4e3d7a467\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3700ef90-1f73-4442-a866-025623c0f145\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+   "text": "주문 및 배송\n\n1. 제작 및 배송\n- 주문과 동시에 제작되는 제품으로 결제 후 배송까지\n5~7일 정도 소요됩니다. (공휴일 제외)\n2. 배송료\n- 5만원 이상 구매 시 무료 배송이며, 5만원 미만 구매 시\n배송료 3,000원 추가됩니다.\n(제주, 도서 산간지역은 추가 배송료 부과됩니다.)\n3. 교환 및 반품\n- 3일 이내 입금 확인이 안될 시 주문은 자동 취소 됩니다.\n- 제품의 오배송 및 배송 상 파손에 의한 경우에만 교환이\n가능하며, 제품 수령 후 2일 이내 연락주십시오.\n- 주문 제작 상품이기 때문에 주문 후에는 취소가 안되는 점\n양해부탁드립니다. 단순 변심에 의한 교환 및 반품 불가합니다.",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20231115_92/1700024509140hx8zx_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%851_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20231115_190/1700024551253DqNIB_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%852_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20231115_171/1700024561558dJPnN_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%851-2_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20231115_88/17000245729538E1JM_JPEG/%EC%83%81%EC%84%B8%EC%84%A4%EB%AA%853_%ED%8A%B8%EB%A6%AC%EC%82%B0%ED%83%80_2023.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20231220_238/1703063165384BNCLg_JPEG/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%BA%94%EB%93%A4.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20171018_54/100931299_1508297017085KMqRN_JPEG/2017-10-18_06%3B18%3B17.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "FURNITURE",
+   "items": [
+    {
+     "label": "품명",
+     "value": "크리스마스캔들 세트",
+     "is_see_description": false
+    },
+    {
+     "label": "KC 인증정보",
+     "value": "C-A09B-A11380001-A170",
+     "is_see_description": false
+    },
+    {
+     "label": "색상",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "구성품",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "주요소재",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제조자(사)",
+     "value": "비현(B.hyeon)",
+     "is_see_description": false
+    },
+    {
+     "label": "수입자",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "국산",
+     "is_see_description": false
+    },
+    {
+     "label": "크기",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "배송 설치 비용",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "품질보증기준",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재공급 사유 및 하자",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자와 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 4일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "상품상세 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": null,
+   "manufacturer": {
+    "value": "비현(B.hyeon)",
+    "source": "notice:제조자(사)"
+   },
+   "model_name": {
+    "value": "크리스마스캔들 세트",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "국산",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100053439",
+   "uid": "2sWDwUHAg1p4FPtcB4AAf",
+   "name": "BHYEON 비현",
+   "slug": "bhyeon",
+   "link": "https://smartstore.naver.com/bhyeon",
+   "type": "smart_store",
+   "grade": "FIFTH",
+   "sale_count": 1,
+   "merchant_id": "510057254",
+   "business": {
+    "legal_name": "비현(B.hyeon)",
+    "representative": "김별",
+    "type": "SIMPLE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "5178881915",
+  "name": "[비현]  크리스마스캔들/트리캔들/산타캔들",
+  "link": "https://smartstore.naver.com/bhyeon/products/5178881915",
+  "query": null,
+  "category": {
+   "id": "50003353",
+   "name": "초/향초",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "초/향초"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003353"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "5178881915"
+   },
+   {
+    "label": "모델명",
+    "value": "크리스마스캔들 세트"
+   },
+   {
+    "label": "원산지",
+    "value": "국산(서울특별시 강동구)"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": null,
+   "manufacturer": {
+    "value": "비현(B.hyeon)",
+    "source": "notice:제조자(사)"
+   },
+   "model_name": {
+    "value": "크리스마스캔들 세트",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "국산(서울특별시 강동구)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 86,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "4796887519",
+     "name": "옵션",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "27542533506",
+     "name": "세트:트리+산타(화이트)",
+     "options": [
+      "세트:트리+산타(화이트)"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 20,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2022-12-05"
+    },
+    {
+     "id": "27542533507",
+     "name": "세트:트리+산타(아이보리)",
+     "options": [
+      "세트:트리+산타(아이보리)"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 20,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2022-12-05"
+    },
+    {
+     "id": "27542533508",
+     "name": "세트:트리+진저맨",
+     "options": [
+      "세트:트리+진저맨"
+     ],
+     "extra_price": 1000,
+     "stock_quantity": 46,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2022-12-05"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "2536040282",
+     "group": "추가",
+     "name": "쇼핑백 추가",
+     "price": 700,
+     "stock_quantity": 99,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "50,000원 이상 구매 시 무료 / 제주 추가 3,000원, 제주 외 도서지역 추가 3,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 3000,
+   "extra_fee_text": "제주,도서지역 추가 3,000원",
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 2.0,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [
+    {
+     "quote": "크기: 상품상세참조",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 8
+     },
+     "measure": "size",
+     "reason": "description_reference"
+    }
+   ],
+   "review": []
+  },
+  "read_at": "2026-12-07T10:03:53Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 18000,
+  "variants": [
+   {
+    "id": "27542533506",
+    "name": "세트:트리+산타(화이트)",
+    "options": [
+     "세트:트리+산타(화이트)"
+    ],
+    "extra_price": 0,
+    "price": 18000,
+    "price_in_name": null,
+    "stock_quantity": 20,
+    "is_available": true
+   },
+   {
+    "id": "27542533507",
+    "name": "세트:트리+산타(아이보리)",
+    "options": [
+     "세트:트리+산타(아이보리)"
+    ],
+    "extra_price": 0,
+    "price": 18000,
+    "price_in_name": null,
+    "stock_quantity": 20,
+    "is_available": true
+   },
+   {
+    "id": "27542533508",
+    "name": "세트:트리+진저맨",
+    "options": [
+     "세트:트리+진저맨"
+    ],
+    "extra_price": 1000,
+    "price": 19000,
+    "price_in_name": null,
+    "stock_quantity": 46,
+    "is_available": true
+   }
+  ],
+  "available": 3,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "2536040282",
+    "group": "추가",
+    "name": "쇼핑백 추가",
+    "price": 700,
+    "stock_quantity": 99,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": "27542533506",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 250,
+     "high": 600,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 200,
+     "central": 400,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 120,
+     "central": 170,
+     "high": 270,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 150,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "27542533507",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 250,
+     "high": 600,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 200,
+     "central": 400,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 120,
+     "central": 170,
+     "high": 270,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 150,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "27542533508",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 250,
+     "high": 600,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 200,
+     "central": 400,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 120,
+     "central": 170,
+     "high": 270,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 100,
+     "central": 150,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "seller_set",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "5178881915",
+   "name": "[비현]  크리스마스캔들/트리캔들/산타캔들",
+   "link": "https://smartstore.naver.com/bhyeon/products/5178881915"
+  },
+  "summary": null,
+  "mode": "quality",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "photo_video",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   },
+   {
+    "media": "text",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 5,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20211105_242/1636101822187wG9Eh_JPEG/37237720877504217_756142017.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20211105_242/1636101822187wG9Eh_JPEG/37237720877504217_756142017.jpg",
+    "source_sha256": "5742ac32252c5c196a379d4ffacdbb09324dad95cf3e248c5663bfaa3734cbcd",
+    "source_bytes": 155067,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/5178881915/images/5178881915/chouxcandles-5178881915-001-1f32a7f500d5cf36.webp",
+    "sha256": "1f32a7f500d5cf36ca33a7648772b784cb46e89afa2503762186d6a9994242ed",
+    "bytes": 31164,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221118_177/1668742711753b720S_JPEG/69878557467473867_2074634237.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221118_177/1668742711753b720S_JPEG/69878557467473867_2074634237.jpg",
+    "source_sha256": "6bddc88b4821187d195688dc6a2912f172ee02f27234c2c1bdf71e4861a9699d",
+    "source_bytes": 302718,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/5178881915/images/5178881915/chouxcandles-5178881915-002-8575050aaecd225d.webp",
+    "sha256": "8575050aaecd225d27cbe6837c37266f89c11a803efa91c9659de8cd9112b4fa",
+    "bytes": 113680,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221118_219/1668742720896jLmlr_JPEG/69878566606438664_1201879133.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221118_219/1668742720896jLmlr_JPEG/69878566606438664_1201879133.jpg",
+    "source_sha256": "40a6607e834ec6f5fd574eba19ce807870b6e9569206b152d8007bb82f824e9e",
+    "source_bytes": 478760,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/5178881915/images/5178881915/chouxcandles-5178881915-003-60f4e338e0427c8c.webp",
+    "sha256": "60f4e338e0427c8c234a47ff166b5b9b68802e7e0ecd3f8d0d6193720cf84f45",
+    "bytes": 223378,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221118_6/1668742730690pmKu4_JPEG/69878576406134430_1024867104.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221118_6/1668742730690pmKu4_JPEG/69878576406134430_1024867104.jpg",
+    "source_sha256": "26f356ef181fbe15ec40d38ee6e36bb8d30193741eba228151d64131e7d30d78",
+    "source_bytes": 202117,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/5178881915/images/5178881915/chouxcandles-5178881915-004-817599eada76f130.webp",
+    "sha256": "817599eada76f130f2be84418297e3697d50a011db72d7792a3548b5aa9b467e",
+    "bytes": 63108,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20231115_234/1700024453848QtCe6_JPEG/3678535804851222_153962275.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20231115_234/1700024453848QtCe6_JPEG/3678535804851222_153962275.jpg",
+    "source_sha256": "82de92eb2b4aae4c4b40e53ba4af1942d6862b5cb378fcbe08c7d5d09851bcc8",
+    "source_bytes": 344546,
+    "source_format": "JPEG",
+    "source_width": 1440,
+    "source_height": 1440,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/5178881915/images/5178881915/chouxcandles-5178881915-005-7e125de19de8c40b.webp",
+    "sha256": "7e125de19de8c40bc37434706a0a57b3a74385737badc0b632550d794b1f646a",
+    "bytes": 158756,
+    "width": 1440,
+    "height": 1440,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 5
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

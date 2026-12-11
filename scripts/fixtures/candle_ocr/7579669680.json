@@ -1,0 +1,800 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 127991,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201028_90/16038633517131ELHa_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-10-28_%EC%98%A4%ED%9B%84_2.35.48.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 12373,
+   "height": 80,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201028_255/1603863310434FT2RT_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-10-28_%EC%98%A4%ED%9B%84_2.35.08.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 80
+    }
+   ],
+   "status": "read",
+   "width": 500
+  },
+  {
+   "bytes": 5221658,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241103_120/1730619216443MgWPw_JPEG/IMG_3104.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2108606,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_118/1668528339303hjn6K_JPEG/IMG_4206.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2292204,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_234/16685283733177swn4_JPEG/IMG_4195.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1974425,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_97/1668528373121Agwpi_JPEG/IMG_4199.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1997841,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_286/1668528374424TasrE_JPEG/IMG_4201.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.576,
+       "text": "2",
+       "y": 406
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2334113,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_164/1668528374505kSuUF_JPEG/IMG_4203.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1840119,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_189/1668528374426PLmDv_JPEG/IMG_4208.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2099046,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_98/1668528376753vIQ17_JPEG/IMG_4218.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1960488,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_100/16685283787036JgA0_JPEG/IMG_4252.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2028134,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_141/1668528389967QpJgJ_JPEG/IMG_4258.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2040102,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_255/1668528381293cMJl2_JPEG/IMG_4262.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2077591,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_140/1668528390214UTbNl_JPEG/IMG_4257.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2204871,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_197/1668528382898npi3V_JPEG/IMG_4267.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2062957,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_69/1668528392315t6Vwc_JPEG/IMG_4285.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2033617,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_229/1668528392664nmYk4_JPEG/IMG_4268.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1958924,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_192/1668528388791tx8tj_JPEG/IMG_4292.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1952415,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_1/1668528386125yyrpA_JPEG/IMG_4290.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1913756,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_291/1668528392134yT5i1_JPEG/IMG_4301.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1804470,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_248/1668528393941xkHlb_JPEG/IMG_4308.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2347236,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221116_73/1668528662088iCHol_JPEG/IMG_4542.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2240687,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221112_87/1668237954131kXTR2_JPEG/IMG_3465.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.594,
+       "text": "C",
+       "y": 598
+      },
+      {
+       "conf": 0.782,
+       "text": "-",
+       "y": 675
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2575085,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210422_199/1619021682702TRj5o_JPEG/IMG_1431-2.heic",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2377714,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210427_93/1619494414116EtWPu_HEIF/IMG_4629.heic",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.573,
+       "text": "ALLURE ROOM / Objet candle / 7",
+       "y": 145
+      },
+      {
+       "conf": 0.975,
+       "text": "Instagram: @allure_room",
+       "y": 261
+      },
+      {
+       "conf": 0.988,
+       "text": "Objet candle / ALLURE ROOM",
+       "y": 377
+      },
+      {
+       "conf": 0.977,
+       "text": "ALLURERC / Instagram: @allure_room",
+       "y": 480
+      },
+      {
+       "conf": 0.854,
+       "text": "ALLUL / ROOM",
+       "y": 688
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2660109,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241103_146/1730617250450u01BI_JPEG/IMG_7246.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.538,
+       "text": "Llure / RO / n / LLure / Roon",
+       "y": 274
+      },
+      {
+       "conf": 0.645,
+       "text": "ure / oon / Lure",
+       "y": 313
+      },
+      {
+       "conf": 0.881,
+       "text": "YOURAPPY,I / AELT! / YOUHAPPY, INELT!",
+       "y": 435
+      },
+      {
+       "conf": 0.842,
+       "text": "ANDLE BRAO / ALLURE ROOM / HANDMADE CANDLE / ANDI ALLU",
+       "y": 462
+      },
+      {
+       "conf": 0.726,
+       "text": "HANDMAD / 루어름 간들 / ealure.room / 업루어를 건들",
+       "y": 470
+      },
+      {
+       "conf": 0.825,
+       "text": "YOU HAPpY,IMELT! / rure.room / YOU HAPPYIMELT:",
+       "y": 478
+      },
+      {
+       "conf": 0.961,
+       "text": "HANDMADE / CANDI",
+       "y": 499
+      },
+      {
+       "conf": 0.798,
+       "text": "©eallure_ro / 업루어름건들 / eallure_room",
+       "y": 510
+      },
+      {
+       "conf": 0.514,
+       "text": "업루어통전을",
+       "y": 516
+      },
+      {
+       "conf": 0.603,
+       "text": "ure / ROOm",
+       "y": 699
+      },
+      {
+       "conf": 0.581,
+       "text": "re / Room / ROon",
+       "y": 733
+      },
+      {
+       "conf": 0.893,
+       "text": "YOU HAPP),IMELT! / NDIALLURE ROOM",
+       "y": 856
+      },
+      {
+       "conf": 0.699,
+       "text": "Y,INELT / HANDMADE CANDLE BR / @allure_room / 얼루어름 견들",
+       "y": 887
+      },
+      {
+       "conf": 0.658,
+       "text": "YOU HAPP / 업루어름 건들 / ANDIALLC / YOU HAPIY,IMELT:",
+       "y": 903
+      },
+      {
+       "conf": 0.895,
+       "text": "ealure.room / HANDMADE CANDLE / ROCM",
+       "y": 947
+      },
+      {
+       "conf": 0.693,
+       "text": "©@allure_room / N얼루어름 건들",
+       "y": 957
+      },
+      {
+       "conf": 0.647,
+       "text": "RooM / Llur",
+       "y": 1180
+      },
+      {
+       "conf": 0.754,
+       "text": "LLure / Room",
+       "y": 1218
+      },
+      {
+       "conf": 0.917,
+       "text": "YOU HAPPY, IMELT!",
+       "y": 1366
+      },
+      {
+       "conf": 0.967,
+       "text": "HANDMADE CANDLE BRA / ALLURE ROOM",
+       "y": 1390
+      },
+      {
+       "conf": 0.839,
+       "text": "@allure_room / N / 걸루어름 캔들 / YOU HAPPY, IMELT! / OU HAPPY, MELT!",
+       "y": 1405
+      },
+      {
+       "conf": 0.858,
+       "text": "MALLURE ROOM / HANDMADE CANDLE BRAND / LLURE ROCM",
+       "y": 1425
+      },
+      {
+       "conf": 0.873,
+       "text": "HANDMADE CANDLE BRANA / ©@allure.room",
+       "y": 1437
+      },
+      {
+       "conf": 0.538,
+       "text": "©eallure_room / 루어름 건들 / 업거용간들",
+       "y": 1443
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2121631,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241103_267/1730617250481xIxtF_JPEG/IMG_7262.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "HAPPY,",
+       "y": 69
+      },
+      {
+       "conf": 0.786,
+       "text": "TELT",
+       "y": 117
+      },
+      {
+       "conf": 0.729,
+       "text": "I MELT!:) / U HAPPY, / UHATT",
+       "y": 198
+      },
+      {
+       "conf": 0.614,
+       "text": "MEUT!:)",
+       "y": 250
+      },
+      {
+       "conf": 0.991,
+       "text": "HAPPY,",
+       "y": 374
+      },
+      {
+       "conf": 0.637,
+       "text": "0",
+       "y": 423
+      },
+      {
+       "conf": 0.955,
+       "text": "IMELT!:) / U HAPPY,",
+       "y": 409
+      },
+      {
+       "conf": 0.704,
+       "text": "WLHAPR",
+       "y": 569
+      },
+      {
+       "conf": 0.931,
+       "text": "M / U HAPPY,",
+       "y": 650
+      },
+      {
+       "conf": 0.947,
+       "text": "I MELT!:)",
+       "y": 650
+      },
+      {
+       "conf": 0.949,
+       "text": "U HAPPY, / MELT!",
+       "y": 781
+      },
+      {
+       "conf": 0.897,
+       "text": "U / H/",
+       "y": 886
+      },
+      {
+       "conf": 1.0,
+       "text": "ME",
+       "y": 931
+      },
+      {
+       "conf": 0.978,
+       "text": "HAPPY,",
+       "y": 1107
+      },
+      {
+       "conf": 0.931,
+       "text": "U",
+       "y": 1159
+      },
+      {
+       "conf": 0.971,
+       "text": "CANDLE BRAND / HAND MADE",
+       "y": 1429
+      },
+      {
+       "conf": 0.989,
+       "text": "ALLURE ROOM",
+       "y": 1461
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2481000,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241103_27/1730617271770rplIV_JPEG/IMG_6470.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.859,
+       "text": "If you're happy with this frgrance gift,I might anel / I hope you have at aelt day toclays too / You happy, I melt!",
+       "y": 753
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1945852,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241103_124/1730617271801xGVA0_JPEG/IMG_6467.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.636,
+       "text": "ALUREROOA",
+       "y": 661
+      },
+      {
+       "conf": 0.939,
+       "text": "You happy I melt!",
+       "y": 895
+      },
+      {
+       "conf": 0.942,
+       "text": "If you're happy with this fragrance gift,I might melt.",
+       "y": 915
+      },
+      {
+       "conf": 0.908,
+       "text": "I hope you hae a el day today,too",
+       "y": 934
+      },
+      {
+       "conf": 0.804,
+       "text": "ALOURB",
+       "y": 1013
+      },
+      {
+       "conf": 0.569,
+       "text": "BION",
+       "y": 1024
+      },
+      {
+       "conf": 0.999,
+       "text": "ALLURE",
+       "y": 1366
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 8176,
+   "height": 169,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201112_230/1605110378929S5boj_JPEG/common.jpeg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "안전기준",
+       "y": 58
+      },
+      {
+       "conf": 0.993,
+       "text": "확인",
+       "y": 73
+      }
+     ],
+     "y0": 0,
+     "y1": 169
+    }
+   ],
+   "status": "read",
+   "width": 212
+  },
+  {
+   "bytes": 1305212,
+   "height": 1090,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201112_232/1605117620292jjgVc_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-11-02_%EC%98%A4%EC%A0%84_1.08.49.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "ALLURE ROOM",
+       "y": 462
+      }
+     ],
+     "y0": 0,
+     "y1": 1090
+    }
+   ],
+   "status": "read",
+   "width": 1090
+  }
+ ],
+ "key": "chouxcandles:naver:100896508:7579669680",
+ "links_sha256": "5e0e7e29331a1bf5636ea6cc5386a8e83b2d0461043674b579eab0740b9bba1e",
+ "product_id": "7579669680",
+ "seconds": 49.8,
+ "skipped": []
+}

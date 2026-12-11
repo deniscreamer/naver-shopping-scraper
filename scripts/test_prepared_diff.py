@@ -343,3 +343,87 @@ def test_a_category_defaults_kind_and_numbers_show():
         "package.package_weight_g": {"old": "450 of 300-800 (category_default c1)",
                                      "new": "450 of 300-800 (category_default suit c1)"}}
     assert D.compare(D.summary(rec("suit", 600, 850, 1200)), D.summary(rec("suit", 600, 850, 1200)), ["package"]) == {}
+
+
+# --- package per variant (2026-12-10, the Sculptural 100 review) ---------------------------------------------------
+
+PV_OLD, PV_NEW = os.path.join(FX, "per_variant_old.jsonl"), os.path.join(FX, "per_variant_new.jsonl")
+PV_KEY = "chouxcandles:naver:101273347:7630803789"
+
+
+def test_a_value_moving_between_variants_is_a_package_change(capsys):
+    """7630803789 (real lines): 12 of 24 variants swapped 205 / 350 g and 305 / 450 g; the set of values is the same
+    on both sides, so the distinct-value summary alone called the package the same."""
+    code, rows, _, err = run(capsys, PV_OLD, PV_NEW, "--fields", "package")
+    assert code == 1
+    got = {r[2]: (r[3], r[4]) for r in rows if r[0] == PV_KEY}
+    assert got["package.product_weight_g"] == (
+        "205 (composed c2), 350 (composed c2)", "205 (composed c2), 350 (composed c2) (per variant: 12 of 24 changed)")
+    assert got["package.package_weight_g"][1].endswith("(per variant: 12 of 24 changed)")
+    assert set(got) == {"package.package_height_mm", "package.package_length_mm", "package.package_weight_g",
+                        "package.package_width_mm", "package.product_weight_g"}
+    assert err.strip() == ("prepared_diff: 1 old, 1 new, 1 compared: 0 added, 0 removed, 1 changed (package 5), "
+                           "0 the same")
+    old = {v["sku"]: v["package"]["product_weight_g"]["value"] for v in rows_of(PV_OLD)[0]["product"]["variants"]}
+    new = {v["sku"]: v["package"]["product_weight_g"]["value"] for v in rows_of(PV_NEW)[0]["product"]["variants"]}
+    assert sum(old[s] != new[s] for s in old) == 12                     # the fixture is what the test says
+
+
+def test_per_variant_negatives_the_same_values_another_order_or_one_side_only(capsys, tmp_path):
+    rows = rows_of(PV_OLD)
+    assert run(capsys, PV_OLD, PV_OLD)[0] == 0                          # the same file: nothing
+    reordered = json.loads(json.dumps(rows))
+    reordered[0]["product"]["variants"].reverse()                       # each sku keeps its values
+    code, got, _, _ = run(capsys, PV_OLD, write(tmp_path / "r.jsonl", reordered), "--fields", "package")
+    assert (code, got) == (0, [])
+    fewer = json.loads(json.dumps(rows))
+    del fewer[0]["product"]["variants"][-1]                             # a variant gone: the variants field's
+    code, got, _, _ = run(capsys, PV_OLD, write(tmp_path / "f.jsonl", fewer), "--fields", "package")
+    assert not any("per variant" in r[4] for r in got)
+
+
+def _rec(variants):
+    return {"key": "k", "status": "ready", "product": {"variants": variants}}
+
+
+def _pv(options, grams, **ids):
+    return {"options_ko": options, "package": {"package_weight_g": {"value": grams, "source": "composed",
+                                                                    "confidence": 2}}, **ids}
+
+
+def test_per_variant_identity_falls_back_to_the_id_then_the_options():
+    import prepared_diff as D
+    # the values in the same first-seen order on both sides (another order is already a change of the set's text)
+    a = [_pv(["A"], 100, naver_variant_id="1"), _pv(["B"], 200, naver_variant_id="2"),
+         _pv(["C"], 100, naver_variant_id="3")]
+    b = [_pv(["A"], 100, naver_variant_id="1"), _pv(["B"], 100, naver_variant_id="2"),
+         _pv(["C"], 200, naver_variant_id="3")]
+    assert D.compare(D.summary(_rec(a)), D.summary(_rec(b)), ["package"]) == {"package.package_weight_g": {
+        "old": "100 (composed c2), 200 (composed c2)",
+        "new": "100 (composed c2), 200 (composed c2) (per variant: 2 of 3 changed)"}}
+    a = [_pv(["A"], 100), _pv(["B"], 200), _pv(["C"], 100)]            # no sku, no id: the options
+    b = [_pv(["A"], 100), _pv(["C"], 100), _pv(["B"], 200)]
+    assert D.compare(D.summary(_rec(a)), D.summary(_rec(b)), ["package"]) == {}
+    b = [_pv(["A"], 100), _pv(["B"], 100), _pv(["C"], 200)]
+    assert "(per variant: 2 of 3 changed)" in D.compare(D.summary(_rec(a)), D.summary(_rec(b)), ["package"])[
+        "package.package_weight_g"]["new"]
+
+
+def test_per_variant_repeated_options_are_told_apart_by_their_order():
+    import prepared_diff as D
+    a = [_pv(["A"], 100), _pv(["A"], 200), _pv(["A"], 100)]
+    assert D.summary(_rec(a))["package_by_variant"].keys() == {'options ["A"]', 'options ["A"] #2',
+                                                                'options ["A"] #3'}
+    assert D.compare(D.summary(_rec(a)), D.summary(_rec(a)), ["package"]) == {}
+    b = [_pv(["A"], 100), _pv(["A"], 100), _pv(["A"], 200)]
+    assert D.compare(D.summary(_rec(a)), D.summary(_rec(b)), ["package"])["package.package_weight_g"]["new"].endswith(
+        "(per variant: 2 of 3 changed)")
+
+
+def test_a_changed_set_of_values_keeps_its_format():
+    import prepared_diff as D
+    a = [_pv(["A"], 100, sku="s1"), _pv(["B"], 200, sku="s2")]
+    b = [_pv(["A"], 100, sku="s1"), _pv(["B"], 300, sku="s2")]
+    assert D.compare(D.summary(_rec(a)), D.summary(_rec(b)), ["package"]) == {"package.package_weight_g": {
+        "old": "100 (composed c2), 200 (composed c2)", "new": "100 (composed c2), 300 (composed c2)"}}
+    assert D.compare(D.summary(_rec(a)), D.summary(_rec(b)), ["status", "price"]) == {}   # package not asked

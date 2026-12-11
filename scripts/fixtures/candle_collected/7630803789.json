@@ -1,0 +1,3037 @@
+{
+ "key": "chouxcandles:naver:101273347:7630803789",
+ "listing": {
+  "product_id": "7630803789",
+  "link": "https://smartstore.naver.com/eind/products/7630803789",
+  "name": "에인디 우드 심지 캔들 감성 소이캔들 향초 선물세트 나그참파 100g",
+  "store": {
+   "name": "Ein.D 에인디",
+   "slug": "eind",
+   "link": "https://smartstore.naver.com/eind",
+   "channel_no": "101273347"
+  },
+  "pricing": {
+   "sale_price": 11500,
+   "discounted_price": 8500,
+   "discount_ratio": 26,
+   "seller_discount": 3000,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 85,
+    "text_review": 200,
+    "photo_video_review": 300,
+    "after_use_text_review": 200,
+    "after_use_photo_video_review": 300,
+    "store_member_review": 200
+   }
+  },
+  "category_id": "50003353",
+  "reviews": {
+   "count": 1556,
+   "average_score": 4.79,
+   "premium_count": 0
+  },
+  "stock_quantity": 20860,
+  "image": "https://shop-phinf.pstatic.net/20240826_49/1724650593439Rd6eb_JPEG/4222947647834854_1876759548.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/eind/category/4bc6949f12ab4fbe81daaad9e983e315",
+   "id": "4bc6949f12ab4fbe81daaad9e983e315",
+   "name": "Soy Candle 소이캔들",
+   "store": "eind",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:101273347:7630803789",
+  "section": "jar-candles"
+ },
+ "details": {
+  "id": "7630803789",
+  "origin_product_id": "7593899066",
+  "name": "에인디 우드 심지 캔들 감성 소이캔들 향초 선물세트 나그참파 100g",
+  "link": "https://smartstore.naver.com/eind/products/7630803789",
+  "catalog_id": "85175304111",
+  "catalog_link": "https://search.shopping.naver.com/catalog/85175304111",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 11500,
+   "discounted_price": 8500,
+   "discount_ratio": 26,
+   "seller_discount": 3000,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 85,
+    "text_review": 200,
+    "photo_video_review": 300,
+    "after_use_text_review": 200,
+    "after_use_photo_video_review": 300,
+    "store_member_review": 200
+   }
+  },
+  "stock_quantity": 20860,
+  "has_options": true,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20240826_49/1724650593439Rd6eb_JPEG/4222947647834854_1876759548.jpg",
+   "https://shop-phinf.pstatic.net/20260226_160/1772072941794rdQOC_JPEG/106205792927135167_1563989242.jpg",
+   "https://shop-phinf.pstatic.net/20260226_194/1772072941492JrDqg_JPEG/106205792608643509_1392030552.jpg",
+   "https://shop-phinf.pstatic.net/20260226_222/1772072940934NPqxd_JPEG/106205792063020116_1469637362.jpg",
+   "https://shop-phinf.pstatic.net/20221124_219/1669263214527va4LP_JPEG/70399060219295318_851230520.jpg",
+   "https://shop-phinf.pstatic.net/20221124_279/1669263214726hN7b8_JPEG/70399060415894301_2108169213.jpg",
+   "https://shop-phinf.pstatic.net/20221124_296/1669263214911gMdYa_JPEG/70399060606903038_1055125258.jpg",
+   "https://shop-phinf.pstatic.net/20221124_161/1669263215701N2XBQ_JPEG/70399061401482636_1472174584.jpg",
+   "https://shop-phinf.pstatic.net/20250924_30/1758677831478hK0vT_JPEG/74903146336973372_1779970108.jpg"
+  ],
+  "category": {
+   "id": "50003353",
+   "name": "초/향초",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "초/향초"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003353"
+   ]
+  },
+  "brand": "에인디",
+  "brand_id": null,
+  "manufacturer": "디센트(주)",
+  "model_name": "에인디 시그니처 캔들",
+  "tags": [
+   "캔들선물",
+   "아로마캔들",
+   "소이캔들",
+   "소이캔들선물",
+   "절향",
+   "사찰향",
+   "나그참파캔들",
+   "집들이선물",
+   "우드심지"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 1556,
+   "average_score": 4.79,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": true,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-6d833fd2-d6ec-4901-bd72-e8bb3a4bcdf9\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-3f4e88b5-2d44-4e31-95cb-29c222a375e0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-279271a8-ea44-447c-99c7-e11699c6a809\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-6d833fd2-d6ec-4901-bd72-e8bb3a4bcdf9&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-caf46e1e-090b-4bef-8d2a-894317b554f0\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-caf46e1e-090b-4bef-8d2a-894317b554f0&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20240327_212/1711519633134UuDG0_JPEG/wood_notic.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;909&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;146658&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20240327_212/1711519633134UuDG0_JPEG/wood_notic.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-caf46e1e-090b-4bef-8d2a-894317b554f0&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;146658&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-line6\" id=\"SE-56a1b13f-812a-40ec-987f-582e5df10ca1\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line6 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-quotation se-l-quotation_corner\" id=\"SE-4e3f9787-8a5d-4410-929b-b81662dd26b9\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-quotation se-l-quotation_corner\">\n                            <blockquote class=\"se-quotation-container\">\n                                <div class=\"se-module se-module-text se-quote\"><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-3ce0d3c5-a4e8-4643-95e2-c0b754fa6f20\"><span style=\"color:#823f00;\" class=\"se-fs-fs30 se-ff-   \" id=\"SE-0c9938a2-d0eb-4711-aa0e-b9e41e4b79a6\"><b>에인디 시그니처 우드심지 캔들</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-7d6f526f-a73b-43f6-bb45-bc1a4a81e8e0\"><span style=\"color:#823f00;\" class=\"se-fs-fs30 se-ff-   \" id=\"SE-0c9e7935-82c1-458d-bc57-04ec44a0db56\"><b>100g / 200g</b></span></p><!-- } SE-TEXT --></div>\n                            </blockquote>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-731fdd82-127d-42fa-b920-4e05752fc1b3\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-731fdd82-127d-42fa-b920-4e05752fc1b3&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260226_180/1772072977193R2XVm_JPEG/siwo01.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;10718&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1253750&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260226_180/1772072977193R2XVm_JPEG/siwo01.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-731fdd82-127d-42fa-b920-4e05752fc1b3&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1253750&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a23b224e-040d-4e1c-b7e9-82f8511e224a\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-a23b224e-040d-4e1c-b7e9-82f8511e224a&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260226_294/1772072977171u4Li3_JPEG/siwo02.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;2900&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;461336&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260226_294/1772072977171u4Li3_JPEG/siwo02.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-a23b224e-040d-4e1c-b7e9-82f8511e224a&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;461336&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-a8a14725-7996-4f68-acbd-5ee9fc3cfee3\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\" style=\"max-width:640px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-a8a14725-7996-4f68-acbd-5ee9fc3cfee3&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20230127_24/1674786545766rC2Ky_GIF/%EC%BA%94%EB%93%A4%EB%B0%B1%ED%99%94%EC%A0%90_1080x1350.2022-11-27_16_53_55.gif&quot;,&quot;originalWidth&quot;:&quot;640&quot;,&quot;originalHeight&quot;:&quot;800&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;8900153&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20230127_24/1674786545766rC2Ky_GIF/%EC%BA%94%EB%93%A4%EB%B0%B1%ED%99%94%EC%A0%90_1080x1350.2022-11-27_16_53_55.gif?type=wg848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-a8a14725-7996-4f68-acbd-5ee9fc3cfee3&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;8900153&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-line7\" id=\"SE-4f4e10e5-4c68-4311-9c74-36e24436f423\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line7 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-1f59e72e-67c2-44a6-a038-0c82d8979f20\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\" style=\"max-width:640px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-1f59e72e-67c2-44a6-a038-0c82d8979f20&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20231121_120/1700551995695fmRC6_GIF/%EC%BA%94%EB%93%A4%EB%B0%B1%ED%99%94%EC%A0%902.gif&quot;,&quot;originalWidth&quot;:&quot;640&quot;,&quot;originalHeight&quot;:&quot;640&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;6127635&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20231121_120/1700551995695fmRC6_GIF/%EC%BA%94%EB%93%A4%EB%B0%B1%ED%99%94%EC%A0%902.gif?type=wg848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-1f59e72e-67c2-44a6-a038-0c82d8979f20&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;6127635&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-line7\" id=\"SE-b4e097e0-76c5-4c7b-9d41-d8d1fff79e60\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line7 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-d82ecfcf-fd89-46d9-a44b-4eac48f07606\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-d82ecfcf-fd89-46d9-a44b-4eac48f07606&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260226_40/177207300470072g2o_JPEG/siwo03.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;11339&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1632231&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260226_40/177207300470072g2o_JPEG/siwo03.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-d82ecfcf-fd89-46d9-a44b-4eac48f07606&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1632231&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-4f0888b5-e42f-4336-8412-034c66a4ef56\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-4f0888b5-e42f-4336-8412-034c66a4ef56&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260226_297/1772073004717lDEjv_JPEG/siwo04.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;11320&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;2404312&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260226_297/1772073004717lDEjv_JPEG/siwo04.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-4f0888b5-e42f-4336-8412-034c66a4ef56&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;2404312&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-f912a6a0-ec2d-4d9e-990e-cca6345fbcfd\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-f912a6a0-ec2d-4d9e-990e-cca6345fbcfd&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260429_284/1777419885866bPo0X_JPEG/%EC%9A%B0%EB%93%9C%EC%8B%AC%EC%A7%80_r04.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;8320&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1193407&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260429_284/1777419885866bPo0X_JPEG/%EC%9A%B0%EB%93%9C%EC%8B%AC%EC%A7%80_r04.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-f912a6a0-ec2d-4d9e-990e-cca6345fbcfd&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1193407&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-d9f848d2-3139-4ae0-a3f0-665b66844f34\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-d9f848d2-3139-4ae0-a3f0-665b66844f34&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20260226_71/1772073004697iQHcD_JPEG/%EC%9A%B0%EB%93%9C%EC%8B%AC%EC%A7%80_%EB%8C%80%EB%9F%89%EC%A3%BC%EB%AC%B8%EB%AC%B8%EC%9D%98_%EB%84%A4%EC%9D%B4%EB%B2%84.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;600&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;89219&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20260226_71/1772073004697iQHcD_JPEG/%EC%9A%B0%EB%93%9C%EC%8B%AC%EC%A7%80_%EB%8C%80%EB%9F%89%EC%A3%BC%EB%AC%B8%EB%AC%B8%EC%9D%98_%EB%84%A4%EC%9D%B4%EB%B2%84.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-d9f848d2-3139-4ae0-a3f0-665b66844f34&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;89219&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a83cac98-30bf-4eb6-bd12-e24b66339467\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-33a37826-ad6f-4cc3-86aa-ab9fea250984\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9485b9db-a1a1-4330-9365-6d76099b380b\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-a83cac98-30bf-4eb6-bd12-e24b66339467&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": "에인디 시그니처 우드심지 캔들\n100g / 200g",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20240327_212/1711519633134UuDG0_JPEG/wood_notic.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260226_180/1772072977193R2XVm_JPEG/siwo01.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260226_294/1772072977171u4Li3_JPEG/siwo02.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20230127_24/1674786545766rC2Ky_GIF/%EC%BA%94%EB%93%A4%EB%B0%B1%ED%99%94%EC%A0%90_1080x1350.2022-11-27_16_53_55.gif?type=wg848",
+    "https://shop-phinf.pstatic.net/20231121_120/1700551995695fmRC6_GIF/%EC%BA%94%EB%93%A4%EB%B0%B1%ED%99%94%EC%A0%902.gif?type=wg848",
+    "https://shop-phinf.pstatic.net/20260226_40/177207300470072g2o_JPEG/siwo03.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260226_297/1772073004717lDEjv_JPEG/siwo04.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260429_284/1777419885866bPo0X_JPEG/%EC%9A%B0%EB%93%9C%EC%8B%AC%EC%A7%80_r04.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20260226_71/1772073004697iQHcD_JPEG/%EC%9A%B0%EB%93%9C%EC%8B%AC%EC%A7%80_%EB%8C%80%EB%9F%89%EC%A3%BC%EB%AC%B8%EB%AC%B8%EC%9D%98_%EB%84%A4%EC%9D%B4%EB%B2%84.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "BIOCHEMISTRY",
+   "items": [
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(품목 및 제품명)",
+     "value": "초 / 에인디 시그니처 캔들",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(용도 및 제형)",
+     "value": "방향용/연소형",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조연월)",
+     "value": "별도표기",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(유통기한)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)",
+     "value": "100g/200g",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(효과•효능)",
+     "value": "해당없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(수입자)",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조국)",
+     "value": "대한민국",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조자(사))",
+     "value": "디센트(주)",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(어린이 보호포장 대상 제품유무)",
+     "value": "무",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제품에 사용된 화학 물질 명칭)",
+     "value": "수소화된 소이빈 오일,향료 / 상세페이지 참조",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(사용상 주의사항)",
+     "value": "- 피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.\n- 밀폐된 공간에서 사용시 2~3시간 마다 환기 시켜주세요. \n- 어린이와 애완동물의 손에 닿지않는곳에 보관,사용해주세요\n- 캔들 연소시 용기가 뜨거울수 있으니 조심해주세요.",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(안전기준적합확인신고번호 또는 안전확인대상 생활화학제품승인번호)",
+     "value": "CB22-26-0274",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3500원 (최초 배송비 무료인 경우 7000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "에인디",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "디센트(주)",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "에인디 시그니처 캔들",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "대한민국",
+    "source": "notice:생활화학제품에 관한 법률에 따른 표시사항(제조국)"
+   }
+  },
+  "store": {
+   "id": "101273347",
+   "uid": "2sWE0Ykuk9LaUojaEBbC0",
+   "name": "Ein.D 에인디",
+   "slug": "eind",
+   "link": "https://smartstore.naver.com/eind",
+   "type": "smart_store",
+   "grade": "THIRD",
+   "sale_count": 288,
+   "merchant_id": "511204456",
+   "business": {
+    "legal_name": "디센트 주식회사",
+    "representative": "장윤서",
+    "type": "CORPORATION",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "7630803789",
+  "name": "에인디 우드 심지 캔들 감성 소이캔들 향초 선물세트 나그참파 100g",
+  "link": "https://smartstore.naver.com/eind/products/7630803789",
+  "query": null,
+  "category": {
+   "id": "50003353",
+   "name": "초/향초",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "초/향초"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003353"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "7630803789"
+   },
+   {
+    "label": "제조사",
+    "value": "디센트(주)"
+   },
+   {
+    "label": "브랜드",
+    "value": "에인디(자체제작 상품)"
+   },
+   {
+    "label": "모델명",
+    "value": "에인디 시그니처 캔들"
+   },
+   {
+    "label": "이벤트",
+    "value": "구매 아이디1개당 사은품 1개 (미니방향제 증정)"
+   },
+   {
+    "label": "사은품",
+    "value": "미니디퓨저&라벤더 스프레이 랜덤1개"
+   },
+   {
+    "label": "원산지",
+    "value": "국산(전북특별자치도 전주시 덕진구)"
+   },
+   {
+    "label": "형태",
+    "value": "컨테이너형"
+   },
+   {
+    "label": "소재",
+    "value": "소이왁스"
+   },
+   {
+    "label": "연소시간",
+    "value": "30시간"
+   },
+   {
+    "label": "유통기한",
+    "value": "해당없음"
+   },
+   {
+    "label": "인증정보",
+    "value": "판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "에인디(자체제작 상품)",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "디센트(주)",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "에인디 시그니처 캔들",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "국산(전북특별자치도 전주시 덕진구)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 20860,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "9554630867",
+     "name": "사이즈",
+     "type": "COMBINATION"
+    },
+    {
+     "id": "9554630868",
+     "name": "향",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "43826647384",
+     "name": "100g / 나그참파",
+     "options": [
+      "100g",
+      "나그참파"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 569,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647385",
+     "name": "100g / 그린화이트티",
+     "options": [
+      "100g",
+      "그린화이트티"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 638,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647386",
+     "name": "100g / 다우니에이프릴",
+     "options": [
+      "100g",
+      "다우니에이프릴"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 851,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647387",
+     "name": "100g / 라벤더",
+     "options": [
+      "100g",
+      "라벤더"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 846,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647388",
+     "name": "100g / 레몬라벤더",
+     "options": [
+      "100g",
+      "레몬라벤더"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 919,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647389",
+     "name": "100g / 블랙체리",
+     "options": [
+      "100g",
+      "블랙체리"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 944,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647390",
+     "name": "100g / 일랑일랑",
+     "options": [
+      "100g",
+      "일랑일랑"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 900,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647391",
+     "name": "100g / 제주비자",
+     "options": [
+      "100g",
+      "제주비자"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 710,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647392",
+     "name": "100g / 칵투스",
+     "options": [
+      "100g",
+      "칵투스"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 968,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647393",
+     "name": "100g / 파인유칼립투스",
+     "options": [
+      "100g",
+      "파인유칼립투스"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 889,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647394",
+     "name": "100g / 피톤치드",
+     "options": [
+      "100g",
+      "피톤치드"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 800,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647395",
+     "name": "100g / 하와이안피치",
+     "options": [
+      "100g",
+      "하와이안피치"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 918,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647396",
+     "name": "200g / 나그참파",
+     "options": [
+      "200g",
+      "나그참파"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 704,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647397",
+     "name": "200g / 그린화이트티",
+     "options": [
+      "200g",
+      "그린화이트티"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 803,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647398",
+     "name": "200g / 다우니에이프릴",
+     "options": [
+      "200g",
+      "다우니에이프릴"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 953,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647399",
+     "name": "200g / 라벤더",
+     "options": [
+      "200g",
+      "라벤더"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 939,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647400",
+     "name": "200g / 레몬라벤더",
+     "options": [
+      "200g",
+      "레몬라벤더"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 958,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647402",
+     "name": "200g / 블랙체리",
+     "options": [
+      "200g",
+      "블랙체리"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 953,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647403",
+     "name": "200g / 일랑일랑",
+     "options": [
+      "200g",
+      "일랑일랑"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 961,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647404",
+     "name": "200g / 제주비자",
+     "options": [
+      "200g",
+      "제주비자"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 826,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647405",
+     "name": "200g / 칵투스",
+     "options": [
+      "200g",
+      "칵투스"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 980,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647406",
+     "name": "200g / 파인유칼립투스",
+     "options": [
+      "200g",
+      "파인유칼립투스"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 958,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647407",
+     "name": "200g / 피톤치드",
+     "options": [
+      "200g",
+      "피톤치드"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 915,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    },
+    {
+     "id": "43826647408",
+     "name": "200g / 하와이안피치",
+     "options": [
+      "200g",
+      "하와이안피치"
+     ],
+     "extra_price": 4500,
+     "stock_quantity": 958,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-08-26"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "2048791777",
+     "group": "추가구매상품",
+     "name": "캔들라이터",
+     "price": 2000,
+     "stock_quantity": 775,
+     "status": "SALE"
+    },
+    {
+     "id": "2048791779",
+     "group": "추가구매상품",
+     "name": "선물용 종이봉투",
+     "price": 1000,
+     "stock_quantity": 9881,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "25,000원 이상 구매 시 무료 / 제주 추가 3,000원, 제주 외 도서지역 추가 6,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": true,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": 6000,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 1.5438596,
+    "product_average_days": 1.6666666,
+    "today_cutoff": "12:00",
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": "12.12.(토)",
+    "arrival_probability": 95,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": "57201815438",
+   "nsin": "N000023324061"
+  },
+  "measures": {
+   "is_set": true,
+   "weights": [
+    {
+     "value": {
+      "min": 100.0,
+      "max": 100.0
+     },
+     "unit": "g",
+     "matched": "100g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 100g/200g",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "binding": {
+      "scope": "variants",
+      "variant_ids": [
+       "43826647384",
+       "43826647385",
+       "43826647386",
+       "43826647387",
+       "43826647388",
+       "43826647389",
+       "43826647390",
+       "43826647391",
+       "43826647392",
+       "43826647393",
+       "43826647394",
+       "43826647395"
+      ]
+     },
+     "origin": "source_stated"
+    },
+    {
+     "value": {
+      "min": 200.0,
+      "max": 200.0
+     },
+     "unit": "g",
+     "matched": "200g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 100g/200g",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "binding": {
+      "scope": "variants",
+      "variant_ids": [
+       "43826647396",
+       "43826647397",
+       "43826647398",
+       "43826647399",
+       "43826647400",
+       "43826647402",
+       "43826647403",
+       "43826647404",
+       "43826647405",
+       "43826647406",
+       "43826647407",
+       "43826647408"
+      ]
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-09T09:59:38Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 8500,
+  "variants": [
+   {
+    "id": "43826647384",
+    "name": "100g / 나그참파",
+    "options": [
+     "100g",
+     "나그참파"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 569,
+    "is_available": true
+   },
+   {
+    "id": "43826647385",
+    "name": "100g / 그린화이트티",
+    "options": [
+     "100g",
+     "그린화이트티"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 638,
+    "is_available": true
+   },
+   {
+    "id": "43826647386",
+    "name": "100g / 다우니에이프릴",
+    "options": [
+     "100g",
+     "다우니에이프릴"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 851,
+    "is_available": true
+   },
+   {
+    "id": "43826647387",
+    "name": "100g / 라벤더",
+    "options": [
+     "100g",
+     "라벤더"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 846,
+    "is_available": true
+   },
+   {
+    "id": "43826647388",
+    "name": "100g / 레몬라벤더",
+    "options": [
+     "100g",
+     "레몬라벤더"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 919,
+    "is_available": true
+   },
+   {
+    "id": "43826647389",
+    "name": "100g / 블랙체리",
+    "options": [
+     "100g",
+     "블랙체리"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 944,
+    "is_available": true
+   },
+   {
+    "id": "43826647390",
+    "name": "100g / 일랑일랑",
+    "options": [
+     "100g",
+     "일랑일랑"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 900,
+    "is_available": true
+   },
+   {
+    "id": "43826647391",
+    "name": "100g / 제주비자",
+    "options": [
+     "100g",
+     "제주비자"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 710,
+    "is_available": true
+   },
+   {
+    "id": "43826647392",
+    "name": "100g / 칵투스",
+    "options": [
+     "100g",
+     "칵투스"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 968,
+    "is_available": true
+   },
+   {
+    "id": "43826647393",
+    "name": "100g / 파인유칼립투스",
+    "options": [
+     "100g",
+     "파인유칼립투스"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 889,
+    "is_available": true
+   },
+   {
+    "id": "43826647394",
+    "name": "100g / 피톤치드",
+    "options": [
+     "100g",
+     "피톤치드"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 800,
+    "is_available": true
+   },
+   {
+    "id": "43826647395",
+    "name": "100g / 하와이안피치",
+    "options": [
+     "100g",
+     "하와이안피치"
+    ],
+    "extra_price": 0,
+    "price": 8500,
+    "price_in_name": null,
+    "stock_quantity": 918,
+    "is_available": true
+   },
+   {
+    "id": "43826647396",
+    "name": "200g / 나그참파",
+    "options": [
+     "200g",
+     "나그참파"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 704,
+    "is_available": true
+   },
+   {
+    "id": "43826647397",
+    "name": "200g / 그린화이트티",
+    "options": [
+     "200g",
+     "그린화이트티"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 803,
+    "is_available": true
+   },
+   {
+    "id": "43826647398",
+    "name": "200g / 다우니에이프릴",
+    "options": [
+     "200g",
+     "다우니에이프릴"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 953,
+    "is_available": true
+   },
+   {
+    "id": "43826647399",
+    "name": "200g / 라벤더",
+    "options": [
+     "200g",
+     "라벤더"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 939,
+    "is_available": true
+   },
+   {
+    "id": "43826647400",
+    "name": "200g / 레몬라벤더",
+    "options": [
+     "200g",
+     "레몬라벤더"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 958,
+    "is_available": true
+   },
+   {
+    "id": "43826647402",
+    "name": "200g / 블랙체리",
+    "options": [
+     "200g",
+     "블랙체리"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 953,
+    "is_available": true
+   },
+   {
+    "id": "43826647403",
+    "name": "200g / 일랑일랑",
+    "options": [
+     "200g",
+     "일랑일랑"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 961,
+    "is_available": true
+   },
+   {
+    "id": "43826647404",
+    "name": "200g / 제주비자",
+    "options": [
+     "200g",
+     "제주비자"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 826,
+    "is_available": true
+   },
+   {
+    "id": "43826647405",
+    "name": "200g / 칵투스",
+    "options": [
+     "200g",
+     "칵투스"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 980,
+    "is_available": true
+   },
+   {
+    "id": "43826647406",
+    "name": "200g / 파인유칼립투스",
+    "options": [
+     "200g",
+     "파인유칼립투스"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 958,
+    "is_available": true
+   },
+   {
+    "id": "43826647407",
+    "name": "200g / 피톤치드",
+    "options": [
+     "200g",
+     "피톤치드"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 915,
+    "is_available": true
+   },
+   {
+    "id": "43826647408",
+    "name": "200g / 하와이안피치",
+    "options": [
+     "200g",
+     "하와이안피치"
+    ],
+    "extra_price": 4500,
+    "price": 13000,
+    "price_in_name": null,
+    "stock_quantity": 958,
+    "is_available": true
+   }
+  ],
+  "available": 24,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "2048791777",
+    "group": "추가구매상품",
+    "name": "캔들라이터",
+    "price": 2000,
+    "stock_quantity": 775,
+    "status": "SALE"
+   },
+   {
+    "id": "2048791779",
+    "group": "추가구매상품",
+    "name": "선물용 종이봉투",
+    "price": 1000,
+    "stock_quantity": 9881,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": "43826647384",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647385",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647386",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647387",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647388",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647389",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647390",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647391",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647392",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647393",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647394",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647395",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647396",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647397",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647398",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647399",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647400",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647402",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647403",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647404",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647405",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647406",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647407",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "43826647408",
+   "fields": {
+    "product_weight_g": {
+     "low": 100,
+     "central": 450,
+     "high": 1800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 550,
+     "high": 2200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 70,
+     "central": 110,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 140,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "container",
+     "reliability": "estimated_average",
+     "table_version": 41,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "7630803789",
+   "name": "에인디 우드 심지 캔들 감성 소이캔들 향초 선물세트 나그참파 100g",
+   "link": "https://smartstore.naver.com/eind/products/7630803789"
+  },
+  "summary": null,
+  "mode": "quality",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "photo_video",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   },
+   {
+    "media": "text",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 9,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20240826_49/1724650593439Rd6eb_JPEG/4222947647834854_1876759548.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20240826_49/1724650593439Rd6eb_JPEG/4222947647834854_1876759548.jpg",
+    "source_sha256": "f41ab09865469d91a820137718f4ca9be617d2c8e4423d6140f814cb18e39913",
+    "source_bytes": 265762,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-001-a3e0df232bc678ae.webp",
+    "sha256": "a3e0df232bc678aefbffd09c1ae7f5e9edc0bff254292d59511ec46e9f9f93f0",
+    "bytes": 136916,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260226_160/1772072941794rdQOC_JPEG/106205792927135167_1563989242.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260226_160/1772072941794rdQOC_JPEG/106205792927135167_1563989242.jpg",
+    "source_sha256": "2816f70d03bb185068a577780cd754867f7dac516a46de788451b4921b74f31a",
+    "source_bytes": 104100,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-002-31c4c14121853a72.webp",
+    "sha256": "31c4c14121853a72d3ebbe331023a1716ce3d88ae6b415f11813e11d4771a011",
+    "bytes": 39280,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260226_194/1772072941492JrDqg_JPEG/106205792608643509_1392030552.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260226_194/1772072941492JrDqg_JPEG/106205792608643509_1392030552.jpg",
+    "source_sha256": "d4445e08de2a9cbf747d13d0ff86add05979e682641b6d7db92796ac2f71c46d",
+    "source_bytes": 100747,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-003-76d52b697d44e3bb.webp",
+    "sha256": "76d52b697d44e3bbad2212ab611dccf2d58bd3f8821b2c93400214432ca20e3b",
+    "bytes": 34984,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20260226_222/1772072940934NPqxd_JPEG/106205792063020116_1469637362.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20260226_222/1772072940934NPqxd_JPEG/106205792063020116_1469637362.jpg",
+    "source_sha256": "62a4e6deab5b8c3cd4eac24fd739e2b0e7aeea895c321121bead6402a6488e37",
+    "source_bytes": 88085,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-004-7c9faf93de8a1eeb.webp",
+    "sha256": "7c9faf93de8a1eeb9062e2a1b70d9cf401c819da49e20071c6a770d9df0699e8",
+    "bytes": 31978,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221124_219/1669263214527va4LP_JPEG/70399060219295318_851230520.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221124_219/1669263214527va4LP_JPEG/70399060219295318_851230520.jpg",
+    "source_sha256": "bf020367fd52af2de3fb95a169e6734bfec57ccd56fc95dac7ce5bb9d102c73a",
+    "source_bytes": 251569,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-005-8420961ddd9a5f04.webp",
+    "sha256": "8420961ddd9a5f046133c890b06950c363b6c08189fd2e88b72e0bd278144a7a",
+    "bytes": 146464,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221124_279/1669263214726hN7b8_JPEG/70399060415894301_2108169213.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221124_279/1669263214726hN7b8_JPEG/70399060415894301_2108169213.jpg",
+    "source_sha256": "b18169c5c5426d335df3fa313a08cc39e15455f656a1e16935b540712749defa",
+    "source_bytes": 259158,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-006-9eaa5cd0b2d201ea.webp",
+    "sha256": "9eaa5cd0b2d201ea7bfcf653690c067a88a5a305868c6c020d8f555a8b91f721",
+    "bytes": 127206,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221124_296/1669263214911gMdYa_JPEG/70399060606903038_1055125258.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221124_296/1669263214911gMdYa_JPEG/70399060606903038_1055125258.jpg",
+    "source_sha256": "0486b5df098b960ed24c7cfa3333cf9419a470aae9d0aee1fdf03d463aba54e3",
+    "source_bytes": 245242,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-007-bdee842136a18c9b.webp",
+    "sha256": "bdee842136a18c9b54847ed79fa098dc3ab59cb2b606561b3cb012838892d68c",
+    "bytes": 118786,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221124_161/1669263215701N2XBQ_JPEG/70399061401482636_1472174584.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221124_161/1669263215701N2XBQ_JPEG/70399061401482636_1472174584.jpg",
+    "source_sha256": "b39a02f2c427b1987fba96dad67a8dd752885db2b5efc2065d34ae3fd17a610b",
+    "source_bytes": 168620,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-008-136fc0b5986940a6.webp",
+    "sha256": "136fc0b5986940a69fca5f302528fdc5cd17a94e7a8ccd3e09de843ba9bc6dff",
+    "bytes": 70344,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 8,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20250924_30/1758677831478hK0vT_JPEG/74903146336973372_1779970108.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20250924_30/1758677831478hK0vT_JPEG/74903146336973372_1779970108.jpg",
+    "source_sha256": "f46cbb165782d734339adf77e62936a3609575f0e34e6798d964fefa027574ec",
+    "source_bytes": 128784,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261209T095409Z/tmp/7630803789/images/7630803789/chouxcandles-7630803789-009-562e028476578242.webp",
+    "sha256": "562e02847657824280ef03bf22911a4de126cf8b7bec8d090e2454c41f0cef67",
+    "bytes": 64406,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 9
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

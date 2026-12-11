@@ -56,7 +56,8 @@ naver-harvester published, and its 60 published products):
     sizes_by_owner / sizes_by_owner_unused (prepare's owner_sizes: the same entry's "sizes" block, the owner's word on
     how one product is sized: gender, read_as, same_as, size; 2026-11-25),
     photos_incomplete, reviews_none_chosen, reviews_cleaned (review_clean.py: kept, by grade, trimmed), measures_from_images / weights_bound / weights_unbound
-    (the stated weights bound per variant / variants left at the heaviest: _bound_weights) / description_images_missing / _stale / _failed / _partial (the category's
+    (the stated weights bound per variant / variants left at the heaviest: _bound_weights) / set_parts_sum (the
+    variants whose set weighs its parts' sum, they leave weights_bound / _unbound: _summed_notes) / description_images_missing / _stale / _failed / _partial (the category's
     description_images switch: the package fields the description states or its parts compose, in place of the
     category default; description_measures.py).
 
@@ -88,7 +89,7 @@ from description_measures import (COMPOSED, FIELDS, KEYS, LONG_UNITS, NUMBER_CON
                                   SOURCE, one_piece_weight,
                                   bands, bind_weights, check_pair_of, compose_by_count, composition_count, container_in,
                                   container_listed, distinct_weights, joined_lines, package_for, pair_weight,
-                                  product_over_package, profile_for, read_rows)
+                                  product_over_package, profile_for, read_rows, set_parts)
 from naver_variants import choose_variants
 from package_measures import (CategoryDefaultsInvalid, count_band, count_kind, current_bands, current_defaults,
                               default_field, default_kind, load_table, lofts, off_count, on_scale, pack_count, pack_of,
@@ -213,6 +214,10 @@ _UNNAMED_COLOUR_HELD = {"50002791"}
 _UNISEX_TITLE_OVER_ROW = {"50002791"}
 _BARE_CODE_RE = re.compile(r"^\s*[A-Za-z]{0,3}[-_ ]?\d{1,6}[A-Za-z]?\s*$")
 _COLOUR_AXIS_RE = re.compile(r"^(?:색상|컬러|칼라|color|colour)$", re.I)
+# a title offering N colours ("글로우캔들 - 4컬러") on a product with no option at all (2026-12-10, the Sculptural 100
+# review: Honey Flamingo 10525455038, Naver takes no colour, only a message to the seller): held choice_in_text_only.
+# The title and page title only: an OCR "6 color" row of a no-option product is a cross-sell (coasters 10394074368)
+_COLOURS_UNOFFERED_RE = re.compile(r"(?<![\d.])(?:[2-9]|1\d)\s*(?:컬러|칼라|색상|colou?rs?(?![a-z]))", re.I)
 _COLOUR_WORD_RE = re.compile(r"블랙|화이트|레드|블루|그레이|네이비|실버|골드|핑크|그린|옐로|오렌지|퍼플|브라운|베이지|민트|"
                              r"아이보리|카키|와인|black|white|red|blue|gray|grey|navy|silver|gold|pink|green", re.I)
 # An Amazon axis label of one kind over values of another ("Shaft Material" over "TALL LENGTH (PLUS 1 INCH)",
@@ -1546,7 +1551,8 @@ def options_and_variants(line: dict[str, Any], rules: ShopRules, key: str, cat: 
         # Naver's "배터리:내장배터리"); the note keeps its "N variants: values" text
         left_out_values = list(dict.fromkeys(_tidy(v) for r in all_rows if r not in rows for v in r["options"]))
     package = {p.get("variant_id"): p.get("fields") and current_defaults(
-        current_bands(on_scale(p["fields"]), line.get("specs") or {}, p.get("variant_id"), _measures_table()),
+        current_bands(_notice_template(on_scale(p["fields"]), key, line.get("specs") or {}, p.get("variant_id")),
+                      line.get("specs") or {}, p.get("variant_id"), _measures_table()),
         line.get("specs") or {}, p.get("variant_id"), _measures_table(), contents_kind,
         (line.get("listing") or {}).get("section"))
         for p in line.get("package") or []}
@@ -2008,6 +2014,43 @@ def _measures_table() -> dict[str, Any]:
     return table
 
 
+# Sellers whose product information notice is a copied template, its weight row no product's own (2026-12-10, the
+# Sculptural 100 review). AN.J (안제이, anj_artworks, channel 100242545) fills "생활화학제품에 관한 법률에 따른 표시사항
+# (중량·용량·매수·크기)" with 20g or 100g on every listing, the same HB21-26-1508 and "데일리소이왁스 / 프래그런스 오일":
+# 8079329522 (a 5.3x5.2x7.5 cm soy cat) said 20g; 8590981135's notice (20g) names another product ("빅 도트 튜브 캔들
+# 오브제 향초") for an 8x8 cm "묵직한" cake; 9359711957's notice says 100g, a template too, its page states no weight
+# (its [INFORMATION] block: colour, 6.5×8.4cm, scent; the "210g" of image 2 is a biscuit box, a prop of a styled
+# photo, not the candle: round 2). Both went to
+# the 60 g packing as an 80 g package. A notice weight of other sellers stands (101058047 6607234091: notice 20g, its
+# page "3.5cm X 4.8cm/20g"); the description's statements of these sellers stand too: only the notice is dropped.
+_NOTICE_TEMPLATE_CHANNELS = frozenset({"100242545"})
+
+
+def _notice_template(fields: dict[str, Any], key: str, specs: Mapping[str, Any],
+                     variant_id: str | None) -> dict[str, Any]:
+    """The variant's notice weights (`from: notice`) of a seller in _NOTICE_TEMPLATE_CHANNELS put back to the category
+    default of its row, the refused one in `contradiction` (`reason: notice_template`, as current_bands writes it);
+    any other key, field or a category without a row: unchanged."""
+    parts = key.split(":")
+    if len(parts) < 4 or parts[2] not in _NOTICE_TEMPLATE_CHANNELS:
+        return fields
+    names = [n for n in ("product_weight_g", "package_weight_g") if (f := fields.get(n)) and f.get("source") == "source_stated"
+             and f.get("from") == "notice"]
+    table = _measures_table()
+    category = str((specs.get("category") or {}).get("id"))
+    row = next((r for r in table.get("rows", []) if str(r["category_id"]) == category), None)
+    if not names or row is None:
+        return fields
+    name_of = {v.get("id"): v.get("name") for v in ((specs.get("options") or {}).get("variants") or [])}
+    kind = default_kind(row, specs.get("name"), name_of.get(variant_id), list(name_of.values()), specs.get("specs"))
+    out = dict(fields)
+    for name in names:
+        out[name] = {**default_field(row, kind, row_version(table, row), name),
+                     "contradiction": [{k: v for k, v in fields[name].items() if k != "also"}],
+                     "reason": "notice_template"}
+    return out
+
+
 # a contents line of the typed description that counts two or more candles: the seller's own set though its title says
 # only "선물 세트" (the measures row's seller_set refuses a bare 선물세트, one candle in a gift box). 2026-12-07, the full
 # Christmas job: Pepe Mood 5971861399 "구성 / 트리 캔들 2ea(레드, 그린) + 사용설명서 + ...", 5972841743 "틴케이스 캔들
@@ -2016,10 +2059,37 @@ _CONTENTS_CANDLES = re.compile(r"(?:캔들|초)\s*[2-9]\s*(?:ea|개|p|pcs)(?![A-
                                # two different candles joined in one contents line, "핑쿠베어 캔들+트리 캔들+카드"
                                # (2026-12-07, the review of the full Christmas job: Pepe Mood 11222645358, a bear and
                                # a tree candle a unit, in the description images only, read 2 pieces where 4 ship)
-                               r"|구성[^+]{0,40}?캔들\s*\+\s*[가-힣A-Za-z ]{1,15}캔들(?!\s*(?:설명|안내|사용|주의))", re.I)
+                               r"|구성[^+]{0,40}?캔들\s*\+\s*[가-힣A-Za-z ]{1,15}캔들(?!\s*(?:설명|안내|사용|주의))"
                                # only under a contents word (구성): "단품 ... 트리캔들 + 곰돌이캔들 세트" names another
                                # listing (Siwolhyang 9484993479); never "캔들+캔들 설명서" (the candle and its
                                # leaflet: Pepe Mood 7607664923)
+                               r"|구성(?:품)?\s*[:：/]?[ \t]*\n?[^+\n]{0,30}?(?:캔들|초)\s*([2-9])\s*종\s*[(（]([^()（）\n]+)[)）]"
+                               r"(?!\s*(?:중|택))", re.I)
+                               # a contents line counting N named candles, "구성 / 오브제캔들 3종(큐브, 오각뿔, 계단) +
+                               # 빈티지 영문 페이퍼 2장 + 상자포장" (2026-12-10, the Sculptural 100 review: Raon Mood
+                               # 6708429357, a gift set of three, was boxed as one figure); its N names listed
+                               # (_contents_candles), never one to pick ("3종(...) 중 택1")
+
+# a contents line another listing sells, named in this one's description (2026-12-10, the Sculptural 100 review: Pepe
+# Mood 4566936876, single figures to pick one, ends "선물세트로 구성한 제품도 있습니다 / (오브제캔들 3p + 윅디퍼 + ...)":
+# the set is its own listing 4564330932, whose "구성 / 오브제캔들 3p (...) + ..." stays a seller's set)
+# the cross-sell meaning only (round 2): never the pet-candle seller's "함께 사용할 수 있는 제품도 있죠" (10013800474)
+# nor an add-on purchase note ("캔들을 함께 구매 시 기본상자 안에 ...", 4826013542; "럭키캔들과 함께 구매하실 경우",
+# 11555226632)
+_OTHER_LISTING = re.compile(r"(?:세트|선물\s*세트)로\s*구성한\s*(?:제품|상품)도|(?:제품|상품)도\s*(?:있습니다|준비되어|판매)|"
+                            r"(?:함께|같이)\s*(?:보면|구매\s*하면)\s*좋은|추천\s*상품|관련\s*상품")
+
+
+def _contents_candles(text: str) -> re.Match[str] | None:
+    """The first _CONTENTS_CANDLES match whose own line and the line above name no other listing (_OTHER_LISTING)
+    and whose "N종(a, b, c)" names N; a refused match moves on to a real contents line further down."""
+    for m in _CONTENTS_CANDLES.finditer(text):
+        if m.group(1) and len([n for n in re.split(r"[,，/]", m.group(2)) if n.strip()]) != int(m.group(1)):
+            continue                                # "3종(큐브, 오각뿔)": a count its names do not make
+        end = text.find("\n", m.start())             # its own line whole, and the line above
+        if not _OTHER_LISTING.search("\n".join(text[:end if end >= 0 else len(text)].split("\n")[-2:])):
+            return m
+    return None
 
 
 def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str, Any]],
@@ -2043,7 +2113,7 @@ def _measures_kind(category_id: str, title: str | None, spec_rows: list[dict[str
             kind, text = kinds[0], f"every variant: {variant_names[0]}"[:80]
     seller_set = next((k for k in row.get("kinds") or [] if k.get("kind") == "seller_set"), None)
     if seller_set and (not kind or kind["kind"] != "seller_set") and description \
-            and (m := _CONTENTS_CANDLES.search(description)):
+            and (m := _contents_candles(description)):
         kind, text = dict(seller_set), description[max(0, m.start() - 30):m.end()].strip()[:80]
     if not kind:
         return None
@@ -2095,7 +2165,8 @@ def _off_count(ov: dict[str, Any], row: dict[str, Any], title: str,
 # 200 g and Santa Maria Novella's 540 g candle (13848389866) as 400 g. The packing added is the kind's own, the row's
 # package central less its product central (the owner's approved row: a figure 60 g, a mini 30 g, a taper 15 g, a
 # seller's set 150 g, a jar 100 g). A jar's or a seller's set's stated weight may be its wax or one of its parts, so
-# it only raises the package, never lowers it; a small jar's too (2026-12-08: 프레이 스몰자 "165g" is its wax).
+# it only raises the package, never lowers it; a small jar's too (2026-12-08: 프레이 스몰자 "165g" is its wax). A
+# complete sum of a set's parts is no part: it lowers it too (_parts_sum, 2026-12-10, the Sculptural 100 review).
 _RAISE_ONLY_KINDS = frozenset({"container", "small_jar", "seller_set"})
 _OWN_G = re.compile(r"(?<![\d.,])(\d{2,4})\s*g(?![a-zA-Z])")    # a variant's "460g", "캔들570g" (glued to Hangul)
 # a weight beside a gift or an add-on word is not the candle's ("왁스타블렛 30g 증정", "오일 10g 추가"; the review
@@ -2140,19 +2211,22 @@ def _sum_weight(text: str, lo: float, hi: float) -> float | None:
 
 def _jar_package(package: dict[str, Any], block: dict[str, Any], wax: float, words: list[str], lines: list[str],
                  packing: float, how: str, from_: str, limits: dict[str, tuple[float, float]],
-                 pieces: Sequence[tuple[float, str]] = ()) -> dict[str, Any] | None:
+                 pieces: Sequence[tuple[float, str]] = (), variant: str = "") -> dict[str, Any] | None:
     """The package of a candle in a vessel (jar_measures.package, the row's `vessel`, 2026-12-09): its weight, and its
     sides where they are the category's default; None when the wax is outside the block's limits or the package
     outside the row's band (the default stays)."""
-    made = jar_measures.package(block, wax, words, lines, packing, pieces)
+    made = jar_measures.package(block, wax, words, lines, packing, pieces, variant)
     if made is None or not limits["package_weight_g"][0] <= made["weight_g"] <= limits["package_weight_g"][1]:
         return None
     pkg, prod = package.get("package_weight_g") or {}, package.get("product_weight_g") or {}
     parts = {**made["parts"], "piece_from": from_}
-    jar_g = round(wax + made["parts"]["vessel_g"])        # the candle in its jar: pack_of adds it per piece
+    # the candle in its jar: pack_of adds it per piece; the wax a line labels beside the whole candle's weight
+    # (jar_measures.stated_whole, 2026-12-10, the Sculptural 100 review), else the one handed in
+    jar_g = round(made["parts"]["wax_g"] + made["parts"]["vessel_g"])
     out = {**package, "product_weight_g": {
         "value": {"min": jar_g, "max": jar_g}, "source": COMPOSED, "confidence": 2, "parts": parts,
-        "how": "the stated wax + its vessel (jar_measures)",
+        "how": "the whole candle's stated weight (jar_measures)" if "whole_g" in parts
+        else "the stated wax + its vessel (jar_measures)",
         "compared": {"value": (prod.get("value") or {}).get("max", prod.get("central")), "source": prod.get("source"),
                      "confidence": prod.get("confidence")}},
         "package_weight_g": {
@@ -2181,6 +2255,129 @@ def _wax_of(t: str, title: str, lines: list[str], lo: float, hi: float) -> tuple
     return (found.pop(), "jar_size_line") if len(found) == 1 else None
 
 
+# A seller's set weighs the sum of the parts its page weighs (2026-12-10, the Sculptural 100 review): Raon Mood's
+# "강아지+미니큐브 세트" over "무게(g) / • 강아지 ±90 / • 미니큐브 ±35" (7035020036) sat on the 400 g default, the pair
+# of Lazyscents bears (11915493428) on one bear's 39 g, Yeseoldam's "하트 캔들 2종 세트" (13800128701) on its
+# "개당54g". The parts a set holds (description_measures.set_parts' tables), from the first that names them: the
+# variant's own "A+B" value, the title's "+" chain, a contents line ("구성 / 오브제캔들 3종(큐브, 오각뿔, 계단) +
+# 빈티지 영문 페이퍼 2장 + 상자포장"); each named piece one part (its exact name first: "큐브" is not 미니큐브),
+# accessories skipped, a candle named but not weighed: no sum (a source naming no part, "2pSET+바구니포장", is
+# none). Without one, a seller's set alone: the table of
+# the "N종 세트" / "2p SET" count, else, when the set counts none, every part when no variant names one and no two
+# are sizes of one candle ("통통 트리캔들 소 / 대": 7300866710 picks one by its variant's "(소)"; Yeseoldam
+# 12665392988's two figures, "[일하기 싫은 루돌프] / 가로.. / 무게-35g"), else "개당" x the count. The variants
+# summed: notes set_parts_sum, and weights_bound / weights_unbound count only the others (_summed_notes).
+_SET_ACCESSORY = re.compile(r"코스터|받침|포장|페이퍼|카드|쇼핑백|바구니|모자|증정|박스|상자|설명서|리본|스티커|엽서|"
+                            r"택(?![가-힣])|머플러|성냥|라이터|심지|트레이|디퍼|도구")
+_SET_NORM = re.compile(r"[\s•·*\[\]()（）<>{}.,!~\-_/]|캔들|세트|셋트|candles?|sets?", re.I)
+_SET_COUNT = re.compile(r"(?<![\d+])([2-9])\s*(?:종|p|pcs|ea|개입?)\s*(?:구성\s*)?(?:세트|셋트|set)", re.I)
+_SET_SIZE = re.compile(r"(?:(?<=[\s가-힣])|^)(?:소|중|대|미니|빅|[SML])$", re.I)
+_SET_PLUS = re.compile(r"[가-힣A-Za-z)]\s*\+\s*[가-힣A-Za-z(]")
+_SET_JARS = frozenset({"container", "small_jar"})
+
+
+def _set_norm(text: str) -> str:
+    return _SET_NORM.sub("", text or "").lower()
+
+
+def _set_pieces(text: str) -> list[str]:
+    """A "+" list's pieces, a "N종(a, b, c)" piece as its named ones."""
+    out: list[str] = []
+    for piece in text.split("+"):
+        named = re.search(r"[(（]([^()（）]*,[^()（）]*)[)）]", piece)
+        out += [n.strip() for n in named.group(1).split(",") if n.strip()] if named else [piece.strip()]
+    return [p for p in out if p]
+
+
+def _set_sources(title: str, t: str, lines: list[str]) -> list[list[str]]:
+    """The pieces of each source naming them with a "+", in order: the variant's value, the title's chain (a piece
+    its 14 characters beside the "+"), a contents line (on a 구성 row or under one)."""
+    out: list[list[str]] = []
+    value = next((o for o in t.split(" / ") if _SET_PLUS.search(o)), None)
+    if value:
+        value = re.sub(r"^[A-Za-z가-힣]{0,3}\s*타입\s*/|^\s*세트\s*[:：]|[(（][^()（）]*[)）]", " ", value)
+        out.append(_set_pieces(value))
+    if _SET_PLUS.search(title or ""):
+        segs = title.split("+")
+        out.append([segs[0][-14:], *segs[1:-1], segs[-1][:14]])
+    for k, line in enumerate(lines):
+        if _SET_PLUS.search(line) and ("구성" in line[:line.find("+")] or k and lines[k - 1].strip() == "구성"):
+            out.append(_set_pieces(line.split("구성", 1)[-1] if "구성" in line[:line.find("+")] else line))
+            break
+    return out
+
+
+def _set_match(piece: str, table: list[dict[str, Any]], t: str) -> dict[str, Any] | None | bool:
+    """The table's part a piece names -> the part; True: an accessory (skipped); None: no part, no accessory. Its
+    whole name exactly, else the one name inside the piece (or the piece inside one name: "곰돌이" of "곰돌이 S"; of
+    two sizes the variant's: "통통 트리캔들 소" by "그린(소)"), else the one name's last word ("트리" of "레터링 트리
+    캔들" in "트리 캔들 선물세트")."""
+    p = _set_norm(piece)
+    names = [(_set_norm(part["name"]), part) for part in table]
+    if not p:
+        return True
+    exact = [part for n, part in names if n == p]
+    if len(exact) == 1:
+        return exact[0]
+    inside = [(n, part) for n, part in names if len(n) >= 2 and n in p]
+    inside = [(n, part) for n, part in inside if not any(n != m and n in m for m, _ in inside)]
+    if len(inside) == 1:
+        return inside[0][1]
+    around = [(n, part) for n, part in names if len(p) >= 2 and p in n]
+    if len(around) == 1:
+        return around[0][1]
+    sized = [part for n, part in around
+             if (size := n.replace(p, "", 1)) and re.search(rf"(?<![가-힣A-Za-z]){re.escape(size)}(?![가-힣A-Za-z])",
+                                                          t, re.I)]
+    if len(sized) == 1:
+        return sized[0]
+    if not inside and not around:
+        last = [part for part in table
+                if len(w := ([_set_norm(x) for x in part["name"].split() if _set_norm(x)] or [""])[-1]) >= 2 and w in p]
+        if len(last) == 1:
+            return last[0]
+    return True if not inside and not around and _SET_ACCESSORY.search(piece) else None
+
+
+def _sizes_of_one(table: list[dict[str, Any]]) -> bool:
+    """Two parts are sizes of one candle ("통통 트리캔들 소" / "통통 트리캔들 대", "곰돌이 S" / "곰돌이 L")."""
+    stems = [_SET_SIZE.sub("", part["name"].strip()).strip() for part in table if _SET_SIZE.search(part["name"].strip())]
+    return len(stems) != len(set(stems)) or any(_set_norm(s) == _set_norm(part["name"]) for s in stems for part in table)
+
+
+def _parts_sum(kind_name: str, title: str, t: str, texts: list[str], lines: list[str],
+               found: dict[str, Any]) -> tuple[float, list[dict[str, Any]], str] | None:
+    """A set's weight from its parts -> (g, the parts, how they were picked); None: no sum (see above)."""
+    tables = found["tables"]
+    for pieces in _set_sources(title, t, lines):        # the first source naming a part decides
+        named = False
+        for table in tables:
+            got = [_set_match(p, table, t) for p in pieces]
+            parts = [g for g in got if isinstance(g, dict)]
+            named = named or bool(parts)
+            if None not in got and len(parts) >= 2 and len({id(p) for p in parts}) == len(parts):
+                return sum(p["g"] for p in parts), parts, "named"
+        if named:
+            return None
+    if kind_name != "seller_set":
+        return None
+    named = any(_set_norm(part["name"]) in _set_norm(v) for table in tables for part in table for v in texts if v)
+    count = next((int(m.group(1)) for text in [title, *lines] if (m := _SET_COUNT.search(text or ""))), None)
+    if tables and not named:
+        sized = [table for table in tables if count and len(table) == count]
+        if sized:
+            return sum(p["g"] for p in sized[0]), sized[0], "count"
+        weights = {tuple(sorted(p["g"] for p in table)) for table in tables}
+        # every part only when the set counts none: a "2종 세트" over a table of three is not those three (summed
+        # only when the count matches the set, 2026-12-10, the Sculptural 100 review)
+        if len(weights) == 1 and not _sizes_of_one(tables[0]) and not count:
+            return sum(p["g"] for p in tables[0]), tables[0], "every_part"
+    if not tables and count and len(found["each"]) == 1:
+        g = found["each"][0]
+        return g * count, [{"name": f"each of {count}", "g": g, "quote": f"개당{g:g}g"}] * count, "each"
+    return None
+
+
 def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, texts: list[str],
                        limits: dict[str, tuple[float, float]], lines: list[str] | None = None) -> None:
     """Each variant's default package weight -> the seller's weight plus the kind's packing (source composed): the
@@ -2194,6 +2391,11 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
     loose = [w for w in ov.get("stated_g") or [] if w > 0 and lo <= w <= hi]
     block, lines = row.get("vessel") or {}, list(lines or [])
     specs = [f"{r.get('label_ko') or ''} {r.get('value_ko') or ''}" for r in ov.get("specs") or [] if isinstance(r, dict)]
+    # a set's parts summed, packed as a seller's set (_parts_sum, 2026-12-10, the Sculptural 100 review)
+    set_kind = next((k for k in row.get("kinds") or [] if k.get("kind") == "seller_set"), None)
+    set_packing = float(default_field(row, set_kind, version, "package_weight_g")["central"]
+                        - default_field(row, set_kind, version, "product_weight_g")["central"]) if set_kind else 0.0
+    set_found = set_parts(lines, (lo, hi)) if set_kind and not _sum_weight(title, lo, hi) else None
     for v, t in zip(ov["variants"], texts):
         package = v.get("package") or {}
         pkg, prod = package.get("package_weight_g") or {}, package.get("product_weight_g") or {}
@@ -2212,13 +2414,37 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         # (a wax outside the vessel's limits: the code review 2026-12-09)
         jar_packing = block["kinds"][kind_name] if jar else packing
         own = prod.get("source") in ("source_stated", SOURCE, COMPOSED) and "value" in prod
+        summed_set = _parts_sum(kind_name, title, t, texts, lines, set_found) \
+            if set_found and not packed and not jar and kind_name not in _SET_JARS else None
+        if summed_set and lo <= summed_set[0] <= hi and (not own or summed_set[0] >= prod["value"]["max"]) \
+                and limits["package_weight_g"][0] <= round(summed_set[0] + set_packing) \
+                <= limits["package_weight_g"][1]:
+            # a complete sum of the set's parts: its weight, lower than the default too (never one of its parts,
+            # the reason a set's stated weight only raises its package)
+            g, set_list, how = summed_set
+            g = int(g) if float(g).is_integer() else g
+            made = round(g + set_packing)
+            sum_parts = {"piece_g": g, "packing_g": round(set_packing), "kind": kind_name or None,
+                         "piece_from": "parts_sum",
+                         "set_parts": [{"name": p["name"], "g": p["g"], "quote": p["quote"][:80]} for p in set_list],
+                         "picked_by": how}
+            v["package"] = {**package, "product_weight_g": {
+                "value": {"min": g, "max": g}, "source": COMPOSED, "confidence": 2, "parts": sum_parts,
+                "how": "the sum of the set's parts the page weighs",
+                "compared": {"value": (prod.get("value") or {}).get("max", prod.get("central")),
+                             "source": prod.get("source"), "confidence": prod.get("confidence")}},
+                "package_weight_g": {
+                "value": {"min": made, "max": made}, "source": COMPOSED, "confidence": 2, "parts": sum_parts,
+                "how": "the set's parts summed + a seller's set's packing (the row's package less its product central)",
+                "compared": {"value": pkg["central"], "source": "category_default", "confidence": 1}}}
+            continue
         if packed and not own and (piece := _pack_piece_g(t, title, lo, hi)
                                    or (_wax_of(t, title, lines, lo, hi) if jar else None)) and packing >= 0:
             # the piece's weight is the product's, so pack_of multiplies the piece and not the default (2026-12-09)
             g, where = piece
             made = round(g + packing)
             boxed = _jar_package(package, block, g, words, lines, jar_packing, "the pack's piece: its wax + its vessel + "
-                                 "the kind's packing (jar_measures)", where, limits) if jar else None
+                                 "the kind's packing (jar_measures)", where, limits, variant=t) if jar else None
             if boxed:
                 v["package"] = boxed
             elif limits["package_weight_g"][0] <= made <= limits["package_weight_g"][1]:
@@ -2265,7 +2491,7 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
                                  "the kind's packing (jar_measures)", str(from_), limits,
                                  [(float(w.group(1)), part) for part in m.group(0).split("+")
                                   if (w := re.search(r"(\d{2,4})\s*g", part))]
-                                 if from_ == "title_sum" and (m := _SUM_G.search(title)) else ())
+                                 if from_ == "title_sum" and (m := _SUM_G.search(title)) else (), t)
             if boxed:
                 if boxed["package_weight_g"]["value"]["max"] != pkg["central"]:
                     v["package"] = boxed
@@ -2485,7 +2711,9 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
     taken: dict[str, int] = {}
     texts = [" / ".join(v.get("options_ko") or []) for v in ov["variants"]]
     counts = _off_count(ov, row, title, texts)
-    binding, bind_notes = _bound_weights(ov, facts, profile, row, title)
+    # a piece category's size words name its sizes ("소 : 170", "Small" over "중량 : 약 50g"; 2026-12-10, the Sculptural
+    # 100 review): description_measures.bind_weights(sizes=True); golf's S / M / L never do
+    binding, bind_notes = _bound_weights(ov, facts, profile, row, title, sizes=str(category_id) in PIECE_G)
     for k, v in enumerate(ov["variants"]):
         if not v.get("package"):
             continue
@@ -2495,6 +2723,8 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
              "bound": {key: b[key] for key in ("by", "label", "weights", "confidence")}}
         if str(category_id) in PIECE_G and facts_v is facts:
             facts_v = one_piece_weight(facts)        # several weights not bound: parts, shapes, other sizes
+        if str(category_id) in PIECE_G:
+            facts_v = _pack_piece_facts(facts_v, row, title, v)
         weight_band = count_band(row, counts.get(id(v)))
         text = " ".join(v["options_ko"])
         own = [int(m.group(1)) for m in _PIECES_RE.finditer(text) if band[0] <= int(m.group(1)) <= band[1]]
@@ -2532,6 +2762,7 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
                   typed_lines + [f"{r.get('label') or ''} {r.get('value') or ''}" for r in spec_rows_raw]
                   + [r if isinstance(r, str) else r[0] for rows in images for r in rows
                      if isinstance(r, str) or r[1] >= NUMBER_CONF])
+    bind_notes = _summed_notes(ov, binding, _stated_said(facts, row) if bind_notes else "", bind_notes)
     # the note counts the fields as they now stand: a statement refused for the count or above the package is back
     taken = {name: n for name in FIELDS if (n := sum((v.get("package") or {}).get(name, {}).get("source")
                                                      in (SOURCE, COMPOSED) for v in ov["variants"]))}
@@ -2541,8 +2772,23 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
         f"{n} {c}/{len(ov['variants'])}" for n, c in sorted(taken.items()))}] + bind_notes
 
 
+def _pack_piece_facts(facts: dict[str, Any], row: dict[str, Any], title: str, v: dict[str, Any]) -> dict[str, Any]:
+    """A piece's "23g x 7" on a pack of 7 is the piece (2026-12-10, the Sculptural 100 review: Honey Flamingo
+    8895581188 "5735 리필용 캔들 (7개입)", "중량:23gX7개입", was 161 g x 7 again in pack_of): when every stated
+    product weight's count (`times`, read_rows) is the variant's pack count, each weight / its count. A "30g×7개입"
+    without a pack count in the title or options (12282463203) keeps its 210."""
+    weights = facts.get("product_weights") or []
+    if not weights or not all(f.get("times") for f in weights):
+        return facts
+    got = pack_count(row, title, " / ".join(v.get("options_ko") or []))
+    if not got or got[0] < 2 or got[1].startswith("title ") and _after_a_gift(title, got[1][len("title "):]) \
+            or any(f["times"] != got[0] for f in weights):
+        return facts
+    return {**facts, "product_weights": [{**f, "g": f["g"] / f["times"]} for f in weights]}
+
+
 def _bound_weights(ov: dict[str, Any], facts: dict[str, Any], profile: Any, row: dict[str, Any],
-                   title: str) -> tuple[list[dict[str, Any]] | None, list[dict[str, str]]]:
+                   title: str, sizes: bool = False) -> tuple[list[dict[str, Any]] | None, list[dict[str, str]]]:
     """The stated weights bound to the variants (description_measures.bind_weights, 2026-11-27: Titleist 7115158598
     gave its six Players 5 bags the Sport bag's 2.6 kg) -> (per variant, notes). Only without a profile (a set's
     weight is composed), with two variants or more and two different stated weights in the field's band; a variant
@@ -2555,22 +2801,61 @@ def _bound_weights(ov: dict[str, Any], facts: dict[str, Any], profile: Any, row:
     stated = distinct_weights(facts, band)
     if len(stated) < 2:
         return None, []
-    said = ", ".join(str(g) for g in stated)
-    binding = bind_weights(facts, [v.get("options_ko") or [] for v in ov["variants"]], title, band)
+    binding = bind_weights(facts, [v.get("options_ko") or [] for v in ov["variants"]], title, band, sizes)
+    return binding, _binding_notes(binding, _stated_said(facts, row))
+
+
+def _stated_said(facts: dict[str, Any], row: dict[str, Any]) -> str:
+    """The distinct stated weights in the row's product band, as the binding notes say them ("55, 83")."""
+    band = bands(row.get("plausible"), None)["product_weight_g"]
+    return ", ".join(str(g) for g in distinct_weights(facts, band))
+
+
+def _binding_notes(binding: list[dict[str, Any]] | None, said: str,
+                   summed: frozenset[int] = frozenset()) -> list[dict[str, str]]:
+    """The notes weights_bound / weights_unbound of a binding (None: none bound), the `summed` variants' (their set's
+    parts summed, _summed_notes) left out; n stays every variant."""
     if binding is None:
-        return None, [{"code": "weights_unbound", "detail": f"stated {said} g: none bound to a variant"}]
+        return [{"code": "weights_unbound", "detail": f"stated {said} g: none bound to a variant"}]
     n = len(binding)
+    kept = [b for k, b in enumerate(binding) if k not in summed]
     got: dict[tuple[int, str], int] = {}
-    for b in binding:
+    for b in kept:
         if b["g"] is not None:
             got[(round(b["g"]), b["by"])] = got.get((round(b["g"]), b["by"]), 0) + 1
     notes = [{"code": "weights_bound", "detail": f"{sum(got.values())}/{n} variants: " + ", ".join(
-        f"{g} x{c} {by}" for (g, by), c in got.items())}]
-    left = [b["by"] for b in binding if b["g"] is None]
+        f"{g} x{c} {by}" for (g, by), c in got.items())}] if got or not summed else []
+    left = [b["by"] for b in kept if b["g"] is None]
     if left:
         notes.append({"code": "weights_unbound", "detail": f"{len(left)}/{n} variants keep the heaviest of "
                       f"{said} g: " + ", ".join(f"{by} x{left.count(by)}" for by in dict.fromkeys(left))})
-    return binding, notes
+    return notes
+
+
+def _summed_notes(ov: dict[str, Any], binding: list[dict[str, Any]] | None, said: str,
+                  notes: list[dict[str, str]]) -> list[dict[str, str]]:
+    """The notes as the values stand after _packed_from_piece (2026-12-10, the Sculptural 100 review: 7927964854 said
+    "weights_bound 100/100 variants: 45 x72 title_model, 65 x28" over its 110 g sums): a variant whose set's parts
+    were summed (`piece_from` parts_sum) leaves weights_bound / weights_unbound, and the note set_parts_sum says
+    "N/M variants <sum> g (<picked_by>)" per sum."""
+    sums: dict[tuple[float, str], int] = {}
+    summed = set()
+    for k, v in enumerate(ov["variants"]):
+        parts = ((v.get("package") or {}).get("product_weight_g") or {}).get("parts")   # golf's: a list of clubs
+        if isinstance(parts, dict) and parts.get("piece_from") == "parts_sum":
+            summed.add(k)
+            sums[(parts["piece_g"], str(parts.get("picked_by")))] = sums.get(
+                (parts["piece_g"], str(parts.get("picked_by"))), 0) + 1
+    if not summed:
+        return notes
+    n = len(ov["variants"])
+    kept = [c for c in notes if c["code"] not in ("weights_bound", "weights_unbound")]
+    bound = [c for c in notes if c["code"] in ("weights_bound", "weights_unbound")]
+    # none bound ("stated 55, 83 g: none bound to a variant"): the note stays while a variant is not summed
+    rebound = [] if not bound else _binding_notes(binding, said, frozenset(summed)) if binding is not None \
+        else bound if len(summed) < n else []
+    return kept + rebound + [{"code": "set_parts_sum", "detail": ", ".join(
+        f"{c}/{n} variants {g:g} g ({how})" for (g, how), c in sums.items())}]
 
 
 def _split_joined(ov: dict[str, Any], asian: bool = False) -> None:
@@ -3401,7 +3686,7 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
     contents_text = "\n".join([(details.get("description") or {}).get("text") or ""]
                               + [r for rows in image_rows(images_text if current(images_text, line) else None)
                                  for r in rows])
-    contents_kind = "seller_set" if cat.kind_attribute and _CONTENTS_CANDLES.search(contents_text) else None
+    contents_kind = "seller_set" if cat.kind_attribute and _contents_candles(contents_text) else None
     ov = options_and_variants(line, rules, key, cat, owner_drop=owner_variants, contents_kind=contents_kind)
     if (ov.get("by_owner") or {}).get("left_out"):
         notes.append({"code": "variants_left_out_by_owner", "detail": ov["by_owner"]["left_out"][:300]})
@@ -3631,6 +3916,16 @@ def prepare(collected: CollectedLine, rules: ShopRules, run: str, line_no: int,
         # "Standard" variant; held, to collect again
         held.append({"code": "options_lost", "detail": f"the details' option groups {', '.join(lost)[:120]}; the page "
                                                          "answer has none"})
+    if cat.free_choices and not lost and not details.get("has_options") and not any(
+            page_options.get(k) for k in ("option_groups", "variants", "simple_options", "text_options")) \
+            and (offered := _COLOURS_UNOFFERED_RE.search(" ".join(filter(None, (details.get("name"),
+                                                                              details.get("page_title")))))):
+        # the title offers N colours, no option chooses one (2026-12-10, the Sculptural 100 review: Honey Flamingo
+        # 10525455038 "글로우캔들 - 4컬러"): one variant would ship an unchosen colour; the choice is the buyer's
+        # message to the seller, which we cannot send. Candles only (free_choices: the storefront's choices are the
+        # variants); golf's "전 3색상" titles are not touched
+        held.append({"code": "choice_in_text_only", "detail": f"the title offers {offered.group(0)!r}, no option "
+                                                               "chooses one"})
     if not specs.get("is_complete", True):
         held.append({"code": "specs_folded", "detail": f"상품정보 left folded: {len(specs.get('specs') or [])} rows"})
     delivery = specs.get("delivery") or details.get("delivery") or {}

@@ -1,0 +1,1853 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 55341,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240717_46/1721146658204rgaRK_PNG/tmp5759659202560810478.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "siwolhyang",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "HANDMADE SCENTED / CANDLE",
+       "y": 290
+      },
+      {
+       "conf": 0.99,
+       "text": "our / motto / is to / present you a 1 / fragrant day.",
+       "y": 378
+      },
+      {
+       "conf": 0.945,
+       "text": "we make / handmade / scented  / candles",
+       "y": 408
+      },
+      {
+       "conf": 0.846,
+       "text": "with natural / wax  / and / high / quality / fragrance oil.",
+       "y": 441
+      },
+      {
+       "conf": 0.958,
+       "text": "SINCE 2018",
+       "y": 525
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 2663887,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240717_206/1721146658383rCgrJ_PNG/tmp4662812608537633909.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "siwolhyang",
+       "y": 213
+      },
+      {
+       "conf": 0.952,
+       "text": "콩에서 추출한 식물성 원료 소이왁스(NO 파라핀)",
+       "y": 644
+      },
+      {
+       "conf": 0.977,
+       "text": "벌집에서추출한 비즈(밀랍)왁스",
+       "y": 769
+      },
+      {
+       "conf": 0.974,
+       "text": "프리미엄 향수에 쓰이는 높은 등급의 고급",
+       "y": 901
+      },
+      {
+       "conf": 0.962,
+       "text": "프래그런스오일(프탈레이트 FREE)",
+       "y": 957
+      },
+      {
+       "conf": 0.999,
+       "text": "안전기준 적합 확인을 완료한 믿을 수 있는 제품",
+       "y": 1085
+      },
+      {
+       "conf": 0.991,
+       "text": "왁스 최대치의 향료를 넣어 풍부한 발향",
+       "y": 1213
+      },
+      {
+       "conf": 0.971,
+       "text": "주문 후 즉시 제작하는1:1 오더메이드",
+       "y": 1343
+      },
+      {
+       "conf": 0.994,
+       "text": "모든 제품 추가 비용 없이 개별 선물포장",
+       "y": 1475
+      },
+      {
+       "conf": 0.902,
+       "text": "made sceny",
+       "y": 1743
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 1148357,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_99/1712726843823uhJLG_JPEG/tmp4587985104932790055.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.971,
+       "text": "HAPPY BIRTHDAY",
+       "y": 376
+      },
+      {
+       "conf": 0.946,
+       "text": "To.",
+       "y": 432
+      },
+      {
+       "conf": 0.944,
+       "text": "Hap / Py",
+       "y": 540
+      },
+      {
+       "conf": 0.929,
+       "text": "mess",
+       "y": 565
+      },
+      {
+       "conf": 0.803,
+       "text": "birth - / day / Dear",
+       "y": 622
+      },
+      {
+       "conf": 0.906,
+       "text": "you.",
+       "y": 709
+      },
+      {
+       "conf": 0.938,
+       "text": "to this earth Every flower is a s",
+       "y": 921
+      },
+      {
+       "conf": 0.994,
+       "text": "aint contrasting colors along",
+       "y": 942
+      },
+      {
+       "conf": 0.965,
+       "text": "Their elegance and delicate",
+       "y": 957
+      },
+      {
+       "conf": 0.936,
+       "text": "ilaration. This is often why flor",
+       "y": 974
+      },
+      {
+       "conf": 0.963,
+       "text": "speclal people in our lives, an",
+       "y": 992
+      },
+      {
+       "conf": 0.945,
+       "text": "iving the flowers is priceless Scen.",
+       "y": 1008
+      },
+      {
+       "conf": 0.962,
+       "text": "he spirit, colors bring beauty to the sor",
+       "y": 1025
+      },
+      {
+       "conf": 0.934,
+       "text": "rs are people, people are flowers, flowers also",
+       "y": 1042
+      },
+      {
+       "conf": 0.956,
+       "text": "and emotions Therefore. poets use the image",
+       "y": 1062
+      },
+      {
+       "conf": 0.987,
+       "text": "king aesthetic, especially in love One day you",
+       "y": 1078
+      },
+      {
+       "conf": 0.974,
+       "text": "see that all along you were blooming One of",
+       "y": 1094
+      },
+      {
+       "conf": 0.972,
+       "text": "things about flowers is their beauiful reserve.",
+       "y": 1114
+      }
+     ],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1630943,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_54/1712727437294gJYnR_JPEG/tmp2014727227092292446.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "HAPPY BIRTHDAY",
+       "y": 544
+      },
+      {
+       "conf": 0.81,
+       "text": "To.",
+       "y": 585
+      },
+      {
+       "conf": 0.961,
+       "text": "owers are a gift to this earth Every lower is a soul blossoming",
+       "y": 991
+      },
+      {
+       "conf": 0.929,
+       "text": "nature. They paint contrasting colors along the ground and",
+       "y": 1005
+      },
+      {
+       "conf": 0.974,
+       "text": "ing joy to many. Their elegance and delicate touches have us",
+       "y": 1022
+      },
+      {
+       "conf": 0.957,
+       "text": "in awe and exhilaration This is often why flowers are seen as",
+       "y": 1039
+      },
+      {
+       "conf": 0.969,
+       "text": "ing gifts for the special people in our lives, and the reaction",
+       "y": 1053
+      },
+      {
+       "conf": 0.94,
+       "text": "he person receiving the flowers is priceless Scents of flowers",
+       "y": 1068
+      },
+      {
+       "conf": 0.969,
+       "text": "to comfort the spirit, colors bring beauty to the soul, will",
+       "y": 1084
+      },
+      {
+       "conf": 0.945,
+       "text": "energy. Flowers are people, people are fowers, flowers also",
+       "y": 1100
+      },
+      {
+       "conf": 0.967,
+       "text": "personalities and emotions Therefore, poets use the image",
+       "y": 1118
+      },
+      {
+       "conf": 0.962,
+       "text": "wers as a striking aesthetic, especially in love One day you",
+       "y": 1134
+      },
+      {
+       "conf": 0.945,
+       "text": "ook back and see that all along you were blooming One of",
+       "y": 1147
+      },
+      {
+       "conf": 0.966,
+       "text": "ost attractive things about lowers is their beautiful reserve",
+       "y": 1167
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1916843,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_103/17127274374637RP2s_JPEG/tmp7718298488997564195.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.674,
+       "text": "pple pue",
+       "y": 43
+      },
+      {
+       "conf": 0.607,
+       "text": "omematt",
+       "y": 59
+      },
+      {
+       "conf": 0.794,
+       "text": "Chocotale chap",
+       "y": 131
+      },
+      {
+       "conf": 0.58,
+       "text": "sonde",
+       "y": 144
+      },
+      {
+       "conf": 0.518,
+       "text": "veqn",
+       "y": 171
+      },
+      {
+       "conf": 0.91,
+       "text": "femon poppy",
+       "y": 294
+      },
+      {
+       "conf": 0.929,
+       "text": "cake",
+       "y": 319
+      },
+      {
+       "conf": 0.764,
+       "text": "e4.00",
+       "y": 335
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1993263,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_46/17127276708339iv9d_JPEG/tmp8570476949108843840.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.807,
+       "text": "pple pie",
+       "y": 134
+      },
+      {
+       "conf": 0.71,
+       "text": "homemade",
+       "y": 151
+      },
+      {
+       "conf": 0.912,
+       "text": "Chocolale chp",
+       "y": 238
+      },
+      {
+       "conf": 0.698,
+       "text": "Monde",
+       "y": 255
+      },
+      {
+       "conf": 0.868,
+       "text": "C8.80",
+       "y": 268
+      },
+      {
+       "conf": 0.622,
+       "text": "1egan",
+       "y": 286
+      },
+      {
+       "conf": 0.983,
+       "text": "femon poppy",
+       "y": 430
+      },
+      {
+       "conf": 0.961,
+       "text": "cake",
+       "y": 461
+      },
+      {
+       "conf": 0.779,
+       "text": "c4.00",
+       "y": 480
+      },
+      {
+       "conf": 0.835,
+       "text": "love / love.",
+       "y": 907
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1530777,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_8/1712727437140OvBtU_JPEG/tmp5901013554335184050.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.919,
+       "text": "Birthday! / Date.",
+       "y": 294
+      },
+      {
+       "conf": 0.969,
+       "text": "HAPPY BIRTHDAY",
+       "y": 331
+      },
+      {
+       "conf": 0.664,
+       "text": "Tb.",
+       "y": 373
+      },
+      {
+       "conf": 0.94,
+       "text": "youh:",
+       "y": 552
+      },
+      {
+       "conf": 0.651,
+       "text": "1.1oj Aluo",
+       "y": 627
+      },
+      {
+       "conf": 0.963,
+       "text": "gift to this earth Every lower is a soul blossoming",
+       "y": 862
+      },
+      {
+       "conf": 0.956,
+       "text": "y paint contrasting colors along the ground and",
+       "y": 877
+      },
+      {
+       "conf": 0.983,
+       "text": "any. Their elegance and delicate touches have us",
+       "y": 895
+      },
+      {
+       "conf": 0.962,
+       "text": "xhilaration. This is often why lowers are seen as",
+       "y": 911
+      },
+      {
+       "conf": 0.956,
+       "text": "the special people in our lives, and the reaction",
+       "y": 926
+      },
+      {
+       "conf": 0.954,
+       "text": "ceiving the fowers is priceless. Scents of flowers",
+       "y": 945
+      },
+      {
+       "conf": 0.983,
+       "text": "the spirit, colors bring beauty to the soul, will",
+       "y": 961
+      },
+      {
+       "conf": 0.977,
+       "text": "ers are people, people are flowers, lowers also",
+       "y": 979
+      },
+      {
+       "conf": 0.975,
+       "text": "s and emotions. Therefore, poets use the image",
+       "y": 997
+      },
+      {
+       "conf": 0.97,
+       "text": "riking aesthetic, especially in love. One day you",
+       "y": 1014
+      },
+      {
+       "conf": 0.952,
+       "text": "d see that all along you were blooming One of",
+       "y": 1029
+      },
+      {
+       "conf": 0.942,
+       "text": "e things about lowers is their beautiful reserve.",
+       "y": 1049
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1592899,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_16/1712727438370PDj6N_JPEG/tmp2838579183809972878.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.955,
+       "text": "Can i take you / out on a date?",
+       "y": 0
+      },
+      {
+       "conf": 0.964,
+       "text": "Love has *aught us that / consist in gazing",
+       "y": 516
+      },
+      {
+       "conf": 0.953,
+       "text": "love doe / zut in looking outward",
+       "y": 546
+      },
+      {
+       "conf": 0.985,
+       "text": "at each ot / he same direction.",
+       "y": 566
+      },
+      {
+       "conf": 0.999,
+       "text": "together",
+       "y": 584
+      },
+      {
+       "conf": 0.602,
+       "text": "OVC / love",
+       "y": 817
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1366022,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_298/17127276955011t9vf_JPEG/tmp8835777415119594637.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "at",
+       "y": 504
+      },
+      {
+       "conf": 0.986,
+       "text": "azing",
+       "y": 518
+      },
+      {
+       "conf": 0.88,
+       "text": "Itward",
+       "y": 548
+      },
+      {
+       "conf": 0.971,
+       "text": "ion.",
+       "y": 573
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1782718,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_270/1712727719204e3bDb_JPEG/tmp6251042220880534904.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.938,
+       "text": "femon poppy",
+       "y": 117
+      },
+      {
+       "conf": 0.898,
+       "text": "cake",
+       "y": 142
+      },
+      {
+       "conf": 0.812,
+       "text": "4.0",
+       "y": 159
+      },
+      {
+       "conf": 0.901,
+       "text": "ove",
+       "y": 751
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1015668,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_158/1712727437038xlzBr_JPEG/tmp5661434693958528645.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "Dale.",
+       "y": 191
+      },
+      {
+       "conf": 0.997,
+       "text": "APPY BIRTHDAY",
+       "y": 245
+      },
+      {
+       "conf": 0.895,
+       "text": "To.",
+       "y": 307
+      },
+      {
+       "conf": 0.94,
+       "text": "Hap / Py",
+       "y": 423
+      },
+      {
+       "conf": 0.93,
+       "text": "birth- / day / Dear",
+       "y": 516
+      },
+      {
+       "conf": 0.919,
+       "text": "you.",
+       "y": 611
+      },
+      {
+       "conf": 0.945,
+       "text": "th. Every flower is a sol",
+       "y": 841
+      },
+      {
+       "conf": 0.956,
+       "text": "asting colors along t",
+       "y": 863
+      },
+      {
+       "conf": 0.985,
+       "text": "gance and delicate t",
+       "y": 883
+      },
+      {
+       "conf": 0.965,
+       "text": "This is often why flow",
+       "y": 900
+      },
+      {
+       "conf": 0.962,
+       "text": "eople in our lives, ant",
+       "y": 918
+      },
+      {
+       "conf": 0.958,
+       "text": "lowers is priceless Scen.",
+       "y": 936
+      },
+      {
+       "conf": 0.98,
+       "text": "colors bring beauty to the",
+       "y": 955
+      },
+      {
+       "conf": 0.958,
+       "text": "ple, people are flowers, flowers also",
+       "y": 974
+      },
+      {
+       "conf": 0.989,
+       "text": "ions Therefore, poets use the image",
+       "y": 991
+      },
+      {
+       "conf": 0.952,
+       "text": "etic, especially in love One day you",
+       "y": 1013
+      },
+      {
+       "conf": 0.952,
+       "text": "ll along you were blooming One of",
+       "y": 1030
+      },
+      {
+       "conf": 0.955,
+       "text": "out flowers is their beautiful reserve.",
+       "y": 1050
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1602731,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_196/17127274378549YKma_JPEG/tmp4189939527780643514.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "love does not consist in gazing / Love has taught us that",
+       "y": 484
+      },
+      {
+       "conf": 0.769,
+       "text": "HAPPY BIR / HD",
+       "y": 525
+      },
+      {
+       "conf": 0.811,
+       "text": "T. / at each other but in looking outward / together in the same direction.",
+       "y": 523
+      },
+      {
+       "conf": 0.775,
+       "text": "$",
+       "y": 589
+      },
+      {
+       "conf": 0.565,
+       "text": "birer",
+       "y": 612
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1296384,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_106/171272773974603CX2_JPEG/tmp1545627439599491733.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.588,
+       "text": "ULle",
+       "y": 130
+      },
+      {
+       "conf": 0.769,
+       "text": "hay",
+       "y": 885
+      },
+      {
+       "conf": 0.944,
+       "text": "ness",
+       "y": 922
+      },
+      {
+       "conf": 0.926,
+       "text": "loving gifts for the s / bring joy to many.",
+       "y": 1047
+      },
+      {
+       "conf": 0.869,
+       "text": "flowers as a / have personalities / Their elegance",
+       "y": 1127
+      },
+      {
+       "conf": 0.931,
+       "text": "is / and",
+       "y": 1203
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1541752,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_191/1712727437242QErIb_JPEG/tmp1113063380574194941.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "love does not consist in gazing / Love has taught us that",
+       "y": 272
+      },
+      {
+       "conf": 0.98,
+       "text": "at each other but in looking outward / together in the same direction.",
+       "y": 303
+      },
+      {
+       "conf": 0.779,
+       "text": "mess / 01",
+       "y": 709
+      },
+      {
+       "conf": 0.88,
+       "text": "soul,",
+       "y": 822
+      },
+      {
+       "conf": 0.88,
+       "text": "the / reserve.",
+       "y": 841
+      },
+      {
+       "conf": 0.936,
+       "text": "One",
+       "y": 854
+      },
+      {
+       "conf": 0.982,
+       "text": "this / is their beautiful",
+       "y": 863
+      },
+      {
+       "conf": 0.9,
+       "text": "They / the",
+       "y": 938
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 962471,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_16/1712727438072DPUiO_JPEG/tmp1861325264299720766.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.802,
+       "text": "NIGHT / GOO:I",
+       "y": 415
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1524605,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_40/171272750473801VPt_JPEG/tmp8963507282182986750.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.926,
+       "text": "C400",
+       "y": 0
+      },
+      {
+       "conf": 0.843,
+       "text": "love",
+       "y": 312
+      },
+      {
+       "conf": 0.813,
+       "text": "→",
+       "y": 484
+      },
+      {
+       "conf": 0.699,
+       "text": "OVC",
+       "y": 1094
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 849188,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230729_100/1690561810209QLTSe_JPEG/tmp2651163797058349418.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 982456,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230729_219/1690561810217jbwgY_JPEG/tmp987805113507017711.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1068395,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_135/1712727586528UeRgm_JPEG/tmp5530963163889801237.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.903,
+       "text": "TLMES",
+       "y": 281
+      },
+      {
+       "conf": 0.785,
+       "text": "LAT / ROLL",
+       "y": 378
+      },
+      {
+       "conf": 0.972,
+       "text": "I LOVE YOU",
+       "y": 1133
+      },
+      {
+       "conf": 0.864,
+       "text": "%s your day, / Date.",
+       "y": 1226
+      },
+      {
+       "conf": 0.977,
+       "text": "njoy your Birthday!",
+       "y": 1242
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 203137,
+   "height": 1079,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240410_277/1712727644096otxL0_JPEG/1712727643623.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "SIWOLHYANG",
+       "y": 8
+      },
+      {
+       "conf": 0.997,
+       "text": "SIWOLHYANG",
+       "y": 87
+      },
+      {
+       "conf": 0.999,
+       "text": "SIWOLHYANG",
+       "y": 166
+      },
+      {
+       "conf": 0.998,
+       "text": "SIWOLHYANG",
+       "y": 244
+      },
+      {
+       "conf": 0.947,
+       "text": "Your day s fragrant",
+       "y": 538
+      },
+      {
+       "conf": 0.93,
+       "text": "siwolhyahg",
+       "y": 629
+      },
+      {
+       "conf": 0.883,
+       "text": "Our / motto is tu",
+       "y": 732
+      },
+      {
+       "conf": 0.958,
+       "text": "fragrant day. / scented / present / you a",
+       "y": 751
+      },
+      {
+       "conf": 0.791,
+       "text": "wax / and high / candle! / with / make handmade",
+       "y": 786
+      },
+      {
+       "conf": 0.98,
+       "text": "natural / soy",
+       "y": 810
+      },
+      {
+       "conf": 0.927,
+       "text": "aality fragrance oll.",
+       "y": 821
+      }
+     ],
+     "y0": 0,
+     "y1": 1079
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 1306677,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240717_175/1721146717081sT7a9_PNG/tmp8043562339772534239.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "SCENT LIST",
+       "y": 60
+      },
+      {
+       "conf": 0.999,
+       "text": "유칼립투스",
+       "y": 144
+      },
+      {
+       "conf": 0.966,
+       "text": "Lemon, Floral Ozone Accord",
+       "y": 216
+      },
+      {
+       "conf": 0.984,
+       "text": "Lily,Cotton / Blossom, / Coumarin",
+       "y": 262
+      },
+      {
+       "conf": 0.963,
+       "text": "Oakmoss, / Eucalyptus, / Pine",
+       "y": 309
+      },
+      {
+       "conf": 0.912,
+       "text": "나무가 우거진 / 청명한숲 / 숲 속에 있는 것 같이",
+       "y": 352
+      },
+      {
+       "conf": 0.942,
+       "text": "기분을 맑고 상쾌하게 ㅎ / 해주는 향",
+       "y": 396
+      },
+      {
+       "conf": 0.999,
+       "text": "라임바질만다린",
+       "y": 478
+      },
+      {
+       "conf": 0.925,
+       "text": "Lime, / , Mandarin",
+       "y": 545
+      },
+      {
+       "conf": 0.999,
+       "text": "White / Thyme,Basil",
+       "y": 594
+      },
+      {
+       "conf": 0.988,
+       "text": "Oakmoss",
+       "y": 638
+      },
+      {
+       "conf": 0.988,
+       "text": "상큼한 라임과 / 만다린,독특한 바질향이",
+       "y": 684
+      },
+      {
+       "conf": 0.986,
+       "text": "어우러져 생기 넘치는 느낌의 시트러스 향",
+       "y": 727
+      },
+      {
+       "conf": 1.0,
+       "text": "잉글리쉬페어앤프리지아",
+       "y": 806
+      },
+      {
+       "conf": 0.983,
+       "text": "Pear, / Bergamot, Rose",
+       "y": 879
+      },
+      {
+       "conf": 0.961,
+       "text": "Oud, / Quince, Berry / Blossom",
+       "y": 925
+      },
+      {
+       "conf": 0.985,
+       "text": "Vetiver, Musk, Vanilla",
+       "y": 966
+      },
+      {
+       "conf": 0.994,
+       "text": "잘익은 / 배의 달달함과 프리지아의 / 싱그러운",
+       "y": 1011
+      },
+      {
+       "conf": 0.97,
+       "text": "플로럴 / 향이 / 조화를 이루는 깨끗한 향",
+       "y": 1062
+      },
+      {
+       "conf": 1.0,
+       "text": "피오니",
+       "y": 1137
+      },
+      {
+       "conf": 0.985,
+       "text": "White Citrus, Pink Peony",
+       "y": 1205
+      },
+      {
+       "conf": 0.969,
+       "text": "Muguet, Ylang, / Rose, Raspberry",
+       "y": 1254
+      },
+      {
+       "conf": 0.967,
+       "text": "Maple Leaves, / Balsam",
+       "y": 1299
+      },
+      {
+       "conf": 0.996,
+       "text": "소담한 / 핑크빛 / 작약을 / 연상시키는 은은하고",
+       "y": 1345
+      },
+      {
+       "conf": 0.998,
+       "text": "우아한 / 여성스러운 플로럴 향",
+       "y": 1390
+      },
+      {
+       "conf": 1.0,
+       "text": "화이트머스크",
+       "y": 1465
+      },
+      {
+       "conf": 0.949,
+       "text": "Lemon, White( / Orchid",
+       "y": 1537
+      },
+      {
+       "conf": 0.965,
+       "text": "Carnation, / Night Jasmine",
+       "y": 1585
+      },
+      {
+       "conf": 0.998,
+       "text": "Almond Blossom",
+       "y": 1629
+      },
+      {
+       "conf": 0.971,
+       "text": "Musk, Oakmoss",
+       "y": 1675
+      },
+      {
+       "conf": 0.87,
+       "text": "부드러운 / 머스크 형 / 향이 따뜻하고 포근한 느낌",
+       "y": 1719
+      },
+      {
+       "conf": 0.951,
+       "text": "을 주는 중성적인 / 파우더리 향",
+       "y": 1762
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 825939,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240717_180/1721146717067nwdVj_PNG/tmp270441581435882113.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.957,
+       "text": "Package - box",
+       "y": 74
+      },
+      {
+       "conf": 0.687,
+       "text": "wiwolhyang",
+       "y": 162
+      },
+      {
+       "conf": 0.842,
+       "text": "siwolhyar",
+       "y": 276
+      },
+      {
+       "conf": 0.584,
+       "text": "언니 / 시월향 / Yrur tay is thegearl",
+       "y": 311
+      },
+      {
+       "conf": 0.714,
+       "text": "항상",
+       "y": 327
+      },
+      {
+       "conf": 0.686,
+       "text": "siwolhyang / xisothya",
+       "y": 367
+      },
+      {
+       "conf": 1.0,
+       "text": "기본 패키지는 선물박스 포장이에요",
+       "y": 554
+      },
+      {
+       "conf": 0.951,
+       "text": "Package - bag",
+       "y": 698
+      },
+      {
+       "conf": 0.947,
+       "text": "hyang",
+       "y": 764
+      },
+      {
+       "conf": 0.999,
+       "text": "필요하시면 추가상품에서",
+       "y": 768
+      },
+      {
+       "conf": 1.0,
+       "text": "구매해주세요",
+       "y": 819
+      },
+      {
+       "conf": 1.0,
+       "text": "종이봉투|종이쇼핑백",
+       "y": 925
+      },
+      {
+       "conf": 0.963,
+       "text": "12*22*6cm 18*23*9cm",
+       "y": 968
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 411378,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240717_151/1721146717104UFobq_PNG/tmp9033730999248360697.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "안전기준 / 안전확인대상생활화학제품 표시사항",
+       "y": 53
+      },
+      {
+       "conf": 0.994,
+       "text": "확인",
+       "y": 67
+      },
+      {
+       "conf": 0.949,
+       "text": "신고번호: HB21-26-1472 품목: 초 용도: 방향용 제형: 연소형 제조연월:",
+       "y": 213
+      },
+      {
+       "conf": 0.989,
+       "text": "별도표기 중량:상세페이지참고 제조자,주소,연락처:시월향,경기도 고양시",
+       "y": 254
+      },
+      {
+       "conf": 0.98,
+       "text": "일산동구 백석로 119 백송마을 211동 1502호,010-7340-6066",
+       "y": 297
+      },
+      {
+       "conf": 0.993,
+       "text": "제품명:시월향 소이캔들(유칼립투스)",
+       "y": 380
+      },
+      {
+       "conf": 0.994,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 422
+      },
+      {
+       "conf": 0.987,
+       "text": "알레르기물질 리모넷,벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 465
+      },
+      {
+       "conf": 0.998,
+       "text": "기타물질1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 507
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 546
+      },
+      {
+       "conf": 0.999,
+       "text": "제품명:시월향 소이캔들(라임바질)",
+       "y": 629
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 674
+      },
+      {
+       "conf": 0.998,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,알파-이소",
+       "y": 717
+      },
+      {
+       "conf": 0.999,
+       "text": "메칠이오논,하이드록시시트로넬알,헥실신남알",
+       "y": 758
+      },
+      {
+       "conf": 0.965,
+       "text": "제품명:시월향 소이캔들(잉글리쉬)",
+       "y": 842
+      },
+      {
+       "conf": 0.992,
+       "text": "사용물질:주요물질 소이왁스,향료(부틸페닐메칠프로피오날 등)",
+       "y": 882
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 부틸페닐메칠프로피오날",
+       "y": 927
+      },
+      {
+       "conf": 0.979,
+       "text": "제품명:시월향 소이캔들(피오니)",
+       "y": 1010
+      },
+      {
+       "conf": 0.994,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 1052
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,이소유제놀,",
+       "y": 1093
+      },
+      {
+       "conf": 0.999,
+       "text": "제라니올",
+       "y": 1133
+      },
+      {
+       "conf": 0.999,
+       "text": "제품명:시월향 소이캔들(머스크)",
+       "y": 1218
+      },
+      {
+       "conf": 0.993,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 1262
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 1305
+      },
+      {
+       "conf": 0.988,
+       "text": "기타물질 1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 1346
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 1386
+      },
+      {
+       "conf": 0.995,
+       "text": "제품명:시월향 필라캔들(유칼립투스)",
+       "y": 1472
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 1512
+      },
+      {
+       "conf": 0.986,
+       "text": "알레르기물질:리모넷,벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 1555
+      },
+      {
+       "conf": 0.994,
+       "text": "기타물질:1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 1600
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 1638
+      },
+      {
+       "conf": 0.988,
+       "text": "제품명:시월향 필라캔들(라임바질)",
+       "y": 1724
+      },
+      {
+       "conf": 0.988,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 1766
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,알파-이소",
+       "y": 1809
+      },
+      {
+       "conf": 0.999,
+       "text": "메칠이오논,하이드록시시트로넬알,헥실신남알",
+       "y": 1849
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 425726,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240717_13/1721146717116fKFJn_PNG/tmp1169894710787880057.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "제품명:시월향 필라캔들(잉글리쉬)",
+       "y": 29
+      },
+      {
+       "conf": 0.99,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(부틸페닐메칠프로피오",
+       "y": 69
+      },
+      {
+       "conf": 0.998,
+       "text": "날등)",
+       "y": 109
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 부틸페닐메칠프로피오날",
+       "y": 153
+      },
+      {
+       "conf": 0.963,
+       "text": "제품명:시월향 필라캔들(피오니)",
+       "y": 237
+      },
+      {
+       "conf": 0.993,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 277
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,이소유제놀,",
+       "y": 320
+      },
+      {
+       "conf": 0.999,
+       "text": "제라니올",
+       "y": 360
+      },
+      {
+       "conf": 0.967,
+       "text": "제품명:시월향 필라캔들(머스크)",
+       "y": 447
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 488
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 533
+      },
+      {
+       "conf": 0.998,
+       "text": "기타물질1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 574
+      },
+      {
+       "conf": 0.992,
+       "text": "[g]-2-벤조피란",
+       "y": 613
+      },
+      {
+       "conf": 1.0,
+       "text": "사용방법",
+       "y": 694
+      },
+      {
+       "conf": 0.952,
+       "text": "-심지를 5mm이하로 잘라 연소시켜 주시오.",
+       "y": 737
+      },
+      {
+       "conf": 0.992,
+       "text": "사용상 주의사항",
+       "y": 821
+      },
+      {
+       "conf": 0.963,
+       "text": "-불에 타지 않는 초 받침대를 사용하시오.",
+       "y": 865
+      },
+      {
+       "conf": 0.996,
+       "text": "-반려동물 및 어린이의 손이 닿지 않는 곳에 보관해 주시오.",
+       "y": 903
+      },
+      {
+       "conf": 0.959,
+       "text": "-용기를 던지거나 떨어뜨리지 마시오.",
+       "y": 949
+      },
+      {
+       "conf": 0.977,
+       "text": "-화재의 위험이 있으니 취침 및 부재시에는 반드시 불을 꺼주시오.",
+       "y": 990
+      },
+      {
+       "conf": 0.995,
+       "text": "-사용시 충분한 환기를 해주시고 용도 이외에는 사용하지 마시오.",
+       "y": 1029
+      },
+      {
+       "conf": 0.994,
+       "text": "피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.",
+       "y": 1074
+      },
+      {
+       "conf": 1.0,
+       "text": "응급처치",
+       "y": 1155
+      },
+      {
+       "conf": 0.985,
+       "text": "-내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시오.",
+       "y": 1197
+      },
+      {
+       "conf": 0.996,
+       "text": "-피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 1241
+      },
+      {
+       "conf": 0.994,
+       "text": "연번 / 확인항목 / 단위 / 확인기준 / 확인결과 / 판정 / 비고",
+       "y": 1361
+      },
+      {
+       "conf": 0.918,
+       "text": "납(1) / mg/kg / 600 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1403
+      },
+      {
+       "conf": 1.0,
+       "text": "1",
+       "y": 1420
+      },
+      {
+       "conf": 0.995,
+       "text": "(함유)",
+       "y": 1430
+      },
+      {
+       "conf": 0.92,
+       "text": "2 / 폼알데하이드 / mg/kg / 12 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1462
+      },
+      {
+       "conf": 0.986,
+       "text": "(함유)",
+       "y": 1489
+      },
+      {
+       "conf": 0.909,
+       "text": "3 / 글리옥살 / mg/kg / 30 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1520
+      },
+      {
+       "conf": 0.995,
+       "text": "(함유)",
+       "y": 1547
+      },
+      {
+       "conf": 0.944,
+       "text": "함유금지물질 / mg/kg / 비함유 / 비함유 / 적합 / 비함유·비사용",
+       "y": 1578
+      },
+      {
+       "conf": 0.991,
+       "text": "4 / 확약서제출",
+       "y": 1595
+      },
+      {
+       "conf": 0.959,
+       "text": "5 / 함량제한물질(사용물질) / 해당없음 / 해당없음 / 해당없음 / 비함유·비사용",
+       "y": 1636
+      },
+      {
+       "conf": 0.99,
+       "text": "확약서제출",
+       "y": 1660
+      },
+      {
+       "conf": 0.995,
+       "text": "[안전확인대상생활화학제품 안전기준 적합확인 완료]",
+       "y": 1726
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 194604,
+   "height": 908,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240717_258/1721146717087j9DOb_PNG/tmp6721056066463552773.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "배송/교환/반품 안내",
+       "y": 37
+      },
+      {
+       "conf": 0.967,
+       "text": "소이캔들은 직사광선,온도나 습도 등 환경요인에 매우 민감합니다.캔들",
+       "y": 126
+      },
+      {
+       "conf": 0.983,
+       "text": "표면이 매끄럽지 않거나 수축 또는 갈라지거나 이슬이 맺히거나,용기와",
+       "y": 173
+      },
+      {
+       "conf": 0.993,
+       "text": "왁스 사이가 들뜨거나 캔들이 하얗게 변하는 등의 현상이 나타날 수 있습",
+       "y": 217
+      },
+      {
+       "conf": 0.972,
+       "text": "니다.또한 화이트 컬러 캔들의 경우 향료에 따라 시간이 지나면서 변색이",
+       "y": 263
+      },
+      {
+       "conf": 0.984,
+       "text": "될 수 있습니다.이런 점들은 불량이 아니라 보조제 등의 화학성분이 들어",
+       "y": 309
+      },
+      {
+       "conf": 0.988,
+       "text": "가지 않은 소이캔들의 자연스러운 특성이므로 참고해주세요.",
+       "y": 356
+      },
+      {
+       "conf": 0.997,
+       "text": "시월향 캔들은 주문 후 제작하는 오더메이드 방식으로 일반적으로 주문",
+       "y": 445
+      },
+      {
+       "conf": 0.957,
+       "text": "후 발송까지 약 3일 정도 소요됩니다(주말 및 공휴일 제외).",
+       "y": 491
+      },
+      {
+       "conf": 0.988,
+       "text": "대량주문은 제작시간이 더 소요되므로 필요하신 날로부터 최소한 2-3주",
+       "y": 541
+      },
+      {
+       "conf": 0.997,
+       "text": "전 여유있게 문의 및 주문 부탁드립니다.최대한 안전하고 빠르게 받아보",
+       "y": 586
+      },
+      {
+       "conf": 0.966,
+       "text": "실 수 있도록 노력하니 조금만 기다려주세요.",
+       "y": 628
+      },
+      {
+       "conf": 0.986,
+       "text": "제품 파손이나 오배송인 경우에는 제품을 받으신 즉시 연락주시면 빠르게",
+       "y": 678
+      },
+      {
+       "conf": 0.998,
+       "text": "처리 도와드리겠습니다.",
+       "y": 721
+      }
+     ],
+     "y0": 0,
+     "y1": 908
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  }
+ ],
+ "key": "chouxcandles:naver:100212142:10189893297",
+ "links_sha256": "7fab830c071201c259a4bc18e6b0f6ba3f271adf9c5a4c789512e68289bffd00",
+ "product_id": "10189893297",
+ "seconds": 46.0,
+ "skipped": []
+}

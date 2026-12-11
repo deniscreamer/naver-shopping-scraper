@@ -1,0 +1,1940 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 43257,
+   "height": 336,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230508_147/1683542584787PzWwi_PNG/SE-986c8097-53fc-4864-9aad-40f8a7aa4a3e.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 98
+      },
+      {
+       "conf": 0.973,
+       "text": "When candle meets art",
+       "y": 198
+      }
+     ],
+     "y0": 0,
+     "y1": 336
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2632154,
+   "height": 1497,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_232/1683600180569f4WaA_PNG/SE-7943bc0b-9a28-4013-97bf-3ac25af3899c.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "공간의 분위기를 바꾸는 그림 한 점.",
+       "y": 92
+      },
+      {
+       "conf": 0.986,
+       "text": "작은 그림이라도 그 존재감은 우리의 관심을 끌고",
+       "y": 252
+      },
+      {
+       "conf": 0.986,
+       "text": "크고 작은 영감과 즐거움을 주기도 하는데요.",
+       "y": 304
+      },
+      {
+       "conf": 0.961,
+       "text": "버미어는 그러한 경험을 제공하고자 만들어진 브랜드입니다.",
+       "y": 407
+      },
+      {
+       "conf": 0.987,
+       "text": "천연재료를 사용하여 수작업으로 제작되는 버미어 캔들은",
+       "y": 512
+      },
+      {
+       "conf": 0.988,
+       "text": "다양한 크기와 디자인으로 신선한 볼거리를 제공하고",
+       "y": 565
+      },
+      {
+       "conf": 0.976,
+       "text": "캔들에 함유된 섬세하고 풍부한 향이",
+       "y": 617
+      },
+      {
+       "conf": 0.97,
+       "text": "일상에 따스함과 마음의 여유를 선사합니다.",
+       "y": 668
+      },
+      {
+       "conf": 0.971,
+       "text": "소소한 행복을 전하는 Vermeer.",
+       "y": 824
+      },
+      {
+       "conf": 0.944,
+       "text": "뜻밖의 변화와 즐거움을 느껴보세요",
+       "y": 922
+      }
+     ],
+     "y0": 0,
+     "y1": 1497
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 223407,
+   "height": 663,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230512_13/1683892372641R6jYf_PNG/SE-4eb4d018-a960-4510-917b-4da419756248.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "Unique & Sentimental Gift",
+       "y": 73
+      },
+      {
+       "conf": 0.998,
+       "text": "for Loved Ones",
+       "y": 169
+      },
+      {
+       "conf": 0.99,
+       "text": "소중한 분께 전하는 특별한 선물",
+       "y": 412
+      },
+      {
+       "conf": 0.982,
+       "text": "버미어에서 구매하시는 모든 캔들은 Vermeer 기프트 박스에 담아드립니다.",
+       "y": 555
+      }
+     ],
+     "y0": 0,
+     "y1": 663
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 12963520,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230503_10/1683114496113snye3_PNG/BB7E7E72-D017-4DC2-9ADE-7CD16BF559DD.PNG",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 283
+      },
+      {
+       "conf": 0.664,
+       "text": "Ge-bee / Decorative sculptural candles",
+       "y": 425
+      },
+      {
+       "conf": 0.946,
+       "text": "and finest quality fragrance oil",
+       "y": 460
+      },
+      {
+       "conf": 0.999,
+       "text": "Vermeer",
+       "y": 901
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 12481190,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230503_290/1683114508070D5w8U_PNG/76DD0E6D-E742-444D-8963-EEB6714C6874.PNG",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 287
+      },
+      {
+       "conf": 0.956,
+       "text": "Decorative sculptural candles",
+       "y": 423
+      },
+      {
+       "conf": 0.896,
+       "text": "Gentlyhand-poured and soented with allnatural soybeeswar",
+       "y": 436
+      },
+      {
+       "conf": 0.931,
+       "text": "and fnmest quality fragrance oil",
+       "y": 456
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 602
+      },
+      {
+       "conf": 0.999,
+       "text": "Verm",
+       "y": 714
+      },
+      {
+       "conf": 0.616,
+       "text": "(1",
+       "y": 953
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 13027644,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230503_15/1683114518818eA2zQ_PNG/73760E4D-C653-4C48-A09D-EE904E5147B9.PNG",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 162
+      },
+      {
+       "conf": 0.823,
+       "text": "Gentyhand-uredadsnted wthallnturlsoybeeswax / Decorative sculptural candles",
+       "y": 314
+      },
+      {
+       "conf": 0.908,
+       "text": "and finest qualiy fragrance oil",
+       "y": 350
+      },
+      {
+       "conf": 0.953,
+       "text": "vermeel",
+       "y": 461
+      },
+      {
+       "conf": 0.794,
+       "text": "Iehen candle mpls",
+       "y": 516
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 11457686,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230503_133/1683114534150zkvYV_PNG/C76C6DEA-1ED5-4F68-A0FB-8681A2390BBF.PNG",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 378
+      },
+      {
+       "conf": 0.994,
+       "text": "Decorative sculptural candles",
+       "y": 519
+      },
+      {
+       "conf": 0.846,
+       "text": "Gentyhand-poredad sented withallnaturalsoybeeswar",
+       "y": 533
+      },
+      {
+       "conf": 0.973,
+       "text": "and finest quality fragrance oil",
+       "y": 553
+      },
+      {
+       "conf": 0.757,
+       "text": "ermee",
+       "y": 911
+      },
+      {
+       "conf": 0.999,
+       "text": "Vermeer",
+       "y": 1389
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 15301381,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230503_262/1683114542431W1Kde_PNG/7B3C021A-B611-4EEB-B20C-09CC563E83F7.PNG",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 121
+      },
+      {
+       "conf": 0.829,
+       "text": "Geyhand-oured nscented withallnaturalsoybeeswar / Decorative sculptural candles",
+       "y": 282
+      },
+      {
+       "conf": 0.95,
+       "text": "and fmest quality fragrance oil",
+       "y": 322
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 672
+      },
+      {
+       "conf": 0.813,
+       "text": "When candle meets urd",
+       "y": 724
+      },
+      {
+       "conf": 0.922,
+       "text": "Vermeer",
+       "y": 853
+      },
+      {
+       "conf": 0.833,
+       "text": "Verme",
+       "y": 923
+      },
+      {
+       "conf": 0.986,
+       "text": "er'",
+       "y": 960
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 11692700,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230503_172/1683114573938KTxEE_PNG/CC2EA4D6-88A6-4B54-8CC3-75E1982FBD32.PNG",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 282
+      },
+      {
+       "conf": 0.976,
+       "text": "Decorative sculptural candes",
+       "y": 420
+      },
+      {
+       "conf": 0.766,
+       "text": "Vermeer / Getyhand-rddscntedwalltralsoybeeswx",
+       "y": 432
+      },
+      {
+       "conf": 0.93,
+       "text": "and finest quality fragrance oil",
+       "y": 452
+      },
+      {
+       "conf": 0.701,
+       "text": "When cande meeds ard",
+       "y": 471
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 703
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1914313,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230810_53/1691663961478sI0Qr_JPEG/IMG_4484.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "ermeer",
+       "y": 809
+      },
+      {
+       "conf": 0.993,
+       "text": "Vermeer",
+       "y": 997
+      },
+      {
+       "conf": 0.865,
+       "text": "leer",
+       "y": 1095
+      },
+      {
+       "conf": 0.942,
+       "text": "ermo / ermeer",
+       "y": 1152
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2570789,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240113_210/1705145683175vYmUD_JPEG/IMG_0547.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 412
+      },
+      {
+       "conf": 0.612,
+       "text": "Van",
+       "y": 683
+      },
+      {
+       "conf": 0.771,
+       "text": "S",
+       "y": 1344
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 14099168,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250604_275/1749026302941i2AAu_PNG/2.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.866,
+       "text": "1eer",
+       "y": 790
+      },
+      {
+       "conf": 0.575,
+       "text": "1ee",
+       "y": 1040
+      },
+      {
+       "conf": 0.866,
+       "text": "meels arl",
+       "y": 1089
+      },
+      {
+       "conf": 0.623,
+       "text": "plie dis",
+       "y": 1227
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 1336
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2992975,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240113_57/1705145683032c9zlA_JPEG/IMG_0505.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.93,
+       "text": "ermeer / ermeer / Vermeer / ermeer",
+       "y": 15
+      },
+      {
+       "conf": 0.987,
+       "text": "ermeer",
+       "y": 198
+      },
+      {
+       "conf": 0.961,
+       "text": "ermeer / Vermeer / Vermeer / ermeer",
+       "y": 689
+      },
+      {
+       "conf": 0.916,
+       "text": "ermeer",
+       "y": 841
+      },
+      {
+       "conf": 0.997,
+       "text": "ermeer",
+       "y": 1214
+      },
+      {
+       "conf": 0.879,
+       "text": "Vermee / ermeer / Vermee!",
+       "y": 1326
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 19077040,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250604_172/1749026303103ogVp0_PNG/1.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "Vermeer / Vermeer",
+       "y": 238
+      },
+      {
+       "conf": 0.946,
+       "text": "Vermeer / Vermee",
+       "y": 579
+      },
+      {
+       "conf": 0.917,
+       "text": "lermeer / Vermeer",
+       "y": 909
+      },
+      {
+       "conf": 0.762,
+       "text": "Vermeer / Vermee",
+       "y": 1114
+      },
+      {
+       "conf": 0.758,
+       "text": "ermeer / Vermeer",
+       "y": 1285
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 10789836,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230810_239/1691663963781JJloc_PNG/3FC1941F-4324-4273-ACEF-1CA498042350.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Vermeer",
+       "y": 1247
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 11943382,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230810_120/1691663963095xMdQl_PNG/D7D17629-A61A-4F62-AB1C-0A34022FC265.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.5,
+       "text": "untt",
+       "y": 432
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 901
+      },
+      {
+       "conf": 0.982,
+       "text": "vermeercandle.co.kr",
+       "y": 1046
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 79173,
+   "height": 567,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_220/16839716455643pTjq_PNG/rose.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Coral",
+       "y": 58
+      },
+      {
+       "conf": 1.0,
+       "text": "코랄",
+       "y": 203
+      },
+      {
+       "conf": 0.893,
+       "text": "Dimensions / 10 x 9 cm",
+       "y": 384
+      },
+      {
+       "conf": 0.568,
+       "text": "Weight / 460 / 8",
+       "y": 456
+      }
+     ],
+     "y0": 0,
+     "y1": 567
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 15548993,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_30/1683971748974HcsE8_PNG/E27F57DA-A2E6-41E7-864F-F774D90949D9.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.746,
+       "text": "Lermneer",
+       "y": 499
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 1585
+      },
+      {
+       "conf": 0.951,
+       "text": "When candle meels art",
+       "y": 1649
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 9973120,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_291/1683971731359HMuOE_PNG/483A9A62-9594-485A-823A-D27F5F868F48.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 1150
+      },
+      {
+       "conf": 0.977,
+       "text": "When candle meels art",
+       "y": 1228
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 13447380,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_74/1683971747464CbXsq_PNG/4318C7E5-6703-4734-8D0D-21A88D917594.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.553,
+       "text": "pom",
+       "y": 1482
+      },
+      {
+       "conf": 0.598,
+       "text": "→ / Signet Classics",
+       "y": 1567
+      },
+      {
+       "conf": 0.944,
+       "text": "When candle meets ard",
+       "y": 1662
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 8274808,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_29/1683971737490sB6gx_PNG/A6B95E46-F5DC-479B-9BB0-7529039D6018.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.72,
+       "text": "Vamear",
+       "y": 1026
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 1600
+      },
+      {
+       "conf": 0.958,
+       "text": "When candle meels art",
+       "y": 1662
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 9722670,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_110/1683971732864g7BHO_PNG/00FC9909-A548-43A1-9A40-7F8D16D5499A.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "Vermeer",
+       "y": 654
+      },
+      {
+       "conf": 0.998,
+       "text": "C",
+       "y": 781
+      },
+      {
+       "conf": 0.875,
+       "text": "Qu",
+       "y": 1253
+      },
+      {
+       "conf": 0.66,
+       "text": "Dor",
+       "y": 1443
+      },
+      {
+       "conf": 0.856,
+       "text": "ITRODYCTION BY EDN",
+       "y": 1482
+      },
+      {
+       "conf": 0.737,
+       "text": "NL",
+       "y": 1586
+      },
+      {
+       "conf": 0.976,
+       "text": "ermeer",
+       "y": 1613
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 14382193,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_265/1683971745638ok6qW_PNG/F6B901BA-6B7A-4FE2-B690-27FDDC851FCA.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.68,
+       "text": "Vemnnees",
+       "y": 641
+      },
+      {
+       "conf": 0.82,
+       "text": "2",
+       "y": 1072
+      },
+      {
+       "conf": 0.557,
+       "text": "o",
+       "y": 1080
+      },
+      {
+       "conf": 0.745,
+       "text": "dw",
+       "y": 1094
+      },
+      {
+       "conf": 0.983,
+       "text": "^",
+       "y": 1129
+      },
+      {
+       "conf": 0.68,
+       "text": "4",
+       "y": 1197
+      },
+      {
+       "conf": 0.806,
+       "text": "ON",
+       "y": 1200
+      },
+      {
+       "conf": 0.544,
+       "text": "Pu",
+       "y": 1222
+      },
+      {
+       "conf": 0.906,
+       "text": "Vermeer",
+       "y": 1610
+      },
+      {
+       "conf": 0.865,
+       "text": "Whew candle meeld art",
+       "y": 1658
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 11716715,
+   "height": 1754,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_23/1683971744567euhvb_PNG/EC326BF2-0386-4A3A-AA4E-3479FB4FD4BE.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.939,
+       "text": "THE SECRET RHONDA BYRNE ",
+       "y": 1403
+      },
+      {
+       "conf": 0.89,
+       "text": "M3HLLVW",
+       "y": 1467
+      },
+      {
+       "conf": 0.935,
+       "text": "Tbe IRAVELER'S GIFT ANDY ANDREWS",
+       "y": 1525
+      },
+      {
+       "conf": 0.681,
+       "text": "dON",
+       "y": 1600
+      },
+      {
+       "conf": 0.615,
+       "text": "IdV",
+       "y": 1623
+      },
+      {
+       "conf": 0.936,
+       "text": "vermeer",
+       "y": 1660
+      }
+     ],
+     "y0": 0,
+     "y1": 1754
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 12501894,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_259/1683971743525s8JII_PNG/B8EB9237-5360-47CF-9DB8-27A0C6D7B673.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.783,
+       "text": "Vermneer",
+       "y": 1009
+      },
+      {
+       "conf": 0.519,
+       "text": "O",
+       "y": 1215
+      },
+      {
+       "conf": 0.899,
+       "text": "THE SECRET RHONDA BYRNE S",
+       "y": 1384
+      },
+      {
+       "conf": 0.797,
+       "text": "ER'SGIFT / ANDYANDREW",
+       "y": 1483
+      },
+      {
+       "conf": 0.58,
+       "text": "N / ANVT180",
+       "y": 1548
+      },
+      {
+       "conf": 0.679,
+       "text": "VI",
+       "y": 1553
+      },
+      {
+       "conf": 0.992,
+       "text": "Vermeer",
+       "y": 1579
+      },
+      {
+       "conf": 0.647,
+       "text": "Wheu",
+       "y": 1652
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 14540420,
+   "height": 1503,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_190/1683971735408FRJC9_PNG/6B22C1FB-532B-4EC6-99BF-1C767CF67F3B.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Vermeer",
+       "y": 1394
+      },
+      {
+       "conf": 0.861,
+       "text": "When candle meels art",
+       "y": 1447
+      }
+     ],
+     "y0": 0,
+     "y1": 1503
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 10327705,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230513_248/16839717402628YmS4_PNG/A5739558-C969-4C78-8F79-C103A4B7F858.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "RME",
+       "y": 113
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 1583
+      },
+      {
+       "conf": 0.928,
+       "text": "When candle meels art",
+       "y": 1643
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 14231308,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230810_210/1691664053028sKtNN_PNG/3214395B-5F64-49A4-8D16-5E8B02FC9A55.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.684,
+       "text": "Maimo",
+       "y": 1317
+      },
+      {
+       "conf": 0.613,
+       "text": "Massums",
+       "y": 1440
+      },
+      {
+       "conf": 0.883,
+       "text": "SriypleC",
+       "y": 1458
+      },
+      {
+       "conf": 0.678,
+       "text": "Toacker",
+       "y": 1500
+      },
+      {
+       "conf": 0.873,
+       "text": "Zacker",
+       "y": 1519
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 1619
+      },
+      {
+       "conf": 0.93,
+       "text": "When candle meels art",
+       "y": 1666
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 46064,
+   "height": 203,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_70/1683604629912qbpI4_PNG/SE-37556985-5a13-4b6c-a08c-a2bed8d6b7bc.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Ingredient",
+       "y": 60
+      }
+     ],
+     "y0": 0,
+     "y1": 203
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 268134,
+   "height": 477,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_235/1683604232362RbVUh_PNG/SE-d7b698de-3922-4d6f-9921-32404dd8a9df.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.972,
+       "text": "콩에서 추출된 오일이 주성분인 소이확스와",
+       "y": 57
+      },
+      {
+       "conf": 0.963,
+       "text": "벌집을 녹여 만든 / 천연 비즈왁스로 만들어집니다.",
+       "y": 118
+      },
+      {
+       "conf": 0.99,
+       "text": "파라핀, / 강도보강제, / 수축방지제 등의 화학성분을 첨가하지 않으며",
+       "y": 233
+      },
+      {
+       "conf": 0.987,
+       "text": "프탈레이트 프리 포뮬라 처방의 프리미엄 / 엄 향료를 사용함으로써",
+       "y": 296
+      },
+      {
+       "conf": 0.98,
+       "text": "여러분에게 안전하고 특별한 향만을 제공합니다.",
+       "y": 358
+      }
+     ],
+     "y0": 0,
+     "y1": 477
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 40178,
+   "height": 155,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_255/1683604919070oYPNc_PNG/SE-6da9e123-d56e-4fb6-9177-03270afd0e39.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Fragrances",
+       "y": 45
+      }
+     ],
+     "y0": 0,
+     "y1": 155
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 302141,
+   "height": 761,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230511_262/16837860129420vqCL_PNG/SE-f079ef2d-f095-4363-8a89-019579466d2a.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "Lavender Soap",
+       "y": 64
+      },
+      {
+       "conf": 0.886,
+       "text": "라벤더 숍",
+       "y": 199
+      },
+      {
+       "conf": 0.985,
+       "text": "Cote D'lvoire Bergamot, Soft Floral, Extravagant Lavender,",
+       "y": 379
+      },
+      {
+       "conf": 0.986,
+       "text": "Clove Leaves, Eucalyptus, Touch of Camphor",
+       "y": 437
+      },
+      {
+       "conf": 0.968,
+       "text": "프로방스 지역의 라벤더와 은은한 유칼립투스의 향이 어울어진",
+       "y": 569
+      },
+      {
+       "conf": 0.975,
+       "text": "비누향에 / 가까운 가볍고 깨끗한 라벤더 향입니다.",
+       "y": 630
+      }
+     ],
+     "y0": 0,
+     "y1": 761
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 755033,
+   "height": 768,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250605_59/1749108340938qDN31_JPEG/%ED%96%A50-%EB%A1%9C%EC%A6%88%EB%A7%88%EB%A6%AC_%EC%99%80%EC%9D%BC%EB%93%9C%ED%94%8C%EB%9D%BC%EC%9B%8C.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "Rosemary & Wildflower",
+       "y": 73
+      },
+      {
+       "conf": 0.934,
+       "text": "로즈마리 & 와일드플라워",
+       "y": 200
+      },
+      {
+       "conf": 0.974,
+       "text": "Orange, Bergamot, / Wild / Flower, / Pine, / Rosemary, Lavender,",
+       "y": 383
+      },
+      {
+       "conf": 0.98,
+       "text": "Sandalwood, / Guaiac / Wood, Patchouli",
+       "y": 442
+      },
+      {
+       "conf": 0.993,
+       "text": "드넓은 / 평야에 / 핀 / 허브와 / 야생화의 / 다채로운 향과 색의 향연.",
+       "y": 576
+      },
+      {
+       "conf": 0.978,
+       "text": "자연이느 / 노래하듯 / 싱그러움과 / 상쾌함을 / 선사해 / 주는 / 향입니다.",
+       "y": 635
+      }
+     ],
+     "y0": 0,
+     "y1": 768
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 715412,
+   "height": 853,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250605_71/174910834090296Ac7_JPEG/%ED%96%A51-%EB%A0%88%EC%9D%B4%EB%8B%88_%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Rainy Forest",
+       "y": 73
+      },
+      {
+       "conf": 0.987,
+       "text": "레이니 포레스트",
+       "y": 191
+      },
+      {
+       "conf": 0.982,
+       "text": "Wild Sage, Green Leaves, Pine Siberian, Cypress,",
+       "y": 357
+      },
+      {
+       "conf": 0.992,
+       "text": "Patchouli, Musk, Cedarwood Himalayan",
+       "y": 419
+      },
+      {
+       "conf": 0.954,
+       "text": "비가 내린 뒤 맑게 갠 숲.",
+       "y": 549
+      },
+      {
+       "conf": 0.961,
+       "text": "짙은 초록의 향과 빗물을 머금은 흙 향이 은은하게 올라와",
+       "y": 606
+      },
+      {
+       "conf": 0.995,
+       "text": "자연의 힐링을 선사합니다.",
+       "y": 664
+      },
+      {
+       "conf": 0.997,
+       "text": "비가 내린 뒤 고요해진 숲을 표연한 향입니다.",
+       "y": 723
+      }
+     ],
+     "y0": 0,
+     "y1": 853
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 966953,
+   "height": 956,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250605_210/1749108341137Fpt86_JPEG/%ED%96%A52-%EB%B8%94%EB%9E%99%EC%9B%8C%ED%84%B0%EB%A6%B4%EB%A6%AC.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.967,
+       "text": "Black Water Lily",
+       "y": 60
+      },
+      {
+       "conf": 0.979,
+       "text": "블랙 워터릴리",
+       "y": 199
+      },
+      {
+       "conf": 0.986,
+       "text": "Fresh Ginger, Black Cardamom, Pink Pepper, Jasmine,",
+       "y": 387
+      },
+      {
+       "conf": 0.993,
+       "text": "Orchid, Water Lily, Rose, Leather, Sandalwood,",
+       "y": 447
+      },
+      {
+       "conf": 0.99,
+       "text": "Kyara Incense, Patchouli, Black Amber",
+       "y": 507
+      },
+      {
+       "conf": 0.961,
+       "text": "스파이스와 프로럴,우디 노트의 완벽한 밸런스와 조화로",
+       "y": 642
+      },
+      {
+       "conf": 0.982,
+       "text": "묵직한 부드러움이 아름답게 표현된 소프트 오리엔탈 프레그런스.",
+       "y": 704
+      },
+      {
+       "conf": 0.993,
+       "text": "조용히 시간이 멈춰있는 것처럼",
+       "y": 762
+      },
+      {
+       "conf": 0.984,
+       "text": "연못의 수련이 고고하게 피어있는 장면을 연상하게 하는 향입니다.",
+       "y": 823
+      }
+     ],
+     "y0": 0,
+     "y1": 956
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 628944,
+   "height": 747,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250605_167/1749108340962UfXlq_JPEG/%ED%96%A53-%EC%8B%9C%EC%B9%A0%EB%A6%AC%EC%95%88_%ED%94%BC%EC%B9%98.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "Sicilian Peach",
+       "y": 70
+      },
+      {
+       "conf": 0.991,
+       "text": "시칠리안 피치",
+       "y": 199
+      },
+      {
+       "conf": 0.995,
+       "text": "Tropical Fruits, Lemon, Sweet Peach,",
+       "y": 380
+      },
+      {
+       "conf": 0.988,
+       "text": "White Musk, White Cream",
+       "y": 436
+      },
+      {
+       "conf": 0.998,
+       "text": "이탈리아 시칠리 섬의 스위트한 복숭아 향을 해석한 프레그런스.",
+       "y": 569
+      },
+      {
+       "conf": 0.964,
+       "text": "은은한 레몬과 터질듯한 복숭아 과즙 가득한 향입니다.",
+       "y": 629
+      }
+     ],
+     "y0": 0,
+     "y1": 747
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 803842,
+   "height": 919,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20250605_37/1749108340904LJthz_JPEG/%ED%96%A54-%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%B8%94%EB%A3%B8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "Mr. Bloom",
+       "y": 75
+      },
+      {
+       "conf": 0.983,
+       "text": "미스터 블룸",
+       "y": 209
+      },
+      {
+       "conf": 0.99,
+       "text": "Narcissus, Iris Petals, Pink Peony, Water Lily",
+       "y": 380
+      },
+      {
+       "conf": 0.986,
+       "text": "Muguet, Baby Musk",
+       "y": 445
+      },
+      {
+       "conf": 0.995,
+       "text": "California Lemon, Green Tea",
+       "y": 505
+      },
+      {
+       "conf": 0.989,
+       "text": "수선화와 아이리스의 우아하고 진한 향기로움이 가득한 향.",
+       "y": 667
+      },
+      {
+       "conf": 0.98,
+       "text": "가볍지 않고 품격이 느껴지는 플로럴향으로써 파우더리한 잔향을 남기는",
+       "y": 728
+      },
+      {
+       "conf": 0.95,
+       "text": "마음이 편안해지는 프레그런스 입니다.",
+       "y": 786
+      }
+     ],
+     "y0": 0,
+     "y1": 919
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 9364507,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230810_116/1691664210285azvRw_PNG/169D4BB8-C24A-420F-8241-C40049F913DE.PNG",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 219
+      },
+      {
+       "conf": 0.996,
+       "text": "Vermee / meer / Vermeer",
+       "y": 530
+      },
+      {
+       "conf": 0.563,
+       "text": "When vdle meds at / Wten candle / meeds aud",
+       "y": 574
+      },
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 884
+      }
+     ],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 975951,
+   "height": 1369,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_289/1683605493552LQHs9_PNG/SE-7a621e16-f63f-4784-a50e-20c0d2947364.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "구매하시기 전 꼭 읽어주세요",
+       "y": 18
+      },
+      {
+       "conf": 0.99,
+       "text": "화학성분이 첨가되지 않은 천연 소이캔들은 온도나 습도 등",
+       "y": 231
+      },
+      {
+       "conf": 0.98,
+       "text": "환경요인에 매우 민감합니다.",
+       "y": 293
+      },
+      {
+       "conf": 0.978,
+       "text": "캔들 표면이 하얗게 변하거나(프로스팅 현상),",
+       "y": 411
+      },
+      {
+       "conf": 0.996,
+       "text": "캔들 표면의 기포 또는 제작 시 사용되는 몰드로 인한 자국으로",
+       "y": 473
+      },
+      {
+       "conf": 0.97,
+       "text": "표면이 매끄럽지 못한 경우가 있을 수 있습니다.",
+       "y": 528
+      },
+      {
+       "conf": 0.995,
+       "text": "이런 점들은 불량이 아닌 천연원료의 특성상 자연스러운 현상이니",
+       "y": 652
+      },
+      {
+       "conf": 0.996,
+       "text": "안심하고 사용하셔도 됩니다.",
+       "y": 708
+      },
+      {
+       "conf": 0.982,
+       "text": "부드러운 성질의 천연왁스는 가벼운 충격에도 매우 약합니다.",
+       "y": 830
+      },
+      {
+       "conf": 0.983,
+       "text": "배송받으신 후 기프트 박스에서 꺼내실 때나 옮기실 때",
+       "y": 950
+      },
+      {
+       "conf": 0.959,
+       "text": "부주의로 인한 파손이 있을 수 있습니다.",
+       "y": 1009
+      },
+      {
+       "conf": 0.995,
+       "text": "항상 조심히 다뤄주세요.",
+       "y": 1129
+      },
+      {
+       "conf": 0.98,
+       "text": "(위 사유들로 인한 교환이나 환불이 어려운 점 참고해 주시기 바랍니다.)",
+       "y": 1322
+      }
+     ],
+     "y0": 0,
+     "y1": 1369
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1138191,
+   "height": 1109,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231127_216/1701064835944qo6cs_JPEG/%EC%BA%94%EB%93%A4%EB%B3%B4%EA%B4%80%EC%8B%9C.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "캔들 사용방법 및 주의사항",
+       "y": 84
+      },
+      {
+       "conf": 0.972,
+       "text": "캔들 연소 시 심지를 5mm로 잘라 주시고",
+       "y": 300
+      },
+      {
+       "conf": 0.994,
+       "text": "불에 타지않는 평평한 받침대를 사용해 주세요.",
+       "y": 359
+      },
+      {
+       "conf": 0.983,
+       "text": "캔들 보관 시 변색에 원인이 될 수 있는 직사광선을 피해주세요.",
+       "y": 477
+      },
+      {
+       "conf": 0.987,
+       "text": "(천연재료와 프레그런스 오일이 함유된 소이캔들은 빛에 민감하여",
+       "y": 540
+      },
+      {
+       "conf": 0.994,
+       "text": "시간이 흐를수록 변색이 될 수 있으니 서늘한 그늘에서 보관해 주세요.)",
+       "y": 599
+      },
+      {
+       "conf": 0.973,
+       "text": "캔들을 끌 때는 입으로 불지 마시고 웍 디퍼 또는 긴 막대를 이용하여",
+       "y": 722
+      },
+      {
+       "conf": 0.978,
+       "text": "심지를 촛농에 담가주시면 연기 없이 깔끔하게 끄실 수 있습니다.",
+       "y": 780
+      },
+      {
+       "conf": 0.99,
+       "text": "(촛농에 담근 심지를 꼭 다시 세워주세요.)",
+       "y": 840
+      },
+      {
+       "conf": 0.99,
+       "text": "제품 특성상 스크래치 또는 충격에 매우 약하므로 조심히 다뤄주세요.",
+       "y": 961
+      }
+     ],
+     "y0": 0,
+     "y1": 1109
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 887308,
+   "height": 1428,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_57/1683605568427rjkl8_PNG/SE-1d74b14a-5230-4e59-b56f-59b735ad3ad6.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "주문 및 배송 안내",
+       "y": 14
+      },
+      {
+       "conf": 0.987,
+       "text": "고객님께 보다 빠른 배송을 위하여 버미어 캔들은",
+       "y": 224
+      },
+      {
+       "conf": 0.996,
+       "text": "주문과 동시에 제작에 들어갑니다.",
+       "y": 288
+      },
+      {
+       "conf": 0.996,
+       "text": "'배송준비중'에 있는 상품은 주문변경 및 취소가 불가하오니",
+       "y": 408
+      },
+      {
+       "conf": 0.995,
+       "text": "신중한 구매 부탁드립니다.",
+       "y": 469
+      },
+      {
+       "conf": 0.979,
+       "text": "상품은 주문 후 주말 및 공휴일을 제외하고 3~5일 이내에 발송됩니다.",
+       "y": 587
+      },
+      {
+       "conf": 0.997,
+       "text": "모든 상품은 주문 후 자체 제작인 점을 고려하여",
+       "y": 707
+      },
+      {
+       "conf": 0.972,
+       "text": "넉넉한 여유를 두고 주문해 주세요.",
+       "y": 769
+      },
+      {
+       "conf": 0.992,
+       "text": "(대량 주문의 경우 수량에 따라 제작기간이 달라질 수 있으니",
+       "y": 887
+      },
+      {
+       "conf": 0.918,
+       "text": "주문 전 문의 부탁드립니다.)",
+       "y": 947
+      },
+      {
+       "conf": 0.984,
+       "text": "다수의 제품을 주문하신 경우 모든 캔들 제작이 완료된 후",
+       "y": 1069
+      },
+      {
+       "conf": 0.999,
+       "text": "합배송으로 진행됩니다.",
+       "y": 1129
+      },
+      {
+       "conf": 0.999,
+       "text": "궁금하신 사항은 주문 전 네이버톡톡으로 연락주시면 친절히 안내해 드리겠습니다.",
+       "y": 1317
+      }
+     ],
+     "y0": 0,
+     "y1": 1428
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 45861,
+   "height": 320,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230504_49/1683204302993lEAQS_PNG/26AA0920-BD57-4FD4-8625-2089AD116153.PNG",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Vermeer",
+       "y": 111
+      },
+      {
+       "conf": 0.984,
+       "text": "When candle meets art",
+       "y": 219
+      }
+     ],
+     "y0": 0,
+     "y1": 320
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1707126,
+   "height": 1237,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230504_34/1683205142587aERfG_JPEG/IMG_5437.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1237
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 10036,
+   "height": 152,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230506_286/1683374563979NuhCj_PNG/SE-bdbf629e-bd9f-4afa-b5c6-b474b9e99272.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.781,
+       "text": "Q",
+       "y": 18
+      }
+     ],
+     "y0": 0,
+     "y1": 152
+    }
+   ],
+   "status": "read",
+   "width": 400
+  },
+  {
+   "bytes": 36418,
+   "height": 121,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_246/1683625673920jgH7N_PNG/SE-b017fc1f-456f-4050-92ef-8506d4728844.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "vermeer_candle",
+       "y": 28
+      }
+     ],
+     "y0": 0,
+     "y1": 121
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 53290,
+   "height": 141,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230509_106/1683625852544K5dPI_PNG/SE-b56702fc-1257-42ee-8141-50c98fd5b7aa.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "안전확인대상 생활화학제품 신고번호",
+       "y": 30
+      },
+      {
+       "conf": 0.999,
+       "text": "DB23-26-0357/DB23-26-0340",
+       "y": 73
+      }
+     ],
+     "y0": 0,
+     "y1": 141
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:101914510:8581326666",
+ "links_sha256": "80a52b5211c9a213a67bbb56a69958417128da222af84bad9045efedb2b9265c",
+ "product_id": "8581326666",
+ "seconds": 63.9,
+ "skipped": []
+}

@@ -1,0 +1,706 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 9403917,
+   "height": 7884,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_7/1791719284622UnQjA_PNG/Beeswax_Candle_Set_%EC%97%85%EB%A1%9C%EB%93%9C1.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "BEESWAX CANDLE",
+       "y": 140
+      },
+      {
+       "conf": 0.979,
+       "text": "CREATE A WARM GLOW WITH HONEY FLAM",
+       "y": 207
+      },
+      {
+       "conf": 0.983,
+       "text": "BEESWAX / NDLESET",
+       "y": 1095
+      },
+      {
+       "conf": 0.925,
+       "text": "HONEY FLAMINCO / ICANDLE DESIGN",
+       "y": 1118
+      },
+      {
+       "conf": 0.922,
+       "text": "BRANDTHAT REINTERS / TS MOTIFS INSPRED",
+       "y": 1127
+      },
+      {
+       "conf": 0.904,
+       "text": "BYOUR EVERYDAYLR / IANDTURNS THEM",
+       "y": 1138
+      },
+      {
+       "conf": 0.942,
+       "text": "INTO SENSU / CANDLES",
+       "y": 1145
+      },
+      {
+       "conf": 0.822,
+       "text": "THESE CANDLES WIU / DOOMPANYYOUIN",
+       "y": 1152
+      },
+      {
+       "conf": 0.939,
+       "text": "YOUR MOSTVALUER / PERIENCESAND",
+       "y": 1162
+      },
+      {
+       "conf": 0.927,
+       "text": "WILTAKE ONA / ECIAL PLACE",
+       "y": 1171
+      },
+      {
+       "conf": 0.971,
+       "text": "INYOURN",
+       "y": 1182
+      },
+      {
+       "conf": 0.892,
+       "text": "WE HOPETO BE WIT / OUDURINGYOUR",
+       "y": 1188
+      },
+      {
+       "conf": 0.976,
+       "text": "PRECIOUS / MENTS",
+       "y": 1197
+      },
+      {
+       "conf": 0.976,
+       "text": "honey! / ningo",
+       "y": 1413
+      }
+     ],
+     "y0": 0,
+     "y1": 1682
+    },
+    {
+     "rows": [],
+     "y0": 1682,
+     "y1": 3757
+    },
+    {
+     "rows": [],
+     "y0": 3757,
+     "y1": 5373
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "허니플라밍고의 밀랍 캔들과 함께 따뜻한 빛의 순간을 만들어보세요.",
+       "y": 64
+      },
+      {
+       "conf": 0.933,
+       "text": "캔들을 쓰고,보관하고,다시 꺼내 쓸 수 있는",
+       "y": 146
+      },
+      {
+       "conf": 0.968,
+       "text": "비즈왁스 캔들 7개와 도자기 보관함으로 구성된 캔들 세트입니다.",
+       "y": 182
+      },
+      {
+       "conf": 0.97,
+       "text": "뚜껑은 단순한 덮개가 아닌,초를 꽃아 바로 사용할 수 있는 감각적인 홀더가 되어주며,",
+       "y": 215
+      },
+      {
+       "conf": 0.98,
+       "text": "하나의 캔들을 다 사용한 후엔 다음 캔들을 꽃아 자연스럽게 이어 쓸 수 있습니다.",
+       "y": 253
+      },
+      {
+       "conf": 0.979,
+       "text": "은은한 꿀 향과 잔잔한 불빛으로 일상에 조용한 여유를 더해보세요.",
+       "y": 287
+      },
+      {
+       "conf": 0.999,
+       "text": "About",
+       "y": 1267
+      },
+      {
+       "conf": 0.774,
+       "text": "A",
+       "y": 1333
+      },
+      {
+       "conf": 0.998,
+       "text": "(1)",
+       "y": 1375
+      },
+      {
+       "conf": 0.948,
+       "text": "벌집에서 온 따뜻한 빛",
+       "y": 1408
+      },
+      {
+       "conf": 0.99,
+       "text": "Warm light from the beehive",
+       "y": 1449
+      },
+      {
+       "conf": 0.979,
+       "text": "허니플라밍고 밀랍 캔들은 한국에서 생산된 벌집에서 추출한 100% 비즈확스만을 사용하며,",
+       "y": 1515
+      },
+      {
+       "conf": 0.98,
+       "text": "가공을 최소화하여 은은한 꿀 향이 자연스럽게 퍼지는 것이 특징입니다",
+       "y": 1550
+      }
+     ],
+     "y0": 5373,
+     "y1": 7253
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "(2)",
+       "y": 215
+      },
+      {
+       "conf": 0.963,
+       "text": "비즈왁스(밀랍)란?",
+       "y": 244
+      },
+      {
+       "conf": 0.989,
+       "text": "About beeswax",
+       "y": 283
+      },
+      {
+       "conf": 0.96,
+       "text": "비즈확스는 꿀벌이 벌집을 만들 때 사용하는 왁스로,꿀벌이 분비하는 고체 형태의 물질입니다.",
+       "y": 349
+      },
+      {
+       "conf": 0.974,
+       "text": "이 확스는 벌집을 구성하는 주요 재료로,끌과 벌을 보호하는 중요한 역할을 합니다.",
+       "y": 384
+      }
+     ],
+     "y0": 7093,
+     "y1": 7884
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 16127964,
+   "height": 12107,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_101/1791719285426hjDG9_PNG/Beeswax_Candle_Set_%EC%97%85%EB%A1%9C%EB%93%9C2.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.952,
+       "text": "honey flaminso",
+       "y": 1241
+      }
+     ],
+     "y0": 0,
+     "y1": 1832
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.522,
+       "text": "C",
+       "y": 211
+      }
+     ],
+     "y0": 1832,
+     "y1": 3423
+    },
+    {
+     "rows": [],
+     "y0": 3423,
+     "y1": 5403
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.903,
+       "text": "BEESWA / ANDLESET",
+       "y": 858
+      },
+      {
+       "conf": 0.503,
+       "text": "6",
+       "y": 1203
+      }
+     ],
+     "y0": 5403,
+     "y1": 7057
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.971,
+       "text": "정성을 담아 빚어낸 도자기 캔들함",
+       "y": 70
+      },
+      {
+       "conf": 0.93,
+       "text": "honey-flamingo.",
+       "y": 455
+      },
+      {
+       "conf": 0.98,
+       "text": "허니플라밍고 밀랍 캔들 세트의 도자기 캔들함은 보관함과 홀더,두 가지 역할을 합니다.",
+       "y": 1115
+      },
+      {
+       "conf": 0.985,
+       "text": "아래 공간은 사용하지 않은 캔들을 보관할 수 있으며,상단의 뚜껑은 캔들을 꽃아 사용할 수 있는 홀더로 제작되었습니다.",
+       "y": 1150
+      },
+      {
+       "conf": 0.988,
+       "text": "모든 도자기는 물레 성형을 통해 한 점 한 점 수작업으로 만들어집니다.",
+       "y": 1222
+      },
+      {
+       "conf": 0.965,
+       "text": "장인의 손길로 빚어낸 형태와 온기를 머금은 표면은 기계로는 흉내낼 수 없는 자연스러운 아름다움을 담고 있습니다.",
+       "y": 1254
+      },
+      {
+       "conf": 0.985,
+       "text": "특별히 선택한 독특한 유약을 사용하여,홀더마다 유약의 흐름과 질감이 조금씩 다르게 나타납니다.",
+       "y": 1327
+      },
+      {
+       "conf": 0.975,
+       "text": "이는 똑같은 형태 속에서도 각기 다른 개성을 만들어내어,오직 하나뿐인 오브제 같은 매력을 선사합니다.",
+       "y": 1359
+      }
+     ],
+     "y0": 7057,
+     "y1": 8541
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.974,
+       "text": "BEESWA / ANDLESET",
+       "y": 1309
+      },
+      {
+       "conf": 0.925,
+       "text": "KONE",
+       "y": 1334
+      },
+      {
+       "conf": 0.795,
+       "text": "MYVOUIN",
+       "y": 1361
+      },
+      {
+       "conf": 0.717,
+       "text": "ECIMLPUACI",
+       "y": 1376
+      }
+     ],
+     "y0": 8541,
+     "y1": 10331
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "BEESWAXCANDLESET",
+       "y": 219
+      },
+      {
+       "conf": 0.868,
+       "text": "BYOUREVERDAVLNESANDTURAS THEM",
+       "y": 249
+      },
+      {
+       "conf": 0.922,
+       "text": "BEESWAX CANDLESET / BEESWAXCANDLESET",
+       "y": 336
+      },
+      {
+       "conf": 0.942,
+       "text": "honey flamingo.",
+       "y": 609
+      },
+      {
+       "conf": 0.554,
+       "text": "RENT",
+       "y": 1211
+      }
+     ],
+     "y0": 10331,
+     "y1": 12107
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 15344893,
+   "height": 12792,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_111/1791719285988OD7Wo_PNG/Beeswax_Candle_Set_%EC%97%85%EB%A1%9C%EB%93%9C3.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.912,
+       "text": "-",
+       "y": 834
+      },
+      {
+       "conf": 0.957,
+       "text": "도자기 홀더의 다양한 활용",
+       "y": 1790
+      },
+      {
+       "conf": 0.993,
+       "text": "캔들을 모두 사용한 후 도자기 홀더는 오브제,연필꽃이,소품 보관함 등 다양한 용도로 활용하실 수 있습니다.",
+       "y": 1892
+      },
+      {
+       "conf": 0.985,
+       "text": "리필용 캔들은 허니플라밍고 홈페이지를 통해 추가 구매가 가능합니다.",
+       "y": 1927
+      }
+     ],
+     "y0": 0,
+     "y1": 2026
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.942,
+       "text": "hon / flamingo.",
+       "y": 1243
+      }
+     ],
+     "y0": 2026,
+     "y1": 4068
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.945,
+       "text": "PRODUCT INFO",
+       "y": 1526
+      },
+      {
+       "conf": 0.966,
+       "text": "비즈왁스 캔들 7개",
+       "y": 1613
+      },
+      {
+       "conf": 0.954,
+       "text": "도자기 홀더 1개",
+       "y": 1653
+      },
+      {
+       "conf": 0.911,
+       "text": "촛농 제거용 도구 1개",
+       "y": 1690
+      },
+      {
+       "conf": 0.91,
+       "text": "도자기홀더| 지름:70mm130mm (핸드메이드 특성 상개체 차이가 있을 수 있습니다.)",
+       "y": 1786
+      },
+      {
+       "conf": 0.946,
+       "text": "캔들| 지름20mm높이115mm30g (개당)",
+       "y": 1837
+      },
+      {
+       "conf": 0.98,
+       "text": "캔들 한 개 기준,약 2시간 정도 사용할 수 있으며,사용 환경에 따라 달라질 수 있습니다.",
+       "y": 1880
+      }
+     ],
+     "y0": 4068,
+     "y1": 6053
+    },
+    {
+     "rows": [],
+     "y0": 6053,
+     "y1": 7485
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.981,
+       "text": "BEESWAX CANDLE SET",
+       "y": 1087
+      },
+      {
+       "conf": 0.973,
+       "text": "BRAND THAT REINTERPRETS MOTIFS INSPIRED / HONEY FLAMINGO ISA CANDLE DESIGN",
+       "y": 1125
+      },
+      {
+       "conf": 0.96,
+       "text": "BY OUR EVERYDAY LIVES AND TURNS THEM / INTO SENSUAL CANDLES.",
+       "y": 1157
+      },
+      {
+       "conf": 0.973,
+       "text": "THESE CANDLES WILLACCOMPANY YOU IN / YOUR MOSTVALUED EXPERIENCES AND",
+       "y": 1192
+      },
+      {
+       "conf": 0.975,
+       "text": "WILLTAKE ONASPECIALPLACE / IN YOUR MEMORIES.",
+       "y": 1230
+      },
+      {
+       "conf": 0.976,
+       "text": "WE HOPE TO BE WITH YOU DURING YOUR / PRECIOUS MOMENTS.",
+       "y": 1259
+      },
+      {
+       "conf": 0.967,
+       "text": "honey flamingo.",
+       "y": 1675
+      }
+     ],
+     "y0": 7485,
+     "y1": 9635
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "HOW TO USE",
+       "y": 88
+      },
+      {
+       "conf": 0.955,
+       "text": "뚜껑의 홀더 부분에 초를 꾹 눌러 세워주세요. (캔들이 넘어지지 않도록 꾹 눌러 고정해주세요.)",
+       "y": 218
+      },
+      {
+       "conf": 0.936,
+       "text": "심지에 불을 붙여캔들을 즐겨주세요",
+       "y": 289
+      },
+      {
+       "conf": 0.919,
+       "text": "캔들은 바닥까지 연소되면 스스로불이 꺼집니다.",
+       "y": 360
+      },
+      {
+       "conf": 0.957,
+       "text": "바로 다음 캔들을 사용하실 경우,아직 굳지 않은 촛농 위에 새로운 캔들을 세워 고정해주세요.",
+       "y": 408
+      },
+      {
+       "conf": 0.948,
+       "text": "촛농이 이미 굳었더라도,비즈확스의 점성이 높아 초를 국 눌러 세우면 안정적으로 고정됩니다.",
+       "y": 445
+      },
+      {
+       "conf": 0.91,
+       "text": "(*캔들이 넘어지지 않도록 꿀~눌러 세워주세요.)",
+       "y": 486
+      },
+      {
+       "conf": 0.911,
+       "text": "홀더(뚜껑)에 남아있는 촛농은 함께 동봉된 뽀족한 도구를 사용해 떼어내세요.",
+       "y": 567
+      },
+      {
+       "conf": 0.966,
+       "text": "비즈확스는 점성이 강해 쉽게 떼어내기 어려울 수 있습니다.이럴 경우,",
+       "y": 605
+      },
+      {
+       "conf": 0.963,
+       "text": "전자레인지에 약 1분간 돌려 촛농을 말랑하게 만든 후 제거하면 더 쉽습니다.",
+       "y": 647
+      },
+      {
+       "conf": 0.929,
+       "text": "안정적인 연소를 위한 디테일",
+       "y": 808
+      },
+      {
+       "conf": 0.978,
+       "text": "점성이 높은 비즈확스의 특성상,안정적인 연소를 위해 두꺼운 심지를 사용하였습니다.",
+       "y": 863
+      },
+      {
+       "conf": 0.98,
+       "text": "불꽃이 다소 크게 느껴질 수 있지만,스모크리스 심지를 사용하여 그을음을 최소화했습니다.",
+       "y": 904
+      },
+      {
+       "conf": 0.96,
+       "text": "중간중간 심지를 잘라 0.5cm 정도로 유지해주시면, 더욱 안정된 연소가 가능합니다.",
+       "y": 948
+      },
+      {
+       "conf": 0.994,
+       "text": "도구 사용 및 전자레인지 사용 시 손을 다치지 않도록 주의해 주세요.",
+       "y": 1023
+      },
+      {
+       "conf": 0.958,
+       "text": "불을 붙인 채로 캔들을 이동하지 마시고,안전한 곳에서 사용해 주세요.",
+       "y": 1065
+      }
+     ],
+     "y0": 9635,
+     "y1": 11204
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.936,
+       "text": "honey flamingo.",
+       "y": 1365
+      },
+      {
+       "conf": 0.972,
+       "text": "© COPYLIGHT HONEY FLAMINGO ALL RIGHT RESERVED",
+       "y": 1416
+      }
+     ],
+     "y0": 11204,
+     "y1": 12792
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 70869,
+   "height": 264,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20261011_135/1791719309707IVkxT_PNG/%ED%95%98%EB%8B%A8%ED%91%9C%EC%8B%9C%EC%82%AC%ED%95%AD.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "안전확인대상생활화학제품표시사항",
+       "y": 11
+      },
+      {
+       "conf": 0.997,
+       "text": "신고번호:EB23-26-0907",
+       "y": 25
+      },
+      {
+       "conf": 0.978,
+       "text": "품목:초용도:발광용",
+       "y": 39
+      },
+      {
+       "conf": 0.777,
+       "text": "안전기 / 제조연월:별도표기제품명:허니플라밍고 밀랍캔들",
+       "y": 54
+      },
+      {
+       "conf": 0.991,
+       "text": "확인 / 유통기한:해당없음표준사용량:해당없음",
+       "y": 61
+      },
+      {
+       "conf": 0.965,
+       "text": "제형:연소형중량:30g×7개입",
+       "y": 82
+      },
+      {
+       "conf": 0.942,
+       "text": "제조자,주소연락처:허니플라밍고(HoneyFlamingo),",
+       "y": 95
+      },
+      {
+       "conf": 0.941,
+       "text": "(18127)경기도오산시 눕새로5-1,",
+       "y": 111
+      },
+      {
+       "conf": 0.967,
+       "text": "1층(누읍동, 좋은집), 010-4118-8341",
+       "y": 126
+      },
+      {
+       "conf": 0.996,
+       "text": "사용물질",
+       "y": 148
+      },
+      {
+       "conf": 0.939,
+       "text": "주요물질엘로우비즈왁스",
+       "y": 161
+      },
+      {
+       "conf": 0.99,
+       "text": "사용상주의사항",
+       "y": 175
+      },
+      {
+       "conf": 0.99,
+       "text": "불에타지않는초받침대를사용하시오",
+       "y": 188
+      },
+      {
+       "conf": 0.933,
+       "text": "피부가민감하거나손상된 사람은 제품을 장기간접촉하지 않도록 주의하시오",
+       "y": 202
+      },
+      {
+       "conf": 0.981,
+       "text": "응급처치",
+       "y": 215
+      },
+      {
+       "conf": 0.958,
+       "text": "피부자극반응또는붉은반점이나타나면의학적조치를받으시오",
+       "y": 228
+      }
+     ],
+     "y0": 0,
+     "y1": 264
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  }
+ ],
+ "key": "chouxcandles:naver:500102315:12282463203",
+ "links_sha256": "2b849a6568bee6b496562f31718ed8bb9918389f2c902464a4a7365b6f5754e7",
+ "product_id": "12282463203",
+ "seconds": 16.7,
+ "skipped": []
+}

@@ -1,0 +1,1084 @@
+{
+ "key": "chouxcandles:naver:101058047:6607234091",
+ "listing": {
+  "product_id": "6607234091",
+  "link": "https://smartstore.naver.com/dearmycandle/products/6607234091",
+  "name": "크리스마스 연말 곰돌이 캔들 향초 대량 선물",
+  "store": {
+   "name": "디어마이캔들",
+   "slug": "dearmycandle",
+   "link": "https://smartstore.naver.com/dearmycandle",
+   "channel_no": "101058047"
+  },
+  "pricing": {
+   "sale_price": 3800,
+   "discounted_price": 3800,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 38,
+    "text_review": 120,
+    "photo_video_review": 250,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50003353",
+  "reviews": {
+   "count": 40,
+   "average_score": 4.88,
+   "premium_count": 0
+  },
+  "stock_quantity": 2994,
+  "image": "https://shop-phinf.pstatic.net/20261129_222/1795950670176Pw4vX_JPEG/79761569069923975_1570643127.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/dearmycandle/category/2c14338ac2b24eb09db7b99bb2f5ae6f",
+   "id": "2c14338ac2b24eb09db7b99bb2f5ae6f",
+   "name": "Christmas",
+   "store": "dearmycandle",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:101058047:6607234091",
+  "section": "christmas"
+ },
+ "details": {
+  "id": "6607234091",
+  "origin_product_id": "6575729854",
+  "name": "크리스마스 연말 곰돌이 캔들 향초 대량 선물",
+  "link": "https://smartstore.naver.com/dearmycandle/products/6607234091",
+  "catalog_id": "84151734413",
+  "catalog_link": "https://search.shopping.naver.com/catalog/84151734413",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 3800,
+   "discounted_price": 3800,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 38,
+    "text_review": 120,
+    "photo_video_review": 250,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 2994,
+  "has_options": true,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20261129_222/1795950670176Pw4vX_JPEG/79761569069923975_1570643127.jpg",
+   "https://shop-phinf.pstatic.net/20261129_206/17959506472055T5zk_JPEG/6248475301671668_634395061.jpg",
+   "https://shop-phinf.pstatic.net/20241119_201/1732017486399as7GF_JPEG/552953537664568_254046730.jpg",
+   "https://shop-phinf.pstatic.net/20261129_262/1795950652388W5yP7_JPEG/130083515489907342_737965613.jpg",
+   "https://shop-phinf.pstatic.net/20241119_274/1732017471668k5H2g_JPEG/1617966743509427_1103319646.jpg",
+   "https://shop-phinf.pstatic.net/20241119_245/1732017507928alzfp_JPEG/66150369053227361_183709303.jpg",
+   "https://shop-phinf.pstatic.net/20241119_49/1732017520387uGGDP_JPEG/444982521885153_2112379538.jpg",
+   "https://shop-phinf.pstatic.net/20261022_144/1792663676653iysGs_JPEG/7747622787801109_83726585.jpg",
+   "https://shop-phinf.pstatic.net/20261129_288/1795950621887PeINi_JPEG/58939690990498699_1420214794.jpg",
+   "https://shop-phinf.pstatic.net/20261022_36/1792663754483s3N4J_JPEG/10873173285102486_649230130.jpg"
+  ],
+  "category": {
+   "id": "50003353",
+   "name": "초/향초",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "초/향초"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003353"
+   ]
+  },
+  "brand": null,
+  "brand_id": null,
+  "manufacturer": "디어마이캔들",
+  "model_name": "초미니곰돌이캔들",
+  "tags": [
+   "답례품캔들",
+   "귀여운캔들",
+   "대량주문",
+   "행사답례품",
+   "어린이집답례품",
+   "크리스마스오너먼트",
+   "연말모임",
+   "크리스마스파티",
+   "신년선물",
+   "새해선물"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 40,
+   "average_score": 4.88,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": "3000원추가"
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-97d23ce2-176d-4f48-acb6-052a0603857d\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-45ff2ce1-5715-4480-a72c-26792bef71c5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9adfd1e8-20b5-4248-a9a9-cab5e133dfeb\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-add110cd-456b-4f7b-9c0a-75847f1e98b5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ea434914-6d41-4e35-bd3a-409774c8ea70\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ffca1c7b-a07f-468c-a53d-3f350fc6b913\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-16cbd46b-11fa-4d21-8141-8d1cc7073267\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-0ef3f0e0-fce2-4da9-9862-cd20f9249304\"><span style=\"color:#ff008c;\" class=\"se-fs- se-ff-   \" id=\"SE-c7e08792-17ef-4bcd-9de6-430b25cf1fc3\"><u><b>​</b></u></span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-97d23ce2-176d-4f48-acb6-052a0603857d&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-568a1b4c-7b77-403b-bed3-a0d120724171\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\" style=\"max-width:650px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-568a1b4c-7b77-403b-bed3-a0d120724171&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261022_65/17926638259190foys_JPEG/%EC%84%A0%EB%AC%BC%ED%95%98%EA%B8%B0_%ED%95%98%EB%8B%A8%EC%A0%95%EB%B3%B4.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;2380&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;958389&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261022_65/17926638259190foys_JPEG/%EC%84%A0%EB%AC%BC%ED%95%98%EA%B8%B0_%ED%95%98%EB%8B%A8%EC%A0%95%EB%B3%B4.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-568a1b4c-7b77-403b-bed3-a0d120724171&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;958389&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-d6febc05-0e3f-4fd2-9704-62c87a6891d0\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-90b27d61-e7e1-4379-a634-180ae8bba170\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ef6e9c42-f727-46cf-a9c7-4cf3bee2889c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a23bd9ce-3434-4b26-b4d2-c067a7e7bd26\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ba31879f-ef76-46f6-af44-9851c42bee65\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-23a8ab51-326f-4234-a4d5-88b97b260ed6\"><span style=\"color:#fdd5f5;\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-7b501782-3493-46c7-8f6f-89bc05297c9d\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-172ce53d-85f8-4535-b61b-8d9dc7b71221\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-91b963c2-2cae-4584-a572-16665561c88c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b4bc1742-9095-4494-8f41-19c225358ffa\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a71c4fb2-23bd-4e6e-846a-825367f67e9d\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-86481764-dcc1-4931-99ae-5f4c93655a1c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-bc38acac-19e9-446a-8955-fd9936efb4b9\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-d6febc05-0e3f-4fd2-9704-62c87a6891d0&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-86b3a084-288c-41c8-be5e-c210521049ac\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\" style=\"max-width:650px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-86b3a084-288c-41c8-be5e-c210521049ac&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261129_125/1795950493165HcJjd_JPEG/KakaoTalk_20261129_150929905_16.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;4032&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1851572&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261129_125/1795950493165HcJjd_JPEG/KakaoTalk_20261129_150929905_16.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-86b3a084-288c-41c8-be5e-c210521049ac&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1851572&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-21fd957d-3838-4b13-badd-ea68d915b59b\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\" style=\"max-width:650px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-21fd957d-3838-4b13-badd-ea68d915b59b&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261129_241/17959505196766wju6_JPEG/KakaoTalk_20261129_150929905_12.jpg&quot;,&quot;originalWidth&quot;:&quot;3790&quot;,&quot;originalHeight&quot;:&quot;4432&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;8680087&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261129_241/17959505196766wju6_JPEG/KakaoTalk_20261129_150929905_12.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-21fd957d-3838-4b13-badd-ea68d915b59b&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;8680087&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-17a29d75-2ebd-420a-8754-35a7036d7026\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-0d77d72d-6b1f-4d10-931c-4c8446ec181e\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-ff63bd1c-6064-418c-876d-57b7b2621cd1\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-25741e70-2d4f-4567-89e1-abdaf6ed8863\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-ae1ec2f1-7273-47b9-8944-0553f7b734b8\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-23378580-3a2e-4bfa-b2a9-003fc488f976\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-933287bc-cd14-4ae4-8c5d-61f14f197ebb\"><b>대량구매용으로 추천!</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-83746cf5-988d-45b0-921a-e6709c563f0f\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-bd4ff94f-5fcd-4932-9d84-e4f24cd3aabf\"><b>크리스마스뿐만 아니라 연말,새해에도</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-7cc23c92-fd82-4df5-a140-adb083b18096\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-d65dc736-a7ad-44ae-9ec2-f82e25d4dec9\"><b>언제나 인기좋은 초미니 베어 캔들.</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-850cb68c-545f-4860-8a76-435faaccb71c\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-8f5647c9-4e5c-4cc5-ba02-91d27332c9eb\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-da564ee9-7147-4fbe-8c3b-d9d95204556f\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-38a7fb27-a00f-420f-8b97-c1dff915c439\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-09d929b9-f701-4b56-b28c-bbfff4d12b2f\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-75f06898-e06b-4358-a010-13eebbbeea3e\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-eb890220-a496-4427-bc06-83be15dfc13a\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-64e95285-7e3f-43cc-a676-a10dff3d70d5\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-951e3fef-b40e-4045-9576-ac89d8fe9b3a\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-529584bc-eb1e-4780-b31e-26ca627e4d3c\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.5;\" id=\"SE-a035c852-e375-460b-ab53-cf9b1edd2cf4\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-0f13552d-cf49-4095-8ef1-60070e86293f\"><b>​</b></span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-17a29d75-2ebd-420a-8754-35a7036d7026&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-a4609f16-141b-4db4-a839-ead59705ba7b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-a4609f16-141b-4db4-a839-ead59705ba7b&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261022_250/1792664065611O0WVM_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;8784&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;3890690&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261022_250/1792664065611O0WVM_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-a4609f16-141b-4db4-a839-ead59705ba7b&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;3890690&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-bac4f39c-dad6-43eb-870c-89a465ffcde7\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-bac4f39c-dad6-43eb-870c-89a465ffcde7&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261022_116/1792664065517RK7IR_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;7512&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;3772132&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261022_116/1792664065517RK7IR_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-bac4f39c-dad6-43eb-870c-89a465ffcde7&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;3772132&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-d62820b3-689a-4073-a931-265ccbc0447d\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\" style=\"max-width:650px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-d62820b3-689a-4073-a931-265ccbc0447d&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20261028_185/1793186156453inzzP_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_03_%EC%84%B8%ED%8A%B8%EC%97%86%EB%8A%94%EB%B2%84%ED%84%B4.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;4830&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1751197&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20261028_185/1793186156453inzzP_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_03_%EC%84%B8%ED%8A%B8%EC%97%86%EB%8A%94%EB%B2%84%ED%84%B4.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-d62820b3-689a-4073-a931-265ccbc0447d&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1751197&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-4219d393-aa56-4685-a4d4-a0b0cfaddb8d\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6d73ceb7-507e-4764-ae92-bba3b2581e0a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4f24a9a1-e6ee-48a6-b3cd-c97403c7a8a5\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c4984070-abb5-41d7-9844-c4354ca43300\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c6210d9d-24ea-4e24-ac33-e2ecc5c2ec81\"><b>​</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.5;\" id=\"SE-93418953-1582-4e9a-a8ca-4844f220c576\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-337288a1-11e3-4e90-a493-b1a830e6fc1e\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.5;\" id=\"SE-c851c20a-2127-449d-9fc1-f1414b52e4f7\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-b0948d0e-27ac-4c98-aa38-8e1fa81d619d\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.5;\" id=\"SE-7759a453-7ba1-40c1-b807-8f8895890cf0\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-a2bb1c26-e3e5-4fbf-8359-74c1cc788d43\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.5;\" id=\"SE-3963f660-d502-43dd-b0cd-8a42fedda5d5\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-0e31417a-b9fb-44a5-a3f4-71d5aa2859af\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"line-height:1.5;\" id=\"SE-36c00f58-4177-48e5-9da0-5c1ec341a92c\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-ab8b1e3a-9cba-417b-9975-5f6e5902f37e\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-22f24865-1286-4e02-b0da-82e8d2d48e9e\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-483dd681-989b-4952-bde7-05fbed04d8df\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-aa10e524-d693-4747-9562-9b9bcc44da1d\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-eca13d90-ae41-4b4d-8835-4dc3dae06be2\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-390449ec-0bcd-405f-81aa-af4d93c0d0c1\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-de3ebb68-872d-42bb-9450-e0a3f1b92cdb\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5789b8c7-c2a8-46ad-89c8-310167dbb776\"><span style=\"color:#333333;\" class=\"se-fs- se-ff- se-weight-unset se-style-unset se-decoration-unset\" id=\"SE-00ca18b2-62b3-45e5-bf5a-979730b18bf1\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-4219d393-aa56-4685-a4d4-a0b0cfaddb8d&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": "대량구매용으로 추천!\n크리스마스뿐만 아니라 연말,새해에도\n언제나 인기좋은 초미니 베어 캔들.",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20261022_65/17926638259190foys_JPEG/%EC%84%A0%EB%AC%BC%ED%95%98%EA%B8%B0_%ED%95%98%EB%8B%A8%EC%A0%95%EB%B3%B4.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20261129_125/1795950493165HcJjd_JPEG/KakaoTalk_20261129_150929905_16.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20261129_241/17959505196766wju6_JPEG/KakaoTalk_20261129_150929905_12.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20261022_250/1792664065611O0WVM_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20261022_116/1792664065517RK7IR_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20261028_185/1793186156453inzzP_JPEG/%EC%B4%88%EB%AF%B8%EB%8B%88%EA%B3%B0_%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_03_%EC%84%B8%ED%8A%B8%EC%97%86%EB%8A%94%EB%B2%84%ED%84%B4.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "BIOCHEMISTRY",
+   "items": [
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(품목 및 제품명)",
+     "value": "향초",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(용도 및 제형)",
+     "value": "발향용",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조연월)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(유통기한)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)",
+     "value": "20g",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(효과•효능)",
+     "value": "발향용 향초 및 인테리어 소품",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(수입자)",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조국)",
+     "value": "국산",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제조자(사))",
+     "value": "디어마이캔들",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(어린이 보호포장 대상 제품유무)",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(제품에 사용된 화학 물질 명칭)",
+     "value": "소이왁스",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(사용상 주의사항)",
+     "value": "장시간 초를 태우는 것은 비추천합니다.\n초를 태우신 후에는 반드시 환기시켜 주세요.\n초를 태우실때에는 불에 타는 물건들은 치워주세요.",
+     "is_see_description": false
+    },
+    {
+     "label": "생활화학제품에 관한 법률에 따른 표시사항(안전기준적합확인신고번호 또는 안전확인대상 생활화학제품승인번호)",
+     "value": "HB21-26-0499",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 5일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": null,
+   "manufacturer": {
+    "value": "디어마이캔들",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "초미니곰돌이캔들",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "국산",
+    "source": "notice:생활화학제품에 관한 법률에 따른 표시사항(제조국)"
+   }
+  },
+  "store": {
+   "id": "101058047",
+   "uid": "2sWDzv4uM1bYEtqdOTGEj",
+   "name": "디어마이캔들",
+   "slug": "dearmycandle",
+   "link": "https://smartstore.naver.com/dearmycandle",
+   "type": "smart_store",
+   "grade": "FOURTH",
+   "sale_count": 96,
+   "merchant_id": "510998035",
+   "business": {
+    "legal_name": "디어마이캔들",
+    "representative": "이동환",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "6607234091",
+  "name": "크리스마스 연말 곰돌이 캔들 향초 대량 선물",
+  "link": "https://smartstore.naver.com/dearmycandle/products/6607234091",
+  "query": null,
+  "category": {
+   "id": "50003353",
+   "name": "초/향초",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "초/향초"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003353"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "6607234091"
+   },
+   {
+    "label": "제조사",
+    "value": "디어마이캔들"
+   },
+   {
+    "label": "모델명",
+    "value": "초미니곰돌이캔들"
+   },
+   {
+    "label": "브랜드",
+    "value": "자체제작 상품"
+   },
+   {
+    "label": "원산지",
+    "value": "국산(경기도 부천시)"
+   },
+   {
+    "label": "형태",
+    "value": "필라형"
+   },
+   {
+    "label": "소재",
+    "value": "소이왁스"
+   },
+   {
+    "label": "연소시간",
+    "value": "1시간"
+   },
+   {
+    "label": "유통기한",
+    "value": "상품상세참조"
+   },
+   {
+    "label": "인증정보",
+    "value": "판매자가 등록한 것으로 등록 정보에 대한 일체 책임은 판매자에게 있습니다."
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "자체제작 상품",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "디어마이캔들",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "초미니곰돌이캔들",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "국산(경기도 부천시)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 2994,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "11201502964",
+     "name": "컬러선택",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "60537687327",
+     "name": "목도리초미니곰/크림/클린코튼",
+     "options": [
+      "목도리초미니곰/크림/클린코튼"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 997,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-10-28"
+    },
+    {
+     "id": "60537687328",
+     "name": "목도리초미니곰/버터/프리지아",
+     "options": [
+      "목도리초미니곰/버터/프리지아"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 999,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-10-28"
+    },
+    {
+     "id": "60537687329",
+     "name": "목도리초미니곰/초코/상탈",
+     "options": [
+      "목도리초미니곰/초코/상탈"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 998,
+     "is_available": true,
+     "is_today_dispatch": null,
+     "registered_at": "2026-10-28"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "3818399457",
+     "group": "쇼핑백추가",
+     "name": "쇼핑백S",
+     "price": 800,
+     "stock_quantity": 999,
+     "status": "SALE"
+    },
+    {
+     "id": "3818399458",
+     "group": "쇼핑백추가",
+     "name": "쇼핑백L",
+     "price": 1200,
+     "stock_quantity": 999,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "50,000원 이상 구매 시 무료 / 제주,도서지역 추가 3,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "extra_fee_text": "3000원추가",
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 2.3333333,
+    "product_average_days": 3.0,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": null,
+    "arrival_date_text": null,
+    "arrival_probability": null,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [
+    {
+     "value": {
+      "min": 20.0,
+      "max": 20.0
+     },
+     "unit": "g",
+     "matched": "20g",
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "count": null,
+     "flags": [],
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 20g",
+     "source": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "origin": "source_stated"
+    }
+   ],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-07T11:44:40Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 3800,
+  "variants": [
+   {
+    "id": "60537687327",
+    "name": "목도리초미니곰/크림/클린코튼",
+    "options": [
+     "목도리초미니곰/크림/클린코튼"
+    ],
+    "extra_price": 0,
+    "price": 3800,
+    "price_in_name": null,
+    "stock_quantity": 997,
+    "is_available": true
+   },
+   {
+    "id": "60537687328",
+    "name": "목도리초미니곰/버터/프리지아",
+    "options": [
+     "목도리초미니곰/버터/프리지아"
+    ],
+    "extra_price": 0,
+    "price": 3800,
+    "price_in_name": null,
+    "stock_quantity": 999,
+    "is_available": true
+   },
+   {
+    "id": "60537687329",
+    "name": "목도리초미니곰/초코/상탈",
+    "options": [
+     "목도리초미니곰/초코/상탈"
+    ],
+    "extra_price": 0,
+    "price": 3800,
+    "price_in_name": null,
+    "stock_quantity": 998,
+    "is_available": true
+   }
+  ],
+  "available": 3,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "3818399457",
+    "group": "쇼핑백추가",
+    "name": "쇼핑백S",
+    "price": 800,
+    "stock_quantity": 999,
+    "status": "SALE"
+   },
+   {
+    "id": "3818399458",
+    "group": "쇼핑백추가",
+    "name": "쇼핑백L",
+    "price": 1200,
+    "stock_quantity": 999,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": "60537687327",
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 20.0,
+      "max": 20.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 20g",
+     "from": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "flags": [],
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "also": 0
+    },
+    "package_weight_g": {
+     "low": 40,
+     "central": 80,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 50,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 40,
+     "central": 70,
+     "high": 90,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 30,
+     "central": 60,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "60537687328",
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 20.0,
+      "max": 20.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 20g",
+     "from": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "flags": [],
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "also": 0
+    },
+    "package_weight_g": {
+     "low": 40,
+     "central": 80,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 50,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 40,
+     "central": 70,
+     "high": 90,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 30,
+     "central": 60,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "60537687329",
+   "fields": {
+    "product_weight_g": {
+     "value": {
+      "min": 20.0,
+      "max": 20.0
+     },
+     "source": "source_stated",
+     "confidence": 4,
+     "quote": "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기): 20g",
+     "from": "notice",
+     "locator": {
+      "block": "items",
+      "row": 4
+     },
+     "kind": "unknown",
+     "scope": "unknown",
+     "approximate": false,
+     "flags": [],
+     "binding": {
+      "scope": "product",
+      "variant_ids": []
+     },
+     "also": 0
+    },
+    "package_weight_g": {
+     "low": 40,
+     "central": 80,
+     "high": 130,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_length_mm": {
+     "low": 50,
+     "central": 80,
+     "high": 110,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_width_mm": {
+     "low": 40,
+     "central": 70,
+     "high": 90,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    },
+    "package_height_mm": {
+     "low": 30,
+     "central": 60,
+     "high": 80,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "mini",
+     "reliability": "estimated_average",
+     "table_version": 38,
+     "approved_by": "owner",
+     "approved_at": "2026-12-06"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "6607234091",
+   "name": "크리스마스 연말 곰돌이 캔들 향초 대량 선물",
+   "link": "https://smartstore.naver.com/dearmycandle/products/6607234091"
+  },
+  "summary": null,
+  "mode": "quality",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "photo_video",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   },
+   {
+    "media": "text",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 10,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20261129_222/1795950670176Pw4vX_JPEG/79761569069923975_1570643127.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20261129_222/1795950670176Pw4vX_JPEG/79761569069923975_1570643127.jpg",
+    "source_sha256": "3c23aa96ce1680cbf02317e9a363fb0ebf4dd3587cacce1a4021ddb90db03d8f",
+    "source_bytes": 475828,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-001-b0f16bc4b6dceac3.webp",
+    "sha256": "b0f16bc4b6dceac3279d8f19e9ceda39cc505bef390368e5982b141b1361094a",
+    "bytes": 99408,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20261129_206/17959506472055T5zk_JPEG/6248475301671668_634395061.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20261129_206/17959506472055T5zk_JPEG/6248475301671668_634395061.jpg",
+    "source_sha256": "a34768ca61372e15813f4c9cbdae9c7b14d2018796e65d8c52335cf13420ba2f",
+    "source_bytes": 731534,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-002-5586825f399e0b3a.webp",
+    "sha256": "5586825f399e0b3ab547247d3bf987d739018f015958bb878d2a1848715cee43",
+    "bytes": 191488,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241119_201/1732017486399as7GF_JPEG/552953537664568_254046730.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241119_201/1732017486399as7GF_JPEG/552953537664568_254046730.jpg",
+    "source_sha256": "4d4bf0a42695a90a93aef44c779b266a68abf02286b1acc66d80d3de1453c7f9",
+    "source_bytes": 472687,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-003-1761cbe20f99a112.webp",
+    "sha256": "1761cbe20f99a112b57a441445ff2b39b6c521fd6c2b94de187acf3c20d08909",
+    "bytes": 102122,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20261129_262/1795950652388W5yP7_JPEG/130083515489907342_737965613.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20261129_262/1795950652388W5yP7_JPEG/130083515489907342_737965613.jpg",
+    "source_sha256": "8af217b1b7c570eeb1850fd8302a7d0ba1ebe07693257c68b2a89d69a6a34c3f",
+    "source_bytes": 553851,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-004-f5668b1e85ad6e84.webp",
+    "sha256": "f5668b1e85ad6e849c8f76f3175b10f2778092771c9c24c81864049414bf874d",
+    "bytes": 122614,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241119_274/1732017471668k5H2g_JPEG/1617966743509427_1103319646.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241119_274/1732017471668k5H2g_JPEG/1617966743509427_1103319646.jpg",
+    "source_sha256": "e2e98322928212932a446400ca7b123d069279eed6382d85589d5a1b5e29c623",
+    "source_bytes": 504926,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-005-ce6247862105e031.webp",
+    "sha256": "ce6247862105e03128afa66fe3b2316856ff2895a3096df67354271587f5e639",
+    "bytes": 123926,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241119_245/1732017507928alzfp_JPEG/66150369053227361_183709303.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241119_245/1732017507928alzfp_JPEG/66150369053227361_183709303.jpg",
+    "source_sha256": "0a6ad8d8aaf096671ec74cc1baff281f92696ad44385fc0aaf09e4a3a84557d7",
+    "source_bytes": 361423,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-006-85daeb428395c5be.webp",
+    "sha256": "85daeb428395c5be10c48a14712b1001cbeb85e8d961cd5afa4b7135a0d4fbbf",
+    "bytes": 56868,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241119_49/1732017520387uGGDP_JPEG/444982521885153_2112379538.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241119_49/1732017520387uGGDP_JPEG/444982521885153_2112379538.jpg",
+    "source_sha256": "04bd84c8b57802ba4669226979f3deabc8bec7979655b42a65b24fa67b4fc8d8",
+    "source_bytes": 409928,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-007-ad30d61dbebf7993.webp",
+    "sha256": "ad30d61dbebf7993e5747aacf86bbca4fc38325ea5a69cbb4553e2925d4478d6",
+    "bytes": 72184,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20261022_144/1792663676653iysGs_JPEG/7747622787801109_83726585.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20261022_144/1792663676653iysGs_JPEG/7747622787801109_83726585.jpg",
+    "source_sha256": "63be2cd7f60b12e4f749b5395032e547f5ac1b7eace2dbd5aa171e1c3eaaa6fc",
+    "source_bytes": 465117,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-008-e261a18e5d7a8830.webp",
+    "sha256": "e261a18e5d7a8830db83553c8a2e164ad77bf4bb57dbf99225bedca4d77aea38",
+    "bytes": 99208,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 8,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20261129_288/1795950621887PeINi_JPEG/58939690990498699_1420214794.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20261129_288/1795950621887PeINi_JPEG/58939690990498699_1420214794.jpg",
+    "source_sha256": "7e82f081b6eb96db9e6017a1747070f540e92a0f653ae9d6d4d7223024905fae",
+    "source_bytes": 415857,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-009-9b940f20ffad3668.webp",
+    "sha256": "9b940f20ffad3668427e73c803d6af1b46a4f51c50d6dfd7a3230f8cfa173409",
+    "bytes": 69978,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   },
+   {
+    "position": 9,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20261022_36/1792663754483s3N4J_JPEG/10873173285102486_649230130.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20261022_36/1792663754483s3N4J_JPEG/10873173285102486_649230130.jpg",
+    "source_sha256": "f2c96bc6b80e1cbd604e219fe16809f76b3b11ea8b9efba8e03289b6cdc89f8b",
+    "source_bytes": 403529,
+    "source_format": "JPEG",
+    "source_width": 650,
+    "source_height": 900,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003353-20261207T092027Z/tmp/6607234091/images/6607234091/chouxcandles-6607234091-010-f5e4054d6ef95c2d.webp",
+    "sha256": "f5e4054d6ef95c2dbca76286cac290561443a7b09f642d826d0ab5f39e5ff3b9",
+    "bytes": 63904,
+    "width": 650,
+    "height": 900,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 10
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

@@ -36,7 +36,7 @@ def test_ounces_and_a_jars_size_line():
 
 
 def test_the_limits():
-    """A wax outside 30-1500 g is not used; a size the wax cannot fit, or fills under a quarter, is not the jar's
+    """A wax outside 30-1500 g is not used; a size the wax cannot fit, or fills under a fifth, is not the jar's
     (the shape then); a package over 2.5 kg is kept and asks."""
     assert J.package(BLOCK, 20, [""], [], 100) is None and J.package(BLOCK, 2000, [""], [], 100) is None
     small = J.package(BLOCK, 460, ["캔들"], ["폭5cm 높이5cm"], 100)                   # 98 ml for 511 ml of wax
@@ -59,3 +59,88 @@ def test_the_code_reviews_jar_cases():
     one = J.package(BLOCK, 850, ["르미에 라지자캔들"], [], 150, [(630, "630g"), (70, "스몰자 70g"), (150, "컵캔들 150g")])
     assert one["parts"]["vessel_g"] == J.vessel_g(BLOCK["classes"][2], 630) + J.vessel_g(BLOCK["classes"][2], 70) \
         + J.vessel_g(BLOCK["classes"][3], 150)
+
+
+def test_a_square_triple_is_the_jars_own_size():
+    """2026-12-10, the Sculptural 100 review: M_OBJET.STORY (101704338) gives its jar as 가로*세로*높이, width equal
+    to depth (8824386665, 11323404314), and labels the wax beside the whole candle ("확스중량": the OCR's 왁스);
+    unequal sides, the shopping bag of the same pages, stay refused."""
+    assert J.sizes(["사이즈/중량 / 가로*세로*높이 (8 x 8 x 6cm) / 180g (확스중량 100g)"]) == [
+        {"diameter_mm": 80, "height_mm": 60, "wax_g": 100}]
+    assert J.sizes(["사이즈/중량 / 가로*세로*높이(9 x 9 x 9cm)"]) == [{"diameter_mm": 90, "height_mm": 90}]
+    assert J.sizes(["240g(용기포함) 왁스중량120g 9*9*9cm"]) == [{"diameter_mm": 90, "height_mm": 90, "wax_g": 120}]
+    for line in ("크기 :27cm x 22cm x 10cm / _OBJET-STORY", "12cm x 10cm x 8cm", "(27 x 22 x 10cm) / M",
+                 "(27*22*10cm)", "8 x 8 x 6cm 9 x 9 x 9cm", "종이봉투|종이쇼핑백 12 x 22 x 6cm 18 x 23 x 9cm"):
+        assert J.sizes([line]) == [], line
+    assert J.sizes(["180g 160g 폭8cm 높이6cm"]) == [{"diameter_mm": 80, "height_mm": 60}]   # no label: two weights
+    # the plaster cup: 120 g of wax in a 9 cm cube's cylinder, about 23 % of it (a fifth at least, 2026-12-10)
+    assert J.fits({"diameter_mm": 90, "height_mm": 90}, 120, BLOCK["limits"])
+    assert not J.fits({"diameter_mm": 90, "height_mm": 90}, 90, BLOCK["limits"])            # 17 %: another jar's
+
+
+def test_the_whole_candles_weight_beside_its_wax():
+    """2026-12-10, the Sculptural 100 review, round 2: a line labelling the wax and stating the whole candle makes the
+    product the whole, its vessel the whole less the wax; the estimated vessel only without one."""
+    line = "사이즈/중량 / 가로*세로*높이 (8*8*6cm) / 180g (확스중량 100g)"
+    assert J.stated_whole([line], 100) == (100, 180) and J.stated_whole([line], 180) == (100, 180)
+    assert J.stated_whole(["240g(용기포함) 왁스중량120g"], 120) == (120, 240)
+    assert J.stated_whole(["470g(용기포함)왁스중량250g"], 250) == (250, 470)
+    got = J.package(BLOCK, 100, ["캔들"], [line], 100)
+    assert got["weight_g"] == 280 and got["parts"]["vessel_g"] == 80 and got["parts"]["whole_g"] == 180
+    got = J.package(BLOCK, 240, ["캔들"], ["240g(용기포함) 왁스중량120g", "가로*세로*높이(9*9*9cm)"], 100)
+    assert (got["weight_g"], got["parts"]["wax_g"], got["parts"]["vessel_g"]) == (340, 120, 120)
+    # negatives: no label, a whole under the wax, another weight, two weights beside the label, two different pairs
+    assert J.stated_whole(["180g 100g"], 100) is None
+    assert J.stated_whole(["80g (왁스중량 100g)"], 100) is None
+    assert J.stated_whole([line], 150) is None
+    assert J.stated_whole(["180g 200g (왁스중량 100g)"], 100) is None
+    assert J.stated_whole([line, "200g (왁스중량 100g)"], 100) is None
+    plain = J.package(BLOCK, 100, ["캔들"], ["왁스중량 100g"], 100)
+    assert "whole_g" not in plain["parts"]
+    assert plain["parts"]["vessel_g"] == J.vessel_g(J.vessel_class(BLOCK, ["캔들"]), 100)
+    # a set's parts keep their own vessels
+    one = J.package(BLOCK, 200, ["캔들"], [line], 100, [(100, "100g"), (100, "100g")])
+    assert "whole_g" not in one["parts"]
+
+
+def test_a_bare_square_triple_labelled_as_a_size():
+    """11751482064: "size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)" is the jar 8 cm a side; no label, unequal
+    sides, a unit after it or a size outside the cm limits are not."""
+    assert J.sizes(["size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)"]) == [
+        {"diameter_mm": 80, "height_mm": 80, "wax_g": 100, "design": "다육이"}]
+    assert J.sizes(["선인장_가로*세로*높이 10*10*10 (확스 130)"]) == [
+        {"diameter_mm": 100, "height_mm": 100, "design": "선인장"}]
+    for line in ("8*8*8 (확스 100g)", "s_가로*세로*높이 (11.5*10*13) 손잡이제외", "m_가로*세로*높이 (27*10*22)",
+                 "사이즈 8*8*8mm", "사이즈 8*8*8 / 9*9*9"):
+        assert J.sizes([line]) == [], line
+    assert J.jar_size(["size 50*50*50"], 100, BLOCK["limits"]) is None          # 50 cm: outside the limits
+    lines = ["size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)", "선인장_가로*세로*높이 10*10*10 (확스 130)"]
+    assert J.jar_size(lines, 100, BLOCK["limits"], "다육이1 / 가든스윗피") == {
+        "diameter_mm": 80, "height_mm": 80, "wax_g": 100, "design": "다육이"}
+
+
+def test_a_designs_size_row_is_that_designs_jar_only():
+    """2026-12-10, the Sculptural 100 review, round 2: 11751482064's rows name their design before "_"; the cactus
+    variants took the succulent's 8 cm jar (stated for 100 g) as the page's one size. A design's row binds the
+    variant naming it; a variant naming no design takes none of them."""
+    lines = ["size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)", "선인장_가로*세로*높이 10*10*10 (확스 130)"]
+    lim = BLOCK["limits"]
+    assert J.jar_size(lines, 100, lim, "선인장1 / 가든스윗피") is None
+    assert J.jar_size(lines, 130, lim, "선인장2 / 가든스윗피") is None        # its 10 cm cube: 130 g fills under a fifth
+    assert J.jar_size(lines, 130, lim) is None                                  # no design named: no other wax's size
+    assert J.jar_size(["약 6*8cm / 약 150g"], 170, lim) == {"diameter_mm": 60, "height_mm": 80, "wax_g": 150}
+    assert J.jar_size(["사이즈 8*8*8"], 130, lim) == {"diameter_mm": 80, "height_mm": 80}
+    got = J.package(BLOCK, 100, ["캔들"], lines, 100, variant="선인장1 / 가든스윗피")
+    assert got["parts"]["size_from"] == "shape"
+    got = J.package(BLOCK, 100, ["캔들"], lines, 100, variant="다육이2 / 가든스윗피")
+    assert got["parts"]["size_from"] == "stated" and got["parts"]["diameter_mm"] == 80
+
+
+def test_a_range_a_bags_depth_or_a_box_row_is_no_jar():
+    """Round 2: the warmers' "14*14 * 22~31cm" (a lamp's adjustable height, 5027937723), a bag's 가로*세로*폭
+    (4252818335) and a triple under its "BOX SIZE" label row (12635194511) are not a jar."""
+    for lines in (["크기 / 14*14 * 22~31cm"], ["크기 14.5* 14.5 * 27~34cm"], ["사이즈 14*14*22-31"],
+                  ["※크기 18 x 23+9 (가로*세로*폭/cm) / ※크기25 x 25 x 12 (가로*세로*폭/cm) / A051R008-9001A"],
+                  ["BOX SIZE", "15cm x 15cm x 10cm"], ["BOX SIZE", "", "15cm x 15cm x 10cm"]):
+        assert J.sizes(lines) == [], lines
+    assert J.sizes(["사이즈", "15cm x 15cm x 10cm"]) == [{"diameter_mm": 150, "height_mm": 100}]

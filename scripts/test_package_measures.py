@@ -1092,6 +1092,19 @@ def test_pack_of_keeps_the_sellers_packed_figures():
     assert pack_of(light, 2, _row("50002793"))["package_weight_g"]["value"] == {"min": 1100, "max": 1100}
 
 
+def test_pack_of_keeps_a_labelled_description_box_and_stacks_an_unlabelled_one():
+    """A description box under its "PACKAGE" label carries kind packed (description_measures.guess; 2026-12-10, the
+    Sculptural 100 review): kept whole. Any other description box (no kind) stacks per piece as before."""
+    fields = _soft()
+    box = {"value": {"min": 138, "max": 138}, "source": "description_image", "confidence": 4, "how": "stated box size"}
+    sides = [box, {**box, "value": {"min": 81, "max": 81}}, {**box, "value": {"min": 40, "max": 40}}]
+    labelled = {**fields, **{n: {**s, "kind": "packed"} for n, s in zip(FIELDS[2:], sides)}}
+    out = pack_of(labelled, 7, _row("50002793"))
+    assert [out[n] for n in FIELDS[2:]] == [labelled[n] for n in FIELDS[2:]]
+    plain = {**fields, **dict(zip(FIELDS[2:], sides))}
+    assert [pack_of(plain, 7, _row("50002793"))[n]["value"]["max"] for n in FIELDS[2:]] == [280, 138, 81]
+
+
 def test_pack_of_leaves_a_set_row_and_a_large_count_alone():
     """A set row ships n boxes (shop_pricing.quote), n above PACK_MAX is the review's (multi_pack_large)."""
     clubs = _soft("50002788")

@@ -12,9 +12,11 @@ variant, the spec rows): a tin (틴, 캐니스터 = Ohzeti's paint cans, 스틸)
 
 The seller's numbers read here, beyond the title's weight (transform._packed_from_piece): ounces ("3온즈", "4oz": the
 wax's, x 28.35 g), and the jar's size from the description's text and images, in one line ("240g 폭8.5cm 높이7.5cm",
-"크기: 지름 6cm, 높이 6.5cm", "가로7cmx높이13cm", "약 6*8cm / 약 150g", "DIMENSIONS 8.5 x 7.3 cm"): its diameter and
-height. Limits (the row's `vessel.limits`): a wax outside wax_g is never used (the kind's default stays, the note
-asks); a size outside diameter_mm / height_mm, or one the wax cannot fit in or would fill less than a quarter of
+"크기: 지름 6cm, 높이 6.5cm", "가로7cmx높이13cm", "약 6*8cm / 약 150g", "DIMENSIONS 8.5 x 7.3 cm", a square "가로*세로*높이 (8 x 8 x 6cm)"): its
+diameter and height (a unit-less square "size ... 8*8*8" in cm), and the wax a line labels ("왁스중량120g"); the whole
+candle's weight beside that wax ("240g(용기포함) 왁스중량120g") is the product's, its vessel the whole less the wax
+(2026-12-10, the Sculptural 100 review), else the vessel is estimated. Limits (the row's `vessel.limits`): a wax outside wax_g is never used (the kind's default stays, the note
+asks); a size outside diameter_mm / height_mm, or one the wax cannot fit in or would fill less than a fifth of
 (the size of a bag, a box, another jar of the page), is never used, the size then comes from the wax by the class's
 shape; a package over ask_package_g keeps its number and the note asks the owner.
 
@@ -33,11 +35,35 @@ _CM = r"(\d{1,2}(?:\.\d{1,2})?)\s*(?:cm|센치|센티)"
 _DIAMETER = re.compile(r"(?:폭|지름|직경|넓이|가로|너비|diameter|width)\s*[:：]?\s*(?:약\s*)?" + _CM, re.I)
 _HEIGHT = re.compile(r"(?:높이|height)\s*[:：]?\s*(?:약\s*)?" + _CM, re.I)
 _DEPTH = re.compile(r"세로\s*[:：]?\s*(?:약\s*)?" + _CM)     # a height only where no 높이 (가로 x 세로 x 높이: a depth)
-# "6.7*3.5cm", "8.5 x 7.3 cm": diameter x height; three numbers are a box or a bag, never a jar
+# "6.7*3.5cm", "8.5 x 7.3 cm": diameter x height; three numbers are a box or a bag, except one square triple below
 _PAIR = re.compile(r"(?<![\d.x×*])(\d{1,2}(?:\.\d)?)\s*(?:cm)?\s*[x×*]\s*(\d{1,2}(?:\.\d)?)\s*cm(?!\s*[x×*])", re.I)
 # a line of a bag, a box, a shipping parcel: its size is not the jar's
 _NOT_JAR = re.compile(r"쇼핑\s*백|봉투|종이\s*백|박스|상자|포장|택배|가방|파우치|(?i:bag|box)")
 _THREE = re.compile(r"\d\s*[x×*]\s*\d+(?:\.\d+)?\s*(?:cm)?\s*[x×*]\s*\d")
+# 2026-12-10, the Sculptural 100 review: a round or square vessel's own size reads a x a x b, width equal to depth
+# (M_OBJET.STORY / 모카라공방, channel 101704338: "사이즈/중량 / 가로*세로*높이 (8 x 8 x 6cm)", "(9*9*9cm)"); one such
+# triple on a line is the jar's diameter x height. Unequal sides ("(27*22*10cm)", "27cm x 22cm x 10cm", the shopping
+# bag beside it) or two triples on a line stay a box or a bag; _TRIPLE also catches "12cm x 10cm x 8cm", a cm after
+# the first number, which _THREE misses and _PAIR read as 100 x 80.
+_TRIPLE = re.compile(r"(?<![\d.x×*])(\d{1,2}(?:\.\d)?)\s*(?:cm)?\s*[x×*]\s*(\d{1,2}(?:\.\d)?)\s*(?:cm)?\s*[x×*]\s*"
+                     r"(\d{1,2}(?:\.\d)?)\s*cm(?!\s*[x×*])", re.I)
+# 2026-12-10, the Sculptural 100 review: the wax a line labels wins over the candle's whole weight beside it
+# ("180g (확스중량 100g)", 8824386665; 확스 is the OCR's 왁스; "240g(용기포함) 왁스중량120g")
+_WAX_G = re.compile(r"(?:[왁확]스|와스)\s*(?:중량|무게)?\s*[:：]?\s*(\d{2,4})\s*g")
+# 2026-12-10, the Sculptural 100 review: a unit-less square triple on a line labelled as a size is the jar's in cm
+# (M_OBJET.STORY 11751482064: "size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)", "선인장_가로*세로*높이 10*10*10");
+# fits() then keeps it only inside the cm limits, the wax inside it
+_SIZE_LABEL = re.compile(r"(?i:size)|사이즈|크기|가로\s*[x×*]\s*세로")
+# 2026-12-10, the Sculptural 100 review (round 2): a range is never a height ("크기 / 14*14 * 22~31cm", a warmer
+# lamp's adjustable stand, 5027937723); a triple of 가로*세로*폭 is a bag's ("※크기25*25*12 (가로*세로*폭/cm)",
+# 4252818335), and one under a box's own label row is the box ("BOX SIZE" / "15cm x 15cm x 10cm", 12635194511)
+_BARE_TRIPLE = re.compile(r"(?<![\d.x×*])(\d{1,2}(?:\.\d)?)\s*[x×*]\s*(\d{1,2}(?:\.\d)?)\s*[x×*]\s*(\d{1,2}(?:\.\d)?)"
+                          r"(?![\d.~]|\s*(?:cm|mm|[x×*~]|[-–]\s*\d))", re.I)
+_DEPTH_TRIPLE = re.compile(r"세로\s*[x×*]\s*폭")
+_BOX_LABEL = re.compile(r"^[^\d]{0,20}$")       # a label row of no number ("BOX SIZE"), _NOT_JAR's word in it
+# 2026-12-10, the Sculptural 100 review (round 2): a size row that names its design before "_" ("다육이_가로*세로*
+# 높이 8*8*8 (확스 100g)" / "선인장_가로*세로*높이 10*10*10", M_OBJET.STORY 11751482064) is that design's jar only
+_DESIGN = re.compile(r"(?:^|[\s/])([가-힣A-Za-z]{1,10})_\s*(?:가로|세로|높이|지름|폭|사이즈|크기|size|\d)", re.I)
 
 
 def oz_grams(text: str | None) -> float | None:
@@ -62,27 +88,56 @@ def vessel_g(cls: Mapping[str, Any], wax_g: float) -> int:
     return round(cls["base_g"] + cls["per_wax"] * wax_g)
 
 
-def sizes(lines: Sequence[str]) -> list[dict[str, float]]:
-    """The jar sizes the lines state: [{diameter_mm, height_mm, wax_g?}], a line's weight beside its size."""
-    out = []
+def sizes(lines: Sequence[str]) -> list[dict[str, Any]]:
+    """The jar sizes the lines state: [{diameter_mm, height_mm, wax_g?, design?}], a line's weight beside its size,
+    the design a line names before "_"."""
+    out, before = [], ""
     for line in (part for text in lines for part in (text or "").split("\n")):
-        if not line or _NOT_JAR.search(line) or _THREE.search(line):
+        above, before = before, line or before
+        if not line or _NOT_JAR.search(line):
+            continue
+        tri, triple = _TRIPLE.findall(line), _TRIPLE
+        if not tri and _SIZE_LABEL.search(line) and len(bare := _BARE_TRIPLE.findall(line)) == 1:
+            tri, triple = bare, _BARE_TRIPLE
+        boxed = _DEPTH_TRIPLE.search(line) or (_NOT_JAR.search(above) and _BOX_LABEL.match(above))
+        square = triple.search(line) if len(tri) == 1 and tri[0][0] == tri[0][1] and not boxed else None
+        if (_THREE.search(line) or tri) and not square:
             continue
         d, h = _DIAMETER.search(line), _HEIGHT.search(line) or _DEPTH.search(line)
-        if d and h:
+        if square:
+            diameter, height = float(square.group(1)), float(square.group(3))
+        elif d and h:
             diameter, height = float(d.group(1)), float(h.group(1))
         elif (p := _PAIR.search(line)) and not (d or h):
             diameter, height = float(p.group(1)), float(p.group(2))
         else:
             continue
-        found = {float(g) for g in _G.findall(line)}
+        labelled = {float(g) for g in _WAX_G.findall(line)}
+        found = labelled if len(labelled) == 1 else {float(g) for g in _G.findall(line)}
+        design = _DESIGN.search(line)
         out.append({"diameter_mm": diameter * 10, "height_mm": height * 10,
-                    **({"wax_g": found.pop()} if len(found) == 1 else {})})
+                    **({"wax_g": found.pop()} if len(found) == 1 else {}),
+                    **({"design": design.group(1)} if design else {})})
     return out
 
 
+def stated_whole(lines: Sequence[str], g: float) -> tuple[int, int] | None:
+    """(wax, whole) when a line labels the wax and states the whole candle beside it, one of the two `g`: "180g
+    (확스중량 100g)", "240g(용기포함) 왁스중량120g" (2026-12-10, the Sculptural 100 review: the whole is the product's
+    weight, its vessel the whole less the wax); None without one such pair, or with two different."""
+    found = set()
+    for line in (part for text in lines for part in (text or "").split("\n")):
+        labelled = {int(w) for w in _WAX_G.findall(line)}
+        rest = {int(w) for w in _G.findall(_WAX_G.sub(" ", line))}
+        if len(labelled) == 1 and len(rest) == 1:
+            wax, whole = labelled.pop(), rest.pop()
+            if wax < whole and g in (wax, whole):
+                found.add((wax, whole))
+    return found.pop() if len(found) == 1 else None
+
+
 def fits(size: Mapping[str, float], wax_g: float, limits: Mapping[str, Any]) -> bool:
-    """The size can be the jar of this wax: inside the limits, the wax inside its volume and filling a quarter of it
+    """The size can be the jar of this wax: inside the limits, the wax inside its volume and filling a fifth of it
     at least."""
     lo_d, hi_d = limits["diameter_mm"]
     lo_h, hi_h = limits["height_mm"]
@@ -90,13 +145,21 @@ def fits(size: Mapping[str, float], wax_g: float, limits: Mapping[str, Any]) -> 
         return False
     volume_ml = math.pi * (size["diameter_mm"] / 20) ** 2 * (size["height_mm"] / 10)
     wax_ml = wax_g / WAX_G_PER_ML
-    return volume_ml >= wax_ml * 0.9 and wax_ml >= volume_ml * 0.25
+    # a fifth, not a quarter (2026-12-10, the Sculptural 100 review): Mokara's thick plaster cup, 9 x 9 x 9 cm
+    # outside, holds 120 g of wax (11323404314), about 23 % of its outside cylinder
+    return volume_ml >= wax_ml * 0.9 and wax_ml >= volume_ml * 0.2
 
 
-def jar_size(lines: Sequence[str], wax_g: float, limits: Mapping[str, Any]) -> dict[str, float] | None:
+def jar_size(lines: Sequence[str], wax_g: float, limits: Mapping[str, Any], variant: str = "") -> dict[str, Any] | None:
     """The stated size of this wax's jar: the one whose line states this wax, else the page's one size; None when no
-    size fits (several sizes and none of this wax: another jar of the page)."""
-    found = [s for s in sizes(lines) if fits(s, wax_g, limits)]
+    size fits (several sizes and none of this wax: another jar of the page). On a page whose size rows name two
+    designs or more, a row is only the jar of the variant naming its design (2026-12-10, the Sculptural 100 review,
+    round 2: 11751482064's cactus took the succulent's 8 cm jar stated for 100 g). A page's one size whose line
+    states a near wax stays (시월향 9407559834: "약 6*8cm / 약 150g" for its 6온즈, 170 g)."""
+    stated = sizes(lines)
+    if len({s["design"] for s in stated if "design" in s}) >= 2:
+        stated = [s for s in stated if "design" not in s or s["design"] in (variant or "")]
+    found = [s for s in stated if fits(s, wax_g, limits)]
     own = [s for s in found if s.get("wax_g") == wax_g]
     if own:
         return own[0]
@@ -113,19 +176,23 @@ def shaped(cls: Mapping[str, Any], wax_g: float) -> dict[str, float]:
 
 
 def package(block: Mapping[str, Any], wax_g: float, texts: Sequence[str], lines: Sequence[str],
-            packing_g: float, parts: Sequence[tuple[float, str]] = ()) -> dict[str, Any] | None:
+            packing_g: float, parts: Sequence[tuple[float, str]] = (), variant: str = "") -> dict[str, Any] | None:
     """The package of one jar of `wax_g` of wax: {weight_g, length_mm, width_mm, height_mm, parts, notes}; None when
     the wax is outside the limits (the kind's default stays). `packing_g`: the kind's own packing (a box, a wrap);
     `parts`: a seller's set of several jars ("630g+스몰자 70g+컵캔들 150g"): (wax, its words), each weighed as the
-    vessel its own words name, else the set's class (the code review 2026-12-09: a 컵캔들 of a 라지자 set is glass)."""
+    vessel its own words name, else the set's class (the code review 2026-12-09: a 컵캔들 of a 라지자 set is glass);
+    `variant`: the variant's own words, which bind a design's size row (jar_size)."""
     limits = block["limits"]
     lo, hi = limits["wax_g"]
+    whole = stated_whole(lines, wax_g) if len(parts) <= 1 else None
+    if whole:                    # the line's labelled wax, whatever weight was handed in (2026-12-10)
+        wax_g = whole[0]
     if not lo <= wax_g <= hi:
         return None
     cls = vessel_class(block, texts)
     glass = sum(vessel_g(named_class(block, [words]) or cls, g) for g, words in parts) if len(parts) > 1 \
-        else vessel_g(cls, wax_g)
-    stated = jar_size(lines, wax_g, limits)
+        else round(whole[1] - wax_g) if whole else vessel_g(cls, wax_g)
+    stated = jar_size(lines, wax_g, limits, variant)
     size = stated or shaped(cls, wax_g)
     box = block["box_mm"]
     side = round(size["diameter_mm"] + box)
@@ -137,5 +204,5 @@ def package(block: Mapping[str, Any], wax_g: float, texts: Sequence[str], lines:
     return {"weight_g": weight, "length_mm": length, "width_mm": width, "height_mm": height,
             "parts": {"wax_g": wax_g, "vessel_g": glass, "packing_g": packing_g, "vessel": cls["class"],
                       "size_from": "stated" if stated else "shape", "diameter_mm": round(size["diameter_mm"]),
-                      "jar_height_mm": round(size["height_mm"])},
+                      "jar_height_mm": round(size["height_mm"]), **({"whole_g": whole[1]} if whole else {})},
             "notes": notes}

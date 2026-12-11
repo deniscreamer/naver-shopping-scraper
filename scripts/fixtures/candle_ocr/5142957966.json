@@ -1,0 +1,363 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 1776659,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_22/16015987039536agca_JPEG/20200925_142805.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.757,
+       "text": "+",
+       "y": 1124
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1350720,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_265/1601599012674MIkxp_JPEG/20200925_165936.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1516937,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_252/1601599041875jpbn1_JPEG/20200925_150434.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1643464,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_45/1601599041881ffEHd_JPEG/20200925_150447.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1770926,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_54/1601599041907eefbO_JPEG/20200925_150641.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.543,
+       "text": "p",
+       "y": 815
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1725317,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210210_276/1612935412529UieOz_JPEG/20210205_135858.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LOEWE",
+       "y": 745
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1471836,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210210_61/1612935412518jb1gO_JPEG/20210205_135918.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.872,
+       "text": "LOI",
+       "y": 828
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 442848,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_250/1601599146486wPAbO_JPEG/20200819_064214.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.909,
+       "text": "KONBES7",
+       "y": 1008
+      },
+      {
+       "conf": 0.982,
+       "text": "MARIL YN MONROE",
+       "y": 1073
+      },
+      {
+       "conf": 0.994,
+       "text": "STILETTO/BOOK",
+       "y": 1201
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1287606,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_61/1601599146558x45Yi_JPEG/20200925_150652.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1756269,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_126/1601599146589O48Ix_JPEG/20200925_165654.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1162902,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201002_222/1601599146584snxE4_JPEG/20200925_165706.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 345302,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200729_43/1595995948850UtMpw_JPEG/%EC%9E%91%EC%97%85%EB%AA%A8%EC%8A%B52.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "dretec",
+       "y": 1196
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 482265,
+   "height": 1199,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240620_217/1718893426874Qosrv_JPEG/%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BA%94%EB%93%A4_%EB%B8%94%EB%9E%9C%EB%94%A9_%EB%A6%AC%EB%89%B4%EC%96%BC_%ED%91%9C%EC%8B%9C%EB%8F%84%EC%95%88.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.815,
+       "text": "안전확인대상 생활화학제품 표시사항 / 안전기준",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "확인",
+       "y": 134
+      },
+      {
+       "conf": 0.956,
+       "text": "[신고번호]HB21-26-1518 [품목] 초 [용도] 방향용 [제형] 연소형",
+       "y": 162
+      },
+      {
+       "conf": 0.975,
+       "text": "[제품명] 블랜딩 블랙베리앤베이",
+       "y": 248
+      },
+      {
+       "conf": 0.979,
+       "text": "[사용 물질] 주요물질:베이스(수소로 처리된 파라핀 왁스(석유)등),향료(디옥틸아디페이트 등)",
+       "y": 290
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질:리날로올",
+       "y": 332
+      },
+      {
+       "conf": 1.0,
+       "text": "[사용방법]",
+       "y": 417
+      },
+      {
+       "conf": 0.975,
+       "text": "1캔들 전용 라이터를 사용해서 불을 붙이시오.",
+       "y": 462
+      },
+      {
+       "conf": 0.996,
+       "text": "[사용상 주의사항]",
+       "y": 549
+      },
+      {
+       "conf": 0.979,
+       "text": "1 초를 태우면 용기가 뜨거워질 수 있으니 주의하시오.",
+       "y": 589
+      },
+      {
+       "conf": 0.97,
+       "text": "2 취침 및 외출 시에는 반드시 불을 꺼주시오.",
+       "y": 633
+      },
+      {
+       "conf": 0.989,
+       "text": "3피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.",
+       "y": 678
+      },
+      {
+       "conf": 0.976,
+       "text": "4밀폐된 공간에서 사용시 환기를 충분히 하시오.",
+       "y": 720
+      },
+      {
+       "conf": 0.993,
+       "text": "⑤화기를 가까이 하지 마시오.",
+       "y": 762
+      },
+      {
+       "conf": 0.978,
+       "text": "6용기를 떨어뜨리는 등 충격을 가하지 마시오.",
+       "y": 806
+      },
+      {
+       "conf": 0.998,
+       "text": "7어린이 및 반려동물의 손에 닿지 않는 곳에 보관해 주시오.",
+       "y": 849
+      },
+      {
+       "conf": 0.995,
+       "text": "8불에 타지 않는 초 받침대를 사용하시오.",
+       "y": 891
+      },
+      {
+       "conf": 1.0,
+       "text": "[응급처치]",
+       "y": 977
+      },
+      {
+       "conf": 0.998,
+       "text": "1내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시오.",
+       "y": 1020
+      },
+      {
+       "conf": 0.984,
+       "text": "2 피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 1063
+      }
+     ],
+     "y0": 0,
+     "y1": 1199
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:5142957966",
+ "links_sha256": "ff9b45048e40e1feda07233b2e3a4b8fb3a20fcb01465d883b74586f4e4e6fb9",
+ "product_id": "5142957966",
+ "seconds": 24.5,
+ "skipped": []
+}

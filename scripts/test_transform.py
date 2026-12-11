@@ -2179,6 +2179,14 @@ def test_only_categories_that_ask_state_a_kind():
     ("구성\n핑쿠베어 캔들+트리 캔들+크리스마스 카드\n+캔들 설명서+상자포장", "seller_set"),  # 11222645358, an image
     ("기본구성 로꾸꺼 눈사람 캔들 + 캔들 설명서 + 카드", None),                      # the candle and its leaflet
     ("크리스마스 캔들 단품 기본 포장\n동글 크림 트리캔들 + 작은 곰돌이캔들 세트", None),  # another listing, no 구성
+    # 2026-12-10, the Sculptural 100 review: Pepe Mood 4566936876 names its other listing's set (4564330932)
+    ("인기 있는 3가지 모양을 초이스해서 선물세트로 구성한 제품도 있습니다\n"
+     "(오브제캔들 3p + 윅디퍼 + 빈티지영문페이퍼2p + 선물포장 + 쇼핑백)", None),
+    ("구성\n오브제캔들 3p (큐브, 오각뿔, 계단) + 윅디퍼 + 빈티지영문페이퍼 2p + 선물포장 + 쇼핑백", "seller_set"),
+    ("선물세트로 구성한 제품도 있습니다\n(오브제캔들 3p + 윅디퍼)\n\n구성\n트리 캔들 2ea(레드, 그린) + 카드",
+     "seller_set"),                                     # a refused match moves on to the real contents line
+    ("함께 구매하면 좋은 상품\n트리 캔들 2ea + 카드", None),                      # a cross-sell head
+    ("제품 소개\n오브제캔들 3p + 윅디퍼 + 쇼핑백", "seller_set"),               # "제품" alone names no other listing
 ])
 def test_a_contents_line_of_two_candles_makes_a_seller_set(description, kind):
     got = transform._measures_kind("50003353", "크리스마스 캔들", [], (), description)
@@ -2446,3 +2454,511 @@ def test_the_cap_offers_every_value_of_every_axis_first():
     assert len(kept) == 33
     assert {r["options"][0] for r in kept} == {f"cat{a}" for a in range(9)}
     assert {r["options"][1] for r in kept} == {f"scent{b}" for b in range(8)}
+
+
+# ---- a seller's set weighs the sum of its parts (2026-12-10, the Sculptural 100 review): real collected lines of
+# Choux candles in fixtures/candle_collected/<id>.json, their sidecars in fixtures/candle_ocr/<id>.json -----------
+
+def _choux_real(pid, paid=False):
+    """prepare() of the real line as run_transform hands it on: the free rules, or the paid ones (`paid`)."""
+    from transform_shops import without_paid
+    here = os.path.dirname(FX)
+    with open(os.path.join(here, "candle_collected", pid + ".json"), encoding="utf-8") as f:
+        line = json.load(f)
+    with open(os.path.join(here, "candle_ocr", pid + ".json"), encoding="utf-8") as f:
+        sidecar = json.load(f)
+    rules = rules_for("chouxcandles")
+    return prepare(line, rules if paid else without_paid(rules), "r", 1, sidecar)
+
+
+def _weights(p):
+    """{(product g, package g, how the parts were picked or the package's source): [option words, ...]}"""
+    out = {}
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        prod, pack = pk["product_weight_g"], pk["package_weight_g"]
+        key = ((prod.get("value") or {}).get("max", prod.get("central")),
+               (pack.get("value") or {}).get("max", pack.get("central")),
+               (pack.get("parts") or {}).get("picked_by") if pack.get("source") == transform.COMPOSED else pack["source"])
+        out.setdefault(key, []).append(" / ".join(v["options_ko"]))
+    return out
+
+
+@pytest.mark.parametrize("pid, weights", [
+    ("7035020036", {(125, 275, "named")}),          # the title's "강아지+미니큐브" over "• 강아지 ±90 / • 미니큐브 ±35"
+    ("10189893297", {(85, 235, "named")}),          # "러브 곰돌이+미니 큐브캔들" over "용량 / 러브 곰돌이 캔들 / 약 50g ..."
+    ("6708429357", {(395, 545, "named")}),          # "구성 / 오브제캔들 3종(큐브, 오각뿔, 계단) + ... 쇼핑백"
+    ("4564330932", {(435, 585, "named")}),          # "오브제캔들 3p (큐브, 오각뿔, 계단) + 윅디퍼 + ...": raised
+    ("7927964854", {(110, 260, "count")}),          # "VINTAGE CANDLE 2p SET": 45 + 65 g, the notice's 110 g; not
+                                                    # the 45 / 65 g one part each variant was bound to
+    ("11915493428", {(73, 223, "every_part")}),     # a duo of bears, 39 + 34 g; not 39 or 34
+    ("13800128701", {(108, 258, "each")}),          # "하트 캔들 2종 세트", "무게 -개당54g"
+    ("12256725771", {(260, 410, "count")}),         # "2pSET+바구니포장": the "+" names no part, the count does
+    # 2026-12-10, the Sculptural 100 review, round 2: 비현's "눈사람+산타(화이트)" over "크기 :산타 캔들 지름 ±5 x
+    # 9.5/55g" / "눈사람 캔들 지름 ±4 x 11/83g" (was the 250 / 400 g default); Yeseoldam's two figures, each
+    # "[name] / 가로..cm / 무게-35g", a set counting none (was 250 / 400 g); 비현's "세트:트리+산타(화이트)"
+    ("10941377559", {(138, 288, "named")}),
+    ("12665392988", {(100, 250, "every_part")}),
+    ("5178881915", {(140, 290, "named")}),
+])
+def test_a_sets_weight_is_the_sum_of_its_parts(pid, weights):
+    p = _choux_real(pid)
+    assert set(_weights(p)) == weights
+    pk = p["product"]["variants"][0]["package"]
+    assert pk["package_weight_g"]["parts"]["piece_from"] == "parts_sum"
+    assert pk["package_weight_g"]["parts"]["packing_g"] == 150                       # a seller's set's packing
+    assert pk["package_weight_g"]["parts"]["kind"] == "seller_set"
+    assert pk["product_weight_g"]["source"] == transform.COMPOSED
+    # the box is a seller's set's (2026-12-10, round 2: 6708429357's "3종(큐브, 오각뿔, 계단)" contents line made it
+    # one; it was boxed 130 x 80 x 80 as one figure, 545 g in it) and the product a seller_set, placed in Gifts
+    assert p["product"]["attributes"]["kind"]["value"] == "seller_set"
+    for v in p["product"]["variants"]:
+        box = v["package"]
+        assert [(box[f]["central"], box[f]["kind"]) for f in ("package_length_mm", "package_width_mm",
+                                                               "package_height_mm")] == [
+            (170, "seller_set"), (150, "seller_set"), (100, "seller_set")]
+
+
+def test_a_sets_parts_by_the_variants_own_pieces():
+    """6219024868 "곰돌이+미니큐브" / "큐브+미니큐브" over a table of three: each variant its two; "큐브" is the
+    cube's 130 g, never 미니큐브's 35 g (the exact name before a name inside another)."""
+    got = _weights(_choux_real("6219024868"))
+    assert {k: {v.split(" / ")[0] for v in vs} for k, vs in got.items()} == {
+        (115, 265, "named"): {"곰돌이+미니큐브"}, (165, 315, "named"): {"큐브+미니큐브"}}
+
+
+def test_two_sizes_of_one_part_are_the_variants_pick_never_both():
+    """7300866710: "곰돌이캔들 / 약 85g", "통통 트리캔들 소 / 약 45g", "통통 트리캔들 대 / 약 100g", a bear and a
+    tree of the variant's size ("그린(소)"; the large tree a paid choice); never all three (230 g)."""
+    got = _weights(_choux_real("7300866710", paid=True))
+    assert set(got) == {(130, 280, "named"), (185, 335, "named")}
+    assert all("(소)" in v for v in got[(130, 280, "named")]) and all("(대)" in v for v in got[(185, 335, "named")])
+
+
+# ---- a title offering N colours no option chooses (2026-12-10, the Sculptural 100 review): Honey Flamingo
+# 10525455038 "글로우캔들 - 4컬러", no option on Naver; its real line and sidecar --------------------------------------
+
+def _honey(change=None, rules=None):
+    from transform_shops import without_paid
+    here = os.path.dirname(FX)
+    with open(os.path.join(here, "candle_collected", "10525455038.json"), encoding="utf-8") as f:
+        line = json.load(f)
+    with open(os.path.join(here, "candle_ocr", "10525455038.json"), encoding="utf-8") as f:
+        sidecar = json.load(f)
+    if change:
+        change(line)
+    return prepare(line, rules or without_paid(rules_for("chouxcandles")), "r", 1, sidecar)
+
+
+def test_a_title_of_n_colours_with_no_option_is_held():
+    """The buyer would get an unchosen colour: held choice_in_text_only, one variant, no invented colours; the
+    piece still weighs its 200 g from "중량200g,높이 215x넓이97 (mm)"."""
+    p = _honey()
+    assert p["status"] == "held"
+    assert p["held"] == [{"code": "choice_in_text_only", "detail": "the title offers '4컬러', no option chooses one"}]
+    assert p["product"]["options"] == [] and len(p["product"]["variants"]) == 1
+    pk = p["product"]["variants"][0]["package"]
+    assert pk["package_weight_g"]["parts"]["piece_g"] == 200
+    assert pk["package_weight_g"]["parts"]["piece_from"] == "description_image"
+
+
+def _colour_options(line):
+    line["details"]["has_options"] = True
+    line["specs"]["options"]["has_options"] = True
+    line["specs"]["options"]["simple_options"] = _simple("컬러", "딥그린", "아이보리", "골든", "브라운")
+
+
+def _plain_title(line):
+    line["details"]["name"] = line["details"]["page_title"] = "글로우캔들"
+
+
+@pytest.mark.parametrize("change, variants", [
+    (_colour_options, 4),        # an option chooses the colour: the buyer's options (free_choices)
+    (_plain_title, 1),           # no "N컬러" in the title: one candle, ready
+])
+def test_n_colours_with_an_option_or_no_colour_word_is_not_held(change, variants):
+    p = _honey(change)
+    assert p["status"] != "held" and p["held"] == []
+    assert len(p["product"]["variants"]) == variants
+
+
+def test_n_colours_held_only_where_free_choices_rules():
+    """The boundary: a category without free_choices (every golf one) is not held by the rule; nor is golf's own
+    line emptied of its options and titled "... 전 3색상"."""
+    from transform_shops import without_paid
+    rules = without_paid(rules_for("chouxcandles"))
+    off = dataclasses.replace(rules, categories={k: dataclasses.replace(v, free_choices=False)
+                                                 for k, v in rules.categories.items()})
+    assert "choice_in_text_only" not in {h["code"] for h in _honey(rules=off)["held"]}
+
+    def no_options(line):
+        line["details"].update(has_options=False, option_groups=None, variants=None,
+                               name=line["details"]["name"] + " 전 3색상")
+        line["specs"]["options"].update(has_options=False, option_groups=[], variants=[], simple_options=[],
+                                        text_options=[])
+        line["variants"].update(variants=[], simple_options=[], text_options=[])
+    p = prep("8514409092", no_options)
+    assert "choice_in_text_only" not in {h["code"] for h in p["held"]}
+
+
+def test_one_shape_per_variant_is_no_set_to_sum():
+    """Raon Mood 8472675746: six shapes weighed in one table (뽀글곰 155, 곰돌이 S 80, 곰돌이 L 145, ...), one sold
+    per variant: no sum, the packages as they were."""
+    p = _choux_real("8472675746")
+    assert all((v["package"]["package_weight_g"].get("parts") or {}).get("piece_from") != "parts_sum"
+               for v in p["product"]["variants"])
+
+
+@pytest.mark.parametrize("pid, note, gone", [
+    ("7927964854", "100/100 variants 110 g (count)", {"weights_bound"}),      # was "100/100 variants: 45 x72 ..."
+    ("11915493428", "2/2 variants 73 g (every_part)", {"weights_bound"}),     # was "39 x1 label_above, 34 x1 ..."
+    ("5178881915", "3/3 variants 140 g (named)", {"weights_bound", "weights_unbound"}),   # paid: its 3 variants
+    ("10941377559", "2/2 variants 138 g (named)", {"weights_unbound"}),       # was "stated 55, 83 g: none bound"
+])
+def test_a_summed_set_leaves_the_binding_notes(pid, note, gone):
+    """The notes match the values (2026-12-10, the Sculptural 100 review, round 2): a variant whose set's parts were
+    summed leaves weights_bound / weights_unbound, set_parts_sum says how many and what."""
+    p = _choux_real(pid, paid=pid == "5178881915")
+    notes = {n["code"]: n["detail"] for n in p["notes"]}
+    assert notes["set_parts_sum"] == note
+    assert not gone & set(notes)
+
+
+def test_summed_notes_count_only_the_variants_not_summed():
+    """One variant of three summed: weights_bound counts the other two (of 3), weights_unbound none; a binding to
+    none keeps its note while a variant is not summed, and goes when every one is."""
+    summed = {"package": {"product_weight_g": {"parts": {"piece_from": "parts_sum", "piece_g": 125,
+                                                         "picked_by": "named"}}}}
+    plain = {"package": {"product_weight_g": {}}}
+    binding = [{"g": 45.0, "by": "typed_label"}, {"g": 65.0, "by": "typed_label"}, {"g": None, "by": "unbound"}]
+    notes = transform._binding_notes(binding, "45, 65")
+    assert [n["code"] for n in notes] == ["weights_bound", "weights_unbound"]
+    got = transform._summed_notes({"variants": [plain, plain, summed]}, binding, "45, 65", notes)
+    assert got == [{"code": "weights_bound", "detail": "2/3 variants: 45 x1 typed_label, 65 x1 typed_label"},
+                   {"code": "set_parts_sum", "detail": "1/3 variants 125 g (named)"}]
+    none = [{"code": "weights_unbound", "detail": "stated 45, 65 g: none bound to a variant"}]
+    assert transform._summed_notes({"variants": [plain, summed]}, None, "45, 65", none)[0] == none[0]
+    assert transform._summed_notes({"variants": [summed, summed]}, None, "45, 65", none) == [
+        {"code": "set_parts_sum", "detail": "2/2 variants 125 g (named)"}]
+    assert transform._summed_notes({"variants": [plain, plain]}, binding[:2], "45, 65", notes) == notes   # none
+
+
+def test_a_set_whose_parts_the_page_does_not_all_weigh_or_no_set_sums_nothing():
+    """Negatives (2026-12-10, round 2): 비현 10940773692 sells the santa or the snowman alone (its OCR read the
+    snowman's "83g" as "839": one part, no table; a set of two would still be no listing's "+"), Yeseoldam
+    11048116656's set holds a plaster stand sized and not weighed and a 14 g campfire: the 250 / 400 g default."""
+    for pid in ("10940773692", "11048116656"):
+        p = _choux_real(pid)
+        assert all((v["package"]["product_weight_g"].get("parts") or {}).get("piece_from") != "parts_sum"
+                   for v in p["product"]["variants"]), pid
+        assert "set_parts_sum" not in {n["code"] for n in p["notes"]}
+    table = [{"name": "산타 캔들", "g": 55.0, "quote": ""}, {"name": "눈사람 캔들", "g": 83.0, "quote": ""}]
+    found = {"tables": [table], "each": []}
+    assert transform._parts_sum("", "[비현] 눈사람 캔들/ 산타 캔들", "눈사람", ["산타(화이트)", "눈사람"], [], found) \
+        is None                                                     # one figure a variant: no "+", no seller's set
+    assert transform._parts_sum("seller_set", "캔들 2종 세트", "", [""], [], found)[0] == 138      # its count
+    three = {"tables": [[*table, {"name": "모닥불", "g": 24.0, "quote": ""}]], "each": []}
+    assert transform._parts_sum("seller_set", "캔들 2종 세트", "", [""], [], three) is None     # 2종 is not 3
+    assert transform._parts_sum("seller_set", "캔들 세트", "", [""], [], three)[0] == 162       # counts none
+
+
+@pytest.mark.parametrize("text, counted", [
+    ("구성\n오브제캔들 3종(큐브, 오각뿔, 계단) + 빈티지 영문 페이퍼 2장 + 상자포장 + 쇼핑백", True),   # 6708429357
+    ("구성 : 캔들 2종(산타, 눈사람) + 쇼핑백", True),
+    ("구성\n오브제캔들 3종(큐브, 오각뿔) + 쇼핑백", False),          # three counted, two named
+    ("구성\n오브제캔들 3종(큐브, 오각뿔, 계단) 중 택1", False),       # one to pick
+    ("오브제캔들 3종(큐브, 오각뿔, 계단)", False),                     # no contents word
+    ("구성\n향 3종(블랑쉬, 라튤립, 웜코튼) + 캔들 1개", False),        # three scents, no candle counted
+    ("선물세트로 구성한 제품도 있습니다\n구성 / 오브제캔들 3종(큐브, 오각뿔, 계단)", False),   # another listing's
+    # round 2: boilerplate that names no other listing keeps the contents line below it (10013800474, 4826013542,
+    # 11555226632)
+    ("소중한 반려동물들과 함께 사용할 수 있는 제품도 있죠.\n구성 / 오브제캔들 3종(큐브, 오각뿔, 계단)", True),
+    ("캔들을 함께 구매 시 기본상자 안에 캔들을 넣어 배송됩니다.\n구성 / 오브제캔들 3종(큐브, 오각뿔, 계단)", True),
+    ("럭키캔들과 함께 구매하실 경우 코스터 10% 할인\n구성 / 오브제캔들 3종(큐브, 오각뿔, 계단)", True),
+    ("함께 구매하면 좋은 상품\n구성 / 오브제캔들 3종(큐브, 오각뿔, 계단)", False),
+])
+def test_a_contents_line_of_n_named_candles_is_a_sellers_set(text, counted):
+    """2026-12-10, the Sculptural 100 review, round 2: "N종(a, b, c)" with N >= 2 names in a 구성 line."""
+    assert bool(transform._contents_candles(text)) is counted
+
+
+def test_a_jar_set_is_never_its_parts_sum():
+    """Round 2: a jar or container set weighs its wax + its vessels in jar_measures (PACKAGE.md, the sets of named
+    parts), never the sum of a wax-only table as the whole set: a container kind, and a seller's set whose words name
+    a thick jar (라지자), keep the jar package."""
+    for kind, title, lines in (
+            ("container", "강아지+미니큐브 세트", ["무게(g)", "• 강아지 ±90", "• 미니큐브 ±35", "소재"]),
+            ("seller_set", "르미에 라지자캔들+스몰자캔들 세트", ["무게(g)", "• 라지자캔들 ±570", "• 스몰자캔들 ±70", "소재"])):
+        row, ov = _piece(None, kind=kind)
+        transform._packed_from_piece(ov, row, title, [""], transform.bands(row.get("plausible"), None), lines)
+        pk = ov["variants"][0]["package"]
+        assert all(((pk.get(f) or {}).get("parts") or {}).get("piece_from") != "parts_sum" for f in pk), kind
+
+
+def test_set_match_by_the_exact_name_alone():
+    """A one-syllable part ("곰") beside "곰돌이": only the exact name decides (a name inside the piece, the piece
+    inside a name and the last word all want two characters)."""
+    table = [{"name": "곰", "g": 50.0, "quote": ""}, {"name": "곰돌이", "g": 80.0, "quote": ""}]
+    assert transform._set_match("곰", table, "") is table[0]
+    assert transform._set_match("곰 캔들", table, "") is table[0]          # 캔들 normalised away
+    assert transform._parts_sum("seller_set", "곰+곰돌이 세트", "", [""], [], {"tables": [table], "each": []})[0] == 130
+
+
+def test_a_stated_weight_above_the_parts_sum_is_kept():
+    """_packed_from_piece takes the sum only over a lower or no stated product weight: a set stating 300 g over
+    parts of 90 + 35 g keeps its 300 (+ 150 g packing); one stating 100 g takes the 125 g sum."""
+    lines = ["무게(g)", "• 강아지 ±90", "• 미니큐브 ±35", "소재"]
+    for stated, product, package, how in ((300, 300, 450, "source_stated"), (100, 125, 275, "parts_sum")):
+        row, ov = _piece(stated, kind="seller_set")
+        transform._packed_from_piece(ov, row, "강아지+미니큐브 세트", [""], transform.bands(row.get("plausible"), None),
+                                     lines)
+        pk = ov["variants"][0]["package"]
+        assert pk["product_weight_g"]["value"]["max"] == product, stated
+        assert pk["package_weight_g"]["value"]["max"] == package, stated
+        assert pk["package_weight_g"]["parts"]["piece_from"] == how, stated
+
+
+def test_a_gifts_count_never_divides_the_pieces_weight():
+    """_pack_piece_facts: "23gX7" on "(7개입)" is a 23 g piece; a "7개입" after a gift's "+" ("... + 심지 증정
+    7개입") counts the gift, so the 161 g stays."""
+    row = transform._measures_row("50003353")
+    facts = {"product_weights": [{"g": 161.0, "times": 7, "quote": "중량:23gX7개입"}]}
+    got = transform._pack_piece_facts(facts, row, "5735 리필용 캔들 (7개입)", {"options_ko": []})
+    assert got["product_weights"][0]["g"] == 23
+    for title in ("리필용 캔들 + 심지 증정 7개입", "리필용 캔들"):
+        assert transform._pack_piece_facts(facts, row, title, {"options_ko": []}) is facts, title
+    # round 2: the count must be the pack's: "23gX7" on a 2-pack or a 10-pack keeps its 161 g
+    for title, options in (("리필용 캔들 (2개입)", []), ("리필용 캔들", ["10개입"]), ("리필용 캔들", ["2개입"])):
+        assert transform._pack_piece_facts(facts, row, title, {"options_ko": options}) is facts, (title, options)
+    assert transform._pack_piece_facts(facts, row, "리필용 캔들", {"options_ko": ["7개입"]})["product_weights"][0]["g"] \
+        == 23
+
+
+def test_parts_sum_needs_every_named_candle():
+    """A "+" naming a candle the table does not weigh: no sum; an accessory is skipped; two sizes the variant does
+    not pick: none."""
+    table = [{"name": "강아지", "g": 90.0, "quote": ""}, {"name": "미니큐브", "g": 35.0, "quote": ""}]
+    found = {"tables": [table], "each": []}
+    assert transform._parts_sum("seller_set", "강아지+트리 세트", "", [""], [], found) is None
+    assert transform._parts_sum("seller_set", "강아지+미니큐브+우드코스터 세트", "", [""], [], found)[0] == 125
+    sized = {"tables": [[{"name": "트리 소", "g": 45.0, "quote": ""}, {"name": "트리 대", "g": 100.0, "quote": ""},
+                         {"name": "곰", "g": 85.0, "quote": ""}]], "each": []}
+    assert transform._parts_sum("seller_set", "곰돌이 트리 세트", "레드", [""], ["구성", "곰 + 트리"], sized) is None
+    assert transform._parts_sum("seller_set", "트리 세트", "레드", ["레드"], [], sized) is None     # sizes: no sum
+    assert transform._parts_sum(None, "큐브 캔들", "", [""], [], found) is None      # no set, no "+": no sum
+
+
+def test_a_grid_of_designs_gives_each_variant_its_column():
+    """Lemier 12172901116 "같이살 개 6종" (2026-12-10, the Sculptural 100 review): a grid "001골든리트리버 /
+    002코커스패니얼 / 003비글" over "중량:±44g / 중량:±38g / 중량:±22g" binds each dog its own weight; before, none
+    bound and every variant stayed on the 140 g default."""
+    p = _choux_real("12172901116", paid=True)
+    pks = [v["package"]["product_weight_g"] for v in p["product"]["variants"]]
+    assert [v["options_ko"][0] for v in p["product"]["variants"]] == [
+        "골든리트리버", "코커스패니얼", "비글", "프렌치불도그", "퍼그", "멍부바"]
+    assert [pk["value"]["max"] for pk in pks] == [44, 38, 22, 23, 28, 107]
+    assert all(pk["source"] == "description_image" and pk["bound"]["by"] == "same_row" for pk in pks)
+    codes = {n["code"] for n in p["notes"]}
+    assert "weights_bound" in codes and "weights_unbound" not in codes
+
+
+def test_a_set_another_listing_sells_makes_no_seller_set():
+    """Pepe Mood 4566936876 (2026-12-10, the Sculptural 100 review): one figure per order, its description ends
+    "선물세트로 구성한 제품도 있습니다 / (오브제캔들 3p + ...)", the contents of its other listing 4564330932. No
+    seller_set kind (it was boxed 400 g, 170x150x100 and placed in Gifts): the row's own box. The set itself stays one."""
+    p = _choux_real("4566936876")
+    assert "kind" not in p["product"]["attributes"]
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        assert all((f.get("kind") if isinstance(f, dict) else None) != "seller_set" for f in pk.values())
+        assert pk["package_weight_g"]["source"] == "category_default"
+        assert pk["package_weight_g"]["central"] == 200
+    s = _choux_real("4564330932")
+    assert s["product"]["attributes"]["kind"]["value"] == "seller_set"
+    assert all(v["package"]["package_weight_g"]["parts"]["kind"] == "seller_set" for v in s["product"]["variants"])
+
+
+@pytest.mark.parametrize("pid, want, note", [
+    # Honey Flamingo: "[SINGLE WICK] / [MULTI WICK]" over "410g / 520g" (both were 140 / 200)
+    ("8890681880", {"싱글심지": (410, 470), "멀티심지": (520, 580)},
+     "2/2 variants: 410 x1 same_row, 520 x1 row_default"),
+    # Pepe Mood: "캔들 중량 (±g)" / "소 : 170" / "중 : 290" / "대 : 385" in the typed text (were 140 / 200)
+    ("5142957966", {"소 (7x9cm)": (170, 230), "중 (7x13cm)": (290, 350), "대 (7x16cm)": (385, 445)},
+     "3/3 variants: 170 x1 same_row, 290 x1 same_row, 385 x1 same_row"),
+    # Siwolhyang: "용량 / 크기" / "소 / 약 75g / 약 3.2*12cm" ... (were 55 / 70)
+    ("3869193072", {"소": (75, 90), "중": (125, 140), "대": (135, 150)},
+     "45/45 variants: 135 x15 same_row, 125 x15 same_row, 75 x15 same_row"),
+    # "Small" over "중량 : 약 50g", "Large" over "중량 : 약 130g"; the colour captions above bind nothing (L was 50)
+    ("7579669680", {"S": (50, 110), "L": (130, 190)}, "78/78 variants: 50 x39 typed_label, 130 x39 typed_label"),
+])
+def test_a_candle_sizes_stated_weight_is_bound_to_each_size(pid, want, note):
+    """The real lines (2026-12-10, the Sculptural 100 review), the paid rules (every size kept): each size (or wick)
+    its own stated weight; before, the weights went unread or unbound and every variant stayed on a default."""
+    p = _choux_real(pid, paid=True)
+    got = {}
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        assert pk["product_weight_g"]["how"] == "stated weight, bound to the variant"
+        got.setdefault(v["options_ko"][0], set()).add((pk["product_weight_g"]["value"]["max"],
+                                                       pk["package_weight_g"]["value"]["max"]))
+    assert got == {k: {w} for k, w in want.items()}
+    assert {"code": "weights_bound", "detail": note} in p["notes"]
+    assert "weights_unbound" not in {n["code"] for n in p["notes"]}
+
+
+def test_a_size_list_out_of_the_band_stays_on_the_default():
+    """5868798497: "용량" / "소 / 약 18g" / "대 / 약 35g": 18 g is under a piece's 20 g, the list is read not at all
+    (소 never takes 대's 35 g); every variant keeps the category default."""
+    p = _choux_real("5868798497", paid=True)
+    assert {v["package"]["product_weight_g"]["source"] for v in p["product"]["variants"]} == {"category_default"}
+    assert not {"weights_bound", "weights_unbound"} & {n["code"] for n in p["notes"]}
+
+
+# ---- a seller's notice that is a template (2026-12-10, the Sculptural 100 review): AN.J (channel 100242545) writes
+# the same "생활화학제품에 관한 법률에 따른 표시사항(중량·용량·매수·크기)" 20g / 100g on every listing ------------------
+
+@pytest.mark.parametrize("pid, stated", [
+    ("8079329522", 20),     # a 5.3x5.2x7.5 cm soy cat, three colours; was 20 g + 60 g packing = 80 g
+    ("8590981135", 20),     # an 8x8 cm cake, its notice names another product; was 80 g
+    ("9359711957", 100),    # a wax tablet; was 100 + 60 = 160 g. Its page's "210g" is a biscuit box in a styled
+                            # photo, no weight of the tablet (round 2; test_description_measures)
+])
+def test_anj_notice_weight_is_a_template(pid, stated):
+    p = _choux_real(pid)
+    assert p["product"]["variants"]
+    for v in p["product"]["variants"]:
+        prod, pack = v["package"]["product_weight_g"], v["package"]["package_weight_g"]
+        assert prod["source"] == "category_default" and prod["central"] == 140
+        assert prod["reason"] == "notice_template"
+        assert prod["contradiction"][0]["value"]["max"] == stated
+        assert prod["contradiction"][0]["from"] == "notice"
+        assert pack["source"] == "category_default" and pack["central"] == 200
+        assert "parts" not in pack
+    assert "measures_from_images" not in {n["code"] for n in p["notes"]}
+
+
+def test_a_notice_weight_of_another_seller_stands():
+    """101058047 6607234091: the same notice row "20g", its page "3.5cm X 4.8cm/20g": the mini's 20 g and its
+    package composed 20 + 30 g, as before."""
+    p = _choux_real("6607234091")
+    for v in p["product"]["variants"]:
+        prod, pack = v["package"]["product_weight_g"], v["package"]["package_weight_g"]
+        assert prod["source"] == "source_stated" and prod["from"] == "notice" and prod["value"]["max"] == 20
+        assert "reason" not in prod
+        assert pack["source"] == transform.COMPOSED and pack["value"]["max"] == 50
+        assert pack["parts"]["piece_g"] == 20 and pack["parts"]["packing_g"] == 30
+
+
+def test_notice_template_keeps_a_description_weight_and_other_channels():
+    """Only the notice is dropped: a description's statement of the same seller stays; another channel: unchanged."""
+    specs = {"category": {"id": "50003353"}, "name": "캔들"}
+    notice = {"value": {"min": 20.0, "max": 20.0}, "source": "source_stated", "from": "notice", "confidence": 4}
+    page = {"value": {"min": 210.0, "max": 210.0}, "source": "description_image", "confidence": 3}
+    fields = {"product_weight_g": page, "package_weight_g": notice}
+    got = transform._notice_template(fields, "chouxcandles:naver:100242545:1", specs, None)
+    assert got["product_weight_g"] is page
+    assert got["package_weight_g"]["source"] == "category_default"
+    assert got["package_weight_g"]["reason"] == "notice_template"
+    assert transform._notice_template(fields, "chouxcandles:naver:101058047:1", specs, None) is fields
+
+
+# ---- a square triple is the jar's own size, a labelled wax its wax (2026-12-10, the Sculptural 100 review):
+# M_OBJET.STORY / 모카라공방 (101704338), "사이즈/중량 / 가로*세로*높이 (8 x 8 x 6cm) / 180g (확스중량 100g)" ---------
+
+# The whole candle's weight on the wax's line is the product's (2026-12-10, the Sculptural 100 review, round 2): its
+# vessel the whole less the wax, the package the whole + the class's 100 g packing (was the wax + an estimated
+# vessel: 205 / 305, 234 / 334, 422 / 522).
+@pytest.mark.parametrize("pid, n, weights, sides, wax, piece_from", [
+    ("8824386665", 4, (180, 280), (95, 95, 75), 100, "jar_size_line"),    # "180g (확스중량 100g)"
+    ("11323404314", 8, (240, 340), (105, 105, 105), 120, "description_image"),  # "240g(용기포함) 왁스중량120g"
+    ("11323486384", 8, (470, 570), (105, 105, 95), 250, "description_image"),   # "470g(용기포함)왁스중량250g"
+])
+def test_mokara_jar_takes_its_stated_triple(pid, n, weights, sides, wax, piece_from):
+    p = _choux_real(pid)
+    assert len(p["product"]["variants"]) == n
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        got = lambda f: pk[f]["value"]["max"]
+        assert (got("product_weight_g"), got("package_weight_g")) == weights
+        assert (got("package_length_mm"), got("package_width_mm"), got("package_height_mm")) == sides
+        parts = pk["package_weight_g"]["parts"]
+        assert (parts["wax_g"], parts["size_from"], parts["piece_from"]) == (wax, "stated", piece_from)
+        assert (parts["whole_g"], parts["vessel_g"], parts["packing_g"]) == (weights[0], weights[0] - wax, 100)
+        assert pk["product_weight_g"]["how"] == "the whole candle's stated weight (jar_measures)"   # round 2
+
+
+def test_a_bare_square_triple_labelled_as_a_size_is_the_jars():
+    """M_OBJET.STORY 11751482064 "size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)": the 다육이 jar 8 cm a side (was the
+    shape's 59 x 84 mm); the 선인장's own row "선인장_가로*세로*높이 10*10*10 (확스 130)" binds the 선인장 variants only
+    (round 2: they took the 다육이's 8 cm jar), and its 10 cm cube is too large for the 100 g they carry: the shape
+    stays theirs; the 집들이세트 stays on the default. Known limit: the 선인장 variants carry the page's 100 g ("확스
+    130" has no unit)."""
+    p = _choux_real("11751482064", paid=True)
+    assert len(p["product"]["variants"]) == 20
+    got = _weights(p)
+    assert set(got) == {(205, 305, None), (100, 400, "category_default")}
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        if v["options_ko"][0].startswith("다육이"):
+            parts = pk["package_weight_g"]["parts"]
+            assert (parts["size_from"], parts["diameter_mm"], parts["jar_height_mm"]) == ("stated", 80, 80)
+            assert "whole_g" not in parts
+            assert [pk[f]["value"]["max"] for f in ("package_length_mm", "package_width_mm", "package_height_mm")] \
+                == [95, 95, 95]
+        elif v["options_ko"][0].startswith("선인장"):
+            parts = pk["package_weight_g"]["parts"]
+            assert parts["size_from"] == "shape"
+            assert pk["product_weight_g"]["how"] == "the stated wax + its vessel (jar_measures)"
+
+
+# ---- an axis of weights and a pack's "23gX7" (2026-12-10, the Sculptural 100 review): real lines and sidecars ------
+
+def test_a_weight_axis_gives_each_jar_its_own_wax():
+    """Ein.D 7630803789 (its paid choice, 24 variants): every 100g variant its 100 g wax (205 / 305), every 200g
+    one its 200 g (350 / 450), whatever the scent; the "LEMON LAVENDER" caption no longer binds the lavenders."""
+    p = _choux_real("7630803789", paid=True)
+    got = _weights(p)
+    assert set(got) == {(205, 305, None), (350, 450, None)}
+    assert all(v.startswith("100g / ") for v in got[(205, 305, None)]) and len(got[(205, 305, None)]) == 12
+    assert all(v.startswith("200g / ") for v in got[(350, 450, None)]) and len(got[(350, 450, None)]) == 12
+    assert {"code": "weights_bound", "detail": "24/24 variants: 100 x12 option_value, 200 x12 option_value"} \
+        in p["notes"]
+
+
+def test_a_packs_times_count_is_its_piece():
+    """Honey Flamingo 8895581188 "(7개입)", "중량:23gX7개입": the 23 g piece, 7 x 23 = 161 g, the package 23 + 60 +
+    6 x 23 = 221 g (was 980 / 1040 from the default piece, and 1127 once the regex read 161 x 7 again)."""
+    p = _choux_real("8895581188")
+    assert _weights(p) == {(161, 221, None): ["Fig", "In the forest", "Morning grass"]}
+    for v in p["product"]["variants"]:
+        assert v["pack"] == {"count": 7, "from": "title 7개입"}
+        assert v["package"]["package_weight_g"]["parts"]["piece_g"] == 23
+
+
+_SIDES = ("package_length_mm", "package_width_mm", "package_height_mm")
+
+
+@pytest.mark.parametrize("pid, sides", [
+    ("8895581188", (138, 81, 40)),      # the pack of 7's own box: kept whole, not 40 x 7 = 280 mm (was 440 x 130 x 80)
+    ("13762507811", (105, 105, 77)),    # was the default 130 x 80 x 80
+])
+def test_a_box_under_its_package_label_is_every_variants_package(pid, sides):
+    """Honey Flamingo "PACKAGE" over "138  x 81  x 40 (mm)" (2026-12-10, the Sculptural 100 review): the package's
+    three sides for every variant, from the description image, its weight unchanged."""
+    p = _choux_real(pid)
+    assert p["product"]["variants"]
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        assert tuple(pk[f]["value"]["max"] for f in _SIDES) == sides
+        assert {(pk[f]["source"], pk[f]["kind"], pk[f]["how"]) for f in _SIDES} == {
+            ("description_image", "packed", "stated box size")}
+        assert "pack" not in pk["package_length_mm"]
+    if pid == "8895581188":
+        assert _weights(p) == {(161, 221, None): ["Fig", "In the forest", "Morning grass"]}
+
+
+def test_a_times_count_without_a_pack_keeps_the_total():
+    """12282463203 "도자기함 & 밀랍 캔들 세트", "30g×7개입" and no pack count: the 210 g wax stays (458 / 608)."""
+    p = _choux_real("12282463203")
+    assert _weights(p) == {(458, 608, None): [""]}
+    assert p["product"]["variants"][0]["package"]["product_weight_g"]["parts"]["wax_g"] == 210

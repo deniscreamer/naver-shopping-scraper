@@ -1,0 +1,1050 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 5146135,
+   "height": 19556,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230213_143/1676270776282N8PsT_JPEG/%EC%83%811.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.961,
+       "text": "cat objet candle",
+       "y": 197
+      },
+      {
+       "conf": 0.945,
+       "text": "쏘-오옥고앵이캔들",
+       "y": 335
+      },
+      {
+       "conf": 0.962,
+       "text": "액체처럼말랑말랑한고양이몸을",
+       "y": 386
+      },
+      {
+       "conf": 0.932,
+       "text": "모티브로 제작된 오브제 캔들입니다",
+       "y": 439
+      },
+      {
+       "conf": 0.935,
+       "text": "좁은공간에쏘-오옥들어가기를좋아하는냥이",
+       "y": 493
+      },
+      {
+       "conf": 0.917,
+       "text": "통퉁하고말랑말랑한 러블리한 고양이캔들입니다.",
+       "y": 545
+      },
+      {
+       "conf": 0.906,
+       "text": "FOR YOU",
+       "y": 1134
+      },
+      {
+       "conf": 0.818,
+       "text": "ANI",
+       "y": 1264
+      },
+      {
+       "conf": 0.978,
+       "text": "CANDLE",
+       "y": 1280
+      },
+      {
+       "conf": 0.848,
+       "text": "FORYOU",
+       "y": 1290
+      }
+     ],
+     "y0": 0,
+     "y1": 1897
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "1564 / Your",
+       "y": 245
+      },
+      {
+       "conf": 0.785,
+       "text": "DOMUSMEOICI / Your2",
+       "y": 276
+      },
+      {
+       "conf": 0.998,
+       "text": "ideas",
+       "y": 291
+      },
+      {
+       "conf": 0.595,
+       "text": "ACQ/A / Yor",
+       "y": 728
+      },
+      {
+       "conf": 0.954,
+       "text": "PANNA",
+       "y": 771
+      },
+      {
+       "conf": 0.989,
+       "text": "SMOOTHTA / A",
+       "y": 939
+      },
+      {
+       "conf": 0.883,
+       "text": "TOSCAI",
+       "y": 959
+      },
+      {
+       "conf": 0.9,
+       "text": "750mle",
+       "y": 995
+      },
+      {
+       "conf": 0.926,
+       "text": "파랑눈과 핑크코의 사랑스러운 액체 냥이,",
+       "y": 1610
+      },
+      {
+       "conf": 0.965,
+       "text": "디테일한 디자인으로 어디에 두어도 엄청 존재감 터지는 고행이!",
+       "y": 1673
+      },
+      {
+       "conf": 0.921,
+       "text": "함께 코디된 주-우욱 고행이도 안제이에서 구매가능합니다,",
+       "y": 1734
+      }
+     ],
+     "y0": 1897,
+     "y1": 3788
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "diptyqu",
+       "y": 884
+      },
+      {
+       "conf": 0.944,
+       "text": "parisse",
+       "y": 1115
+      }
+     ],
+     "y0": 3788,
+     "y1": 5564
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.542,
+       "text": "ab",
+       "y": 185
+      },
+      {
+       "conf": 0.924,
+       "text": "ACOUA",
+       "y": 447
+      },
+      {
+       "conf": 0.979,
+       "text": "ANNA",
+       "y": 483
+      },
+      {
+       "conf": 0.913,
+       "text": "IOSCANA / HDOTHTASTE",
+       "y": 626
+      },
+      {
+       "conf": 0.544,
+       "text": "SP",
+       "y": 704
+      }
+     ],
+     "y0": 5564,
+     "y1": 7119
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.687,
+       "text": "SONY",
+       "y": 299
+      },
+      {
+       "conf": 0.78,
+       "text": "HPEN",
+       "y": 551
+      },
+      {
+       "conf": 0.629,
+       "text": "OGIS",
+       "y": 639
+      },
+      {
+       "conf": 0.648,
+       "text": "424",
+       "y": 660
+      }
+     ],
+     "y0": 7119,
+     "y1": 9046
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "1564 / Your",
+       "y": 169
+      },
+      {
+       "conf": 0.774,
+       "text": "DOMUS MEOICI",
+       "y": 237
+      },
+      {
+       "conf": 0.999,
+       "text": "ideas",
+       "y": 235
+      },
+      {
+       "conf": 0.825,
+       "text": "ACQUA / Yur",
+       "y": 738
+      },
+      {
+       "conf": 0.873,
+       "text": "PANNA / eliet",
+       "y": 775
+      },
+      {
+       "conf": 0.973,
+       "text": "TOSANA / SMOOTH",
+       "y": 972
+      },
+      {
+       "conf": 0.902,
+       "text": "nle",
+       "y": 1048
+      },
+      {
+       "conf": 1.0,
+       "text": "information",
+       "y": 1579
+      },
+      {
+       "conf": 0.97,
+       "text": "사이즈(cm): 5.3x5.2x7.5",
+       "y": 1712
+      },
+      {
+       "conf": 0.995,
+       "text": "컬러:화이트/블랙/치즈",
+       "y": 1792
+      }
+     ],
+     "y0": 9046,
+     "y1": 11011
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "color your life with us,",
+       "y": 172
+      },
+      {
+       "conf": 0.851,
+       "text": "ANJHOUSE",
+       "y": 616
+      }
+     ],
+     "y0": 11011,
+     "y1": 12547
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.855,
+       "text": "AN.J",
+       "y": 308
+      },
+      {
+       "conf": 0.913,
+       "text": "CANDLE.",
+       "y": 322
+      },
+      {
+       "conf": 0.876,
+       "text": "FOR YOU",
+       "y": 338
+      }
+     ],
+     "y0": 12547,
+     "y1": 14427
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.859,
+       "text": "CANDLE / ANJ",
+       "y": 174
+      },
+      {
+       "conf": 0.923,
+       "text": "FOR YOU",
+       "y": 201
+      },
+      {
+       "conf": 0.796,
+       "text": "AN.I / CANDLE / ANJ",
+       "y": 365
+      },
+      {
+       "conf": 0.882,
+       "text": "FOR YOU / CANDLE / FOR YOU",
+       "y": 391
+      },
+      {
+       "conf": 0.918,
+       "text": "AN.J CAT",
+       "y": 740
+      },
+      {
+       "conf": 0.967,
+       "text": "OBJET CANDLE",
+       "y": 833
+      },
+      {
+       "conf": 0.769,
+       "text": "AN.I",
+       "y": 1407
+      },
+      {
+       "conf": 0.981,
+       "text": "CANDLE",
+       "y": 1418
+      },
+      {
+       "conf": 0.914,
+       "text": "FOR YOU",
+       "y": 1429
+      },
+      {
+       "conf": 0.9,
+       "text": "AN.J",
+       "y": 1510
+      },
+      {
+       "conf": 0.881,
+       "text": "FOR YOU / CANDLE",
+       "y": 1524
+      }
+     ],
+     "y0": 14267,
+     "y1": 16390
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Your",
+       "y": 368
+      },
+      {
+       "conf": 0.997,
+       "text": "idea",
+       "y": 496
+      },
+      {
+       "conf": 0.997,
+       "text": "Your",
+       "y": 1052
+      },
+      {
+       "conf": 0.998,
+       "text": "beliefs",
+       "y": 1173
+      }
+     ],
+     "y0": 16390,
+     "y1": 18169
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.968,
+       "text": "diptyque",
+       "y": 867
+      }
+     ],
+     "y0": 18169,
+     "y1": 19556
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 5630576,
+   "height": 18784,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230213_299/1676270861510hU4Ud_JPEG/%EC%83%812.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.968,
+       "text": "we / hope you to be / happy / and",
+       "y": 142
+      },
+      {
+       "conf": 0.93,
+       "text": "color your / life / with / us!",
+       "y": 180
+      },
+      {
+       "conf": 0.587,
+       "text": "SOUNDL / o0K",
+       "y": 451
+      },
+      {
+       "conf": 0.915,
+       "text": "Revro LP/CD Radio Turncable",
+       "y": 466
+      },
+      {
+       "conf": 0.613,
+       "text": "_FAIDDR",
+       "y": 1355
+      }
+     ],
+     "y0": 0,
+     "y1": 1491
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "Your",
+       "y": 1479
+      },
+      {
+       "conf": 0.999,
+       "text": "ideas",
+       "y": 1564
+      }
+     ],
+     "y0": 1491,
+     "y1": 3371
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.779,
+       "text": "oulr",
+       "y": 297
+      },
+      {
+       "conf": 0.936,
+       "text": "beliefs",
+       "y": 349
+      },
+      {
+       "conf": 0.955,
+       "text": "쏘-오옥 고양이 모두 ‘우드세이지’향기로",
+       "y": 966
+      },
+      {
+       "conf": 0.989,
+       "text": "고급스러우면서 따뜻한 느낌의 우드 향이 납니다.",
+       "y": 1010
+      },
+      {
+       "conf": 0.978,
+       "text": "냥이 캔들로 공간의 향과 무드를 바뀌 보세요!",
+       "y": 1054
+      },
+      {
+       "conf": 0.982,
+       "text": "습자지에 감싼 후 스티커로 마무리 되어 발송됩니다.",
+       "y": 1139
+      },
+      {
+       "conf": 0.985,
+       "text": "귀여운 디자인과 패킹까지,선물용으로도 추천드려요!",
+       "y": 1182
+      }
+     ],
+     "y0": 3211,
+     "y1": 4718
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.97,
+       "text": "함께 하면 더욱 좋은,추가 상품",
+       "y": 100
+      },
+      {
+       "conf": 1.0,
+       "text": "아쿠아볼",
+       "y": 1134
+      },
+      {
+       "conf": 0.884,
+       "text": "믿지름x높이x윗지름(cm)",
+       "y": 1187
+      },
+      {
+       "conf": 0.997,
+       "text": "4.8x6.8x6",
+       "y": 1229
+      },
+      {
+       "conf": 0.604,
+       "text": "\"",
+       "y": 1667
+      }
+     ],
+     "y0": 4718,
+     "y1": 6830
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.928,
+       "text": "플랫 와인잔",
+       "y": 12
+      },
+      {
+       "conf": 0.967,
+       "text": "지름x높이(cm)",
+       "y": 78
+      },
+      {
+       "conf": 0.996,
+       "text": "7.8x11.1",
+       "y": 117
+      },
+      {
+       "conf": 0.716,
+       "text": "P",
+       "y": 352
+      },
+      {
+       "conf": 0.843,
+       "text": "34",
+       "y": 434
+      },
+      {
+       "conf": 0.915,
+       "text": "dear",
+       "y": 791
+      },
+      {
+       "conf": 0.847,
+       "text": "abubs, / wine of / the goe",
+       "y": 898
+      },
+      {
+       "conf": 0.857,
+       "text": "-and / and / dros",
+       "y": 913
+      },
+      {
+       "conf": 0.997,
+       "text": "영문페이퍼7장",
+       "y": 1133
+      },
+      {
+       "conf": 0.99,
+       "text": "사이즈랜덤(13cm~25cm)",
+       "y": 1195
+      }
+     ],
+     "y0": 6830,
+     "y1": 8321
+    },
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "우드코스터",
+       "y": 746
+      },
+      {
+       "conf": 0.978,
+       "text": "사이즈랜덤(5cm~10cm)",
+       "y": 804
+      },
+      {
+       "conf": 0.863,
+       "text": "ben o.w.b. / Was Bomn",
+       "y": 1205
+      },
+      {
+       "conf": 0.938,
+       "text": "89",
+       "y": 1277
+      },
+      {
+       "conf": 0.935,
+       "text": "that autumn. They named / imes, born October 20,",
+       "y": 1293
+      },
+      {
+       "conf": 0.948,
+       "text": "very busy. Holmes / more verses. The",
+       "y": 1335
+      },
+      {
+       "conf": 0.934,
+       "text": "sion. The town / had established",
+       "y": 1370
+      },
+      {
+       "conf": 0.913,
+       "text": "on a chair to / dinner, given",
+       "y": 1401
+      },
+      {
+       "conf": 0.861,
+       "text": "ais adulation; / at. \"I shan't",
+       "y": 1433
+      },
+      {
+       "conf": 0.884,
+       "text": "y.\"I can't / 'ter a mar",
+       "y": 1466
+      },
+      {
+       "conf": 0.912,
+       "text": "tor",
+       "y": 1496
+      },
+      {
+       "conf": 0.781,
+       "text": "sked / ydunn",
+       "y": 1519
+      },
+      {
+       "conf": 0.666,
+       "text": "SEM",
+       "y": 1543
+      },
+      {
+       "conf": 0.773,
+       "text": "S publis",
+       "y": 1565
+      },
+      {
+       "conf": 0.897,
+       "text": "hosen. / was",
+       "y": 1593
+      },
+      {
+       "conf": 0.835,
+       "text": "Place.Thevo / soout thr / was",
+       "y": 1626
+      },
+      {
+       "conf": 0.673,
+       "text": "traight fur / hug / of A",
+       "y": 1652
+      },
+      {
+       "conf": 0.881,
+       "text": "wind was favon / Two / tother: / path",
+       "y": 1659
+      },
+      {
+       "conf": 0.765,
+       "text": "grew / 9",
+       "y": 1704
+      },
+      {
+       "conf": 0.869,
+       "text": "ning her / and",
+       "y": 1715
+      },
+      {
+       "conf": 0.918,
+       "text": "olling",
+       "y": 1744
+      },
+      {
+       "conf": 0.998,
+       "text": "aring wind,",
+       "y": 1831
+      }
+     ],
+     "y0": 8321,
+     "y1": 10394
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.96,
+       "text": "시나몬스틱 한묶음",
+       "y": 56
+      },
+      {
+       "conf": 0.905,
+       "text": "worldar",
+       "y": 882
+      },
+      {
+       "conf": 0.823,
+       "text": "Thc",
+       "y": 897
+      },
+      {
+       "conf": 0.966,
+       "text": "CHINA",
+       "y": 894
+      },
+      {
+       "conf": 0.92,
+       "text": "클래식 레이스 매트",
+       "y": 1351
+      },
+      {
+       "conf": 0.989,
+       "text": "가로30cm/세로20cm",
+       "y": 1411
+      }
+     ],
+     "y0": 10394,
+     "y1": 11985
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.787,
+       "text": "OGL",
+       "y": 512
+      },
+      {
+       "conf": 0.983,
+       "text": "What to",
+       "y": 557
+      },
+      {
+       "conf": 0.878,
+       "text": "DVAIESTAR",
+       "y": 873
+      },
+      {
+       "conf": 0.802,
+       "text": "VHUPPI",
+       "y": 968
+      },
+      {
+       "conf": 0.872,
+       "text": "BR",
+       "y": 978
+      },
+      {
+       "conf": 0.939,
+       "text": "잡지 페이퍼 13장 SET",
+       "y": 1184
+      },
+      {
+       "conf": 0.995,
+       "text": "15cm~26cm",
+       "y": 1246
+      }
+     ],
+     "y0": 11985,
+     "y1": 13446
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.944,
+       "text": "Steven Meisel / Classics,2018",
+       "y": 565
+      },
+      {
+       "conf": 0.924,
+       "text": "Georgia O'Keeffe",
+       "y": 705
+      },
+      {
+       "conf": 0.929,
+       "text": "모형책 인기 디자인 3종 SET",
+       "y": 1040
+      },
+      {
+       "conf": 0.999,
+       "text": "조지아/어반/로에베",
+       "y": 1112
+      },
+      {
+       "conf": 0.968,
+       "text": ")EWE",
+       "y": 1601
+      },
+      {
+       "conf": 0.969,
+       "text": "önlike",
+       "y": 1721
+      }
+     ],
+     "y0": 13446,
+     "y1": 15326
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "änlike",
+       "y": 0
+      },
+      {
+       "conf": 0.942,
+       "text": "투명 아크릴트레이",
+       "y": 709
+      },
+      {
+       "conf": 0.984,
+       "text": "가로18cm/세로16cm",
+       "y": 766
+      },
+      {
+       "conf": 0.528,
+       "text": "Pu: / ROUX",
+       "y": 1322
+      },
+      {
+       "conf": 0.753,
+       "text": "punoM",
+       "y": 1340
+      },
+      {
+       "conf": 0.585,
+       "text": "1o",
+       "y": 1387
+      }
+     ],
+     "y0": 15166,
+     "y1": 17107
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.94,
+       "text": "플리츠 요거트볼",
+       "y": 53
+      },
+      {
+       "conf": 0.997,
+       "text": "윗지름9cm/높이8cm",
+       "y": 118
+      },
+      {
+       "conf": 0.959,
+       "text": "don't b",
+       "y": 596
+      },
+      {
+       "conf": 0.937,
+       "text": "ing you",
+       "y": 619
+      },
+      {
+       "conf": 0.899,
+       "text": "that's al",
+       "y": 637
+      },
+      {
+       "conf": 0.957,
+       "text": "The World and Ideas of Ernst Freund",
+       "y": 642
+      },
+      {
+       "conf": 0.95,
+       "text": "Kraines",
+       "y": 755
+      },
+      {
+       "conf": 0.503,
+       "text": "ub O An I oIe D",
+       "y": 1034
+      },
+      {
+       "conf": 0.603,
+       "text": "Moip",
+       "y": 1094
+      },
+      {
+       "conf": 0.506,
+       "text": "6op60ca311)0 / 4 pepAW / ous Uou \"Opis e opis 'soSino Io yoo / ooo Umop iis oo soye pue jo / pue Dies bussoip ou wol Iosed dn-",
+       "y": 1069
+      },
+      {
+       "conf": 0.643,
+       "text": ".pno",
+       "y": 1191
+      },
+      {
+       "conf": 0.979,
+       "text": "앤틱크리스탈보석함",
+       "y": 1461
+      },
+      {
+       "conf": 0.993,
+       "text": "너비10cm/높이12cm",
+       "y": 1519
+      }
+     ],
+     "y0": 17107,
+     "y1": 18784
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 891950,
+   "height": 2226,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220519_43/16529240989500G5sY_JPEG/%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "주문 전 확인해 주세요!",
+       "y": 157
+      },
+      {
+       "conf": 0.998,
+       "text": "NOTICE",
+       "y": 250
+      },
+      {
+       "conf": 0.97,
+       "text": "캔들 사용시 주의사항",
+       "y": 505
+      },
+      {
+       "conf": 0.973,
+       "text": "* 안제이는 천연 소이왁스를 사용하며,이러한 제품의 특성상",
+       "y": 602
+      },
+      {
+       "conf": 0.934,
+       "text": "연소시간이 타 왁스에비해 빠를 수있습니다.",
+       "y": 652
+      },
+      {
+       "conf": 0.974,
+       "text": "* 용기가 따로 없는 오브제 캔들은 꼭 촛농을 받쳐줄 소품위에 올린 후 사용해 주세요.",
+       "y": 746
+      },
+      {
+       "conf": 0.964,
+       "text": "* 캔들을 태우기전,심지를3mm 정도로 짧게 잘라주신 후사용해주세요.",
+       "y": 841
+      },
+      {
+       "conf": 0.987,
+       "text": "*불을 사용하는 캔들의 특성상,취침 혹은 부재중에 절대 사용하지 마세요.",
+       "y": 937
+      },
+      {
+       "conf": 0.988,
+       "text": "* 대용량 캔들 첫 연소시,표면 전체가 고르게 녹을 수 있도록2시간 이상 태워 녹여주세요.",
+       "y": 1035
+      },
+      {
+       "conf": 0.991,
+       "text": "교환/환불 불가사유 안내",
+       "y": 1179
+      },
+      {
+       "conf": 0.967,
+       "text": "* 안제이는 천연왁스를 사용하는 천연캔들입니다.",
+       "y": 1277
+      },
+      {
+       "conf": 0.979,
+       "text": "이러한 원료의 특성상 표면이 다소 매끄럽지 못하거나 작은 갈라짐,",
+       "y": 1327
+      },
+      {
+       "conf": 0.988,
+       "text": "수축현상이 발생할 수 있습니다.",
+       "y": 1377
+      },
+      {
+       "conf": 0.985,
+       "text": "* 주문 후 제작되는 핸드메이드 제품으로,모양 및 사이즈,컬러가 조금씩 차이 날 수 있습니다.",
+       "y": 1472
+      },
+      {
+       "conf": 0.971,
+       "text": "* 주문 제작 제품특성상,단순변심에 의한 교환/환불이 불가하니 신중한 구매 부탁드립니다.",
+       "y": 1567
+      }
+     ],
+     "y0": 0,
+     "y1": 1666
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "제품 누락/파손건",
+       "y": 52
+      },
+      {
+       "conf": 0.991,
+       "text": "택배수령시 상품이 누락,혹은 파손되어 도착한 경우,",
+       "y": 157
+      },
+      {
+       "conf": 0.987,
+       "text": "수령 후 24시간 내에패킹되어온 박스와 제품사진을 첨부하여 기재된 as번호로 문의해주세요.",
+       "y": 207
+      },
+      {
+       "conf": 0.976,
+       "text": "24시간 경과 후 파손/ 누락건은 악용되는 사례를 방지하기 위해 처리가 불가능합니다.",
+       "y": 256
+      }
+     ],
+     "y0": 1666,
+     "y1": 2226
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100242545:8079329522",
+ "links_sha256": "68ba106b3e73edf00aa67340121acb56af0537ebf22ecdad1af86806240e8311",
+ "product_id": "8079329522",
+ "seconds": 14.1,
+ "skipped": []
+}

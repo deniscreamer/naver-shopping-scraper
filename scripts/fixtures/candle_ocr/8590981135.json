@@ -1,0 +1,1799 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 3105207,
+   "height": 11936,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230523_64/1684818351283cNNwc_JPEG/%EC%83%811.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.995,
+       "text": "cherry / objet / candle",
+       "y": 159
+      },
+      {
+       "conf": 0.518,
+       "text": "Knusper / HLAAA",
+       "y": 483
+      },
+      {
+       "conf": 0.895,
+       "text": "müsli / Schoko",
+       "y": 625
+      },
+      {
+       "conf": 0.928,
+       "text": "500g / PPLE / JUICE",
+       "y": 1107
+      },
+      {
+       "conf": 0.565,
+       "text": "02 / SHAPPLES",
+       "y": 1189
+      },
+      {
+       "conf": 0.862,
+       "text": "26mL",
+       "y": 1197
+      },
+      {
+       "conf": 0.935,
+       "text": "brought down such other nameles extra / keers on limed twigs, set snares for m / has shot antelope and alligators, he ha",
+       "y": 1551
+      },
+      {
+       "conf": 0.959,
+       "text": "on the thread ofa snare. Instinct, and patience. / amadillo. It comes down to a / Green-",
+       "y": 1632
+      },
+      {
+       "conf": 0.931,
+       "text": "ara-",
+       "y": 1737
+      },
+      {
+       "conf": 0.652,
+       "text": "mind seems to fall between / shadows, for indications of life, / By the end ofJanuary there is a twilighr lastin / question / rds",
+       "y": 1745
+      },
+      {
+       "conf": 0.645,
+       "text": "hat",
+       "y": 1777
+      },
+      {
+       "conf": 0.719,
+       "text": "have been so many waiting / of instinct: / ne.",
+       "y": 1795
+      },
+      {
+       "conf": 0.94,
+       "text": "ewilight and / wind, waiting / the waiting on ship, / watches / an",
+       "y": 1770
+      },
+      {
+       "conf": 0.665,
+       "text": "life. / and the / the / ee dor is a dr efir lt",
+       "y": 1824
+      },
+      {
+       "conf": 0.588,
+       "text": "Ihae",
+       "y": 1847
+      }
+     ],
+     "y0": 0,
+     "y1": 1954
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.852,
+       "text": "DRINK COFFEE / INA GOOD DAY I WANT TO DRINK",
+       "y": 161
+      },
+      {
+       "conf": 0.925,
+       "text": "ACUP OF COFFEE",
+       "y": 251
+      },
+      {
+       "conf": 0.809,
+       "text": "FRESHIEY",
+       "y": 295
+      },
+      {
+       "conf": 0.936,
+       "text": "MORE ICE / CROUND",
+       "y": 319
+      },
+      {
+       "conf": 0.913,
+       "text": "LESS SUGER",
+       "y": 372
+      },
+      {
+       "conf": 0.821,
+       "text": "LES GET OUT OF",
+       "y": 544
+      },
+      {
+       "conf": 0.982,
+       "text": "NEW",
+       "y": 596
+      },
+      {
+       "conf": 0.841,
+       "text": "INA GOOD DAV IWANT TODREMRI / CUD OF COFFEE AMD EMSOY MY",
+       "y": 593
+      },
+      {
+       "conf": 0.802,
+       "text": "BERUTIFUL",
+       "y": 652
+      },
+      {
+       "conf": 0.913,
+       "text": "묵직한 사이즈의 사랑스로운체리 케이크캔들,",
+       "y": 1543
+      },
+      {
+       "conf": 0.933,
+       "text": "리본으로 마무리되는 키치한 느낌의 오브제 초 입니다.",
+       "y": 1599
+      },
+      {
+       "conf": 0.955,
+       "text": "태우지 않아도 공간을 가득 채워주는 향기와",
+       "y": 1656
+      },
+      {
+       "conf": 0.869,
+       "text": "하나만으로 존재감 뿜뿜한 체리 캔들!",
+       "y": 1710
+      }
+     ],
+     "y0": 1954,
+     "y1": 3766
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.87,
+       "text": "ADVENTURE RIADY",
+       "y": 213
+      },
+      {
+       "conf": 0.765,
+       "text": "MMEPLATE",
+       "y": 236
+      },
+      {
+       "conf": 0.605,
+       "text": "waBute pead / CRUNCHY",
+       "y": 303
+      },
+      {
+       "conf": 0.546,
+       "text": "030 / T1630",
+       "y": 345
+      },
+      {
+       "conf": 0.735,
+       "text": "Martinels",
+       "y": 349
+      },
+      {
+       "conf": 0.946,
+       "text": "HELLO,",
+       "y": 395
+      },
+      {
+       "conf": 0.982,
+       "text": "SPARKLING",
+       "y": 441
+      },
+      {
+       "conf": 0.857,
+       "text": "with difforant scenta.",
+       "y": 457
+      },
+      {
+       "conf": 0.905,
+       "text": "Wih o sof scent trom noture.",
+       "y": 480
+      },
+      {
+       "conf": 0.786,
+       "text": "T0 FL 0Z-298mL",
+       "y": 519
+      },
+      {
+       "conf": 0.927,
+       "text": "Allingredionts are nature-triendly",
+       "y": 521
+      },
+      {
+       "conf": 0.587,
+       "text": "D / male",
+       "y": 597
+      },
+      {
+       "conf": 0.806,
+       "text": "made",
+       "y": 599
+      },
+      {
+       "conf": 0.586,
+       "text": "har",
+       "y": 618
+      },
+      {
+       "conf": 0.655,
+       "text": "the Fidap have kept / his",
+       "y": 617
+      },
+      {
+       "conf": 0.797,
+       "text": "uerk, / put",
+       "y": 675
+      },
+      {
+       "conf": 0.624,
+       "text": "hin / 2b0,",
+       "y": 698
+      },
+      {
+       "conf": 0.764,
+       "text": "F",
+       "y": 715
+      },
+      {
+       "conf": 0.803,
+       "text": "but / y detail he wites,t",
+       "y": 715
+      },
+      {
+       "conf": 0.951,
+       "text": "thing",
+       "y": 770
+      },
+      {
+       "conf": 0.644,
+       "text": "stores / ualet",
+       "y": 814
+      },
+      {
+       "conf": 0.965,
+       "text": "sugar that / neat",
+       "y": 863
+      },
+      {
+       "conf": 0.983,
+       "text": "pue / columns",
+       "y": 885
+      },
+      {
+       "conf": 0.903,
+       "text": "moves on.",
+       "y": 1038
+      },
+      {
+       "conf": 0.809,
+       "text": "yet / be",
+       "y": 1087
+      },
+      {
+       "conf": 0.809,
+       "text": "8",
+       "y": 1115
+      },
+      {
+       "conf": 0.939,
+       "text": "92",
+       "y": 1137
+      },
+      {
+       "conf": 0.914,
+       "text": "chung / He wraps",
+       "y": 1178
+      },
+      {
+       "conf": 0.898,
+       "text": "the",
+       "y": 1214
+      },
+      {
+       "conf": 0.934,
+       "text": "AN.J",
+       "y": 1301
+      },
+      {
+       "conf": 0.99,
+       "text": "CHERRY OBJET CANDLE",
+       "y": 1378
+      },
+      {
+       "conf": 0.796,
+       "text": "swimmls / in pool",
+       "y": 1457
+      },
+      {
+       "conf": 0.948,
+       "text": "ning / swimming",
+       "y": 1507
+      },
+      {
+       "conf": 0.681,
+       "text": "sol / in pool",
+       "y": 1518
+      },
+      {
+       "conf": 0.847,
+       "text": "swimming / in pool",
+       "y": 1550
+      },
+      {
+       "conf": 0.807,
+       "text": "Jice Day / lappy pizza pizza / Happy",
+       "y": 1624
+      },
+      {
+       "conf": 0.807,
+       "text": "7za pizza Happy / pizza0iz.",
+       "y": 1668
+      },
+      {
+       "conf": 0.954,
+       "text": "Har",
+       "y": 1712
+      },
+      {
+       "conf": 0.725,
+       "text": "piz / oiz",
+       "y": 1738
+      },
+      {
+       "conf": 0.863,
+       "text": "lappy",
+       "y": 1797
+      },
+      {
+       "conf": 0.616,
+       "text": "7Z3 / pizza / Happy / iz",
+       "y": 1835
+      }
+     ],
+     "y0": 3766,
+     "y1": 5646
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.7,
+       "text": "a / Ha / p",
+       "y": 5
+      },
+      {
+       "conf": 0.683,
+       "text": "ZzaA / piz / oiz",
+       "y": 23
+      },
+      {
+       "conf": 0.849,
+       "text": "lappy / y",
+       "y": 84
+      },
+      {
+       "conf": 0.55,
+       "text": "7Z3 / pizzaHappy",
+       "y": 120
+      },
+      {
+       "conf": 0.956,
+       "text": "aHappy pizza p",
+       "y": 160
+      },
+      {
+       "conf": 0.94,
+       "text": "\"DRINK YOUR APPLE A DAY\" / EXTRA CRUNCHY",
+       "y": 367
+      },
+      {
+       "conf": 0.869,
+       "text": "Martinells",
+       "y": 387
+      },
+      {
+       "conf": 0.585,
+       "text": "O",
+       "y": 422
+      },
+      {
+       "conf": 0.992,
+       "text": "SPARKLING / SKIPPY",
+       "y": 391
+      },
+      {
+       "conf": 0.974,
+       "text": "APPLE JUICE",
+       "y": 504
+      },
+      {
+       "conf": 0.946,
+       "text": "SUPERCHUNS",
+       "y": 513
+      },
+      {
+       "conf": 0.837,
+       "text": "10 FL_02-296mL",
+       "y": 556
+      },
+      {
+       "conf": 0.832,
+       "text": "NUI",
+       "y": 573
+      }
+     ],
+     "y0": 5486,
+     "y1": 7366
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.635,
+       "text": "5OKo",
+       "y": 442
+      },
+      {
+       "conf": 0.937,
+       "text": "Dr.Oetker",
+       "y": 508
+      },
+      {
+       "conf": 0.624,
+       "text": "441 / 00105 / BLOSS VOTTIANOSAVM",
+       "y": 1145
+      },
+      {
+       "conf": 0.986,
+       "text": "1868 / SINCE",
+       "y": 1237
+      },
+      {
+       "conf": 0.845,
+       "text": "100% U.S. GROWN FRESH APLES / APPLE JUICE / ie tha",
+       "y": 1262
+      },
+      {
+       "conf": 0.715,
+       "text": "10 FL 0Z.296mL / SPARKLING / Martinellis / \"DRINK YOUR APPLE ADAY\" / Sasr, thougs / not yer disp",
+       "y": 1306
+      },
+      {
+       "conf": 0.841,
+       "text": "conji / a second day of fastin",
+       "y": 1522
+      },
+      {
+       "conf": 0.878,
+       "text": "and wine / nd biscuit alone, in addition / atinues to be meticulous in / hings of his existence. He doess",
+       "y": 1475
+      },
+      {
+       "conf": 0.91,
+       "text": "lace he has come to, be it these Greel / beasts that / ome. / en thawed / ffc / holds him steady,every detail",
+       "y": 1574
+      },
+      {
+       "conf": 0.911,
+       "text": "e",
+       "y": 1632
+      },
+      {
+       "conf": 0.949,
+       "text": "t snares for monkeys and lizards, / nsion",
+       "y": 1645
+      },
+      {
+       "conf": 0.908,
+       "text": "other nameless extraordinary! / lasting hours on / for movements of / hat he counts, like ballast.",
+       "y": 1591
+      },
+      {
+       "conf": 0.96,
+       "text": "set / hether you / ninutes pass and his / ther times / ruled lines dowr / ns neat as",
+       "y": 1711
+      }
+     ],
+     "y0": 7206,
+     "y1": 9086
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.832,
+       "text": "fo",
+       "y": 1
+      },
+      {
+       "conf": 0.955,
+       "text": " of life,and the minutes pass and his / rulec",
+       "y": 100
+      },
+      {
+       "conf": 0.937,
+       "text": "he thought wo Id amaze the / armadillo. It comes down to a / fa snare. Instinct, and / etween them into other times",
+       "y": 87
+      },
+      {
+       "conf": 0.956,
+       "text": "on the thre / have been so many waitings in his life: / wind, waiting for the child. / twilight and it seems to him",
+       "y": 177
+      },
+      {
+       "conf": 0.553,
+       "text": "X",
+       "y": 361
+      },
+      {
+       "conf": 0.927,
+       "text": "end. / shadow / mind seer",
+       "y": 392
+      },
+      {
+       "conf": 0.947,
+       "text": "life.There was a waitins / would go out with his / roosted in the treer",
+       "y": 366
+      },
+      {
+       "conf": 0.594,
+       "text": "going out e1 / through I at lon / many years it m / half-light like tr / he knew that it  / 92",
+       "y": 525
+      },
+      {
+       "conf": 0.895,
+       "text": "I and colours bi / the hung me / wraps himser / low, searches,",
+       "y": 608
+      },
+      {
+       "conf": 0.867,
+       "text": "※",
+       "y": 1241
+      },
+      {
+       "conf": 0.857,
+       "text": "HAPP",
+       "y": 1257
+      },
+      {
+       "conf": 0.973,
+       "text": "8",
+       "y": 1349
+      },
+      {
+       "conf": 0.559,
+       "text": "M",
+       "y": 1619
+      },
+      {
+       "conf": 0.827,
+       "text": "-296 mL",
+       "y": 1710
+      },
+      {
+       "conf": 0.759,
+       "text": "US",
+       "y": 1732
+      }
+     ],
+     "y0": 8926,
+     "y1": 10806
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.948,
+       "text": "PLES",
+       "y": 1
+      },
+      {
+       "conf": 0.92,
+       "text": "mL",
+       "y": 8
+      },
+      {
+       "conf": 0.775,
+       "text": "US",
+       "y": 13
+      },
+      {
+       "conf": 0.957,
+       "text": "animal can",
+       "y": 177
+      },
+      {
+       "conf": 0.991,
+       "text": "linger",
+       "y": 226
+      },
+      {
+       "conf": 0.837,
+       "text": "iC",
+       "y": 248
+      },
+      {
+       "conf": 0.996,
+       "text": "and",
+       "y": 246
+      },
+      {
+       "conf": 0.867,
+       "text": "the ewlight dims,",
+       "y": 252
+      },
+      {
+       "conf": 0.64,
+       "text": "n shs o the h c oA o th Amas. H / meat in whatever place he has come to be it these Green- / back before",
+       "y": 309
+      },
+      {
+       "conf": 0.842,
+       "text": "has shot antelope and alligatos, he has caught green para- / though",
+       "y": 336
+      },
+      {
+       "conf": 0.923,
+       "text": "brought down such other namelessextrordinary beass that / keets on limed twigs, set snares for monkeys and lizards,",
+       "y": 366
+      },
+      {
+       "conf": 0.929,
+       "text": "he thought would amaze the people of his distant home. / than / soon.",
+       "y": 405
+      },
+      {
+       "conf": 0.877,
+       "text": "you trap a rabbit or an / more / MY",
+       "y": 420
+      },
+      {
+       "conf": 0.794,
+       "text": "And yet it is all one / guestion of instinct: the / siehings. / may have",
+       "y": 424
+      },
+      {
+       "conf": 0.858,
+       "text": "amadillo. It come / novement, the tension / II being c",
+       "y": 460
+      },
+      {
+       "conf": 0.869,
+       "text": "eye for the patter / id patience. / halfury point",
+       "y": 481
+      },
+      {
+       "conf": 0.948,
+       "text": "on the thread of / wilight lasting hours on",
+       "y": 501
+      },
+      {
+       "conf": 0.92,
+       "text": "By the end of Ja / watches for movements of / I still have a",
+       "y": 521
+      },
+      {
+       "conf": 0.933,
+       "text": "shadows, for indicatons of life, and the minutes pass and his / end. He watches thre / last until the s",
+       "y": 541
+      },
+      {
+       "conf": 0.892,
+       "text": "have been so many waitings in his life: the waiting in port, / mind seems to fall between them into other times. There / stores suficient to ",
+       "y": 571
+      },
+      {
+       "conf": 0.977,
+       "text": "the waiting on ship, waiting through calms, waiting for",
+       "y": 614
+      },
+      {
+       "conf": 0.935,
+       "text": "흘러내린 생크림 위에 체리 4개가 톡톡 올라갑니다!",
+       "y": 761
+      },
+      {
+       "conf": 0.937,
+       "text": "사진처럼리본 마감으로포장되어 발송되어요,",
+       "y": 815
+      },
+      {
+       "conf": 0.977,
+       "text": "AN.J CANDLE",
+       "y": 1043
+      }
+     ],
+     "y0": 10646,
+     "y1": 11936
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 383121,
+   "height": 1866,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230523_155/1684818351224AsU57_JPEG/%EC%83%811-1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "[information]",
+       "y": 163
+      },
+      {
+       "conf": 0.957,
+       "text": "Dr.Oetker",
+       "y": 1083
+      },
+      {
+       "conf": 0.986,
+       "text": "사이즈(cm):8x8",
+       "y": 1526
+      },
+      {
+       "conf": 0.989,
+       "text": "향기:은은하게 올라오는 청순한 꽃 향",
+       "y": 1581
+      },
+      {
+       "conf": 0.947,
+       "text": "(끌로x 브랜드와 동일 향)",
+       "y": 1641
+      },
+      {
+       "conf": 0.999,
+       "text": "연소시간:10-13시간",
+       "y": 1699
+      }
+     ],
+     "y0": 0,
+     "y1": 1866
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2524985,
+   "height": 8953,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230523_174/16848183513119Nhts_JPEG/%EC%83%812.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.982,
+       "text": "Dr.Oetker",
+       "y": 1323
+      },
+      {
+       "conf": 0.784,
+       "text": "/",
+       "y": 1464
+      }
+     ],
+     "y0": 0,
+     "y1": 1658
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.967,
+       "text": "H",
+       "y": 118
+      },
+      {
+       "conf": 0.531,
+       "text": "DRINK COFFEE / Sor",
+       "y": 178
+      },
+      {
+       "conf": 0.914,
+       "text": "INA GOOD DAY I WANT TO DRINK",
+       "y": 229
+      },
+      {
+       "conf": 0.936,
+       "text": "1 CUP OF COFFEE / FRESHLY",
+       "y": 259
+      },
+      {
+       "conf": 0.835,
+       "text": "All in",
+       "y": 287
+      },
+      {
+       "conf": 0.979,
+       "text": "GROUND",
+       "y": 297
+      },
+      {
+       "conf": 0.986,
+       "text": "MORE ICE",
+       "y": 337
+      },
+      {
+       "conf": 0.917,
+       "text": "LESS SUGER",
+       "y": 398
+      },
+      {
+       "conf": 0.987,
+       "text": "NEW",
+       "y": 589
+      },
+      {
+       "conf": 0.816,
+       "text": "INAGOOD DAY:WANTTODRINM / CUP OF COFFEE RND EDIJOV MY",
+       "y": 646
+      },
+      {
+       "conf": 0.804,
+       "text": "BEAUTIFUL DAY",
+       "y": 693
+      },
+      {
+       "conf": 0.924,
+       "text": "martinell",
+       "y": 782
+      },
+      {
+       "conf": 0.741,
+       "text": "SINCE",
+       "y": 849
+      },
+      {
+       "conf": 0.99,
+       "text": "SPARKLING",
+       "y": 864
+      },
+      {
+       "conf": 0.884,
+       "text": "of his distant hom / a rabbit or",
+       "y": 1298
+      },
+      {
+       "conf": 0.76,
+       "text": "ap / of insinc",
+       "y": 1341
+      },
+      {
+       "conf": 0.959,
+       "text": "he thought would amaze the / ment, the",
+       "y": 1357
+      },
+      {
+       "conf": 0.841,
+       "text": "And yet it is all one, wh / ammadillo. It comes dow / llight Lasting / patience.",
+       "y": 1379
+      },
+      {
+       "conf": 0.948,
+       "text": "eye for the pattem of ar / on the thread of a snare / atches for mo",
+       "y": 1403
+      },
+      {
+       "conf": 0.962,
+       "text": "end. He watches througl / By the end of January / shadows, for indications of life, and the minute",
+       "y": 1442
+      },
+      {
+       "conf": 0.971,
+       "text": "mind seems to fall between them into / have been so many waitings in his life: / through",
+       "y": 1470
+      },
+      {
+       "conf": 0.91,
+       "text": "waiting",
+       "y": 1525
+      },
+      {
+       "conf": 0.894,
+       "text": "child. / He",
+       "y": 1545
+      }
+     ],
+     "y0": 1658,
+     "y1": 3342
+    },
+    {
+     "rows": [],
+     "y0": 3342,
+     "y1": 4917
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.678,
+       "text": "※õ",
+       "y": 797
+      },
+      {
+       "conf": 0.965,
+       "text": "8",
+       "y": 870
+      },
+      {
+       "conf": 0.905,
+       "text": "mau",
+       "y": 951
+      },
+      {
+       "conf": 0.999,
+       "text": "LE",
+       "y": 1079
+      },
+      {
+       "conf": 0.908,
+       "text": "Iand shores or the hot coats of Africs or the Amencas He / longer so that it begins to s",
+       "y": 1463
+      },
+      {
+       "conf": 0.917,
+       "text": "has shot antelope and lligaton, he has caught green para- / kects on limed rwigs, set snares for monkeys and Iizards.",
+       "y": 1544
+      },
+      {
+       "conf": 0.852,
+       "text": "he thought would amaze the people of his ditant home. / you trap a rabbit or an / masy hanve an cutcome / I beaine dose to the end",
+       "y": 1603
+      },
+      {
+       "conf": 0.928,
+       "text": "And yet it is all onc / uestion of instinct: the",
+       "y": 1651
+      },
+      {
+       "conf": 0.762,
+       "text": "armadillo. It come / novement, the tension / halfury point in my stay / thonugh imentery of the. / I still hane a fair quantity",
+       "y": 1634
+      },
+      {
+       "conf": 0.909,
+       "text": "cye for the patter / d patience.",
+       "y": 1696
+      },
+      {
+       "conf": 0.958,
+       "text": "on the thread of / wilight lasting hous on",
+       "y": 1716
+      },
+      {
+       "conf": 0.824,
+       "text": "By the end of Jan / watches for movements of / and wine has frozen / Iam c",
+       "y": 1710
+      },
+      {
+       "conf": 0.723,
+       "text": "end. He watches thro. / oflife, and the minutes pass and his / rd. / Last",
+       "y": 1759
+      },
+      {
+       "conf": 0.923,
+       "text": "사진 속 함께 코디 된 디퓨져/소품 모두 안제이에서 만나보실 수 있습니다!",
+       "y": 1889
+      }
+     ],
+     "y0": 4917,
+     "y1": 6911
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.942,
+       "text": "swimming / swimming",
+       "y": 63
+      },
+      {
+       "conf": 0.948,
+       "text": "swimming / in pool / in pool",
+       "y": 76
+      },
+      {
+       "conf": 0.917,
+       "text": "in pool",
+       "y": 99
+      },
+      {
+       "conf": 0.989,
+       "text": "swimming",
+       "y": 118
+      },
+      {
+       "conf": 0.917,
+       "text": "swimming / in pool",
+       "y": 131
+      },
+      {
+       "conf": 0.954,
+       "text": "swimming / in pool",
+       "y": 144
+      },
+      {
+       "conf": 0.932,
+       "text": "ning / in pool",
+       "y": 158
+      },
+      {
+       "conf": 0.649,
+       "text": "101",
+       "y": 170
+      },
+      {
+       "conf": 0.96,
+       "text": "swimming",
+       "y": 191
+      },
+      {
+       "conf": 0.924,
+       "text": "swimming / in pool",
+       "y": 205
+      },
+      {
+       "conf": 0.848,
+       "text": "lappy / pizza / pizza / Happy",
+       "y": 279
+      },
+      {
+       "conf": 0.836,
+       "text": "Jice Day / pizza / Hanpv / pizza0iz.",
+       "y": 268
+      },
+      {
+       "conf": 0.769,
+       "text": "7za",
+       "y": 337
+      },
+      {
+       "conf": 0.529,
+       "text": "HAA-G-EA",
+       "y": 367
+      },
+      {
+       "conf": 0.625,
+       "text": "'a / Hap / p",
+       "y": 374
+      },
+      {
+       "conf": 0.517,
+       "text": "Zza / piz / oiz",
+       "y": 405
+      },
+      {
+       "conf": 0.662,
+       "text": "1app / Py",
+       "y": 471
+      },
+      {
+       "conf": 0.678,
+       "text": "7Z3 / pizza / Happy / piz",
+       "y": 516
+      },
+      {
+       "conf": 0.899,
+       "text": "aHappy / pizza p / 가",
+       "y": 561
+      },
+      {
+       "conf": 0.941,
+       "text": "martinellis / EXTRA CRUNCHY",
+       "y": 785
+      },
+      {
+       "conf": 0.551,
+       "text": "O",
+       "y": 853
+      },
+      {
+       "conf": 0.986,
+       "text": "SPARKLING / SKIPPY",
+       "y": 821
+      },
+      {
+       "conf": 0.986,
+       "text": "APPLE / JUICE",
+       "y": 946
+      },
+      {
+       "conf": 0.974,
+       "text": "SUPERCHUNS",
+       "y": 956
+      },
+      {
+       "conf": 0.897,
+       "text": "10 FL0Z-296mL",
+       "y": 1004
+      },
+      {
+       "conf": 0.991,
+       "text": "EANUT",
+       "y": 1014
+      },
+      {
+       "conf": 0.839,
+       "text": "we / hope you are  / happy / with / our products.",
+       "y": 1525
+      },
+      {
+       "conf": 0.878,
+       "text": "make / yourl / life / more / colorful / with us,",
+       "y": 1577
+      },
+      {
+       "conf": 0.875,
+       "text": "see you  / again soon!",
+       "y": 1634
+      },
+      {
+       "conf": 0.969,
+       "text": "ANJ SHOP",
+       "y": 1843
+      }
+     ],
+     "y0": 6911,
+     "y1": 8953
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 982897,
+   "height": 14267,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230523_137/1684817924802OybV0_JPEG/%EC%B6%94%EA%B0%80%EC%83%81%ED%92%88%EC%B0%90.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "함께 사용하기 좋은,추가 상품",
+       "y": 142
+      },
+      {
+       "conf": 0.933,
+       "text": "HELLO.",
+       "y": 569
+      },
+      {
+       "conf": 0.778,
+       "text": "DRINK COFFEE / Al ngredrents are noture-triendly / LEIS CET OMT OF",
+       "y": 649
+      },
+      {
+       "conf": 0.849,
+       "text": "INAGOOD DAY IWINT TO DRINK",
+       "y": 721
+      },
+      {
+       "conf": 0.947,
+       "text": "CUPOF COFFEE",
+       "y": 766
+      },
+      {
+       "conf": 0.528,
+       "text": "※ / MORE ICE / MUCAO",
+       "y": 828
+      },
+      {
+       "conf": 0.744,
+       "text": "HAPPY / LEsSs sUGER",
+       "y": 871
+      },
+      {
+       "conf": 0.873,
+       "text": "※ / 8",
+       "y": 902
+      },
+      {
+       "conf": 0.753,
+       "text": "8",
+       "y": 952
+      },
+      {
+       "conf": 0.896,
+       "text": "NEW",
+       "y": 939
+      },
+      {
+       "conf": 0.854,
+       "text": "MV",
+       "y": 1018
+      },
+      {
+       "conf": 0.787,
+       "text": "INA GOOD DAYIWAAT TOD / CUIP OF COFFEEAD E / BEAUTIFUL DAY",
+       "y": 1011
+      },
+      {
+       "conf": 0.84,
+       "text": "AN.J",
+       "y": 1137
+      },
+      {
+       "conf": 0.904,
+       "text": "고급선물포장(한들박스)",
+       "y": 1243
+      },
+      {
+       "conf": 0.924,
+       "text": "엽서가 포함된크라프트박스포장으로,",
+       "y": 1310
+      },
+      {
+       "conf": 0.98,
+       "text": "선물용으로추천드립니다!",
+       "y": 1354
+      }
+     ],
+     "y0": 0,
+     "y1": 1452
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.903,
+       "text": "체커보드 세라믹코스터 5color",
+       "y": 906
+      },
+      {
+       "conf": 0.996,
+       "text": "(6cmx6cm)",
+       "y": 958
+      },
+      {
+       "conf": 0.643,
+       "text": "1",
+       "y": 1212
+      },
+      {
+       "conf": 0.745,
+       "text": "to ta",
+       "y": 1692
+      },
+      {
+       "conf": 0.868,
+       "text": "chc / iced",
+       "y": 1747
+      },
+      {
+       "conf": 0.941,
+       "text": "aftcr / wine",
+       "y": 1754
+      },
+      {
+       "conf": 0.857,
+       "text": "the / dros",
+       "y": 1778
+      },
+      {
+       "conf": 0.9,
+       "text": "they",
+       "y": 1813
+      }
+     ],
+     "y0": 1452,
+     "y1": 3399
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "영문페이퍼7장",
+       "y": 46
+      },
+      {
+       "conf": 0.987,
+       "text": "사이즈랜덤(13cm~25cm)",
+       "y": 109
+      },
+      {
+       "conf": 0.999,
+       "text": "우드코스터",
+       "y": 1148
+      },
+      {
+       "conf": 0.962,
+       "text": "사이즈랜덤(5cm~10cm)",
+       "y": 1208
+      }
+     ],
+     "y0": 3399,
+     "y1": 4884
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.831,
+       "text": "ben o.wob. Was Borm",
+       "y": 123
+      },
+      {
+       "conf": 0.958,
+       "text": "89",
+       "y": 197
+      },
+      {
+       "conf": 0.947,
+       "text": "hat autumn. They named / mes, borm October 20,",
+       "y": 214
+      },
+      {
+       "conf": 0.905,
+       "text": "very busy. Holmes / more verses. The",
+       "y": 251
+      },
+      {
+       "conf": 0.956,
+       "text": "sion. The town / had established",
+       "y": 287
+      },
+      {
+       "conf": 0.935,
+       "text": "on a chair to / dinner, given",
+       "y": 320
+      },
+      {
+       "conf": 0.821,
+       "text": "is aduiation; / mt.\"I shan't",
+       "y": 352
+      },
+      {
+       "conf": 0.51,
+       "text": "y. \"I can't / ter a mar / buur",
+       "y": 386
+      },
+      {
+       "conf": 0.869,
+       "text": "ked) / rydunn",
+       "y": 441
+      },
+      {
+       "conf": 0.538,
+       "text": "/",
+       "y": 464
+      },
+      {
+       "conf": 0.546,
+       "text": "nq / SBA / had",
+       "y": 464
+      },
+      {
+       "conf": 0.989,
+       "text": "was / was",
+       "y": 528
+      },
+      {
+       "conf": 0.861,
+       "text": "Irves cvery hour / Place. They / Pre",
+       "y": 543
+      },
+      {
+       "conf": 0.569,
+       "text": "hao",
+       "y": 573
+      },
+      {
+       "conf": 0.799,
+       "text": "raighr fur / wind was tavge / other: / path",
+       "y": 577
+      },
+      {
+       "conf": 0.734,
+       "text": "greiv",
+       "y": 610
+      },
+      {
+       "conf": 0.926,
+       "text": "ning he",
+       "y": 644
+      },
+      {
+       "conf": 0.568,
+       "text": "ino",
+       "y": 673
+      },
+      {
+       "conf": 0.973,
+       "text": "ring wind",
+       "y": 754
+      },
+      {
+       "conf": 0.909,
+       "text": "bo",
+       "y": 815
+      },
+      {
+       "conf": 0.911,
+       "text": "4",
+       "y": 868
+      },
+      {
+       "conf": 0.526,
+       "text": "·",
+       "y": 890
+      },
+      {
+       "conf": 0.889,
+       "text": "시나몬스틱한묶음",
+       "y": 1048
+      }
+     ],
+     "y0": 4884,
+     "y1": 6764
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.725,
+       "text": "Thc World nd",
+       "y": 148
+      },
+      {
+       "conf": 0.889,
+       "text": "CHINA-",
+       "y": 167
+      },
+      {
+       "conf": 0.982,
+       "text": "클래식레이스매트",
+       "y": 625
+      },
+      {
+       "conf": 0.981,
+       "text": "가로30cm/세로20cm",
+       "y": 685
+      },
+      {
+       "conf": 0.973,
+       "text": "What to",
+       "y": 1418
+      },
+      {
+       "conf": 0.851,
+       "text": "MONESTAR",
+       "y": 1734
+      },
+      {
+       "conf": 0.877,
+       "text": "I2WHUPPI",
+       "y": 1828
+      },
+      {
+       "conf": 0.592,
+       "text": "BF",
+       "y": 1856
+      }
+     ],
+     "y0": 6604,
+     "y1": 8589
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.985,
+       "text": "잡지페이퍼13장SET",
+       "y": 58
+      },
+      {
+       "conf": 0.983,
+       "text": "15cm~26cm",
+       "y": 122
+      },
+      {
+       "conf": 0.916,
+       "text": "LOEWE",
+       "y": 308
+      },
+      {
+       "conf": 0.911,
+       "text": "Steven Meisel / Classics,2018",
+       "y": 903
+      },
+      {
+       "conf": 0.893,
+       "text": "Ceorgia o'Keeffe",
+       "y": 1042
+      },
+      {
+       "conf": 0.968,
+       "text": "모형책인기 디자인3종SET",
+       "y": 1377
+      },
+      {
+       "conf": 0.99,
+       "text": "조지아/어반/로에베",
+       "y": 1452
+      }
+     ],
+     "y0": 8589,
+     "y1": 10197
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.939,
+       "text": ")EWE",
+       "y": 325
+      },
+      {
+       "conf": 0.918,
+       "text": "änlike",
+       "y": 446
+      },
+      {
+       "conf": 0.956,
+       "text": "투명아크릴트레이",
+       "y": 1162
+      },
+      {
+       "conf": 0.967,
+       "text": "가로18cm/세로16cm",
+       "y": 1219
+      }
+     ],
+     "y0": 10197,
+     "y1": 11604
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.578,
+       "text": "qua pioA",
+       "y": 335
+      },
+      {
+       "conf": 0.516,
+       "text": "no Ise p / DUnOM",
+       "y": 368
+      },
+      {
+       "conf": 0.991,
+       "text": "플리츠요거트볼",
+       "y": 1038
+      },
+      {
+       "conf": 0.981,
+       "text": "윗지름9cm/높이8cm",
+       "y": 1104
+      },
+      {
+       "conf": 0.931,
+       "text": "don'tb",
+       "y": 1581
+      },
+      {
+       "conf": 0.969,
+       "text": "ing you",
+       "y": 1605
+      },
+      {
+       "conf": 0.939,
+       "text": "that's al",
+       "y": 1625
+      },
+      {
+       "conf": 0.979,
+       "text": "The World and Ideas of Ernst Freund",
+       "y": 1629
+      },
+      {
+       "conf": 0.913,
+       "text": "Kraines",
+       "y": 1742
+      }
+     ],
+     "y0": 11604,
+     "y1": 13484
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.828,
+       "text": "etind",
+       "y": 0
+      },
+      {
+       "conf": 0.867,
+       "text": "Kraines",
+       "y": 21
+      },
+      {
+       "conf": 0.579,
+       "text": "Jo luo uidn pome ans san",
+       "y": 278
+      },
+      {
+       "conf": 0.574,
+       "text": "spu ous pisannim aseds",
+       "y": 313
+      },
+      {
+       "conf": 0.687,
+       "text": "Moip",
+       "y": 359
+      },
+      {
+       "conf": 0.533,
+       "text": "m / 1 / seeodn / p105 / o oo umop iis oo sayew pur sow / poe oigen bussaip ouwol loysea dn- / uonepunol sirus usse oej iouuo",
+       "y": 305
+      },
+      {
+       "conf": 0.578,
+       "text": "S pepAW / 4180 / ous Uoun \"ops a opis 'sosino 1o oo",
+       "y": 394
+      },
+      {
+       "conf": 0.587,
+       "text": "pro",
+       "y": 455
+      },
+      {
+       "conf": 0.94,
+       "text": "앤틱크리스탈보석함",
+       "y": 728
+      },
+      {
+       "conf": 0.975,
+       "text": "너비10cm/높이12cm",
+       "y": 784
+      }
+     ],
+     "y0": 13324,
+     "y1": 14267
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 891950,
+   "height": 2226,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220519_43/16529240989500G5sY_JPEG/%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "주문 전 확인해 주세요!",
+       "y": 157
+      },
+      {
+       "conf": 0.998,
+       "text": "NOTICE",
+       "y": 250
+      },
+      {
+       "conf": 0.97,
+       "text": "캔들 사용시 주의사항",
+       "y": 505
+      },
+      {
+       "conf": 0.973,
+       "text": "* 안제이는 천연 소이왁스를 사용하며,이러한 제품의 특성상",
+       "y": 602
+      },
+      {
+       "conf": 0.934,
+       "text": "연소시간이 타 왁스에비해 빠를 수있습니다.",
+       "y": 652
+      },
+      {
+       "conf": 0.974,
+       "text": "* 용기가 따로 없는 오브제 캔들은 꼭 촛농을 받쳐줄 소품위에 올린 후 사용해 주세요.",
+       "y": 746
+      },
+      {
+       "conf": 0.964,
+       "text": "* 캔들을 태우기전,심지를3mm 정도로 짧게 잘라주신 후사용해주세요.",
+       "y": 841
+      },
+      {
+       "conf": 0.987,
+       "text": "*불을 사용하는 캔들의 특성상,취침 혹은 부재중에 절대 사용하지 마세요.",
+       "y": 937
+      },
+      {
+       "conf": 0.988,
+       "text": "* 대용량 캔들 첫 연소시,표면 전체가 고르게 녹을 수 있도록2시간 이상 태워 녹여주세요.",
+       "y": 1035
+      },
+      {
+       "conf": 0.991,
+       "text": "교환/환불 불가사유 안내",
+       "y": 1179
+      },
+      {
+       "conf": 0.967,
+       "text": "* 안제이는 천연왁스를 사용하는 천연캔들입니다.",
+       "y": 1277
+      },
+      {
+       "conf": 0.979,
+       "text": "이러한 원료의 특성상 표면이 다소 매끄럽지 못하거나 작은 갈라짐,",
+       "y": 1327
+      },
+      {
+       "conf": 0.988,
+       "text": "수축현상이 발생할 수 있습니다.",
+       "y": 1377
+      },
+      {
+       "conf": 0.985,
+       "text": "* 주문 후 제작되는 핸드메이드 제품으로,모양 및 사이즈,컬러가 조금씩 차이 날 수 있습니다.",
+       "y": 1472
+      },
+      {
+       "conf": 0.971,
+       "text": "* 주문 제작 제품특성상,단순변심에 의한 교환/환불이 불가하니 신중한 구매 부탁드립니다.",
+       "y": 1567
+      }
+     ],
+     "y0": 0,
+     "y1": 1666
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "제품 누락/파손건",
+       "y": 52
+      },
+      {
+       "conf": 0.991,
+       "text": "택배수령시 상품이 누락,혹은 파손되어 도착한 경우,",
+       "y": 157
+      },
+      {
+       "conf": 0.987,
+       "text": "수령 후 24시간 내에패킹되어온 박스와 제품사진을 첨부하여 기재된 as번호로 문의해주세요.",
+       "y": 207
+      },
+      {
+       "conf": 0.976,
+       "text": "24시간 경과 후 파손/ 누락건은 악용되는 사례를 방지하기 위해 처리가 불가능합니다.",
+       "y": 256
+      }
+     ],
+     "y0": 1666,
+     "y1": 2226
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100242545:8590981135",
+ "links_sha256": "e4b31b8e43ace543dbaf23c23f1ec13fa6d49c76b37d89cdd0140c2096549aab",
+ "product_id": "8590981135",
+ "seconds": 18.5,
+ "skipped": []
+}

@@ -100,7 +100,14 @@ weight whose row segment, label rows or image heading names it, else today's hea
 a comparison row naming an old model beside its weight binds that model; a colour list of another model whose
 colours overlap ours binds ours; a consonant skeleton of 4 may meet the wrong English word; a label under its
 weight (WinWin 5941086854: "무게2.9Kg" then "CB-103 ROSE") is never read, the variants keep the heaviest; with three
-models or more a weight no rule leaves to one is not filled (PXG 7223000254's Carry and Jacquard bags).
+models or more a weight no rule leaves to one is not filled (PXG 7223000254's Carry and Jacquard bags). A candle
+grid of designs side by side, one weight per column (2026-12-10, Lemier 12172498315): each column's cells are its
+weight's segment (_column_facts); a one-letter bracket in the text ("뚱냥(M)") names that value, not its (L); in a
+column only, a name one Hangul syllable off ("털찍냥" for 털찐냥) binds the one value no other column names. A
+candle's sizes (2026-12-10, the Sculptural 100 review): a size list's row is its size word's segment ("소 : 170",
+_SIZE_ROW), a row of gram cells its column heads' ("[SINGLE WICK] / [MULTI WICK]" over "410g / 520g", _gram_cells,
+a head cell named by its lead's skeleton), and with sizes=True (a PIECE_G category) a size word standing alone names
+its value ("Small", SIZE_WORDS) and a weight's label starts at its nearest row naming a size.
 
 A pair of shoes (2026-11-27, a row's `pair_of` block, 50001740; pair_weight): the product's weight is the pair, from
 the labelled grams of one shoe (x2) or of the pair, for the whole product; the package the pair + the block's carton.
@@ -560,11 +567,14 @@ G_HEADER_ROWS = 3
 # by its size ("S size 45g / 폭5.5cm높이8cm", "SIZE 5.5cm X 8cm X 5.5cm/110g", "5cm X 5cm /55g"), or before its sizes
 # ("150g / 폭5cm / 높이9.5cm"). Not a range ("중량 1~1000g", the notice's template), a label's own net weight
 # ("ET WT 0.95 oz (27g)", no label of ours), a wick's 5 mm. Several weights a page does not bind to the variants are
-# parts of a set, shapes or the brand's other sizes: one_piece_weight drops them, the default stands. By Naver leaf
+# parts of a set, shapes or the brand's other sizes: one_piece_weight drops them, the default stands (a
+# seller's set's parts are summed apart: set_parts, 2026-12-10). By Naver leaf
 # category id -> the piece's band in grams.
 PIECE_G: dict[str, tuple[float, float]] = {"50003353": (20, 3000)}
 _PIECE_LABEL = re.compile(r"무\s*게|중\s*량|용\s*량|(?<![a-z])(?:weight|volume)(?![a-z])", re.I)
-_PIECE_VALUES = re.compile(r"(?<![\d.~])(\d{1,4}(?:\.\d)?(?:\s*/\s*\d{1,4}(?:\.\d)?)*)\s*(?:g|그램)(?![a-z])"
+# an x right after the g with a digit after it is the count ("중량:23gX7개입", "23gx7": Honey Flamingo 8895581188, 2026-12-10,
+# the Sculptural 100 review); the fact keeps its `times` (read_rows), so a pack of as many pieces reads its piece
+_PIECE_VALUES = re.compile(r"(?<![\d.~])(\d{1,4}(?:\.\d)?(?:\s*/\s*\d{1,4}(?:\.\d)?)*)\s*(?:g|그램)(?![a-wyz]|x(?!\s*\d))"
                            r"(?:\s*[x×*]\s*(\d{1,2})(?!\s*(?:\d|cm|mm|g)))?", re.I)
 # or after a "Size:" row's unitless sides ("Size: 지름8/높이8/125g", 11678253813, 2026-12-10)
 _PIECE_BY_SIZE = re.compile(r"(?:(?<![a-z])(?:[sml]\s*)?size\s*|(?:cm|mm)\s*/\s*|(?<![a-z])size\s*[:：][^/]{0,40}/\s*)"
@@ -578,34 +588,240 @@ _PIECE_HEAD = re.compile(r"^\s*(?:캔들|제품|상품)?\s*(?:무\s*게|중\s*�
 # a weight with no unit beside its label, under the size row ("Dimensions / 10 x 10 x 9 cm" over "Weight / 635":
 # Vermeer 8581301025, 8581318530, 8581303898, 2026-12-10); a golf shaft's "중량 / 95" has no size row over it
 _PIECE_BARE = re.compile(r"^\s*(?:무\s*게|중\s*량|weight)\s*[/:：|]\s*(?:약\s*)?(\d{2,3}(?:\.\d)?)\s*$", re.I)
+# the same row whose serif "g" is a cell of its own read as "8" ("Weight / 351 / 8", "Weight / 460 / 8": Vermeer
+# 8581360018, 8581326666, 2026-12-10, the Sculptural 100 review): the row's confidence is its weakest cell, that "8"
+# (0.781, 0.568); the label and the digits read 0.998/0.997 and 0.998/1.0 in the same engine's cells on the cached
+# images. Only this shape, under a size row, passes read_rows' confidence gate (PIECE_G: candles only, never golf)
+_PIECE_BARE_G = re.compile(r"^\s*weight\s*/\s*(\d{3})\s*/\s*8\s*$", re.I)
 _PIECE_UNDER = re.compile(r"^[^\d]{0,12}?(?:±|약)?\s*(\d{1,4}(?:\.\d)?)\s*(?:g|그램)?\s*(?:내외|정도|가량|전후)?\s*$", re.I)
+# a box under its label (2026-12-10, the Sculptural 100 review): "PACKAGE" alone over "138  x 81  x 40 (mm)" (Honey
+# Flamingo 8895581188; "105  x 105  x 77 (mm)", 13762507811, 13762515233) is the package's three sides. Candles
+# only (PIECE_G), the label row nothing but the word, the box row nothing but the sides and their unit in brackets;
+# "PACKAGE" over "기본패키지" or a sentence (the same seller's other images) gives nothing
+_BOX_LABEL = re.compile(r"^\s*package\s*$", re.I)
+_BOX_ROW = re.compile(r"^\s*" + _NUM + r"\s*[x×X*]\s*" + _NUM + r"\s*[x×X*]\s*" + _NUM + r"\s*[(（]\s*(mm|cm)\s*[)）]\s*$",
+                      re.I)
+
+
+def _labelled_box(rows: list[str], i: int) -> list[float] | None:
+    """The sides of a box row under its bare "PACKAGE" label (_BOX_LABEL, _BOX_ROW), longest first, in mm."""
+    m = _BOX_ROW.match(rows[i])
+    if not m or not i or not _BOX_LABEL.match(rows[i - 1]):
+        return None
+    scale = 1 if m.group(4).lower() == "mm" else 10
+    return sorted((_num(m.group(k)) * scale for k in (1, 2, 3)), reverse=True)
+# ---- a size's weight (2026-12-10, the Sculptural 100 review): a size list names each size's grams, the size word
+# its row's segment: "캔들 중량 (±g)" / "소 : 170" / "중 : 290" / "대 : 385" (Pepe Mood 5142957966, 5972901517; a
+# row without its unit only under a _PIECE_HEAD and the list's rows before it), "중량 (±g)" / "S : 65" / "L : 180"
+# (7911822648), "용량 / 크기" / "소 / 약 75g / 약 3.2*12cm" (Siwolhyang 3869193072, 7300453104, 4688470899). A list
+# with one row out of the band ("소 / 약 18g" over "대 / 약 35g", 5868798497) is read not at all. Not "소 : 지름 7
+# 높이 9", "S : 1시간 이내". SIZE_WORDS: an option's size word -> its spellings (names_value, sizes=True).
+SIZE_WORDS: dict[str, tuple[str, ...]] = {"s": ("s", "small", "스몰"), "m": ("m", "medium", "미디움", "미디엄"),
+                                          "l": ("l", "large", "라지"), "xl": ("xl",), "소": ("소",), "중": ("중",),
+                                          "대": ("대",)}
+_SIZE_ROW = re.compile(r"^\s*[-•·*]?\s*(xl|[sml]|소|중|대|small|medium|large)\s*(?:사이즈|size)?\s*[:：/|]\s*"
+                       r"(?:약\s*)?(\d{1,4}(?:\.\d)?)\s*(g|그램)?(?![\d.a-z])\s*(?:[/|].*)?$", re.I)
+# a table's row of gram cells under its column heads, a confident row of as many cells up to 2 rows above it:
+# "[SINGLE WICK] / [MULTI WICK]" over "410g / 520g" (Honey Flamingo 8890681880; 2026-12-10, the Sculptural 100
+# review; an OCR row of junk between them, "C / {" at 0.52, is no head)
+_GRAM_CELLS = re.compile(r"^\s*(?:약\s*)?\d{1,4}(?:\.\d)?\s*g\s*(?:/\s*(?:약\s*)?\d{1,4}(?:\.\d)?\s*g\s*)+$", re.I)
+_CELL_SPLIT = re.compile(r"\s*/\s*")
+
+
+def _gram_cells(readable: list[tuple[int, str]], ri: int, confs: list[float],
+                band: tuple[float, float]) -> list[tuple[str, float]]:
+    """A row of gram cells (_GRAM_CELLS) under its column heads: (head cell, grams) per cell in the band; [] when no
+    confident row of as many cells, each naming words and none a weight, stands up to 2 readable rows above."""
+    i, row = readable[ri]
+    if not _GRAM_CELLS.match(row):
+        return []
+    cells = _CELL_SPLIT.split(row.strip())
+    for k, head in reversed(readable[max(0, ri - 2):ri]):
+        heads = _CELL_SPLIT.split(head.strip())
+        if confs[k] >= NUMBER_CONF and len(heads) == len(cells) and not _GRAM_CELLS.match(head) \
+                and all(re.search(r"[A-Za-z가-힣]{2}", h) for h in heads):
+            return [(h.strip(), g) for h, c in zip(heads, cells)
+                    if _in(g := _num(re.findall(r"\d{1,4}(?:\.\d)?", c)[0]), band)]
+    return []
+
+
+def size_word(value: str) -> str | None:
+    """An option value's size word (SIZE_WORDS): "소 (7x9cm)" 소, "S사이즈" s, "Large" no (a spelling, not a word)."""
+    head = re.sub(r"\s*(?:사이즈|size)\s*$", "", re.sub(r"\([^)]*\)", " ", value).strip(), flags=re.I).strip().lower()
+    return head if head in SIZE_WORDS else None
+
+
+def _size_rows(readable: list[tuple[int, str]], band: tuple[float, float]) -> dict[int, tuple[str, float]]:
+    """The size list rows to read (see _SIZE_ROW), by their row -> (the size word, grams): a row with its unit, or
+    one without under a _PIECE_HEAD and the list's rows; a run of size rows with one out of the band: none of it."""
+    out: dict[int, tuple[str, float]] = {}
+    run: list[tuple[int, str, float, bool]] = []
+    headed = False
+    for i, row in readable + [(-1, "")]:
+        m = _SIZE_ROW.match(row) if i >= 0 else None
+        if m:
+            run.append((i, m.group(1), _num(m.group(2)), bool(m.group(3)) or headed))
+            continue
+        if run and all(_in(g, band) for _, _, g, _ in run):
+            out.update({i0: (w, g) for i0, w, g, ok in run if ok})
+        run = []
+        headed = bool(_PIECE_HEAD.match(row))
+    return out
 
 
 def _piece_grams(row: str, band: tuple[float, float], above: str = "", below: str = "") -> list[float]:
     """One piece's weights a row states, in grams, inside the band (see PIECE_G); `above`, `below`: the rows around
     it. Under a lone label only one value: two ("행운곰 / 약 50g" over "행운부적 / 약 70g", Siwolhyang 11282571442) are
-    a set's parts."""
+    a set's parts. "60g x 2" is 120 (its count: _piece_grams_times)."""
+    return [g for g, _ in _piece_grams_times(row, band, above, below)]
+
+
+def _piece_grams_times(row: str, band: tuple[float, float], above: str = "",
+                       below: str = "") -> list[tuple[float, int]]:
+    """_piece_grams with each value's count: "중량:23gX7개입" (161, 7), "용량 / 60g x 2" (120, 2), "무게-80g" (80, 1)."""
     if _PIECE_HEAD.match(above) and (under := _PIECE_UNDER.match(row)):
-        return [g for g in [_num(under.group(1))] if _in(g, band)] if not _PIECE_UNDER.match(below) else []
-    if _SIZE_WORD.search(above) and (bare := _PIECE_BARE.match(row)):
-        return [g for g in [_num(bare.group(1))] if _in(g, band)]
+        return [(g, 1) for g in [_num(under.group(1))] if _in(g, band)] if not _PIECE_UNDER.match(below) else []
+    if _SIZE_WORD.search(above) and (bare := _PIECE_BARE.match(row) or _PIECE_BARE_G.match(row)):
+        return [(g, 1) for g in [_num(bare.group(1))] if _in(g, band)]
     label = _PIECE_LABEL.search(row)
-    found: list[float] = []
+    found: list[tuple[float, int]] = []
     if label:
         for m in _PIECE_VALUES.finditer(row[label.end():]):
             times = int(m.group(2)) if m.group(2) else 1
-            found += [_num(v) * times for v in m.group(1).split("/")]
+            found += [(_num(v) * times, times) for v in m.group(1).split("/")]
     if not found:
-        found = [_num(m.group(1)) for m in _PIECE_BY_SIZE.finditer(row)]
+        found = [(_num(m.group(1)), 1) for m in _PIECE_BY_SIZE.finditer(row)]
     if not found and (before := _PIECE_BEFORE_SIZE.match(row)):
-        found = [_num(before.group(1))]
-    return [g for g in found if _in(g, band)]
+        found = [(_num(before.group(1)), 1)]
+    return [(g, t) for g, t in found if _in(g, band)]
+
+
+def _column_facts(where: dict[str, Any], rows: list[str], i: int, sep: str, gs: list[float],
+                  band: tuple[float, float], weight_rows: list[int]) -> list[dict[str, Any]]:
+    """A grid of designs side by side (2026-12-10, the Sculptural 100 review): "001소냥-1호 / 002소냥-2호 /
+    003소냥-3호" over "사이즈:... / ..." over "중량:±23g / 중량:±32g / 중량:±32g" (Lemier 12172498315, 12172901116,
+    12172930680). The weight row's cells, one weight each, and as many cells in the rows above it (inside the label
+    window, never past the block's previous weight row), one of them naming words: one fact per column, its cells
+    top to bottom as its `segment` (bind_weights: same_row) and `column`. Else none: one fact per weight, labelled."""
+    cells = rows[i].split(sep)
+    if len(gs) < 2 or len(cells) != len(gs) or any(len(_piece_grams(c, band)) != 1 for c in cells):
+        return []
+    lo = max([i - LABEL_ROWS] + [r + 1 for r in weight_rows if r < i])
+    above = [r.split(sep) for r in rows[max(0, lo):i]]
+    above = [c for c in above if len(c) == len(cells)]
+    if not any(_names_words(c[k]) for c in above for k in range(len(cells))):
+        return []
+    return [{**where, "g": g, **({"times": t} if t > 1 else {}),
+             "segment": " ".join([c[k].strip() for c in above] + [cells[k].strip()]), "column": True}
+            for k in range(len(cells)) for g, t in [_piece_grams_times(cells[k], band)[0]]]
 
 
 def one_piece_weight(facts: dict[str, Any]) -> dict[str, Any]:
     """The facts without their product weights when they are more than one weight (SAME_WEIGHT apart): a piece
     category's page that does not bind them to the variants (PIECE_G)."""
     return {**facts, "product_weights": []} if len(distinct_weights(facts)) > 1 else facts
+
+
+# ---- a seller's set of named parts (2026-12-10, the Sculptural 100 review): one_piece_weight drops two weights it
+# cannot bind, and a seller's set stayed on the 400 g default where its page names every part. The tables of its
+# parts, each part {name, g, quote} (transform._parts_sum adds up the ones the set holds):
+#   "무게(g)" / "• 큐브 ±130" / "• 오각뿔 ±135" / "• 계단 ±130"            a weight head, then a part per row (Raon
+#   "용량" / "러브 곰돌이 캔들 / 약 50g" / "미니 큐브 캔들 / 약 35g"        Mood 6708429357; Siwolhyang 10189893297;
+#   "용량" / "러브 곰돌이 캔들" / "약 50g" / ...                          a name row over its value row
+#   "만세곰 / 크기:48 x 57 x 38(mm)/중량:39g" / "가면곰 / ...중량:34g"       named rows (Lazyscents 11915493428)
+#   "미니 여인조각상" / "가로 5cm 높이 9.4cm / 무게 45g" ... "납작조각캔들"   a heading over its weight row (Dear My
+#                     / "... / 무게 65g"                                   Candle 7927964854)
+#   "크기 :산타 캔들 지름 ±5 x 9.5/55g" / "눈사람 캔들 지름 ±4 x 11/83g"   a name, its sides, "/" its weight (비현
+#                                                                         10941377559; 2026-12-10, the Sculptural
+#                                                                         100 review)
+#   "[일하기 싫은 루돌프]" / "가로7.5cm세로4cm높이 3.5cm" / "무게-35g"      a heading, its size row, its weight row
+#                                                                         (Yeseoldam 12665392988, the same review)
+# and `each`: "무게 -개당54g" (Yeseoldam 13800128701, one piece of "하트 캔들 2종 세트"). A table of one part, a
+# value outside the band, two rows of one name: none; a heading over a size row and no weight in a run of headings
+# (Yeseoldam 11048116656's "[석고받침]" beside its weighed snowmen) leaves the run no table: the set holds a part
+# the page does not weigh. A table alone says nothing of a set: one shape per variant reads the same;
+# transform._parts_sum decides.
+_PART_HEAD = re.compile(r"^\s*[\[(]?\s*(?:캔들|제품|상품)?\s*(?:무\s*게|중\s*량|용\s*량|weight)\s*"
+                        r"(?:[(（]\s*±?\s*g\s*[)）])?\s*[\])]?\s*[:：]?\s*$", re.I)
+_PART_NAME = r"([^\d:：/|\-±~()（）]{1,20}?)"
+_PART_ROW = re.compile(r"^\s*[•·*\-]?\s*" + _PART_NAME + r"\s*[:：/\-]?\s*(?:±|약)?\s*(\d{2,4}(?:\.\d)?)\s*(?:g|그램)?"
+                       r"\s*(?:내외|정도|가량)?\s*$", re.I)
+_PART_NAME_ROW = re.compile(r"^\s*[•·*\-]?\s*([^\d]{2,20}?)\s*$")
+_PART_VALUE_ROW = re.compile(r"^\s*(?:±|약)?\s*(\d{2,4}(?:\.\d)?)\s*(?:g|그램)\s*(?:내외|정도|가량)?\s*$", re.I)
+_PART_NAMED = re.compile(r"^\s*[•·*\-]?\s*" + _PART_NAME + r"\s*[:：/]\s*(?=.*(?:\d\s*\)?\s*(?:cm|mm)|무게|중량))"
+                         r".*?(?<![\d.])(\d{2,4}(?:\.\d)?)\s*g\s*$", re.I)
+_PART_WEIGHT_ROW = re.compile(r"(?:무\s*게|중\s*량)\s*[:：\-]?\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g\s*$", re.I)
+_PART_SIZED = re.compile(r"^\s*(?:(?:크기|사이즈|size)\s*[|:：]?\s*)?" + _PART_NAME
+                         + r"\s+(?:지름|직경|가로|세로|높이|폭)\s*[:：]?\s*±?\s*\d[^/]*/\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g\s*$",
+                         re.I)
+_PART_SIZE_ROW = re.compile(r"\d\s*(?:cm|mm)", re.I)
+_PART_LABEL = re.compile(r"무\s*게|중\s*량|용\s*량|크기|사이즈|규격|치수|가로|세로|높이|폭|지름|직경|소재|성분|구성|"
+                         r"연소|원산지|제조|주의|안내|참고|weight|size|volume|material|color|컬러|색상", re.I)
+_EACH_G = re.compile(r"개당\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g(?![a-z])", re.I)
+PART_GAP = 8          # a heading over its weight row: the next part's heading at most this many rows on
+
+
+def _set_part(name: str, g: float, quote: str) -> dict[str, Any]:
+    return {"name": name.strip(" •·*-[]"), "g": g, "quote": quote}
+
+
+def _table(parts: list[dict[str, Any]], band: tuple[float, float]) -> list[dict[str, Any]] | None:
+    """Two parts or more, each of its own name, each in the band; None: no table."""
+    names = [p["name"] for p in parts]
+    if len(parts) < 2 or len(set(names)) != len(names) or any(not _in(p["g"], band) for p in parts) \
+            or any(not n or _PART_LABEL.search(n) for n in names):
+        return None
+    return parts
+
+
+def set_parts(lines: list[str], band: tuple[float, float]) -> dict[str, Any]:
+    """The parts' tables the rows state (see above) -> {"tables": [[{name, g, quote}, ...], ...], "each": [g, ...]}."""
+    rows = [str(r).strip() for r in lines]
+    tables: list[list[dict[str, Any]]] = []
+    for i, row in enumerate(rows):                      # a weight head, then a part per row (or per two rows)
+        if not _PART_HEAD.match(row):
+            continue
+        parts, j = [], i + 1
+        while j < len(rows):
+            if (m := _PART_ROW.match(rows[j])) and m.group(1).strip(" •·*-") and not _PART_LABEL.search(m.group(1)):
+                parts.append(_set_part(m.group(1), _num(m.group(2)), rows[j]))
+                j += 1
+            elif j + 1 < len(rows) and (n := _PART_NAME_ROW.match(rows[j])) and not _PART_LABEL.search(n.group(1)) \
+                    and (v := _PART_VALUE_ROW.match(rows[j + 1])):
+                parts.append(_set_part(n.group(1), _num(v.group(1)), f"{rows[j]} / {rows[j + 1]}"))
+                j += 2
+            else:
+                break
+        if (t := _table(parts, band)) is not None:
+            tables.append(t)
+    named = [(i, _set_part(m.group(1), _num(m.group(2)), row)) for i, row in enumerate(rows)
+             if (m := _PART_NAMED.match(row) or _PART_SIZED.match(row))
+             and not _PART_LABEL.search(m.group(1))]                                           # named rows
+    headed: list[tuple[int, dict[str, Any]]] = []
+    unweighed: list[int] = []
+    for i, row in enumerate(rows[:-1]):                 # a heading, its weight (on its size row or under it)
+        if not (n := _PART_NAME_ROW.match(row)) or _PART_LABEL.search(n.group(1)):
+            continue
+        if w := _PART_WEIGHT_ROW.search(rows[i + 1]):
+            headed.append((i, _set_part(n.group(1), _num(w.group(1)), f"{row} / {rows[i + 1]}")))
+        elif _PART_SIZE_ROW.search(rows[i + 1]) and not re.search(r"\d\s*g(?![a-z])", rows[i + 1], re.I):
+            if i + 2 < len(rows) and (w := _PART_WEIGHT_ROW.match(rows[i + 2])):
+                headed.append((i, _set_part(n.group(1), _num(w.group(1)), f"{row} / {rows[i + 1]} / {rows[i + 2]}")))
+            else:
+                unweighed.append(i)     # a part sized, not weighed (2026-12-10, the Sculptural 100 review)
+    for found, gap in ((named, 2), (headed, PART_GAP)):
+        run: list[dict[str, Any]] = []
+        first = found[0][0] if found else 0
+        for k, (i, part) in enumerate(found):
+            run.append(part)
+            if k + 1 == len(found) or found[k + 1][0] - i > gap:
+                whole = found is not headed or not any(first < u <= i + gap for u in unweighed)
+                if whole and (t := _table(run, band)) is not None:
+                    tables.append(t)
+                run = []
+                first = found[k + 1][0] if k + 1 < len(found) else 0
+    each = [g for r in rows for m in _EACH_G.finditer(r) if _in(g := _num(m.group(1)), band)]
+    return {"tables": tables, "each": list(dict.fromkeys(each))}
 
 
 OWN_ITEM: dict[str, tuple[float, float]] = {"50002793": (300, 6000), "50002790": (400, 3500),   # Naver leaf
@@ -810,7 +1026,9 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
         above: list[str] | None = None                     # the cells of the row read before
         shaft_until = -1                                   # rows of a shaft maker's table: no item length
         pcol: tuple[int, int, list[int]] | None = None   # a part-columns header: its row, cells, columns
-        for i, row in _readable(rows):
+        readable = _readable(rows)
+        size_rows = _size_rows(readable, piece_g) if piece_g else {}     # a size list's rows: each size's grams
+        for ri, (i, row) in enumerate(readable):
             where = {"from": TYPED, "row": i, "quote": row[:200]} if n is None else \
                 {"image": n, "row": i, "quote": row[:200]}
             sure = confs[i] >= NUMBER_CONF                 # a statement stands in for a default: a misread would too
@@ -841,6 +1059,10 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                     if _in(count, p.count):
                         facts["item_counts"].append({**where, "count": count})
             # core: packed, then stated set / product values
+            if piece_g and sure and (box := _labelled_box(rows, i)):      # "PACKAGE" over "138 x 81 x 40 (mm)"
+                facts["packed_boxes"].append({**where, "quote": f"{rows[i - 1]}{sep}{row}"[:200], "mm": box,
+                                              "labelled": True})
+                continue
             if packed := _PACKED_WORD.search(row):
                 if kgs:
                     facts["packed_weights"].append({**where, "g": max(kgs)})
@@ -871,9 +1093,19 @@ def read_rows(images: list[list[Any]], profile: Profile | None = None,
                 facts["product_weights"] += _weight_facts(where, row, kgs, long_units, own_g)   # "무게 / 4.2kg"
             elif own_g and sure and (gs := _own_weights(row, rows[i - 1] if i else "", own_g)):
                 facts["product_weights"] += _weight_facts(where, row, gs, long_units, own_g)
-            elif piece_g and sure and (gs := _piece_grams(row, piece_g, rows[i - 1] if i else "",
-                                                                    rows[i + 1] if i + 1 < len(rows) else "")):
-                facts["product_weights"] += [{**where, "g": g} for g in gs]     # a candle's "용량 / 약53g"
+            elif piece_g and sure and i in size_rows:     # a size list's "소 : 170": its size word, the segment
+                facts["product_weights"].append({**where, "g": size_rows[i][1], "segment": size_rows[i][0]})
+            elif piece_g and (sure or _PIECE_BARE_G.match(row)) \
+                    and (gts := _piece_grams_times(row, piece_g, rows[i - 1] if i else "",
+                                                   rows[i + 1] if i + 1 < len(rows) else "")):
+                gs = [g for g, _ in gts]
+                facts["product_weights"] += _column_facts(
+                    where, rows, i, sep, gs, piece_g, [f["row"] for f in facts["product_weights"][stated_from:]]) \
+                    or [{**where, "g": g, **({"times": t} if t > 1 else {})} for g, t in gts]
+                # a candle's "용량 / 약53g"; a grid's columns; "23gX7" keeps its count (transform: a pack of 7)
+            elif piece_g and sure and (gcells := _gram_cells(readable, ri, confs, piece_g)):
+                facts["product_weights"] += [{**where, "g": g, "segment": head, "column": True, "head_cell": True}
+                                             for head, g in gcells]    # "[SINGLE WICK] / [MULTI WICK]" over "410g / 520g"
             elif own_item_g and sure \
                     and (gs := [g for g in _labelled_grams(rows, i, triple) if _in(g, own_item_g)]):
                 # a travel cover's "무게:약624g"
@@ -1082,8 +1314,11 @@ def guess(facts: dict[str, Any], profile: Profile | None = None) -> dict[str, di
         out["package_weight_g"] = _ev(best["g"], 5 if "from" in best else 4, "stated packed weight", [best])
     if facts["packed_boxes"]:
         best = max(facts["packed_boxes"], key=lambda f: (f["mm"][0], "from" in f))
+        # a box under its "PACKAGE" label (_labelled_box) is the shipment as sent: `kind` packed, kept whole by
+        # pack_of (a pack's pieces are inside it; 2026-12-10, the Sculptural 100 review)
+        packed = {"kind": "packed"} if best.get("labelled") else {}
         for name, side in zip(SIDES, best["mm"]):
-            out[name] = _ev(side, 5 if "from" in best else 4, "stated box size", [best])
+            out[name] = {**_ev(side, 5 if "from" in best else 4, "stated box size", [best]), **packed}
     weights, how = (facts["set_weights"], "stated set weight") if facts["set_weights"] else \
         ([] if profile else facts["product_weights"], "stated weight")           # "무게 / 4.2kg": the core only
     if "pair" in facts:                              # a pair of shoes (`pair_of`, 2026-11-27): its reading alone
@@ -1118,7 +1353,12 @@ def guess(facts: dict[str, Any], profile: Profile | None = None) -> dict[str, di
 # R2 title_model, the left weight's label names two words of the title (Nike 10121431552 "나이키골프스포츠 라이트");
 # R3 two_models, an axis of two values, one bound and the other not (Titleist, Keiro).
 _BIND_CONFIDENCE = {"same_row": 4, "label_above": 4, "typed_label": 4, "row_default": 4, "title_model": 4,
-                    "image_heading": 3, "two_models": 3}
+                    "image_heading": 3, "two_models": 3, "option_value": 4}
+# R0 option_value (sizes only, a piece category): an axis whose every value is a weight ("100g" / "200g") names each
+# variant's own weight; when every value is a weight the page states, it binds before any label (Ein.D 7630803789,
+# 7637756360: a caption "LEMON LAVENDER" over "100g / 200g" in the 200 g row's label bound the 100 g lavenders to 200;
+# 2026-12-10, the Sculptural 100 review)
+_OPTION_GRAMS = re.compile(r"\s*(\d{2,4}(?:\.\d)?)\s*(?:g|그램)\s*", re.I)
 _TITLE_GENERIC = frozenset({"골프", "골프백", "캐디백", "스탠드백", "스탠드", "경량", "초경량", "투어", "남성", "여성",
                             "남녀공용", "골프가방", "가방", "정품", "신상"})
 _MODEL_CODE = re.compile(r"(?<![A-Za-z0-9])([A-Za-z]{1,6}-?\d{2,}[A-Za-z]?)(?![A-Za-z0-9])")
@@ -1165,11 +1405,37 @@ def _value_parts(value: str) -> list[str]:
     return [p for p in parts if len(_plain(p)) >= 2]
 
 
-def names_value(value: str, text: str) -> str | None:
-    """How an option value is named in a text: "code", "text", "words", "translit" (see above), None."""
+# a short size word (소 / 중 / 대, S / M / L / XL) names its value only standing as a row or a "/"- or "|"-cell of its
+# own, or followed by ":", "/", "(", "사이즈", "size" or a number with its unit; never after a letter, a digit, an
+# apostrophe or "%": not "배송 중 마찰로", "연소 중 용기가", "2중 포장", "SOY WAX'S", "100% M" (2026-12-10, the Sculptural
+# 100 review). A longer spelling (Small, 미디움) keeps the plain bound: standing alone between non-letters.
+_SIZE_AFTER = r"\s*(?:사이즈|size|[:：/(]|\d{1,4}(?:\.\d+)?\s*(?:g|kg|ml|cm|mm|cc|oz|그램)(?![A-Za-z]))"
+_SIZE_BEFORE = r"(?<![A-Za-z가-힣0-9'’%])(?<!['’%]\s)"
+
+
+def _size_named(spellings: tuple[str, ...], text: str) -> bool:
+    """A size word's spellings named in a text (see _SIZE_AFTER above)."""
+    short = "|".join(re.escape(s) for s in spellings if len(s) <= 2)
+    long = "|".join(re.escape(s) for s in spellings if len(s) > 2)
+    if short and (re.search(rf"(?:^|(?<=[\n/|]))[\s\-•·*\[]*(?:{short})\s*\]?\s*(?=$|[\n/|])", text, re.I | re.M)
+                  or re.search(rf"{_SIZE_BEFORE}(?:{short})(?={_SIZE_AFTER})", text, re.I)):
+        return True
+    return bool(long) and bool(re.search(rf"{_SIZE_BEFORE}(?:{long})(?=\s*(?:사이즈|size)|[^A-Za-z가-힣]|$)",
+                                         text, re.I))
+
+
+def names_value(value: str, text: str, short: bool = False, sizes: bool = False) -> str | None:
+    """How an option value is named in a text: "code", "text", "words", "translit" (see above), "size", None.
+    sizes (a piece category, 2026-12-10, the Sculptural 100 review): a size word ("소 (7x9cm)", "S", SIZE_WORDS) is
+    named by one of its spellings standing as a size (_size_named: "소 :", "Small", "S사이즈"; not 중량, 대한민국,
+    "배송 중 마찰로", "2중 포장", "SOY WAX'S", "100% M"), "size". short: a
+    column's head cell (_gram_cells): a lead of 2+ syllables, 4+ consonants, starts its English ("싱글심지": SINGLE
+    WICK; 심지 is a wick, no loanword)."""
     t = _plain(text)
     if any(_plain(c) in t for c in _MODEL_CODE.findall(value)):
         return "code"
+    if sizes and (w := size_word(value)) and _size_named(SIZE_WORDS[w], text):
+        return "size"
     for part in _value_parts(value):
         n = _plain(part)
         if not _HANGUL.search(part):
@@ -1185,6 +1451,9 @@ def names_value(value: str, text: str) -> str | None:
         if not _LATIN.search(part) and _LATIN.search(text):
             k = hskel(part)
             if len(k) >= 4 and k in lskel(" ".join(re.findall(r"[A-Za-z0-9]+", text))):
+                return "translit"
+            english = lskel(" ".join(re.findall(r"[A-Za-z]+", text)))
+            if short and any(len(kp := hskel(n[:cut])) >= 4 and english.startswith(kp) for cut in range(2, len(n))):
                 return "translit"
     return None
 
@@ -1228,10 +1497,15 @@ def distinct_weights(facts: dict[str, Any], band: tuple[float, float] | None = N
     return [round(x[-1]) for x in groups]
 
 
-def _named(text: str, values: set[str]) -> dict[str, str]:
+def _named(text: str, values: set[str], short: bool = False, sizes: bool = False) -> dict[str, str]:
     """The values a text names, a "text" match dropped where its every place lies inside a longer named value's."""
-    hit = {v: m for v in values if (m := names_value(v, text))}
+    hit = {v: m for v in values if (m := names_value(v, text, short, sizes))}
     plain = _plain(text.replace("\n", "\x00"))           # a row's end stays a bound
+    # one name, two brackets: "014뚱냥(M)" names 뚱냥(M), not 뚱냥(L), whose one-letter bracket _value_parts drops
+    # (Lemier 12172498315; 2026-12-10, the Sculptural 100 review)
+    whole = {v for v in hit if _plain(v) in plain}
+    hit = {v: m for v, m in hit.items() if v in whole or not any(
+        _value_parts(u)[:1] == _value_parts(v)[:1] for u in whole if u != v)}
 
     def spans(s: str) -> list[tuple[int, int]]:
         return [(m.start(), m.end()) for m in re.finditer(re.escape(s), plain)] if s else []
@@ -1245,47 +1519,86 @@ def _named(text: str, values: set[str]) -> dict[str, str]:
                                   for sp in (sp for p in _value_parts(v) for sp in spans(_plain(p))))}
 
 
-def _touches(value: str, row: str) -> bool:
+def _touches(value: str, row: str, sizes: bool = False) -> bool:
     """The row names the value or one of its words (a value's words may lie on two rows of its label)."""
-    return bool(names_value(value, row)) or any(len(w) >= 2 and w in _plain(row)
+    return bool(names_value(value, row, sizes=sizes)) or any(len(w) >= 2 and w in _plain(row)
                                                 for p in _value_parts(value) for w in map(_plain, p.split()))
 
 
+def _one_off(v: str, t: str) -> bool:
+    """t holds v but for one syllable (v all Hangul, 3 syllables or more)."""
+    if len(v) < 3 or not re.fullmatch(r"[가-힣]+", v):
+        return False
+    return any(sum(a != b for a, b in zip(v, t[k:k + len(v)])) == 1 for k in range(len(t) - len(v) + 1))
+
+
 def bind_weights(facts: dict[str, Any], options: list[list[str]], title: str,
-                 band: tuple[float, float] | None = None) -> list[dict[str, Any]] | None:
+                 band: tuple[float, float] | None = None, sizes: bool = False) -> list[dict[str, Any]] | None:
     """Each variant's stated weight (`options`: each variant's option values; `band`: the field's) -> per variant
-    {g, by, label, weights, confidence, fact} (by: same_row, label_above, typed_label, image_heading, row_default,
+    {g, by, label, weights, confidence, fact} (by: option_value, same_row, label_above, typed_label, image_heading,
+    row_default,
     title_model, two_models) or {g: None, by: "conflict" | "unbound"}: it keeps the heaviest. None: fewer than two
-    variants or two different weights, or no variant bound (see above)."""
+    variants or two different weights, or no variant bound (see above). sizes: a piece category's (PIECE_G) size
+    words are named (names_value), a weight's label starts at its nearest row naming a size, and an axis of weights
+    binds first (R0 option_value)."""
     pool = _stated_pool(facts, band)
     stated = distinct_weights(facts, band)
     opts, axes = _varying(options)
     if len(options) < 2 or len(stated) < 2 or not axes:
         return None
     every = set(range(len(options)))
+    for j in axes if sizes else ():        # R0: an axis of weights, each variant's own value its weight
+        gs = [_OPTION_GRAMS.fullmatch(o[j]) for o in opts]
+        if all(gs) and len({m.group(1) for m in gs if m}) >= 2:
+            facts_for = [next((f for f in pool if _same(f["g"], _num(m.group(1)))), None) for m in gs if m]
+            if all(facts_for):
+                return [{"g": f["g"], "by": "option_value", "label": o[j], "weights": stated,
+                         "confidence": _BIND_CONFIDENCE["option_value"], "fact": f}
+                        for f, o in zip(facts_for, opts) if f]
     words = [_plain(t) for t in re.split(r"[\s\[\]()/]+", title or "")
              if len(_plain(t)) >= 2 and t not in _TITLE_GENERIC and not re.fullmatch(r"20\d\d", t)]
     bound: list[tuple[dict[str, Any], set[int] | None, str, str, dict[int, dict[str, str]]]] = []
     context: dict[int, str] = {}
+    # an axis of sizes (two size words or more, sizes only): a weight's label starts at its nearest row naming a size
+    # ("Small" over "중량 : 약 50g", the colour captions "레드" / "화이트" above it no longer bind: 7579669680,
+    # 7579854677, 7583348216; 2026-12-10, the Sculptural 100 review)
+    sized = [j for j in axes if len({size_word(o[j]) for o in opts} - {None}) >= 2] if sizes else []
     for n, f in enumerate(pool):
         texts = [f["segment"]] if "segment" in f else f.get("label") or [f["quote"]]
+        if sized and len(texts) > 1:
+            near_k = next((k for k in range(len(texts) - 1, -1, -1)
+                           if any(_named(texts[k], {o[j] for o in opts}, sizes=True) for j in sized)), None)
+            texts = texts[near_k:] if near_k is not None else texts
         context[n] = " \n ".join(texts)
         by = "same_row" if "segment" in f else "typed_label" if f.get("from") else "label_above"
-        per_axis = {j: h for j in axes if (h := _named(context[n], {o[j] for o in opts}))}
+        short = bool(f.get("head_cell"))
+        per_axis = {j: h for j in axes if (h := _named(context[n], {o[j] for o in opts}, short, sizes))}
         if len(texts) > 1 and any(len(h) > 1 for h in per_axis.values()):
             # a comma list in a label of many rows ("type(앉은곰, 누운곰, 빙하(...))" above "앉은곰 / 가로 ... / 중량 :
             # 약 35g") names every value: the label's other rows name the weight's (Allure Room 5939619006, the
             # Sculptural pilot 2026-12-10); a list of one value a row (Titleist's colours) stays
             def listing(t: str) -> bool:
-                return "," in t and any(len(_named(t, {o[j] for o in opts})) > 1 for j in axes)
+                return "," in t and any(len(_named(t, {o[j] for o in opts}, sizes=sizes)) > 1 for j in axes)
             unlisted = [t for t in texts if not listing(t)]
-            near = {j: h for j in axes if (h := _named(" \n ".join(unlisted), {o[j] for o in opts}))}
+            near = {j: h for j in axes if (h := _named(" \n ".join(unlisted), {o[j] for o in opts}, sizes=sizes))}
             if unlisted != texts and near:
                 per_axis = near
+        if not per_axis and f.get("column"):
+            # an OCR slip of one syllable in a grid's name ("012털찍냥" for 털찐냥, "013월보냥" for 뭘보냥; Lemier
+            # 12172498315, 2026-12-10, the Sculptural 100 review): the one value of 3+ Hangul syllables one
+            # syllable off, named by no other column
+            others = " \n ".join(g["segment"] for g in pool if g.get("column") and g is not f)
+            t = _plain(f["segment"])
+            for j in axes:
+                slips = [v for v in {o[j] for o in opts} if _HANGUL.search(v) and not names_value(v, others, sizes=sizes)
+                         and _one_off(_plain(v), t)]
+                if len(slips) == 1:
+                    per_axis = {j: {slips[0]: "one_off"}}
+                    break
         if not per_axis and f.get("heading"):
             by, texts = "image_heading", f["heading"]
             per_axis = {j: h for j in axes if (h := {v: m for v in {o[j] for o in opts}
-                                                       if (m := names_value(v, " \n ".join(texts)))})}
+                                                       if (m := names_value(v, " \n ".join(texts), sizes=sizes))})}
         idx = set(every)
         for j, hit in per_axis.items():
             idx &= {k for k, o in enumerate(opts) if o[j] in hit}
@@ -1301,7 +1614,7 @@ def bind_weights(facts: dict[str, Any], options: list[list[str]], title: str,
             if ok and ok != xs:
                 idx = {k for k in idx if opts[k][x] in ok}
         named = [v for hit in per_axis.values() for v in hit]
-        label = next((t for t in reversed(texts) if any(_touches(v, t) for v in named)), texts[-1]).strip()
+        label = next((t for t in reversed(texts) if any(_touches(v, t, sizes) for v in named)), texts[-1]).strip()
         bound.append((f, idx, by, label[:200], per_axis))
     per: dict[int, list[tuple[dict[str, Any], str, str]]] = {}
     for f, named_k, by, label, _ in bound:

@@ -1,0 +1,820 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 260738,
+   "height": 1200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230111_195/1673440945590Ct92c_JPEG/2023%EC%9D%B8%EC%A6%9D%EC%B9%B4%EB%93%9C.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "DEAR",
+       "y": 110
+      },
+      {
+       "conf": 0.999,
+       "text": "MY",
+       "y": 252
+      },
+      {
+       "conf": 0.998,
+       "text": "CANDLE",
+       "y": 392
+      },
+      {
+       "conf": 0.807,
+       "text": "You a / are a very / loving person / and",
+       "y": 834
+      },
+      {
+       "conf": 0.816,
+       "text": "your / ·life / will be filled / l with romance.",
+       "y": 877
+      },
+      {
+       "conf": 0.951,
+       "text": "\" JUST BE HAPPY",
+       "y": 989
+      }
+     ],
+     "y0": 0,
+     "y1": 1200
+    }
+   ],
+   "status": "read",
+   "width": 900
+  },
+  {
+   "bytes": 494147,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_16/1673859229036YKLp5_JPEG/KakaoTalk_20230113_153534534_21.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.849,
+       "text": "G",
+       "y": 181
+      },
+      {
+       "conf": 0.552,
+       "text": "p",
+       "y": 621
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 488795,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_256/1673859363068gVtS8_JPEG/KakaoTalk_20230113_153534534_13.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.564,
+       "text": "A",
+       "y": 576
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 497280,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_284/1673859467363Umm7v_JPEG/KakaoTalk_20230113_153534534_22.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "ur today",
+       "y": 285
+      },
+      {
+       "conf": 0.908,
+       "text": "Congratulations on / your graduation. / I'm a",
+       "y": 564
+      },
+      {
+       "conf": 0.97,
+       "text": "새로운시작을 / 당신의",
+       "y": 620
+      },
+      {
+       "conf": 0.98,
+       "text": "응원합니다",
+       "y": 651
+      },
+      {
+       "conf": 0.999,
+       "text": "Thanks",
+       "y": 787
+      },
+      {
+       "conf": 0.796,
+       "text": "Ial arshank1l",
+       "y": 834
+      },
+      {
+       "conf": 0.959,
+       "text": "\"사랑하는 마/을 담이 소중히 전합니",
+       "y": 887
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 425056,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240627_107/1719459403909wmwnx_JPEG/KakaoTalk_20230528_183956924_29.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "Dear.",
+       "y": 650
+      },
+      {
+       "conf": 0.98,
+       "text": "to you who are precious",
+       "y": 685
+      },
+      {
+       "conf": 0.974,
+       "text": "This scent comes to mind when I think of you.",
+       "y": 787
+      },
+      {
+       "conf": 0.958,
+       "text": "eet scent of you, sometimes lovely and innocent like a prankster.",
+       "y": 801
+      },
+      {
+       "conf": 0.968,
+       "text": "And sometimes he looks at me with calm yet elegant eyes.",
+       "y": 814
+      },
+      {
+       "conf": 0.954,
+       "text": "When / hat happens, You can feel the scent of mature flowers. Sometimes",
+       "y": 827
+      },
+      {
+       "conf": 0.963,
+       "text": "Ithin / of luxurious wood scent when I isten to my worries with a calm",
+       "y": 840
+      },
+      {
+       "conf": 0.936,
+       "text": "and heavy tone. I give it to you as a gift.",
+       "y": 855
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 438386,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_203/1673859624044Jpb2h_JPEG/KakaoTalk_20230113_153621235_12.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.985,
+       "text": "Thanks to you,",
+       "y": 243
+      },
+      {
+       "conf": 0.988,
+       "text": "I'm so happy",
+       "y": 276
+      },
+      {
+       "conf": 0.99,
+       "text": "I'm always thankful",
+       "y": 309
+      },
+      {
+       "conf": 0.947,
+       "text": "“사랑하는 마음을 담아 소중히 전합니다”",
+       "y": 362
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 481631,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_263/167385964168766EhV_JPEG/KakaoTalk_20230113_153534534_20.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 604500,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230313_111/1678695308611kjxej_JPEG/KakaoTalk_20230313_165157169_02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.92,
+       "text": "you,",
+       "y": 53
+      },
+      {
+       "conf": 0.808,
+       "text": "rm alway / appy",
+       "y": 57
+      },
+      {
+       "conf": 0.894,
+       "text": "\"사랑하는 마음을 / ankful",
+       "y": 90
+      },
+      {
+       "conf": 0.773,
+       "text": "아 소층",
+       "y": 127
+      },
+      {
+       "conf": 0.9,
+       "text": "전합니다”",
+       "y": 146
+      },
+      {
+       "conf": 0.592,
+       "text": "7",
+       "y": 217
+      },
+      {
+       "conf": 0.957,
+       "text": "I'm",
+       "y": 220
+      },
+      {
+       "conf": 0.876,
+       "text": "\"사랑하는 마은",
+       "y": 257
+      },
+      {
+       "conf": 0.858,
+       "text": "happy / ro you,",
+       "y": 292
+      },
+      {
+       "conf": 0.839,
+       "text": "m alvrays t",
+       "y": 307
+      },
+      {
+       "conf": 0.765,
+       "text": "하는 마들 / -nkful",
+       "y": 351
+      },
+      {
+       "conf": 0.885,
+       "text": "담아 소중히",
+       "y": 372
+      },
+      {
+       "conf": 0.999,
+       "text": "Thanks",
+       "y": 421
+      },
+      {
+       "conf": 0.892,
+       "text": "m alway / nappy",
+       "y": 474
+      },
+      {
+       "conf": 0.868,
+       "text": "\"사랑하는 마음을 담 / thankful",
+       "y": 498
+      },
+      {
+       "conf": 0.892,
+       "text": "가 소중히 전합니다\"",
+       "y": 538
+      },
+      {
+       "conf": 0.942,
+       "text": "m / vou",
+       "y": 641
+      },
+      {
+       "conf": 0.94,
+       "text": "iwa / happy / thankf",
+       "y": 648
+      },
+      {
+       "conf": 0.985,
+       "text": "는마음을",
+       "y": 686
+      },
+      {
+       "conf": 0.926,
+       "text": "소중히 전합니",
+       "y": 715
+      },
+      {
+       "conf": 0.897,
+       "text": "y",
+       "y": 754
+      },
+      {
+       "conf": 0.973,
+       "text": "kfui",
+       "y": 767
+      },
+      {
+       "conf": 0.905,
+       "text": "전합니다” / Thank",
+       "y": 815
+      },
+      {
+       "conf": 0.922,
+       "text": "I'm always / PPy",
+       "y": 876
+      },
+      {
+       "conf": 0.798,
+       "text": "\"사랑하는 마음을 다으 / hankful",
+       "y": 911
+      }
+     ],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 783693,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_33/1673859705201jdNrh_JPEG/KakaoTalk_20230113_153621235_04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.554,
+       "text": "moymw",
+       "y": 1291
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 468754,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_219/16738598057804fQtX_JPEG/KakaoTalk_20230113_153656851_13.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.549,
+       "text": "8",
+       "y": 892
+      },
+      {
+       "conf": 0.957,
+       "text": "Thanks to you, / I'm so happy",
+       "y": 977
+      },
+      {
+       "conf": 0.935,
+       "text": "\"사랑하는 마음을 담아 소중히 전합니다” / I'm always thankful",
+       "y": 1018
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 347320,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_42/1673859906405BNO8X_JPEG/KakaoTalk_20230113_153621235_26.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 443486,
+   "height": 1440,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230116_118/1673859942876idyIp_JPEG/KakaoTalk_20230113_153656851_21.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.983,
+       "text": "JE T'ENCOURAGE",
+       "y": 210
+      },
+      {
+       "conf": 0.948,
+       "text": "TOUT LE TEMPS",
+       "y": 232
+      },
+      {
+       "conf": 0.945,
+       "text": "A calm heart is close to you know.",
+       "y": 279
+      },
+      {
+       "conf": 0.944,
+       "text": "Even if you don't want anything.",
+       "y": 295
+      },
+      {
+       "conf": 0.944,
+       "text": "just be happy. Real happiness",
+       "y": 311
+      },
+      {
+       "conf": 0.928,
+       "text": "lies in naturalness.",
+       "y": 327
+      },
+      {
+       "conf": 0.973,
+       "text": "FROM",
+       "y": 398
+      },
+      {
+       "conf": 0.978,
+       "text": "TEMPS",
+       "y": 1207
+      },
+      {
+       "conf": 0.676,
+       "text": "1E",
+       "y": 1309
+      },
+      {
+       "conf": 0.98,
+       "text": "FROM",
+       "y": 1374
+      }
+     ],
+     "y0": 0,
+     "y1": 1440
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 16662,
+   "height": 80,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210616_275/1623773021347UiavJ_JPEG/information.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "INFORMATION",
+       "y": 13
+      }
+     ],
+     "y0": 0,
+     "y1": 80
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 610158,
+   "height": 2200,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241018_235/1729239820009VESfK_JPEG/2024new%ED%96%A5%EB%A6%AC%EC%8A%A4%ED%8A%B8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "fragrance.",
+       "y": 105
+      },
+      {
+       "conf": 0.959,
+       "text": "CLEAN COTTON/ 클린코튼 *BEST",
+       "y": 316
+      },
+      {
+       "conf": 0.986,
+       "text": "세탁물을 햇살에 말렸을 때 느껴지는 은은한 향기라고 생각하시면 좋습니다.",
+       "y": 369
+      },
+      {
+       "conf": 0.996,
+       "text": "섬유 유연제처럼 과하지않게 일상에서 맡으면 좋을만한 향입니다.",
+       "y": 395
+      },
+      {
+       "conf": 0.97,
+       "text": "뽀송뿐송하고 파우더리한 타올 향 같은 향으로 양*캔들의 클린코튼을 떠올리시면 됩니다.",
+       "y": 422
+      },
+      {
+       "conf": 0.981,
+       "text": "선물용으로 향을 고르기가 어려우시다거나 머리가 아픈 진한 향은 부담스러운 분이시라면",
+       "y": 448
+      },
+      {
+       "conf": 0.984,
+       "text": "클린코튼 향을 적극 추천 드리고 싶습니다.",
+       "y": 475
+      },
+      {
+       "conf": 0.968,
+       "text": "*향이 아주 은은하기 때문에 발향이 약하게 느껴지실 수 있습니다.",
+       "y": 524
+      },
+      {
+       "conf": 0.975,
+       "text": "답하고 진한 향을 원하시는 분께는 추천하지 않아요!",
+       "y": 555
+      },
+      {
+       "conf": 0.927,
+       "text": "BAIES /베이",
+       "y": 646
+      },
+      {
+       "conf": 0.971,
+       "text": "유명 브랜드 딥티*의 베이 향기와 아주 흡사합니다.",
+       "y": 700
+      },
+      {
+       "conf": 0.962,
+       "text": "진한 장미향 같은 플라워 향에 달달함이 더해진 향입니다.",
+       "y": 728
+      },
+      {
+       "conf": 0.993,
+       "text": "클린코튼 향만큼이나 대중적이고 무난하지만",
+       "y": 754
+      },
+      {
+       "conf": 0.986,
+       "text": "달달한 향으로 호불호가 갈릴 수 있으며,코튼 향보다는 진한 편입니다.",
+       "y": 781
+      },
+      {
+       "conf": 0.975,
+       "text": "FREESIA/ 프리지아 *BEST",
+       "y": 876
+      },
+      {
+       "conf": 0.963,
+       "text": "유명 브랜드 산타마리아**의 프리지아 타입의 향기와 거의 흡사합니다.",
+       "y": 929
+      },
+      {
+       "conf": 0.992,
+       "text": "화사하고 밝은 핑크 플로럴 향으로 은은하면서 우아함이 느껴지는 향입니다.",
+       "y": 956
+      },
+      {
+       "conf": 0.998,
+       "text": "과하지 않고,달달함보다는 은은하고 부담스럽지 않아서",
+       "y": 981
+      },
+      {
+       "conf": 0.984,
+       "text": "꽃향을 좋아하시는 분께 적극 추천드리고 싶은 향입니다.",
+       "y": 1007
+      },
+      {
+       "conf": 0.991,
+       "text": "클린코튼 향만큼이나 호불호없이 좋아하실만한 무난한 플라워 향입니다.",
+       "y": 1035
+      },
+      {
+       "conf": 0.996,
+       "text": "SANTAL/상탈",
+       "y": 1133
+      },
+      {
+       "conf": 0.986,
+       "text": "샌달 우드를 마치 린넨이나 코튼처럼 얇고 부드럽게 만들어서",
+       "y": 1187
+      },
+      {
+       "conf": 0.982,
+       "text": "사람의 피부에 살며시 입혀 놓은듯한 센슈얼한 향기입니다.",
+       "y": 1214
+      },
+      {
+       "conf": 0.967,
+       "text": "우드함과 시원한 풀 향이 더해진듯한 향으로 계속 맡고싶은 향입니다.",
+       "y": 1240
+      },
+      {
+       "conf": 0.983,
+       "text": "클린코튼의 파우더리함과 샌달 우드의 밀키한 잔향이 더해진듯합니다.",
+       "y": 1267
+      },
+      {
+       "conf": 0.969,
+       "text": "은은하지만 적당히 딥해서 향이 잘 느껴집니다.",
+       "y": 1292
+      },
+      {
+       "conf": 0.952,
+       "text": "르라*의 상탈33 향기와 흡사합니다.",
+       "y": 1317
+      },
+      {
+       "conf": 0.969,
+       "text": "THE NOIR/떼누아",
+       "y": 1421
+      },
+      {
+       "conf": 0.96,
+       "text": "오랫동안 숙성시킨 홍차와 베르가못,무화과 향이 어우러진",
+       "y": 1475
+      },
+      {
+       "conf": 0.999,
+       "text": "진중하고 고급스러운 느낌의 향입니다.",
+       "y": 1502
+      },
+      {
+       "conf": 0.976,
+       "text": "중성적이면서도 색시함을 느낄 수 있는 지속력 좋은 향입니다.",
+       "y": 1526
+      },
+      {
+       "conf": 0.975,
+       "text": "시크하지만 달달함이 더해져있고 오묘한 분위기마져 느껴집니다.",
+       "y": 1552
+      },
+      {
+       "conf": 0.982,
+       "text": "르라*브랜드의 떼누아29 향기와 흡사하게 제작된 향입니다.",
+       "y": 1581
+      }
+     ],
+     "y0": 0,
+     "y1": 1646
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.905,
+       "text": "FLEUR DE PEAU/플레르 드뽀",
+       "y": 38
+      },
+      {
+       "conf": 0.963,
+       "text": "유명 브랜드 딥디*의 플레르드뽀 향을 모티브로 제작된 향입니다.",
+       "y": 91
+      },
+      {
+       "conf": 0.994,
+       "text": "머스크와 아이리스가 어우러진 포근한 살내음을 연상시컵니다.",
+       "y": 119
+      },
+      {
+       "conf": 0.987,
+       "text": "아이리스와 터키산 로즈 향이 우아하고 고급스럽게 어우러진 향입니다.",
+       "y": 145
+      },
+      {
+       "conf": 0.995,
+       "text": "은근히 진하고,지속력도 좋은 편이지만",
+       "y": 171
+      },
+      {
+       "conf": 0.991,
+       "text": "부담스럽거나 과하지 않아서 향에 예민하신 분도 꽤나 좋아하실 향입니다.",
+       "y": 198
+      },
+      {
+       "conf": 0.987,
+       "text": "ANOTHER/어나더",
+       "y": 297
+      },
+      {
+       "conf": 0.959,
+       "text": "앨버-머스크를 메인으로 은은하고 달큼하면서도 포근한 우디 베이스의",
+       "y": 350
+      },
+      {
+       "conf": 0.979,
+       "text": "암브레트 향기를 느낄 수 있는 르라* 브랜드의 어나더13 향과 흡사합니다.",
+       "y": 376
+      },
+      {
+       "conf": 0.963,
+       "text": "머스크 느낌이 너무 가볍지 않도록 중심을 잡아주는 앨버와",
+       "y": 401
+      },
+      {
+       "conf": 0.99,
+       "text": "시더우드 향취에 부드러운 자스민과 모스의 섬세한 터치로 센슈얼한 느낌입니다.",
+       "y": 428
+      },
+      {
+       "conf": 0.983,
+       "text": "은은한 향으로 향에 예민하시거나 진한 향이 싫은 분께 추천드립니다.",
+       "y": 456
+      }
+     ],
+     "y0": 1646,
+     "y1": 2200
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  }
+ ],
+ "key": "chouxcandles:naver:101058047:7927964854",
+ "links_sha256": "f4390953a8d0f1ec547b47369c90418ffcf77751ff55abb09a55b707313e1259",
+ "product_id": "7927964854",
+ "seconds": 19.5,
+ "skipped": [
+  {
+   "link": "https://shop-phinf.pstatic.net/20210331_65/1617196645559CW26K_JPEG/intro.jpg?type=w848",
+   "rule": "first_header"
+  }
+ ]
+}

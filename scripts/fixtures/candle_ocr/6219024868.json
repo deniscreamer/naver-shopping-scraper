@@ -1,0 +1,1393 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 842876,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_29/1642846221882uRu7v_JPEG/IMG_E9890.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.51,
+       "text": "Oㅅ",
+       "y": 3
+      },
+      {
+       "conf": 0.728,
+       "text": "2s",
+       "y": 261
+      },
+      {
+       "conf": 0.617,
+       "text": "10N",
+       "y": 366
+      },
+      {
+       "conf": 0.981,
+       "text": "Raon Mood",
+       "y": 412
+      },
+      {
+       "conf": 0.911,
+       "text": "Raon Mood",
+       "y": 590
+      },
+      {
+       "conf": 0.981,
+       "text": "Raon Mood",
+       "y": 765
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 616312,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200409_151/1586365865617I9m2k_JPEG/IMG_1407.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.578,
+       "text": "Raon Mood / Ro Mo",
+       "y": 344
+      },
+      {
+       "conf": 0.966,
+       "text": "HANDMADE CANDLE",
+       "y": 394
+      },
+      {
+       "conf": 0.88,
+       "text": "Rnon Mood",
+       "y": 455
+      },
+      {
+       "conf": 0.927,
+       "text": "2017.6.16 / choe",
+       "y": 479
+      },
+      {
+       "conf": 0.895,
+       "text": "aon Mood",
+       "y": 649
+      },
+      {
+       "conf": 0.892,
+       "text": "Raon Mood",
+       "y": 748
+      },
+      {
+       "conf": 0.956,
+       "text": "HANDMADE CANDLE",
+       "y": 784
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 742418,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200409_169/1586365894483Xbxbd_JPEG/IMG_1414.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "HANDMADE",
+       "y": 490
+      },
+      {
+       "conf": 0.981,
+       "text": "HANDMADE",
+       "y": 551
+      },
+      {
+       "conf": 0.655,
+       "text": "* / HANDMADE / Anood",
+       "y": 528
+      },
+      {
+       "conf": 0.649,
+       "text": "nood",
+       "y": 815
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 867724,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_26/1642848347950MdR9L_JPEG/IMG_E9892.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.982,
+       "text": "[공",
+       "y": 2
+      },
+      {
+       "conf": 0.997,
+       "text": "with",
+       "y": 124
+      },
+      {
+       "conf": 0.996,
+       "text": "me",
+       "y": 153
+      },
+      {
+       "conf": 0.732,
+       "text": "mmutod / 10N",
+       "y": 437
+      },
+      {
+       "conf": 0.959,
+       "text": "Raon Mood",
+       "y": 681
+      },
+      {
+       "conf": 0.587,
+       "text": "meec",
+       "y": 750
+      },
+      {
+       "conf": 0.95,
+       "text": "RaonMood",
+       "y": 851
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 746161,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_192/1642848430214MirSD_JPEG/IMG_E9900.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.881,
+       "text": "RaonMood",
+       "y": 433
+      },
+      {
+       "conf": 0.975,
+       "text": "pue",
+       "y": 532
+      },
+      {
+       "conf": 0.878,
+       "text": "L,,",
+       "y": 551
+      },
+      {
+       "conf": 0.998,
+       "text": "d",
+       "y": 608
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 814723,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220427_229/1651053256676yBMbg_JPEG/IMG_02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.835,
+       "text": "HANDMADI / SOY WAX CANDLE",
+       "y": 133
+      },
+      {
+       "conf": 0.93,
+       "text": "Raon Mood",
+       "y": 286
+      },
+      {
+       "conf": 0.906,
+       "text": "Iood",
+       "y": 322
+      },
+      {
+       "conf": 0.855,
+       "text": "tor yeur raon",
+       "y": 463
+      },
+      {
+       "conf": 0.7,
+       "text": "은' / 거운moo",
+       "y": 482
+      },
+      {
+       "conf": 0.734,
+       "text": "rao / moo",
+       "y": 492
+      },
+      {
+       "conf": 0.993,
+       "text": "Raon Mood",
+       "y": 600
+      },
+      {
+       "conf": 0.62,
+       "text": "4 / non",
+       "y": 815
+      },
+      {
+       "conf": 0.612,
+       "text": "2p / Mou",
+       "y": 832
+      },
+      {
+       "conf": 0.801,
+       "text": "Supeafd",
+       "y": 854
+      },
+      {
+       "conf": 0.808,
+       "text": "ioned once that we were having / ynoM",
+       "y": 904
+      },
+      {
+       "conf": 0.595,
+       "text": "why when she conanued,\"T kno / e",
+       "y": 933
+      },
+      {
+       "conf": 0.645,
+       "text": "2",
+       "y": 954
+      },
+      {
+       "conf": 0.643,
+       "text": "punos / 'usyunus",
+       "y": 937
+      },
+      {
+       "conf": 0.61,
+       "text": "Is sen tno",
+       "y": 1011
+      },
+      {
+       "conf": 0.504,
+       "text": "I",
+       "y": 1132
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 548543,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_212/1642848523251s8CuH_JPEG/IMG_E9904.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "Raon Mood",
+       "y": 358
+      },
+      {
+       "conf": 0.851,
+       "text": "Raon Mooc",
+       "y": 463
+      },
+      {
+       "conf": 0.906,
+       "text": "RaonMood",
+       "y": 610
+      },
+      {
+       "conf": 0.987,
+       "text": "didn",
+       "y": 1070
+      },
+      {
+       "conf": 0.965,
+       "text": "De",
+       "y": 1081
+      },
+      {
+       "conf": 0.846,
+       "text": ".Not yet, / ho",
+       "y": 1102
+      },
+      {
+       "conf": 0.863,
+       "text": "you'n be / able to",
+       "y": 1119
+      },
+      {
+       "conf": 0.665,
+       "text": "and",
+       "y": 1132
+      },
+      {
+       "conf": 0.995,
+       "text": "se",
+       "y": 1181
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 551732,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_274/1642848542627wUAFF_JPEG/IMG_E9905.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.945,
+       "text": "Raon Mood",
+       "y": 299
+      },
+      {
+       "conf": 0.963,
+       "text": "RaonMood",
+       "y": 614
+      },
+      {
+       "conf": 0.909,
+       "text": "wl",
+       "y": 1144
+      },
+      {
+       "conf": 0.997,
+       "text": "didn",
+       "y": 1158
+      },
+      {
+       "conf": 0.82,
+       "text": "Desi",
+       "y": 1181
+      },
+      {
+       "conf": 0.923,
+       "text": "pointing / 'Not yet,",
+       "y": 1197
+      },
+      {
+       "conf": 0.997,
+       "text": "Twenty-four / hou",
+       "y": 1226
+      },
+      {
+       "conf": 0.968,
+       "text": "you'll be able to talk an",
+       "y": 1228
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 793986,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_243/1642848606313chxJd_JPEG/IMG_E9901.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.981,
+       "text": "Raon Mood",
+       "y": 319
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 935629,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220427_286/1651053291832aDWSh_JPEG/IMG_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.906,
+       "text": "NDMADE SO / WAX CANDLE",
+       "y": 282
+      },
+      {
+       "conf": 0.922,
+       "text": "RaonMood / Raon Mood",
+       "y": 373
+      },
+      {
+       "conf": 0.953,
+       "text": "Nood",
+       "y": 444
+      },
+      {
+       "conf": 0.552,
+       "text": "for your raon [은': / y.od",
+       "y": 571
+      },
+      {
+       "conf": 0.943,
+       "text": "rao_moo",
+       "y": 600
+      },
+      {
+       "conf": 0.951,
+       "text": "Raon Mood",
+       "y": 754
+      },
+      {
+       "conf": 0.514,
+       "text": "'pnotu / 3",
+       "y": 913
+      },
+      {
+       "conf": 0.814,
+       "text": "why Wic",
+       "y": 913
+      },
+      {
+       "conf": 0.659,
+       "text": "tndonce t eee havig / pnam",
+       "y": 957
+      },
+      {
+       "conf": 0.64,
+       "text": "2",
+       "y": 987
+      },
+      {
+       "conf": 0.607,
+       "text": "2",
+       "y": 1047
+      },
+      {
+       "conf": 0.847,
+       "text": "Mo",
+       "y": 1069
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 535685,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_220/1642848633830umjru_JPEG/IMG_E9906.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.901,
+       "text": "Raon Mood",
+       "y": 415
+      },
+      {
+       "conf": 0.888,
+       "text": "RaonMood",
+       "y": 549
+      },
+      {
+       "conf": 0.551,
+       "text": "alled",
+       "y": 801
+      },
+      {
+       "conf": 0.569,
+       "text": "it r er  or god / towers, / THE CAOUS",
+       "y": 889
+      },
+      {
+       "conf": 0.634,
+       "text": "\"Ssily sid'H / 'be observed. / hcuml / se'sstyle.",
+       "y": 919
+      },
+      {
+       "conf": 0.561,
+       "text": "3",
+       "y": 963
+      },
+      {
+       "conf": 0.907,
+       "text": "you want",
+       "y": 990
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 593665,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_218/1642848640748PzzlR_JPEG/IMG_E9907.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.918,
+       "text": "Raon Mood",
+       "y": 273
+      },
+      {
+       "conf": 0.962,
+       "text": "Mood",
+       "y": 438
+      },
+      {
+       "conf": 0.747,
+       "text": "added\"",
+       "y": 653
+      },
+      {
+       "conf": 0.588,
+       "text": "gd / s\"Sally said.\"Half / t,\" he observed. / THE CAROUSEL 01",
+       "y": 678
+      },
+      {
+       "conf": 0.981,
+       "text": "jects.",
+       "y": 820
+      },
+      {
+       "conf": 0.843,
+       "text": "rowers, books, and / ncumbered win / ise's style. / he had been",
+       "y": 850
+      },
+      {
+       "conf": 0.888,
+       "text": "alkall you want.\" / w we'l take it away",
+       "y": 901
+      },
+      {
+       "conf": 0.946,
+       "text": "said kindy.",
+       "y": 1010
+      },
+      {
+       "conf": 0.998,
+       "text": "was",
+       "y": 1073
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 709143,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_22/1642848652454O6JIf_JPEG/IMG_E9903.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "THANK / YOU",
+       "y": 323
+      },
+      {
+       "conf": 0.923,
+       "text": "TANDMADE SO WAX CANDLE",
+       "y": 359
+      },
+      {
+       "conf": 0.646,
+       "text": "ood",
+       "y": 553
+      },
+      {
+       "conf": 0.705,
+       "text": "for your raon['ㄹ: 즐거운]mood / ©raor",
+       "y": 653
+      },
+      {
+       "conf": 0.977,
+       "text": "mood",
+       "y": 708
+      },
+      {
+       "conf": 0.907,
+       "text": "CAROUSEL 0 213",
+       "y": 867
+      },
+      {
+       "conf": 0.802,
+       "text": "an as 1",
+       "y": 913
+      },
+      {
+       "conf": 0.6,
+       "text": "JoN. / yunutod",
+       "y": 1046
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 877972,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_54/16428486589420FjiJ_JPEG/IMG_E9898.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.861,
+       "text": "Rasn Mood",
+       "y": 59
+      },
+      {
+       "conf": 0.595,
+       "text": "A",
+       "y": 143
+      },
+      {
+       "conf": 0.692,
+       "text": "polmory",
+       "y": 200
+      },
+      {
+       "conf": 0.568,
+       "text": "ANAHA / Oㅅ",
+       "y": 376
+      },
+      {
+       "conf": 0.514,
+       "text": "  Ilod pue / noy-huam",
+       "y": 848
+      },
+      {
+       "conf": 0.705,
+       "text": "30N.",
+       "y": 891
+      },
+      {
+       "conf": 0.726,
+       "text": "Vumutod",
+       "y": 912
+      },
+      {
+       "conf": 0.605,
+       "text": "uPIP",
+       "y": 952
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 861607,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190923_54/1569166379631fysSy_JPEG/IMG_0312.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.931,
+       "text": "Raon Mood",
+       "y": 235
+      },
+      {
+       "conf": 0.806,
+       "text": "RaonMood",
+       "y": 326
+      },
+      {
+       "conf": 0.89,
+       "text": "leu",
+       "y": 436
+      },
+      {
+       "conf": 0.891,
+       "text": "scriptions of the / hanged or",
+       "y": 432
+      },
+      {
+       "conf": 0.928,
+       "text": "were hilarious, and onm / Remem",
+       "y": 430
+      },
+      {
+       "conf": 0.991,
+       "text": "wever.",
+       "y": 545
+      },
+      {
+       "conf": 0.917,
+       "text": "er Him / Mood",
+       "y": 566
+      },
+      {
+       "conf": 0.893,
+       "text": "w an horu / ted th  he had been the 1 / ater, in a little bo",
+       "y": 587
+      },
+      {
+       "conf": 0.909,
+       "text": "d inquired about old / ogized for by the phrase, / pornography. Her de- / they would be both / pies, the town—with / rounded by broad fields, / military bar",
+       "y": 682
+      },
+      {
+       "conf": 0.944,
+       "text": "fizabeth to burn the / write without re- / t to him. / with",
+       "y": 748
+      },
+      {
+       "conf": 0.547,
+       "text": "'ather / eth / of",
+       "y": 789
+      },
+      {
+       "conf": 0.928,
+       "text": "never sang / birthday. / hite in the sprinr / e Macedonian / cks in the river valley, about / lown as Skoplje, was estab-",
+       "y": 775
+      },
+      {
+       "conf": 0.784,
+       "text": "hao / and / a-",
+       "y": 839
+      },
+      {
+       "conf": 0.946,
+       "text": "ovely in all the world than the",
+       "y": 784
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 477090,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190923_236/1569166387665gIXe3_JPEG/IMG_0313.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.847,
+       "text": "RaonMood",
+       "y": 409
+      },
+      {
+       "conf": 0.944,
+       "text": "Raon Mood",
+       "y": 509
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 919635,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_10/15847249832085npsT_JPEG/IMG_E1076.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "No body in the sea / Photo by Choe Minjung",
+       "y": 37
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 725993,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_98/1584725032382A8CnN_JPEG/IMG_E1074.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.77,
+       "text": "No",
+       "y": 116
+      },
+      {
+       "conf": 0.999,
+       "text": "Photo / 2016",
+       "y": 176
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 671471,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_39/1584725521801RxJ01_JPEG/IMG_1078.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "LES JOURS",
+       "y": 429
+      },
+      {
+       "conf": 0.969,
+       "text": "net a pages blanches",
+       "y": 538
+      },
+      {
+       "conf": 0.875,
+       "text": "lles",
+       "y": 570
+      },
+      {
+       "conf": 0.813,
+       "text": "9",
+       "y": 476
+      },
+      {
+       "conf": 0.78,
+       "text": "VENDIUDI",
+       "y": 825
+      },
+      {
+       "conf": 0.999,
+       "text": "SAMEDI",
+       "y": 859
+      },
+      {
+       "conf": 0.999,
+       "text": "DIMANCHE",
+       "y": 884
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 586391,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_80/1584725585961mhCYx_JPEG/IMG_1085.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "LES",
+       "y": 292
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 816563,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_97/1584725690194aHQsL_JPEG/IMG_E1107.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "JOURS",
+       "y": 833
+      },
+      {
+       "conf": 0.943,
+       "text": "80 feuilles",
+       "y": 1039
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 613532,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_219/1584725706654Edzrs_JPEG/IMG_E1098.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 755565,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_95/1584725746086k52aC_JPEG/IMG_1089.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.672,
+       "text": "Chris Olbeing-Lerre Wr-oalke Te le-Cr n",
+       "y": 22
+      },
+      {
+       "conf": 0.724,
+       "text": "Comptale De Lthmage-tame",
+       "y": 87
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 503079,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_90/1584725728229cR1CX_JPEG/IMG_1092.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 684266,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_300/1584725794087PsG8E_JPEG/IMG_E1122.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.8,
+       "text": "nmood",
+       "y": 586
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 714531,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200321_267/1584725810357PcJEW_JPEG/IMG_E1119.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1564065,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190719_204/101478411_1563514986921q2Axh_JPEG/IMG_8841.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.824,
+       "text": "1",
+       "y": 358
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1752778,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190719_160/101478411_1563515000585yt6Ja_JPEG/IMG_8837.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.746,
+       "text": "RonMoo",
+       "y": 605
+      },
+      {
+       "conf": 0.867,
+       "text": "Daon Mood",
+       "y": 671
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1704019,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190805_84/101478411_1564995472085DvlH5_JPEG/IMG_9336.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.831,
+       "text": "<",
+       "y": 224
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1516661,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190805_39/101478411_1564995492356IN9Av_JPEG/IMG_9334.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 793758,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190805_2/101478411_1564997590356OYvkb_JPEG/IMG_9296.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.669,
+       "text": "RmMood",
+       "y": 659
+      },
+      {
+       "conf": 0.648,
+       "text": "RaonMod / paon Mood",
+       "y": 682
+      },
+      {
+       "conf": 0.636,
+       "text": "RoMood / RaonMood",
+       "y": 725
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 931212,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190805_114/101478411_1564997623945xveQg_JPEG/IMG_9261.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.575,
+       "text": "Rmonr Ma",
+       "y": 529
+      },
+      {
+       "conf": 0.853,
+       "text": "GRASSE-GLASSI",
+       "y": 988
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 709143,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220122_28/1642849327053xekoI_JPEG/IMG_E9903.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "THANK / YOU",
+       "y": 323
+      },
+      {
+       "conf": 0.923,
+       "text": "TANDMADE SO WAX CANDLE",
+       "y": 359
+      },
+      {
+       "conf": 0.646,
+       "text": "ood",
+       "y": 553
+      },
+      {
+       "conf": 0.705,
+       "text": "for your raon['ㄹ: 즐거운]mood / ©raor",
+       "y": 653
+      },
+      {
+       "conf": 0.977,
+       "text": "mood",
+       "y": 708
+      },
+      {
+       "conf": 0.907,
+       "text": "CAROUSEL 0 213",
+       "y": 867
+      },
+      {
+       "conf": 0.802,
+       "text": "an as 1",
+       "y": 913
+      },
+      {
+       "conf": 0.6,
+       "text": "JoN. / yunutod",
+       "y": 1046
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 718259,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200409_165/1586367316931H1gUc_JPEG/IMG_1418.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.662,
+       "text": "R-",
+       "y": 429
+      },
+      {
+       "conf": 0.9,
+       "text": "Raon Mood",
+       "y": 588
+      },
+      {
+       "conf": 0.899,
+       "text": "라온무드",
+       "y": 621
+      },
+      {
+       "conf": 0.894,
+       "text": "Raon Mood",
+       "y": 649
+      },
+      {
+       "conf": 0.855,
+       "text": "HANDMADE",
+       "y": 803
+      },
+      {
+       "conf": 0.859,
+       "text": "mood",
+       "y": 929
+      },
+      {
+       "conf": 0.609,
+       "text": "a0",
+       "y": 966
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100424069:6219024868",
+ "links_sha256": "3dcf3cebd099da1ea2060f72766fd0603d3969cc619d43b1e85524aa995e2bfa",
+ "product_id": "6219024868",
+ "seconds": 15.8,
+ "skipped": []
+}

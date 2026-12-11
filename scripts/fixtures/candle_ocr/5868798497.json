@@ -1,0 +1,680 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 55341,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240809_7/17231308890046m7At_PNG/tmp6304653689354843355.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "siwolhyang",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "HANDMADE SCENTED / CANDLE",
+       "y": 290
+      },
+      {
+       "conf": 0.99,
+       "text": "our / motto / is to / present you a 1 / fragrant day.",
+       "y": 378
+      },
+      {
+       "conf": 0.945,
+       "text": "we make / handmade / scented  / candles",
+       "y": 408
+      },
+      {
+       "conf": 0.846,
+       "text": "with natural / wax  / and / high / quality / fragrance oil.",
+       "y": 441
+      },
+      {
+       "conf": 0.958,
+       "text": "SINCE 2018",
+       "y": 525
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 2663887,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240809_179/1723130889197ybANk_PNG/tmp8458940326777267360.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "siwolhyang",
+       "y": 213
+      },
+      {
+       "conf": 0.952,
+       "text": "콩에서 추출한 식물성 원료 소이왁스(NO 파라핀)",
+       "y": 644
+      },
+      {
+       "conf": 0.977,
+       "text": "벌집에서추출한 비즈(밀랍)왁스",
+       "y": 769
+      },
+      {
+       "conf": 0.974,
+       "text": "프리미엄 향수에 쓰이는 높은 등급의 고급",
+       "y": 901
+      },
+      {
+       "conf": 0.962,
+       "text": "프래그런스오일(프탈레이트 FREE)",
+       "y": 957
+      },
+      {
+       "conf": 0.999,
+       "text": "안전기준 적합 확인을 완료한 믿을 수 있는 제품",
+       "y": 1085
+      },
+      {
+       "conf": 0.991,
+       "text": "왁스 최대치의 향료를 넣어 풍부한 발향",
+       "y": 1213
+      },
+      {
+       "conf": 0.971,
+       "text": "주문 후 즉시 제작하는1:1 오더메이드",
+       "y": 1343
+      },
+      {
+       "conf": 0.994,
+       "text": "모든 제품 추가 비용 없이 개별 선물포장",
+       "y": 1475
+      },
+      {
+       "conf": 0.902,
+       "text": "made sceny",
+       "y": 1743
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 1277225,
+   "height": 1281,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_182/1630572013346Y2MFA_JPEG/tmp3428096589150162471.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1281
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1887023,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_26/1630572026214YIvzz_JPEG/tmp1452681596778388282.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.914,
+       "text": "uo!un",
+       "y": 119
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2273018,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_182/1630572021208O6Wy0_JPEG/tmp6366432855884322994.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.711,
+       "text": "15",
+       "y": 22
+      },
+      {
+       "conf": 0.943,
+       "text": "061",
+       "y": 27
+      },
+      {
+       "conf": 0.521,
+       "text": "ee sse s we / om Bues 'ssa8uny",
+       "y": 48
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1822405,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_290/1630572042020COkd1_JPEG/tmp359573685523909001.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1851839,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_113/1630572050011quqwU_JPEG/tmp8223893039772852114.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.562,
+       "text": "<",
+       "y": 969
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1672471,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_211/1630572056663aINX8_JPEG/tmp7966255275554236086.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.931,
+       "text": "then- / other side comes up. / instantaneous-",
+       "y": 33
+      },
+      {
+       "conf": 0.936,
+       "text": "f unspeakab' / -catch",
+       "y": 105
+      },
+      {
+       "conf": 0.967,
+       "text": "ity; but",
+       "y": 131
+      },
+      {
+       "conf": 0.94,
+       "text": "flagon / Whence / t without",
+       "y": 165
+      },
+      {
+       "conf": 0.848,
+       "text": "mine. I fee that the( / of life",
+       "y": 193
+      },
+      {
+       "conf": 0.852,
+       "text": "And whe.",
+       "y": 227
+      },
+      {
+       "conf": 0.93,
+       "text": "felt pantheistic / spontancous",
+       "y": 273
+      },
+      {
+       "conf": 0.953,
+       "text": "thought / iccount / and",
+       "y": 331
+      },
+      {
+       "conf": 0.947,
+       "text": "You / fyour",
+       "y": 353
+      },
+      {
+       "conf": 0.805,
+       "text": "were / that impelld / y angel turns over  / hey / my / down and dine / Ispot-",
+       "y": 351
+      },
+      {
+       "conf": 0.937,
+       "text": "archangel / 'are / y profoundest",
+       "y": 412
+      },
+      {
+       "conf": 0.869,
+       "text": "lenough /  book-and that / e Supper,",
+       "y": 443
+      },
+      {
+       "conf": 0.983,
+       "text": "Now,",
+       "y": 481
+      },
+      {
+       "conf": 0.999,
+       "text": "you",
+       "y": 525
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1255789,
+   "height": 1281,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_154/16305720667975FvWi_JPEG/tmp1693018415358438487.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1281
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 987942,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_271/1630572235406xn72d_JPEG/tmp9199003420707638306.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1370494,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_37/1630572259581Vwcd3_JPEG/tmp4080343398744736088.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.772,
+       "text": "M",
+       "y": 1000
+      },
+      {
+       "conf": 0.614,
+       "text": "MA",
+       "y": 1042
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1521755,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210902_118/1630572239339nWFc8_JPEG/tmp5014546808174875219.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 237548,
+   "height": 477,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240809_63/1723131077920p5c2o_PNG/tmp3266150538743107431.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "Package - bag",
+       "y": 91
+      },
+      {
+       "conf": 0.912,
+       "text": "siwol",
+       "y": 152
+      },
+      {
+       "conf": 0.501,
+       "text": "hyan",
+       "y": 160
+      },
+      {
+       "conf": 0.982,
+       "text": "필요하시면 추가상품에서",
+       "y": 169
+      },
+      {
+       "conf": 1.0,
+       "text": "구매해주세요",
+       "y": 218
+      },
+      {
+       "conf": 0.706,
+       "text": "siwol",
+       "y": 269
+      },
+      {
+       "conf": 0.63,
+       "text": "byang",
+       "y": 276
+      },
+      {
+       "conf": 0.999,
+       "text": "종이봉투|종이쇼핑백",
+       "y": 323
+      },
+      {
+       "conf": 0.975,
+       "text": "12*22*6cm 18*23*9cm",
+       "y": 367
+      }
+     ],
+     "y0": 0,
+     "y1": 477
+    }
+   ],
+   "status": "read",
+   "width": 1079
+  },
+  {
+   "bytes": 493472,
+   "height": 1300,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240809_48/1723131077974G1nyy_PNG/tmp536519756902822832.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.821,
+       "text": "안전김준 / 안전확인대상생활화학제품 표시사항",
+       "y": 51
+      },
+      {
+       "conf": 0.994,
+       "text": "확인",
+       "y": 67
+      },
+      {
+       "conf": 0.952,
+       "text": "신고번호: HB21-26-1620 품목: 초 제품명: 시월향 비즈캔들 용도: 발광용",
+       "y": 210
+      },
+      {
+       "conf": 0.975,
+       "text": "제형:연소형 제조연월:별도표기 중량:상세페이지참고 제조자,주소,연락처:",
+       "y": 252
+      },
+      {
+       "conf": 0.964,
+       "text": "시월향, 경기도 고양시 일산동구 백석로 119 백송마을 211동 1502호,010-",
+       "y": 295
+      },
+      {
+       "conf": 0.985,
+       "text": "7340-6066 사용물질:주요물질 비즈왁스",
+       "y": 339
+      },
+      {
+       "conf": 0.985,
+       "text": "사용방법:심지를 5mm이하로 잘라 연소시켜 주시오.",
+       "y": 420
+      },
+      {
+       "conf": 0.994,
+       "text": "사용상 주의사항",
+       "y": 463
+      },
+      {
+       "conf": 0.968,
+       "text": "-불에 타지 않는 초 받침대를 사용하시오.",
+       "y": 506
+      },
+      {
+       "conf": 0.987,
+       "text": "반려동물 및 어린이의 손이 닿지 않는 곳에 보관해 주시오.",
+       "y": 546
+      },
+      {
+       "conf": 0.976,
+       "text": "용기를 던지거나 떨어뜨리지 마시오.",
+       "y": 586
+      },
+      {
+       "conf": 0.987,
+       "text": "-화재의 위험이 있으니 취침 및 부재시에는 반드시 불을 꺼주시오.",
+       "y": 631
+      },
+      {
+       "conf": 0.987,
+       "text": "-사용시 충분한 환기를 해주시고 용도 이외에는 사용하지 마시오.",
+       "y": 670
+      },
+      {
+       "conf": 0.989,
+       "text": "피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.",
+       "y": 715
+      },
+      {
+       "conf": 0.992,
+       "text": "응급처치",
+       "y": 796
+      },
+      {
+       "conf": 0.988,
+       "text": "-내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시오.",
+       "y": 841
+      },
+      {
+       "conf": 0.98,
+       "text": "피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 881
+      },
+      {
+       "conf": 0.987,
+       "text": "연번 / 확인항목 / 단위 / 확인기준 / 확인결과 / 판정 / 비고",
+       "y": 979
+      },
+      {
+       "conf": 0.951,
+       "text": "1 / 납(1) / mg/kg / 600이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1025
+      },
+      {
+       "conf": 0.992,
+       "text": "(함유)",
+       "y": 1050
+      },
+      {
+       "conf": 0.964,
+       "text": "2 / 함유금지물질 / mg/kg / 비함유 / 비함유 / 적합 / 비함유·비사용",
+       "y": 1082
+      },
+      {
+       "conf": 0.998,
+       "text": "확약서제출",
+       "y": 1107
+      },
+      {
+       "conf": 0.93,
+       "text": "3 / 함량제한물질(사용물질) / 해당없음 / 해당없음 / 해당없음 / 비함유·비사용",
+       "y": 1140
+      },
+      {
+       "conf": 0.919,
+       "text": "확약서 제출",
+       "y": 1166
+      },
+      {
+       "conf": 0.988,
+       "text": "[안전확인대상생활화학제품 안전기준 적합확인 완료]",
+       "y": 1218
+      }
+     ],
+     "y0": 0,
+     "y1": 1300
+    }
+   ],
+   "status": "read",
+   "width": 1076
+  },
+  {
+   "bytes": 194604,
+   "height": 908,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240809_11/1723131077945mjrm9_PNG/tmp4734628388170255538.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "배송/교환/반품 안내",
+       "y": 37
+      },
+      {
+       "conf": 0.967,
+       "text": "소이캔들은 직사광선,온도나 습도 등 환경요인에 매우 민감합니다.캔들",
+       "y": 126
+      },
+      {
+       "conf": 0.983,
+       "text": "표면이 매끄럽지 않거나 수축 또는 갈라지거나 이슬이 맺히거나,용기와",
+       "y": 173
+      },
+      {
+       "conf": 0.993,
+       "text": "왁스 사이가 들뜨거나 캔들이 하얗게 변하는 등의 현상이 나타날 수 있습",
+       "y": 217
+      },
+      {
+       "conf": 0.972,
+       "text": "니다.또한 화이트 컬러 캔들의 경우 향료에 따라 시간이 지나면서 변색이",
+       "y": 263
+      },
+      {
+       "conf": 0.984,
+       "text": "될 수 있습니다.이런 점들은 불량이 아니라 보조제 등의 화학성분이 들어",
+       "y": 309
+      },
+      {
+       "conf": 0.988,
+       "text": "가지 않은 소이캔들의 자연스러운 특성이므로 참고해주세요.",
+       "y": 356
+      },
+      {
+       "conf": 0.997,
+       "text": "시월향 캔들은 주문 후 제작하는 오더메이드 방식으로 일반적으로 주문",
+       "y": 445
+      },
+      {
+       "conf": 0.957,
+       "text": "후 발송까지 약 3일 정도 소요됩니다(주말 및 공휴일 제외).",
+       "y": 491
+      },
+      {
+       "conf": 0.988,
+       "text": "대량주문은 제작시간이 더 소요되므로 필요하신 날로부터 최소한 2-3주",
+       "y": 541
+      },
+      {
+       "conf": 0.997,
+       "text": "전 여유있게 문의 및 주문 부탁드립니다.최대한 안전하고 빠르게 받아보",
+       "y": 586
+      },
+      {
+       "conf": 0.966,
+       "text": "실 수 있도록 노력하니 조금만 기다려주세요.",
+       "y": 628
+      },
+      {
+       "conf": 0.986,
+       "text": "제품 파손이나 오배송인 경우에는 제품을 받으신 즉시 연락주시면 빠르게",
+       "y": 678
+      },
+      {
+       "conf": 0.998,
+       "text": "처리 도와드리겠습니다.",
+       "y": 721
+      }
+     ],
+     "y0": 0,
+     "y1": 908
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  }
+ ],
+ "key": "chouxcandles:naver:100212142:5868798497",
+ "links_sha256": "4edb7d51bf0cfd65723ab8c1fdabbe15c457f4f774128ac72e25a2905e50b535",
+ "product_id": "5868798497",
+ "seconds": 34.4,
+ "skipped": []
+}

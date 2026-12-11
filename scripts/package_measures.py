@@ -576,8 +576,10 @@ def _one(f: Mapping[str, Any]) -> Any:
 
 
 def _packed(f: Mapping[str, Any] | None) -> bool:
-    """The seller's own packed figure (a weight with the package, a box): the shipment as he sends it, kept."""
-    return f is not None and f.get("source") == "source_stated" and f.get("kind") == "packed"
+    """The seller's own packed figure (a weight with the package, a box): the shipment as he sends it, kept. A box
+    read in the description is one only under its "PACKAGE" label (description_measures._labelled_box, candles;
+    2026-12-10, the Sculptural 100 review): his other description boxes stack per piece as before."""
+    return f is not None and f.get("source") in ("source_stated", "description_image") and f.get("kind") == "packed"
 
 
 # A category default's box since table version 28 (the owner 2026-11-28, ShopNShip ships a soft item in a box) is the

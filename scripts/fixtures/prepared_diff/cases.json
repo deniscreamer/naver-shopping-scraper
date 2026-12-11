@@ -10,5 +10,8 @@
   "fairwardgolf:naver:101054995:13099257309": "variants (prepared/1, an old format): fixtures/prepared/13099257309.json at ca1e6d9 -> f4cdcb9",
   "fairwardgolf:naver:100113347:13780241403": "removed: fixtures/prepared/13780241403.json at 2fe40a5, only in old",
   "fairwardgolf:naver:102750441:13762670577": "status ready -> held single_only: new = the 2026-11-16 line; old = the same line with status ready and no hold (an edit: no real pair has a status change; this product was published while ready, then held single_only)"
+ },
+ "per_variant": {
+  "chouxcandles:naver:101273347:7630803789": "per_variant_old.jsonl / per_variant_new.jsonl, the lines as is: the shop's prepared file of 2026-12-10 -> a clone prepared with the code of 2026-12-10 (the Sculptural 100 review, round 1): 12 of 24 variants swapped 205 / 350 g and 305 / 450 g, the same distinct values on both sides"
  }
 }

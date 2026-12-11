@@ -2051,6 +2051,8 @@ def candle(product_id):
     ("5569649053", 600, None),                                          # Lumie pillar
     ("7053390012", 1000, None),                                         # Ein.D jar
     ("7460229681", 150, "150g / 폭5cm / 높이9.5cm / 3h"),                 # Ohzeti snowman
+    ("8581360018", 351, "Weight / 351 / 8"),                            # Vermeer Pearl: the serif "g" read "8"
+    ("8581326666", 460, "Weight / 460 / 8"),                            # Vermeer Coral (row conf 0.568)
 ])
 def test_a_candles_own_weight_is_read_from_its_images(product_id, grams, row):
     facts = candle(product_id)
@@ -2058,6 +2060,22 @@ def test_a_candles_own_weight_is_read_from_its_images(product_id, grams, row):
     assert values(D.guess(facts))["product_weight_g"] == grams
     if row:
         assert row in [f["quote"] for f in facts["product_weights"]]
+
+
+def test_a_colour_list_on_the_page_is_no_set_and_no_weight():
+    """Honey Flamingo 10525455038 (2026-12-10, the Sculptural 100 review; a title "4컬러", no option): the piece's
+    200 g from "중량200g,높이 215x넓이97 (mm)"; its "4COLORS" row and the four colour-scent rows ("DEEP GREEN-MYSTIC
+    DUSK ...") weigh nothing and count no set (the product is held choice_in_text_only in transform)."""
+    facts = candle("10525455038")
+    assert D.distinct_weights(facts) == [200]
+    assert "중량200g,높이 215x넓이97 (mm)" in [f["quote"] for f in facts["product_weights"]]
+    assert values(D.guess(D.one_piece_weight(facts)))["product_weight_g"] == 200
+    assert not any(v for k, v in facts.items() if k != "product_weights")          # no set, count, box or vessel
+    rows = candle_rows("10525455038")
+    colours = [r for r in rows if r == "4COLORS" or r.startswith(("DEEP GREEN-", "IVORY-", "GOLDEN-", "BROWN-"))]
+    assert len(colours) == 5
+    assert D.set_parts(rows, D.PIECE_G["50003353"]) == {"tables": [], "each": []}
+    assert D.read_rows([colours], piece_g=D.PIECE_G["50003353"])["product_weights"] == []
 
 
 @pytest.mark.parametrize("product_id, many", [
@@ -2090,6 +2108,54 @@ def test_a_box_size_in_english_is_the_package(product_id, box):
     facts = candle(product_id)
     assert facts["packed_boxes"][0]["mm"] == box
     assert [values(D.guess(facts))[n] for n in D.FIELDS[2:]] == box
+
+
+# ---- a box under its "PACKAGE" label (2026-12-10, the Sculptural 100 review): Honey Flamingo's real sidecars -------
+
+def candle_rows_conf(product_id):
+    """The (row, confidence) of each image of a candle's real sidecar (fixtures/candle_ocr), every row."""
+    from description_images import image_rows
+    with open(os.path.join(CANDLE_FIXTURES, f"{product_id}.json"), encoding="utf-8") as f:
+        return [[tuple(r) for r in rows] for rows in image_rows(json.load(f), with_conf=True)]
+
+
+@pytest.mark.parametrize("product_id, box, quote", [
+    ("8895581188", [138, 81, 40], "PACKAGE / 138  x 81  x 40 (mm)"),      # the 7-piece refill's box
+    ("13762507811", [105, 105, 77], "PACKAGE / 105  x 105  x 77 (mm)"),
+])
+def test_a_box_under_its_package_label_is_the_package(product_id, box, quote):
+    facts = candle(product_id)
+    assert [(f["mm"], f["quote"]) for f in facts["packed_boxes"]] == [(box, quote)]
+    got = D.guess(facts)
+    assert [values(got)[n] for n in D.FIELDS[2:]] == box
+    assert {got[n]["kind"] for n in D.FIELDS[2:]} == {"packed"}           # the shipment as sent: pack_of keeps it
+
+
+def test_a_package_label_over_anything_else_gives_no_box():
+    """The same seller's "PACKAGE" over "기본패키지" (13762507811's image 3), the sibling 13762515233's box row read at
+    0.895 (under NUMBER_CONF: no value), a box row with no unit, a label with more words, golf (no PIECE_G)."""
+    band = D.PIECE_G["50003353"]
+    facts = candle("13762507811")
+    assert [f["image"] for f in facts["packed_boxes"]] == [1]                # not image 3's "PACKAGE" / "기본패키지"
+    assert candle("13762515233")["packed_boxes"] == []
+    assert ("105  x 105  x 77 (mm)", 0.895) in [r for rows in candle_rows_conf("13762515233") for r in rows]
+    for rows in (["PACKAGE", "138 x 81 x 40"], ["PACKAGE SIZE", "138 x 81 x 40 (mm)"],
+                 ["PACKAGE", "기본패키지"], ["Weight", "138 x 81 x 40 (mm)"], ["PACKAGE", "케이스 138 x 81 x 40 (mm)"]):
+        assert D.read_rows([rows], piece_g=band)["packed_boxes"] == [], rows
+    assert D.read_rows([["PACKAGE", "138 x 81 x 40 (mm)"]])["packed_boxes"] == []          # golf: never
+    assert D.read_rows([["PACKAGE", "13.8 x 8.1 x 4 (cm)"]], piece_g=band)["packed_boxes"][0]["mm"] == [138, 81, 40]
+    assert "kind" not in D.guess(candle("6016596545"))["package_length_mm"]      # "BOX SIZE ...": as before
+
+
+def test_anj_210g_in_a_styled_photo_is_no_weight():
+    """AN.J 9359711957 (2026-12-10, the Sculptural 100 review, round 2): its "210g" (image 2) is the label of a
+    Praeventia biscuit box in a styled photo ("raeventia" / "MINI BISCUITS" above it), not the wax tablet's (its
+    [INFORMATION] block states colour, "6.5×8.4cm" and scent only): no weight is read; the piece keeps its default."""
+    facts = candle("9359711957")
+    assert D.distinct_weights(facts) == []
+    assert "product_weight_g" not in D.guess(D.one_piece_weight(facts))
+    rows = [r for rows in candle_rows_conf("9359711957") for r, _ in rows]
+    assert "210g" in rows and "MINI BISCUITS" in rows[rows.index("210g") - 3:rows.index("210g")]
 
 
 def test_a_weight_times_its_count_and_a_list_of_weights():
@@ -2140,6 +2206,27 @@ def test_a_candle_weight_bare_under_its_size_row_and_after_a_name():
     assert D._piece_grams("Size: 10x10cm / 2개 / 150g", band) == [] and D._piece_grams("중량 1~1000g", band) == []
 
 
+def test_a_vermeer_weight_whose_serif_g_reads_8():
+    """The Sculptural 100 review (2026-12-10): Vermeer's serif "g" is a cell of its own read as "8" ("Weight / 351 / 8"
+    under "Dimensions / 9 x 12 cm", 8581360018; "Weight / 460 / 8", 8581326666), the row's confidence that weak "8"
+    (0.781, 0.568). That shape alone, under a size row, passes the confidence gate; any other weak row still gives
+    nothing; not under a name, not a golf shaft's "중량 / 95 / 8", not two digits."""
+    band = D.PIECE_G["50003353"]
+    size = "Dimensions / 9 x 12 cm"
+    assert D._piece_grams("Weight / 351 / 8", band, size) == [351]
+    assert D._piece_grams("Weight / 351 / 8", band, "Pearl") == []
+    assert D._piece_grams("중량 / 95 / 8", band, size) == []
+    assert D._piece_grams("Weight / 35 / 8", band, size) == []
+    assert D._piece_grams("Weight / 351 / 9", band, size) == []
+    weak = D.read_rows([[("Coral", 1.0), (size, 0.889), ("Weight / 460 / 8", 0.568)]], piece_g=band)
+    assert [(f["g"], f["quote"]) for f in weak["product_weights"]] == [(460, "Weight / 460 / 8")]
+    assert D.read_rows([[(size, 0.889), ("Weight / 635", 0.6)]], piece_g=band)["product_weights"] == []
+    assert D.read_rows([[(size, 0.889), ("Weight / 460 / 8", 0.568)]])["product_weights"] == []    # no PIECE_G
+    for pid, g in (("8581360018", 351), ("8581326666", 460)):
+        facts = candle(pid)
+        assert [(f["image"], f["g"]) for f in facts["product_weights"]] == [(16, g)]
+
+
 def test_a_candles_row_takes_a_stated_weight_up_to_its_own_ratio():
     """50003353's plausible product_weight_g max_ratio 5 (2026-12-10): Vermeer's 603 g rose over the 140 g default is
     taken (3x refused it); 750 g still refused; a row without the key keeps MAX_RATIO."""
@@ -2155,3 +2242,328 @@ def test_a_candles_row_takes_a_stated_weight_up_to_its_own_ratio():
     assert not taken and out["product_weight_g"]["compared"]["rejected"] == "far_above_today"
     out, taken = D.merge_fields(fields, stated(603), {"product_weight_g": {"min": 10, "max": 3000}})
     assert not taken
+
+
+# ---- a seller's set of named parts (2026-12-10, the Sculptural 100 review): description_measures.set_parts --------
+
+def _parts(lines):
+    return [[(p["name"], p["g"]) for p in t] for t in D.set_parts(lines, D.PIECE_G["50003353"])["tables"]]
+
+
+def candle_rows(product_id):
+    """The rows of a candle's real sidecar (fixtures/candle_ocr) as the transform hands them on (NUMBER_CONF)."""
+    from description_images import image_rows
+    with open(os.path.join(CANDLE_FIXTURES, f"{product_id}.json"), encoding="utf-8") as f:
+        images = image_rows(json.load(f), with_conf=True)
+    return [r if isinstance(r, str) else r[0] for rows in images for r in rows
+            if isinstance(r, str) or r[1] >= D.NUMBER_CONF]
+
+
+def test_set_parts_from_a_weight_table():
+    """A weight head over a part per row (Raon Mood 6708429357), a part's name and value on one row (Siwolhyang
+    11282571442) or two (10189893297's layout); one_piece_weight still reads none of them as the piece."""
+    assert _parts(["무게(g)", "• 큐브 ±130", "• 오각뿔 ±135", "• 계단 ±130", "소재"]) == [
+        [("큐브", 130), ("오각뿔", 135), ("계단", 130)]]
+    assert _parts(["용량", "러브 곰돌이 캔들", "약 50g", "미니 큐브 캔들", "약 35g", "크기"]) == [
+        [("러브 곰돌이 캔들", 50), ("미니 큐브 캔들", 35)]]
+    assert _parts(["중량", "행운곰 / 약 50g", "행운부적 / 약 70g", "크기"]) == [[("행운곰", 50), ("행운부적", 70)]]
+    assert D._piece_grams("행운곰 / 약 50g", D.PIECE_G["50003353"], "중량", "행운부적 / 약 70g") == []
+
+
+def test_set_parts_never_one_part_a_size_row_nor_a_repeated_name():
+    assert _parts(["용량", "약53g", "크기"]) == []                                  # one piece (4745663574)
+    assert _parts(["무게(g)", "• 큐브 ±130", "크기", "• 큐브 6cm"]) == []           # one part
+    assert _parts(["중량", "곰 / 50g", "곰 / 50g"]) == []                           # one name twice
+    assert _parts(["크기", "러브 곰돌이 캔들 / 약 6*5*3cm", "미니 큐브 캔들 / 약 4*4*3.5cm"]) == []   # sides
+    assert _parts(["무게(g)", "• 큐브 ±5000", "• 오각뿔 ±135"]) == []              # outside the band
+
+
+def test_set_parts_from_the_real_pages():
+    """Lazyscents 11915493428's two bears (the notice's misread copy agrees), Kasa's carrot and mushroom
+    12256725771, Dear My Candle 7927964854's two figures under their headings, Yeseoldam 13800128701's 개당."""
+    band = D.PIECE_G["50003353"]
+    got = D.set_parts(candle_rows("11915493428"), band)
+    assert [(p["name"], p["g"]) for p in got["tables"][0]] == [("만세곰", 39), ("가면곰", 34)]
+    assert {tuple(sorted(p["g"] for p in t)) for t in got["tables"]} == {(34, 39)}
+    assert _parts(candle_rows("12256725771")) == [[("carrot", 140), ("mushroom", 120)]]
+    with open(os.path.join(os.path.dirname(CANDLE_FIXTURES), "candle_collected", "7927964854.json"),
+              encoding="utf-8") as f:
+        typed = [t.strip() for t in json.load(f)["details"]["description"]["text"].split("\n") if t.strip()]
+    assert _parts(typed) == [[("미니 여인조각상", 45), ("납작조각캔들", 65)]]
+    each = D.set_parts(candle_rows("13800128701"), band)
+    assert each == {"tables": [], "each": [54]}
+    assert D.set_parts(candle_rows("4566936876"), band) == {"tables": [], "each": []}   # 15 shapes, one picked
+
+
+def test_set_parts_from_a_sized_row_and_a_bare_weight_row():
+    """2026-12-10, the Sculptural 100 review, round 2: 비현 10941377559's "크기 :산타 캔들 지름 ±5 x 9.5/55g" /
+    "눈사람 캔들 지름 ±4 x 11/83g" (a name, its sides, "/" its weight) and Yeseoldam 12665392988's "[일하기 싫은
+    루돌프]" / "가로7.5cm세로4cm높이 3.5cm" / "무게-35g" (a heading, its size row, its weight row)."""
+    assert _parts(candle_rows("10941377559")) == [[("산타 캔들", 55), ("눈사람 캔들", 83)]]
+    assert _parts(candle_rows("12665392988")) == [[("일하기 싫은 루돌프", 35), ("루돌프가 한심한 눈사람", 65)]]
+    assert _parts(["크기 :산타 캔들 지름 ±5 x 9.5/55g", "눈사람 캔들 지름 ±4 x 11/83g"]) == [
+        [("산타 캔들", 55), ("눈사람 캔들", 83)]]
+    assert _parts(["[곰]", "가로5cm세로5cm높이7cm", "무게-65g", "[트리]", "4cm세로4cm높이6cm", "무게 : 59g"]) == [
+        [("곰", 65), ("트리", 59)]]
+
+
+def test_set_parts_never_from_an_unweighed_part_nor_a_misread_gram():
+    """Negatives: 비현 10940773692's snowman read "11/839" (no gram: one part, no table); Yeseoldam 11048116656's set
+    of two snowmen, a 14 g campfire (outside the band) and a plaster stand sized and not weighed: no table, nor
+    with the campfire in the band while the stand stays unweighed; a size row alone ("지름 ±5 x 9.5") weighs nothing."""
+    band = D.PIECE_G["50003353"]
+    assert D.set_parts(candle_rows("10940773692"), band) == {"tables": [], "each": []}
+    assert D.set_parts(candle_rows("11048116656"), band) == {"tables": [], "each": []}
+    snowmen = ["[초록 목도리 눈사람]", "5cm세로5cm높이7.5cm", "무게-99g", "[빨간 목도리 눈사람]", "4cm세로4cm높이6cm",
+               "무게-59g", "[모닥불]", "5cm세로5cm높이 2cm", "무게-24g"]
+    assert _parts(snowmen + ["[석고받침]", "12.5cm세로13cm높이 3cm", "※ 약간의 오차"]) == []
+    assert _parts(snowmen + ["※ 약간의 오차"]) == [[("초록 목도리 눈사람", 99), ("빨간 목도리 눈사람", 59), ("모닥불", 24)]]
+    assert _parts(["크기 :산타 캔들 지름 ±5 x 9.5", "눈사람 캔들 지름 ±4 x 11"]) == []
+
+
+# ---- a grid of designs side by side, one weight per column (2026-12-10, the Sculptural 100 review) ---------------
+_GRIDS = {
+    "12172498315": ("르미에 오브제 캔들 같이살 고양이 15종",       # Lemier cats: "001소냥-1호 / 002소냥-2호 / 003소냥-3호"
+                    ["소냥-1호", "소냥-2호", "소냥-3호", "맞냥", "펀치냥", "공손냥", "길쭉냥", "라인냥", "앉냥",
+                     "젤리냥발", "오세냥", "털찐냥", "뭘보냥", "뚱냥(M)", "뚱냥(L)"],
+                    [23, 32, 32, 34, 38, 62, 52, 45, 73, 43, 68, 113, 47, 100, 153]),
+    "12172901116": ("르미에 오브제 캔들 같이살 개 6종",             # Lemier dogs
+                    ["골든리트리버", "코커스패니얼", "비글", "프렌치불도그", "퍼그", "멍부바"],
+                    [44, 38, 22, 23, 28, 107]),
+    "12172930680": ("르미에 오브제 캔들 펫프렌즈 11종",             # Lemier pets
+                    ["선토끼", "앉은토끼", "버니", "여우", "펭귄", "돌고래", "코끼리", "부엉이", "티라노사우르스",
+                     "트리케라톱스", "스테고사우르스"],
+                    [23, 44, 45, 65, 126, 53, 82, 45, 89, 97, 63]),
+}
+
+
+@pytest.mark.parametrize("product_id", sorted(_GRIDS))
+def test_a_grid_of_designs_binds_each_column(product_id):
+    """Name row over size row over "중량:±23g / 중량:±32g / 중량:±32g": each weight its column's design (before:
+    every weight labelled by the whole name row, none bound, all on the 140 g default)."""
+    title, values_, grams = _GRIDS[product_id]
+    facts = candle(product_id)
+    assert facts["product_weights"] and all(f.get("segment") and f.get("column") for f in facts["product_weights"])
+    got = D.bind_weights(facts, [[v] for v in values_], title, D.PIECE_G["50003353"])
+    assert got is not None
+    assert [o["g"] for o in got] == grams
+    assert all(o["by"] == "same_row" and o["confidence"] == 4 for o in got)
+
+
+def test_a_grid_column_keeps_its_own_cells():
+    facts = candle("12172498315")
+    seg = {f["g"]: f["segment"] for f in facts["product_weights"]}
+    assert seg[23].startswith("001소냥-1호") and seg[23].endswith("23g")
+    assert "014뚱냥(M)" in seg[100] and "015" not in seg[100]
+
+
+def test_named_prefers_the_whole_bracket():
+    assert D._named("014뚱냥(M) 사이즈:45 x 40 x 92mm 중량:±100g", {"뚱냥(M)", "뚱냥(L)"}) == {"뚱냥(M)": "text"}
+    # no bracket in the text: both stay (nothing tells them apart)
+    assert set(D._named("뚱냥 중량:±100g", {"뚱냥(M)", "뚱냥(L)"})) == {"뚱냥(M)", "뚱냥(L)"}
+
+
+def test_one_syllable_ocr_slip_in_a_grid():
+    """"012털찍냥" binds 털찐냥 and "013월보냥" 뭘보냥, only in a grid's column."""
+    title, values_, _ = _GRIDS["12172498315"]
+    got = D.bind_weights(candle("12172498315"), [[v] for v in values_], title, D.PIECE_G["50003353"])
+    assert got[values_.index("털찐냥")]["g"] == 113 and got[values_.index("뭘보냥")]["g"] == 47
+    assert D._one_off("털찐냥", "012털찍냥") and not D._one_off("털찐냥", "012털찍놈") and not D._one_off("앉냥", "앉녕")
+    # a plain label (no column) one syllable off stays unbound
+    facts = {k: [] for k in D.KEYS}
+    facts["product_weights"] = [
+        {"image": 0, "row": 1, "quote": "중량:±113g", "g": 113, "label": ["012털찍냥", "중량:±113g"]},
+        {"image": 0, "row": 3, "quote": "중량:±47g", "g": 47, "label": ["013뭘보냥", "중량:±47g"]}]
+    got = D.bind_weights(facts, [["털찐냥"], ["뭘보냥"], ["펀치냥"]], "", D.PIECE_G["50003353"])
+    assert got is not None and got[0]["by"] == "unbound" and got[1]["g"] == 47
+
+
+def test_a_single_value_candle_row_is_no_column():
+    facts = candle("12641124305")                              # "무게-80g": one value, labelled as before
+    assert facts["product_weights"] and not any(f.get("column") or f.get("segment") for f in facts["product_weights"])
+    rows = ["001곰 / 002토끼", "중량:±23g / 중량:±32g / 중량:±40g"]     # cells above do not match the weight row's
+    got = D.read_rows([rows], piece_g=D.PIECE_G["50003353"])
+    assert not any(f.get("column") for f in got["product_weights"])
+
+
+# ---- a size's weight (2026-12-10, the Sculptural 100 review): a size list, a "Small" label, a column table ----------
+
+def test_a_candles_column_table_binds_each_wick():
+    """Honey Flamingo 8890681880's real sidecar: "[SINGLE WICK] / [MULTI WICK]" over "410g / 520g", a junk OCR row
+    "C / {" (0.52) between them; 싱글심지 is SINGLE WICK by its lead 싱글, 멀티심지 takes the other weight. Before,
+    the notice's "중량:410g520g" alone: none bound, both on the 140 g default."""
+    facts = candle("8890681880")
+    cols = [(f["segment"], f["g"], f["quote"]) for f in facts["product_weights"] if f.get("column")]
+    assert cols == [("[SINGLE WICK]", 410, "410g / 520g"), ("[MULTI WICK]", 520, "410g / 520g")]
+    got = D.bind_weights(facts, [["싱글심지"], ["멀티심지"]], "튜브스틱캔들 - 그린 / 싱글심지, 멀티심지", (20, 3000))
+    assert [(b["g"], b["by"]) for b in got] == [(410, "same_row"), (520, "row_default")]
+    assert D.names_value("싱글심지", "[SINGLE WICK]", short=True) == "translit"
+    assert D.names_value("싱글심지", "[SINGLE WICK]") is None             # a column's head cell only
+    assert D.names_value("멀티심지", "[SINGLE WICK]", short=True) is None
+
+
+def test_gram_cells_need_a_confident_head_of_words():
+    band = D.PIECE_G["50003353"]
+    rows = [("[SINGLE WICK] / [MULTI WICK]", 0.96), ("C / {", 0.52), ("410g / 520g", 0.94)]
+    assert [(f["segment"], f["g"]) for f in D.read_rows([rows], piece_g=band)["product_weights"]] == [
+        ("[SINGLE WICK]", 410), ("[MULTI WICK]", 520)]
+    for heads in ([("[SINGLE WICK] / [MULTI WICK]", 0.6), ("410g / 520g", 0.94)],        # an OCR doubt
+                  [("가 / 나 / 다", 0.96), ("410g / 520g", 0.94)],                       # three cells over two
+                  [("100g / 200g", 0.96), ("410g / 520g", 0.94)],                         # a weight row, no head
+                  [("SINGLE / MULTI", 0.96), ("이벤트", 0.96), ("안내", 0.96), ("410g / 520g", 0.94)]):  # 3 rows up
+        assert D.read_rows([heads], piece_g=band)["product_weights"] == []
+    assert D.read_rows([rows])["product_weights"] == []                     # no piece category: not read
+
+
+_SIZE_LISTS = {
+    # Pepe Mood 5142957966 (5972901517 the same page): a head, then each size's grams with no unit
+    "5142957966": (["캔들 중량 (±g)", "소 : 170", "중 : 290", "대 : 385"], ["소 (7x9cm)", "중 (7x13cm)", "대 (7x16cm)"],
+                   [170, 290, 385]),
+    "7911822648": (["중량 (±g)", "S : 65", "L : 180"], ["S", "L"], [65, 180]),
+    # Siwolhyang 3869193072: "용량 / 크기" is no head, each row has its unit
+    "3869193072": (["용량 / 크기", "소 / 약 75g / 약 3.2*12cm", "중 / 약125g / 약 4*13cm", "대 / 약 135g / 약 3.5*19cm"],
+                   ["소", "중", "대"], [75, 125, 135]),
+    # 4794763037: the size rows read by their sides before the grams (_PIECE_BY_SIZE), named by the size word
+    "4794763037": (["사이즈", "베이직 / 약 6*12cm / 250g", "소 / 약 8*10cm / 285g", "중 / 약 8*13cm / 410g",
+                    "대 / 약 8*16cm / 535g"], ["소", "중", "대", "베이직"], [285, 410, 535, 250]),
+}
+
+
+@pytest.mark.parametrize("pid", sorted(_SIZE_LISTS))
+def test_a_candles_size_list_binds_each_size(pid):
+    lines, sizes, want = _SIZE_LISTS[pid]
+    facts = D.read_rows([], None, lines, piece_g=D.PIECE_G["50003353"])
+    options = [[s, scent] for s in sizes for scent in ("피오니", "블랑쉬")]
+    got = D.bind_weights(facts, options, "캔들", (20, 3000), sizes=True)
+    assert [b["g"] for b in got] == [g for g in want for _ in range(2)]
+    assert all(b["by"] in ("same_row", "typed_label") for b in got)
+    plain = D.bind_weights(facts, options, "캔들", (20, 3000))           # without sizes (golf): no size is named
+    assert plain is None or any(b["g"] is None for b in plain)
+
+
+def test_a_small_large_label_binds_the_size_not_the_colour_captions():
+    """7579669680's typed text: the photo captions "레드" / "화이트" sit in the window over "Small"; every S takes
+    50 g, every L 130 g (before: L 레드 and L 화이트 50 g, the green ones unbound)."""
+    lines = ["레드", "화이트", "화이트", "모던하고 심플한 디자인이", "size", "Small", "지름 : 6.3cm 높이 : 8cm",
+             "중량 : 약 50g", "Large", "지름 : 9cm 높이 : 11.5cm", "중량 : 약 130g"]
+    facts = D.read_rows([], None, lines, piece_g=D.PIECE_G["50003353"])
+    options = [[s, c, "끌로에"] for s in ("S", "L") for c in ("레드", "그린", "화이트")]
+    got = D.bind_weights(facts, options, "심플 트리캔들", (20, 3000), sizes=True)
+    assert [b["g"] for b in got] == [50, 50, 50, 130, 130, 130]
+    assert {b["label"] for b in got} == {"Small", "Large"}
+
+
+def test_a_size_list_reads_nothing_it_should_not():
+    band = D.PIECE_G["50003353"]
+
+    def grams(lines):
+        return [(f["g"], f.get("segment")) for f in D.read_rows([], None, lines, piece_g=band)["product_weights"]]
+    assert grams(["용량", "소 / 약 18g", "대 / 약 35g"]) == []                 # 5868798497: 18 g out of the band
+    assert grams(["S : 1시간 이내", "소 : 지름 7 높이 9"]) == []
+    assert grams(["사이즈", "소 : 170", "중 : 290"]) == []                     # no unit and no weight head
+    assert grams(["캔들 중량 (±g)", "소 : 170", "안내", "중 : 290"]) == [(170, "소")]   # the list ends at "안내"
+    assert D.read_rows([], None, ["중량 (±g)", "S : 65"])["product_weights"] == []   # no piece category
+    # the guard for a set's parts stays (Siwolhyang 11282571442)
+    assert D._piece_grams("행운곰 / 약 50g", band, "중량", "행운부적 / 약 70g") == []
+
+
+def test_a_size_word_is_named_only_standing_alone():
+    assert D.size_word("소 (7x9cm)") == "소" and D.size_word("S사이즈") == "s" and D.size_word("XL") == "xl"
+    assert D.size_word("소나무") is None and D.size_word("Large") is None
+    assert D.names_value("중", "캔들 중량 (±g)", sizes=True) is None
+    assert D.names_value("대", "대한민국", sizes=True) is None
+    assert D.names_value("S", "S사이즈", sizes=True) == "size"
+    assert D.names_value("L", "Large", sizes=True) == "size"
+    assert D.names_value("소 (7x9cm)", "소 : 170", sizes=True) == "size"
+    assert D.names_value("S", "size", sizes=True) is None
+    assert D.names_value("L", "Large") is None                             # without sizes: as before
+
+
+@pytest.mark.parametrize("value, text", [
+    ("중", "배송 중 마찰로 인해 일부 채색이 벗겨지거나"), ("중", "·연소 중 용기가 뜨거워질 수 있으니"), ("중", "연소 중"),
+    ("중", "2중 포장"), ("중", "파손을 최소화 하기 위해 2중포장을"), ("S", "SOY WAX'S"), ("S", "WAX' S"),
+    ("M", "100% M"), ("M", "100%M"), ("M", "SOY 100% M / x"), ("대", "대한민국"), ("중", "캔들 중량 (±g)"),
+    ("S", "size")])
+def test_a_size_word_in_running_text_names_nothing(value, text):
+    """A short size word names its value only as a row or cell of its own or followed by ":", "/", "(", 사이즈,
+    size or a number with its unit (2026-12-10, the Sculptural 100 review)."""
+    assert D.names_value(value, text, sizes=True) is None
+
+
+@pytest.mark.parametrize("value, text", [
+    ("중", "중"), ("중", "중 : 290"), ("소 (7x9cm)", "소 (7x9cm)"), ("소", "소 / 약 75g"), ("S", "S사이즈"),
+    ("S", "S size 45g"), ("S", "S 65g"), ("대", "· 대"), ("S", "[S]"), ("S", "a / S / b"), ("L", "Large"),
+    ("M", "M(90)"), ("중", "캔들 중량 (±g) \n 중")])
+def test_a_size_word_standing_as_a_size_names_its_value(value, text):
+    assert D.names_value(value, text, sizes=True) == "size"
+
+
+@pytest.mark.parametrize("product_id", ["12665392988", "10091863282"])
+def test_a_real_pages_notice_names_no_size(product_id):
+    """Real sidecars (배송 중 마찰로, 연소 중 용기가, 2중포장을): no row names 소 / 중 / 대 / S / M / L / XL."""
+    from description_images import image_rows
+    with open(os.path.join(CANDLE_FIXTURES, f"{product_id}.json"), encoding="utf-8") as f:
+        rows = [t for img in image_rows(json.load(f)) for t in img]
+    assert any(re.search(r"배송 중|연소 중|2중", t) for t in rows)
+    assert not [t for t in rows for v in ("소", "중", "대", "S", "M", "L", "XL") if D.names_value(v, t, sizes=True)]
+
+
+def test_mokaras_whole_candle_and_wax_bind_no_weight():
+    """8824386665's "180g (확스중량 100g)": two weights bound to no variant, so the wax comes from the jar line
+    (jar_measures.sizes' labelled wax, 2026-12-10, the Sculptural 100 review)."""
+    assert D.distinct_weights(candle("8824386665")) == [100, 180]
+
+
+# ---- an axis of weights binds each variant by its own value; "23gX7" keeps its count (2026-12-10, the Sculptural
+# 100 review): Ein.D 7630803789, Honey Flamingo 8895581188, the guard 12282463203 -----------------------------------
+_EIND_SCENTS = ["나그참파", "그린화이트티", "다우니에이프릴", "라벤더", "레몬라벤더", "블랙체리", "일랑일랑", "제주비자",
+                "칵투스", "파인유칼립투스", "피톤치드", "하와이안피치"]
+_EIND_TITLE = "에인디 우드 심지 캔들 감성 소이캔들 향초 선물세트 나그참파 100g"
+
+
+def test_a_weight_axis_binds_each_variant_by_its_own_value():
+    """7630803789: a caption "LEMON LAVENDER" over "100g / 200g" in the 200 g row's label bound the 100 g lavenders
+    to 200 and the other scents' 200 g to the notice's 100; the size axis's own value is each variant's weight."""
+    options = [[s, sc] for s in ("100g", "200g") for sc in _EIND_SCENTS]
+    got = D.bind_weights(candle("7630803789"), options, _EIND_TITLE, (20, 3000), sizes=True)
+    assert got is not None
+    assert {(o[0], b["g"], b["by"]) for o, b in zip(options, got)} == {("100g", 100, "option_value"),
+                                                                       ("200g", 200, "option_value")}
+    assert got[options.index(["100g", "라벤더"])]["g"] == 100 and got[options.index(["200g", "나그참파"])]["g"] == 200
+    # golf (no sizes): the old path, the lavender caption still binds as before
+    old = D.bind_weights(candle("7630803789"), options, _EIND_TITLE, (20, 3000))
+    assert old is not None and all(b["by"] != "option_value" for b in old)
+
+
+def test_a_weight_axis_the_page_does_not_state_binds_nothing_by_value():
+    """A "300g" value no stated weight matches (synthetic facts): no option_value, the labels bind as before."""
+    facts = D.read_rows([], None, ["용량 / 100g / 200g"], piece_g=D.PIECE_G["50003353"])
+    assert D.distinct_weights(facts) == [100, 200]
+    options = [["100g", "a"], ["300g", "a"], ["100g", "b"], ["300g", "b"]]
+    got = D.bind_weights(facts, options, "캔들", (20, 3000), sizes=True)
+    assert got is None or all(b["by"] != "option_value" for b in got)
+    ok = D.bind_weights(facts, [["100g", "a"], ["200g", "a"], ["100g", "b"], ["200g", "b"]], "캔들", (20, 3000),
+                        sizes=True)                       # the same facts, every value stated: bound by value
+    assert ok is not None and [b["g"] for b in ok] == [100, 200, 100, 200] and ok[0]["by"] == "option_value"
+    one = [["100g", "a"], ["100g", "b"]]                  # one weight value: not an axis that varies
+    got = D.bind_weights(facts, one, "캔들", (20, 3000), sizes=True)
+    assert got is None or all(b["by"] != "option_value" for b in got)
+
+
+def test_piece_times_count_read_after_g_x():
+    """8895581188 "중량:23gX7개입" (three scents side by side): 161 g with its count 7 (transform: the 23 g piece of
+    a pack of 7); 12282463203's "30g×7개입" keeps its 210 and its count."""
+    ws = candle("8895581188")["product_weights"]
+    assert ws and all(f["g"] == 161 and f["times"] == 7 for f in ws)
+    assert any("중량:23gX7개입" in f["quote"] for f in ws)
+    assert {(f["g"], f.get("times")) for f in candle("12282463203")["product_weights"]} == {(210, 7)}
+
+
+def test_piece_grams_times_after_g():
+    band = D.PIECE_G["50003353"]
+    assert D._piece_grams("중량:23gX7개입", band) == [161]
+    assert D._piece_grams("중량:23gx7", band) == [161]
+    assert D._piece_grams_times("중량:23gX7개입", band) == [(161, 7)]
+    assert D._piece_grams("용량 / 60g x 2", band) == [120]                          # unchanged
+    assert D._piece_grams_times("무게-80g", band) == [(80, 1)]
+    assert D._piece_grams("중량:23gram", band) == [] and D._piece_grams("중량:230gxl", band) == []

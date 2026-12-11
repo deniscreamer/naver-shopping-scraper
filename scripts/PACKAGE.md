@@ -41,6 +41,7 @@ Flags and notes that ask for a look:
 | note `description_images_partial` | some images not read: `failed` (5xx / network), `gone` (4xx / not an image), `refused` (a hotlink block) | nothing; `failed` ones are read again at the next run of the stage |
 | note `measures_from_images` | fields stated in the images / typed text or composed, per variant count | nothing: information |
 | note `weights_bound` / `weights_unbound` | the stated weights bound per variant (count per weight and way) / variants left at the heaviest (`conflict`, `unbound`) | nothing: information (the owner decides any republish) |
+| note `set_parts_sum` | "N/M variants <sum> g (<picked_by>)": the variants whose set weighs its parts' sum; they leave `weights_bound` / `weights_unbound` (2026-12-10) | nothing: information |
 | `CategoryDefaultsMissing` | the category has no row in `category_measures.json` | write the row yourself (the agent's since 2026-11-26: ONBOARDING.md E1): [Category defaults](#category-defaults-category_measuresjson) |
 
 The stage's own exits (`description_images.py`): 0 done (the counts printed); 2 `stop:` the shop has no rules, or the
@@ -270,6 +271,7 @@ without one, apparel, binds nothing, so a model's "Weight : 52kg" opens nothing)
 
 | `bound.by` | the words | confidence | case |
 |---|---|---|---|
+| `option_value` | in a piece category (`sizes=True`, never golf), an axis whose every value is a weight the page states ("100g" / "200g"): each variant its own value's weight, before any label (2026-12-10, the Sculptural 100 review: Ein.D 7630803789's caption "LEMON LAVENDER" had bound its 100 g lavenders to 200) | 4 | Ein.D 7630803789, 7637756360 |
 | `same_row` | a row of two weights, each value's segment (the bracket after it, else the text before it; the text after it when only the row's tail names words, "무게 / 2.5kg 블랙 / 2.3kg 화이트"; both named: one fact, the heaviest) | 4 | Vessel 13454840028 "무게 / 약 3.8kg (DXR Black 약 3.4kg)"; YONEX 12952984359 "(J135)1.8kg, / ,(j120)1.7kg" |
 | `label_above` | the rows above it in its image, at most 8, never past the image's previous weight row nor above a spec header (상세스펙, 제품정보, Product Info) | 4 | PGM 10647003177 "컬러:블랙그레이" ... "중량:3.12kg"; Kolon 6817963449 |
 | `typed_label` | the same in the typed text | 4 | Titleist 7115158598 |
@@ -284,7 +286,11 @@ consonants (4 or more: 멀티 아이콘 카모 in "WINWIN MULTI ICON CAMO", 고�
 match inside a longer named value is dropped (Black inside DXR_Black); the variants named are cut to the values of
 another axis every named value occurs with (Keiro's "네이비 / 블랙 / 그레이" is the 7분할 bag's list). A comma list of
 values in a label of many rows ("type(앉은곰, 누운곰, 빙하(...))" above "앉은곰 / 가로 ... / 중량 : 약 35g") names none:
-the label's other rows name the weight's (Allure Room 5939619006, 2026-12-10; a list of one value a row stays). Never bound: a
+the label's other rows name the weight's (Allure Room 5939619006, 2026-12-10; a list of one value a row stays). A
+candle grid of designs side by side ("001소냥-1호 / 002소냥-2호 / 003소냥-3호" over "중량:±23g / 중량:±32g / 중량:±32g",
+Lemier 12172498315, 12172901116, 12172930680; 2026-12-10) binds each weight `same_row` by its column's cells; a whole
+bracket in the text names that value only ("014뚱냥(M)" not 뚱냥(L)), and in a column a name one Hangul syllable off
+(OCR "털찍냥") binds the one value of 3+ syllables no other column names. Never bound: a
 weight naming every variant or none; a variant named by two weights (`conflict`) or by none keeps today's heaviest,
 and the note `weights_unbound` says how many (5941086854 and PXG Woven 13204844211: none). The field carries `bound`
 {`by`, `label`, `weights`: every stated weight}; `how` "stated weight, bound to the variant"; the note `weights_bound`
@@ -753,7 +759,9 @@ category default's box of table version 28 or later (`WALLED_SINCE`: the item as
 side, `BOX_WALL_MM` 10) stacks the n pieces inside one set of walls, n x (side - 20 mm) + 20 mm (2026-11-28, the
 review: 13331021498's two tops in 50002796's 31 x 26 x 5 cm box are 31 x 26 x 8 cm, not 10; the insulated kind's
 10 cm becomes 18, not 20); an older default (50002793's 27, the shoes', the stand bag's) and a composed side are
-multiplied whole; a seller's packed weight is kept (raised to at least n x the product), his packed box is kept;
+multiplied whole; a seller's packed weight is kept (raised to at least n x the product), his packed box is kept
+(a notice's, or a description box under its "PACKAGE" label: `kind` packed, 2026-12-10; any other description box
+stacks as a side);
 each changed field carries `pack` {count, one}. Heal Creek 11146858238's soft cover: 1100 / 1400 g, 38 x 28 x 16
 cm. In a set row the
 package stays one set's and the variant's `pack.boxes` is n: `shop_pricing.quote` prices n boxes (5684497984's two
@@ -775,20 +783,42 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
 
 - **the seller's statement**: the notice's net weight ("생활화학제품 ... 표시사항(중량·용량·매수·크기): 1000g") is the
   product's when the variants differ only in colour, design or scent (`measures.COSMETIC_GROUP` 향 / scent; a number
-  that only numbers a value, "1.화이트", "특대필라 01-후레시에어", counts nothing: `VALUE_INDEX`);
+  that only numbers a value, "1.화이트", "특대필라 01-후레시에어", counts nothing: `VALUE_INDEX`;
+  a seller whose notice is a copied template gives none, `transform._NOTICE_TEMPLATE_CHANNELS`: AN.J's 20g / 100g on
+  every candle, 2026-12-10, the Sculptural 100 review: the category default, its description's weights still read);
 - **the description images**: `description_measures.PIECE_G` (Naver leaf -> the piece's band in grams) reads a gram
   weight under 무게 / 중량 / 용량 / weight / volume, by a size ("S size 45g", "SIZE ...cm/110g") or before the sizes
   ("150g / 폭5cm"), or alone under its label row ("Weight" over "320g 내외", "무게(g)" over "• 뽀글곰 ±155"; two
-  values under it are a set's parts: none; 2026-12-10, the Sculptural pilot); with no unit under the size row
-  ("Dimensions / 10 x 10 x 9 cm" over "Weight / 635": Vermeer; a golf shaft's "중량 / 95" has no size row over it),
+  values under it are a set's parts: none as the piece, their sum the set's below; 2026-12-10, the Sculptural pilot); with no unit under the size row
+  ("Dimensions / 10 x 10 x 9 cm" over "Weight / 635": Vermeer; a golf shaft's "중량 / 95" has no size row over it;
+  Vermeer's serif "g" read as a cell "8", "Weight / 351 / 8", is that row too and its weak "8" alone passes no
+  confidence gate: `_PIECE_BARE_G`, 2026-12-10, the Sculptural 100 review),
   after a name with or without the slash ("마멋캔들 52g 폭3.5cm", never "세트 300g 폭8cm"), after a "Size:" row's sides
-  ("Size: 지름 .. 높이8/125g"), under "캔들 중량 (±g)" (2026-12-10, the Sculptural 100 review); several weights the page does not bind to the variants (a set's parts, shapes, the brand's other
-  sizes) give none (`one_piece_weight`); "BOX SIZE a X b X c" is the package in any category;
+  ("Size: 지름 .. 높이8/125g"), under "캔들 중량 (±g)" (2026-12-10, the Sculptural 100 review); a size list gives
+  each size its grams, the size word its segment ("캔들 중량 (±g)" / "소 : 170" / "중 : 290", "용량 / 소 / 약 45g";
+  a list with a row out of the band, none: `_SIZE_ROW`), a row of gram cells its column heads' ("[SINGLE WICK] /
+  [MULTI WICK]" over "410g / 520g": `_gram_cells`), and in a piece category a size word names its option value
+  standing as a size ("소 :", "Small" over "중량 : 약 50g"; a short word 소 / 중 / 대 / S / M / L / XL only as a row
+  or cell of its own or before ":", "/", "(", 사이즈, size or a number with its unit, never after a letter, a digit,
+  an apostrophe or "%": never 중량, 대한민국, "배송 중 마찰로", "연소 중", "2중 포장", "SOY WAX'S", "100% M":
+  `_size_named`, `bind_weights(sizes=True)`, golf never;
+  2026-12-10, the Sculptural 100 review); "23gX7" counts its x before a digit (161 g, its `times` 7), and on a pack
+  of as many pieces its weight / count is the piece (`transform._pack_piece_facts`: Honey Flamingo 8895581188
+  "(7개입)", 23 g, so 161 / 221 g; a "30g×7개입" with no pack count keeps its 210 g; 2026-12-10, the Sculptural 100
+  review); several weights the page does not bind to the variants (a set's parts,
+  shapes, the brand's other sizes) give none (`one_piece_weight`); "BOX SIZE a X b X c" is the package in any category;
+  in a piece category a box row "a x b x c (mm)" alone under a row "PACKAGE" alone is the package as shipped (kind
+  packed: `pack_of` keeps it whole, a pack's pieces inside; Honey Flamingo 8895581188 138 x 81 x 40 mm for its 7
+  pieces; `_labelled_box`, 2026-12-10, the Sculptural 100 review);
 - **the kind's default**: a kind is also read from the product's spec rows (a kind's `spec` {label: pattern}: 형태:
   컨테이너형 says a jar its title may not), and from a contents line naming a seller's set of candles, in the typed
   description or the description images' text (`transform._CONTENTS_CANDLES`, PLACEMENT.md): its kind seller_set is the
   package's over the title's and the variant's (`current_defaults(..., contents_kind)`, 2026-12-07: Pepe Mood
-  11222645358, a bear and a tree candle a unit, had been boxed as one figural candle, 200 g a set);
+  11222645358, a bear and a tree candle a unit, had been boxed as one figural candle, 200 g a set), also a 구성 line
+  counting N >= 2 named candles ("오브제캔들 3종(큐브, 오각뿔, 계단) + ...": Raon Mood 6708429357 was boxed 130 x 80
+  x 80 as one figure with its 545 g sum; never "중 택1", never a count its names do not make; 2026-12-10, round 2 of
+  the Sculptural 100 review); a contents line whose own line or the line above names another listing ("선물세트로 구성한 제품도 있습니다", "함께 구매하면 좋은
+  상품") does not count (`_contents_candles`, 2026-12-10, the Sculptural 100 review: Pepe Mood 4566936876);
 - a jar names its vessel in the title in many ways (2026-12-08, table version 40, the Jar Candles sources' 616
   cards): glass, tin, canister, a jar's size (라지자, 미듐자, 스몰자), 텀블러, 컵캔들, 갈색병, a steel tin (스틸라운드),
   도자기, or a volume (ml, 온즈, oz: wax poured in a vessel); a small one (스몰자, 미니자, under 160 ml, up to 5 oz) is
@@ -826,6 +856,22 @@ weight beside a count of its own ("630g ... 1+1+1 총3개"; `_pack_piece_g`, nev
 that piece as its product weight and its package (`piece_from` variant_name or title), and `_packs` multiplies them;
 the title's one weight when nothing else states one (`piece_from: title`: "아이엠캔들 600g" 7444407686); a seller's set
 of named parts weighs their sum ("630g+스몰자 70g+컵캔들 150g" 9826059639: 850 g, `piece_from: title_sum`, raise only).
+Since 2026-12-10 (the Sculptural 100 review) a set whose page weighs each part (`description_measures.set_parts`:
+"무게(g) / • 강아지 ±90 / • 미니큐브 ±35", "만세곰 / ...중량:39g", a heading over "... / 무게 45g", "개당54g"; round 2:
+"크기 :산타 캔들 지름 ±5 x 9.5/55g", "[일하기 싫은 루돌프] / 가로7.5cm.. / 무게-35g", never a run beside a part sized
+and not weighed, "[석고받침]") weighs the sum of the parts it holds (`transform._parts_sum`, `piece_from:
+parts_sum`, `parts.set_parts`, `picked_by`): the pieces the variant's "A+B", the title's "+" chain or a 구성 line name
+(each its exact name first, two sizes of one candle the variant's: 7300866710 "(소)"), else for a seller's set the
+table of its "N종 세트" / "2p SET" count, every part when no variant names one and the set counts none (a "2종
+세트" over three parts sums nothing), or "개당" x the count. A stated product weight above the sum stays. A complete
+sum is no part: its package (sum + a seller's set's 150 g packing) lowers the default too; one shape sold per variant
+(8472675746) sums nothing. The note `set_parts_sum` ("100/100 variants 110 g (count)") says it, and the summed
+variants leave `weights_bound` / `weights_unbound` (7927964854 had said "45 x72 title_model, 65 x28" over its 110 g).
+At the change (rounds 1 and 2, counted per variant on a clone against the prepared state before them) 25 products
+moved, 718 variants: 22 products / 700 variants lighter (400 g -> 195-340 g), 3 products / 18 variants heavier
+(6708429357 200 -> 545 g, 10 variants, now boxed 170 x 150 x 100 and placed in Gifts; 12256725771 400 -> 410 g, 7;
+4564330932 400 -> 585 g, 1). In the store: 23 published (20 active, 3 drafts: 10609540789, 11282571442,
+12256725771), 1 withdrawn (12253799863), 1 not in the store (4564330932): not resent, the owner decides.
 At the change 3 live products moved (9718342214 by its title's 630 g, 4826013542's 2-pack, 7738693152's "60g 2개"
 now a pack): not resent, the owner decides. The sides stay the
 kind's. At the change, 53 live products: 49 lighter (a 50 g candle 110 g), 4 heavier; 2 prices fell
@@ -853,8 +899,21 @@ line of the description or its images that states the jar's size ("폭8.5cm 높�
 "가로7cmx높이13cm", "6.7*3.5cm"), its weight beside it the wax when nothing else states one (`piece_from`
 variant_oz / title_oz / jar_size_line); of several sizes on a page the one beside this wax. Limits
 (`vessel.limits`): a wax outside 30-1500 g is not used (the default stays); a size outside 40-160 mm across or
-25-250 mm high, or one the wax cannot fit or fills under a quarter of, or a line of a bag or a box (three numbers,
-쇼핑백, 박스), is not the jar's: the shape then; a package over 2.5 kg keeps its number and carries the flag
+25-250 mm high, or one the wax cannot fit or fills under a fifth of, or a line of a bag or a box (three numbers,
+쇼핑백, 박스), is not the jar's: the shape then; one square triple a x a x b on a line is the jar's own size, and a
+wax the line labels (왁스중량, the OCR's 확스) is its wax (M_OBJET.STORY's "가로*세로*높이 (8 x 8 x 6cm) / 180g
+(확스중량 100g)", 8824386665; a thick plaster cup fills about 23 % of its 9 cm cube, 11323404314; 2026-12-10, the
+Sculptural 100 review). When that line also states the whole candle's weight ("180g (확스중량 100g)", "240g(용기포함)
+왁스중량120g", "470g(용기포함)왁스중량250g"), the product weight is the whole, the vessel the whole less the wax and the
+package the whole + the kind's packing (180 / 280, 240 / 340, 470 / 570 g; `jar_measures.stated_whole`,
+`parts.whole_g`; one label and one other weight on the line, the whole above the wax, one such pair on the page, never
+a set's parts); the wax + the class's estimated vessel only when no whole is stated (round 2 of the review, was 205 /
+305, 234 / 334, 422 / 522). A unit-less square triple on a line labelled as a size (size, 사이즈, 크기, 가로*세로:
+"size/중량 / 다육이_가로*세로*높이 8*8*8 (확스 100g)", 11751482064) is the jar's in cm, kept only inside the limits
+above (`_BARE_TRIPLE`); never a range ("14*14 * 22~31cm", a warmer's stand), a 가로*세로*폭 (a bag) or a triple
+under its box's label row ("BOX SIZE" / "15cm x 15cm x 10cm"). A row naming its design before "_" (다육이_ /
+선인장_) is the jar of the variant naming that design only, a variant naming none takes none of them (round 2:
+11751482064's 선인장 variants had taken the 다육이's 8 cm jar as the page's one size; they keep the shape); a package over 2.5 kg keeps its number and carries the flag
 `jar_heavy` to look at; a wax outside the limits keeps the kind's own packing and its raise (a 2 kg candle is never
 left at 750 g). 세로 is the height only where no 높이 is written (가로 x 세로 x 높이: a depth). A jar size word is a
 word of its own (미니자, 라지자캔들; never 미니 자몽, 라지 자스민). A seller's set of named parts weighs each part in the
@@ -884,7 +943,9 @@ field's since 2026-11-10: a product's size, the bag's length, mouth and sides (t
 The package notes (they never hold a product):
 `measures_from_images` (fields no longer today's: stated in the images or the typed text, or composed; per variant count),
 `weights_bound` / `weights_unbound` (the stated weights bound per variant / variants left at the heaviest: [Stated
-weights bound to the variants](#category-defaults-category_measuresjson)), `description_images_missing` (switch on, no
+weights bound to the variants](#category-defaults-category_measuresjson)), `set_parts_sum` (the variants whose set
+weighs its parts' sum; they leave `weights_bound` / `weights_unbound`: [One piece, the source of the
+sets](#one-piece-the-source-of-the-sets-2026-12-06-candles-50003353)), `description_images_missing` (switch on, no
 sidecar; never holds), `description_images_stale` (the sidecar was read from other links, an older collection:
 not used; run the stage again).
 
