@@ -431,6 +431,9 @@ surfaces.
 - The brand product page is server-rendered (`__PRELOADED_STATE__`); an
   unknown product has its own title. -> `naver_shopping.fetch` module
   docstring (BRAND PDP), `fetch.NO_PRODUCT_TITLE`.
+- 2026-12-11: the brand product page carries the product in `__QUERY_STATE__`
+  (query `simpleProduct/forDetailPage`), not `simpleProductForDetailPage`.
+  -> `parsers._detail_query`.
 
 ### 13.3 Store backend `brand.naver.com/n/*` (box): the product record
 

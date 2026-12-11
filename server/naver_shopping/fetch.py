@@ -23,7 +23,8 @@ interactive verification (HTTP 405/490), a login redirect (nid.naver.com) or a
                2026-11-24: /best redirected to login too, for every store
                (api._product_store falls back to a product page's record).
   * BRAND PDP  GET brand.naver.com/<slug>/products/<id> — server-rendered
-               (window.__PRELOADED_STATE__.simpleProductForDetailPage).
+               (window.__PRELOADED_STATE__.simpleProductForDetailPage; since
+               2026-12-11 __QUERY_STATE__, parsers._detail_query).
   * DATALAB    POST datalab.naver.com/shoppingInsight/*.naver — open JSON.
   * BOX        in-page fetch() on a parked brand.naver.com page
                (recipes/naver_shopping.py): the store backend

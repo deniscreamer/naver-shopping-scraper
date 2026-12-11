@@ -239,6 +239,18 @@ def test_brand_product_page():
     assert P.parse_brand_product_page("<html></html>", "x") is None
 
 
+def test_brand_product_page_from_query_state():
+    """Probed 2026-12-11 (smnovella/8595938334): the product is no longer in __PRELOADED_STATE__
+    .simpleProductForDetailPage but in the __QUERY_STATE__ query ["simpleProduct", "forDetailPage", ...]."""
+    html = fixture("brand_product_smnovella_query_state.html")
+    assert not P.parse_state(html).get("simpleProductForDetailPage")
+    page = P.parse_brand_product_page(html, "smnovella")
+    assert page["store"]["uid"] == "2sWDzJYFWwlFJYdyGrIlb" and page["store"]["merchant_id"] == "510809260"
+    assert page["product"]["id"] == "8595938334" and page["product"]["origin_product_id"] == "8554950706"
+    assert page["product"]["link"] == "https://brand.naver.com/smnovella/products/8595938334"
+    assert page["product"]["pricing"]["discounted_price"] == 50350
+
+
 def test_validation():
     v = P.parse_validation(fixture("box_validation.json"))
     assert v["status"] == "SALE" and v["stock_quantity"] > 0

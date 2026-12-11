@@ -509,11 +509,24 @@ def parse_simple_product(sp, slug=None, is_brand=False):
     }
 
 
+def _detail_query(page_html):
+    """Probed 2026-12-11 (smnovella/8595938334, drbrian/4685898105): the brand product page no longer fills
+    __PRELOADED_STATE__.simpleProductForDetailPage (absent; `product` has every key null); the product is the data of
+    the __QUERY_STATE__ query keyed ["simpleProduct", "forDetailPage", <channelUid>, <id>, ...], the same record."""
+    for query in _list(parse_state(page_html, _QUERY_STATE_RE).get("queries")):
+        key = _list(_dict(query).get("queryKey"))
+        if key[:2] == ["simpleProduct", "forDetailPage"]:
+            data = _dict(_dict(_dict(query).get("state")).get("data"))
+            if data.get("id"):
+                return data
+    return {}
+
+
 def parse_brand_product_page(page_html, slug):
     """brand.naver.com/<slug>/products/<id> -> {store, product} or None when
     the state carries no product (the page is a shell / unknown product)."""
     state = parse_state(page_html)
-    sp = _dict(state.get("simpleProductForDetailPage"))
+    sp = _dict(state.get("simpleProductForDetailPage")) or _detail_query(page_html)
     channel = _dict(state.get("channel"))
     if not sp.get("id") or not channel.get("channelUid"):
         return None
