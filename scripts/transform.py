@@ -2664,7 +2664,12 @@ def _set_sources(title: str, t: str, lines: list[str]) -> list[list[str]]:
         out.append([segs[0][-14:], *segs[1:-1], segs[-1][:14]])
     for k, line in enumerate(lines):
         if _SET_PLUS.search(line) and ("구성" in line[:line.find("+")] or k and lines[k - 1].strip() == "구성"):
-            out.append(_set_pieces(line.split("구성", 1)[-1] if "구성" in line[:line.find("+")] else line))
+            text = line.split("구성", 1)[-1] if "구성" in line[:line.find("+")] else line
+            # the whole chain in brackets after a head word: "구성 : 웨딩캔들 (신랑+신부+박스포장)" (11626285975, 2026-12-12)
+            inner = re.search(r"[(（]([^()（）]*\+[^()（）]*)[)）]", text)
+            if inner and "+" not in text[:inner.start()] + text[inner.end():]:
+                text = inner.group(1)
+            out.append(_set_pieces(text))
             break
     return out
 
@@ -2739,6 +2744,14 @@ def _parts_sum(kind_name: str, title: str, t: str, texts: list[str], lines: list
         # only when the count matches the set, 2026-12-10, the Sculptural 100 review)
         if len(weights) == 1 and not _sizes_of_one(tables[0]) and not count:
             return sum(p["g"] for p in tables[0]), tables[0], "every_part"
+    if not tables and count is None and len(found["each"]) == 1:
+        # no "N종 세트": the contents line's candles ("구성" / "꼬마 눈사람캔들 + 동글 트리캔들 + 선물박스포장" under
+        # "용량" / "캔들 각 약 60g": two, Siwolhyang 11088527517, 2026-12-12); every piece not an accessory names a candle
+        lined = _set_sources("", "", lines)
+        pieces = [p for p in (lined[0] if lined else []) if not _SET_ACCESSORY.search(p)]
+        if len(pieces) >= 2 and all(re.search(r"캔들|candle", p, re.I) for p in pieces) \
+                and len({_set_norm(p) for p in pieces}) == len(pieces):
+            count = len(pieces)
     if not tables and count and len(found["each"]) == 1:
         g = found["each"][0]
         return g * count, [{"name": f"each of {count}", "g": g, "quote": f"개당{g:g}g"}] * count, "each"

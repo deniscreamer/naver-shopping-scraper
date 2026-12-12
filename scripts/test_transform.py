@@ -3682,3 +3682,14 @@ def test_a_small_candle_weight_counts_alone_never_beside_a_heavier_one_nor_in_a_
     assert transform._small_left(w(15), "seller_set")["product_weights"] == []
     assert [f["g"] for f in transform._small_left(w(16, 73), "seller_set")["product_weights"]] == [73]
     assert [f["g"] for f in transform._small_left(w(45), "taper")["product_weights"]] == [45]
+
+
+def test_a_set_s_parts_from_its_contents_line():
+    """2026-12-12: "캔들 각 약 60g" x the contents line's two candles; a chain in brackets after a head word."""
+    found = {"tables": [], "each": [60.0]}
+    lines = ["구성", "꼬마 눈사람캔들 + 동글 트리캔들 + 선물박스포장"]
+    got = transform._parts_sum("seller_set", "트리캔들 세트", "그린 / 피오니", ["그린 / 피오니"], lines, found)
+    assert got and got[0] == 120 and got[2] == "each"
+    assert transform._parts_sum("seller_set", "트리캔들 세트", "", [""], ["구성", "트리캔들 + 글라스돔"], found) is None
+    assert transform._set_sources("", "", ["구성 : 웨딩캔들 (신랑+신부+박스포장)"]) == [["신랑", "신부", "박스포장"]]
+    assert transform._set_sources("", "", ["구성 : 캔들 (대) + 받침"]) == [[": 캔들 (대)", "받침"]]   # unchanged

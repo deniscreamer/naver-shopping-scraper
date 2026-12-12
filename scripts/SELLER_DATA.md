@@ -366,8 +366,10 @@ Code: `transform.options_and_variants`.
   5938603216); a note after the value "약 15g (1구,용기제외)" (4587999717, six of them 90 g); a tolerance "(±10g)" is no
   weight, a bare "±23g" is (Lemier). A 10-19 g weight beside a heavier one is a mini size or a part ("약 50g" and a
   mini's "약 10g", 7520296232), and a seller's set's is one of its parts ("중량 : 약 15g" of 9755209294's two tealights):
-  `transform._small_left`. Still on the default: sets whose parts' grams the set-parts sum misses ("용량 / 캔들 각 약
-  10g" 11084181140, "산타캔들 / 약 45g" 4688327844, "[ 무게 ] 60g" over a bride 28 g + groom 25 g 11626285975).
+  `transform._small_left`. Sets summed from their parts (the same day): a part's qualifier in brackets, "트리캔들(5단)
+  / 약 40g" beside "산타캔들 / 약 45g" (Siwolhyang 4688327844, 6010073181, 6010077500; never "(소)", "(2개)", "(100g)");
+  "용량" over "캔들 각 약 60g" times the contents line's candles ("꼬마 눈사람캔들 + 동글 트리캔들 + 선물박스포장": 120 g,
+  11088527517, 11084181140); a contents chain in brackets, "구성 : 웨딩캔들 (신랑+신부+박스포장)" (11626285975, 53 g).
 - Tapers, Pillars & Tealights, the pilot of 30 (2026-12-12, job chouxcandles-50003353-20261212T112312Z, 29
   published as drafts, 1 not taken, 1 held: Allure Room 9755209294, a 2025 New Year design):
   - counts after the candle's word: Pepe Mood "티라이트 소이 캔들 6구 세트", Allure Room "티라이트 4구", Yankee

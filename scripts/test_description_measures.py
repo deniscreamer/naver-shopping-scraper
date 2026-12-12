@@ -2703,3 +2703,16 @@ def test_a_tolerance_in_brackets_is_no_weight_and_a_bare_plus_minus_is():
     band = D.PIECE_G["50003353"]
     assert D._piece_grams("지름5.8cm,높이10cm, 중량210g (±10g)", band) == [210]      # Honey Flamingo 13229236151
     assert D._piece_grams("중량:±23g / 중량:±32g / 중량:±32g", band) == [23, 32, 32]   # Lemier 12172498315
+
+
+def test_a_set_part_s_qualifier_in_brackets_and_each_after_the_candle_word():
+    """2026-12-12, the Tapers pilot's sets (Siwolhyang 4688327844, 11088527517)."""
+    band = D.PIECE_G["50003353"]
+    got = D.set_parts(["용량", "산타캔들 / 약 45g", "트리캔들(5단) / 약 40g", "크기"], band)["tables"]
+    assert [[(p["name"], p["g"]) for p in t] for t in got] == [[("산타캔들", 45), ("트리캔들", 40)]]
+    for row in ("통통 트리캔들(소) / 50g", "캔들(2개) / 80g", "캔들 (100g) / 90g", "트리캔들(5단) / 약 40ml"):
+        assert D._PART_ROW.match(row) is None, row          # a size, a count, a unit, ml
+    assert D.set_parts(["용량", "캔들 각 약 60g", "크기"], band)["each"] == [60]
+    assert D.set_parts(["캔들 각 약 60g"], band)["each"] == []                 # no weight label above
+    assert D.set_parts(["용량", "사각 캔들 각 60g"], band)["each"] == []
+    assert D.set_parts(["용량", "캔들 각 약 10~15g"], band)["each"] == []

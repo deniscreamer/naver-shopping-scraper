@@ -793,7 +793,12 @@ def one_piece_weight(facts: dict[str, Any]) -> dict[str, Any]:
 _PART_HEAD = re.compile(r"^\s*[\[(]?\s*(?:캔들|제품|상품)?\s*(?:무\s*게|중\s*량|용\s*량|weight)\s*"
                         r"(?:[(（]\s*±?\s*g\s*[)）])?\s*[\])]?\s*[:：]?\s*$", re.I)
 _PART_NAME = r"([^\d:：/|\-±~()（）]{1,20}?)"
-_PART_ROW = re.compile(r"^\s*[•·*\-]?\s*" + _PART_NAME + r"\s*[:：/\-]?\s*(?:±|약)?\s*(\d{2,4}(?:\.\d)?)\s*(?:g|그램)?"
+# a part's qualifier in brackets after its name, "트리캔들(5단) / 약 40g" (Siwolhyang 4688327844, 2026-12-12): out of the
+# name; never a size ("(소)", "(L)": the variant picks by it), a count or a unit ("(2개)", "(100g)", "(6mm)")
+_PART_QUALIFIER = (r"(?:\s*[(（](?![^()（）]*(?:\d\s*(?:개|입|p|pcs|ea|g|ml|mm|cm)|세트|셋트|set))(?!\s*(?:소|중|대|미니|빅|[SML])\s*[)）])"
+                   r"[^()（）]{1,8}[)）])?")
+_PART_ROW = re.compile(r"^\s*[•·*\-]?\s*" + _PART_NAME + _PART_QUALIFIER
+                       + r"\s*[:：/\-]?\s*(?:±|약)?\s*(\d{2,4}(?:\.\d)?)\s*(?:g|그램)?"
                        r"\s*(?:내외|정도|가량)?\s*$", re.I)
 _PART_NAME_ROW = re.compile(r"^\s*[•·*\-]?\s*([^\d]{2,20}?)\s*$")
 _PART_VALUE_ROW = re.compile(r"^\s*(?:±|약)?\s*(\d{2,4}(?:\.\d)?)\s*(?:g|그램)\s*(?:내외|정도|가량)?\s*$", re.I)
@@ -826,6 +831,9 @@ _PART_SIZE_ROW = re.compile(r"\d\s*(?:cm|mm)", re.I)
 _PART_LABEL = re.compile(r"무\s*게|중\s*량|용\s*량|크기|사이즈|규격|치수|가로|세로|높이|폭|지름|직경|소재|성분|구성|"
                          r"연소|원산지|제조|주의|안내|참고|weight|size|volume|material|color|컬러|색상", re.I)
 _EACH_G = re.compile(r"개당\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g(?![a-z])", re.I)
+# "각" (each) after the candle word, under a 용량 / 무게 / 중량 label: "용량" over "캔들 각 약 60g" (Siwolhyang 11088527517,
+# 11084181140, 2026-12-12); never inside a word (사각, 라이각), a range, ml or mm
+_EACH_GAK = re.compile(r"^\s*(?:캔들|candle)\s*각\s*(?:약\s*)?(\d{2,4}(?:\.\d)?)\s*g(?![a-z])(?!\s*[~\-])\s*$", re.I)
 PART_GAP = 8          # a heading over its weight row: the next part's heading at most this many rows on
 
 
@@ -919,6 +927,8 @@ def set_parts(lines: list[str], band: tuple[float, float]) -> dict[str, Any]:
                 run = []
                 first = found[k + 1][0] if k + 1 < len(found) else 0
     each = [g for r in rows for m in _EACH_G.finditer(r) if _in(g := _num(m.group(1)), band)]
+    each += [g for k, r in enumerate(rows) if k and _PART_HEAD.match(rows[k - 1]) and (m := _EACH_GAK.match(r))
+             and _in(g := _num(m.group(1)), band)]
     return {"tables": tables, "each": list(dict.fromkeys(each))}
 
 
