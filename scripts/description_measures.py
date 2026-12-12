@@ -584,16 +584,21 @@ G_HEADER_ROWS = 3
 # shop_pricing.CHOUX_HOME_SCENTS): a 3-15 g paper tag or sachet to a 400 g potpourri box, so 2-1500 g (the rows'
 # plausible product band in category_measures.json); a wax tablet's and a refill's own grams count there
 # (transform._OWN_G_NOT_SCENT); the title's and the variant's one-digit grams too (transform._OWN_G_SCENT).
-PIECE_G: dict[str, tuple[float, float]] = {"50003353": (20, 3000),
+# 2026-12-12 (the Tapers pilot's weights): from 10 g, the row's plausible product floor (category_measures.json) and
+# the tealight kind's low; a mini candle "용량" over "약 10g" (Siwolhyang 11084084220), a tealight "중량 : 약 15g"
+# (9755209294), a 소 taper "소 / 약 18g" beside its 대 "약 35g" (5868798497) were refused under the old 20
+PIECE_G: dict[str, tuple[float, float]] = {"50003353": (10, 3000),
                                            # candle holders, plates, trays (2026-12-11, A1: a 5 g coaster
                                            # to a 3 kg brass candelabra; sold in sets of one piece)
                                            "50003354": (5, 3000),
                                            **{leaf: (2, 1500) for leaf in ("50003356", "50000968", "50003357",
                                                                           "50002677", "50002682", "50006997")}}
 _PIECE_LABEL = re.compile(r"무\s*게|중\s*량|용\s*량|(?<![a-z])(?:weight|volume)(?![a-z])", re.I)
+# not a tolerance in brackets, "중량210g (±10g)" (Honey Flamingo 13229236151, 2026-12-12); a bare "±23g" is about 23 g
+# (Lemier 12172498315)
 # an x right after the g with a digit after it is the count ("중량:23gX7개입", "23gx7": Honey Flamingo 8895581188, 2026-12-10,
 # the Sculptural 100 review); the fact keeps its `times` (read_rows), so a pack of as many pieces reads its piece
-_PIECE_VALUES = re.compile(r"(?<![\d.~])(\d{1,4}(?:\.\d)?(?:\s*/\s*\d{1,4}(?:\.\d)?)*)\s*(?:g|그램)(?![a-wyz]|x(?!\s*\d))"
+_PIECE_VALUES = re.compile(r"(?<![\d.~])(?<![(（]±)(?<![(（]\s±)(\d{1,4}(?:\.\d)?(?:\s*/\s*\d{1,4}(?:\.\d)?)*)\s*(?:g|그램)(?![a-wyz]|x(?!\s*\d))"
                            r"(?:\s*[x×*]\s*(\d{1,2})(?!\s*(?:\d|cm|mm|g)))?", re.I)
 # or after a "Size:" row's unitless sides ("Size: 지름8/높이8/125g", 11678253813, 2026-12-10)
 _PIECE_BY_SIZE = re.compile(r"(?:(?<![a-z])(?:[sml]\s*)?size\s*|(?:cm|mm)\s*/\s*|(?<![a-z])size\s*[:：][^/]{0,40}/\s*)"
@@ -603,7 +608,9 @@ _PIECE_BEFORE_SIZE = re.compile(r"^(?![^\d/]*(?:세트|셋트|set))[^\d/]{0,16}?
 # a weight's label alone over its value: "Weight" over "320g 내외" (NOO 416710467, the Sculptural pilot 2026-12-10),
 # a table's head "무게(g)" over "• 뽀글곰 ±155" (Raon Mood 8483705288)
 # "캔들 중량 (±g)" (Pepe Mood 4251049694, 5142957966, 2026-12-10)
-_PIECE_HEAD = re.compile(r"^\s*(?:캔들|제품|상품)?\s*(?:무\s*게|중\s*량|weight)\s*(?:[(（]\s*±?\s*g\s*[)）])?\s*[:：]?\s*$", re.I)
+# a label in brackets, "[ 무게 ]" over "45g" (Dear My Candle 10840740120, 5938603216, 2026-12-12)
+_PIECE_HEAD = re.compile(r"^\s*[\[【]?\s*(?:캔들|제품|상품)?\s*(?:무\s*게|중\s*량|weight)\s*(?:[(（]\s*±?\s*g\s*[)）])?\s*[\]】]?"
+                         r"\s*[:：]?\s*$", re.I)
 # a weight with no unit beside its label, under the size row ("Dimensions / 10 x 10 x 9 cm" over "Weight / 635":
 # Vermeer 8581301025, 8581318530, 8581303898, 2026-12-10); a golf shaft's "중량 / 95" has no size row over it
 _PIECE_BARE = re.compile(r"^\s*(?:무\s*게|중\s*량|weight)\s*[/:：|]\s*(?:약\s*)?(\d{2,3}(?:\.\d)?)\s*$", re.I)
@@ -612,7 +619,9 @@ _PIECE_BARE = re.compile(r"^\s*(?:무\s*게|중\s*량|weight)\s*[/:：|]\s*(?:�
 # (0.781, 0.568); the label and the digits read 0.998/0.997 and 0.998/1.0 in the same engine's cells on the cached
 # images. Only this shape, under a size row, passes read_rows' confidence gate (PIECE_G: candles only, never golf)
 _PIECE_BARE_G = re.compile(r"^\s*weight\s*/\s*(\d{3})\s*/\s*8\s*$", re.I)
-_PIECE_UNDER = re.compile(r"^[^\d]{0,12}?(?:±|약)?\s*(\d{1,4}(?:\.\d)?)\s*(?:g|그램)?\s*(?:내외|정도|가량|전후)?\s*$", re.I)
+# and a note in brackets after the value, "약 15g (1구,용기제외)" (one tealight without its cup, 4587999717, 2026-12-12)
+_PIECE_UNDER = re.compile(r"^[^\d]{0,12}?(?:±|약)?\s*(\d{1,4}(?:\.\d)?)\s*(?:g|그램)?\s*(?:내외|정도|가량|전후)?"
+                          r"\s*(?:[(（][^()（）]{1,12}[)）])?\s*$", re.I)
 # "용량" alone over "약 45g" (2026-12-11, the Gifts pilot review: Siwolhyang 11635666303's typed 컬러 / 용량 / 크기 /
 # 성분 / 구성 block, each label on its own line over its value): a volume label gives a weight only with its "g"
 # (a 용량 is often ml); one value under it, as under _PIECE_HEAD

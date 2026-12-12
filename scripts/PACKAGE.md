@@ -797,7 +797,8 @@ weight of n pieces from it; each set variant keeps that piece in `set.unit_packa
   that only numbers a value, "1.화이트", "특대필라 01-후레시에어", counts nothing: `VALUE_INDEX`;
   a seller whose notice is a copied template gives none, `transform._NOTICE_TEMPLATE_CHANNELS`: AN.J's 20g / 100g on
   every candle, 2026-12-10, the Sculptural 100 review: the category default, its description's weights still read);
-- **the description images**: `description_measures.PIECE_G` (Naver leaf -> the piece's band in grams) reads a gram
+- **the description images**: `description_measures.PIECE_G` (Naver leaf -> the piece's band in grams; candles
+  10-3000 g since 2026-12-12, a 10-19 g weight only alone and never a seller's set's: `transform._small_left`) reads a gram
   weight under 무게 / 중량 / 용량 / weight / volume, by a size ("S size 45g", "SIZE ...cm/110g") or before the sizes
   ("150g / 폭5cm"), or alone under its label row ("Weight" over "320g 내외", "무게(g)" over "• 뽀글곰 ±155"; two
   values under it are a set's parts: none as the piece, their sum the set's below; 2026-12-10, the Sculptural pilot); with no unit under the size row

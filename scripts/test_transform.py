@@ -2855,12 +2855,13 @@ def test_a_candle_sizes_stated_weight_is_bound_to_each_size(pid, want, note):
     assert "weights_unbound" not in {n["code"] for n in p["notes"]}
 
 
-def test_a_size_list_out_of_the_band_stays_on_the_default():
-    """5868798497: "용량" / "소 / 약 18g" / "대 / 약 35g": 18 g is under a piece's 20 g, the list is read not at all
-    (소 never takes 대's 35 g); every variant keeps the category default."""
+def test_a_size_list_binds_each_size_from_10_g():
+    """5868798497: "용량" / "소 / 약 18g" / "대 / 약 35g": under the old 20 g floor the list was read not at all and
+    every variant kept the default; from 10 g (2026-12-12) each size takes its own (소 never takes 대's 35 g)."""
     p = _choux_real("5868798497", paid=True)
-    assert {v["package"]["product_weight_g"]["source"] for v in p["product"]["variants"]} == {"category_default"}
-    assert not {"weights_bound", "weights_unbound"} & {n["code"] for n in p["notes"]}
+    got = {(v["options_ko"][0], v["package"]["product_weight_g"]["value"]["min"]) for v in p["product"]["variants"]}
+    assert got == {("소", 18), ("대", 35)}
+    assert "weights_bound" in {n["code"] for n in p["notes"]}
 
 
 # ---- a seller's notice that is a template (2026-12-10, the Sculptural 100 review): AN.J (channel 100242545) writes
@@ -3670,3 +3671,14 @@ def test_a_holders_diameter_alone_never_shrinks_its_box():
         pk = v["package"]
         assert [package_number(pk[f]) for f in ("package_length_mm", "package_width_mm", "package_height_mm",
                                                  "package_weight_g")] == [170, 110, 100, 380]
+
+
+def test_a_small_candle_weight_counts_alone_never_beside_a_heavier_one_nor_in_a_set():
+    """2026-12-12: from 10 g (PIECE_G), a 10-19 g weight is the product's only when nothing heavier is stated
+    beside it, and never a seller's set's (one of its parts)."""
+    w = lambda *gs: {"product_weights": [{"g": g, "quote": f"{g}g"} for g in gs]}
+    assert [f["g"] for f in transform._small_left(w(10, 50), "tree")["product_weights"]] == [50]
+    assert [f["g"] for f in transform._small_left(w(15), "tealight")["product_weights"]] == [15]
+    assert transform._small_left(w(15), "seller_set")["product_weights"] == []
+    assert [f["g"] for f in transform._small_left(w(16, 73), "seller_set")["product_weights"]] == [73]
+    assert [f["g"] for f in transform._small_left(w(45), "taper")["product_weights"]] == [45]

@@ -3233,7 +3233,9 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
             {**facts, "product_weights": [{**b["fact"], "g": b["g"]}],
              "bound": {key: b[key] for key in ("by", "label", "weights", "confidence")}}
         if str(category_id) in PIECE_G and facts_v is facts:
-            facts_v = one_piece_weight(facts)        # several weights not bound: parts, shapes, other sizes
+            if str(category_id) in CANDLE_SIZES:     # a 10-19 g candle's weight (SMALL_PIECE_G)
+                facts_v = _small_left(facts, (v.get("package") or {}).get("package_length_mm", {}).get("kind"))
+            facts_v = one_piece_weight(facts_v)      # several weights not bound: parts, shapes, other sizes
         if str(category_id) in PIECE_G:
             facts_v = _pack_piece_facts(facts_v, row, title, v, alone=len(ov["variants"]) == 1)
         weight_band = count_band(row, counts.get(id(v)))
@@ -3403,6 +3405,21 @@ def _holder_size_box(ov: dict[str, Any], lines: list[str], candle: bool = False,
                          "quote": size["quote"][:200],
                          "compared": {"value": f.get("central"), "source": "category_default", "confidence": 1}}
         v["package"] = pkg
+
+
+# a weight under 20 g (2026-12-12, the Tapers pilot's weights: PIECE_G's floor went from 20 to 10 for a mini candle's
+# "약 10g", a tealight's "중량 : 약 15g") is the product's only when nothing heavier is stated beside it: "중량 : 약 50g"
+# and a mini size's "약 10g" (7520296232), "신랑16g 신부73g" (12414681840) keep what the 20 g floor read; a seller's
+# set's "중량 : 약 15g" (9755209294's two tealights, 13873792065's gift set) is one of its parts, never the set
+SMALL_PIECE_G = 20
+
+
+def _small_left(facts: dict[str, Any], kind: str | None) -> dict[str, Any]:
+    weights = facts.get("product_weights") or []
+    small = [f for f in weights if f["g"] < SMALL_PIECE_G]
+    if not small or len(small) == len(weights) and kind != "seller_set":
+        return facts
+    return {**facts, "product_weights": [f for f in weights if f["g"] >= SMALL_PIECE_G]}
 
 
 def _pack_piece_facts(facts: dict[str, Any], row: dict[str, Any], title: str, v: dict[str, Any],

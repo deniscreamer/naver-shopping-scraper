@@ -178,7 +178,7 @@ Code: `server/naver_shopping/measures.py`, `scripts/package_measures.py`.
   - a size list under a weight head, no unit: "캔들 중량 (±g)" / "소 : 170" / "중 : 290" / "대 : 385" (Pepe Mood
     5142957966, 5972901517), "중량 (±g)" / "S : 65" / "L : 180" (7911822648);
   - a size list with its unit: "용량" / "소 / 약 45g" / "대 / 약 100g", "용량 / 크기" / "소 / 약 75g / 약 3.2*12cm"
-    (Siwolhyang 7300453104, 3869193072, 4688470899); "소 / 약 18g" under the 20 g band voids its list (5868798497);
+    (Siwolhyang 7300453104, 3869193072, 4688470899); "소 / 약 18g" / "대 / 약 35g" binds each size since the floor is 10 g (5868798497, 2026-12-12);
   - a size heading over its weight: "Small" / "지름 : 6.3cm 높이 : 8cm" / "중량 : 약 50g", the photo captions "레드" /
     "화이트" above it naming no weight (7579669680, 7579854677, 7583348216);
   - a column table: "[SINGLE WICK] / [MULTI WICK]" over "410g / 520g" for 싱글심지 / 멀티심지 (Honey Flamingo
@@ -360,6 +360,14 @@ Code: `transform.options_and_variants`.
   candle's diameter x height ("크기 약 3.2*12cm", Lyublyu's "M (2 x 11CM) /L (2 x 22CM)", Vermeer's "Dimensions / 7 x
   13/7 x 20/7 x 25.5 cm" over Small / Medium / Tall), every taper had sat in the 230 mm taper box: now the size + the
   wrap (PACKAGE.md "A candle's stated size"); grams written as 용량 or "[ 무게 ]" are left to the weight reader.
+- Tapers, Pillars & Tealights, the candles' stated weights (2026-12-12, after the sizes): a 10-19 g candle ("용량" over
+  "약 10g", Siwolhyang's mini snowman and tree 11084084220, 11084124560; a tealight "중량 / 14g(10개입)" 13931220312)
+  under PIECE_G's old 20 g floor, now 10 g; a bracketed label "[ 무게 ]" over "45g" (Dear My Candle 10840740120,
+  5938603216); a note after the value "약 15g (1구,용기제외)" (4587999717, six of them 90 g); a tolerance "(±10g)" is no
+  weight, a bare "±23g" is (Lemier). A 10-19 g weight beside a heavier one is a mini size or a part ("약 50g" and a
+  mini's "약 10g", 7520296232), and a seller's set's is one of its parts ("중량 : 약 15g" of 9755209294's two tealights):
+  `transform._small_left`. Still on the default: sets whose parts' grams the set-parts sum misses ("용량 / 캔들 각 약
+  10g" 11084181140, "산타캔들 / 약 45g" 4688327844, "[ 무게 ] 60g" over a bride 28 g + groom 25 g 11626285975).
 - Tapers, Pillars & Tealights, the pilot of 30 (2026-12-12, job chouxcandles-50003353-20261212T112312Z, 29
   published as drafts, 1 not taken, 1 held: Allure Room 9755209294, a 2025 New Year design):
   - counts after the candle's word: Pepe Mood "티라이트 소이 캔들 6구 세트", Allure Room "티라이트 4구", Yankee

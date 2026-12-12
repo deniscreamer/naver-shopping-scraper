@@ -2477,7 +2477,8 @@ def test_a_size_list_reads_nothing_it_should_not():
 
     def grams(lines):
         return [(f["g"], f.get("segment")) for f in D.read_rows([], None, lines, piece_g=band)["product_weights"]]
-    assert grams(["용량", "소 / 약 18g", "대 / 약 35g"]) == []                 # 5868798497: 18 g out of the band
+    # 5868798497: 18 g was out of the old 20 g floor (2026-12-12: from 10 g, each size its own)
+    assert grams(["용량", "소 / 약 18g", "대 / 약 35g"]) == [(18, "소"), (35, "대")]
     assert grams(["S : 1시간 이내", "소 : 지름 7 높이 9"]) == []
     assert grams(["사이즈", "소 : 170", "중 : 290"]) == []                     # no unit and no weight head
     assert grams(["캔들 중량 (±g)", "소 : 170", "안내", "중 : 290"]) == [(170, "소")]   # the list ends at "안내"
@@ -2680,3 +2681,25 @@ def test_a_weight_list_bound_by_the_sizes_order():
     two = bind_candle([["* SIZE:소-58 x 58 x 168mm | 대 | 1-68 x 68 x 198mm", "* WEIGHT : 350g /550g"]],
                       ["소 / 골드", "대 / 골드", "소 / 브라운"], "팜필라 향초")
     assert per(two) == [(350, "size_order"), (550, "size_order"), (350, "size_order")]
+
+
+def test_a_candle_weight_from_10_g_in_brackets_and_with_a_note():
+    """2026-12-12, the Tapers pilot's weights: a 10-19 g candle, a bracketed label, a note after the value."""
+    band = D.PIECE_G["50003353"]
+
+    def grams(lines):
+        return [f["g"] for f in D.read_rows([], None, lines, piece_g=band)["product_weights"]]
+    assert grams(["용량", "약 10g", "크기", "약 3*3.5cm"]) == [10]           # Siwolhyang 11084084220
+    assert grams(["중량 : 약 15g"]) == [15]                                 # a tealight, 9755209294
+    assert grams(["[ 무게 ]", "45g", "(약간의 차이는 발생할 수 있습니다)"]) == [45]   # Dear My Candle 10840740120
+    assert grams(["무게", "약 15g (1구,용기제외)"]) == [15]                  # one tealight of six, 4587999717
+    assert grams(["무게", "약 8g"]) == []                                   # under the 10 g floor
+    assert grams(["[ 무게 ]", "45g", "60g"]) == []                          # two values: a set's parts
+    assert grams(["[ 무게 ]", "상세페이지 참고"]) == []
+    assert grams(["용량", "약 10ml"]) == []                                 # a volume without its g
+
+
+def test_a_tolerance_in_brackets_is_no_weight_and_a_bare_plus_minus_is():
+    band = D.PIECE_G["50003353"]
+    assert D._piece_grams("지름5.8cm,높이10cm, 중량210g (±10g)", band) == [210]      # Honey Flamingo 13229236151
+    assert D._piece_grams("중량:±23g / 중량:±32g / 중량:±32g", band) == [23, 32, 32]   # Lemier 12172498315
