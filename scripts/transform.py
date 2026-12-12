@@ -3312,6 +3312,7 @@ def _scent_size_floor(ov: dict[str, Any], facts: dict[str, Any]) -> None:
 # 30's review): Pepe Mood's 6 x 6 cm glass taper holder (7522073621) sat in the taper kind's 170 x 110 x 100 mm, 380 g
 HOLDER_SIZES = frozenset({"50003354"})
 _HOLDER_LENGTHS = ("package_length_mm", "package_width_mm", "package_height_mm")
+_FLAT_KINDS = frozenset({"tray", "coaster", "mini_dish", "plaster_tray"})
 
 
 def _holder_size_box(ov: dict[str, Any], lines: list[str]) -> None:
@@ -3326,6 +3327,11 @@ def _holder_size_box(ov: dict[str, Any], lines: list[str]) -> None:
         if size is None or not all(default[f] for f in _HOLDER_LENGTHS) \
                 or fields["package_length_mm"].get("kind") == "seller_set":
             continue
+        a, b, c = size["sides"]
+        if c is None and a is not None and a == b and fields["package_length_mm"].get("kind") in _FLAT_KINDS:
+            # a flat holder's diameter is its whole footprint, its height the kind's piece's (4789545981's 10.5 cm
+            # Royal Tray sat in the tray's 200 x 140 mm)
+            size = {**size, "sides": [a, a, float(fields["package_height_mm"]["central"]) - holder_measures.WRAP_MM]}
         weighed = default["product_weight_g"] and default["package_weight_g"]
         # a weight the seller states (the title's, an option's: _over_package) stays, and the sides still follow
         stand_in = {"central": 1, "low": 1, "high": 1}

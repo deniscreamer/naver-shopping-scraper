@@ -1,0 +1,367 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 553131,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220123_150/1642911446861MNalH_JPEG/20220106_161155.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 553131,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_12/1643717469470awPoK_JPEG/20220106_161155.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 2374600,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_241/1643714750106WeIkV_JPEG/20220106_161210.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.51,
+       "text": "-",
+       "y": 60
+      },
+      {
+       "conf": 0.5,
+       "text": "LI",
+       "y": 896
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2242876,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_156/1643714750099eAWCN_JPEG/20220106_161212.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2664613,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_151/1643714749917v1AkY_JPEG/20220106_160104.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "From the Back-Window\"291\"",
+       "y": 0
+      },
+      {
+       "conf": 0.985,
+       "text": "Snow-Covered Tree, Back-Yard",
+       "y": 15
+      },
+      {
+       "conf": 0.957,
+       "text": "Alfred Stieglitz, 1915",
+       "y": 47
+      },
+      {
+       "conf": 0.977,
+       "text": "Gable and Apple",
+       "y": 169
+      },
+      {
+       "conf": 0.943,
+       "text": "Alfred Stieglitz,1922",
+       "y": 202
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2602632,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_102/1643714750011dd3ae_JPEG/20220106_160111.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3673331,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_295/16437147500590fvI3_JPEG/20220106_160407.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.613,
+       "text": "ed Sg.Fm the BacWdow 2\"S",
+       "y": 69
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3923756,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_61/16437147514373UweT_JPEG/20220106_162247.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.559,
+       "text": "CC",
+       "y": 27
+      },
+      {
+       "conf": 0.826,
+       "text": "Clasical Room Poster 2021 0 lerle roo",
+       "y": 46
+      },
+      {
+       "conf": 0.987,
+       "text": "7",
+       "y": 755
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3627185,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_225/1643714751689ONDm5_JPEG/20220106_162709.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "From the Back-Window \"291\"",
+       "y": 3
+      },
+      {
+       "conf": 0.992,
+       "text": "Snow-Covered Tree, Back-Yard",
+       "y": 25
+      },
+      {
+       "conf": 0.97,
+       "text": "Alfred Stieglitz, 1915",
+       "y": 58
+      },
+      {
+       "conf": 0.994,
+       "text": "Gable and Apple",
+       "y": 155
+      },
+      {
+       "conf": 0.957,
+       "text": "Alfred Stieglitz,1922",
+       "y": 188
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3217592,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_74/1643714751006ASLn9_JPEG/20220106_161802.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3174777,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_133/1643714751124affot_JPEG/20220106_162241.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.974,
+       "text": "ow-Covered Tree, Back-Yard",
+       "y": 0
+      },
+      {
+       "conf": 0.963,
+       "text": "Alfred Stieglitz, 1915",
+       "y": 19
+      },
+      {
+       "conf": 0.988,
+       "text": "Gable and Apple",
+       "y": 136
+      },
+      {
+       "conf": 0.98,
+       "text": "Alfred Stieglitz,1922",
+       "y": 172
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3451121,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_23/1643714751325r9PHD_JPEG/20220106_162354.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.735,
+       "text": "Ared Stgs. From the Back Wedow 291Sm / po-Covered Tree, Back-Yard 1915",
+       "y": 62
+      },
+      {
+       "conf": 0.806,
+       "text": "Classical Room Poetar 2021 O Irte",
+       "y": 81
+      },
+      {
+       "conf": 0.521,
+       "text": "2A",
+       "y": 977
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3156776,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_146/1643714750919KWViq_JPEG/20220106_161732.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3605620,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_154/16437147514001TQk0_JPEG/20220106_162438.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4776332,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220201_146/1643714752212QxW1X_JPEG/20220106_162712.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:6220890543",
+ "links_sha256": "adfa3309dcc6f21a4a818d8eaac6376b8703b5b503c43a0d1af6c8805cecd392",
+ "product_id": "6220890543",
+ "seconds": 29.2,
+ "skipped": []
+}

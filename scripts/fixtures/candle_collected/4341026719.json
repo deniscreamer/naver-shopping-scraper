@@ -1,0 +1,980 @@
+{
+ "key": "chouxcandles:naver:100311052:4341026719",
+ "listing": {
+  "product_id": "4341026719",
+  "link": "https://smartstore.naver.com/pepecandle/products/4341026719",
+  "name": "글라스돔 촛대 투명 유리 캔들홀더 필라형 티라이트 테이블 선반 연출",
+  "store": {
+   "name": "페페무드",
+   "slug": "pepecandle",
+   "link": "https://smartstore.naver.com/pepecandle",
+   "channel_no": "100311052"
+  },
+  "pricing": {
+   "sale_price": 8000,
+   "discounted_price": 8000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 80,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50003354",
+  "reviews": {
+   "count": 47,
+   "average_score": 4.87,
+   "premium_count": 0
+  },
+  "stock_quantity": 5,
+  "image": "https://shop-phinf.pstatic.net/20190317_160/pepecandle_15527850854988J63R_JPEG/76091386124289085_1699466868.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/pepecandle/category/b610f777715d4ccea4d5746463343efd",
+   "id": "b610f777715d4ccea4d5746463343efd",
+   "name": "X-mas",
+   "store": "pepecandle",
+   "page": 4
+  },
+  "key": "chouxcandles:naver:100311052:4341026719",
+  "section": "candle-accessories"
+ },
+ "details": {
+  "id": "4341026719",
+  "origin_product_id": "4332821970",
+  "name": "글라스돔 촛대 투명 유리 캔들홀더 필라형 티라이트 테이블 선반 연출",
+  "link": "https://smartstore.naver.com/pepecandle/products/4341026719",
+  "catalog_id": "81885548747",
+  "catalog_link": "https://search.shopping.naver.com/catalog/81885548747",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 8000,
+   "discounted_price": 8000,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 80,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 5,
+  "has_options": true,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20190317_160/pepecandle_15527850854988J63R_JPEG/76091386124289085_1699466868.jpg",
+   "https://shop-phinf.pstatic.net/20190317_168/pepecandle_1552784887179JWJWT_JPEG/35503745884291206_1163896874.jpg",
+   "https://shop-phinf.pstatic.net/20190317_195/pepecandle_1552784887637t0vqM_JPEG/35503746475550093_1111984352.jpg",
+   "https://shop-phinf.pstatic.net/20190317_256/pepecandle_1552784888038ath1A_JPEG/35503746868824175_1139784592.jpg",
+   "https://shop-phinf.pstatic.net/20190317_7/pepecandle_1552784888599ri0GD_JPEG/35503747435602612_1703938979.jpg",
+   "https://shop-phinf.pstatic.net/20190317_200/pepecandle_1552784889472FlfqF_JPEG/35503748299540422_2086035557.jpg",
+   "https://shop-phinf.pstatic.net/20190317_104/pepecandle_1552784889962Q1X9A_JPEG/35503748792899830_1041174665.jpg",
+   "https://shop-phinf.pstatic.net/20190317_260/pepecandle_1552784890641i8U7h_JPEG/35503749474401996_1125269811.jpg",
+   "https://shop-phinf.pstatic.net/20190317_24/pepecandle_1552784891237Wn0LK_JPEG/35503750065540000_1536739728.jpg"
+  ],
+  "category": {
+   "id": "50003354",
+   "name": "촛대/홀더",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "촛대/홀더"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003354"
+   ]
+  },
+  "brand": "페페무드",
+  "brand_id": "342164",
+  "manufacturer": "페페무드oem",
+  "model_name": "페페무드 글라스돔 촛대 트레이",
+  "tags": [
+   "캔들홀더",
+   "유리촛대",
+   "글라스홀더",
+   "티라이트홀더",
+   "필라촛대",
+   "캔들받침",
+   "양초받침",
+   "투명소품",
+   "유리소품",
+   "테이블장식"
+  ],
+  "page_title": "글라스돔 촛대 투명 유리 캔들홀더 | 페페무드",
+  "reviews": {
+   "count": 47,
+   "average_score": 4.87,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": null,
+   "company": "롯데택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": true,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-text se-l-default\" id=\"SE-22f9d084-92d1-4876-8da3-79839a505442\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-9e8e65a6-a675-40b6-a17d-75c167bb4ed9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-53a22ebb-dc72-4b8e-b272-25ba6d8953cf\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f8a279f5-96c3-4504-afdf-339a5f077437\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3d2fcef1-0efa-4940-a92a-c076e171a0e7\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-833cbfaa-bead-4252-a368-db8ee4c0b2b9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a24c004e-8a0a-4bde-994f-d09b498064d4\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-22f9d084-92d1-4876-8da3-79839a505442&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-sectionTitle se-l-default\" id=\"SE-71d2c153-5c7e-4c5c-a1ab-11461c1dbf3f\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-sectionTitle se-l-default\">\n                            <div class=\"se-module se-module-text\"><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-3d9dfa8e-62d4-413c-8b87-334082d0da6e\"><span style=\"\" class=\"se-fs-fs30 se-ff-nanumgothic   \" id=\"SE-d2fe4be3-2875-488f-881c-00f03828c782\"><b>글라스돔</b></span></p>\n<!-- } SE-TEXT --></div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_sectionTitle&quot;, &quot;id&quot;: &quot;SE-71d2c153-5c7e-4c5c-a1ab-11461c1dbf3f&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;sectionTitle&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-5976fd14-5efe-4f9d-ae91-17a6de2dd2ec\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-2b3df217-cebc-4a58-883d-f2daa26d2a64\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a838a096-0e30-4b89-8e36-3fdd8f355815\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6c83fad7-95e9-4e15-bbf1-e0c7f1ef33e8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-26d72098-d963-420f-b5a4-e1bfc943dfce\">투명한 글라스돔 디자인이 돋보이는 촛대입니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1959c716-262a-43f8-ad1a-a796bb7dd1c1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-6edf4227-d915-4eb0-bc2d-998d5c3ff447\">필라 캔들, 티라이트 캔들, 작은 오브제를 올려두기 좋고 유리 소재가 빛을 은은하게 감싸 테이블과 선반 위에 차분한 포인트를 더해줘요.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-0c05d42e-15b3-40d7-9423-43786c834a08\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9f041322-2b7d-4764-bcdb-45e8dae41511\">데일리 공간 연출은 물론 촬영 소품이나 작은 받침으로도 활용하기 좋습니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6b3e5771-4732-4440-9381-b4c295ad3eef\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a00d74ef-cdcb-44df-8431-9859254eaaab\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-5976fd14-5efe-4f9d-ae91-17a6de2dd2ec&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-86ab94fa-989b-44b0-acf0-09fad620b6e8\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-86ab94fa-989b-44b0-acf0-09fad620b6e8&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_185/101368327_1552784239428JLnUh_JPEG/20190312_135412.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1746335&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_185/101368327_1552784239428JLnUh_JPEG/20190312_135412.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-86ab94fa-989b-44b0-acf0-09fad620b6e8&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1746335&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ae0e078e-4b0a-40c1-bcf2-1658d8e29ea5\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-2161b0ce-517e-43de-8167-fd5474672f85\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-1b9f3b5a-1c51-4c76-aeb5-683646e825cd\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b7b9b45a-aa60-4af3-bbe5-f8520454ce52\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-73397ae0-bfa4-4655-a123-757d94fa9c68\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5d6740a3-9bca-421d-8c1f-b19381385171\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a2a4af83-76ee-47b0-af34-1bf61f4cdc14\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-90d59f33-cbca-4c7a-b7a5-7dd3f4042946\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-cd1b75ef-5991-4db6-b0d7-057f7858b9c5\">뚜껑이 있어 편리하게 사용할 수 있는 글라스재질의 캔들받침입니다:D</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-3978b8c7-ef8f-452a-8182-6e535d53041b\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-65bf5c4f-b791-4b5b-b231-76d229e6d928\">뚜껑을 닫아 두면 먼지가 쌓이는 걸 막고, 향기가 퍼지는 것도 막습니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c833e621-95f2-41d6-a0dc-7ceea72fe3ea\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-711998d5-fcb0-41a7-9c4a-58048ee26d82\">캔들이 글라스돔 안에 들어갈 수 있는지</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4a79c8c4-268f-4be6-bbf6-a050dd9cb672\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-4d08c768-1cdd-4ea0-b270-746f25d41661\">사이즈를 꼭 확인하시고 구입하세요:)</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ac81e8b3-f673-495b-83f6-83aa5034646b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9580f06d-8a6a-4b73-a6d0-83b52a15224b\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d046e683-b625-4600-b6ce-5eaadcd455e6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ad35df44-04d9-46f7-be8f-f327bbcf247f\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f0cbd205-69eb-44b4-be50-6803bd5f231a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-18a0887e-f8fe-4646-a5aa-6754454d0001\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6b9fef83-a43a-44b8-935f-d0506ba1bdaf\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-58b39cfb-2cec-4837-b353-be1587dca135\"><b>사이즈 (cm)</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-097f94ea-4a35-497b-8278-756b74b2271e\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-9ee167ac-96cc-41bb-8c27-171090303a88\">받침 : 지름 9.5  높이 1.2</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7072a033-e651-497f-ba64-95d87dee90a0\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-b5bebc98-971c-44ab-a5c4-62d955772bd0\">안지름 7.3</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-bf5f72cd-3a1e-4706-ba96-d08fe1a972d7\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-1dbc15c6-0a55-44a1-91d8-46b524c4b9cc\">뚜껑 : 지름 7.1 높이 8.5</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-70705c3b-b4b8-475a-81b2-d66dd3d880c9\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-332f85e4-a2d3-49cd-816e-37e9b5919317\">손잡이 제외부분 6.5</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-2d4ac1c6-58a6-473b-a756-611a070991cb\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-3fee6aa0-e4f3-467a-998f-6e81c858ad8d\">제품 전체 높이 9</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f61f1f84-d040-4c55-ab11-cc67a159c019\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4d411fec-8324-4910-9a58-1a9be99203ce\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-62ab84c3-d347-484e-844b-27468b7b3359\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-6991f6d6-8753-470d-b88b-2d977e5a3889\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-68f302ed-5edc-4447-96e4-debffd6f1fe1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0c065398-890c-4a03-89bf-0968bb4f78f9\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1db81562-e82b-4547-bf12-9a07abc05c29\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5cdb753d-d9f2-40c6-9f69-3bf703dcc97c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ade3ad22-6529-41d8-957f-1b2b0d1f11dd\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-b29367a3-3be2-45f4-a584-66320ef11b87\"><b>컬러</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1742b5b9-9c93-428b-842c-d36d8f845498\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-6a45b590-7691-40ad-aa38-9bdc15b117a6\">투명 (1color)</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f04e2161-ed79-492a-962b-663a47a52c48\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5e62968f-3e71-4314-ba7c-1a2c4d7f1bbb\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-ae0e078e-4b0a-40c1-bcf2-1658d8e29ea5&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line1\" id=\"SE-925cd0bd-03a7-48a7-8e75-e442cf6160c0\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line1 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-182afe08-6d49-4f5d-8f6e-09ef7a31cf4e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-21c89f0f-1240-4c6f-872d-23eb9d168274\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b9b70159-8b13-4a13-829c-147daeabc25f\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-527b8a4f-d43a-46c3-9b15-961acc425584\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a2766d18-5abf-4d3c-9e07-a38b33d3ed10\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1fc385eb-36e0-483b-a274-7c708992008d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ac18d2b1-50d2-4456-9cbb-d37ef1d545d6\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c3a17e06-9f0e-4b7b-aa27-7cf5043e23cb\"><span style=\"color:#830041;\" class=\"se-fs- se-ff-   \" id=\"SE-7560aff4-e7b0-444a-b066-b01d9b9dfbc6\">&lt;해당 제품은 선물포장이 불가능합니다&gt;</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-182afe08-6d49-4f5d-8f6e-09ef7a31cf4e&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-7df0e6ab-1314-4bc0-9ca6-a328a5f3515c\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-7df0e6ab-1314-4bc0-9ca6-a328a5f3515c&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_26/101368327_1552784238524KiGD0_JPEG/20190309_141228.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1073142&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_26/101368327_1552784238524KiGD0_JPEG/20190309_141228.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-7df0e6ab-1314-4bc0-9ca6-a328a5f3515c&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1073142&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-cd0cfcc7-c3c9-45b1-a6a1-05294f227bda\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1acb69da-9926-46eb-9062-d9143a5b1d68\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-31ee59aa-5838-45bf-96ce-4baf5279c46d\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-decdc43e-d167-480a-865a-0101e636ce6f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-93672a82-aba9-4cad-ac48-e9187dc38bc2\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1c9b8a44-0779-4215-8a70-1417da74e8a1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5e8f2f82-9b5f-4082-9c23-4be1ed0e602c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f5ec4ae6-332d-4165-937e-e25efedcd929\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-bd3311d1-7f2b-4ac7-8d4e-7db3e0adc3b5\">어디에나 잘 어울리는 글라스 재질의 캔들받침이에요</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6c2b791b-00d6-4733-a40b-a4199ac3d047\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-f660b2e8-2ced-4f67-bcde-1ed0f0c47b8d\">뚜껑을 닫아 두면 먼지가 쌓이는 걸 막고, 향기가 퍼지는 것도 막습니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1304c59f-658a-4a92-a265-d9fcd946759c\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-78f888f9-4900-4ef0-8d06-76fda5b03af0\">캔들이 글라스돔 안에 들어갈 수 있는지</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-04b09791-c4b2-4d4d-932b-0eee934d1029\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-b814fa3e-a385-49c6-9600-1429e4e95da8\">구입 전에 사이즈 반드시 체크하시고 구매해 주세요:D</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-04341370-bf9c-4406-b365-69928d467d6d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-153c45b5-83a0-43fd-9035-d723120a71df\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ca071021-6b24-4801-a21f-bc6204833bef\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-daf8cab6-2b45-4370-a5be-57ea1f662bac\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d15120a4-a85b-4d37-b892-366f910e1216\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8b36e83f-99fa-4066-980d-230a332cabd5\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1e860b44-fdd7-4ab4-90cb-287cff4eb0d6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-94ef941e-bee9-4506-99e2-8ffa74451068\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f4326041-603e-41c7-b6b1-e1de096acb07\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-384589d2-98da-47f7-a545-3d55385e0a66\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-cd0cfcc7-c3c9-45b1-a6a1-05294f227bda&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-f4a576ea-bd39-46fb-a642-3f778cfa2ade\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-f4a576ea-bd39-46fb-a642-3f778cfa2ade&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_183/101368327_15527842388430nYn5_JPEG/20190309_141354.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;861019&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_183/101368327_15527842388430nYn5_JPEG/20190309_141354.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-f4a576ea-bd39-46fb-a642-3f778cfa2ade&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;861019&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-3f84cb1c-bb7f-4930-9d23-5f3ee25b4789\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-0f1ae6bc-eac4-4754-8688-94b558464f48\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c07560f6-183f-4f87-9be0-bdb1431706fb\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-71e3fa29-d3b2-49fc-97a3-c1747881260f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a455b806-a7f5-476f-9eae-7448196e0d28\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-472c4c5c-d2be-4032-bdeb-3a651063a3ca\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e87dc614-8dec-4d90-9741-0900100b120f\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-67ba6169-d588-45c2-b97b-dd084d3cb0a1\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-6af2e029-7338-4346-9f32-0a4d4d2525e4\">뚜껑없이 받침만 사용해도 고급스럽고 예뻐요:D</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a1eadaac-3d48-4095-b548-045c33f2041b\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-86ac00a5-8ecc-48aa-9a38-ad1c5e0b3323\">(뚜껑과 받침이 한셋트입니다)</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-8ba994de-e1ba-4b0d-ad09-d7bee0252619\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-781d84b4-dc51-45d7-85c1-9e8421b1fcba\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-98893056-b448-4cd5-81e2-dfe65c3afb40\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b51fc0b8-c2cd-47c4-9bed-d04999208cc6\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f2f8f909-a6b6-4858-9ce8-4e2ce0b06095\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-84504899-8abe-4559-84e0-a74309dcd5b4\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c77c8889-b500-4a80-ad6c-1271b07f2815\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8a28a283-2497-435e-b5bc-cf6ae3edd631\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-3f84cb1c-bb7f-4930-9d23-5f3ee25b4789&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-imageStrip se-imageStrip2 se-l-default\" id=\"SE-ded3c01e-77d0-4e42-973e-44696c46f2db\">\n                    <div class=\"se-component-content se-component-content-extend\">\n                        <div class=\"se-section se-section-imageStrip se-l-default\">\n                            <div class=\"se-imageStrip-container se-imageStrip-col-2\">\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-2a286836-91cb-4d32-a27a-cc2229f50bdf&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_15/101368327_1552784239176gvxav_JPEG/20190309_141401.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;963816&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_15/101368327_1552784239176gvxav_JPEG/20190309_141401.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-aff59c4b-d035-4bca-b2af-988fc78ec67f&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_163/101368327_1552784239107K0JW2_JPEG/20190309_141638.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1448925&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_163/101368327_1552784239107K0JW2_JPEG/20190309_141638.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_imageStrip&quot;, &quot;id&quot;: &quot;SE-ded3c01e-77d0-4e42-973e-44696c46f2db&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;imageStrip&quot;, &quot;images&quot;: [ {&quot;ctype&quot;: &quot;image&quot;, &quot;id&quot;: &quot;SE-2a286836-91cb-4d32-a27a-cc2229f50bdf&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;963816&quot; } , {&quot;ctype&quot;: &quot;image&quot;, &quot;id&quot;: &quot;SE-aff59c4b-d035-4bca-b2af-988fc78ec67f&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1448925&quot; } ] }}\"></script>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-78a90f42-0d07-4012-a286-d3e231dce3ae\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5c31264b-2fdd-4876-af0d-d94aa41842fe\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2dc28465-baf7-4fd7-946e-8dfa12d99643\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e18163da-8198-45f0-8c10-4b781af10c18\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b4542027-6e06-4e81-9041-efd16636c235\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b77cca3c-ca7a-463a-82bc-00346f4edb60\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-09bcc1ff-558f-49e5-a839-db202049ae14\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-fc19cf6f-cb36-4074-8aa7-cf92501c846d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-542daf66-8da7-4589-8239-750ab3d5050c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-efa11ed5-a090-45eb-8630-d8f3a2ec92f8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9386f796-0bc2-4632-b0c3-5697ec3c22d6\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-78a90f42-0d07-4012-a286-d3e231dce3ae&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-02201256-6cec-4cea-962e-ce8baa476518\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-02201256-6cec-4cea-962e-ce8baa476518&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_193/101368327_1552784238642YI1dy_JPEG/20190309_141707.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1587824&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_193/101368327_1552784238642YI1dy_JPEG/20190309_141707.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-02201256-6cec-4cea-962e-ce8baa476518&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1587824&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-3c02720d-b77a-4077-a489-b93738bbbf74\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-8cf5394e-6578-41ed-aefe-3ab0bfeb383b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a9d77a00-914c-4826-a059-b8975a983724\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6876b765-ace2-4241-9660-648a6c7778d7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-134d9a1b-1194-4ac4-b134-2ef506b05aeb\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ebe67658-6c42-4c3d-abb2-b69ed685f681\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-bced984f-a886-4a02-b379-44e69670be6b\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-71340e43-7c3d-4e71-a6cf-8bb6c65aaeb6\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-0b1164d5-f84e-4d4a-be09-c1ec44dbbd7a\">화장대나 테이블 위에 두시면 볼 때마다 기분이 좋아질 거 예요</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c2b735e7-8cdf-4e24-b1e4-b39ee4f55894\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-90b8d551-0b32-4897-9029-8d67164b5e71\">가끔 뚜껑을 열어 은은한 향을 즐기셔도 좋겠네요:)</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f0d0a954-8160-424e-9480-8ced8a50e6dd\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d3a3288b-dedf-4e5e-ac03-154280c4e7ea\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b9f4ae78-295c-40b6-aa0b-cad2d52d668e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8716439f-a69c-4e4e-ab32-4f4a0052a72d\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-0702ba59-9d12-486e-8554-641c096412e0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-95ab6644-fcf1-4fb2-a544-3c44821ab8c1\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-0f4ea6be-f596-4a26-b9d8-31cb0b24e6d8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-609c4f13-65ab-4500-87d8-7a7f86155453\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-3c02720d-b77a-4077-a489-b93738bbbf74&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-imageStrip se-imageStrip2 se-l-default\" id=\"SE-5ad2fb90-17a1-484e-9677-eaee4e06acc8\">\n                    <div class=\"se-component-content se-component-content-extend\">\n                        <div class=\"se-section se-section-imageStrip se-l-default\">\n                            <div class=\"se-imageStrip-container se-imageStrip-col-2\">\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-67e8c5d3-fe6e-4dfa-8c7a-ef7b36bf182e&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_152/101368327_1552784238767HrYUi_JPEG/20190312_135224.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1636328&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_152/101368327_1552784238767HrYUi_JPEG/20190312_135224.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-f7d3ad79-6e9a-4e52-b726-235ccb34d682&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_146/101368327_1552784239347qV9qk_JPEG/20190312_135403.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1802178&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_146/101368327_1552784239347qV9qk_JPEG/20190312_135403.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_imageStrip&quot;, &quot;id&quot;: &quot;SE-5ad2fb90-17a1-484e-9677-eaee4e06acc8&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;imageStrip&quot;, &quot;images&quot;: [ {&quot;ctype&quot;: &quot;image&quot;, &quot;id&quot;: &quot;SE-67e8c5d3-fe6e-4dfa-8c7a-ef7b36bf182e&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1636328&quot; } , {&quot;ctype&quot;: &quot;image&quot;, &quot;id&quot;: &quot;SE-f7d3ad79-6e9a-4e52-b726-235ccb34d682&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1802178&quot; } ] }}\"></script>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-e119c667-f533-4621-abf5-67767c7e506b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f79454ed-f84b-4088-acc7-c4b052bdfe25\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-bca0003e-e0e7-4962-8fe2-f30c82ee4cd8\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4a29e7b8-bd57-4004-b87a-27fa08a805c0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2a581161-3ed5-49c5-9084-bc4f7e7cea46\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-fcc07360-b66a-4ac2-a479-776ae8c75db1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-576325eb-725b-4a18-9fd2-df43e7c4eaaa\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-79b5360f-59cd-4f98-bc67-bcfced87516b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7aa90a6b-10e0-44d1-809e-5f96e10175ec\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7a44a128-67e1-4d7d-b3c0-cde058e94515\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-19a198bc-8f44-4fb7-a98a-252b8d73dba8\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b13dc663-f886-419f-9eaa-966eebdee3e8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-28f6ba73-a175-4d26-9c71-ba995424223c\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-e119c667-f533-4621-abf5-67767c7e506b&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-2a357b01-fec6-4d13-93fa-a930e6d12578\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-2a357b01-fec6-4d13-93fa-a930e6d12578&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_294/101368327_1552784239575feCUI_JPEG/20190312_135426.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;2309702&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_294/101368327_1552784239575feCUI_JPEG/20190312_135426.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-2a357b01-fec6-4d13-93fa-a930e6d12578&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;2309702&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-1ffedd58-1d07-4ce5-b44d-ff3443056cd7\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e18e1561-8232-4357-95a4-6cc86b947a82\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-77cd1890-d085-416e-9a55-aa556218b72c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ec20a161-caac-4871-919c-90b142fc5e84\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4ca10cff-ef94-4c3e-b2d5-678f2d7812ad\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-0121fdf4-4d32-4c4b-9f48-03a0d37310e5\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-210a51ef-b9fc-4340-9651-7eed08ab3fa8\">뚜껑과 받침이 한 셋트입니다</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e715c980-573f-4636-8945-cce1f20af9b1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5c5c6eb7-cd2d-42d6-9486-8bd36a3a6099\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-8fab8d92-f015-4ec2-817d-bf3fad39812e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-84d62f23-4265-41a6-abbb-94a1c6d32173\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a3e3f422-03c2-46f6-b09e-628156fc64cc\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-24f30ba4-abce-4457-ac43-69c1001687c2\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6b76f35c-e7be-41e4-bfed-a52dde9f3cc8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7747067b-149b-40db-9a8c-fc84ce6bb4c1\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-1ffedd58-1d07-4ce5-b44d-ff3443056cd7&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-416bd182-fbe2-4fc4-adbc-2ed9716dfbd1\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-416bd182-fbe2-4fc4-adbc-2ed9716dfbd1&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_169/101368327_1552784240256WPmtn_JPEG/20190312_135445.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1756457&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_169/101368327_1552784240256WPmtn_JPEG/20190312_135445.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-416bd182-fbe2-4fc4-adbc-2ed9716dfbd1&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1756457&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-e543cae5-d026-4757-a85b-81b22cbd17bf\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-76ddbc0a-062a-410a-8526-5d3cca4f9d89\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-27ae347c-eaea-4d95-a243-d2d845f35f4e\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-0f7029c8-e738-4147-8de5-abb88adc41ea\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-434830bc-26ac-409b-a024-30854b0405f9\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d843ef11-67ef-4d0c-9f4e-01565673b4e7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-33715782-decb-4a4d-bb76-0426a1835349\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e778b9af-a683-4c13-ad28-bc260e8720f3\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-3eddf8af-bed5-4b00-ac4f-d6cb486467f8\">저는 튤립초, 라넌큘러스초와 같이 사용하니 사이즈도 맞고 정말 사랑스럽더라구요.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-40feb507-889e-43cc-9c94-c656aa8d9614\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-289accf8-acd9-4926-ba65-e6d7a552226b\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a0065784-bc0c-4b2a-8cc5-aeffde2f2d65\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0371d2f2-a964-4393-9b9b-5002264a91ae\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7d7090b3-f4e8-451a-8900-058375442203\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b4de6268-25bf-4876-9a4b-147dce62fee6\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5584c8ae-8c7b-494e-a3b1-22c495a236da\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-793fda79-1723-40d5-b0da-175058aaa05f\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-e543cae5-d026-4757-a85b-81b22cbd17bf&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-a05dc7c8-4a16-41db-8d20-b3d9c54106d5\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-a05dc7c8-4a16-41db-8d20-b3d9c54106d5&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_106/101368327_1552784240148tHuIB_JPEG/20190313_132342.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;2129952&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_106/101368327_1552784240148tHuIB_JPEG/20190313_132342.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-a05dc7c8-4a16-41db-8d20-b3d9c54106d5&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;2129952&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a026b0d6-c241-4486-a999-1aae4ad515d0\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-050d571b-f5de-46f2-a2ba-d10e4d1de52d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f0c2660e-bdfc-4b66-99d6-75e3897f38f3\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-8100979b-b325-4602-b261-89724bf5c4ba\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-1d385fb0-602b-47e0-839f-47532f8db7c7\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-59fb8aa5-a84d-42dc-ac5c-ad018be95735\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ab1f42c4-9116-4969-8788-56a5a5f39873\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-210593bc-d68c-4ddb-a9fa-f64e3d6563e8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b4148b25-1745-4c5c-8c6e-5089b22ea26c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d00cb918-053e-4161-855c-312a6b2d0245\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-672033a1-c974-46d3-8f9c-bb764a70398e\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-a026b0d6-c241-4486-a999-1aae4ad515d0&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-39b13a2e-3997-42cc-bfd3-69d03c01c9ae\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-39b13a2e-3997-42cc-bfd3-69d03c01c9ae&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_123/101368327_1552784240053rsfQh_JPEG/20190313_132356.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;2611994&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_123/101368327_1552784240053rsfQh_JPEG/20190313_132356.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-39b13a2e-3997-42cc-bfd3-69d03c01c9ae&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;2611994&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-19b1a120-922e-47e4-97b3-d2ef515edb1a\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b672ebec-092a-4447-ab39-f5530387c5b9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2a84452f-c2af-4c83-8273-fbf5cb65ea8d\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-207a7def-13aa-488e-a1b9-7e45536282ef\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e452b641-1e59-4328-af1b-02d8cff568eb\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-808759e7-f2e7-479a-8244-09bc2cfc005d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ad7362ec-0b3d-4e60-a884-8f1a5524be4c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c589cece-d877-4b18-8012-dcd60714b3a5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-cac99027-f03d-4fd7-87d7-d9b45738e6fc\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b545b34a-bb95-4189-a8de-991575e6399b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2806dfbd-45e1-484c-8032-1f4a5188f729\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ca40f7f9-30db-4da9-99e5-f7f946752a3a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-19c365aa-ffc7-4027-98db-da9199e2e009\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-19b1a120-922e-47e4-97b3-d2ef515edb1a&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-38030be8-4a06-442f-87d7-2b8a15834cf1\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-justify\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-38030be8-4a06-442f-87d7-2b8a15834cf1&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190317_42/101368327_1552784239919FVO3W_JPEG/20190317_095104.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;1526592&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190317_42/101368327_1552784239919FVO3W_JPEG/20190317_095104.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-38030be8-4a06-442f-87d7-2b8a15834cf1&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;1526592&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-de76de8d-02e7-4972-906c-9533ed6b1214\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-8bcd4fb2-b3df-482b-8d75-6ace3574b47d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4fb41334-a87d-4200-8723-97f069558bca\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-bac9dc07-695f-4ea0-871f-921a00d15622\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9f53dc58-6488-410a-ba81-3c93b80e045d\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4790cf15-ec92-4a9a-96ed-05a31d508f95\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-be4585f8-bbc5-41e9-82c7-af21ddd427a5\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-cb8faef6-73fb-4542-b2e1-2c3409976c9a\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-31106ebb-f355-4be4-ad32-7e40dcdfd110\"><b>사이즈 (cm)</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-ba4269a9-5860-43c1-b7ea-2177e38ad0fb\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-78bee04f-b9cb-4627-942e-8863344c9e1f\">받침 : 지름 9.5  높이 1.2</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-432e109d-b74e-4fbd-9171-01ad6acf9323\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-5a6839e8-f56a-47b9-a061-9e7abf0117ce\">안지름 7.3</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-75a7dae1-580e-4764-a9b9-18b830f3cddf\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-1574959b-13c6-4c86-8bad-ff7d890a6893\">뚜껑 : 지름 7.1 높이 8.5</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-9955a7dc-a5e1-4449-a45e-1933468087af\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-a4929e5c-7ef0-4cef-866b-8ad45ef373d0\">손잡이 제외부분 6.5</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-c3031a67-6287-4eaf-b460-70242d672859\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-39ddd7a5-82b3-4fbc-a2f3-ca2ca6bb5cd2\">제품 전체 높이 9</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-dc2b0637-6b84-459c-9efe-ffe533afa1c0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-fa99c31e-0a01-4dc6-bb0c-90863757015f\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a0f6f3d8-faee-491a-88f3-afa962028e4e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b5b65e38-b3b5-4c45-903b-aab5769d48ef\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-081b9b01-dfb2-42fe-bf42-e1a56382d2d5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-480158db-f84f-4e34-9c57-14534867070c\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-863de1ba-4351-4c83-badc-cc1e2a26fb05\"><span style=\"color:#f12f22;\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-1062cf4c-1d07-4594-9e3a-44edcffe57d6\"><b>유리제품 제조 과정에서 발생 할 수 있는 스크래치, 주름, 기포, 오일흔적 등은 반품, 교환 대상이 아니오니 구입 전에 확인 부탁드립니다:D</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6aa22637-e5c4-4950-9807-155683c9fcf4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c9aab60e-b778-4330-9c93-7891203cdd82\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-fe3ee0f5-287e-4db4-9af6-4b7b6fd843bb\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-922ae294-9175-454d-8166-be82ea87ee1e\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-34b790a3-48d3-4e1a-afad-ae572d8c9d9c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-335653c1-fe8e-4698-885e-3182ff14edef\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-de76de8d-02e7-4972-906c-9533ed6b1214&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line1\" id=\"SE-113fb812-516c-4acf-9c0b-c3c05e9f8ad9\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line1 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-0457fd7f-8742-4ad1-94b0-a3caa619c561\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d2e5563c-e066-47bd-a6bb-b83039d346a6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d65f19c5-4194-4ca2-a2e8-ebb13ca00ee9\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e68c8134-eedf-4432-9700-5ff278ebc362\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-802a1881-d2d4-416f-a1b2-e3e00ef5516f\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f8c3ee99-9460-4193-81b8-d43ba770453e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-469a5ca5-6e16-456b-98c3-4cfd0ce4da17\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-0457fd7f-8742-4ad1-94b0-a3caa619c561&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-imageStrip se-imageStrip2 se-l-default\" id=\"SE-788427e1-f42c-4c96-b573-e5305ddd12a1\">\n                    <div class=\"se-component-content se-component-content-extend\">\n                        <div class=\"se-section se-section-imageStrip se-l-default\">\n                            <div class=\"se-imageStrip-container se-imageStrip-col-2\">\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-3d6c01b2-5c69-47b9-8eb3-631cea31d957&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190112_1/101368327_1547278200615AyQ5m_JPEG/case.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;4032&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;4742640&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190112_1/101368327_1547278200615AyQ5m_JPEG/case.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-024a59b2-fd9a-4df7-b202-516370561721&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190112_95/101368327_1547277629032gFbB9_JPEG/20190112_114110.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;4032&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;2231418&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190112_95/101368327_1547277629032gFbB9_JPEG/20190112_114110.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            </div>\n                            <div class=\"se-module se-module-text se-caption\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-5cb65942-162d-4f88-afdb-d7d780ffda16\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-fe1239c4-9f84-4719-90c0-e720ad153340\">상자포장(추가상품선택) / 쇼핑백(추가상품선택) </span></p>\n</div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_imageStrip&quot;, &quot;id&quot;: &quot;SE-788427e1-f42c-4c96-b573-e5305ddd12a1&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;imageStrip&quot;, &quot;images&quot;: [ {&quot;ctype&quot;: &quot;image&quot;, &quot;id&quot;: &quot;SE-3d6c01b2-5c69-47b9-8eb3-631cea31d957&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;4742640&quot; } , {&quot;ctype&quot;: &quot;image&quot;, &quot;id&quot;: &quot;SE-024a59b2-fd9a-4df7-b202-516370561721&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;2231418&quot; } ] }}\"></script>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-bbc6a9e3-c735-48fd-85ca-26f7ed729933\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a0bc89d6-ae0d-4504-8aa2-10181f39f34a\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4932c30b-cac8-474c-ace2-8e4814f24144\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-68d23ec4-7399-4817-b72b-8bdd058f77a3\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-70cefb07-9fcd-465a-a5ee-0902be14f50e\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-49bc1ef1-c525-410f-b58d-c64c6d832138\"><span style=\"color:#f12f22;\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-e5fa646c-493e-4b92-99d9-203c8e0b485e\"><b>선물 포장시 필독해 주세요:D</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-2b74d1b6-7b81-40fe-b92c-fc735a7b22a4\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-5f413529-ee4e-4a51-b940-237b7a1af506\"><b>상자포장(추가상품선택) </b></span><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-48f291b2-8a1f-4b93-bf58-29f2f91a9b19\">트레이싱지로 1차 포장 후 상자포장을 합니다 </span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6ff8dc8a-9250-4d77-9095-d0d6ad6ece25\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-8e5b7f52-8ffa-40ff-9210-44872e062953\">- 여러 다른 제품 구매 후 각각 따로 포장을 원하시면 각 제품마다 상자포장 추가옵션을 선택해주세요</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-9fea6b30-ac67-4233-be15-c95a23a74856\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-5cdc123e-e2c9-47ff-b031-8d6cfe993580\">- 한 디자인의 제품을 여러개 구매하시면서, 각각 따로 포장을 원하시면 추가상품 옵션에서 원하시는 선물상자 갯수만큼 추가해 주세요</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-aa29c3db-b67b-456c-9596-d78887eca699\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-de08c54a-6221-483e-83aa-15131723365b\">- 다른 제품과의 합포장일 경우, 배송요청사항에 제품명 기재해주시면 한상자에 같이 포장해 드려요</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-becd78c5-4376-4538-affc-5014bd75444d\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-a4ea1cc4-d9b6-4cce-bf78-364f3900a545\">(예: A캔들(상자포장 추가상품선택), B캔들, C캔들 주문시, 배송요청사항에 'A캔들 B캔들 합포장' 기재하면 A+B캔들은 한상자에 합포장(C캔들 미포장, 기본패키지로 발송)/ 배송요청사항 미기재시 A+B+C캔들 전체 한상자에 합포장)</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-252fd372-a8df-4b8c-a44d-3ada2281f808\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-6d663c79-1e57-439f-9ac3-2b1c02ecc0b5\">- 제품명 미기재시 주문제품 전부 한상자에 합포장되므로 꼭 확인 부탁드립니다</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5719c773-2828-4384-b06a-71089ad245c4\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-65af5f1a-0c85-42d1-8256-d31f474cf29a\"><b>쇼핑백(추가상품선택) </b></span><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-51e7a99f-6837-459e-b15c-69ff6c5b8c7e\">주문 제품 사이즈에 맞는 페페캔들 쇼핑백을 보내드립니다</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-cd726bc3-e92c-40bd-a956-aca9a84d5738\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-54647332-4848-4e40-aef7-59fcf337c2c8\">(기본패키지 및 포장 디자인은 상황에 따라 조금씩 변동될 수 있습니다)</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f4a609fb-9f85-4f2c-a9da-590f939d5296\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7875e7a5-d44e-41d9-a5af-4e916c8b9002\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5afa2b71-b470-40e5-ae93-1d4b6accbcf8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-0589012e-97b0-4358-a55b-8d9c8a24788b\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e4abdd0f-7b44-4f2d-9f15-6bfb543ce84b\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-852f6b4d-aa5f-49fa-8fd7-ab6079f2e152\"><b>교환 및 반품</b></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-11157744-4526-415e-9333-e38eb4a04c80\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-c4f3d734-53de-4145-95ff-03f0754b0b6f\">페페캔들은 천연소이왁스(콩기름)을 사용하여 제작되는 제품으로 </span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e0f1996e-a1d9-487a-95b2-0024ea23c344\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-f080acfe-b099-49d7-986a-ce15d344e356\">천연왁스 특성상 표면이 다소 매끄럽지 않거나</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d266847c-4163-4d98-930b-75fc7ee008b0\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-0df55c2b-effb-400a-919c-083d85670c07\">작은 크랙, 수축현상, 이슬맺힘 현상, 하얗게 되는 버짐현상(프로스팅)은 </span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-87d646ba-4497-4bb5-a0a6-018282637855\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-1eb8d5ac-c322-4f32-8bc1-2a7a4e5ab27a\"><u>불량이 아닌 소이왁스의 자연적 특징</u></span><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-6a5cb95f-913c-43df-995e-7e369c32e9cc\">입니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-76168998-9af6-41d2-847f-62200f4bdacc\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-c6dbe6fb-c70d-48de-8362-bbdd7eaa3bc0\"> 위와 같은 사유로 인한 교환 및 환불은 불가능합니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-df147627-4ac6-4773-b0a8-c53ec9165364\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-35d5c4f3-d883-4def-b3e1-3e1b4ff48f36\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4e762017-af8e-4f87-9acb-3a616b8832c5\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-6a60fff3-4d1c-4516-a9bb-f64e82685bca\">핸드메이드 특성 상 제품마다 사이즈, 컬러는 조금씩 차이가 있을 수 있습니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-394680b1-f3e0-4c7d-993d-d07aa42e6eba\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-e994ad4b-16fb-481d-b2b9-0b6b1ae81b02\"><u>주문 후 제작되는 제품으로 주문 후 취소가 불가해 질 수 있으니, 신중한 구매 부탁드려요.</u></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b1a9d7a1-2e26-475b-8ffb-143acda119f1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8a348f80-c657-4793-9535-93e2addc39f9\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-860a0e4c-eeb4-4d3b-ad04-4eda88e5a027\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-d8183b7c-d88c-451a-bbdf-5c1e626c767b\">주문 제작 오더메이드 제품으로 단순 변심에 의한 교환, 환불이 불가능합니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-59068ba5-8d82-4bad-b4c5-0fdd20b64920\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-d820dcb5-7388-4e3a-912f-6ff1bcb5d7d3\"><u>제품이 파손되어 배송된 경우 수령 후 3일 이내 네이버톡톡이나 카카오톡(검색: 페페캔들)으로 연락 주세요.</u></span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-969c4263-494e-4ff8-87b3-cb090dec9b5f\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-39495371-fc49-4e5e-a6b7-5ac785ceadf9\">고객님의 부주의로 인한 파손, 변형은 교환 및 환불이 되지 않습니다.</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-74fe8389-4869-4482-896e-93c7f882eecd\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-59174b70-c325-4ef9-aa52-d51f611cfbd3\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f1e23e47-18e8-4e98-9535-03bcf191b89f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-69165951-f358-4636-87fb-5431f23cd943\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-90e69a34-b4d7-4d37-bd6a-6ab721caeb54\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-358703e5-5227-4c69-9a5e-8af32c4db51e\">화학물질의 등록 및평가 등에 관한 법률에 의한</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-fc622bdc-dec4-4e63-8de6-2c161bc736bf\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-2dcfa894-f572-4f65-b194-f2856f382aac\">위해우려제품 자가검사 합격</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4e4d3b07-6064-4592-87c2-3394cff27f42\"><span style=\"\" class=\"se-fs-fs16 se-ff-nanumgothic   \" id=\"SE-83f2c1c6-5f43-4b40-aeb7-fa46af44340b\">자가검사번호: C-A09B-N01290001-A180</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b8f31883-23a3-4999-b2ad-ef8b8a27dbe8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4ed81168-5aa7-4b25-9b72-332e83830efb\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-bbc6a9e3-c735-48fd-85ca-26f7ed729933&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-c562e768-fa84-457d-a516-ccb28db6937e\">\n                    <div class=\"se-component-content se-component-content-normal\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\" style=\"max-width:400px;\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c562e768-fa84-457d-a516-ccb28db6937e&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20190112_95/101368327_1547277040487lbfKH_JPEG/image_7254145611547276900963.jpg&quot;,&quot;originalWidth&quot;:&quot;400&quot;,&quot;originalHeight&quot;:&quot;364&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;,&quot;fileSize&quot;:&quot;104574&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20190112_95/101368327_1547277040487lbfKH_JPEG/image_7254145611547276900963.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-c562e768-fa84-457d-a516-ccb28db6937e&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;image&quot;, &quot;ai&quot;: &quot;false&quot;, &quot;fileSize&quot;: &quot;104574&quot; }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-91c2162b-25c3-44e4-b99d-5942d95ea29f\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4fe52ef6-309d-4064-b67c-596b709f735c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-47664cca-6174-4b6a-8765-e742509c9592\">​</span></p>\n<!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-fc9d18d4-4a93-4faa-83df-b9ad8aeae236\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d327d5f0-2b94-4ff7-9879-19f0ef00f91c\">​</span></p>\n<!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module-v2=\"{&quot;type&quot;: &quot;v2_text&quot;, &quot;id&quot;: &quot;SE-91c2162b-25c3-44e4-b99d-5942d95ea29f&quot;, &quot;data&quot;: {&quot;ctype&quot;: &quot;text&quot;  }}\"></script>\n                </div>    </div>\n</div>\n",
+   "text": "글라스돔\n\n투명한 글라스돔 디자인이 돋보이는 촛대입니다.\n필라 캔들, 티라이트 캔들, 작은 오브제를 올려두기 좋고 유리 소재가 빛을 은은하게 감싸 테이블과 선반 위에 차분한 포인트를 더해줘요.\n데일리 공간 연출은 물론 촬영 소품이나 작은 받침으로도 활용하기 좋습니다.\n\n뚜껑이 있어 편리하게 사용할 수 있는 글라스재질의 캔들받침입니다:D\n뚜껑을 닫아 두면 먼지가 쌓이는 걸 막고, 향기가 퍼지는 것도 막습니다.\n캔들이 글라스돔 안에 들어갈 수 있는지\n사이즈를 꼭 확인하시고 구입하세요:)\n사이즈 (cm)\n받침 : 지름 9.5 높이 1.2\n안지름 7.3\n뚜껑 : 지름 7.1 높이 8.5\n손잡이 제외부분 6.5\n제품 전체 높이 9\n컬러\n투명 (1color)\n\n<해당 제품은 선물포장이 불가능합니다>\n\n어디에나 잘 어울리는 글라스 재질의 캔들받침이에요\n뚜껑을 닫아 두면 먼지가 쌓이는 걸 막고, 향기가 퍼지는 것도 막습니다.\n캔들이 글라스돔 안에 들어갈 수 있는지\n구입 전에 사이즈 반드시 체크하시고 구매해 주세요:D\n\n뚜껑없이 받침만 사용해도 고급스럽고 예뻐요:D\n(뚜껑과 받침이 한셋트입니다)\n\n화장대나 테이블 위에 두시면 볼 때마다 기분이 좋아질 거 예요\n가끔 뚜껑을 열어 은은한 향을 즐기셔도 좋겠네요:)\n\n뚜껑과 받침이 한 셋트입니다\n\n저는 튤립초, 라넌큘러스초와 같이 사용하니 사이즈도 맞고 정말 사랑스럽더라구요.\n\n사이즈 (cm)\n받침 : 지름 9.5 높이 1.2\n안지름 7.3\n뚜껑 : 지름 7.1 높이 8.5\n손잡이 제외부분 6.5\n제품 전체 높이 9\n유리제품 제조 과정에서 발생 할 수 있는 스크래치, 주름, 기포, 오일흔적 등은 반품, 교환 대상이 아니오니 구입 전에 확인 부탁드립니다:D\n\n상자포장(추가상품선택) / 쇼핑백(추가상품선택)\n\n선물 포장시 필독해 주세요:D\n상자포장(추가상품선택) 트레이싱지로 1차 포장 후 상자포장을 합니다\n- 여러 다른 제품 구매 후 각각 따로 포장을 원하시면 각 제품마다 상자포장 추가옵션을 선택해주세요\n- 한 디자인의 제품을 여러개 구매하시면서, 각각 따로 포장을 원하시면 추가상품 옵션에서 원하시는 선물상자 갯수만큼 추가해 주세요\n- 다른 제품과의 합포장일 경우, 배송요청사항에 제품명 기재해주시면 한상자에 같이 포장해 드려요\n(예: A캔들(상자포장 추가상품선택), B캔들, C캔들 주문시, 배송요청사항에 'A캔들 B캔들 합포장' 기재하면 A+B캔들은 한상자에 합포장(C캔들 미포장, 기본패키지로 발송)/ 배송요청사항 미기재시 A+B+C캔들 전체 한상자에 합포장)\n- 제품명 미기재시 주문제품 전부 한상자에 합포장되므로 꼭 확인 부탁드립니다\n쇼핑백(추가상품선택) 주문 제품 사이즈에 맞는 페페캔들 쇼핑백을 보내드립니다\n(기본패키지 및 포장 디자인은 상황에 따라 조금씩 변동될 수 있습니다)\n교환 및 반품\n페페캔들은 천연소이왁스(콩기름)을 사용하여 제작되는 제품으로\n천연왁스 특성상 표면이 다소 매끄럽지 않거나\n작은 크랙, 수축현상, 이슬맺힘 현상, 하얗게 되는 버짐현상(프로스팅)은\n불량이 아닌 소이왁스의 자연적 특징입니다.\n위와 같은 사유로 인한 교환 및 환불은 불가능합니다.\n핸드메이드 특성 상 제품마다 사이즈, 컬러는 조금씩 차이가 있을 수 있습니다.\n주문 후 제작되는 제품으로 주문 후 취소가 불가해 질 수 있으니, 신중한 구매 부탁드려요.\n주문 제작 오더메이드 제품으로 단순 변심에 의한 교환, 환불이 불가능합니다.\n제품이 파손되어 배송된 경우 수령 후 3일 이내 네이버톡톡이나 카카오톡(검색: 페페캔들)으로 연락 주세요.\n고객님의 부주의로 인한 파손, 변형은 교환 및 환불이 되지 않습니다.\n화학물질의 등록 및평가 등에 관한 법률에 의한\n위해우려제품 자가검사 합격\n자가검사번호: C-A09B-N01290001-A180",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20190317_185/101368327_1552784239428JLnUh_JPEG/20190312_135412.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_26/101368327_1552784238524KiGD0_JPEG/20190309_141228.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_183/101368327_15527842388430nYn5_JPEG/20190309_141354.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_15/101368327_1552784239176gvxav_JPEG/20190309_141401.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_163/101368327_1552784239107K0JW2_JPEG/20190309_141638.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_193/101368327_1552784238642YI1dy_JPEG/20190309_141707.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_152/101368327_1552784238767HrYUi_JPEG/20190312_135224.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_146/101368327_1552784239347qV9qk_JPEG/20190312_135403.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_294/101368327_1552784239575feCUI_JPEG/20190312_135426.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_169/101368327_1552784240256WPmtn_JPEG/20190312_135445.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_106/101368327_1552784240148tHuIB_JPEG/20190313_132342.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_123/101368327_1552784240053rsfQh_JPEG/20190313_132356.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190317_42/101368327_1552784239919FVO3W_JPEG/20190317_095104.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190112_1/101368327_1547278200615AyQ5m_JPEG/case.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190112_95/101368327_1547277629032gFbB9_JPEG/20190112_114110.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20190112_95/101368327_1547277040487lbfKH_JPEG/image_7254145611547276900963.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "ETC",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "상품상세참조 / 상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "법에 의한 인증, 허가 등을 받았음을 확인할 수 있는 경우 그에 대한 사항",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "페페캔들",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "상세설명에 표시",
+     "is_see_description": true
+    },
+    {
+     "label": "A/S 책임자",
+     "value": "상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "A/S 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 4000원 (최초 배송비 무료인 경우 8000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "페페무드",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "페페무드oem",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "페페무드 글라스돔 촛대 트레이",
+    "source": "search_info.modelName"
+   },
+   "origin": null
+  },
+  "store": {
+   "id": "100311052",
+   "uid": "2sWDxXNurw1bTnBf8prqp",
+   "name": "페페무드",
+   "slug": "pepecandle",
+   "link": "https://smartstore.naver.com/pepecandle",
+   "type": "smart_store",
+   "grade": "FOURTH",
+   "sale_count": 167,
+   "merchant_id": "510289711",
+   "business": {
+    "legal_name": "페페무드",
+    "representative": "박희진",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "4341026719",
+  "name": "글라스돔 촛대 투명 유리 캔들홀더 필라형 티라이트 테이블 선반 연출",
+  "link": "https://smartstore.naver.com/pepecandle/products/4341026719",
+  "query": null,
+  "category": {
+   "id": "50003354",
+   "name": "촛대/홀더",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "촛대/홀더"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003354"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "4341026719"
+   },
+   {
+    "label": "제조사",
+    "value": "페페무드oem"
+   },
+   {
+    "label": "브랜드",
+    "value": "페페무드"
+   },
+   {
+    "label": "모델명",
+    "value": "페페무드 글라스돔 촛대 트레이"
+   },
+   {
+    "label": "원산지",
+    "value": "상세설명에 표시"
+   },
+   {
+    "label": "형태",
+    "value": "필라형"
+   },
+   {
+    "label": "홀더 형태",
+    "value": "박스형"
+   },
+   {
+    "label": "소재",
+    "value": "유리"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "페페무드",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "페페무드oem",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "페페무드 글라스돔 촛대 트레이",
+    "source": "specs:모델명"
+   },
+   "origin": null
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 5,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "5546976590",
+     "name": "종류",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "19399484760",
+     "name": "일반 제품",
+     "options": [
+      "일반 제품"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 5,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2021-09-07"
+    },
+    {
+     "id": "19399484761",
+     "name": "B급 제품",
+     "options": [
+      "B급 제품"
+     ],
+     "extra_price": -2000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2021-09-07"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "1399662968",
+     "group": "선물포장",
+     "name": "상자포장(배송요청사항에 포장할 제품명 써주세요)",
+     "price": 2000,
+     "stock_quantity": 10000,
+     "status": "SALE"
+    },
+    {
+     "id": "1399662969",
+     "group": "선물포장",
+     "name": "쇼핑백",
+     "price": 1000,
+     "stock_quantity": 9999,
+     "status": "SALE"
+    },
+    {
+     "id": "1399662970",
+     "group": "캔들소품",
+     "name": "캔들라이터",
+     "price": 4500,
+     "stock_quantity": 9999,
+     "status": "SALE"
+    },
+    {
+     "id": "1399662971",
+     "group": "캔들소품",
+     "name": "윅디퍼(연기없이 불끄는도구)",
+     "price": 1500,
+     "stock_quantity": 9999,
+     "status": "SALE"
+    },
+    {
+     "id": "1399662972",
+     "group": "캔들소품",
+     "name": "윅트리머(캔들전용가위)",
+     "price": 9500,
+     "stock_quantity": 10000,
+     "status": "SALE"
+    },
+    {
+     "id": "1399662973",
+     "group": "캔들소품",
+     "name": "빈티지 영문페이퍼 2p",
+     "price": 1000,
+     "stock_quantity": 10000,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "100,000원 이상 구매 시 무료 / 제주,도서지역 추가 3,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": true,
+   "company": "롯데택배",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 2.4285715,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": true,
+    "arrival_days": null,
+    "arrival_date_text": "12.16.(수)",
+    "arrival_probability": 97,
+    "ship_date_text": "12.14.(월)"
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [],
+   "review": [
+    {
+     "quote": "받침 : 지름 9.5 높이 1.2",
+     "source": "description",
+     "locator": {
+      "block": "text",
+      "row": 11
+     },
+     "measure": "size",
+     "reason": "manual_review"
+    },
+    {
+     "quote": "뚜껑 : 지름 7.1 높이 8.5",
+     "source": "description",
+     "locator": {
+      "block": "text",
+      "row": 13
+     },
+     "measure": "size",
+     "reason": "manual_review"
+    },
+    {
+     "quote": "받침 : 지름 9.5 높이 1.2",
+     "source": "description",
+     "locator": {
+      "block": "text",
+      "row": 37
+     },
+     "measure": "size",
+     "reason": "manual_review"
+    },
+    {
+     "quote": "뚜껑 : 지름 7.1 높이 8.5",
+     "source": "description",
+     "locator": {
+      "block": "text",
+      "row": 39
+     },
+     "measure": "size",
+     "reason": "manual_review"
+    }
+   ]
+  },
+  "read_at": "2026-12-12T06:41:12Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 8000,
+  "variants": [
+   {
+    "id": "19399484760",
+    "name": "일반 제품",
+    "options": [
+     "일반 제품"
+    ],
+    "extra_price": 0,
+    "price": 8000,
+    "price_in_name": null,
+    "stock_quantity": 5,
+    "is_available": true
+   },
+   {
+    "id": "19399484761",
+    "name": "B급 제품",
+    "options": [
+     "B급 제품"
+    ],
+    "extra_price": -2000,
+    "price": 6000,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   }
+  ],
+  "available": 1,
+  "sold_out": 1,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "1399662968",
+    "group": "선물포장",
+    "name": "상자포장(배송요청사항에 포장할 제품명 써주세요)",
+    "price": 2000,
+    "stock_quantity": 10000,
+    "status": "SALE"
+   },
+   {
+    "id": "1399662969",
+    "group": "선물포장",
+    "name": "쇼핑백",
+    "price": 1000,
+    "stock_quantity": 9999,
+    "status": "SALE"
+   },
+   {
+    "id": "1399662970",
+    "group": "캔들소품",
+    "name": "캔들라이터",
+    "price": 4500,
+    "stock_quantity": 9999,
+    "status": "SALE"
+   },
+   {
+    "id": "1399662971",
+    "group": "캔들소품",
+    "name": "윅디퍼(연기없이 불끄는도구)",
+    "price": 1500,
+    "stock_quantity": 9999,
+    "status": "SALE"
+   },
+   {
+    "id": "1399662972",
+    "group": "캔들소품",
+    "name": "윅트리머(캔들전용가위)",
+    "price": 9500,
+    "stock_quantity": 10000,
+    "status": "SALE"
+   },
+   {
+    "id": "1399662973",
+    "group": "캔들소품",
+    "name": "빈티지 영문페이퍼 2p",
+    "price": 1000,
+    "stock_quantity": 10000,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": "19399484760",
+   "fields": {
+    "product_weight_g": {
+     "low": 150,
+     "central": 350,
+     "high": 800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 300,
+     "central": 550,
+     "high": 1100,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 120,
+     "central": 170,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 120,
+     "central": 170,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 120,
+     "central": 200,
+     "high": 300,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "19399484761",
+   "fields": {
+    "product_weight_g": {
+     "low": 150,
+     "central": 350,
+     "high": 800,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 300,
+     "central": 550,
+     "high": 1100,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 120,
+     "central": 170,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 120,
+     "central": 170,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 120,
+     "central": 200,
+     "high": 300,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "cloche",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "4341026719",
+   "name": "글라스돔 촛대 투명 유리 캔들홀더 필라형 티라이트 테이블 선반 연출",
+   "link": "https://smartstore.naver.com/pepecandle/products/4341026719"
+  },
+  "summary": null,
+  "mode": "quality",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "photo_video",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   },
+   {
+    "media": "text",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 9,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_160/pepecandle_15527850854988J63R_JPEG/76091386124289085_1699466868.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_160/pepecandle_15527850854988J63R_JPEG/76091386124289085_1699466868.jpg",
+    "source_sha256": "7b6ab373f8f0c9b9bdcb4b7dbeb34b0e9daa6f98d0efcdb997cbf4ddae5214dd",
+    "source_bytes": 154683,
+    "source_format": "JPEG",
+    "source_width": 640,
+    "source_height": 640,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-001-1bcfa02ddc132fc6.webp",
+    "sha256": "1bcfa02ddc132fc6984670bb7b56e71d93aded8cad46b4db228ff5417d8dc642",
+    "bytes": 82130,
+    "width": 640,
+    "height": 640,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_168/pepecandle_1552784887179JWJWT_JPEG/35503745884291206_1163896874.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_168/pepecandle_1552784887179JWJWT_JPEG/35503745884291206_1163896874.jpg",
+    "source_sha256": "b2b80a9632564d9629c58b0f24add46c25d91820167ba13df6ec615ab4cda0df",
+    "source_bytes": 1468987,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-002-f19e06017bcf91bd.webp",
+    "sha256": "f19e06017bcf91bd4279ea6a526f49cc955d94ccc665bab4ec86ed94ca56edc9",
+    "bytes": 327470,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_195/pepecandle_1552784887637t0vqM_JPEG/35503746475550093_1111984352.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_195/pepecandle_1552784887637t0vqM_JPEG/35503746475550093_1111984352.jpg",
+    "source_sha256": "622ce186912211c7ab5b8d78131e9921c163ac3435e1fcee04047eed59fc8fcc",
+    "source_bytes": 950962,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-003-e534cf5b0bb26216.webp",
+    "sha256": "e534cf5b0bb2621603014aea773a9bdd7d8718565f3763febcb75251f87f6f95",
+    "bytes": 355392,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_256/pepecandle_1552784888038ath1A_JPEG/35503746868824175_1139784592.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_256/pepecandle_1552784888038ath1A_JPEG/35503746868824175_1139784592.jpg",
+    "source_sha256": "905e06439292768e5e52e8e38c73aaab0e91938a7e684ff2ee3d2e3ef2b67feb",
+    "source_bytes": 1434585,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-004-55572d9374795467.webp",
+    "sha256": "55572d9374795467c3adff418caff546e094ed22ef037b20510e5f72915fa7ae",
+    "bytes": 537052,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_7/pepecandle_1552784888599ri0GD_JPEG/35503747435602612_1703938979.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_7/pepecandle_1552784888599ri0GD_JPEG/35503747435602612_1703938979.jpg",
+    "source_sha256": "3555ae2153a251d01a3cffd4260fdb624fbddcb353eb55878d723177a30c40eb",
+    "source_bytes": 1574940,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-005-92f414f7ae81c3e1.webp",
+    "sha256": "92f414f7ae81c3e11ad101b1e26174504e67b5251ae3593dee8ea218256852c5",
+    "bytes": 365742,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_200/pepecandle_1552784889472FlfqF_JPEG/35503748299540422_2086035557.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_200/pepecandle_1552784889472FlfqF_JPEG/35503748299540422_2086035557.jpg",
+    "source_sha256": "0a4192e16012c867ec4e3ca03287f0ef728c60d9daa2221b6f0abe363010551f",
+    "source_bytes": 1557426,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-006-b4cf8d60d7d26b57.webp",
+    "sha256": "b4cf8d60d7d26b571099201305f9e4c327ef651bea63beda49f0efea454fc8af",
+    "bytes": 363318,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_104/pepecandle_1552784889962Q1X9A_JPEG/35503748792899830_1041174665.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_104/pepecandle_1552784889962Q1X9A_JPEG/35503748792899830_1041174665.jpg",
+    "source_sha256": "9b75101880f763236f0fa59f709b98d9beb186ced1bb18ef5078093018d0a853",
+    "source_bytes": 1788300,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-007-5760298f3b208110.webp",
+    "sha256": "5760298f3b208110bb85a92018a27fcb01fb39a7abaf1e4997828bde371e4621",
+    "bytes": 403224,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_260/pepecandle_1552784890641i8U7h_JPEG/35503749474401996_1125269811.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_260/pepecandle_1552784890641i8U7h_JPEG/35503749474401996_1125269811.jpg",
+    "source_sha256": "596f819a33a9132449b813d70e2f9f0d90becd963d5ca6343ba6f9663e9edd38",
+    "source_bytes": 1732285,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-008-98b88915b60d42f1.webp",
+    "sha256": "98b88915b60d42f1b6c333c0b17e0779a5aa5f79d72a6eeff781e1d00c53325c",
+    "bytes": 419588,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 8,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20190317_24/pepecandle_1552784891237Wn0LK_JPEG/35503750065540000_1536739728.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20190317_24/pepecandle_1552784891237Wn0LK_JPEG/35503750065540000_1536739728.jpg",
+    "source_sha256": "9c4daef1e6c953ab8509601e2b95e57230a44c638c83c9903c4946e915033a21",
+    "source_bytes": 2294406,
+    "source_format": "JPEG",
+    "source_width": 3024,
+    "source_height": 3024,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T051802Z/tmp/4341026719/images/4341026719/chouxcandles-4341026719-009-429bf615adcc9a62.webp",
+    "sha256": "429bf615adcc9a624fc779dcb8e67c0da7f0e2c26288710855465a2e17e7203b",
+    "bytes": 513056,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 9
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

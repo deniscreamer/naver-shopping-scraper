@@ -346,6 +346,16 @@ Code: `transform.options_and_variants`.
     and its weight by its surface (`holder_measures.py`, 2026-12-12, PACKAGE.md "Candle Accessories"); the openings
     (홀지름, 입구, 안지름, 내경) and the seller banner of parcel sizes (two triples on a line) are not; fixtures
     7522073621, 7521215778, 5865956020, 7522020353.
+- The Candle Accessories 100 (2026-12-12, job chouxcandles-50003354-20261212T051802Z, 38 drafts; fixtures 4788433987,
+  6220890543, 4789545981, 5477685387, 4341026719):
+  - Pepe Mood writes a size as a "사이즈 (cm)" block of unitless rows (지름 9.5 / 높이 1.5), names or S / M / L rows
+    between the items, a cloche's 받침 / 뚜껑 / 제품 전체 높이; its collections list numbered items in OCR rows of two
+    ("5.별 유리 테이퍼 촛대 / 6.툴립 글라스 홀더" over their sizes): `holder_measures` blocks and cells, bound by name;
+  - Siwolhyang names its variants' sizes "A type / 지름 약 9cm, 높이 약 1.5cm": bound by the words before "/";
+  - a seller's keyword in a holder's title (LED, 글라스 on a metal one) is not the holder: a title correction row;
+  - a collection's title names its first variant ("Tulip Glass Tealight Holder" over eight taper candlesticks): a
+    title correction row naming the collection;
+  - a seller's "occasional scratches, no free return" note on a regular listing is not the held clearance flaw.
 - The Home Scents pilot of 30 (2026-12-11, job chouxcandles-50003356-20261211T103850Z; fixtures in
   `fixtures/candle_collected/` and `candle_ocr/`):
   - a seller's pick badge on a value, "화이트 선샤인(V's pick)" (OPTATUM 8719908880, 9385718381) -> 화이트 선샤인

@@ -3588,6 +3588,12 @@ def test_the_fold_is_off_until_the_site_carries_a_required_field_to_the_cart():
     ("7522073621", "taper_holder", (75, 75, 75, 101, 231)),
     ("5865956020", None, (67, 67, 48, 60, 160)),
     ("7521215778", "taper_holder", (285, 275, 100, 250, 380)),
+    # the Candle Accessories 100's review (2026-12-12): rows under a "사이즈 (cm)" header ("지름 9.5 / 높이 1.5", a
+    # plate that sat in 130 x 120 x 100 mm at 300 g), a cloche's base, lid and overall height, a flat tray's
+    # diameter as its whole footprint (its height the tray's: it sat in 200 x 140 mm)
+    ("4788433987", None, (110, 110, 30, 98, 198)),
+    ("4341026719", "cloche", (110, 110, 105, 150, 350)),
+    ("4789545981", "tray", (120, 120, 30, 109, 189)),
 ])
 def test_a_candle_accessorys_box_is_its_stated_size(pid, kind, box):
     from shop_pricing import package_number
@@ -3599,6 +3605,24 @@ def test_a_candle_accessorys_box_is_its_stated_size(pid, kind, box):
         assert tuple(package_number(pk[f]) for f in ("package_length_mm", "package_width_mm", "package_height_mm",
                                                       "product_weight_g", "package_weight_g")) == box
         assert pk["package_length_mm"]["source"] == transform.COMPOSED
+
+
+@pytest.mark.parametrize("pid, boxes", [
+    # 6220890543: five designs named over their rows (its 29 cm Long Pillar sat in the taper kind's 170 mm box)
+    ("6220890543", {"롱 필라": (305, 75, 75), "숏 테이퍼": (105, 105, 95), "빅 라운드": (230, 125, 125)}),
+    # 5477685387: the OCR's numbered rows, cell by cell; 8 (its OCR row lost the depth) keeps the kind's
+    ("5477685387", {"5.별 유리 테이퍼 촛대": (70, 65, 65), "6.튤립 티라이트 글라스 홀더": (85, 85, 80),
+                    "12고베 타워 테이퍼 촛대(L)": (210, 83, 83), "8.스퀘어 다크 글라스 테이퍼 촛대": (170, 110, 100)}),
+])
+def test_a_holders_variants_take_the_size_their_option_names(pid, boxes):
+    from shop_pricing import package_number
+    p = _choux_real(pid, paid=True)
+    got = {" / ".join(v["options_ko"]): tuple(package_number(v["package"][f]) for f in _HOLDER_SIDES)
+           for v in p["product"]["variants"]}
+    assert {k: got[k] for k in boxes} == boxes
+
+
+_HOLDER_SIDES = ("package_length_mm", "package_width_mm", "package_height_mm")
 
 
 def test_a_holders_diameter_alone_never_shrinks_its_box():

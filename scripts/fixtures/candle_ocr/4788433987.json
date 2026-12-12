@@ -1,0 +1,345 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 162042,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200112_194/157883153645900SzJ_JPEG/1000_8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.537,
+       "text": "Oai",
+       "y": 954
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 154071,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200112_276/1578831536479mGLS7_JPEG/20200110_155802.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 189311,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200112_229/15788315364812wTRF_JPEG/20200110_155809.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 370651,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200112_203/1578831536484rqEhj_JPEG/20200109_102404.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.721,
+       "text": "9",
+       "y": 98
+      },
+      {
+       "conf": 0.913,
+       "text": "9",
+       "y": 155
+      },
+      {
+       "conf": 0.975,
+       "text": "that she / sion that Helen",
+       "y": 146
+      },
+      {
+       "conf": 0.996,
+       "text": "was",
+       "y": 200
+      },
+      {
+       "conf": 0.999,
+       "text": "92",
+       "y": 356
+      },
+      {
+       "conf": 0.975,
+       "text": "ehen- / t she",
+       "y": 379
+      },
+      {
+       "conf": 0.928,
+       "text": "region / ld,and",
+       "y": 405
+      },
+      {
+       "conf": 0.958,
+       "text": "thrill of",
+       "y": 435
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 186573,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200112_143/1578831536478RpQ2M_JPEG/20200110_155813.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 204441,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200112_298/1578831536500iNRUX_JPEG/20200110_160006.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 254401,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200112_103/1578831536857mlihA_JPEG/20200110_160014.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 191785,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200112_70/1578831537022nQDDp_JPEG/20200110_160019.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 364059,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_231/15835642424083sdkr_JPEG/%BB%F3%C0%DA_%B0%D1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "pepe mood",
+       "y": 560
+      },
+      {
+       "conf": 0.986,
+       "text": "페페무드",
+       "y": 606
+      },
+      {
+       "conf": 0.939,
+       "text": "Instagram, pepe. mood",
+       "y": 878
+      },
+      {
+       "conf": 0.927,
+       "text": "Kakao. 페페무드",
+       "y": 896
+      },
+      {
+       "conf": 0.954,
+       "text": "www. pepemood.com",
+       "y": 917
+      },
+      {
+       "conf": 0.95,
+       "text": "Scent / Objet / Homedeco",
+       "y": 953
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 311779,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_239/1583564242448F1aRb_JPEG/%BC%B1%B9%B0%C6%F7%C0%E5_%BE%C8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "pepe moud / pepe mood",
+       "y": 674
+      },
+      {
+       "conf": 0.923,
+       "text": "SCENT  OBJET  HOMEDECO",
+       "y": 716
+      },
+      {
+       "conf": 0.873,
+       "text": "pepe mood / SCENT I OBJET  HOMEDECO",
+       "y": 726
+      },
+      {
+       "conf": 0.932,
+       "text": "SCENT  OBJET  HOMEDECO",
+       "y": 765
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 326619,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_295/1583564242411Pfy2x_JPEG/%BC%EE%C7%CE%B9%E9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.861,
+       "text": "pepe mood",
+       "y": 411
+      },
+      {
+       "conf": 0.954,
+       "text": "페페무드",
+       "y": 444
+      },
+      {
+       "conf": 0.883,
+       "text": "pepe mood",
+       "y": 580
+      },
+      {
+       "conf": 0.877,
+       "text": "페페무드",
+       "y": 612
+      },
+      {
+       "conf": 0.962,
+       "text": "Instagram, pepe,mood",
+       "y": 632
+      },
+      {
+       "conf": 0.825,
+       "text": "Kakao. 페케무드",
+       "y": 643
+      },
+      {
+       "conf": 0.981,
+       "text": "www.pepemood.com",
+       "y": 658
+      },
+      {
+       "conf": 0.981,
+       "text": "Scent/Objet /Homedeco",
+       "y": 684
+      },
+      {
+       "conf": 0.925,
+       "text": "Instagram, pepe, mood",
+       "y": 733
+      },
+      {
+       "conf": 0.808,
+       "text": "Kakao. 페제무드",
+       "y": 747
+      },
+      {
+       "conf": 0.988,
+       "text": "www.pepemood.com",
+       "y": 760
+      },
+      {
+       "conf": 0.884,
+       "text": "Scent/Objet / Homedeco",
+       "y": 782
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:4788433987",
+ "links_sha256": "ea31f112cbf7d672592e3e6278996e6e77d9bde69c869cde92ab2b8d86be3cfe",
+ "product_id": "4788433987",
+ "seconds": 14.3,
+ "skipped": []
+}

@@ -1,8 +1,9 @@
 {
  "format": "dictionary/1",
  "kind": "fact_label",
- "backed_up": "2026-12-12T04:37:55Z",
+ "backed_up": "2026-12-12T07:09:13Z",
  "entries": {
+  "디자인": "Design",
   "상태": "Condition",
   "상품": "Product",
   "종류": "Type",

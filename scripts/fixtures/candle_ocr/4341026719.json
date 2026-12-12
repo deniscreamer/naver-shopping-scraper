@@ -1,0 +1,702 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 1732285,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_185/101368327_1552784239428JLnUh_JPEG/20190312_135412.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.656,
+       "text": "but dosal lere",
+       "y": 437
+      },
+      {
+       "conf": 0.891,
+       "text": "much for me.\" / been wiheld",
+       "y": 588
+      },
+      {
+       "conf": 0.834,
+       "text": "gave asp, slaped him 1 / \"How W",
+       "y": 636
+      },
+      {
+       "conf": 0.672,
+       "text": "around her and gave her as / man was about to pass throup! / Phi  toop thedoor / He was a..a pompous snob,",
+       "y": 619
+      },
+      {
+       "conf": 0.862,
+       "text": "Nancy said. / marrying",
+       "y": 766
+      },
+      {
+       "conf": 0.821,
+       "text": "parents wouldn't have.\" / hilippe.\" / broken my en- / what next?\" that they",
+       "y": 754
+      },
+      {
+       "conf": 0.911,
+       "text": "Nancy said, sur- / 'eignton.\" / ie much more / careful / rou say / any / it the mo- / only be de- / heir astonish-",
+       "y": 835
+      },
+      {
+       "conf": 0.792,
+       "text": "if an old / prisoner / been in / rouble.\" / rilippe, / averity. / two",
+       "y": 872
+      },
+      {
+       "conf": 0.996,
+       "text": "too",
+       "y": 917
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1060222,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_26/101368327_1552784238524KiGD0_JPEG/20190309_141228.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 848355,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_183/101368327_15527842388430nYn5_JPEG/20190309_141354.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 950962,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_15/101368327_1552784239176gvxav_JPEG/20190309_141401.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.971,
+       "text": "•",
+       "y": 50
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1434585,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_163/101368327_1552784239107K0JW2_JPEG/20190309_141638.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "pris",
+       "y": 339
+      },
+      {
+       "conf": 0.712,
+       "text": "A",
+       "y": 423
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1574940,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_193/101368327_1552784238642YI1dy_JPEG/20190309_141707.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1622336,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_152/101368327_1552784238767HrYUi_JPEG/20190312_135224.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.815,
+       "text": "were soin",
+       "y": 652
+      },
+      {
+       "conf": 0.663,
+       "text": "-PR sprange / he me.",
+       "y": 707
+      },
+      {
+       "conf": 0.703,
+       "text": " about to pey / t. Aunt Marid.",
+       "y": 705
+      },
+      {
+       "conf": 0.695,
+       "text": "-ever since / Aunt Manid / \"'m going to a",
+       "y": 746
+      },
+      {
+       "conf": 0.612,
+       "text": " ve / ve nere / e said / 1.in what",
+       "y": 780
+      },
+      {
+       "conf": 0.578,
+       "text": "nink you're much more / mai tat they / he te id noct / reeso engosedin",
+       "y": 793
+      },
+      {
+       "conf": 0.831,
+       "text": "299 / And, if an old / emy prisoner / been in / trouble.\" / Philipe, / severity. / o careful / you say / any two / the mo- / ly be de- / r astonish- / pken my ene",
+       "y": 860
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1788300,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_146/101368327_1552784239347qV9qk_JPEG/20190312_135403.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.543,
+       "text": " pades sede ae. / s  a8 pue  punove / yn sd o oe seu / much fot me.\" / \"How We",
+       "y": 639
+      },
+      {
+       "conf": 0.657,
+       "text": "Aunt Matld said and / rirents would't have\" / hat neni' that they / .ont ber gap. t wWaonly",
+       "y": 768
+      },
+      {
+       "conf": 0.917,
+       "text": "'gnton.\" / mueh more / ippe.\" / broken my en-",
+       "y": 841
+      },
+      {
+       "conf": 0.843,
+       "text": "if an old / risoner / 2y two / the mo- / ly be de- / ir astonish-",
+       "y": 858
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2294406,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_294/101368327_1552784239575feCUI_JPEG/20190312_135426.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.525,
+       "text": "SR.M qs / the words / tbought she / 1e e m pung",
+       "y": 454
+      },
+      {
+       "conf": 0.74,
+       "text": "prised. / age / \"T / sprang / see At / een",
+       "y": 706
+      },
+      {
+       "conf": 0.848,
+       "text": "was / uch for me.\" / part.",
+       "y": 728
+      },
+      {
+       "conf": 0.735,
+       "text": "hout to pass throu / Mippe sprang to open the do / \"He was a.. a pompous snob,\" / \"How wel I know that!\" Nangy sak / OF course I approved, but his parer / suited to be Nancy' husband than Norm / woman can be allwed an opinion, Ithim / Well, I hope you can keep her in d / at Fort William Henry.\" / love for many years—ever since / And I shall love it, Aunt Man / lou don't know how to be / ll careful!\" Aunt  / She l0o",
+       "y": 699
+      },
+      {
+       "conf": 0.636,
+       "text": "iling\"Why, I was so areful / exclaimed. \"How could you say / ment I saw you two together. I've never seen any two / bed as a rin.T ne it,\"she said\"Iknew it themo / her ster features relaxed in what could only be de- / Mati suenly.Thentoheirstonish- / is no next, Aunt Matilda. I have broken my en- / held. Naney a Philippe were so engrossed in / ,  i sat but had",
+       "y": 705
+      },
+      {
+       "conf": 0.845,
+       "text": "tilda said and / Ildn't have.\" / ey said, sur- / e much more / nd, if an old / ne my prisoner /  really been in / bag of trouble. / pretending severity.",
+       "y": 936
+      },
+      {
+       "conf": 0.628,
+       "text": "ng. / B / 00",
+       "y": 1065
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1741821,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_169/101368327_1552784240256WPmtn_JPEG/20190312_135445.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.916,
+       "text": "much fot me.\"",
+       "y": 584
+      },
+      {
+       "conf": 0.684,
+       "text": "you / wer so inving tht had invite him so many / He pressed hi ips to her, to those rich",
+       "y": 661
+      },
+      {
+       "conf": 0.592,
+       "text": "\"How wellI know that\" Nancy said. / * relaxed inm / at down suddenly. / Noman. I'm going / Aunt",
+       "y": 635
+      },
+      {
+       "conf": 0.781,
+       "text": "ver since Nap / Matild. / Are marryig / Areful!T / iov of their lve,tht the)",
+       "y": 685
+      },
+      {
+       "conf": 0.831,
+       "text": "uman,\" / said.p / ing.\"W / med.",
+       "y": 725
+      },
+      {
+       "conf": 0.905,
+       "text": "ca, but his parents wouln't have\" / Nancy said, sur- / Ik you're much more / er. And, if an old / Id only be de- / o their astonish- / Philippe.\" / 'ave broken my",
+       "y": 686
+      },
+      {
+       "conf": 0.82,
+       "text": "299 / hemy prisoner / eally been in / of trouble.\" / to Philippe, / ng severity. / s so careful / ld you say / en any two / ew it the mo-",
+       "y": 800
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2115186,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_106/101368327_1552784240148tHuIB_JPEG/20190313_132342.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2595468,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_123/101368327_1552784240053rsfQh_JPEG/20190313_132356.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.982,
+       "text": "SIGSTEDT",
+       "y": 352
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1525707,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190317_42/101368327_1552784239919FVO3W_JPEG/20190317_095104.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.525,
+       "text": "SR.M qs / the words / tbought she / 1e e m pung",
+       "y": 454
+      },
+      {
+       "conf": 0.74,
+       "text": "prised. / age / \"T / sprang / see At / een",
+       "y": 706
+      },
+      {
+       "conf": 0.848,
+       "text": "was / uch for me.\" / part.",
+       "y": 728
+      },
+      {
+       "conf": 0.735,
+       "text": "hout to pass throu / Mippe sprang to open the do / \"He was a.. a pompous snob,\" / \"How wel I know that!\" Nangy sak / OF course I approved, but his parer / suited to be Nancy' husband than Norm / woman can be allwed an opinion, Ithim / Well, I hope you can keep her in d / at Fort William Henry.\" / love for many years—ever since / And I shall love it, Aunt Man / lou don't know how to be / ll careful!\" Aunt  / She l0o",
+       "y": 699
+      },
+      {
+       "conf": 0.636,
+       "text": "iling\"Why, I was so areful / exclaimed. \"How could you say / ment I saw you two together. I've never seen any two / bed as a rin.T ne it,\"she said\"Iknew it themo / her ster features relaxed in what could only be de- / Mati suenly.Thentoheirstonish- / is no next, Aunt Matilda. I have broken my en- / held. Naney a Philippe were so engrossed in / ,  i sat but had",
+       "y": 705
+      },
+      {
+       "conf": 0.845,
+       "text": "tilda said and / Ildn't have.\" / ey said, sur- / e much more / nd, if an old / ne my prisoner /  really been in / bag of trouble. / pretending severity.",
+       "y": 936
+      },
+      {
+       "conf": 0.628,
+       "text": "ng. / B / 00",
+       "y": 1065
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4735996,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190112_1/101368327_1547278200615AyQ5m_JPEG/case.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.93,
+       "text": "도로 잘라서사용해주세요 / 품입니다",
+       "y": 3
+      },
+      {
+       "conf": 0.834,
+       "text": "예완동물과어린이의 손이 당지 않는 곳에서사용보관해 주세요 / 화재의 위험이 있는 곳에서는사용하지 말아주시고 / 취침 또는 외출 시에는 반드시 양초를 꺼 주세요 / 필라형초는 오목한받침대와 함께사용해주세요",
+       "y": 0
+      },
+      {
+       "conf": 0.888,
+       "text": "온라인스토어:smartstore,naver.com/pepecandle / 맨들이 마음에 드셨다면 따뜻한 후기 부탁드릴게요 / Instagram: pepe_cande",
+       "y": 54
+      },
+      {
+       "conf": 0.628,
+       "text": "PPe Cant",
+       "y": 373
+      },
+      {
+       "conf": 0.654,
+       "text": "2pn",
+       "y": 422
+      },
+      {
+       "conf": 0.746,
+       "text": "Q / e",
+       "y": 448
+      },
+      {
+       "conf": 0.802,
+       "text": "iande",
+       "y": 1305
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2210416,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190112_95/101368327_1547277629032gFbB9_JPEG/20190112_114110.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.646,
+       "text": "IANNOT W",
+       "y": 144
+      },
+      {
+       "conf": 0.912,
+       "text": "PePe+CANDLE",
+       "y": 790
+      },
+      {
+       "conf": 0.99,
+       "text": "pepe_candle",
+       "y": 862
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 104574,
+   "height": 364,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20190112_95/101368327_1547277040487lbfKH_JPEG/image_7254145611547276900963.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "검사성적서",
+       "y": 19
+      },
+      {
+       "conf": 0.882,
+       "text": "자가검사번호 / C-A098-N01290001-A180",
+       "y": 49
+      },
+      {
+       "conf": 0.936,
+       "text": "2/3",
+       "y": 57
+      },
+      {
+       "conf": 0.952,
+       "text": "불임1.검사결과",
+       "y": 69
+      },
+      {
+       "conf": 0.941,
+       "text": "1.1 유해성분의 기준",
+       "y": 87
+      },
+      {
+       "conf": 0.765,
+       "text": "연번 / 검사항목 / 단위 / 판정기준 / 검사결과 / 합부판경",
+       "y": 101
+      },
+      {
+       "conf": 0.745,
+       "text": "1 / 몽알데하이드 / mg/kg / 12 이하 / 불검출",
+       "y": 119
+      },
+      {
+       "conf": 0.938,
+       "text": "합격",
+       "y": 122
+      },
+      {
+       "conf": 0.774,
+       "text": "2 / 예탄을 / mg/kg / 2 000 이하 / 불검출",
+       "y": 134
+      },
+      {
+       "conf": 0.989,
+       "text": "합격",
+       "y": 139
+      },
+      {
+       "conf": 0.909,
+       "text": "3 / mg/kg / 30 이하 / 불검출",
+       "y": 149
+      },
+      {
+       "conf": 0.964,
+       "text": "합격",
+       "y": 156
+      },
+      {
+       "conf": 0.848,
+       "text": "4 / 클리옥살 / mg/kg / 3 이하",
+       "y": 165
+      },
+      {
+       "conf": 0.912,
+       "text": "불검출 / 합격",
+       "y": 171
+      },
+      {
+       "conf": 0.614,
+       "text": "5 / 트리플로로에밀렌",
+       "y": 181
+      },
+      {
+       "conf": 0.726,
+       "text": "mg/kg / 0.1 이하 / 불검출 / 합격",
+       "y": 186
+      },
+      {
+       "conf": 0.856,
+       "text": "1.2걸모양",
+       "y": 197
+      },
+      {
+       "conf": 0.986,
+       "text": "연번 / 검사기준",
+       "y": 213
+      },
+      {
+       "conf": 0.843,
+       "text": "검사결과 / 합부관정",
+       "y": 221
+      },
+      {
+       "conf": 0.865,
+       "text": "1 / 이용질의 혼입 및 기타 오영이 없어야 한다.",
+       "y": 233
+      },
+      {
+       "conf": 0.973,
+       "text": "이상없음 / 합격",
+       "y": 239
+      },
+      {
+       "conf": 0.857,
+       "text": "2 / 외관은 깨끗하여야 하여 날카로운부위 동위험부위가없어야한다.",
+       "y": 253
+      },
+      {
+       "conf": 0.799,
+       "text": "이상없음 / 합격",
+       "y": 259
+      },
+      {
+       "conf": 0.813,
+       "text": "3 / 구조는 안건상결경이 없어야 하고 내용용이 새지 않아야 한다.",
+       "y": 273
+      },
+      {
+       "conf": 0.902,
+       "text": "이상없음 / 합격",
+       "y": 280
+      },
+      {
+       "conf": 0.815,
+       "text": "4 / 용기를 사용하여이 하여 분사 후현상이 없어야 한다. / (예어로를 제품에만 해당) 고압가스 안전관리법에 따른 적합한",
+       "y": 289
+      },
+      {
+       "conf": 0.939,
+       "text": "해당없음",
+       "y": 302
+      },
+      {
+       "conf": 0.869,
+       "text": "5 / 겁착제는 용기로부터 용출되지 아니하여야 한다.",
+       "y": 315
+      },
+      {
+       "conf": 0.95,
+       "text": "해당없음",
+       "y": 323
+      },
+      {
+       "conf": 0.833,
+       "text": "6 / 내용울의 누설이 없어야 한다. / 습기제거제는 용기, 가드및 결봉지에 홈,파손이 없고,흡습제등",
+       "y": 332
+      },
+      {
+       "conf": 0.961,
+       "text": "해당없음",
+       "y": 344
+      }
+     ],
+     "y0": 0,
+     "y1": 364
+    }
+   ],
+   "status": "read",
+   "width": 400
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:4341026719",
+ "links_sha256": "bcb9e0ddc75cf35b3392c459d5b044ab46f4fa7b98804152692e87d27c1ca4bd",
+ "product_id": "4341026719",
+ "seconds": 33.0,
+ "skipped": []
+}

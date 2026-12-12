@@ -1,0 +1,507 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 356718,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_47/15789125186898hwS2_JPEG/20200109_100537.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.511,
+       "text": "RA",
+       "y": 683
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 223192,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_240/1578912518627PELWO_JPEG/1000_10.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 474478,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_164/1578912518642fi5cD_JPEG/20200110_155233.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.623,
+       "text": "T",
+       "y": 336
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 492413,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_153/1578912519093ypA2F_JPEG/20200110_155236.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.581,
+       "text": "T",
+       "y": 366
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 150242,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_33/1578912519251uxSxJ_JPEG/20200110_155517.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 166989,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_284/1578912519309aonHM_JPEG/20200110_155556.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 383631,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_46/157891251861751QJE_JPEG/20200109_104132.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 354727,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_173/1578912518652XGlO6_JPEG/20200109_104213.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.549,
+       "text": "3",
+       "y": 963
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 177807,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_187/1578912519264ynumn_JPEG/20200110_155448.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 196856,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_275/1578912519255eQOJm_JPEG/20200110_155459.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 398381,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_91/1578912518658MwpI0_JPEG/20200110_155204.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 186254,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_197/15789125193856KgES_JPEG/20200110_155602.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 196530,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200113_126/1578912519790qey40_JPEG/20200110_155610.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 10824099,
+   "height": 8000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221030_34/16671256865859VOdu_JPEG/%EB%A6%AC%ED%8D%BC_%EB%A1%9C%EC%96%84_%ED%8A%B8%EB%A0%88%EC%9D%B4_%EC%BA%94%EB%93%A4%EB%B0%9B%EC%B9%A8_2colors_%ED%99%80%EB%8D%94_%EC%B4%9B%EB%8C%80.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.946,
+       "text": "(B급 제품)",
+       "y": 186
+      },
+      {
+       "conf": 0.911,
+       "text": "로알 트레이 캔들받침 2colors",
+       "y": 288
+      },
+      {
+       "conf": 0.976,
+       "text": "아래의 사진과 같이 지워지지 않는 오염이 있거",
+       "y": 564
+      },
+      {
+       "conf": 0.948,
+       "text": "나,제조과정 중 불순물이 들어 간 경우,부분적",
+       "y": 647
+      },
+      {
+       "conf": 0.959,
+       "text": "으로 녹슨 자국,큰 기스 자국,찍힘 자국 등은 할",
+       "y": 732
+      },
+      {
+       "conf": 0.961,
+       "text": "인된 가격으로 구매가 가능하십니다.",
+       "y": 816
+      },
+      {
+       "conf": 0.925,
+       "text": "B급 제품 특성상 반품,교환이 불가능하니",
+       "y": 981
+      },
+      {
+       "conf": 0.933,
+       "text": "반드시 확인 후 구매해 주세요:)",
+       "y": 1066
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.552,
+       "text": "APE",
+       "y": 412
+      }
+     ],
+     "y0": 1720,
+     "y1": 3600
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.901,
+       "text": "CHINA / MADEI",
+       "y": 1237
+      },
+      {
+       "conf": 0.994,
+       "text": "4",
+       "y": 1300
+      }
+     ],
+     "y0": 3440,
+     "y1": 5320
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.531,
+       "text": "N",
+       "y": 835
+      },
+      {
+       "conf": 0.53,
+       "text": "'",
+       "y": 1000
+      }
+     ],
+     "y0": 5160,
+     "y1": 7040
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.539,
+       "text": "7 / ANIH",
+       "y": 232
+      }
+     ],
+     "y0": 6880,
+     "y1": 8000
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 364059,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_176/1583564592220cxeuk_JPEG/%BB%F3%C0%DA_%B0%D1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "pepe mood",
+       "y": 560
+      },
+      {
+       "conf": 0.986,
+       "text": "페페무드",
+       "y": 606
+      },
+      {
+       "conf": 0.939,
+       "text": "Instagram, pepe. mood",
+       "y": 878
+      },
+      {
+       "conf": 0.927,
+       "text": "Kakao. 페페무드",
+       "y": 896
+      },
+      {
+       "conf": 0.954,
+       "text": "www. pepemood.com",
+       "y": 917
+      },
+      {
+       "conf": 0.95,
+       "text": "Scent / Objet / Homedeco",
+       "y": 953
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 311779,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_169/1583564592211fiz0K_JPEG/%BC%B1%B9%B0%C6%F7%C0%E5_%BE%C8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "pepe moud / pepe mood",
+       "y": 674
+      },
+      {
+       "conf": 0.923,
+       "text": "SCENT  OBJET  HOMEDECO",
+       "y": 716
+      },
+      {
+       "conf": 0.873,
+       "text": "pepe mood / SCENT I OBJET  HOMEDECO",
+       "y": 726
+      },
+      {
+       "conf": 0.932,
+       "text": "SCENT  OBJET  HOMEDECO",
+       "y": 765
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 326619,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_163/1583564592221RR7Xq_JPEG/%BC%EE%C7%CE%B9%E9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.861,
+       "text": "pepe mood",
+       "y": 411
+      },
+      {
+       "conf": 0.954,
+       "text": "페페무드",
+       "y": 444
+      },
+      {
+       "conf": 0.883,
+       "text": "pepe mood",
+       "y": 580
+      },
+      {
+       "conf": 0.877,
+       "text": "페페무드",
+       "y": 612
+      },
+      {
+       "conf": 0.962,
+       "text": "Instagram, pepe,mood",
+       "y": 632
+      },
+      {
+       "conf": 0.825,
+       "text": "Kakao. 페케무드",
+       "y": 643
+      },
+      {
+       "conf": 0.981,
+       "text": "www.pepemood.com",
+       "y": 658
+      },
+      {
+       "conf": 0.981,
+       "text": "Scent/Objet /Homedeco",
+       "y": 684
+      },
+      {
+       "conf": 0.925,
+       "text": "Instagram, pepe, mood",
+       "y": 733
+      },
+      {
+       "conf": 0.808,
+       "text": "Kakao. 페제무드",
+       "y": 747
+      },
+      {
+       "conf": 0.988,
+       "text": "www.pepemood.com",
+       "y": 760
+      },
+      {
+       "conf": 0.884,
+       "text": "Scent/Objet / Homedeco",
+       "y": 782
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:4789545981",
+ "links_sha256": "c1002faeac8c39a8cfa509702593ddff775b14b99e503e1ce6aea74e91afd89a",
+ "product_id": "4789545981",
+ "seconds": 28.3,
+ "skipped": []
+}
