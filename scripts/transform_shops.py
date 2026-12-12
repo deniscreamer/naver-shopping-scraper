@@ -403,6 +403,18 @@ RULES = {
                                    gift_axis_out=True, no_choice_out=True, free_choices=True, maker_brand=True,
                                    power_ok=(), reviewed=True)
                for leaf in ("50003356", "50000968", "50003357", "50002677", "50002682", "50006997")},
+            # 촛대/홀더, Candle Accessories (A2, 2026-12-11, the agent's proposal under the owner's "Делай 1" and his
+            # yes to sets with no floor, research/candle-accessories PLAN.md): a dearer variant is a bigger holder or
+            # another finish (Pepe Mood's "3sizes", "3colors"): its own version (paid variants); a candle or a
+            # matchbox offered for money is other goods (no paid add-ons); the holder's size and weight are in the
+            # images; a gift axis and a "no choice" value out, a free colour pick the buyer's option, a maker's firm
+            # name no brand; an LED or mains piece held (power_ok=()); a famous third party's character only with a
+            # license on the page (anj_artworks' Gromit holder 9707576858); a B급 / 미세하자 variant beside sound
+            # ones left out (the leaf's `used` words); one section, no kind split; a new category: DRAFT until the
+            # pilots' review and the owner's word
+            "50003354": CategoryRules(paid_variants=True, paid_addons=False, description_images=True,
+                                      gift_axis_out=True, no_choice_out=True, free_choices=True, maker_brand=True,
+                                      power_ok=(), character_ip=True, variant_drop=("used",), reviewed=False),
         }),
 }
 

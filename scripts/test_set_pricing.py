@@ -170,7 +170,7 @@ def test_the_transform_keeps_the_limits_only_where_sets_are_sold(monkeypatch):
 
 
 def test_home_scents_and_accessories_have_their_own_ladders_beside_the_candles():
-    """The owner, 2026-12-06: home scents start at 10/20/30, accessories are one or two; the candles keep theirs."""
+    """The owner, 2026-12-06: home scents start at 10/20/30; accessories (2026-12-11) take the candles' ladders."""
     sachet = candle(3000, 50, (100, 70, 10))
     assert [n for n, _ in sold(sachet)] == [6, 12, 18]
     scents = [(n, p) for n, p in (((v.get("set") or {"count": 1})["count"], SHOP.quote(v, x, "50003356").price)
@@ -178,10 +178,14 @@ def test_home_scents_and_accessories_have_their_own_ladders_beside_the_candles()
     assert [n for n, _ in scents] == [10, 20, 30]
     tablets = S.expand(candle(7000, 150, (90, 90, 25)), SHOP, "50003357")
     assert [v["set"]["count"] for v in tablets["variants"]] == [6, 12, 24]
-    holder = S.expand(candle(15000, 450, (120, 110, 110)), SHOP, "50003354")
-    assert [v["set"]["count"] for v in holder["variants"]] == [1, 2]
-    with pytest.raises(PriceError, match="the owner decides"):
-        S.expand(candle(6000, 300, (100, 100, 100)), SHOP, "50003354")      # a $6 holder would sell at $104
+    # accessories: the candles' ladders and no floor (the owner 2026-12-11): a 3,000 KRW glass tealight holder
+    # sells in fours, a 26,500 KRW ceramic one in twos; a $6 holder is no longer held
+    tealight = S.expand(candle(3000, 300, (130, 120, 100)), SHOP, "50003354")
+    assert [v["set"]["count"] for v in tealight["variants"]] == [4, 8, 12]
+    ceramic = S.expand(candle(26500, 450, (150, 130, 80)), SHOP, "50003354")
+    assert [v["set"]["count"] for v in ceramic["variants"]] == [2, 4, 6]        # $179 / $254 / $334
+    assert S.expand(candle(6000, 300, (100, 100, 100)), SHOP, "50003354")["variants"]
+    assert set_rule("chouxcandles", "50003354").min_goods_share == 0
     dear = S.expand(candle(150000, 1500, (250, 200, 200)), SHOP, "50003354")
     assert [v.get("set") for v in dear["variants"]] == [None]                  # $185 for one is passed: as listed
     assert set_rule("chouxcandles", "50003356") is set_rule("chouxcandles", "50000968")

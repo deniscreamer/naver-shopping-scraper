@@ -837,7 +837,8 @@ Character & Novelty Headcovers (50002819, 2026-12-01; the owner: "Главный
 персонажей", the policy delegated to the agent). The section sells (a) officially licensed character goods (the
 licensor or an official licensee named), (b) a golf brand's own mascot or characters, (c) generic novelty, animal,
 food and funny designs. It leaves out a famous third party's character with no license on the page. The words are
-in one place, the category's `character_ip` rule of `listing_title_rules.json` (dated reasons in its `why`):
+in one place, the category's `character_ip` rule of `listing_title_rules.json` (dated reasons in its `why`) Choux Candles' Candle Accessories (50003354, 2026-12-11) has its own copy: the same characters plus Wallace &
+Gromit (anj_artworks' Gromit holder 9707576858), without the golf licensees):
 
 - `tokens`: the characters and their owners (Disney, Mickey, Pooh, Toy Story, Marvel, Star Wars, Snoopy / Peanuts,
   Sanrio and Hello Kitty / Kuromi / My Melody / Cinnamoroll / Pompompurin, Pokemon / Pikachu, Super Mario / Nintendo,

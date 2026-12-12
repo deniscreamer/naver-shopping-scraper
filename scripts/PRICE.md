@@ -299,24 +299,24 @@ not change is skipped). The rule "ask the owner before touching published produc
 
 A shop with free delivery may sell a product in sets we make: n pieces in one carton, so FedEx is paid once. On for a
 Naver leaf with a `SetRule` in the shop's `Delivered.sets`; off everywhere else, where nothing changes. Chouxcandles
-(the owner 2026-12-04 candles, 2026-12-06 home scents and accessories, the same price rule and caps):
+(the owner 2026-12-04 candles, 2026-12-06 home scents and accessories, 2026-12-11 accessories in the candles' ladders; the same price rule and caps):
 
 | Section | Naver leaves | Ladders, tried in order | Goods' least share |
 |---|---|---|---|
 | Candles | 50003353 | 6/12/18, 4/8/12, 3/6/9, 2/4/6, 1/2/3, 1/2 | none: a cheap mini is sold whatever it costs delivered (the owner 2026-12-07) |
 | Home scents (wax tablets, sachets, solid concentrates) | 50003356, 50003357, 50002677, 50002682, 50000968, 50006997 (`CHOUX_HOME_SCENTS`) | 10/20/30, 6/12/24, 3/6/9, 2/4/6, 1/2/3, 1/2 | 15 % |
-| Accessories (holders, trays) | 50003354 | 1/2 | 8 %: holds a single piece under ~10,000 KRW |
+| Accessories (holders, trays) | 50003354 | 6/12/18, 4/8/12, 3/6/9, 2/4/6, 1/2/3, 1/2 (the owner 2026-12-11; 1/2 at 8 % before) | none, as the candles (the owner 2026-12-11: a 3,000 KRW tealight holder sells as 4 / 8 / 12) |
 
 Left out on purpose, so job.py's preflight stops them: 50000314 (perfume, a liquid), 50001069 (dolls), 50014980 (car
 fresheners, mostly liquid). The table below shows the candles' numbers.
 
 | Step | Rule (chouxcandles) |
 |---|---|
-| The sizes | the first of 6/12/18, 4/8/12, 3/6/9, 2/4/6, 1/2/3, 1/2 whose smallest set is <= $185, largest <= $400, largest parcel <= 8.5 kg, and (home scents, accessories) whose smallest set's goods are at least the section's share (2026-12-11, Aronica's 6-sachet pack 10759741529: (6, 12, 24) fitted the caps, then was held at 6.9 %); else one piece. Sizes over the seller's purchase limit or stock are left out first. One choice a product, by its dearest variant |
+| The sizes | the first of 6/12/18, 4/8/12, 3/6/9, 2/4/6, 1/2/3, 1/2 whose smallest set is <= $185, largest <= $400, largest parcel <= 8.5 kg, and (home scents) whose smallest set's goods are at least the section's share (2026-12-11, Aronica's 6-sachet pack 10759741529: (6, 12, 24) fitted the caps, then was held at 6.9 %); else one piece. Sizes over the seller's purchase limit or stock are left out first. One choice a product, by its dearest variant |
 | The carton | the smallest a x b x layers, 1 cm of wrap a side of a piece, 1 cm of wall, 150 g (`carton`) |
 | The price | `Policy.quote` of n pieces: (purchase + delivery in Korea for n pieces + 12.5 % duty + $3 + FedEx x1.10 + profit) / 0.97, ending in 4 or 9; profit $40 + 5 % of the purchase |
 | The strikethrough (`compareAtPrice`) | what as many pieces cost as the smaller sets on the page; none on the smallest. The site must label it "bought as separate sets", never "was": it is no former price |
-| Held | never for candles (the owner 2026-12-07). Home scents: the goods under 15 % of the smallest set's price, for any one variant (a small and a large jar on one page): the owner decides |
+| Held | never for candles (the owner 2026-12-07) and accessories (2026-12-11). Home scents: the goods under 15 % of the smallest set's price, for any one variant (a small and a large jar on one page): the owner decides |
 | Sold as listed, one by one | an apparel size, a required choice, three options already (a home scent folds one first, below) |
 | A seller's multi-pack (the owner 2026-12-09: "2개 ... 2/4/6") | the pack is the unit bought: only ladders of whole packs (a 2-pack 6/12/18, 4/8/12, 2/4/6; a 3-pack 6/12/18, 3/6/9), then the pack's own p/2p/3p, p/2p, then 2p/4p/6p, 3p/6p/9p, 4p/8p/12p (a cheap pack whose small sets are too little goods: Aronica's 7,900 KRW six sachets sell 18, 36 or 54 at $149, $189, $239, the goods 15.9 % of the smallest, 2026-12-11); none fits: the pack alone, as listed. A set of n pieces buys n / p packs (`set.pack`, `set.buy`; the metafield `setPack`, `setBuy`). The title drops the seller's pack count ("2-Pack", "630gX3 pcs", "1+1+1, 3 pcs", "6EA/BOX", a bare "8gx5" after the piece's weight: PRESH 11489761520, 2026-12-11) before our ", Set of 2, 4 or 6". A product that lists single pieces too ("460g" beside "460g 2개", 4826013542) sells its singles in sets and leaves out the packs of those same pieces (`units`: by the weight, else a name; a pack of a piece not sold single, "570g 2개" beside "460g", stays; their option values too, Shopify drops an unused one). The same weight written once a piece ("198 g+198 g", Pray 5866192445) is a pack and the title keeps one weight. A pack of three option axes has no room for Set Size: sold as listed (9380774756, Shopify refused a fourth option). Packs of several counts (1+1 beside 1+1+1) are sets of their lcm, each with its record; the seller's purchase limit counts the smallest pack; a ladder a low stock cut to (p, 2p) comes back whole; the title keeps a noun of its own ("Gift Set") and drops only the one after the count ("2 pcs Set"; the code review 2026-12-09) |
 | After publication | a product sold in sets keeps its sizes (the ledger's `sets`) until a limit is passed by more than 10 %; the prices move. A low stock takes the bigger sets off until it is back. One sold by the piece gets sets once a ladder fits |

@@ -714,6 +714,22 @@ def test_a_candle_titles_colour_count_is_left_out(tmp_path):
     assert _answer(item, "Pepe Mood Christmas Dome Candle 3SIZE") == ("Pepe Mood Christmas Dome Candle", [])
 
 
+def test_a_candle_holders_colour_and_size_counts_are_left_out(tmp_path):
+    """The Candle Accessories pilot of 30 (2026-12-12): Pepe Mood 7521215778 "3구 클래식 테이퍼 촛대 3COLORS" failed
+    "codes lost: missing 3COLORS", 7522020353 "앤틱 롱 테이퍼 촛대 (3sizes)" went out "... Candlestick 3sizes"."""
+    import translation_dicts as D
+    title = "3구 클래식 테이퍼 촛대 3COLORS 빈티지 캔들홀더"
+    prepared = {"key": "chouxcandles:naver:1:1", "source": {"category_id": "50003354"}, "notes": [],
+                "product": {"title_ko": title, "options": [{"name_ko": "색상", "values_ko": ["골드", "실버", "블랙"]}]},
+                "texts": [{"id": "title:t", "kind": "title", "ko": title}]}
+    dicts = D.Dictionaries(str(tmp_path / "live"), str(tmp_path / "none"))
+    item = next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+    assert _answer(item, "Classic 3-Arm Taper Candlestick") == ("Classic 3-Arm Taper Candlestick", [])
+    prepared["product"]["title_ko"] = prepared["texts"][0]["ko"] = "앤틱 롱 테이퍼 촛대 (3sizes)"
+    item = next(i for i in T.plan(prepared, dicts, {}, TENANT)[2] if i["kind"] == "title")
+    assert _answer(item, "Antique Long Taper Candlestick 3sizes") == ("Antique Long Taper Candlestick", [])
+
+
 def test_a_sellers_buy_n_offer_leaves_the_title(tmp_path):
     """The Choux Christmas run (2026-12-07): Dear My Candle 6008038510 "크리스마스 2+1 미니 트리 ... 2개구매시1개더드림"
     (one candle an order, the offer on several orders: no pack) failed "numbers changed: missing 1, 1, 2, 2" twice."""

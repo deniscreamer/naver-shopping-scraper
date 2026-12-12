@@ -959,3 +959,25 @@ def test_the_six_home_scent_leaves_are_one_job():
                              "not_a_scent", "dried_plant"]
         assert (codes[8:] == ["no_scent_word"]) == (leaf in ("50000968", "50003357", "50006997"))
     assert together("50003353") == []
+
+
+@pytest.mark.parametrize("title, code", [
+    # read on the 157 titles of 50003354 in the section's 29 seller categories (research/candle-accessories,
+    # 2026-12-11): 143 kept, 14 out, every holder kept
+    ("크리스마스 루돌프 유리 티라이트 캔들홀더 촛대 연말 테이블 연출", None),
+    ("캔들받침 유리 원형 플레이트 인센스 디퓨저 트레이 받침대", None),          # a candle plate naming its other uses
+    ("무드등 티라이트 촛대 유리 캔들홀더", None),                               # 6406854478: no lamp
+    ("티라이터 홀더 글라스 보티브", None),                                     # 티라이터 is no lighter
+    ("캔들 성냥 홀더 세트", None),                                             # a holder with matches: sold with the note
+    ("우드 원목 향꽂이 인센스 스틱 홀더  향받침대", "title:incense_only"),        # 5808624995
+    ("브라스 테이퍼 촛대 미세하자 상품 골드 빈티지 식탁 테이블 선반 감성 연출", "title:used"),   # 10486013903
+    ("B급 할인 상품 / 인테리어 우드 캔들받침대 향받침대 인센스트레이 티코스터", "title:used"),  # 9057482433
+    ("그로밋 악세사리 캔들 홀더", "title:character_ip"),                          # 9707576858
+    ("정품 라이선스 그로밋 캔들 홀더", None),                                    # a license word: read, page decides
+    ("캔들워머 전구 할로겐 램프", "title:warmer_lamp"),
+    ("롱 라이터 점화기", "title:fire_starter"),
+    ("리드스틱 디퓨저 리필액 200ml", "title:liquid"),
+    ("주얼리 보석함 소품", "title:no_accessory_word"),
+])
+def test_candle_accessories_take_holders_plates_and_trays(title, code):
+    assert title_rule(title, title_rules("50003354")) == code

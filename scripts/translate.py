@@ -205,7 +205,9 @@ BAG_WAYS = re.compile(r"(\d{1,2})\s?(?:분할|구)(?![가-힣])")
 # offers ("... 커플 11종", 6316304324 went out "... Stand Bag 11 pcs" over 11 colour variants; "전 3색상", Cobra
 # 11403888620, "- 3 Colors" over one), read on the sanitized source (12종 is "12 pcs" by then: BAG_KINDS on the Korean)
 BAG_COLOURS = re.compile(r"(?<![\dA-Za-z])(?:전\s?)?\d{1,2}\s?(?:색상|컬러|colou?rs?|가지\s?색상?)(?![A-Za-z가-힣])", re.I)
-TITLE_COLOUR_COUNTS = frozenset({"50003353"})     # candles: a colour count in the title (BAG_COLOURS), 2026-12-07
+TITLE_COLOUR_COUNTS = frozenset({"50003353",      # candles: a colour count in the title (BAG_COLOURS), 2026-12-07
+                                 "50003354"})     # candle accessories, the pilot of 30 (2026-12-12): Pepe Mood
+                                                  # 7521215778 "... 3COLORS" failed "codes lost", 7522020353 "3sizes"
 TITLE_SIZE_COUNT = re.compile(r"(?<![\dA-Za-z])\d{1,2}\s?(?:size|사이즈)s?(?![A-Za-z가-힣])", re.I)
 BAG_KINDS = re.compile(r"(?<![\d.])(\d{1,2})\s?종(?![가-힣])")
 BAG_COUNT_EN = r"\(?(?:All\s)?\d{1,2}[- ]?(?:pcs|pieces?|Colou?rs?|Designs?|Styles?|Types?|Kinds?)\)?"

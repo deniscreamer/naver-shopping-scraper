@@ -930,6 +930,18 @@ review: they had billed a 5-pack as 5 x the kind's default piece). Packs: the ro
 on the probe's boxes (probe.md "Price check", the eight pages): every smallest set $119-174, under the $185 cap, the
 probe moving a price $0-10; Lumie's tag counted as 2 is $124-134 for 10 where one tag a piece was $164.
 
+**Candle Accessories (2026-12-11, table version 47, Choux Candles; the package defaults the agent's).** The row of
+Naver 50003354 (candle holders, plates, trays, coasters, cloches): one piece for a shared carton, the row's own fields
+a glass tealight, votive or pillar holder or a candle plate (200 g, 300 g packed, 13 x 12 x 10 cm with bubble wrap),
+kinds read in this order: seller_set (the whole set, 400 g, 20 x 15 x 12 cm; N종 over N variants is a pick, not a
+set), cloche (350 g, 17 x 17 x 20 cm), wreath (a candle wreath of artificial pine, 150 g, 20 x 20 x 8 cm; the pilot of
+5: Pepe Mood 12694734470's 16 cm wreath had taken the 13 cm glass holder's box; not after 크, 인 or 파), plaster_tray (400 g, 23 x 16 x 5 cm), taper_holder (250 g, 17 x 11 x 10 cm;
+N구 candelabra), ceramic (300 g, 15 x 13 x 8 cm), candle_tool (70 g, 20 x 7 x 3 cm), incense_holder (60 g), coaster
+(40 g, 11 x 11 x 2 cm), tray (180 g, 20 x 14 x 3 cm; a glass, ceramic or plaster one takes its material's kind).
+Written offline from the 157 cards of the leaf, restamped from a live probe of 10 pages (research/candle-accessories/
+probe.md: one stated weight, Pepe Mood 4136275131 60 g, under the row's 200 g); confidence 1, to restamp from the
+pilots of 5 and 30. `PIECE_G` reads a piece of 5-3000 g there.
+
 ### A candle in a vessel (`jar_measures.py`, table version 43, the owner 2026-12-09)
 
 "Отдельное правило для свечей с банкой, тк они тяжелее". A seller states the wax, never the jar ("570g", "240g

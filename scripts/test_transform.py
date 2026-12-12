@@ -3573,3 +3573,20 @@ def test_a_free_service_axis_keeps_its_no_choice_rows():
 def test_the_fold_is_off_until_the_site_carries_a_required_field_to_the_cart():
     # 2026-12-11: a required text field shows no add-to-cart (PUBLISH.md), so a folded product could not be bought
     assert transform.FOLD_ON is False
+
+
+@pytest.mark.parametrize("pid, kind, box", [
+    # the Candle Accessories pilots (2026-12-11/12, real lines): a 16 cm candle wreath, a 15 cm iron holder whose
+    # only taper word is its spec row 형태: 테이퍼, a 7.5 cm mini ceramic dish
+    ("12694734470", "wreath", (200, 200, 80, 250)),
+    ("11057891986", "taper_holder", (170, 110, 100, 380)),
+    ("4887881558", "mini_dish", (100, 90, 50, 150)),
+])
+def test_a_candle_accessorys_box_is_its_kinds(pid, kind, box):
+    p = _choux_real(pid, paid=True)
+    assert p["status"] == "ready" and p["source"]["category_id"] == "50003354"
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        assert {pk[f].get("kind") for f in ("package_length_mm", "package_weight_g")} == {kind}
+        assert tuple(pk[f]["central"] for f in ("package_length_mm", "package_width_mm", "package_height_mm",
+                                                 "package_weight_g")) == box

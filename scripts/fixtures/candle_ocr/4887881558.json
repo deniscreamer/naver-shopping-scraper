@@ -1,0 +1,826 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 55341,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240731_201/1722352440653dAyc0_PNG/tmp8899227772994844347.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "siwolhyang",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "HANDMADE SCENTED / CANDLE",
+       "y": 290
+      },
+      {
+       "conf": 0.99,
+       "text": "our / motto / is to / present you a 1 / fragrant day.",
+       "y": 378
+      },
+      {
+       "conf": 0.945,
+       "text": "we make / handmade / scented  / candles",
+       "y": 408
+      },
+      {
+       "conf": 0.846,
+       "text": "with natural / wax  / and / high / quality / fragrance oil.",
+       "y": 441
+      },
+      {
+       "conf": 0.958,
+       "text": "SINCE 2018",
+       "y": 525
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 2663887,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240731_83/1722352440756wvChp_PNG/tmp308456970455772969.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "siwolhyang",
+       "y": 213
+      },
+      {
+       "conf": 0.952,
+       "text": "콩에서 추출한 식물성 원료 소이왁스(NO 파라핀)",
+       "y": 644
+      },
+      {
+       "conf": 0.977,
+       "text": "벌집에서추출한 비즈(밀랍)왁스",
+       "y": 769
+      },
+      {
+       "conf": 0.974,
+       "text": "프리미엄 향수에 쓰이는 높은 등급의 고급",
+       "y": 901
+      },
+      {
+       "conf": 0.962,
+       "text": "프래그런스오일(프탈레이트 FREE)",
+       "y": 957
+      },
+      {
+       "conf": 0.999,
+       "text": "안전기준 적합 확인을 완료한 믿을 수 있는 제품",
+       "y": 1085
+      },
+      {
+       "conf": 0.991,
+       "text": "왁스 최대치의 향료를 넣어 풍부한 발향",
+       "y": 1213
+      },
+      {
+       "conf": 0.971,
+       "text": "주문 후 즉시 제작하는1:1 오더메이드",
+       "y": 1343
+      },
+      {
+       "conf": 0.994,
+       "text": "모든 제품 추가 비용 없이 개별 선물포장",
+       "y": 1475
+      },
+      {
+       "conf": 0.902,
+       "text": "made sceny",
+       "y": 1743
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 785854,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200411_70/1586584856090t0slB_JPEG/IMG_20200411_145514_508.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "Scent.",
+       "y": 67
+      },
+      {
+       "conf": 0.808,
+       "text": "d",
+       "y": 122
+      },
+      {
+       "conf": 0.599,
+       "text": "sour",
+       "y": 132
+      },
+      {
+       "conf": 0.816,
+       "text": "For",
+       "y": 156
+      },
+      {
+       "conf": 0.684,
+       "text": "Thank / you",
+       "y": 175
+      },
+      {
+       "conf": 0.567,
+       "text": "HAPP / vou / Made",
+       "y": 177
+      },
+      {
+       "conf": 0.776,
+       "text": "rang at the bel / I went circuit / pass the",
+       "y": 514
+      },
+      {
+       "conf": 0.983,
+       "text": "am",
+       "y": 601
+      },
+      {
+       "conf": 0.959,
+       "text": "returned an / went to",
+       "y": 616
+      },
+      {
+       "conf": 0.608,
+       "text": "2s",
+       "y": 668
+      },
+      {
+       "conf": 0.852,
+       "text": "Miss Havi",
+       "y": 653
+      },
+      {
+       "conf": 0.507,
+       "text": "D / 1",
+       "y": 720
+      },
+      {
+       "conf": 0.998,
+       "text": "ingly",
+       "y": 732
+      },
+      {
+       "conf": 0.649,
+       "text": "careful / ai",
+       "y": 759
+      },
+      {
+       "conf": 0.895,
+       "text": "what I / said,",
+       "y": 800
+      },
+      {
+       "conf": 0.952,
+       "text": "'and I thought you would kindly not / turned.",
+       "y": 861
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 433694,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200411_214/15865849413579a0KJ_JPEG/IMG_20200411_145324_205.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.937,
+       "text": "scent.",
+       "y": 107
+      },
+      {
+       "conf": 0.809,
+       "text": "candle / ror",
+       "y": 189
+      },
+      {
+       "conf": 0.909,
+       "text": "Thank / you",
+       "y": 229
+      },
+      {
+       "conf": 0.812,
+       "text": "PP",
+       "y": 286
+      },
+      {
+       "conf": 0.853,
+       "text": "rang at the bel' / I went circuit / personal disadva / pass the",
+       "y": 556
+      },
+      {
+       "conf": 0.654,
+       "text": "a / Sun",
+       "y": 616
+      },
+      {
+       "conf": 0.728,
+       "text": "108 / likewise,",
+       "y": 633
+      },
+      {
+       "conf": 0.961,
+       "text": "went to / good-by",
+       "y": 681
+      },
+      {
+       "conf": 0.513,
+       "text": "Miss Havl / returned an / 2s",
+       "y": 729
+      },
+      {
+       "conf": 0.911,
+       "text": "She was then just ar",
+       "y": 790
+      },
+      {
+       "conf": 0.998,
+       "text": "146",
+       "y": 1057
+      },
+      {
+       "conf": 0.767,
+       "text": "turned. / ced as",
+       "y": 1073
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 706564,
+   "height": 1281,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200411_145/1586584948475ukMBw_JPEG/IMG_20200411_145442_017.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.86,
+       "text": "Date",
+       "y": 114
+      },
+      {
+       "conf": 0.633,
+       "text": "3",
+       "y": 163
+      },
+      {
+       "conf": 0.947,
+       "text": "Thank / Made",
+       "y": 156
+      },
+      {
+       "conf": 0.914,
+       "text": "you",
+       "y": 179
+      },
+      {
+       "conf": 0.799,
+       "text": "shoula",
+       "y": 520
+      },
+      {
+       "conf": 0.909,
+       "text": "personal disadvant / I went circuit / having to pass the siiop.",
+       "y": 526
+      },
+      {
+       "conf": 0.899,
+       "text": "back when / my gloves. / rang at the bel'",
+       "y": 588
+      },
+      {
+       "conf": 0.879,
+       "text": "likewise, tu / 'You?'",
+       "y": 642
+      },
+      {
+       "conf": 0.634,
+       "text": "indap / good-bye / 'Iamg",
+       "y": 687
+      },
+      {
+       "conf": 0.805,
+       "text": "went to asl / I was nc",
+       "y": 729
+      },
+      {
+       "conf": 0.953,
+       "text": "returned an. / Miss Havi.",
+       "y": 762
+      },
+      {
+       "conf": 0.883,
+       "text": "of yore, and at L / spread table, l",
+       "y": 802
+      },
+      {
+       "conf": 0.907,
+       "text": "She was then just a / 'Don't go, Sarah,",
+       "y": 840
+      },
+      {
+       "conf": 0.935,
+       "text": "mind my taking leave of you.' / 'I start for London, Mis.",
+       "y": 889
+      },
+      {
+       "conf": 0.817,
+       "text": "cd.",
+       "y": 1013
+      },
+      {
+       "conf": 0.968,
+       "text": "146 / was exceed-",
+       "y": 1049
+      }
+     ],
+     "y0": 0,
+     "y1": 1281
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 604158,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200411_139/1586584962319bAQEN_JPEG/IMG_20200411_144744_713.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.908,
+       "text": "my glove / rang at th / I wentc'",
+       "y": 661
+      },
+      {
+       "conf": 0.991,
+       "text": "likewise,tur / back when",
+       "y": 711
+      },
+      {
+       "conf": 0.859,
+       "text": "good-bye to Mi / 'I am going / 'You?'said",
+       "y": 762
+      },
+      {
+       "conf": 0.921,
+       "text": "went to ask if I were  / I was not expecr",
+       "y": 828
+      },
+      {
+       "conf": 0.952,
+       "text": "returned and took me up, ste",
+       "y": 864
+      },
+      {
+       "conf": 0.995,
+       "text": "say",
+       "y": 1065
+      },
+      {
+       "conf": 0.875,
+       "text": "mind my taking leave of you.' / delay, she / /hile she",
+       "y": 1081
+      },
+      {
+       "conf": 0.998,
+       "text": "146",
+       "y": 1229
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 619927,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200411_176/1586584989957H8Y4P_JPEG/IMG_20200411_144827_757.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.71,
+       "text": "eandie / For",
+       "y": 176
+      },
+      {
+       "conf": 0.904,
+       "text": "you / Made",
+       "y": 213
+      },
+      {
+       "conf": 0.968,
+       "text": "Thank",
+       "y": 232
+      },
+      {
+       "conf": 0.522,
+       "text": "O",
+       "y": 266
+      },
+      {
+       "conf": 0.945,
+       "text": "should",
+       "y": 422
+      },
+      {
+       "conf": 0.886,
+       "text": "I went circuitr",
+       "y": 464
+      },
+      {
+       "conf": 0.97,
+       "text": "ask",
+       "y": 648
+      },
+      {
+       "conf": 0.901,
+       "text": "She / spread table, lean. / Miss Havish",
+       "y": 644
+      },
+      {
+       "conf": 0.832,
+       "text": ", and at the s / 8",
+       "y": 700
+      },
+      {
+       "conf": 0.861,
+       "text": "careful what I said, / she sa",
+       "y": 755
+      },
+      {
+       "conf": 0.99,
+       "text": "146",
+       "y": 928
+      },
+      {
+       "conf": 0.659,
+       "text": "2s",
+       "y": 962
+      }
+     ],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1020051,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200411_82/1586584999730BxFeF_JPEG/IMG_20200411_144137_384.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.89,
+       "text": "candle",
+       "y": 269
+      },
+      {
+       "conf": 0.861,
+       "text": "\"Yes, my lady,\" Wells replied.\"I know, my lady.\" / \"Oh, you always know everything, Well,\" Lady Mary / DEATH IN THE CASTLE W 128",
+       "y": 365
+      },
+      {
+       "conf": 0.9,
+       "text": "\"rer as far / rorway,",
+       "y": 524
+      },
+      {
+       "conf": 0.799,
+       "text": "ere.",
+       "y": 675
+      },
+      {
+       "conf": 0.825,
+       "text": "complained. / ... In the libr / you",
+       "y": 671
+      },
+      {
+       "conf": 0.93,
+       "text": "00",
+       "y": 727
+      },
+      {
+       "conf": 0.993,
+       "text": "delicate / oice",
+       "y": 755
+      },
+      {
+       "conf": 0.897,
+       "text": "elish and / as possible fr / laughing sof",
+       "y": 748
+      },
+      {
+       "conf": 0.908,
+       "text": "n his nap- / the room,\" / \"Listen t / 4 you?I",
+       "y": 810
+      },
+      {
+       "conf": 0.914,
+       "text": "ate effort for / have said 1 / \"I can't / -ou're out of",
+       "y": 839
+      },
+      {
+       "conf": 0.944,
+       "text": "lenty-did you / s? A castle with / He'll have / don't really",
+       "y": 898
+      },
+      {
+       "conf": 0.918,
+       "text": "aths to let for a / which is twenty / roared on. / John Blayl. / your mind. You oughtn't to be avrcu to go around alone,",
+       "y": 969
+      },
+      {
+       "conf": 0.945,
+       "text": "nany castles a thou- / haven't been able to ge- / \"What do you n. / Johnny! I wouldn't let those paintings out of the country— / not for nothing! I shan't give them to anybody,either, not / yen to the Metropolitan—I paid good money for them! I11",
+       "y": 1007
+      },
+      {
+       "conf": 0.929,
+       "text": "et there's a straw of a / stay over, Richard.\" / ced at Kate again and swung his arm / fashion, pretending to wind up / talking! I agree with",
+       "y": 1049
+      },
+      {
+       "conf": 0.906,
+       "text": "\" Lady Mary said. / now sat back to / ly happen?\" / Foundation first.\" / into the telephone. / you. Ah-\" / t on again.",
+       "y": 1124
+      },
+      {
+       "conf": 0.956,
+       "text": "Ier gen- / agree",
+       "y": 1205
+      },
+      {
+       "conf": 0.867,
+       "text": "she / aid",
+       "y": 1245
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1080341,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200411_61/1586585085395Gfzuf_JPEG/IMG_20200411_144207_220.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "Date-",
+       "y": 292
+      },
+      {
+       "conf": 0.694,
+       "text": "100a12 / axoma / you.",
+       "y": 324
+      },
+      {
+       "conf": 0.532,
+       "text": "aiu",
+       "y": 1173
+      },
+      {
+       "conf": 0.933,
+       "text": "ed in ti",
+       "y": 1204
+      },
+      {
+       "conf": 0.799,
+       "text": "r a verr.",
+       "y": 1232
+      },
+      {
+       "conf": 0.963,
+       "text": "wa",
+       "y": 1263
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 237548,
+   "height": 477,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240731_234/1722352465920FgGYm_PNG/tmp6185322344223506486.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "Package - bag",
+       "y": 91
+      },
+      {
+       "conf": 0.912,
+       "text": "siwol",
+       "y": 152
+      },
+      {
+       "conf": 0.501,
+       "text": "hyan",
+       "y": 160
+      },
+      {
+       "conf": 0.982,
+       "text": "필요하시면 추가상품에서",
+       "y": 169
+      },
+      {
+       "conf": 1.0,
+       "text": "구매해주세요",
+       "y": 218
+      },
+      {
+       "conf": 0.706,
+       "text": "siwol",
+       "y": 269
+      },
+      {
+       "conf": 0.63,
+       "text": "byang",
+       "y": 276
+      },
+      {
+       "conf": 0.999,
+       "text": "종이봉투|종이쇼핑백",
+       "y": 323
+      },
+      {
+       "conf": 0.975,
+       "text": "12*22*6cm 18*23*9cm",
+       "y": 367
+      }
+     ],
+     "y0": 0,
+     "y1": 477
+    }
+   ],
+   "status": "read",
+   "width": 1079
+  },
+  {
+   "bytes": 194604,
+   "height": 908,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240731_38/17223524659205To43_PNG/tmp7284296801865397890.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "배송/교환/반품 안내",
+       "y": 37
+      },
+      {
+       "conf": 0.967,
+       "text": "소이캔들은 직사광선,온도나 습도 등 환경요인에 매우 민감합니다.캔들",
+       "y": 126
+      },
+      {
+       "conf": 0.983,
+       "text": "표면이 매끄럽지 않거나 수축 또는 갈라지거나 이슬이 맺히거나,용기와",
+       "y": 173
+      },
+      {
+       "conf": 0.993,
+       "text": "왁스 사이가 들뜨거나 캔들이 하얗게 변하는 등의 현상이 나타날 수 있습",
+       "y": 217
+      },
+      {
+       "conf": 0.972,
+       "text": "니다.또한 화이트 컬러 캔들의 경우 향료에 따라 시간이 지나면서 변색이",
+       "y": 263
+      },
+      {
+       "conf": 0.984,
+       "text": "될 수 있습니다.이런 점들은 불량이 아니라 보조제 등의 화학성분이 들어",
+       "y": 309
+      },
+      {
+       "conf": 0.988,
+       "text": "가지 않은 소이캔들의 자연스러운 특성이므로 참고해주세요.",
+       "y": 356
+      },
+      {
+       "conf": 0.997,
+       "text": "시월향 캔들은 주문 후 제작하는 오더메이드 방식으로 일반적으로 주문",
+       "y": 445
+      },
+      {
+       "conf": 0.957,
+       "text": "후 발송까지 약 3일 정도 소요됩니다(주말 및 공휴일 제외).",
+       "y": 491
+      },
+      {
+       "conf": 0.988,
+       "text": "대량주문은 제작시간이 더 소요되므로 필요하신 날로부터 최소한 2-3주",
+       "y": 541
+      },
+      {
+       "conf": 0.997,
+       "text": "전 여유있게 문의 및 주문 부탁드립니다.최대한 안전하고 빠르게 받아보",
+       "y": 586
+      },
+      {
+       "conf": 0.966,
+       "text": "실 수 있도록 노력하니 조금만 기다려주세요.",
+       "y": 628
+      },
+      {
+       "conf": 0.986,
+       "text": "제품 파손이나 오배송인 경우에는 제품을 받으신 즉시 연락주시면 빠르게",
+       "y": 678
+      },
+      {
+       "conf": 0.998,
+       "text": "처리 도와드리겠습니다.",
+       "y": 721
+      }
+     ],
+     "y0": 0,
+     "y1": 908
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  }
+ ],
+ "key": "chouxcandles:naver:100212142:4887881558",
+ "links_sha256": "0758d69807398a8efa92259c007387bd2d2abcce560eb86002bd5840eed34716",
+ "product_id": "4887881558",
+ "seconds": 19.2,
+ "skipped": []
+}

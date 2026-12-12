@@ -181,6 +181,10 @@ CC_GIFTS = Leaf("gifts", "Gifts")
 # (plaster and wax tablets, sachets, paper perfume tags, potpourri); the collection chouxcandles-home-scents (tag
 # chouxcandles:leaf:home-scents) existed, empty
 CC_HOME_SCENTS = Leaf("home-scents", "Home Scents")
+# 2026-12-11 (A3, the agent's proposal under the owner's "Делай 1", research/candle-accessories PLAN.md): candle
+# holders, plates, trays, coasters and cloches of Naver 50003354; the collection chouxcandles-candle-accessories (tag
+# chouxcandles:leaf:candle-accessories) existed, empty
+CC_ACCESSORIES = Leaf("candle-accessories", "Candle Accessories")
 CC_HOME_SCENT_LEAVES = ("50003356", "50000968", "50003357", "50002677", "50002682", "50006997")   # shop_pricing's
                                                                    # CHOUX_HOME_SCENTS (a test keeps them equal)
 
@@ -266,6 +270,10 @@ PROFILES = {
             **{leaf: CategoryPlacement(parent=CC_HOME_SCENTS.handle, leaves={None: CC_HOME_SCENTS},
                                        source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS})
                for leaf in CC_HOME_SCENT_LEAVES},
+            # Candle Accessories (2026-12-11): one section, no split (the parent the section itself, as Home Scents); a
+            # holder collected for the tab's Christmas or Gifts section goes there as well
+            "50003354": CategoryPlacement(parent=CC_ACCESSORIES.handle, leaves={None: CC_ACCESSORIES},
+                                          source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS}),
         },
         tags=("{shop}:leaf:{leaf}", "{shop}:showcase")),
 }

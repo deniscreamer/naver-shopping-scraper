@@ -1,0 +1,783 @@
+{
+ "key": "chouxcandles:naver:100311052:11057891986",
+ "listing": {
+  "product_id": "11057891986",
+  "link": "https://smartstore.naver.com/pepecandle/products/11057891986",
+  "name": "크리스마스 골드 장식 촛대 (눈꽃) 캔들 양초 받침 받침대 인테리어 홈데코 장식 홈파티",
+  "store": {
+   "name": "페페무드",
+   "slug": "pepecandle",
+   "link": "https://smartstore.naver.com/pepecandle",
+   "channel_no": "100311052"
+  },
+  "pricing": {
+   "sale_price": 9900,
+   "discounted_price": 9900,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 99,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50003354",
+  "reviews": {
+   "count": 2,
+   "average_score": 5.0,
+   "premium_count": 0
+  },
+  "stock_quantity": 20,
+  "image": "https://shop-phinf.pstatic.net/20261022_219/1792621058830Uvi1c_PNG/18387832916942769_1657794923.png",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/pepecandle/category/b610f777715d4ccea4d5746463343efd",
+   "id": "b610f777715d4ccea4d5746463343efd",
+   "name": "X-mas",
+   "store": "pepecandle",
+   "page": 2
+  },
+  "key": "chouxcandles:naver:100311052:11057891986",
+  "section": "candle-accessories"
+ },
+ "details": {
+  "id": "11057891986",
+  "origin_product_id": "11005680458",
+  "name": "크리스마스 골드 장식 촛대 (눈꽃) 캔들 양초 받침 받침대 인테리어 홈데코 장식 홈파티",
+  "link": "https://smartstore.naver.com/pepecandle/products/11057891986",
+  "catalog_id": "88602398197",
+  "catalog_link": "https://search.shopping.naver.com/catalog/88602398197",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 9900,
+   "discounted_price": 9900,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 99,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 20,
+  "has_options": true,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20261022_219/1792621058830Uvi1c_PNG/18387832916942769_1657794923.png",
+   "https://shop-phinf.pstatic.net/20241028_285/1730100643388jiTLG_JPEG/64233580033506491_110899409.jpg",
+   "https://shop-phinf.pstatic.net/20241028_228/1730101060948zbM9D_JPEG/64233866058293217_1807157193.jpg",
+   "https://shop-phinf.pstatic.net/20241028_53/1730101061177r3LAT_JPEG/64233866287535560_2063971414.jpg",
+   "https://shop-phinf.pstatic.net/20241028_22/1730101061512RFRH1_JPEG/64233866617116853_2141748574.jpg",
+   "https://shop-phinf.pstatic.net/20241028_228/17301010618770hTVq_JPEG/64233866983775689_120955738.jpg",
+   "https://shop-phinf.pstatic.net/20241028_133/1730101062195J6PMF_JPEG/64233867305767403_1464427919.jpg",
+   "https://shop-phinf.pstatic.net/20241028_94/1730100975047hnhh3_JPEG/64233820849373165_101892516.jpg",
+   "https://shop-phinf.pstatic.net/20241028_88/1730100975447X2toa_JPEG/64233821241348994_514001194.jpg"
+  ],
+  "category": {
+   "id": "50003354",
+   "name": "촛대/홀더",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "촛대/홀더"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003354"
+   ]
+  },
+  "brand": "페페무드",
+  "brand_id": "342164",
+  "manufacturer": "페페무드 oem",
+  "model_name": null,
+  "tags": [
+   "인테리어장식",
+   "촛대장식",
+   "크리스마스장식",
+   "크리스마스소품",
+   "캔들소품",
+   "집들이선물",
+   "크리스마스캔들",
+   "크리스마스캔들홀더",
+   "크리스마스용품",
+   "크리스마스데코"
+  ],
+  "page_title": "크리스마스 골드 장식 촛대",
+  "reviews": {
+   "count": 2,
+   "average_score": 5.0,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": null,
+   "company": "롯데택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": true,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-92540236-6d0e-4676-afd5-77b8de6c28f5\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-92540236-6d0e-4676-afd5-77b8de6c28f5&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20241028_163/1730101078223r6XU8_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01_%EB%88%88%EA%BD%83.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;6646&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20241028_163/1730101078223r6XU8_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01_%EB%88%88%EA%BD%83.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-92540236-6d0e-4676-afd5-77b8de6c28f5&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;4762&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;80.61224489795919&quot;, &quot;y&quot; : &quot;24.63235294117647&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/7356619858&quot;, &quot;title&quot;: &quot;크리스마스 큐브 캔들 선물 세트 (선물상자포장) 향초 오브제 크리스마스 집들이 양초 봉봉&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;15,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:7321952302} }   ] } ,  { &quot;point&quot; : { &quot;x&quot; : &quot;30.612244897959183&quot;, &quot;y&quot; : &quot;70.03676470588235&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/4745629864&quot;, &quot;title&quot;: &quot;미니 테이퍼 캔들 향초 양초 인테리어 크리스마스 집들이 돌상 막대초 아로마&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;5,500원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:4732976646} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-f078c7d9-efdf-4d8b-80ae-3c24c217e623\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-f078c7d9-efdf-4d8b-80ae-3c24c217e623&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20241028_205/1730101086750tAboa_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02_%EB%88%88%EA%BD%83.jpg&quot;,&quot;originalWidth&quot;:&quot;1200&quot;,&quot;originalHeight&quot;:&quot;20609&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20241028_205/1730101086750tAboa_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02_%EB%88%88%EA%BD%83.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-f078c7d9-efdf-4d8b-80ae-3c24c217e623&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;14769&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;62.5&quot;, &quot;y&quot; : &quot;4.227941176470589&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/11057877035&quot;, &quot;title&quot;: &quot;크리스마스 골드 장식 촛대 (사슴) 캔들 양초 받침 받침대 인테리어 홈데코 장식 홈파티&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;9,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:11005665598} }   ] } ,  { &quot;point&quot; : { &quot;x&quot; : &quot;37.5&quot;, &quot;y&quot; : &quot;48.161764705882355&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/9289086940&quot;, &quot;title&quot;: &quot;네모 눈사람 크리스마스 캔들 향초 (목도리포함/선물포장)&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;15,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:9245500822} }   ] } ,  { &quot;point&quot; : { &quot;x&quot; : &quot;56.25&quot;, &quot;y&quot; : &quot;72.97794117647058&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/5142957966&quot;, &quot;title&quot;: &quot;돔 캔들 /향초 양초 소이 아로마 인테리어 선물 오브제 크리스마스 집들이 홈데코 신혼&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;14,500원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:5123799550} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-260269a0-ce06-476f-8cef-c611b7bb6178\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-c33a93ff-599f-4c6c-859d-2c2e10186cb3\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5f585bb3-2e4e-416c-9f82-a01b78ebf3b2\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line1\" id=\"SE-19f9c045-d6b8-448e-bfac-684f82108c3e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line1 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-58f17e3e-d646-4d5c-8dde-8b12149b3e6b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7f587384-9ef6-4e1e-bf54-3eaf2cabe31c\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-cff544b7-1f22-4cca-abfa-0b81b40d9597\"><b>유의사항</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-0a4412f0-aa5e-4a98-b50f-44e4425b9777\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-5acb2453-8664-4d8e-8582-d3af9a0eb661\">-반드시 제품 사이즈를 확인 후 구매해 주세요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6e1a646a-110e-41bc-a86b-b965d431f246\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-9ea70f93-d2b4-450d-ada1-216dbf1dd664\">-제품의 색상은 사용자의 모니터 및 설정환경에 따라 색상 차이가 있을 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e4038f33-9f52-47da-a369-07fa205b96dc\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-427edd2a-30fe-44bb-91cc-04e89cd0f492\">-사이즈는 실제 측정 위치와 각도에 따라 0.5cm정도 오차가 발생할 수 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-10c7810d-14d2-45fb-98e6-0cd18bec227b\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-4acb80d0-c8bd-43e8-9e56-a2bbbe1ed965\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-969a33f6-f728-484f-8014-4b2f0fa4a8dc\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-5ea8797b-fe4e-42fd-8984-170be1d8f879\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-0d8425b5-53d8-4780-ba03-4a43c74e44bd\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-593c915d-a86a-41c8-bdbe-73084ab3a952\"><b>교환 및 반품</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-0393922d-e3d6-4613-b551-9e60f63c345f\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-3cf0cb0b-abe2-477f-ae5a-0322de7783ed\">- 캔들, 디퓨저 제품은 주문 후 제작하는 오더메이드 상품이라 단순변심으로 인한, 주문 취소, 교환, 반품이 불가능합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-354e58e9-e234-4b12-8a6a-79e3716f1326\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-76fb3129-1eda-4ed6-891c-3959dcfe60ca\">(소이왁스 특성상 표면이 다소 매끄럽지 않거나 작은 크랙, 수축현상, 이슬맺힘 현상, 하얗게 되는 버짐현상(프로스팅)은 불량이 아닌 소이왁스의 자연적 특징입니다. 위와 같은 사유로 인한 교환 및 환불은 불가능합니다.)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-dbe74e78-a4e2-4a14-9a13-7676b617c943\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-0c90276b-0e36-444b-a498-e329f21db287\">- 제품을 받아보셨을 시, 파손되어있을 경우 수령일로부터 3일 이내에 연락주세요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-b0cfd1bd-0efe-4715-be90-4b114a1a92f5\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-ea4c524a-b746-48f9-b2be-7fc7e33cef38\">- 제품의 누락이 있을 경우, 수령일로부터 7일 이내에 연락주세요. 7일까지는 CCTV확인이 가능하지만, 7일이 지난 후에는 확인이 불가하므로 제품누락에 관한 책임은 페페무드에서 질수가 없으니 유의해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-e91ad407-076c-44e5-84f9-6d67d423f3a9\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-43a3d0ba-d997-42f4-a1ca-460bc417aef9\">- 소품류(캔들, 디퓨저 제외)의 단순변심에 의한 교환반품의 경우, 수령일로부터 7일 이내에 연락주세요. 이 경우 배송비용은 고객님께서 부담하셔야 합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-8bb29fac-8c39-4577-8926-a427a6b4d88d\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-3b4a54b6-c9ed-4060-8ec2-0c804b892941\">- 제품포장에 신문지가 완충제 역할로 많이 들어가기 때문에 신문지 속까지 충분한 확인 부탁드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-adce802f-48ec-43a5-aa5a-25892af53722\"><span style=\"color:#000000;\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-ed7d648c-be7f-4c73-809f-067efe269900\">- 연락 방법: 네이버 톡톡이나 카카오톡(@페페무드)으로 제품사진과 주문자명 함께 보내주세요.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+   "text": "유의사항\n-반드시 제품 사이즈를 확인 후 구매해 주세요.\n-제품의 색상은 사용자의 모니터 및 설정환경에 따라 색상 차이가 있을 수 있습니다.\n-사이즈는 실제 측정 위치와 각도에 따라 0.5cm정도 오차가 발생할 수 있습니다.\n교환 및 반품\n- 캔들, 디퓨저 제품은 주문 후 제작하는 오더메이드 상품이라 단순변심으로 인한, 주문 취소, 교환, 반품이 불가능합니다.\n(소이왁스 특성상 표면이 다소 매끄럽지 않거나 작은 크랙, 수축현상, 이슬맺힘 현상, 하얗게 되는 버짐현상(프로스팅)은 불량이 아닌 소이왁스의 자연적 특징입니다. 위와 같은 사유로 인한 교환 및 환불은 불가능합니다.)\n- 제품을 받아보셨을 시, 파손되어있을 경우 수령일로부터 3일 이내에 연락주세요.\n- 제품의 누락이 있을 경우, 수령일로부터 7일 이내에 연락주세요. 7일까지는 CCTV확인이 가능하지만, 7일이 지난 후에는 확인이 불가하므로 제품누락에 관한 책임은 페페무드에서 질수가 없으니 유의해 주시기 바랍니다.\n- 소품류(캔들, 디퓨저 제외)의 단순변심에 의한 교환반품의 경우, 수령일로부터 7일 이내에 연락주세요. 이 경우 배송비용은 고객님께서 부담하셔야 합니다.\n- 제품포장에 신문지가 완충제 역할로 많이 들어가기 때문에 신문지 속까지 충분한 확인 부탁드립니다.\n- 연락 방법: 네이버 톡톡이나 카카오톡(@페페무드)으로 제품사진과 주문자명 함께 보내주세요.",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20241028_163/1730101078223r6XU8_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01_%EB%88%88%EA%BD%83.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20241028_205/1730101086750tAboa_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02_%EB%88%88%EA%BD%83.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "ETC",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "상품상세참조 / 상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "법에 의한 인증, 허가 등을 받았음을 확인할 수 있는 경우 그에 대한 사항",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제조자(사)",
+     "value": "페페무드 협력업체",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(페페무드)",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자 상담 관련 전화번호",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 4000원 (최초 배송비 무료인 경우 8000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "상품 상세설명 참조",
+     "is_see_description": true
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "페페무드",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "페페무드 oem",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "중국산(페페무드)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100311052",
+   "uid": "2sWDxXNurw1bTnBf8prqp",
+   "name": "페페무드",
+   "slug": "pepecandle",
+   "link": "https://smartstore.naver.com/pepecandle",
+   "type": "smart_store",
+   "grade": "FOURTH",
+   "sale_count": 167,
+   "merchant_id": "510289711",
+   "business": {
+    "legal_name": "페페무드",
+    "representative": "박희진",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "11057891986",
+  "name": "크리스마스 골드 장식 촛대 (눈꽃) 캔들 양초 받침 받침대 인테리어 홈데코 장식 홈파티",
+  "link": "https://smartstore.naver.com/pepecandle/products/11057891986",
+  "query": null,
+  "category": {
+   "id": "50003354",
+   "name": "촛대/홀더",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "촛대/홀더"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003354"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "11057891986"
+   },
+   {
+    "label": "제조사",
+    "value": "페페무드 oem"
+   },
+   {
+    "label": "브랜드",
+    "value": "페페무드"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(페페무드)"
+   },
+   {
+    "label": "형태",
+    "value": "테이퍼"
+   },
+   {
+    "label": "홀더 형태",
+    "value": "기둥형"
+   },
+   {
+    "label": "소재",
+    "value": "철재"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "페페무드",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "페페무드 oem",
+    "source": "specs:제조사"
+   },
+   "model_name": null,
+   "origin": {
+    "value": "중국산(페페무드)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 20,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "9745539020",
+     "name": "타입",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "45003512114",
+     "name": "눈꽃",
+     "options": [
+      "눈꽃"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 20,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2024-10-28"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "2916338355",
+     "group": "캔들소품",
+     "name": "캔들라이터",
+     "price": 4500,
+     "stock_quantity": 991,
+     "status": "SALE"
+    },
+    {
+     "id": "2916338356",
+     "group": "캔들소품",
+     "name": "윅디퍼(연기없이 불끄는도구)",
+     "price": 1500,
+     "stock_quantity": 992,
+     "status": "SALE"
+    },
+    {
+     "id": "2916338357",
+     "group": "캔들소품",
+     "name": "윅트리머(캔들전용가위)",
+     "price": 9500,
+     "stock_quantity": 999,
+     "status": "SALE"
+    },
+    {
+     "id": "2916338358",
+     "group": "캔들소품",
+     "name": "빈티지 영문페이퍼 2p",
+     "price": 1000,
+     "stock_quantity": 997,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "100,000원 이상 구매 시 무료 / 제주,도서지역 추가 3,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": true,
+   "company": "롯데택배",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 2.4285715,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": true,
+    "arrival_days": null,
+    "arrival_date_text": "12.16.(수)",
+    "arrival_probability": 96,
+    "ship_date_text": "12.14.(월)"
+   }
+  },
+  "catalog": {
+   "id": "61171316350",
+   "nsin": "N000041314265"
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-12T01:19:50Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 9900,
+  "variants": [
+   {
+    "id": "45003512114",
+    "name": "눈꽃",
+    "options": [
+     "눈꽃"
+    ],
+    "extra_price": 0,
+    "price": 9900,
+    "price_in_name": null,
+    "stock_quantity": 20,
+    "is_available": true
+   }
+  ],
+  "available": 1,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "2916338355",
+    "group": "캔들소품",
+    "name": "캔들라이터",
+    "price": 4500,
+    "stock_quantity": 991,
+    "status": "SALE"
+   },
+   {
+    "id": "2916338356",
+    "group": "캔들소품",
+    "name": "윅디퍼(연기없이 불끄는도구)",
+    "price": 1500,
+    "stock_quantity": 992,
+    "status": "SALE"
+   },
+   {
+    "id": "2916338357",
+    "group": "캔들소품",
+    "name": "윅트리머(캔들전용가위)",
+    "price": 9500,
+    "stock_quantity": 999,
+    "status": "SALE"
+   },
+   {
+    "id": "2916338358",
+    "group": "캔들소품",
+    "name": "빈티지 영문페이퍼 2p",
+    "price": 1000,
+    "stock_quantity": 997,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": "45003512114",
+   "fields": {
+    "product_weight_g": {
+     "low": 60,
+     "central": 200,
+     "high": 600,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 120,
+     "central": 300,
+     "high": 800,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 90,
+     "central": 130,
+     "high": 220,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 120,
+     "high": 180,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 50,
+     "central": 100,
+     "high": 160,
+     "source": "category_default",
+     "confidence": 1,
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "11057891986",
+   "name": "크리스마스 골드 장식 촛대 (눈꽃) 캔들 양초 받침 받침대 인테리어 홈데코 장식 홈파티",
+   "link": "https://smartstore.naver.com/pepecandle/products/11057891986"
+  },
+  "summary": null,
+  "mode": "small_source",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 9,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20261022_219/1792621058830Uvi1c_PNG/18387832916942769_1657794923.png",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20261022_219/1792621058830Uvi1c_PNG/18387832916942769_1657794923.png",
+    "source_sha256": "31da7566b00a1e5a29779d9c1b9881ae3133373eff1721aaa2287f797fdc7965",
+    "source_bytes": 1193225,
+    "source_format": "PNG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-001-7c15e36b5c7c1050.webp",
+    "sha256": "7c15e36b5c7c1050ec45a4ff14d3bf6bc96f31831b0bdcbfefde8ba246d90118",
+    "bytes": 72572,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241028_285/1730100643388jiTLG_JPEG/64233580033506491_110899409.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241028_285/1730100643388jiTLG_JPEG/64233580033506491_110899409.jpg",
+    "source_sha256": "2b6c504b0c75b2f4119d0677bd0e1b9a4f37563799b078406b6c419e671cbba5",
+    "source_bytes": 664282,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-002-b993118aa7403762.webp",
+    "sha256": "b993118aa7403762c6adda5539d3c86f5da30ebd48f628c30a4aeb4461250414",
+    "bytes": 83362,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241028_228/1730101060948zbM9D_JPEG/64233866058293217_1807157193.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241028_228/1730101060948zbM9D_JPEG/64233866058293217_1807157193.jpg",
+    "source_sha256": "366207847002e2db389a4d0d8b9e03792e08edcfe090826432b86e4c6ad039cb",
+    "source_bytes": 660091,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-003-0e2068ebf861005b.webp",
+    "sha256": "0e2068ebf861005b2058399a21744d82a56533d9a5712d421b4744b2a9716e64",
+    "bytes": 80970,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241028_53/1730101061177r3LAT_JPEG/64233866287535560_2063971414.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241028_53/1730101061177r3LAT_JPEG/64233866287535560_2063971414.jpg",
+    "source_sha256": "7a1fbc3457f4f50fc550bb04a5787730861d56b9fa63f405aea5e4bfe90e133a",
+    "source_bytes": 928877,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-004-295192039cc28ddd.webp",
+    "sha256": "295192039cc28ddd4d27be39fe94b87f6ac8b84ca79359ac61f16f646d5a9a61",
+    "bytes": 227750,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241028_22/1730101061512RFRH1_JPEG/64233866617116853_2141748574.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241028_22/1730101061512RFRH1_JPEG/64233866617116853_2141748574.jpg",
+    "source_sha256": "84689e3eba8458575b00f89718d66a563d2d7eaaa892d5aab1558b5c73076b43",
+    "source_bytes": 931490,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-005-25db45af2d30964f.webp",
+    "sha256": "25db45af2d30964f120de719f775c1dfe129c67108e86e4aa39621d97d2c2d40",
+    "bytes": 191856,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241028_228/17301010618770hTVq_JPEG/64233866983775689_120955738.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241028_228/17301010618770hTVq_JPEG/64233866983775689_120955738.jpg",
+    "source_sha256": "0b3cb8f12631877aeadd18c3d46223fc13b11b44012167f0df0775f84cf8ba9a",
+    "source_bytes": 892679,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-006-f91245619839e875.webp",
+    "sha256": "f91245619839e8750b844d4867688e6e0f437b39dda1e6e6fbdc7590c1a62c78",
+    "bytes": 177456,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241028_133/1730101062195J6PMF_JPEG/64233867305767403_1464427919.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241028_133/1730101062195J6PMF_JPEG/64233867305767403_1464427919.jpg",
+    "source_sha256": "dc9e47c1ebbab40eff2bfd282e3139be07e36589a86e464229ed3fdfac8b7781",
+    "source_bytes": 912753,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-007-3c388236f46363f4.webp",
+    "sha256": "3c388236f46363f40d14d0eea83d181578173dea155957c960ee8ffbb29ff72f",
+    "bytes": 222564,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241028_94/1730100975047hnhh3_JPEG/64233820849373165_101892516.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241028_94/1730100975047hnhh3_JPEG/64233820849373165_101892516.jpg",
+    "source_sha256": "f0b819131baa819b30a5fd36897d29826c15796dabb41e6e52324acfa7e6799a",
+    "source_bytes": 1117074,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-008-88218ddce4ecf3da.webp",
+    "sha256": "88218ddce4ecf3da4b43a5c8f8f97b403fde10c9491dce28072821e0182a4052",
+    "bytes": 306916,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 8,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20241028_88/1730100975447X2toa_JPEG/64233821241348994_514001194.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20241028_88/1730100975447X2toa_JPEG/64233821241348994_514001194.jpg",
+    "source_sha256": "5e62e531b423836e9f341e4152cb02db118fd12998d81dcdefddeb6646b1add9",
+    "source_bytes": 1033361,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/11057891986/images/11057891986/chouxcandles-11057891986-009-3d2615c4d3cbd71e.webp",
+    "sha256": "3d2615c4d3cbd71e30870d0de7d6a856ab9a7542dad3f890723767fe9e4d0e7d",
+    "bytes": 262962,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 9
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

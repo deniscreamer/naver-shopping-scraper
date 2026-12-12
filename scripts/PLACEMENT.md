@@ -218,6 +218,11 @@ prepared product's `source.section` keep the section the product was collected f
   Scents", `CC_HOME_SCENTS`), no split (sachets and tablets together), its parent the section itself (the profile
   writes no parent tag); a home scent collected for the tab's `christmas` or `gifts` section goes there as well
   (`source_leaves`). The collection chouxcandles-home-scents existed, empty.
+- **Candle Accessories** (2026-12-11, the agent's proposal under the owner's "Делай 1", research/candle-accessories
+  PLAN.md): Naver 50003354 (촛대/홀더: holders, candlesticks, plates, trays, coasters, cloches) is one section,
+  `candle-accessories` ("Candle Accessories", `CC_ACCESSORIES`), no split, its parent the section itself; a holder
+  collected for the tab's `christmas` or `gifts` section goes there as well. The wick tools of 50003357 (a Home Scents
+  leaf) are not routed here. The collection chouxcandles-candle-accessories existed, empty.
 
 The candles split by `kind`, the measures row's kind (`package_measures.default_kind`, the words the owner approved
 for the measures), written by the transform where `CategoryRules.kind_attribute` asks. `attributes.KIND` has no

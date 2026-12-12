@@ -612,3 +612,39 @@ def test_the_home_scent_leaves_agree_everywhere():
         assert (r.paid_variants, r.paid_addons, r.description_images, r.gift_axis_out, r.no_choice_out,
                 r.free_choices, r.maker_brand, r.power_ok, r.reviewed, r.kind_attribute) == \
             (True, False, True, True, True, True, True, (), True, False)
+
+
+# ---- Choux Candle Accessories (A3, 2026-12-11, the agent's proposal under the owner's "Делай 1"): one leaf, one
+# section, no split; the tab's Christmas and Gifts added
+
+@pytest.mark.parametrize("section, leaves", [
+    (None, ["candle-accessories"]),
+    ("candle-accessories", ["candle-accessories"]),
+    ("christmas", ["candle-accessories", "christmas"]),
+    ("gifts", ["candle-accessories", "gifts"]),
+])
+def test_candle_accessories_go_to_one_section(section, leaves):
+    source = {"category_id": "50003354", **({"section": section} if section else {})}
+    holder = {"status": "ready", "key": "cc:naver:1:4", "source": source,
+              "product": {"variants": [{"sku": "a"}], "attributes": {}}}
+    got = PL.place(holder, profile_for("chouxcandles"))
+    assert got["status"] == "placed" and got["product_type"] == "Candle Accessories"
+    assert [x["leaf"] for x in got["leaves"]] == leaves
+    assert got["tags"][:2] == ["chouxcandles:leaf:candle-accessories", "chouxcandles:showcase"]
+
+
+def test_the_candle_accessories_rules_agree():
+    """50003354 in the price's sets (the candles' ladders, no floor: the owner 2026-12-11), the piece's band, the
+    transform rules (DRAFT first: a new category) and none of the home-scent lists."""
+    import description_measures
+    import transform
+    from placement_rules import CC_HOME_SCENT_LEAVES
+    from shop_pricing import set_rule
+    assert set_rule("chouxcandles", "50003354").ladders == set_rule("chouxcandles", "50003353").ladders
+    assert set_rule("chouxcandles", "50003354").min_goods_share == 0
+    assert description_measures.PIECE_G["50003354"] == (5, 3000)
+    assert "50003354" not in CC_HOME_SCENT_LEAVES and "50003354" not in transform.SCENT_PIECES
+    r = rules_for("chouxcandles").categories["50003354"]
+    assert (r.paid_variants, r.paid_addons, r.description_images, r.gift_axis_out, r.no_choice_out,
+            r.free_choices, r.maker_brand, r.power_ok, r.character_ip, r.variant_drop, r.reviewed,
+            r.kind_attribute) == (True, False, True, True, True, True, True, (), True, ("used",), False, False)

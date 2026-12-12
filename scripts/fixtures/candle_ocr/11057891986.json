@@ -1,0 +1,660 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 4473725,
+   "height": 6646,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241028_163/1730101078223r6XU8_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_01_%EB%88%88%EA%BD%83.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.56,
+       "text": "ou",
+       "y": 16
+      },
+      {
+       "conf": 0.914,
+       "text": "Christmas",
+       "y": 238
+      },
+      {
+       "conf": 0.956,
+       "text": "gold / candlesick",
+       "y": 375
+      },
+      {
+       "conf": 0.929,
+       "text": "크리스마스 골드 장식촛대(눈꽃)",
+       "y": 556
+      },
+      {
+       "conf": 0.866,
+       "text": "CIKISTNASI",
+       "y": 1431
+      }
+     ],
+     "y0": 0,
+     "y1": 1857
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.838,
+       "text": "tmas",
+       "y": 671
+      },
+      {
+       "conf": 0.999,
+       "text": "01 / 02",
+       "y": 1352
+      },
+      {
+       "conf": 0.951,
+       "text": "크리스마스 분위기가 / 깨지지 않아",
+       "y": 1495
+      },
+      {
+       "conf": 0.947,
+       "text": "잔뜩 묻어나는 촛대 / 내구성이 좋아요",
+       "y": 1548
+      }
+     ],
+     "y0": 1857,
+     "y1": 3504
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.809,
+       "text": "hristmas",
+       "y": 1343
+      }
+     ],
+     "y0": 3504,
+     "y1": 5245
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.594,
+       "text": "Tewt Titp to Vletaan",
+       "y": 153
+      },
+      {
+       "conf": 0.891,
+       "text": "these hur",
+       "y": 242
+      },
+      {
+       "conf": 0.891,
+       "text": "the dis",
+       "y": 413
+      },
+      {
+       "conf": 0.591,
+       "text": "BWC",
+       "y": 421
+      },
+      {
+       "conf": 0.999,
+       "text": "127",
+       "y": 458
+      },
+      {
+       "conf": 0.908,
+       "text": "'",
+       "y": 649
+      },
+      {
+       "conf": 0.964,
+       "text": "Point 1 / 크리스마스 데코의 정석",
+       "y": 986
+      },
+      {
+       "conf": 0.975,
+       "text": "Point 2 / 디테일한 / 디자인",
+       "y": 1080
+      },
+      {
+       "conf": 0.972,
+       "text": "Point3 / 깨지지 않는 촛대",
+       "y": 1175
+      }
+     ],
+     "y0": 5245,
+     "y1": 6646
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 5277331,
+   "height": 20609,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241028_205/1730101086750tAboa_JPEG/%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80_02_%EB%88%88%EA%BD%83.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "함께 촬영한 대부분의 제품은 페페무드 제품입니다.",
+       "y": 1413
+      },
+      {
+       "conf": 0.891,
+       "text": "(캔들 미포함, 촛대 단품 제품입니다.)",
+       "y": 1482
+      },
+      {
+       "conf": 0.984,
+       "text": "캔들은 페페무드의 미니 테이퍼 캔들",
+       "y": 1615
+      },
+      {
+       "conf": 0.996,
+       "text": "레드,그린,화이트 컬러를 사용했습니다.",
+       "y": 1682
+      }
+     ],
+     "y0": 0,
+     "y1": 1803
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "MERRY",
+       "y": 364
+      },
+      {
+       "conf": 0.859,
+       "text": "CHRISTMAS",
+       "y": 392
+      },
+      {
+       "conf": 0.951,
+       "text": "MERRY",
+       "y": 470
+      },
+      {
+       "conf": 0.896,
+       "text": "CHRISTMAS",
+       "y": 495
+      },
+      {
+       "conf": 0.811,
+       "text": "Christmas",
+       "y": 963
+      },
+      {
+       "conf": 0.931,
+       "text": "MERRY",
+       "y": 1693
+      },
+      {
+       "conf": 0.878,
+       "text": "'STMAS",
+       "y": 1723
+      }
+     ],
+     "y0": 1803,
+     "y1": 3683
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.954,
+       "text": "STMAS",
+       "y": 7
+      },
+      {
+       "conf": 0.554,
+       "text": "Y(MDITA)I",
+       "y": 550
+      },
+      {
+       "conf": 0.583,
+       "text": "L",
+       "y": 1271
+      },
+      {
+       "conf": 0.616,
+       "text": "Crestmas",
+       "y": 1668
+      }
+     ],
+     "y0": 3523,
+     "y1": 5661
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "촛대가 배송중에 살짝 구부려 질 수 있습니다.",
+       "y": 66
+      },
+      {
+       "conf": 0.99,
+       "text": "손으로 간단히 펴서 모양을 잡아 사용 가능합니다.",
+       "y": 130
+      },
+      {
+       "conf": 0.978,
+       "text": "촛대 사용TIP!",
+       "y": 267
+      },
+      {
+       "conf": 0.943,
+       "text": "* 초 지름이 촛대보다 클 때:",
+       "y": 329
+      },
+      {
+       "conf": 0.939,
+       "text": "초 밑부분을 연필 밖듯이 밖아서 꽃아 주세요.",
+       "y": 397
+      },
+      {
+       "conf": 0.984,
+       "text": "* 초 지름이 촛대보다 작을 때:",
+       "y": 463
+      },
+      {
+       "conf": 0.982,
+       "text": "랩이나 휴지 등을 끼워 고정해 주세요.",
+       "y": 530
+      }
+     ],
+     "y0": 5661,
+     "y1": 7646
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Traveling together",
+       "y": 798
+      },
+      {
+       "conf": 0.999,
+       "text": "through",
+       "y": 822
+      },
+      {
+       "conf": 0.988,
+       "text": "time together,",
+       "y": 844
+      },
+      {
+       "conf": 0.921,
+       "text": "every day of",
+       "y": 867
+      },
+      {
+       "conf": 0.983,
+       "text": "our lives.",
+       "y": 892
+      },
+      {
+       "conf": 0.945,
+       "text": "All ve can do is",
+       "y": 936
+      },
+      {
+       "conf": 0.971,
+       "text": "do our best to relish",
+       "y": 961
+      },
+      {
+       "conf": 0.952,
+       "text": "this remarkable ride.",
+       "y": 984
+      },
+      {
+       "conf": 0.753,
+       "text": "④",
+       "y": 1019
+      }
+     ],
+     "y0": 7646,
+     "y1": 9836
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "같은 시리즈인 다른 디자인의 촛대도있습니다.",
+       "y": 438
+      },
+      {
+       "conf": 0.937,
+       "text": "(사슴모양, 트리 모양)",
+       "y": 509
+      },
+      {
+       "conf": 0.988,
+       "text": "화이트,레드,그린 컬러의 캔들과 함께",
+       "y": 641
+      },
+      {
+       "conf": 0.986,
+       "text": "데코하기 좋아요:)",
+       "y": 711
+      },
+      {
+       "conf": 0.914,
+       "text": "hand made",
+       "y": 961
+      }
+     ],
+     "y0": 9836,
+     "y1": 11927
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.82,
+       "text": "weary and a linle",
+       "y": 115
+      },
+      {
+       "conf": 0.777,
+       "text": "\"Whar\"",
+       "y": 136
+      },
+      {
+       "conf": 0.541,
+       "text": "caT contl It han reveld itelfto me,not realyAsd",
+       "y": 162
+      },
+      {
+       "conf": 0.692,
+       "text": "T bostl to Michael she saidT dont like And",
+       "y": 216
+      },
+      {
+       "conf": 0.633,
+       "text": "10 co0",
+       "y": 239
+      },
+      {
+       "conf": 0.897,
+       "text": "purzled over this Tor a mo",
+       "y": 245
+      },
+      {
+       "conf": 0.677,
+       "text": "Imay ave overplped is hand,sbe sid",
+       "y": 253
+      },
+      {
+       "conf": 0.935,
+       "text": "fessed",
+       "y": 324
+      },
+      {
+       "conf": 0.638,
+       "text": "ber hoe, the salgh caching for oe Donent and maig / Her han shok jata lete as she swep he har bak out of",
+       "y": 327
+      },
+      {
+       "conf": 0.603,
+       "text": "reaso wih R. leam whe  s Be the dalle a star)",
+       "y": 376
+      },
+      {
+       "conf": 0.687,
+       "text": "st righe bow / xat He fecht a C-",
+       "y": 394
+      },
+      {
+       "conf": 0.79,
+       "text": "1 doe't reah",
+       "y": 426
+      },
+      {
+       "conf": 0.776,
+       "text": "she said, Koching his chest",
+       "y": 433
+      },
+      {
+       "conf": 0.8,
+       "text": "al to the",
+       "y": 451
+      },
+      {
+       "conf": 0.998,
+       "text": "749",
+       "y": 500
+      }
+     ],
+     "y0": 11927,
+     "y1": 13335
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.948,
+       "text": "hand made",
+       "y": 117
+      },
+      {
+       "conf": 0.706,
+       "text": "Whee sbe spcke agian. / wrary and a lede",
+       "y": 171
+      },
+      {
+       "conf": 0.623,
+       "text": "nyoele already sece , and beid- wating for",
+       "y": 227
+      },
+      {
+       "conf": 0.594,
+       "text": "Ciak Rknoas Ive bees",
+       "y": 260
+      },
+      {
+       "conf": 0.67,
+       "text": "ig of his love Sor her / mom He felt a cu.",
+       "y": 393
+      },
+      {
+       "conf": 0.99,
+       "text": "749",
+       "y": 475
+      },
+      {
+       "conf": 0.974,
+       "text": "hand made",
+       "y": 1433
+      },
+      {
+       "conf": 0.722,
+       "text": "When she spcke apin, / wtary and a lnde",
+       "y": 1487
+      },
+      {
+       "conf": 0.723,
+       "text": "There was sil another",
+       "y": 1505
+      },
+      {
+       "conf": 0.52,
+       "text": "ca de",
+       "y": 1566
+      },
+      {
+       "conf": 0.676,
+       "text": "sle ud",
+       "y": 1599
+      },
+      {
+       "conf": 0.592,
+       "text": "ped hia ees, Madlig ter T donT kow he con",
+       "y": 1642
+      },
+      {
+       "conf": 0.82,
+       "text": "749",
+       "y": 1788
+      }
+     ],
+     "y0": 13335,
+     "y1": 15215
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.593,
+       "text": "TVe bea",
+       "y": 62
+      },
+      {
+       "conf": 0.931,
+       "text": "740",
+       "y": 69
+      },
+      {
+       "conf": 0.965,
+       "text": "and a little",
+       "y": 944
+      },
+      {
+       "conf": 0.899,
+       "text": "that means 1",
+       "y": 991
+      },
+      {
+       "conf": 0.934,
+       "text": "A really. And",
+       "y": 1001
+      },
+      {
+       "conf": 0.913,
+       "text": "t's waiting for",
+       "y": 1017
+      },
+      {
+       "conf": 0.867,
+       "text": "t a litle thread",
+       "y": 1036
+      },
+      {
+       "conf": 0.745,
+       "text": " like in. And1",
+       "y": 1051
+      },
+      {
+       "conf": 0.883,
+       "text": "done, inviting it",
+       "y": 1062
+      },
+      {
+       "conf": 0.916,
+       "text": "of mine, what do",
+       "y": 1128
+      },
+      {
+       "conf": 0.816,
+       "text": "n't know,\" he con-",
+       "y": 1145
+      },
+      {
+       "conf": 0.883,
+       "text": "her hair back out of / ment and making it",
+       "y": 1162
+      },
+      {
+       "conf": 0.879,
+       "text": "momcet He felt a cu-",
+       "y": 1227
+      },
+      {
+       "conf": 0.906,
+       "text": "kind of petson yoo are.",
+       "y": 1253
+      },
+      {
+       "conf": 0.503,
+       "text": "na",
+       "y": 1252
+      }
+     ],
+     "y0": 15055,
+     "y1": 17139
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.684,
+       "text": "A",
+       "y": 301
+      }
+     ],
+     "y0": 17139,
+     "y1": 19019
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.94,
+       "text": "Positive potato",
+       "y": 577
+      },
+      {
+       "conf": 0.733,
+       "text": "porato,but I",
+       "y": 608
+      },
+      {
+       "conf": 0.995,
+       "text": "제품명 / 크리스마스 골드 장식 촛대",
+       "y": 930
+      },
+      {
+       "conf": 0.999,
+       "text": "재질 / 철",
+       "y": 1038
+      },
+      {
+       "conf": 0.966,
+       "text": "사이즈(±cm) / 지름8cm,높이 15cm,홀지름2.2",
+       "y": 1143
+      },
+      {
+       "conf": 1.0,
+       "text": "원산지 / 중국",
+       "y": 1249
+      },
+      {
+       "conf": 0.999,
+       "text": "수입자 / 페페무드",
+       "y": 1355
+      }
+     ],
+     "y0": 18859,
+     "y1": 20609
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:11057891986",
+ "links_sha256": "0d3c761b7e3c64da5fb22d0f3d1e22c4cfaae55860aa1f3aa1cc220f73e98429",
+ "product_id": "11057891986",
+ "seconds": 9.7,
+ "skipped": []
+}

@@ -310,6 +310,20 @@ held `not_solid` or screened (TRANSFORM.md); a home scent of three free options 
 Size fits ("Давай", PRICE.md "Sets"); Aronica's "15g, 6개" is six sachets (the owner's word). Moved: 9 of 30 held
 (Ion 3, Toanne 3, Allure 2, AN.J 1), the candles and golf unchanged.
 
+2026-12-11, Choux Candles Candle Accessories (the owner: "Делай 1" to start it, "Давай 1" to sets with no floor,
+research/candle-accessories PLAN.md): one Naver leaf, 50003354 (촛대/홀더), one section `candle-accessories` (the
+collection existed), no split, the tab's Christmas and Gifts added (A3); A2 the home scents' plus `character_ip`
+(the headcovers' IP words and Wallace & Gromit) and `variant_drop=("used",)`, not reviewed; A5 the candles' ladders
+with no goods floor (the 2026-12-06 rule, one or two at 8 %, sold 50 of the 144 holders the screen keeps); A1 table
+version 47, the agent's ten kinds (seller_set, cloche, wreath (the pilot of 5), plaster_tray, taper_holder, ceramic, candle_tool,
+incense_holder, coaster, tray), the row's own fields a glass tealight holder (200 g, 300 g packed, 13 x 12 x 10 cm),
+confidence 1 from a live probe of 10 pages (research/candle-accessories/probe.md), to restamp on the pilots; A14 read
+on the 157 titles of the leaf in the 29 seller categories (143 kept; matches, lighters, warmers, liquids,
+incense-only holders, B급 / 미세하자 pieces, an unlicensed character, a title with no holder word out); `PIECE_G` (5,
+3000); A7 and A10 (`candle_accessory`). Left out for now: the wick tools of 50003357 (a Home Scents leaf: a kind
+split there is about ten code points for at most 5 sellable tools), candle + holder sets filed as candles (50003353),
+and 50000968's candle trays.
+
 ### Learned on the first new category (50002787, 2026-11-11)
 
 Each of these touched the shop's other products without a word; each is fixed, and each is a reason for part D's

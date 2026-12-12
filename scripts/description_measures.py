@@ -585,6 +585,9 @@ G_HEADER_ROWS = 3
 # plausible product band in category_measures.json); a wax tablet's and a refill's own grams count there
 # (transform._OWN_G_NOT_SCENT); the title's and the variant's one-digit grams too (transform._OWN_G_SCENT).
 PIECE_G: dict[str, tuple[float, float]] = {"50003353": (20, 3000),
+                                           # candle holders, plates, trays (2026-12-11, A1: a 5 g coaster
+                                           # to a 3 kg brass candelabra; sold in sets of one piece)
+                                           "50003354": (5, 3000),
                                            **{leaf: (2, 1500) for leaf in ("50003356", "50000968", "50003357",
                                                                           "50002677", "50002682", "50006997")}}
 _PIECE_LABEL = re.compile(r"무\s*게|중\s*량|용\s*량|(?<![a-z])(?:weight|volume)(?![a-z])", re.I)

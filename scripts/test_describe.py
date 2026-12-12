@@ -1375,3 +1375,14 @@ def test_the_home_scents_leaves_have_their_own_brief():
     assert "Describe one piece" in brief
     assert D.PROFILES["home_scent"]["lists"] == D.PROFILES["default"]["lists"]
     assert D.profile_of("50002788")[0] == "golf_set" and D.profile_of("50000167")[0] == "default"
+
+
+def test_the_candle_accessories_have_their_own_brief():
+    """2026-12-11: holders, plates and trays of 50003354: one piece described, no candle unless one comes with it, no
+    matches or lighters, no candle maker's boilerplate."""
+    assert D.PROFILES["candle_accessory"]["categories"] == ("50003354",)
+    assert D.profile_of("50003354")[0] == "candle_accessory"
+    brief = D.system_prompt("candle_accessory")
+    assert "Describe one piece" in brief and "Matches and lighters are never included" in brief
+    assert "The candle is not included unless" in brief
+    assert D.PROFILES["candle_accessory"]["lists"] == D.PROFILES["default"]["lists"]

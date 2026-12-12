@@ -577,16 +577,18 @@ FAIRWARDGOLF = Delivered(
 # Home scents (wax tablets, sachets, solid concentrates): light and cheap, so the bigger sets come first. The leaves
 # are those of the home-scent products in the store surveys of 2026-12-05; 50000314 (perfume: a liquid), 50001069
 # (dolls) and 50014980 (car fresheners: mostly liquid) are left out. Accessories (50003354 holders and trays): one
-# piece, or two in one parcel. The seller's own gift sets and multi-packs stay as listed (set_pricing._as_listed).
+# piece, or two in one parcel (2026-12-11: the candles' sets, below). The seller's own gift sets and multi-packs stay as listed (set_pricing._as_listed).
 CHOUX_HOME_SCENTS = ("50003356", "50003357", "50002677", "50002682", "50000968", "50006997")
 CHOUX_HOME_SCENT_SETS = SetRule(
     ladders=((10, 20, 30), (6, 12, 24), (3, 6, 9), (2, 4, 6), (1, 2, 3), (1, 2)),
     smallest_max_usd=185, largest_max_usd=400, max_parcel_kg=Decimal("8.5"), min_goods_share=Decimal("0.15"))
-# Accessories sell from one piece, so the candles' 15 % would hold every one under ~19,000 KRW: 8 % holds those under
-# ~10,000 KRW (a $5 holder at $104), the owner's "not cheap single items" (the agent's figure, 2026-12-06).
+# Accessories (50003354 holders, plates, trays): the candles' ladders and no goods floor (the owner, 2026-12-11, the
+# Candle Accessories plan Q1: "Давай 1", sets with no floor, as the candles of 2026-12-07). The rule of 2026-12-06
+# (one or two, goods >= 8 %) sold 50 of the 144 holders the screen keeps (none under ~9,500 KRW, the median 8,000):
+# now a 3,000 KRW glass tealight holder sells as 4 / 8 / 12 ($139 / $184 / $224), a 26,500 KRW ceramic one as 1 / 2.
 CHOUX_ACCESSORY_SETS = SetRule(
-    ladders=((1, 2),),
-    smallest_max_usd=185, largest_max_usd=400, max_parcel_kg=Decimal("8.5"), min_goods_share=Decimal("0.08"))
+    ladders=((6, 12, 18), (4, 8, 12), (3, 6, 9), (2, 4, 6), (1, 2, 3), (1, 2)),
+    smallest_max_usd=185, largest_max_usd=400, max_parcel_kg=Decimal("8.5"), min_goods_share=Decimal("0"))
 
 # the owner, 2026-12-04 ("Да, утверждаю"): free delivery inside the price, sold in sets; profit 40 USD + 5 % of the
 # purchase, FedEx x1.10 for a box read wrong, prices ending in 4 or 9. Candles' duty is not checked yet: 12.5 % as golf
@@ -603,7 +605,7 @@ CHOUXCANDLES = Delivered(
     decided={"all": "2026-12-04"},
     shop_rule={"50003353": "2026-12-04, the owner: candles in sets",
                **{leaf: "2026-12-06, the owner: home scents in sets" for leaf in CHOUX_HOME_SCENTS},
-               "50003354": "2026-12-06, the owner: accessories, one or two"},
+               "50003354": "2026-12-11, the owner: accessories in sets, no floor"},
     margin_on="purchase",
     endings=(4, 9),
     # min_goods_share 0 (the owner, 2026-12-07, the Christmas pilot: a mini snowman of 4,300 KRW was held at $119 for

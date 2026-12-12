@@ -141,6 +141,10 @@ PROFILES: dict[str, dict[str, Any]] = {
     # translation): never for a car (sellers put 차량용 in titles and model names as a search word, the pilot of 30:
     # 18 of 25 drafts named cars, AN.J 12334073986), no health or pest claim, one piece described under sets
     "home_scent": {"categories": shop_pricing.CHOUX_HOME_SCENTS, "lists": (("highlights", "Highlights", 4),)},
+    # Choux Candles' Candle Accessories (2026-12-11): default's list with a brief of its own: what candle it holds, the
+    # material, no candle unless one comes with it, no matches or lighters, one piece described under sets, no candle
+    # maker's boilerplate (Dear my candle's soy wax and making days on a holder's page)
+    "candle_accessory": {"categories": ("50003354",), "lists": (("highlights", "Highlights", 4),)},
     "default": {"categories": (), "lists": (("highlights", "Highlights", 4),)},
 }
 

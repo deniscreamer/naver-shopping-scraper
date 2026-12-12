@@ -335,6 +335,15 @@ Code: `transform.options_and_variants`.
 - A seller's promotion in an axis name ("향기 선택 (2개 이상 구매시 할인)", Raffineur 9455050849, 2026-12-11: the Naver
   store's multi-buy discount, shown "Scent (Discount on 2+ pcs)") leaves the name (`transform._PROMO_NOTE_RE`:
   할인, N개 이상 구매, 무료배송, 적립, 쿠폰 in a bracket).
+- The Candle Accessories pilots of 5 and 30 (2026-12-11/12, jobs chouxcandles-50003354-20261212T005304Z and
+  -010532Z; fixtures in `fixtures/candle_collected/` and `candle_ocr/`: 12694734470, 11057891986, 4887881558):
+  - holder titles are keyword runs (주얼리 / 악세서리 트레이, 인센스, 디퓨저 트레이, 촬영 소품): the brief names the holder;
+  - a taper holder's only taper word may be its spec row 형태: 테이퍼 (Pepe Mood's iron holders): the kind's `spec`;
+  - a colour or size count in a holder's title ("3COLORS", "(3sizes)"): `translate.TITLE_COLOUR_COUNTS`;
+  - 3구 is three arms on a candelabra or three sockets in one ceramic block: the option value "3 Sockets";
+  - a seller's stated flaw on every piece (chipped sockets, clearance, no return: Pepe Mood 7562513447) is held;
+  - a product's own size (지름 9cm / 높이 15cm) is a fact, not its box: the kinds carry the box (a size reader for
+    holders is not written yet).
 - The Home Scents pilot of 30 (2026-12-11, job chouxcandles-50003356-20261211T103850Z; fixtures in
   `fixtures/candle_collected/` and `candle_ocr/`):
   - a seller's pick badge on a value, "화이트 선샤인(V's pick)" (OPTATUM 8719908880, 9385718381) -> 화이트 선샤인

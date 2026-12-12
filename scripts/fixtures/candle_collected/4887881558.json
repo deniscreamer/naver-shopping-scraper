@@ -1,0 +1,696 @@
+{
+ "key": "chouxcandles:naver:100212142:4887881558",
+ "listing": {
+  "product_id": "4887881558",
+  "link": "https://smartstore.naver.com/siwol_hyang/products/4887881558",
+  "name": "미니 조개 도자기 세라믹 트레이 캔들 받침 주얼리 악세서리 촬영 인테리어 소품",
+  "store": {
+   "name": "시월향",
+   "slug": "siwol_hyang",
+   "link": "https://smartstore.naver.com/siwol_hyang",
+   "channel_no": "100212142"
+  },
+  "pricing": {
+   "sale_price": 4500,
+   "discounted_price": 4500,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 45,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50003354",
+  "reviews": {
+   "count": 14,
+   "average_score": 5.0,
+   "premium_count": 0
+  },
+  "stock_quantity": 5,
+  "image": "https://shop-phinf.pstatic.net/20200411_138/1586584743100TEUaf_JPEG/23948131609262267_269491800.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/siwol_hyang/category/4ed74651e80c467d82df37235b176c4e",
+   "id": "4ed74651e80c467d82df37235b176c4e",
+   "name": "소품",
+   "store": "siwol_hyang",
+   "page": 1
+  },
+  "key": "chouxcandles:naver:100212142:4887881558",
+  "section": "candle-accessories"
+ },
+ "details": {
+  "id": "4887881558",
+  "origin_product_id": "4872505721",
+  "name": "미니 조개 도자기 세라믹 트레이 캔들 받침 주얼리 악세서리 촬영 인테리어 소품",
+  "link": "https://smartstore.naver.com/siwol_hyang/products/4887881558",
+  "catalog_id": "82432405092",
+  "catalog_link": "https://search.shopping.naver.com/catalog/82432405092",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 4500,
+   "discounted_price": 4500,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 45,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 5,
+  "has_options": false,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20200411_138/1586584743100TEUaf_JPEG/23948131609262267_269491800.jpg",
+   "https://shop-phinf.pstatic.net/20200411_297/15865847617455Oaz3_JPEG/23948150264746287_1625712638.jpg",
+   "https://shop-phinf.pstatic.net/20200411_231/1586584767591hO6b2_JPEG/23948156108334485_64833256.jpg",
+   "https://shop-phinf.pstatic.net/20200411_274/1586584754303oa9P1_JPEG/23948142819687457_504477153.jpg",
+   "https://shop-phinf.pstatic.net/20200411_229/1586584788109ITGNc_JPEG/23948176621249403_308522486.jpg",
+   "https://shop-phinf.pstatic.net/20200411_25/1586584773523ijJhP_JPEG/23948162040225300_1112795749.jpg",
+   "https://shop-phinf.pstatic.net/20200411_187/1586584780594HhCWu_JPEG/23948169106176290_1036094934.jpg"
+  ],
+  "category": {
+   "id": "50003354",
+   "name": "촛대/홀더",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "촛대/홀더"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003354"
+   ]
+  },
+  "brand": "시월향",
+  "brand_id": null,
+  "manufacturer": null,
+  "model_name": "미니 조개 도자기 세라믹 트레이 캔들 받침 주얼리 악세서리 촬영 인테리어 소품",
+  "tags": [
+   "감성소품",
+   "로맨틱한스타일",
+   "로맨틱분위기",
+   "도자기받침",
+   "캔들받침",
+   "캔들트레이",
+   "향초받침",
+   "티라이트받침",
+   "악세서리보관",
+   "쥬얼리트레이"
+  ],
+  "page_title": null,
+  "reviews": {
+   "count": 14,
+   "average_score": 5.0,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": null,
+   "company": "CJ대한통운",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": false,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-image se-l-default\" id=\"SE-33b3a59f-e7f6-4ce9-831e-249d20cfe786\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-33b3a59f-e7f6-4ce9-831e-249d20cfe786&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20240731_201/1722352440653dAyc0_PNG/tmp8899227772994844347.png&quot;,&quot;originalWidth&quot;:&quot;1080&quot;,&quot;originalHeight&quot;:&quot;640&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20240731_201/1722352440653dAyc0_PNG/tmp8899227772994844347.png?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-8e0ce472-3332-4484-961d-77e0fdab0b51\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-8e0ce472-3332-4484-961d-77e0fdab0b51&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20240731_83/1722352440756wvChp_PNG/tmp308456970455772969.png&quot;,&quot;originalWidth&quot;:&quot;1080&quot;,&quot;originalHeight&quot;:&quot;1920&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20240731_83/1722352440756wvChp_PNG/tmp308456970455772969.png?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-horizontalLine se-l-line5\" id=\"SE-2557febb-87b4-4787-a8ae-9942d4084f8e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line5 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-dcca1972-fc95-4c1a-929e-d1ab6bbce0e3\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-b71a4271-37ca-429a-a449-e0a23d31f9d7\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-nanumgothic   \" id=\"SE-45b32dc6-844d-45cf-b584-84201d4993af\"><i><b>미니 조개 도자기 트레이</b></i></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-54bf5977-5c84-40ad-8f5e-f2c6f1118db4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-53928992-e80a-4ec4-95a4-0c0ced76d652\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-b6138d65-2cbf-4585-9390-80b7574b7891\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-b6138d65-2cbf-4585-9390-80b7574b7891&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20200411_70/1586584856090t0slB_JPEG/IMG_20200411_145514_508.jpg&quot;,&quot;originalWidth&quot;:&quot;1947&quot;,&quot;originalHeight&quot;:&quot;1947&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20200411_70/1586584856090t0slB_JPEG/IMG_20200411_145514_508.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-8ad56249-5476-426f-95df-6339f7c6f602\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-0e8c2594-a819-43c6-b9f9-ee56b1c27acd\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-62e4af04-6109-4d68-a4d8-f1b4dcd2788f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-e86be496-e638-4a2e-b5e1-b210aaa74bb0\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-2513662a-ccfc-4bf9-a08d-86702b2a83ce\">미니 사이즈가 귀여운 조개 도자기 트레이에요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-322c8a68-0dd8-431a-bb04-494979240f08\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-06cc2c98-39e2-4d02-82eb-2119dea051db\">티라이트 캔들이나 미니 사이즈 캔들 받침으로,</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-bd71a055-15eb-4696-b50c-e89ddd7807b0\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-21091253-c04f-4ac2-80c2-504dcc4bdd84\">또는 데일리 아이템이나 악세사리 소품 트레이 등</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-491741bb-ccfa-417e-9f9c-2ea16e897033\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-5e2c8307-dde5-468a-8514-eccf667cc659\">인테리어 소품이나 촬영소품 등 다양하게 활용 가능해요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-d22d5074-2d38-4149-99bf-0a52c9f0a028\"><span style=\"\" class=\"se-fs-fs11 se-ff-   \" id=\"SE-870d4e01-944e-4522-a2a3-5376b6eba62e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-43b84078-c95b-4130-8dd2-3d37d5582176\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-6151bcc0-9867-46c1-8e4d-065371e89e52\"><b>소재</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-af99a796-0577-45fe-a7ad-0b5810358814\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic se-weight-unset  \" id=\"SE-aed2f7c5-3335-42b2-939e-31b62d7e853c\">도자기</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-c5f9310d-de4a-456d-b12c-2eee49464781\"><span style=\"\" class=\"se-fs-fs11 se-ff-   \" id=\"SE-db0715ef-0508-420d-8701-88b3c6f8b9c2\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-ee2388ef-b946-4a83-92c6-cc22bf9831cc\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-e1c15a0e-a880-4c6c-91bc-1bef17bd9cc1\"><b>크기</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-51c30f2f-d27d-4bf7-b5dd-7623abb4dc80\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic se-weight-unset  \" id=\"SE-7be6b461-a16c-42fc-b3cd-44fefd551b6d\">약 7.5*7*2cm</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-ba1a3406-3d8d-4ec0-ab8a-53b8258d4d2f\"><span style=\"\" class=\"se-fs-fs11 se-ff-   \" id=\"SE-3e0a4d0a-c9a2-4074-b108-8bc57040b4a1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-e381307e-493c-4312-afed-b57d85abea43\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-e381307e-493c-4312-afed-b57d85abea43&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20200411_214/15865849413579a0KJ_JPEG/IMG_20200411_145324_205.jpg&quot;,&quot;originalWidth&quot;:&quot;1772&quot;,&quot;originalHeight&quot;:&quot;1772&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20200411_214/15865849413579a0KJ_JPEG/IMG_20200411_145324_205.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-4a54fedf-1c18-478c-abd5-c22ab0934501\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-4a54fedf-1c18-478c-abd5-c22ab0934501&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20200411_145/1586584948475ukMBw_JPEG/IMG_20200411_145442_017.jpg&quot;,&quot;originalWidth&quot;:&quot;1911&quot;,&quot;originalHeight&quot;:&quot;1912&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20200411_145/1586584948475ukMBw_JPEG/IMG_20200411_145442_017.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-ca2c3d31-8906-4f1d-a5bf-3e51f5a27ec2\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-ca2c3d31-8906-4f1d-a5bf-3e51f5a27ec2&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20200411_139/1586584962319bAQEN_JPEG/IMG_20200411_144744_713.jpg&quot;,&quot;originalWidth&quot;:&quot;1621&quot;,&quot;originalHeight&quot;:&quot;1621&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20200411_139/1586584962319bAQEN_JPEG/IMG_20200411_144744_713.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-cade3acb-1785-462d-9344-8a91996fd1e3\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-cade3acb-1785-462d-9344-8a91996fd1e3&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20200411_176/1586584989957H8Y4P_JPEG/IMG_20200411_144827_757.jpg&quot;,&quot;originalWidth&quot;:&quot;1981&quot;,&quot;originalHeight&quot;:&quot;1980&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20200411_176/1586584989957H8Y4P_JPEG/IMG_20200411_144827_757.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-b1186dac-8ca9-4ce8-baa7-575379c10873\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-b1186dac-8ca9-4ce8-baa7-575379c10873&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20200411_82/1586584999730BxFeF_JPEG/IMG_20200411_144137_384.jpg&quot;,&quot;originalWidth&quot;:&quot;1776&quot;,&quot;originalHeight&quot;:&quot;1776&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20200411_82/1586584999730BxFeF_JPEG/IMG_20200411_144137_384.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-126fb036-77b1-40c5-b89f-99476b55ce93\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-0cc4bddc-4395-4a0a-b3c8-89fa493e60ba\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-260a0578-3423-498a-8e18-6695ad6905bb\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-5e0405fa-4f63-4238-b99d-a4af5e03e515\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-28ac2cc6-6c4c-4910-bf97-47f89ff6b63a\">필라캔들은 태울때 촛농이 흐르기 때문에 꼭 받침이나</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-656c92c2-0ddf-4bec-8d05-347fc7897408\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-1db7bbe0-d0d9-4595-aeec-a5b22ff408c1\">트레이 위에 올려두고 태워주시고 깔끔하게 태우길</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-601a7c79-d952-4a1d-a00d-57af777d0437\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-4d0e1333-e4e6-4613-ad87-721ef3f0848e\">원하시면 트레이 아래에 종이를 깔아주세요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-231310b2-90c9-4d5a-811e-f511af0e2692\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-3416e890-8227-4f99-8a53-24377c5e32e4\">부재시에는 캔들을 꼭 꺼주시고 촛농은 뜨거우므로</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-142504b1-7006-4867-ae0b-352b60dc743c\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-fa24d60b-5bae-476a-b36f-afa882322bfb\">완전히 굳은 후에 제거하시면 되요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-30c8ce7e-9320-4a7d-82e6-3007719996c1\"><span style=\"\" class=\"se-fs-fs11 se-ff-   \" id=\"SE-d9e6cf2b-9d45-4311-b1fc-a99369249e5b\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-7ba7f1d1-c7c1-433b-b88f-bcdc5b310ecf\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-7ba7f1d1-c7c1-433b-b88f-bcdc5b310ecf&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20200411_61/1586585085395Gfzuf_JPEG/IMG_20200411_144207_220.jpg&quot;,&quot;originalWidth&quot;:&quot;1752&quot;,&quot;originalHeight&quot;:&quot;1752&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20200411_61/1586585085395Gfzuf_JPEG/IMG_20200411_144207_220.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-0743b688-fbb5-4d53-8260-0a91724b3720\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-b7d2fb18-3c50-4871-916b-2611708af92e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3fe6e4fd-7915-4332-b5d4-99e8281a30eb\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-35386808-d4b1-407d-8cda-5875e84cc947\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic  se-style-unset \" id=\"SE-fb6917de-fab7-4ac3-b071-e183d71262dd\">미니 조개 트레이는 도자기 소재로 미세한 스크래치나</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-4be8cf31-fe9c-4ad0-8576-a8744a1af04d\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic  se-style-unset \" id=\"SE-6abfc813-8850-421f-be1f-8893740a6b4a\">점 자국, 유약 자국 등이 있을 수 있으며</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-44372dc7-b3f2-4cf9-8896-920bdd1cf79d\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic  se-style-unset \" id=\"SE-2a70150b-97bf-4755-a3e3-a2f9777be1a6\">이런 점으로 교환이나 환불은 어려운 점 참고해주세요.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line5\" id=\"SE-b083e375-2629-4cbe-901e-658a365d0d9b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line5 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-2c74dfb5-a2b4-44af-8d09-d3b9e09cc67b\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-b97d4d03-3179-413f-ace8-d58a41a9c7b3\"><span style=\"color:#000000;\" class=\"se-fs-fs19 se-ff-nanumgothic   \" id=\"SE-1fca73c2-8c56-4b8f-a31c-dbedc6bee36f\"><i><b>Package</b></i></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-31816fd3-8046-4078-b271-56f7b299647b\"><span style=\"color:#000000;\" class=\"se-fs-fs11 se-ff-nanumgothic   \" id=\"SE-960f04b8-3a55-483d-b86b-3cb2b324d12d\">페이퍼와 완충재로 안전하고 깔끔하게 포장하여 보내드립니다. 포장 디테일은 그때그때 달라질 수 있어요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-015f037c-3596-4139-8b63-8b4e8682a5be\"><span style=\"\" class=\"se-fs-fs11 se-ff-   \" id=\"SE-4fb05d44-1cb9-4f7d-be17-361d55b7ee90\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-ee94b556-5f8e-4482-8ae7-79d74ffbf569\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-ee94b556-5f8e-4482-8ae7-79d74ffbf569&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20240731_234/1722352465920FgGYm_PNG/tmp6185322344223506486.png&quot;,&quot;originalWidth&quot;:&quot;1079&quot;,&quot;originalHeight&quot;:&quot;477&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20240731_234/1722352465920FgGYm_PNG/tmp6185322344223506486.png?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-fdf57adf-65ff-4f45-a5b8-b97272dd102d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-fdf57adf-65ff-4f45-a5b8-b97272dd102d&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20240731_38/17223524659205To43_PNG/tmp7284296801865397890.png&quot;,&quot;originalWidth&quot;:&quot;1080&quot;,&quot;originalHeight&quot;:&quot;908&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20240731_38/17223524659205To43_PNG/tmp7284296801865397890.png?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-95ae98aa-487f-4a2f-ad81-bb36dfc2c530\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.4;\" id=\"SE-8ef0c0a1-e3cb-44b6-a97c-1c04c168d3b7\"><span style=\"color:#f02c8c;\" class=\"se-fs-fs19 se-ff-   \" id=\"SE-49086ff9-bf28-4b5a-9dd9-bc34a4e31309\"><i><b>​</b></i></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+   "text": "미니 조개 도자기 트레이\n\n미니 사이즈가 귀여운 조개 도자기 트레이에요.\n티라이트 캔들이나 미니 사이즈 캔들 받침으로,\n또는 데일리 아이템이나 악세사리 소품 트레이 등\n인테리어 소품이나 촬영소품 등 다양하게 활용 가능해요.\n소재\n도자기\n크기\n약 7.5*7*2cm\n\n필라캔들은 태울때 촛농이 흐르기 때문에 꼭 받침이나\n트레이 위에 올려두고 태워주시고 깔끔하게 태우길\n원하시면 트레이 아래에 종이를 깔아주세요.\n부재시에는 캔들을 꼭 꺼주시고 촛농은 뜨거우므로\n완전히 굳은 후에 제거하시면 되요.\n\n미니 조개 트레이는 도자기 소재로 미세한 스크래치나\n점 자국, 유약 자국 등이 있을 수 있으며\n이런 점으로 교환이나 환불은 어려운 점 참고해주세요.\n\nPackage\n페이퍼와 완충재로 안전하고 깔끔하게 포장하여 보내드립니다. 포장 디테일은 그때그때 달라질 수 있어요.",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20240731_201/1722352440653dAyc0_PNG/tmp8899227772994844347.png?type=w848",
+    "https://shop-phinf.pstatic.net/20240731_83/1722352440756wvChp_PNG/tmp308456970455772969.png?type=w848",
+    "https://shop-phinf.pstatic.net/20200411_70/1586584856090t0slB_JPEG/IMG_20200411_145514_508.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20200411_214/15865849413579a0KJ_JPEG/IMG_20200411_145324_205.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20200411_145/1586584948475ukMBw_JPEG/IMG_20200411_145442_017.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20200411_139/1586584962319bAQEN_JPEG/IMG_20200411_144744_713.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20200411_176/1586584989957H8Y4P_JPEG/IMG_20200411_144827_757.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20200411_82/1586584999730BxFeF_JPEG/IMG_20200411_144137_384.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20200411_61/1586585085395Gfzuf_JPEG/IMG_20200411_144207_220.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20240731_234/1722352465920FgGYm_PNG/tmp6185322344223506486.png?type=w848",
+    "https://shop-phinf.pstatic.net/20240731_38/17223524659205To43_PNG/tmp7284296801865397890.png?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "ETC",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "미니 조개 도자기 트레이 / 미니 조개 도자기 트레이",
+     "is_see_description": false
+    },
+    {
+     "label": "법에 의한 인증, 허가 등을 받았음을 확인할 수 있는 경우 그에 대한 사항",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "시월향 협력사",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자",
+     "value": "010-7340-6066",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 3000원 (최초 배송비 무료인 경우 6000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "시월향",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "시월향 협력사",
+    "source": "notice:제조자(사)"
+   },
+   "model_name": {
+    "value": "미니 조개 도자기 세라믹 트레이 캔들 받침 주얼리 악세서리 촬영 인테리어 소품",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "중국",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100212142",
+   "uid": "2sWDx7udnM71bb9sEWy9l",
+   "name": "시월향",
+   "slug": "siwol_hyang",
+   "link": "https://smartstore.naver.com/siwol_hyang",
+   "type": "smart_store",
+   "grade": "FOURTH",
+   "sale_count": 125,
+   "merchant_id": "510200373",
+   "business": {
+    "legal_name": "시월향",
+    "representative": "곽수희",
+    "type": "SIMPLE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "4887881558",
+  "name": "미니 조개 도자기 세라믹 트레이 캔들 받침 주얼리 악세서리 촬영 인테리어 소품",
+  "link": "https://smartstore.naver.com/siwol_hyang/products/4887881558",
+  "query": null,
+  "category": {
+   "id": "50003354",
+   "name": "촛대/홀더",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "촛대/홀더"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003354"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "4887881558"
+   },
+   {
+    "label": "브랜드",
+    "value": "시월향"
+   },
+   {
+    "label": "모델명",
+    "value": "미니 조개 도자기 세라믹 트레이 캔들 받침 주얼리 악세서리 촬영 인테리어 소품"
+   },
+   {
+    "label": "원산지",
+    "value": "중국"
+   },
+   {
+    "label": "소재",
+    "value": "도자기"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "시월향",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "시월향 협력사",
+    "source": "notice:제조자(사)"
+   },
+   "model_name": {
+    "value": "미니 조개 도자기 세라믹 트레이 캔들 받침 주얼리 악세서리 촬영 인테리어 소품",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "중국",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": false,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 5,
+   "purchase_limit": null,
+   "option_groups": [],
+   "variants": [],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "1416979138",
+     "group": "포장봉투",
+     "name": "종이쇼핑백",
+     "price": 500,
+     "stock_quantity": 47,
+     "status": "SALE"
+    },
+    {
+     "id": "1416979139",
+     "group": "포장봉투",
+     "name": "종이봉투",
+     "price": 200,
+     "stock_quantity": 44,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "70,000원 이상 구매 시 무료 / 제주,도서지역 추가 4,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "NORMAL",
+   "is_today_delivery": false,
+   "company": "CJ 대한통운(오네)",
+   "extra_fee_area2": 4000,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 2.4931507,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": false,
+    "arrival_days": 3,
+    "arrival_date_text": null,
+    "arrival_probability": 87,
+    "ship_date_text": null
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-12T01:52:27Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 4500,
+  "variants": [],
+  "available": 0,
+  "sold_out": 0,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "1416979138",
+    "group": "포장봉투",
+    "name": "종이쇼핑백",
+    "price": 500,
+    "stock_quantity": 47,
+    "status": "SALE"
+   },
+   {
+    "id": "1416979139",
+    "group": "포장봉투",
+    "name": "종이봉투",
+    "price": 200,
+    "stock_quantity": 44,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": null,
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 300,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "ceramic",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 450,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "ceramic",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 90,
+     "central": 150,
+     "high": 250,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "ceramic",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 130,
+     "high": 220,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "ceramic",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 40,
+     "central": 80,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "ceramic",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "4887881558",
+   "name": "미니 조개 도자기 세라믹 트레이 캔들 받침 주얼리 악세서리 촬영 인테리어 소품",
+   "link": "https://smartstore.naver.com/siwol_hyang/products/4887881558"
+  },
+  "summary": null,
+  "mode": "small_source",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 7,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200411_138/1586584743100TEUaf_JPEG/23948131609262267_269491800.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200411_138/1586584743100TEUaf_JPEG/23948131609262267_269491800.jpg",
+    "source_sha256": "50a76c34d77345510bdacd2dcf3e2e7a12c1e7c1e08dd9af05593c0b924a0d80",
+    "source_bytes": 785854,
+    "source_format": "JPEG",
+    "source_width": 1947,
+    "source_height": 1947,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/4887881558/images/4887881558/chouxcandles-4887881558-001-ad617553184d1c6f.webp",
+    "sha256": "ad617553184d1c6f892d97e40a67f319c1ed90911e115f2a7368f0890aefe092",
+    "bytes": 129964,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200411_297/15865847617455Oaz3_JPEG/23948150264746287_1625712638.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200411_297/15865847617455Oaz3_JPEG/23948150264746287_1625712638.jpg",
+    "source_sha256": "170e0bb412bbf0e4f1e47d16f9e34772c2b918383ee47d6b5cc3804a974bc401",
+    "source_bytes": 433694,
+    "source_format": "JPEG",
+    "source_width": 1772,
+    "source_height": 1772,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/4887881558/images/4887881558/chouxcandles-4887881558-002-3dd3d5510064d21c.webp",
+    "sha256": "3dd3d5510064d21c82eeb24ecf34af22a795b44a9f6aa9fc1bc3894fae7f6d9d",
+    "bytes": 93394,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200411_231/1586584767591hO6b2_JPEG/23948156108334485_64833256.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200411_231/1586584767591hO6b2_JPEG/23948156108334485_64833256.jpg",
+    "source_sha256": "a5450b93739f88e68a6c19b786170faa7450d7ccc7ad0a553df06f8a29452fab",
+    "source_bytes": 619927,
+    "source_format": "JPEG",
+    "source_width": 1981,
+    "source_height": 1980,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/4887881558/images/4887881558/chouxcandles-4887881558-003-b5046e20484774be.webp",
+    "sha256": "b5046e20484774be2f0706ddf25f9b1512cec0d3499a1c567f9729fddb80dfbe",
+    "bytes": 109858,
+    "width": 1501,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200411_274/1586584754303oa9P1_JPEG/23948142819687457_504477153.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200411_274/1586584754303oa9P1_JPEG/23948142819687457_504477153.jpg",
+    "source_sha256": "fd895265de586d4de8d9f401986aab65207132f3224c25555093256c5e43a7b0",
+    "source_bytes": 706564,
+    "source_format": "JPEG",
+    "source_width": 1911,
+    "source_height": 1912,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/4887881558/images/4887881558/chouxcandles-4887881558-004-cbac6c85e197462b.webp",
+    "sha256": "cbac6c85e197462baa236b838cfae88d9ea365390a70670da95fe68075977ce3",
+    "bytes": 129286,
+    "width": 1500,
+    "height": 1501,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200411_229/1586584788109ITGNc_JPEG/23948176621249403_308522486.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200411_229/1586584788109ITGNc_JPEG/23948176621249403_308522486.jpg",
+    "source_sha256": "1ddae6e334fd3fec0ab2ac5f1af3d66d748ae050b3650e95982b344a41640ba0",
+    "source_bytes": 1020051,
+    "source_format": "JPEG",
+    "source_width": 1776,
+    "source_height": 1776,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/4887881558/images/4887881558/chouxcandles-4887881558-005-adea7bc895217eb0.webp",
+    "sha256": "adea7bc895217eb037d8ca01455f24aca2483f5a51b28a357eacc531ed0af0e6",
+    "bytes": 357088,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200411_25/1586584773523ijJhP_JPEG/23948162040225300_1112795749.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200411_25/1586584773523ijJhP_JPEG/23948162040225300_1112795749.jpg",
+    "source_sha256": "b62701b87756ffa4b9bade50c9c58df7685a61ca175cd8dd199bc10bc793024e",
+    "source_bytes": 604158,
+    "source_format": "JPEG",
+    "source_width": 1621,
+    "source_height": 1621,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/4887881558/images/4887881558/chouxcandles-4887881558-006-2961dd3f9c982754.webp",
+    "sha256": "2961dd3f9c982754eff660cea3483226b5ea27cd1360e1ffdf89b807f6a29248",
+    "bytes": 224228,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20200411_187/1586584780594HhCWu_JPEG/23948169106176290_1036094934.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20200411_187/1586584780594HhCWu_JPEG/23948169106176290_1036094934.jpg",
+    "source_sha256": "0af06e59e000705c1ef7fbff00ce27dc9d10c789d4d75560bc515874fad49457",
+    "source_bytes": 1080341,
+    "source_format": "JPEG",
+    "source_width": 1752,
+    "source_height": 1752,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/4887881558/images/4887881558/chouxcandles-4887881558-007-ba48e7dc315acd83.webp",
+    "sha256": "ba48e7dc315acd83001bba9b344ab5411799cc92b831237ea1fed9fe070d3c39",
+    "bytes": 424214,
+    "width": 1500,
+    "height": 1500,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 7
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

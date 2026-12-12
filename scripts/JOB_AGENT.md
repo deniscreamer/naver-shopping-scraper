@@ -392,6 +392,10 @@ SHOP_STORE=chouxcandles .venv/bin/python scripts/job.py new --section christmas 
   50006997; solid home fragrance only, the candles of 50003353 not joined): `SHOP_STORE=chouxcandles .venv/bin/python
   scripts/job.py new --section home-scents --category 50003356 --count 5 --paid --publish --describe --draft` (the
   pilot of 5; its products DRAFT, the leaves not `reviewed`).
+- Candle Accessories (2026-12-11) has no words either: its ready sources are taken whole and screened by the title
+  rules of 50003354 alone (no `together`: the wick tools of 50003357 are Home Scents' leaf): `SHOP_STORE=chouxcandles
+  .venv/bin/python scripts/job.py new --section candle-accessories --category 50003354 --count 5 --paid --publish
+  --describe --draft` (the pilot of 5; DRAFT, the leaf not `reviewed`).
 - Each category is read whole, every page (`store_preview.category_listing`, `/stores/page`), one at a time with a
   20 s pause (`SELLER_CATEGORY_PAUSE`); the stores are alternated, a store's categories within it (2026-12-07), then screened as a query's rows (`--category`
   is the Naver leaf: a product of another leaf is `category_mismatch`). A product in two sources is taken once.
