@@ -356,6 +356,10 @@ Code: `transform.options_and_variants`.
   - a collection's title names its first variant ("Tulip Glass Tealight Holder" over eight taper candlesticks): a
     title correction row naming the collection;
   - a seller's "occasional scratches, no free return" note on a regular listing is not the held clearance flaw.
+- Tapers, Pillars & Tealights, the candles' stated sizes (2026-12-12, after the pilot of 30): sellers state a
+  candle's diameter x height ("크기 약 3.2*12cm", Lyublyu's "M (2 x 11CM) /L (2 x 22CM)", Vermeer's "Dimensions / 7 x
+  13/7 x 20/7 x 25.5 cm" over Small / Medium / Tall), every taper had sat in the 230 mm taper box: now the size + the
+  wrap (PACKAGE.md "A candle's stated size"); grams written as 용량 or "[ 무게 ]" are left to the weight reader.
 - Tapers, Pillars & Tealights, the pilot of 30 (2026-12-12, job chouxcandles-50003353-20261212T112312Z, 29
   published as drafts, 1 not taken, 1 held: Allure Room 9755209294, a 2025 New Year design):
   - counts after the candle's word: Pepe Mood "티라이트 소이 캔들 6구 세트", Allure Room "티라이트 4구", Yankee

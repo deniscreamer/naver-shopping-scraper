@@ -208,3 +208,61 @@ def test_a_partial_size_keeps_the_kinds_weight_and_the_other_sides():
 def test_the_weight_stays_inside_the_kinds_band():
     assert hm.box([20, 20, 20], TAPER)[0]["product_weight_g"] == 80               # the kind's low
     assert hm.box([400, 400, 450], TAPER)[0]["product_weight_g"] == 900           # the kind's high
+
+
+# ---- a candle's own size (candle=True, 2026-12-12, the Tapers pilot of 30's review) ------------------------------
+
+def test_a_candles_listed_sizes_bound_by_size_words():
+    """Vermeer 8581270654 "Dimensions / 7 x 13/7 x 20/7 x 25.5 cm" over Small / Medium / Tall and a set; Lyublyu
+    4542646701 "M (2 x 11CM) /L (2 x 22CM)"; 2343650519 "소-58 x 58 x 168mm | 대 | 1-68 x 68 x 198mm"."""
+    sizes, how = hm.bind(["Dimensions / 7 x 13/7  x 20/7  x 25.5 cm"],
+                        [["스몰 클래식 필라 (Small)"], ["미디움 클래식 필라 (Medium)"], ["톨 클래식필라 (Tall)"], ["세트 (SET)"]],
+                        candle=True)
+    assert how == "size_words" and [s and s["sides"] for s in sizes] == [[70, 70, 130], [70, 70, 200], [70, 70, 255], None]
+    sizes, how = hm.bind(["SIZE | M (2 x 11CM) /L (2 x 22CM)"], [["M", "화이트"], ["L", "화이트"]], candle=True)
+    assert how == "letters" and [s["sides"] for s in sizes] == [[20, 20, 110], [20, 20, 220]]
+    sizes, _ = hm.bind(["* SIZE:소-58 x 58 x 168mm | 대 | 1-68 x 68 x 198mm"], [["소"], ["대"]], candle=True)
+    assert [s["sides"] for s in sizes] == [[58, 58, 168], [68, 68, 198]]
+
+
+def test_a_candles_size_never_a_holders_nor_the_parcel_banner():
+    assert hm.stated(["12 x 22 x 6cm 18 x 23 x 9cm"], candle=True) == []
+    assert hm.stated(["홀더 지름 6cm, 높이 8cm"], candle=True) == []
+    assert [s["sides"] for s in hm.stated(["사이즈 : 지름 4.3cm 높이 16.3cm"], candle=True)] == [[43, 43, 163]]
+    assert hm.stated(["Approximately 75g and 3.2*12cm"], candle=True)[0]["sides"] == [32, 32, 120]
+
+
+def test_a_candles_weight_by_its_wax():
+    """No stated weight: wax 0.85 g/cm3 in pi / 4 of the box (a cylinder), half for a mini figure."""
+    default = {"product_weight_g": {"central": 55, "low": 30, "high": 90}, "package_weight_g": {"central": 70},
+               "package_length_mm": {"central": 230}, "package_width_mm": {"central": 30},
+               "package_height_mm": {"central": 30}}
+    made, _ = hm.box([20, 20, 110], default, candle="taper")
+    assert made["package_length_mm"] == 125 and made["product_weight_g"] == 30     # 29 g, the kind's low
+    made, _ = hm.box([20, 20, 220], default, candle="taper")
+    assert made["product_weight_g"] == 59 and made["package_weight_g"] == 74
+
+
+def test_a_candles_rows_by_their_words_and_a_tall_one():
+    """5832804604 "가는 트위스트 약 1.9*19cm" / "굵은 트위스트 약 1.9*18cm" by the option's first word; Vermeer
+    8581331332 "7 x 19/6.5 x 26 cm" over Decor and Tall Decor: the tall one the larger."""
+    sizes, how = hm.bind(["가는 트위스트 약 1.9*19cm", "굵은 트위스트 약 1.9*18cm"], [["굵은", "레드"], ["가는", "레드"]],
+                         candle=True)
+    assert how == "names" and [s["sides"][2] for s in sizes] == [180, 190]
+    sizes, _ = hm.bind(["Dimensions / 7 x 19/6.5 x 26 cm"], [["데코 필라 (Decor Pillar)"], ["톨 데코 필라 (Tall)"]],
+                       candle=True)
+    assert [s["sides"] for s in sizes] == [[70, 70, 190], [65, 65, 260]]
+    # several sizes no word binds: none, never the largest for all
+    assert hm.bind(["가 약 2*10cm", "나 약 2*12cm"], [["레드"], ["블루"]], candle=True)[0] == [None, None]
+
+
+def test_a_weight_times_a_count_and_an_address_are_no_candle_size():
+    assert hm.stated(["[중량]13g*50P [수입자, 주소,연락처](주)허브, (27651)충청북도 20, 02-6481-9378"], candle=True) == []
+
+
+def test_a_cube_candle_fills_its_box():
+    default = {"product_weight_g": {"central": 50, "low": 20, "high": 80}, "package_weight_g": {"central": 80},
+               "package_length_mm": {"central": 80}, "package_width_mm": {"central": 70},
+               "package_height_mm": {"central": 60}}
+    assert hm.box([40, 40, 40], default, candle="cube")[0]["product_weight_g"] == 54
+    assert hm.box([40, 40, 40], default, candle="mini")[0]["product_weight_g"] == 27

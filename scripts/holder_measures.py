@@ -62,6 +62,9 @@ _INNER = re.compile(r"(?:오목한?\s*(?:곳|부분)?\s*(?:지름|직경)|홀\s*
                     + _LEAD + _NUM + _UNIT, re.I)
 # "긴막대초(지름3.5cm)": a candle the holder takes, named before its bracket (4800220385)
 _CANDLE_SEGMENT = re.compile(r"티라이트|테이퍼|캔들|양초|(?<![가-힣])초(?![가-힣])|초\s*[(（]|심지")
+# a candle's page (stated(candle=True), 2026-12-12, the Tapers pilot of 30): a segment naming a holder, a stand or a
+# dish is not the candle's ("홀더 지름 6cm" beside a votive)
+_HOLDER_SEGMENT = re.compile(r"홀더|촛대|받침|트레이|접시|돔|(?i:holder|stand|tray)")
 _SKIP = re.compile(r"박스|상자|포장|택배|쇼핑\s*백|봉투|파우치|(?i:\bbag\b|\bbox\b|package|parcel)|랜덤|~|∼|오차|"
                    r"초\s*지름|[SMLX]\s*사이즈|(?<![가-힣])별도|추가\s*옵션|"
                    r"(?<![\w.])\d{1,3}(?:\.\d)?\s*(?:cm|㎝)?\s*-\s*\d")         # a range "지름 약 7-8cm" (4745688443)
@@ -155,7 +158,8 @@ def _name(line: str) -> str | None:
     return m.group(1).strip()
 
 
-def _line_size(line: str, above: str, unit: float | None = None, round_: bool = False) -> dict[str, Any] | None:
+def _line_size(line: str, above: str, unit: float | None = None, round_: bool = False,
+               candle: bool = False) -> dict[str, Any] | None:
     """One line's statement of the holder's outer size: {"sides": [a, b, c] mm (None for a side not stated),
     "quote", "name" (the item it names first, or None)}; None when the line states none. `unit`: the mm of a number
     with no unit of its own (a "사이즈 (cm)" block's rows), else such a line states none; `round_`: the product's
@@ -165,19 +169,37 @@ def _line_size(line: str, above: str, unit: float | None = None, round_: bool = 
     scale = _scale(line, above) or unit
     if scale is None:
         return None
-    got = _line_sides(line, above, scale, round_)
-    return {**got, "name": _name(line)} if got else None
+    got = _line_sides(line, above, scale, round_, candle)
+    if not got:
+        return None
+    name = _name(line)
+    if candle and name is None:
+        # a candle's row named by its words before the size: "가는 트위스트 약 1.9*19cm" / "굵은 트위스트 약
+        # 1.9*18cm" (5832804604), bound by the option's first word
+        lead = _LEAD_WORDS.match(line)
+        name = lead.group(1).strip() if lead and not _SIZE_LABEL.search(lead.group(1)) \
+            and not _HORIZONTAL.search(lead.group(1)) and not _HEIGHT_WORD.search(lead.group(1)) else None
+    return {**got, "name": name}
 
 
-def _line_sides(line: str, above: str, scale: float, round_: bool = False) -> dict[str, Any] | None:
+def _line_sides(line: str, above: str, scale: float, round_: bool = False,
+                candle: bool = False) -> dict[str, Any] | None:
+    if candle and _HOLDER_SEGMENT.search(line) and not _CANDLE_SEGMENT.search(line):
+        return None                               # a holder's line on a candle's page, its height too
+    if candle:
+        # a weight times a count is no size ("[중량]13g*50P", 4178839085), nor a phone or a post code
+        line = re.sub(r"\d+(?:\.\d)?\s*g\s*[x×*X]\s*\d+\s*(?:P|pcs|개|입)?|\(\d{5}\)|\d{2,3}-\d{3,4}-\d{4}", " ", line,
+                      flags=re.I)
     text = _INNER.sub(" ", line)
     lettered = {m.group(1).upper(): _mm(text, m, 2, scale) for m in _LETTER_SIDE.finditer(text)}
     if len(lettered) >= 2 and {"W", "H"} & set(lettered):
         depth = lettered.get("L", lettered.get("D"))
         return {"sides": [lettered.get("W", depth), depth if "W" in lettered else None, lettered.get("H")],
                 "quote": line}
-    # a segment that names a candle ("티라이트 홀더 지름 약 4.5cm") is the opening it takes
-    text = " / ".join(s for s in re.split(r"[/,，]", text) if not _CANDLE_SEGMENT.search(s))
+    # a segment that names a candle ("티라이트 홀더 지름 약 4.5cm") is the opening it takes; a candle's own page
+    # (`candle`) reads the candle, never a holder's segment
+    text = " / ".join(s for s in re.split(r"[/,，]", text)
+                      if not (_HOLDER_SEGMENT if candle else _CANDLE_SEGMENT).search(s))
     tri = _TRIPLE.search(text)
     if tri:
         a, b, c = (_mm(text, tri, i, scale) for i in (1, 2, 3))
@@ -220,9 +242,13 @@ def _line_sides(line: str, above: str, scale: float, round_: bool = False) -> di
     return None
 
 
-def _plausible(sides: Sequence[float | None]) -> bool:
+CANDLE_MM = 10              # a candle's footprint from 1 cm (a 2 cm taper; a holder's from HORIZONTAL_MM)
+
+
+def _plausible(sides: Sequence[float | None], candle: bool = False) -> bool:
     a, b, c = sides
-    return all(x is None or HORIZONTAL_MM[0] <= x <= HORIZONTAL_MM[1] for x in (a, b)) \
+    low = CANDLE_MM if candle else HORIZONTAL_MM[0]
+    return all(x is None or low <= x <= HORIZONTAL_MM[1] for x in (a, b)) \
         and (c is None or HEIGHT_MM[0] <= c <= HEIGHT_MM[1]) and (a is not None or c is not None)
 
 
@@ -326,9 +352,11 @@ def _columns(flat: Sequence[str], i: int, round_: bool = False) -> tuple[list[di
     return [s for s in (_merged(n, r) for n, r in zip(names, rows)) if s], j
 
 
-def stated(lines: Sequence[str]) -> list[dict[str, Any]]:
+def stated(lines: Sequence[str], candle: bool = False) -> list[dict[str, Any]]:
     """The holder sizes the lines state, in order, one per line that states one (partial sides as None); the items
-    of a "사이즈 (cm)" block and of a numbered row of names one each, named."""
+    of a "사이즈 (cm)" block and of a numbered row of names one each, named. `candle` (50003353's candles,
+    2026-12-12): the candle's own size, never a holder's segment; a line listing several sizes after one label
+    ("Dimensions / 7 x 13/7  x 20/7  x 25.5 cm", "M (2 x 11CM) /L (2 x 22CM)") one size each, in order."""
     out, above = [], ""
     pieces = [(n, part.strip()) for n, text in enumerate(lines) for part in (text or "").split("\n")]
     round_ = any(_ROUND_SPEC.match(p) for _, p in pieces)
@@ -353,7 +381,12 @@ def stated(lines: Sequence[str]) -> list[dict[str, Any]]:
                 out.extend(items)
                 i, above = end, line
                 continue
-        got = _line_size(line, above, round_=round_)
+        listed = _listed(line, above) if candle else None
+        if listed:
+            out.extend(listed)
+            above, last, i = line, i, i + 1
+            continue
+        got = _line_size(line, above, round_=round_, candle=candle)
         if got and got["sides"][0] is None and got["sides"][1] is not None:       # a depth alone: one footprint side
             got = {**got, "sides": [got["sides"][1], None, got["sides"][2]]}
         if line and not re.search(r"\d", line) and len(line) <= _NAME_CHARS and not _LABEL_ONLY.match(line) \
@@ -374,10 +407,46 @@ def stated(lines: Sequence[str]) -> list[dict[str, Any]]:
                 and _BARE.match(flat[i + 1]):
             got = None
         above = line or above
-        if got and _plausible(got["sides"]):
+        if got and _plausible(got["sides"], candle):
             out.append(got)
             last = i
         i += 1
+    return out
+
+
+# a line listing two sizes or more, each a pair or a triple with or without its own unit, the unit at the end or
+# after each: "Dimensions / 7 x 13/7  x 20/7  x 25.5 cm" (Vermeer 8581270654), "M (2 x 11CM) /L (2 x 22CM)"
+# (Lyublyu 4542646701), "SIZE:소-58 x 58 x 168mm | 대 | 1-68 x 68 x 198mm" (2343650519)
+_LISTED_SIZE = re.compile(r"(?<![\d.])(\d{1,3}(?:\.\d{1,2})?)\s*(?:cm|mm)?\s*[x×*X]\s*(\d{1,3}(?:\.\d{1,2})?)"
+                          r"(?:\s*(?:cm|mm)?\s*[x×*X]\s*(\d{1,3}(?:\.\d{1,2})?))?(?![\d.])", re.I)
+
+
+_SKIP_WORDS = re.compile(r"박스|상자|포장|택배|쇼핑\s*백|봉투|파우치|(?i:\bbag\b|\bbox\b|package|parcel)|홀더|촛대")
+
+
+_LEAD_WORDS = re.compile(r"^\s*([가-힣A-Za-z][가-힣A-Za-z\s]{0,18}?)\s*(?:약\s*)?(?=\d)")
+
+
+def _listed(line: str, above: str) -> list[dict[str, Any]] | None:
+    """A candle line's list of sizes (_LISTED_SIZE), each a pair (diameter x height) or a triple, None: fewer than
+    two, a box's or a parcel's line (_SKIP), or no unit."""
+    if not line or _SKIP_WORDS.search(line):
+        return None
+    found = list(_LISTED_SIZE.finditer(line))
+    scale = _scale(line, above)
+    # each after a "/" or "|" (never the parcel banner's "12 x 22 x 6cm 18 x 23 x 9cm", sizes side by side)
+    if len(found) < 2 or scale is None or any(not re.search(r"[/|]", line[x.end():y.start()])
+                                              for x, y in zip(found, found[1:])):
+        return None
+    if re.search(r"mm", line, re.I) and not re.search(r"cm|㎝", line, re.I):
+        scale = 1.0
+    out = []
+    for m in found:
+        nums = [float(g) * scale for g in m.groups() if g is not None]
+        sides: list[float | None] = [nums[0], nums[1], nums[2]] if len(nums) == 3 else [nums[0], nums[0], nums[1]]
+        if not _plausible(sides, True):
+            return None
+        out.append({"sides": sides, "quote": line, "name": None})
     return out
 
 
@@ -396,6 +465,7 @@ def _whole(sizes: Sequence[dict[str, Any]]) -> list[dict[str, Any]]:
     heights = sorted({p["sides"][2] for p in rest if p["sides"][2] is not None})
     if len(feet) == 1 and heights and not any(p["sides"][0] is not None and p["sides"][2] is not None for p in rest):
         a, b = feet.pop()
+        b = a if b is None else b                # one footprint side ("가로 5cm"): a round or square piece
         quote = " / ".join(dict.fromkeys(p["quote"] for p in rest))
         for h in heights:
             distinct.append({"sides": [a, b, h], "quote": quote})
@@ -489,12 +559,13 @@ def _by_names(sizes: Sequence[dict[str, Any]], variants: Sequence[Sequence[str]]
     return [s if s is not None else fallback for s in out]
 
 
-def bind(lines: Sequence[str], variants: Sequence[Sequence[str]]) -> tuple[list[dict[str, Any] | None], str]:
+def bind(lines: Sequence[str], variants: Sequence[Sequence[str]],
+         candle: bool = False) -> tuple[list[dict[str, Any] | None], str]:
     """Each variant's stated size ({"sides", "quote"}, or None) from the lines, and how they were bound: "names"
     (by the item its option names; a variant named by none keeps None), "one" (one size), "letters" (S / M / L in
     the order of size), "largest" (one footprint, several heights), "partial" (some sides only, all agreeing),
     "several" / "height_only" (none bound), "" (none stated)."""
-    sizes = stated(lines)
+    sizes = stated(lines, candle)
     if not sizes:
         return [None] * len(variants), ""
     by_name = _by_names(sizes, variants)
@@ -527,16 +598,47 @@ def bind(lines: Sequence[str], variants: Sequence[Sequence[str]]) -> tuple[list[
         used = [x for x in order if x in letters]
         if all(x is not None and x in order for x in letters) and len(used) == len(by_volume):
             return [by_volume[used.index(x)] for x in letters], "letters"  # type: ignore[arg-type]
+    if candle:
+        # the sizes' words in order (Small / Medium / Tall, 스몰 / 미디움 / 톨: Vermeer 8581270654): as many as the
+        # sizes, the k-th smallest to the k-th; a variant of no size word (a 세트) none
+        ranks = [_rank(v) for v in variants]
+        known = sorted({r for r in ranks if r is not None})
+        if len(known) == len(by_volume) >= 2:
+            return [by_volume[known.index(r)] if r is not None else None for r in ranks], "size_words"
+        large = _RANKS.index(_RANKS[3])
+        if len(by_volume) == 2 and known == [large] and None in ranks:
+            # "Decor Pillar & Tall Decor Pillar / 7 x 19/6.5 x 26 cm" (Vermeer 8581331332): the tall one the
+            # larger, the plain one the smaller
+            return [by_volume[1] if r == large else by_volume[0] for r in ranks], "size_words"
+        return [None] * len(variants), "several"     # never the largest for every candle
     if all(_same(s["sides"][:2], whole[0]["sides"][:2]) for s in whole):
         return [by_volume[-1]] * len(variants), "largest"
     return [None] * len(variants), "several"
+
+
+_RANKS = (r"(?i:\bxs\b)|엑스\s*스몰", r"(?i:\bs\b|small)|스몰|(?<![가-힣])소(?![가-힣])",
+          r"(?i:\bm\b|medium)|미디움|미디엄|(?<![가-힣])중(?![가-힣])",
+          r"(?i:\bl\b|large|tall)|라지|(?<![가-힣])톨(?![가-힣])|(?<![가-힣])대(?![가-힣])", r"(?i:\bxl\b)|엑스\s*라지")
+
+
+def _rank(options: Sequence[str]) -> int | None:
+    """A variant's place among the sizes by its options' size words (_RANKS); None: none, or two places."""
+    text = " ".join(o or "" for o in options)
+    hits = {k for k, pattern in enumerate(_RANKS) if re.search(pattern, text)}
+    return hits.pop() if len(hits) == 1 else None
 
 
 def _surface(a: float, b: float, c: float) -> float:
     return 2 * (a * b + a * c + b * c)
 
 
-def box(sides: Sequence[float | None], default: Mapping[str, Mapping[str, Any]]) -> tuple[dict[str, float], set[str]]:
+WAX_G_CM3 = 0.85            # paraffin and soy wax (candle mode)
+CANDLE_FILL = 0.785         # a candle fills a round prism's pi / 4 of its box (a cylinder); a figure less
+FIGURE_FILL = 0.5
+
+
+def box(sides: Sequence[float | None], default: Mapping[str, Mapping[str, Any]],
+        candle: str | None = None) -> tuple[dict[str, float], set[str]]:
     """The package's sides (length >= width >= height as the defaults are) and weights from a stated size and the
     variant's default fields ({field: {central, low, high}}) -> (the fields, those of a side not stated): sides
     stated + WRAP_MM, a side not stated the reference piece's on its axis (the default's again); weights only when
@@ -553,8 +655,15 @@ def box(sides: Sequence[float | None], default: Mapping[str, Mapping[str, Any]])
     if None in sides:
         return out, unstated
     product = default["product_weight_g"]
-    ratio = _surface(*(x for x, _ in filled)) / _surface(*ref)
-    grams = min(max(float(product["central"]) * ratio ** WEIGHT_EXP, float(product["low"])), float(product["high"]))
+    if candle:
+        # a candle is solid wax: its weight by its volume (candle: the kind; a mini figure fills less of its box)
+        a, b, c = (x for x, _ in filled)
+        # a cube ("큐브캔들", 4608428582) fills its box; a round candle pi / 4 of it; a mini figure about half
+        fill = 1.0 if candle == "cube" else FIGURE_FILL if candle == "mini" else CANDLE_FILL
+        raw = a * b * c / 1000 * fill * WAX_G_CM3
+    else:
+        raw = float(product["central"]) * (_surface(*(x for x, _ in filled)) / _surface(*ref)) ** WEIGHT_EXP
+    grams = min(max(raw, float(product["low"])), float(product["high"]))
     packing = float(default["package_weight_g"]["central"]) - float(product["central"])
     out["product_weight_g"] = round(grams)
     out["package_weight_g"] = round(grams + packing)

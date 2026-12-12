@@ -3276,10 +3276,12 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
                   + [r if isinstance(r, str) else r[0] for rows in images for r in rows
                      if isinstance(r, str) or r[1] >= NUMBER_CONF])
     # after _over_package: a weight it took from the title, the options or a notice row stays the seller's
-    if str(category_id) in HOLDER_SIZES:
+    if str(category_id) in HOLDER_SIZES or str(category_id) in CANDLE_SIZES:
         _holder_size_box(ov, typed_lines + [f"{r.get('label') or ''} {r.get('value') or ''}" for r in spec_rows_raw]
                          + [r if isinstance(r, str) else r[0] for rows in images for r in rows
-                            if isinstance(r, str) or r[1] >= NUMBER_CONF])
+                            if isinstance(r, str) or r[1] >= NUMBER_CONF], candle=str(category_id) in CANDLE_SIZES,
+                         packed=lambda v: (pack_count(row, title, " / ".join(v.get("options_ko") or []),
+                                                      alone=len(ov["variants"]) == 1) or (1, ""))[0] >= 2)
     bind_notes = _summed_notes(ov, binding, _stated_said(facts, row) if bind_notes else "", bind_notes)
     # the note counts the fields as they now stand: a statement refused for the count or above the package is back
     taken = {name: n for name in FIELDS if (n := sum((v.get("package") or {}).get(name, {}).get("source")
@@ -3328,20 +3330,35 @@ _FLAT_KINDS = frozenset({"tray", "coaster", "mini_dish", "plaster_tray", "plate"
 FLAT_PAIR_MM = 50          # a flat holder's "height" this tall is its second footprint side ("18.5cm X 16.5cm")
 
 
-def _holder_size_box(ov: dict[str, Any], lines: list[str]) -> None:
+# a candle's box from the size its seller states (2026-12-12, the Tapers pilot of 30's review: Vermeer's 25.5 cm Tall
+# pillar sat in the pillar's 200 mm box, Lyublyu's 11 cm M taper in the taper's 230 mm one, Pie Day's and Dear My
+# Candle's tapers in it whatever their 12 or 16 cm): the kinds whose default is one piece of wax; a jar has its own
+# measures (jar_measures), a seller's set its parts
+CANDLE_SIZES = frozenset({"50003353"})
+CANDLE_SIZE_KINDS = frozenset({"taper", "pillar", "tealight", "votive", "mini"})
+_CUBE = re.compile(r"큐브|(?i:cube)")                 # a solid cube candle fills its box (holder_measures.box)
+_GRAMS = re.compile(r"(?<![\d.])\d{1,4}(?:\.\d)?\s*(?:g|그램)(?![a-zA-Z가-힣])", re.I)
+
+
+def _holder_size_box(ov: dict[str, Any], lines: list[str], candle: bool = False,
+                     packed: Any = None) -> None:
     """Each variant's default box and weights from its stated size (holder_measures.bind / box): only fields still
     the category default (a seller's weight stays, the sides still follow the size), never a seller_set's (its parts'
-    sizes); a size stated in part only raises a side."""
-    sizes, how = holder_measures.bind(lines, [v.get("options_ko") or [] for v in ov["variants"]])
+    sizes); a size stated in part only raises a side. `candle` (CANDLE_SIZES): a candle of CANDLE_SIZE_KINDS, its
+    own size read (never a holder's), its weight by its volume."""
+    sizes, how = holder_measures.bind(lines, [v.get("options_ko") or [] for v in ov["variants"]], candle=candle)
+    grams_said = candle and any(_GRAMS.search(x or "") for x in lines)
     for v, size in zip(ov["variants"], sizes):
         pkg = v.get("package") or {}
         fields = {f: pkg.get(f) or {} for f in FIELDS}
         default = {f: fields[f].get("source") == "category_default" and "central" in fields[f] for f in FIELDS}
-        if size is None or not all(default[f] for f in _HOLDER_LENGTHS) \
-                or fields["package_length_mm"].get("kind") == "seller_set":
-            continue
+        kind = fields["package_length_mm"].get("kind")
+        if size is None or not all(default[f] for f in _HOLDER_LENGTHS) or kind == "seller_set" \
+                or candle and (kind not in CANDLE_SIZE_KINDS or any(fields[f].get("pack") for f in FIELDS)
+                               or packed is not None and packed(v)):
+            continue        # a pack's box is its pieces' grid (package_measures), a piece's wrap once, not each
         a, b, c = size["sides"]
-        flat = fields["package_length_mm"].get("kind") in _FLAT_KINDS
+        flat = not candle and kind in _FLAT_KINDS
         piece_h = float(fields["package_height_mm"]["central"]) - holder_measures.WRAP_MM
         if flat and size.get("pair") and c is not None and c >= FLAT_PAIR_MM:
             # a pair read as diameter x height is a flat piece's two sides: an acrylic plate's "18.5cm X 16.5cm"
@@ -3355,10 +3372,17 @@ def _holder_size_box(ov: dict[str, Any], lines: list[str]) -> None:
         # a weight the seller states (the title's, an option's: _over_package) stays, and the sides still follow
         stand_in = {"central": 1, "low": 1, "high": 1}
         made, unstated = holder_measures.box(size["sides"], fields if weighed else
-                                             {**fields, "product_weight_g": stand_in, "package_weight_g": stand_in})
+                                             {**fields, "product_weight_g": stand_in, "package_weight_g": stand_in},
+                                             candle=(_CUBE.search(ov.get("title_ko") or "") and "cube" or kind)
+                                             if candle else None)
+        if candle and grams_said:
+            # a weight the page states ("용량 약 10g", "[ 무게 ] 45g", "(70g)") that the weight reader left: the
+            # candle's sides only, its weights stay the kind's until the reader takes it (the review, 2026-12-12)
+            made = {f: x for f, x in made.items() if f in _HOLDER_LENGTHS}
         if not weighed:
             made = {k: x for k, x in made.items() if k in _HOLDER_LENGTHS}
         partial = None in size["sides"]
+        what = "candle" if candle else "holder"
         for name, value in made.items():
             f = fields[name]
             if name in unstated:                       # a side the page does not state stays the default
@@ -3370,8 +3394,9 @@ def _holder_size_box(ov: dict[str, Any], lines: list[str]) -> None:
             stated = name in _HOLDER_LENGTHS
             pkg[name] = {"value": {"min": value, "max": value}, "source": COMPOSED, "confidence": 2 if stated else 1,
                          "kind": f.get("kind"),
-                         "how": ("a floor: the holder's stated side + the wrap" if partial
-                                 else "the holder's stated size + the wrap") if stated
+                         "how": (f"a floor: the {what}'s stated side + the wrap" if partial
+                                 else f"the {what}'s stated size + the wrap") if stated
+                         else "the wax's weight by the candle's stated size" if candle
                          else "the kind's weight by the holder's stated size",
                          "parts": {"product_mm": [s for s in size["sides"]], "wrap_mm": holder_measures.WRAP_MM,
                                    "bound": how},
