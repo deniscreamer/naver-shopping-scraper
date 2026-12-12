@@ -410,11 +410,12 @@ RULES = {
             # images; a gift axis and a "no choice" value out, a free colour pick the buyer's option, a maker's firm
             # name no brand; an LED or mains piece held (power_ok=()); a famous third party's character only with a
             # license on the page (anj_artworks' Gromit holder 9707576858); a B급 / 미세하자 variant beside sound
-            # ones left out (the leaf's `used` words); one section, no kind split; a new category: DRAFT until the
-            # pilots' review and the owner's word
+            # ones left out (the leaf's `used` words); one section, no kind split
             "50003354": CategoryRules(paid_variants=True, paid_addons=False, description_images=True,
                                       gift_axis_out=True, no_choice_out=True, free_choices=True, maker_brand=True,
-                                      power_ok=(), character_ip=True, variant_drop=("used",), reviewed=False),
+                                      power_ok=(), character_ip=True, variant_drop=("used",),
+                                      reviewed=True),    # the owner 2026-12-12 ("Да"): reviewed after the pilots of 5
+                                                         # and 30 and the 100's review (38 activated)
         }),
 }
 

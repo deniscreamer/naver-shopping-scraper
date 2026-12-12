@@ -647,4 +647,4 @@ def test_the_candle_accessories_rules_agree():
     r = rules_for("chouxcandles").categories["50003354"]
     assert (r.paid_variants, r.paid_addons, r.description_images, r.gift_axis_out, r.no_choice_out,
             r.free_choices, r.maker_brand, r.power_ok, r.character_ip, r.variant_drop, r.reviewed,
-            r.kind_attribute) == (True, False, True, True, True, True, True, (), True, ("used",), False, False)
+            r.kind_attribute) == (True, False, True, True, True, True, True, (), True, ("used",), True, False)  # reviewed: the owner 2026-12-12
