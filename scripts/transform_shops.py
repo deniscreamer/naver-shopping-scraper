@@ -389,8 +389,10 @@ RULES = {
                                       # stay DRAFT until the owner's word on their review
                                       reviewed=True,
                                       # the owner 2026-12-11 ("Делай 3"): Sculptural Candles reviewed, its new
-                                      # products ACTIVE; Pillar & Taper and Gifts stay DRAFT
-                                      draft_leaves=("pillar-taper-candles", "gifts")),
+                                      # products ACTIVE; Pillar & Taper and Gifts stay DRAFT. The owner 2026-12-12
+                                      # ("Сделай целью закончить эту категорию и активировать ее"): Pillar & Taper
+                                      # reviewed after its pilots of 5 and 30 and the run of its last open sources
+                                      draft_leaves=("gifts",)),
             # Home Scents (A2, 2026-12-11, the owner's yes on the agent's proposal, research/home-scents PLAN.md Q1: "да,
             # всё как предлагаешь"): the six leaves of solid home fragrance (shop_pricing.CHOUX_HOME_SCENTS), each as
             # the candles: a bigger tablet or a larger sachet is its own version (paid variants), a paid box, ribbon

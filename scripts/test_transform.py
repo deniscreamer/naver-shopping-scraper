@@ -2485,10 +2485,11 @@ def test_choux_candles_reviewed_but_the_unpiloted_sections_draft():
     import transform_shops
     candles = rules_for("chouxcandles").category("50003353")
     assert candles.reviewed and transform_shops.reviewed("chouxcandles", "50003353")
-    # the owner 2026-12-11 ("Делай 3"): Sculptural Candles reviewed, Pillar & Taper and Gifts stay DRAFT
-    assert candles.draft_leaves == ("pillar-taper-candles", "gifts")
+    # the owner 2026-12-11 ("Делай 3"): Sculptural Candles reviewed; 2026-12-12: Pillar & Taper too, Gifts stays DRAFT
+    assert candles.draft_leaves == ("gifts",)
     draft = lambda *leaves: transform_shops.draft_leaf("chouxcandles", "50003353", list(leaves))   # noqa: E731
-    assert not draft("sculptural-candles") and draft("gifts") and draft("pillar-taper-candles", "gifts")
+    assert not draft("sculptural-candles") and draft("gifts") and not draft("pillar-taper-candles", "gifts")
+    assert not draft("pillar-taper-candles")
     assert not draft("jar-candles") and not draft("christmas")
     assert not draft("christmas", "sculptural-candles") and not draft("gifts", "jar-candles")
     assert not draft() and not draft(None)

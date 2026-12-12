@@ -291,7 +291,7 @@ only: no price or pricing digest moved, no product sent again). All 15 categorie
 six Naver leaves of solid home fragrance, 50003356, 50000968, 50003357, 50002677, 50002682, 50006997, one section
 `home-scents` (the collection existed), no split, the tab's Christmas and Gifts added (A3); each leaf the candles'
 A2 (paid variants, no paid add-ons, the images read, gift axis and "no choice" out, free choices, maker brand,
-`power_ok=()`, not reviewed until the owner's word 2026-12-11 after the pilots of 5 and 30: reviewed=True, 13 activated, 9 withdrawn; ShopNShip takes wax and the solid scents, the owner the same day; with it Sculptural Candles left `draft_leaves`); A5 was already the shop's rule in sets (2026-12-06); one job of the six (`together`), the
+`power_ok=()`, not reviewed until the owner's word 2026-12-11 after the pilots of 5 and 30: reviewed=True, 13 activated, 9 withdrawn; ShopNShip takes wax and the solid scents, the owner the same day; with it Sculptural Candles left `draft_leaves`; Tapers, Pillars & Tealights left it 2026-12-12 on the owner's word, after its pilots of 5 and 30 and the run of its last 6 open sources: Gifts alone stays DRAFT); A5 was already the shop's rule in sets (2026-12-06); one job of the six (`together`), the
 candles not joined. The live probe stopped at a Naver login gate on its first page, so A1 (table version 46, one row
 a leaf, the same numbers, kinds seller_set, sachet, perfume_tag, solid, potpourri, wax_tablet) and the title screen
 (A14: liquids, car-only fresheners (a car-only plaster too, the review of 2026-12-11), warmers and lamps, candles, matches, incense and decor out; the three decor and
