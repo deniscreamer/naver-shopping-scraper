@@ -3594,6 +3594,16 @@ def test_the_fold_is_off_until_the_site_carries_a_required_field_to_the_cart():
     ("4788433987", None, (110, 110, 30, 98, 198)),
     ("4341026719", "cloche", (110, 110, 105, 150, 350)),
     ("4789545981", "tray", (120, 120, 30, 109, 189)),
+    # the review of the 63 of 24 new sources (2026-12-12): sides by their letters ("(W) 15 (L) 15 (H) 6cm", a plate
+    # that sat in 150 x 130 x 100 mm), a tray's pair as its two sides and a cross-sell's sizes left out, an acrylic
+    # plate's "18.5cm X 16.5cm" (it was boxed 200 x 200 x 180 mm), a coaster no longer an incense holder, a glass
+    # plate's diameter as its footprint (the ceramic holder's 100 mm height before), a round glass cup's 너비
+    ("8868987945", "plate", (165, 165, 75, 260, 390)),
+    ("9403605734", "tray", (265, 175, 30, 263, 343)),
+    ("6364454499", "coaster", (200, 180, 20, 96, 126)),
+    ("6284248255", "coaster", (195, 180, 20, 95, 125)),
+    ("5435188093", "plate", (165, 165, 45, 250, 380)),
+    ("5152737142", None, (73, 73, 68, 83, 183)),
 ])
 def test_a_candle_accessorys_box_is_its_stated_size(pid, kind, box):
     from shop_pricing import package_number
@@ -3601,7 +3611,9 @@ def test_a_candle_accessorys_box_is_its_stated_size(pid, kind, box):
     assert p["status"] == "ready" and p["source"]["category_id"] == "50003354"
     for v in p["product"]["variants"]:
         pk = v["package"]
-        assert {pk[f].get("kind") for f in ("package_length_mm", "package_weight_g")} == {kind}
+        # a weight the seller states (8868987945's "260g") carries no kind
+        assert pk["package_length_mm"].get("kind") == kind
+        assert pk["package_weight_g"].get("kind") in (kind, None)
         assert tuple(package_number(pk[f]) for f in ("package_length_mm", "package_width_mm", "package_height_mm",
                                                       "product_weight_g", "package_weight_g")) == box
         assert pk["package_length_mm"]["source"] == transform.COMPOSED
@@ -3613,6 +3625,18 @@ def test_a_candle_accessorys_box_is_its_stated_size(pid, kind, box):
     # 5477685387: the OCR's numbered rows, cell by cell; 8 (its OCR row lost the depth) keeps the kind's
     ("5477685387", {"5.별 유리 테이퍼 촛대": (70, 65, 65), "6.튤립 티라이트 글라스 홀더": (85, 85, 80),
                     "12고베 타워 테이퍼 촛대(L)": (210, 83, 83), "8.스퀘어 다크 글라스 테이퍼 촛대": (170, 110, 100)}),
+    # the review of the 63 (2026-12-12): plaster trays named over their two footprint sides (the XL oval's OCR lost
+    # its 가로: the kind's box); the mushroom holder's own size for the colours no bracket names; "석고트레이 7종",
+    # one shape of seven (not a seller's set of seven) named in a "size" block; "종류 / 사이즈(cm)" with numbered
+    # rows; a column's "사이즈(cm)" row; a name row over its sizes, bound by the option's first word
+    ("9224570494", {"엣지 타원형 석고트레이 L size": (190, 105, 50), "물결 원형 석고트레이 XL size": (200, 195, 50),
+                    "물결 타원형 석고트레이 XL size": (230, 160, 50)}),
+    ("10563218369", {"투명": (175, 122, 122), "핑크": (175, 115, 115)}),
+    ("7528712042", {"타원 / 채색": (195, 110, 31), "하트 / 채색안함": (134, 130, 32), "앤틱-앤틱 / 채색": (145, 145, 35)}),
+    ("4761040584", {"A 네츄럴 / 클래식 촛대-라지": (180, 100, 100), "B 브라운 / 공 티라이트-스몰": (100, 100, 90),
+                    "A 네츄럴 / A 라인 촛대": (170, 110, 100)}),
+    ("5407284996", {"버블 글라스": (110, 100, 100), "2구 유리 촛대": (155, 135, 105)}),
+    ("9984426899", {"펌킨-브라운": (180, 120, 105), "테이퍼-핑크": (115, 85, 70)}),
 ])
 def test_a_holders_variants_take_the_size_their_option_names(pid, boxes):
     from shop_pricing import package_number

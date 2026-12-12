@@ -1,11 +1,12 @@
 {
  "format": "dictionary/1",
  "kind": "fact_label",
- "backed_up": "2026-12-12T07:09:13Z",
+ "backed_up": "2026-12-12T10:02:12Z",
  "entries": {
   "디자인": "Design",
   "상태": "Condition",
   "상품": "Product",
+  "제품 종류": "Product Type",
   "종류": "Type",
   "타입": "Type"
  }

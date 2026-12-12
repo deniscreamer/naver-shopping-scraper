@@ -3312,7 +3312,8 @@ def _scent_size_floor(ov: dict[str, Any], facts: dict[str, Any]) -> None:
 # 30's review): Pepe Mood's 6 x 6 cm glass taper holder (7522073621) sat in the taper kind's 170 x 110 x 100 mm, 380 g
 HOLDER_SIZES = frozenset({"50003354"})
 _HOLDER_LENGTHS = ("package_length_mm", "package_width_mm", "package_height_mm")
-_FLAT_KINDS = frozenset({"tray", "coaster", "mini_dish", "plaster_tray"})
+_FLAT_KINDS = frozenset({"tray", "coaster", "mini_dish", "plaster_tray", "plate"})
+FLAT_PAIR_MM = 50          # a flat holder's "height" this tall is its second footprint side ("18.5cm X 16.5cm")
 
 
 def _holder_size_box(ov: dict[str, Any], lines: list[str]) -> None:
@@ -3328,10 +3329,16 @@ def _holder_size_box(ov: dict[str, Any], lines: list[str]) -> None:
                 or fields["package_length_mm"].get("kind") == "seller_set":
             continue
         a, b, c = size["sides"]
-        if c is None and a is not None and a == b and fields["package_length_mm"].get("kind") in _FLAT_KINDS:
-            # a flat holder's diameter is its whole footprint, its height the kind's piece's (4789545981's 10.5 cm
-            # Royal Tray sat in the tray's 200 x 140 mm)
-            size = {**size, "sides": [a, a, float(fields["package_height_mm"]["central"]) - holder_measures.WRAP_MM]}
+        flat = fields["package_length_mm"].get("kind") in _FLAT_KINDS
+        piece_h = float(fields["package_height_mm"]["central"]) - holder_measures.WRAP_MM
+        if flat and size.get("pair") and c is not None and c >= FLAT_PAIR_MM:
+            # a pair read as diameter x height is a flat piece's two sides: an acrylic plate's "18.5cm X 16.5cm"
+            # (6364454499) was boxed 200 x 200 x 180 mm
+            size = {**size, "sides": [a, c, piece_h]}
+        elif c is None and a is not None and b is not None and flat:
+            # a flat holder's diameter, or its two footprint sides ("가로17.5cm*세로9cm", 9224570494), is its whole
+            # footprint, its height the kind's piece's (4789545981's 10.5 cm Royal Tray sat in the tray's 200 x 140)
+            size = {**size, "sides": [a, b, piece_h]}
         weighed = default["product_weight_g"] and default["package_weight_g"]
         # a weight the seller states (the title's, an option's: _over_package) stays, and the sides still follow
         stand_in = {"central": 1, "low": 1, "high": 1}

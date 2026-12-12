@@ -1,0 +1,677 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 127991,
+   "height": 600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201028_90/16038633517131ELHa_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-10-28_%EC%98%A4%ED%9B%84_2.35.48.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 600
+    }
+   ],
+   "status": "read",
+   "width": 600
+  },
+  {
+   "bytes": 12373,
+   "height": 80,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201028_255/1603863310434FT2RT_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-10-28_%EC%98%A4%ED%9B%84_2.35.08.png",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 80
+    }
+   ],
+   "status": "read",
+   "width": 500
+  },
+  {
+   "bytes": 202808,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_81/1667833322612n0yrv_JPEG/KakaoTalk_Photo_2022-11-07-23-54-03.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 141854,
+   "height": 958,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_295/1667833543921yypQg_JPEG/KakaoTalk_Photo_2022-11-07-23-54-10.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 958
+    }
+   ],
+   "status": "read",
+   "width": 959
+  },
+  {
+   "bytes": 150497,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_291/1667833543917XfBCf_JPEG/KakaoTalk_Photo_2022-11-07-23-54-13.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 148701,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_218/1667833543922Jcp7w_JPEG/KakaoTalk_Photo_2022-11-07-23-54-17.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.806,
+       "text": "PAPIER D'ADMENIE a\"d",
+       "y": 293
+      },
+      {
+       "conf": 0.915,
+       "text": "APLE",
+       "y": 327
+      },
+      {
+       "conf": 0.971,
+       "text": "Papier d Arménie",
+       "y": 429
+      },
+      {
+       "conf": 0.987,
+       "text": "PARIS DEPUIS 1885",
+       "y": 460
+      },
+      {
+       "conf": 0.91,
+       "text": "DEsODORISE & PARFUME",
+       "y": 485
+      },
+      {
+       "conf": 0.922,
+       "text": "ARMÉNIE",
+       "y": 507
+      },
+      {
+       "conf": 0.948,
+       "text": "MEDAILLES D'OR",
+       "y": 538
+      }
+     ],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 216585,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_141/1667834173279klV5Q_JPEG/KakaoTalk_Photo_2022-11-07-23-55-38.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 114335,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_231/1667833648039WloWw_JPEG/KakaoTalk_Photo_2022-11-07-23-54-23.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 115349,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_236/1667833648076TJyE5_JPEG/KakaoTalk_Photo_2022-11-07-23-54-27.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 148429,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_28/1667833648050SUDKE_JPEG/KakaoTalk_Photo_2022-11-07-23-54-30.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 184316,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_184/1667834156113lVPfJ_JPEG/KakaoTalk_Photo_2022-11-07-23-55-35.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 129870,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_123/16678337094367P7XU_JPEG/KakaoTalk_Photo_2022-11-07-23-54-33.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 199921,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_79/1667833709448b9jf8_JPEG/KakaoTalk_Photo_2022-11-07-23-54-36.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.967,
+       "text": "UIS / 1885",
+       "y": 20
+      },
+      {
+       "conf": 0.959,
+       "text": "MEDAILLES D'OR",
+       "y": 31
+      },
+      {
+       "conf": 0.774,
+       "text": "$1885",
+       "y": 138
+      },
+      {
+       "conf": 0.815,
+       "text": "PDUR",
+       "y": 174
+      },
+      {
+       "conf": 0.982,
+       "text": "PARFUMER / PARIS",
+       "y": 203
+      },
+      {
+       "conf": 0.924,
+       "text": "L'AIR",
+       "y": 225
+      },
+      {
+       "conf": 0.87,
+       "text": "DES",
+       "y": 257
+      },
+      {
+       "conf": 0.991,
+       "text": "HABITATIONS",
+       "y": 258
+      },
+      {
+       "conf": 0.962,
+       "text": "R LA PIECE APRES UTILISATION",
+       "y": 306
+      },
+      {
+       "conf": 0.924,
+       "text": "OSE",
+       "y": 364
+      },
+      {
+       "conf": 0.949,
+       "text": "LER LA PIECE APRES UTILISATION",
+       "y": 506
+      }
+     ],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 191657,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_43/1667834135613M1lFb_JPEG/KakaoTalk_Photo_2022-11-07-23-55-32.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 143798,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_8/1667833787355eW4VC_JPEG/KakaoTalk_Photo_2022-11-07-23-54-39.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 141028,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_251/16678337873474nkdc_JPEG/KakaoTalk_Photo_2022-11-07-23-54-46.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 163191,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_300/1667833827096cMsx3_JPEG/KakaoTalk_Photo_2022-11-07-23-54-52.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 198762,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_115/1667833827090rGCyY_JPEG/KakaoTalk_Photo_2022-11-07-23-54-55.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 190606,
+   "height": 958,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_59/1667833877605gpKbL_JPEG/KakaoTalk_Photo_2022-11-07-23-54-59.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 958
+    }
+   ],
+   "status": "read",
+   "width": 959
+  },
+  {
+   "bytes": 208267,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_235/16678338776233bBfY_JPEG/KakaoTalk_Photo_2022-11-07-23-55-06.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.621,
+       "text": "6e",
+       "y": 717
+      }
+     ],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 234223,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_185/1667833877626E0b91_JPEG/KakaoTalk_Photo_2022-11-07-23-55-09.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 177167,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_90/1667834118771ohItR_JPEG/KakaoTalk_Photo_2022-11-07-23-55-17.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 171818,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_243/1667834118782qRWph_JPEG/KakaoTalk_Photo_2022-11-07-23-55-21.jpeg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 229685,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221108_1/16678342624009J6PN_JPEG/KakaoTalk_Photo_2022-11-07-23-55-41.jpeg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.693,
+       "text": "C",
+       "y": 22
+      }
+     ],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 2575085,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210422_199/1619021682702TRj5o_JPEG/IMG_1431-2.heic",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2377714,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210427_93/1619494414116EtWPu_HEIF/IMG_4629.heic",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.573,
+       "text": "ALLURE ROOM / Objet candle / 7",
+       "y": 145
+      },
+      {
+       "conf": 0.975,
+       "text": "Instagram: @allure_room",
+       "y": 261
+      },
+      {
+       "conf": 0.988,
+       "text": "Objet candle / ALLURE ROOM",
+       "y": 377
+      },
+      {
+       "conf": 0.977,
+       "text": "ALLURERC / Instagram: @allure_room",
+       "y": 480
+      },
+      {
+       "conf": 0.854,
+       "text": "ALLUL / ROOM",
+       "y": 688
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3000794,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210427_83/1619494418320otmJm_HEIF/IMG_4690.heic",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.641,
+       "text": "[Unbel]",
+       "y": 241
+      },
+      {
+       "conf": 0.954,
+       "text": "NRE",
+       "y": 356
+      },
+      {
+       "conf": 0.896,
+       "text": "ROAM",
+       "y": 367
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1528271,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20211022_30/16348850077599sbTd_JPEG/IMG_9101.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "ROOM / ALLURE",
+       "y": 457
+      },
+      {
+       "conf": 0.655,
+       "text": "공들이브라운",
+       "y": 581
+      },
+      {
+       "conf": 0.94,
+       "text": "온라벤더",
+       "y": 612
+      },
+      {
+       "conf": 0.559,
+       "text": "S / nk",
+       "y": 779
+      },
+      {
+       "conf": 0.996,
+       "text": "ALWAYS",
+       "y": 821
+      },
+      {
+       "conf": 0.986,
+       "text": "Thank You",
+       "y": 838
+      },
+      {
+       "conf": 0.948,
+       "text": "you are my everything / Love is so sweet",
+       "y": 919
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 8176,
+   "height": 169,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201112_230/1605110378929S5boj_JPEG/common.jpeg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "안전기준",
+       "y": 58
+      },
+      {
+       "conf": 0.993,
+       "text": "확인",
+       "y": 73
+      }
+     ],
+     "y0": 0,
+     "y1": 169
+    }
+   ],
+   "status": "read",
+   "width": 212
+  },
+  {
+   "bytes": 1305212,
+   "height": 1090,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201112_232/1605117620292jjgVc_PNG/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2020-11-02_%EC%98%A4%EC%A0%84_1.08.49.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "ALLURE ROOM",
+       "y": 462
+      }
+     ],
+     "y0": 0,
+     "y1": 1090
+    }
+   ],
+   "status": "read",
+   "width": 1090
+  }
+ ],
+ "key": "chouxcandles:naver:100896508:7528712042",
+ "links_sha256": "5ef2e3bd54f4d26ecde18eb8923631a22a0362b6c644d228f6c2e55ac04d915e",
+ "product_id": "7528712042",
+ "seconds": 25.4,
+ "skipped": []
+}

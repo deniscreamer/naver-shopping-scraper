@@ -356,6 +356,26 @@ Code: `transform.options_and_variants`.
   - a collection's title names its first variant ("Tulip Glass Tealight Holder" over eight taper candlesticks): a
     title correction row naming the collection;
   - a seller's "occasional scratches, no free return" note on a regular listing is not the held clearance flaw.
+- The Candle Accessories of 24 new sources (2026-12-12, job chouxcandles-50003354-20261212T080108Z, 63 published;
+  fixtures 8868987945, 9224570494, 10563218369, 7528712042, 9403605734, 4761040584, 9984426899, 5407284996,
+  6364454499, 5435188093, 5152737142, 6284248255):
+  - Honey Flamingo writes "(W) 15 (L) 15 (H) 6cm / 260g" and "Hole Size 2.1cm": sides by their letters, the hole an
+    opening;
+  - AN.J writes "밑면8cm", "밑지름7.5cm", "총길이 10.5cm", "가로넓이10.5cm" under a whole size, "입구직경3", and ends a
+    page with "함께 사용하기 좋은 추가 상품" (a lace mat 30 x 20 cm, postcards 10 x 15 cm): a base's diameter is a
+    footprint, a total length a height, the cross-sell's rows other goods' (to the next size label or numbered name);
+  - Allure Room writes a "size" header (no cm), each type's name row over rows of their own units; Dear My Candle a
+    "[ 사이즈 ]" header and "홀더 - 지름 ..." rows; a "종류 / 사이즈(cm)" header with numbered rows (4761040584):
+    blocks, their names bound to the options;
+  - Pepe Mood names its colours in a bracket ("버섯 티라이트 홀더(핑크)") under the holder's own size, and a column
+    has its own "사이즈(cm)" row ("1.버블글라스 / 2.2구유리 촛대"); Lyublyu keys sizes "선택1) ... 선택4)" in the
+    options' order;
+  - a round product's spec row 형태 원형 makes its lone 너비 a diameter (4866240251: "너비5.5 / 높이6");
+  - a flat piece's pair is its two sides when the second is 5 cm or more (an acrylic plate's "18.5cm X 16.5cm");
+    a plate is a flat kind of its own; a coaster whose title says 향받침 / 인센스 as a search word stays a coaster;
+  - "N종" with one shape a variant in a second option (7 shapes x painted / unpainted) is one shape of N, not a set
+    (pick_one by the first option); its title says no "7 pcs": a correction row, like "4종" read "4 pcs";
+  - Offord (오포드, store offord, legal name 오포드(offord)) was spelled Opod by the model: the live brand entry.
 - The Home Scents pilot of 30 (2026-12-11, job chouxcandles-50003356-20261211T103850Z; fixtures in
   `fixtures/candle_collected/` and `candle_ocr/`):
   - a seller's pick badge on a value, "화이트 선샤인(V's pick)" (OPTATUM 8719908880, 9385718381) -> 화이트 선샤인

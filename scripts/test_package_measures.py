@@ -214,7 +214,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 47 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 48 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -337,9 +337,10 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     and floor_fill, no default moved, to 45, its defaults_version kept 43. 2026-12-11: the six rows of Choux's Home
     Scents (50003356, 50000968, 50003357, 50002677, 50002682, 50006997; the agent's, confidence 1) to 46, their own
     defaults_version 46. 2026-12-11: the row of 50003354 (candle accessories, one piece for a shared carton) to 47, its
-    own defaults_version 47."""
+    own defaults_version 47. 2026-12-12: its kind plate and incense_holder never a coaster, no other kind's number moved,
+    to 48, its defaults_version kept 47."""
     table = load_table()
-    assert table["version"] == 47 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 48 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,

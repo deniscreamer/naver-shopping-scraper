@@ -32,6 +32,13 @@ a numbered cell), else by their size letter when the counts agree (S / M / L, �
 else the largest for every variant when they share one footprint (the same diameter, heights the OCR partly lost:
 7522020353's 23 / 17 cm, its 12 cm read "이12cm"), else none (a listing of different holders, 5738924480).
 
+The review of the 63 of 24 new sources (2026-12-12): sides by their letters ("(W) 15 (L) 15 (H) 6cm"), a base's
+diameter (밑면, 밑지름), a total length (총길이) or thickness (두께) as the height, a length beside a width, a width on
+the row under a whole size, a lone 너비 under the spec row 형태 원형; "size" / "[ 사이즈 ]" / "종류 / 사이즈(cm)" headers;
+a cross-sell's rows left out; bound by a colour in a bracket, "선택N)", the option's first word, a named footprint, the
+page's one unnamed size for a variant no name fits. A pair read as diameter x height is flagged ("pair"): a flat
+piece's two sides when tall (transform.FLAT_PAIR_MM).
+
 Pure functions, no file and no network.
 """
 import difflib
@@ -41,7 +48,7 @@ from typing import Any, Mapping, Sequence
 WRAP_MM = 15
 WEIGHT_EXP = 0.75
 SAME_MM = 5                                   # two sizes this close on every side are one
-HORIZONTAL_MM = (15, 450)
+HORIZONTAL_MM = (25, 450)                    # a footprint under 2.5 cm is an add-on's ("1.5 x 1cm", 6284248255)
 HEIGHT_MM = (5, 500)
 
 _NUM = r"(\d{1,3}(?:\.\d{1,2})?)"            # 3 digits: a mm value ("지름 85mm 높이 120mm")
@@ -50,7 +57,8 @@ _UNIT = r"\s*(?:cm|㎝|센치|센티|mm|㎜)?"
 _LEAD = r"\s*(?:[(（][^)）\d]{0,12}[)）]\s*)?[:：]?\s*(?:약\s*)?"
 # an opening, an inner or a candle's diameter: removed from the line before it is read
 # "오목한 곳 지름 5": a plate's hollow (4249052159)
-_INNER = re.compile(r"(?:오목한?\s*(?:곳|부분)?\s*(?:지름|직경)|홀\s*(?:입구\s*)?지름|홀\s*입구|입구\s*지름|입구|(?:바닥\s*)?안(?:\s*쪽)?\s*(?:지름|직경)|내경|내부\s*지름|구멍\s*(?:지름|직경|크기)?|홀(?!더))"
+_INNER = re.compile(r"(?:오목한?\s*(?:곳|부분)?\s*(?:지름|직경)|홀\s*(?:입구\s*)?(?:지름|직경)|홀\s*입구|입구\s*(?:지름|직경)|입구|"
+                    r"(?i:\bhole\s*(?:size|diameter|dia\.?)|\binner\s*diameter)|(?:바닥\s*)?안(?:\s*쪽)?\s*(?:지름|직경)|내경|내부\s*지름|구멍\s*(?:지름|직경|크기)?|홀(?!더))"
                     + _LEAD + _NUM + _UNIT, re.I)
 # "긴막대초(지름3.5cm)": a candle the holder takes, named before its bracket (4800220385)
 _CANDLE_SEGMENT = re.compile(r"티라이트|테이퍼|캔들|양초|(?<![가-힣])초(?![가-힣])|초\s*[(（]|심지")
@@ -61,12 +69,22 @@ _TRIPLE = re.compile(r"(?<![\d.])" + _NUM + _UNIT + r"\s*[x×*X]\s*(?:약\s*)?" 
                      + _NUM + r"(?![\d.])", re.I)
 _PAIR = re.compile(r"(?<![\d.x×*X])" + _NUM + _UNIT + r"\s*[x×*X]\s*(?:약\s*)?" + _NUM + r"(?![\d.])(?!\s*[x×*X])",
                    re.I)
-_HEIGHT = re.compile(r"(?:뚜껑\s*포함\s*)?높이" + _LEAD + _NUM, re.I)
-_HORIZONTAL = re.compile(r"(?:전체\s*|윗\s*)?(?:지름|직경)|외경|너비|가로|세로|(?<![가-힣])폭|넓은\s*볼|윗\s*부분", re.I)
-_ROUND = re.compile(r"지름|직경|외경|넓은\s*볼|윗\s*부분")
+# "총길이 10.5cm" (5430315812), "두께:0.5cm" (a coaster, 6284248255)
+_HEIGHT = re.compile(r"(?:뚜껑\s*포함\s*)?(?:높이|총\s*길이|전체\s*길이|두께)" + _LEAD + _NUM, re.I)
+# a base's diameter is a footprint ("밑면8cm", 9718261842; "밑지름7.5cm", 5430315812), "가로넓이10.5cm" a width
+_HORIZONTAL = re.compile(r"(?:전체\s*|윗\s*)?(?:지름|직경)|외경|밑\s*(?:면|지름|직경)|바닥\s*(?:지름|직경)|"
+                         r"(?:가로\s*)?넓이|너비|가로|세로|(?<![가-힣])폭|넓은\s*볼|윗\s*부분", re.I)
+_ROUND = re.compile(r"지름|직경|외경|밑\s*면|넓은\s*볼|윗\s*부분")
+# a side named by its letter: "(W) 15 (L) 15 (H) 6cm" (Honey Flamingo, 8868987945), "W8 x L8 x H12.5"
+_LETTER_SIDE = re.compile(r"(?<![A-Za-z])\(?\s*([WLDH])\s*\)?(?![A-Za-z])\s*[:：]?\s*" + _NUM)
+# a length beside a width is the other footprint side ("폭12cm,길이30cm", a long tray, 5423574387)
+_LENGTH = re.compile(r"(?<![총체])(?<![총체]\s)길이" + _LEAD + _NUM)
 _HORIZONTAL_NUM = re.compile("(" + _HORIZONTAL.pattern + ")" + _LEAD + _NUM, re.I)
 _SIZE_LABEL = re.compile(r"크기|사이즈|(?i:\bsize\b)")
-_LABEL_ONLY = re.compile(r"^\s*(?:크기|사이즈|(?i:size))\s*(?:\((?:±\s*)?cm\))?\s*[:：]?\s*$")
+# a size label alone on its row: "사이즈 (cm)", "[ 사이즈 ]" (Dear My Candle), "size" (Allure Room), a column's
+# label before it ("종류 / 사이즈(cm)", 4761040584)
+_LABEL_ONLY = re.compile(r"^\s*(?:[가-힣]{1,4}\s*/\s*)?[\[【]?\s*(?:크기|사이즈|(?i:size))\s*(?:\((?:±\s*)?cm\))?\s*[\]】]?"
+                         r"\s*[:：]?\s*$")
 _CM_HEADER = re.compile(r"\((?:±\s*)?cm\)", re.I)
 _ONE = re.compile(r"(?<![\d.x×*X])(?:약\s*)?" + _NUM + r"\s*(?:cm|㎝)(?![\d.x×*X])", re.I)
 _LETTERS = (("S", "M", "L"), ("S", "M", "L", "XL"), ("소", "중", "대"), ("SMALL", "MEDIUM", "LARGE"))
@@ -81,20 +99,29 @@ _SHAPE = re.compile(r"(?:직?사각|육각|팔각|오각|삼각)\s*형?|타원")
 # a lone measure row: one of a drawing's bare numbers, never the one size of a label above it (7608297059's "13cm")
 _BARE = re.compile(r"^\s*(?:약\s*)?\d{1,3}(?:\.\d{1,2})?\s*(?:cm|㎝|mm|㎜)\s*\|?\s*$", re.I)
 _HEIGHT_WORD = re.compile(r"높이|두께")
-_NAME_PREFIX = re.compile(r"^\s*([^\d/:：|]{1,20}?)\s*[/:：]\s*(?=\S*.*\d)")
+_NAME_PREFIX = re.compile(r"^\s*([^\d/:：|]{1,20}?)\s*(?:[/:：]|\s[-–]\s)\s*(?=\S*.*\d)")   # "홀더 - 지름 ..."
+# a size keyed by the option it describes: "선택1)가로3.5cm*높이11cm" (2391550531)
+_CHOICE = re.compile(r"(?:선택|옵션)\s*(\d{1,2})\s*\)")
+# a seller's cross-sell after the product ("함께 사용하기 좋은 추가 상품": a lace mat 30 x 20 cm, 9403605734): the
+# rest of that image or text states other goods' sizes
+_OTHER_GOODS = re.compile(r"함께\s*(?:사용하기\s*좋은|구매|쓰기\s*좋은)|추가\s*(?:구성\s*)?상품|(?i:add\s*option)")
+# the product's spec row of its shape: a round one's lone 너비 is its diameter ("형태 원형", 4866240251)
+_ROUND_SPEC = re.compile(r"^\s*형태\s*[:：]?\s*원형\s*$")
 # a "사이즈 (cm)" block (2026-12-12, the Candle Accessories 100's review: Pepe Mood writes every size so, 13 of 38
 # drafts on the default box): "사이즈 (cm) / 지름 9.5 / 높이 1.5 / 재질 / 유리" (4788433987), names or size letters
 # between the items ("S / 지름 8 높이 8.5 홀지름 2.2 / M / ...", 7516764943; "롱 필라 / 지름 6 / 높이 29 / ...",
 # 6220890543), the parts of one ("받침 : 지름 9.5 높이 1.2 / 뚜껑 : 지름 7.1 높이 8.5 / 제품 전체 높이 9", 4341026719).
 # The header's cm holds for every row under it until a row of another label (재질, 무게, 컬러) or a long one.
-_BLOCK_END = re.compile(r"^\s*(?:재질|소재|컬러|색상|무게|중량|원산지|구성|제조|용량|주의|유의|원료|구매|배송|포장|"
+_BLOCK_END = re.compile(r"^\s*[\[【]?\s*(?:재질|소재|컬러|색상|무게|중량|원산지|구성|제조|용량|주의|유의|원료|구매|배송|포장|"
                         r"(?i:material|colou?r|weight|detail))")
 _BLOCK_ROWS = 30
 _ITEM_CHARS = 30                              # a name row's most characters; a longer row without a number ends it
+_NUMBERED_NAME = re.compile(r"^\s*\d{1,2}\s*\.\s*[가-힣]")     # "1.엣지 타원형 석고트레이 L size"
+_NAME_CHARS = 20                              # a short row with no number names the size rows under it
 _PART = re.compile(r"^\s*(?:받침|뚜껑|본체|몸체|유리\s*돔|글라스\s*돔|돔|덮개|손잡이|제품\s*)?\s*(?:받침|뚜껑|덮개|전체|총)")
 # a numbered row of item names, its sizes on the row under it, cell by cell (Pepe Mood's collections, 5477685387:
 # "5.별 유리 테이퍼 촛대 / 6.툴립 글라스 홀더" over "사이즈(cm)지름5높이 5.5 / 사이즈(cm)지름7높이6.5")
-_NAME_CELL = re.compile(r"^\s*\d{1,2}\s*\.?\s*[가-힣A-Za-z]")
+_NAME_CELL = re.compile(r"^\s*\d{1,2}\s*(?:\.?\s*[가-힣A-Za-z]|\.\s*\d\s*[구개])")       # "2.2구유리 촛대" (5407284996)
 _MID_NUMBER = re.compile(r"(?<=[^\d\s./])(?=\d{1,2}\.\D)")
 
 
@@ -119,27 +146,36 @@ def _scale(line: str, above: str) -> float | None:
 
 def _name(line: str) -> str | None:
     """The item a size line names before its "/" or ":" ("A type / 지름 약 9cm", "S : 지름 8 높이 13"), else None."""
+    choice = _CHOICE.search(line)
+    if choice:
+        return f"선택{choice.group(1)}"
     m = _NAME_PREFIX.match(line)
     if not m or _SIZE_LABEL.search(m.group(1)) or _HORIZONTAL.search(m.group(1)) or _HEIGHT_WORD.search(m.group(1)):
         return None
     return m.group(1).strip()
 
 
-def _line_size(line: str, above: str, unit: float | None = None) -> dict[str, Any] | None:
+def _line_size(line: str, above: str, unit: float | None = None, round_: bool = False) -> dict[str, Any] | None:
     """One line's statement of the holder's outer size: {"sides": [a, b, c] mm (None for a side not stated),
     "quote", "name" (the item it names first, or None)}; None when the line states none. `unit`: the mm of a number
-    with no unit of its own (a "사이즈 (cm)" block's rows), else such a line states none."""
+    with no unit of its own (a "사이즈 (cm)" block's rows), else such a line states none; `round_`: the product's
+    shape is round (a lone 너비 is its diameter)."""
     if not line or _SKIP.search(line) or len(_TRIPLE.findall(line)) > 1:
         return None
     scale = _scale(line, above) or unit
     if scale is None:
         return None
-    got = _line_sides(line, above, scale)
+    got = _line_sides(line, above, scale, round_)
     return {**got, "name": _name(line)} if got else None
 
 
-def _line_sides(line: str, above: str, scale: float) -> dict[str, Any] | None:
+def _line_sides(line: str, above: str, scale: float, round_: bool = False) -> dict[str, Any] | None:
     text = _INNER.sub(" ", line)
+    lettered = {m.group(1).upper(): _mm(text, m, 2, scale) for m in _LETTER_SIDE.finditer(text)}
+    if len(lettered) >= 2 and {"W", "H"} & set(lettered):
+        depth = lettered.get("L", lettered.get("D"))
+        return {"sides": [lettered.get("W", depth), depth if "W" in lettered else None, lettered.get("H")],
+                "quote": line}
     # a segment that names a candle ("티라이트 홀더 지름 약 4.5cm") is the opening it takes
     text = " / ".join(s for s in re.split(r"[/,，]", text) if not _CANDLE_SEGMENT.search(s))
     tri = _TRIPLE.search(text)
@@ -157,19 +193,26 @@ def _line_sides(line: str, above: str, scale: float) -> dict[str, Any] | None:
         if len(set(height)) > 1:
             return None
         h = height[0] if height else None
-        if "round" in found:                      # a diameter: a round footprint
-            d = max(found["round"])
-            return {"sides": [d, d, h], "quote": line}
-        # "가로 26, 높이 27cm" (a 3-arm candelabra, 7521215778): a width alone, its depth not stated
         w = max(found["across"]) if "across" in found else None
         dp = max(found["depth"]) if "depth" in found else None
-        return {"sides": [w, dp, h] if w is not None or dp is None else [dp, None, h], "quote": line}
+        if w is not None and dp is None:
+            length = [_mm(text, m, 1, scale) for m in _LENGTH.finditer(text)]
+            dp = max(length) if length else None
+        if "round" in found:                      # a diameter: a round footprint (a width beyond it: "가로 14 밑지름9")
+            d = max(found["round"])
+            return {"sides": [max(d, w or 0), d, h], "quote": line}
+        if round_ and w is not None and dp is None:   # a round piece's 너비 (형태 원형)
+            return {"sides": [w, w, h], "quote": line}
+        # "가로 26, 높이 27cm" (a 3-arm candelabra, 7521215778): a width alone, its depth not stated; a depth alone
+        # keeps its slot (a block's "가로 13.2 / 세로 13.5" rows merge, 5893643744): _lone moves it for one line
+        return {"sides": [w, dp, h], "quote": line}
     pair = _PAIR.search(text)
     if pair:
         a, b = _mm(text, pair, 1, scale), _mm(text, pair, 2, scale)
         if a == b or _SHAPE.search(text):           # a footprint: "사각형 약 11*11cm", "육각형 약 11*10cm"
             return {"sides": [max(a, b), min(a, b), None], "quote": line}
-        return {"sides": [a, a, b], "quote": line}
+        # "pair": read as diameter x height, a flat piece's two sides when tall (transform.FLAT_PAIR_MM)
+        return {"sides": [a, a, b], "quote": line, "pair": True}
     one = list(_ONE.finditer(text))
     if len(one) == 1 and (_SIZE_LABEL.search(text) or _LABEL_ONLY.match(above)):
         a = _mm(text, one[0], 1, scale)
@@ -199,14 +242,19 @@ def _merged(name: str | None, rows: Sequence[dict[str, Any]]) -> dict[str, Any] 
         return None
     name = name or next((r["name"] for r in rows if r.get("name")), None)
     quote = " / ".join(dict.fromkeys(r["quote"] for r in rows))
-    return {"sides": sides, "quote": f"{name}: {quote}" if name and not quote.startswith(name) else quote,
-            "name": name}
+    out = {"sides": sides, "quote": f"{name}: {quote}" if name and not quote.startswith(name) else quote, "name": name}
+    if len(rows) == 1 and rows[0].get("pair"):
+        out["pair"] = True
+    return out
 
 
-def _block(flat: Sequence[str], start: int) -> tuple[list[dict[str, Any]], int]:
+def _block(flat: Sequence[str], start: int, unit: float | None = 10.0,
+           round_: bool = False) -> tuple[list[dict[str, Any]], int]:
     """A "사이즈 (cm)" block from the row after its header: (each item's size, the index after the block). An item
     starts at a name row (no number: "S", "롱 필라") or at a row stating a footprint once the item has a footprint
-    and a height; a part's row ("뚜껑 : ...", "제품 전체 높이 9") stays in its item."""
+    and a height, or at a row naming its own item ("베이직 M : 지름 10", 5143168604); a part's row ("뚜껑 : ...",
+    "제품 전체 높이 9") stays in its item. `unit`: the header's (a "size" or "[ 사이즈 ]" header without "(cm)": None,
+    each row's own unit)."""
     items: list[tuple[str | None, list[dict[str, Any]]]] = [(None, [])]
     above, i = flat[start - 1], start
     while i < len(flat) and i - start < _BLOCK_ROWS:
@@ -216,20 +264,23 @@ def _block(flat: Sequence[str], start: int) -> tuple[list[dict[str, Any]], int]:
             continue
         if _BLOCK_END.match(line) or _LABEL_ONLY.match(line) or _NAME_CELL.match(line) and "/" in line:
             break
-        if not re.search(r"\d", line):
+        if not re.search(r"\d", line) or _NAME_CELL.match(line) and "/" not in line \
+                and _line_size(line, above, unit=unit) is None:     # "1. 클래식 촛대-라지" (4761040584)
             if len(line) > _ITEM_CHARS:
                 break
             items.append((line, []))
         elif not (_BARE.match(line) and i + 1 < len(flat) and _BARE.match(flat[i + 1])):   # a drawing's column
-            got = _line_size(line, above, unit=10.0)
+            got = _line_size(line, above, unit=unit, round_=round_)
             if got is None and len(line) > _ITEM_CHARS:
                 break
             if got:
                 name, rows = items[-1]
                 whole = rows and any(r["sides"][0] is not None for r in rows) \
                     and any(r["sides"][2] is not None for r in rows)
+                if got["name"] and rows and not _PART.match(line):
+                    items.append((got["name"], [got]))
                 # a row of a whole size starts the next item; a footprint alone stays in this one (its widest)
-                if whole and got["sides"][0] is not None and got["sides"][2] is not None and not _PART.match(line):
+                elif whole and got["sides"][0] is not None and got["sides"][2] is not None and not _PART.match(line):
                     items.append((None, [got]))
                 else:
                     rows.append(got)
@@ -245,7 +296,7 @@ def _cells(line: str, names: bool) -> list[str]:
     return [p.strip() for p in parts if p.strip()]
 
 
-def _columns(flat: Sequence[str], i: int) -> tuple[list[dict[str, Any]], int] | None:
+def _columns(flat: Sequence[str], i: int, round_: bool = False) -> tuple[list[dict[str, Any]], int] | None:
     """A numbered row of item names and the rows of their sizes under it, cell by cell: (each named size, the index
     after them), or None when the row is not one."""
     names = _cells(flat[i], True)
@@ -253,16 +304,20 @@ def _columns(flat: Sequence[str], i: int) -> tuple[list[dict[str, Any]], int] | 
                             and not _HEIGHT_WORD.search(c) for c in names):
         return None
     rows: list[list[dict[str, Any]]] = [[] for _ in names]
+    cm = [False] * len(names)                 # a column's own "사이즈(cm)" label row over its sizes (5407284996)
     j = i + 1
     while j < len(flat) and j - i <= 4:
         line = flat[j]
         if line and (_NAME_CELL.match(line) or _BLOCK_END.match(line)):
             break
         cells = _cells(line, False) if re.search(r"\d", line or "") else []
+        labels = _cells(line, False) if line and not re.search(r"\d", line) else []
+        if labels and len(labels) == len(names) and all(_LABEL_ONLY.match(c) and _CM_HEADER.search(c) for c in labels):
+            cm = [True] * len(names)
         if line and cells and len(cells) != len(names):
             break
         for k, cell in enumerate(cells):
-            got = _line_size(cell, cell, unit=10.0 if rows[k] else None)
+            got = _line_size(cell, cell, unit=10.0 if rows[k] or cm[k] else None, round_=round_)
             if got:
                 rows[k].append(got)
         j += 1
@@ -275,21 +330,45 @@ def stated(lines: Sequence[str]) -> list[dict[str, Any]]:
     """The holder sizes the lines state, in order, one per line that states one (partial sides as None); the items
     of a "사이즈 (cm)" block and of a numbered row of names one each, named."""
     out, above = [], ""
-    flat = [part.strip() for text in lines for part in (text or "").split("\n")]
-    i = 0
+    pieces = [(n, part.strip()) for n, text in enumerate(lines) for part in (text or "").split("\n")]
+    round_ = any(_ROUND_SPEC.match(p) for _, p in pieces)
+    # a cross-sell's rows, from its header row to the next size label or numbered name alone on its row, are other
+    # goods' (a note "해당 상품은 [추가상품]에서 구매하실 수 있습니다." is no header: 9224570494)
+    flat, other = [], False
+    for _, p in pieces:
+        other = bool(_OTHER_GOODS.search(p)) and len(p) <= _NAME_CHARS + 5 \
+            or other and not _LABEL_ONLY.match(p) and not _NUMBERED_NAME.match(p)
+        flat.append("" if other else p)
+    i, name_above, last = 0, None, -2
     while i < len(flat):
         line = flat[i]
-        columns = _columns(flat, i) if _NAME_CELL.match(line) else None
+        columns = _columns(flat, i, round_) if _NAME_CELL.match(line) else None
         if columns:
             out.extend(columns[0])
             i, above = columns[1], flat[columns[1] - 1]
             continue
-        if _LABEL_ONLY.match(line) and _CM_HEADER.search(line):
-            items, i = _block(flat, i + 1)
-            out.extend(items)
-            above = line
+        if _LABEL_ONLY.match(line):
+            items, end = _block(flat, i + 1, 10.0 if _CM_HEADER.search(line) else None, round_)
+            if items or _CM_HEADER.search(line):
+                out.extend(items)
+                i, above = end, line
+                continue
+        got = _line_size(line, above, round_=round_)
+        if got and got["sides"][0] is None and got["sides"][1] is not None:       # a depth alone: one footprint side
+            got = {**got, "sides": [got["sides"][1], None, got["sides"][2]]}
+        if line and not re.search(r"\d", line) and len(line) <= _NAME_CHARS and not _LABEL_ONLY.match(line) \
+                and not _BLOCK_END.match(line):
+            name_above = line                     # "펌킨 캔들홀더" over its rows (9984426899)
+        if got and not got["name"] and name_above:
+            got = {**got, "name": name_above}
+        if got and out and last == i - 1 and got["sides"][1] is None and got["sides"][2] is None \
+                and None not in out[-1]["sides"]:
+            # a width on the row under a whole size widens it ("밑면9cm" then "가로넓이10.5cm", 9984426899)
+            prev = out[-1]
+            out[-1] = {**prev, "sides": [max(prev["sides"][0], got["sides"][0]), *prev["sides"][1:]],
+                       "quote": prev["quote"] + " / " + line}
+            above, i = line, i + 1
             continue
-        got = _line_size(line, above)
         # a lone number a label row alone licenses, the next row another lone number: a drawing's column
         if got and _LABEL_ONLY.match(above) and not _SIZE_LABEL.search(line) and i + 1 < len(flat) \
                 and _BARE.match(flat[i + 1]):
@@ -297,6 +376,7 @@ def stated(lines: Sequence[str]) -> list[dict[str, Any]]:
         above = line or above
         if got and _plausible(got["sides"]):
             out.append(got)
+            last = i
         i += 1
     return out
 
@@ -348,21 +428,49 @@ def _ratio(a: str, b: str) -> float:
 
 # how an option names a stated item, the surest first: the same words; the same number and alike words (the OCR's
 # "6.툴립 글라스 홀더" for "6.튤립 티라이트 글라스 홀더"); one inside the other ("아기사슴 테이퍼 촛대 (브라운)"); alike
+def _first(text: str) -> str:
+    words = re.split(r"[\s\-–/()（）\[\]]+", re.sub(r"^\s*\d{1,2}\s*\.?\s*", "", text or "").strip())
+    return words[0].lower() if words else ""
+
+
+_CHOICE_NAME = re.compile(r"^선택(\d{1,2})$")
+
+
+def _brackets(text: str) -> list[str]:
+    return re.findall(r"[(（]([^)）]{1,12})[)）]", text or "")
+
+
 _NAME_TIERS = (
     lambda o, n: _norm(o) == _norm(n),
+    # a colour option named in the item's bracket: "핑크" -> "2.버섯 티라이트 홀더(핑크)" (10563218369)
+    lambda o, n: any(_norm(o) == _norm(b) for b in _brackets(n)),
     lambda o, n: _number(o) is not None and _number(o) == _number(n) and _ratio(_norm(o), _norm(n)) >= 0.5,
     lambda o, n: min(len(_norm(o)), len(_norm(n))) >= 3 and (_norm(n) in _norm(o) or _norm(o) in _norm(n)),
     lambda o, n: min(len(_norm(o)), len(_norm(n))) >= 4 and _ratio(_norm(o), _norm(n)) >= 0.8,
+    # the same first word: "펌킨-브라운" -> "펌킨 캔들홀더" (9984426899)
+    lambda o, n: len(_first(o)) >= 2 and _first(o) == _first(n),
 )
 
 
 def _by_names(sizes: Sequence[dict[str, Any]], variants: Sequence[Sequence[str]]) -> list[dict[str, Any] | None] | None:
     """Each variant's size by the item its option names ("A type" -> "A type / 지름 약 9cm, 높이 약 1.5cm"), the
-    surest tier that finds any, one distinct size or none; None when two named whole sizes are not there or no
-    variant is named."""
-    named = [s for s in sizes if s.get("name") and None not in s["sides"]]
+    surest tier that finds any, one distinct size or none; None when two named sizes are not there or no variant is
+    named. A named size is whole or its whole footprint (a plaster tray's "가로17.5cm*세로9cm" under its name,
+    9224570494: its height the kind's); a variant no name fits takes the one unnamed whole size when the page
+    states one first (the mushroom holder's own "지름10.7 / 높이16" over its other colours' rows, 10563218369)."""
+    named = [s for s in sizes if s.get("name") and s["sides"][0] is not None
+             and (s["sides"][1] is not None or s["sides"][2] is not None)]
     if len({tuple(s["sides"]) for s in named}) < 2:
         return None
+    choices = [c for c in (_CHOICE_NAME.match(s["name"]) for s in named) if c]
+    if len(choices) == len(named) and sorted(int(c.group(1)) for c in choices) == list(range(1, len(variants) + 1)) \
+            and len(variants) > 1:
+        # "선택1) ... 선택4)": the options in their order (2391550531's four wooden holders)
+        by_number = {int(c.group(1)): s for c, s in zip(choices, named)}
+        return [by_number[k + 1] for k in range(len(variants))]
+    # the page's own size, stated first and unnamed, over its items' (never one in the middle of a listing of items)
+    fallback = sizes[0] if not sizes[0].get("name") and None not in sizes[0]["sides"] \
+        and sum(1 for s in sizes if not s.get("name") and None not in s["sides"]) == 1 else None
     out: list[dict[str, Any] | None] = []
     for options in variants:
         pick = None
@@ -376,7 +484,9 @@ def _by_names(sizes: Sequence[dict[str, Any]], variants: Sequence[Sequence[str]]
                 pick = hits[0] if len(hits) == 1 else None
                 break
         out.append(pick)
-    return out if any(out) else None
+    if not any(out):
+        return None
+    return [s if s is not None else fallback for s in out]
 
 
 def bind(lines: Sequence[str], variants: Sequence[Sequence[str]]) -> tuple[list[dict[str, Any] | None], str]:
@@ -391,6 +501,12 @@ def bind(lines: Sequence[str], variants: Sequence[Sequence[str]]) -> tuple[list[
     if by_name:
         return by_name, "names"
     whole = _whole(sizes)
+    if len(whole) == 1:
+        # a diameter alone, narrower than the one whole size, is a part of it ("홀더 지름 : 약 4cm" under "지름 : 9.5cm
+        # 높이 : 13cm": the cup that takes the tealight, 6975152813)
+        foot = min(whole[0]["sides"][:2])
+        sizes = [s for s in sizes if not (s["sides"][2] is None and s["sides"][0] is not None
+                                          and max(x for x in s["sides"][:2] if x is not None) < foot)]
     if not whole:
         # sides stated in part ("크기 약 13cm", "가로 26, 높이 27cm"), all agreeing: those sides, the rest the kind's
         if not all(_same(x["sides"], y["sides"]) for x in sizes for y in sizes):

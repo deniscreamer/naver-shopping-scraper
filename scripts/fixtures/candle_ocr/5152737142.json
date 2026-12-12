@@ -1,0 +1,655 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 238669,
+   "height": 861,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_35/1602141468548ml7US_JPEG/04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.556,
+       "text": "pI pur pom / puna su o",
+       "y": 233
+      },
+      {
+       "conf": 0.985,
+       "text": "The World",
+       "y": 616
+      }
+     ],
+     "y0": 0,
+     "y1": 861
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 277048,
+   "height": 860,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_260/16021414685483FuVA_JPEG/11.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "Kraines",
+       "y": 337
+      },
+      {
+       "conf": 0.999,
+       "text": "reund",
+       "y": 391
+      }
+     ],
+     "y0": 0,
+     "y1": 860
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 301438,
+   "height": 860,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_211/160214146856941Hqb_JPEG/12.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "265",
+       "y": 402
+      },
+      {
+       "conf": 0.869,
+       "text": "Kraines / carol stan up",
+       "y": 421
+      },
+      {
+       "conf": 0.918,
+       "text": "GODRIC's HOLLOW",
+       "y": 445
+      },
+      {
+       "conf": 0.872,
+       "text": "one. / newspaper for",
+       "y": 487
+      },
+      {
+       "conf": 0.859,
+       "text": "I Ideas of Ernst Freund / door opened and closed; then they Ir / Harry I think i's Chrismas Evel's / and dad? 1 / church.",
+       "y": 467
+      },
+      {
+       "conf": 0.595,
+       "text": "tie",
+       "y": 531
+      },
+      {
+       "conf": 0.894,
+       "text": "pub / inside the litle church. / He had lost track of  / tcltement, / ther he",
+       "y": 526
+      },
+      {
+       "conf": 0.669,
+       "text": "'Is it?'",
+       "y": 588
+      },
+      {
+       "conf": 0.687,
+       "text": "weeks. / theyll b / .c 50",
+       "y": 613
+      },
+      {
+       "conf": 0.961,
+       "text": "Tm",
+       "y": 638
+      },
+      {
+       "conf": 0.647,
+       "text": "They / hri / M",
+       "y": 652
+      },
+      {
+       "conf": 0.895,
+       "text": "can see / is they had",
+       "y": 664
+      },
+      {
+       "conf": 0.693,
+       "text": "H2",
+       "y": 688
+      },
+      {
+       "conf": 0.929,
+       "text": ".an with untidy hai / sk covered in",
+       "y": 692
+      },
+      {
+       "conf": 0.721,
+       "text": "leel. / lace",
+       "y": 735
+      },
+      {
+       "conf": 0.845,
+       "text": "howeve. / 'Harry,1 / Snow lay upon",
+       "y": 754
+      },
+      {
+       "conf": 0.954,
+       "text": "had transforme / She was po",
+       "y": 774
+      }
+     ],
+     "y0": 0,
+     "y1": 860
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 257643,
+   "height": 860,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_131/1602141482973MYd9l_JPEG/10.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.724,
+       "text": "S",
+       "y": 620
+      },
+      {
+       "conf": 0.818,
+       "text": "_",
+       "y": 573
+      }
+     ],
+     "y0": 0,
+     "y1": 860
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 277999,
+   "height": 860,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_293/1602141482973UHHGs_JPEG/09.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.948,
+       "text": "him / and / vithout a scar",
+       "y": 23
+      },
+      {
+       "conf": 0.865,
+       "text": "echurch / d back into the war / road.",
+       "y": 9
+      },
+      {
+       "conf": 0.95,
+       "text": "=",
+       "y": 102
+      },
+      {
+       "conf": 0.506,
+       "text": "Bepl pue p / AOITRMSMVS",
+       "y": 319
+      }
+     ],
+     "y0": 0,
+     "y1": 860
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 287843,
+   "height": 850,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_279/1602141525074q6WmF_JPEG/03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.834,
+       "text": "HOLLOW",
+       "y": 714
+      },
+      {
+       "conf": 0.978,
+       "text": "hter and pop musi",
+       "y": 750
+      },
+      {
+       "conf": 0.958,
+       "text": "eard a carol s",
+       "y": 774
+      }
+     ],
+     "y0": 0,
+     "y1": 850
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "bytes": 253978,
+   "height": 860,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_121/1602141495273vGixV_JPEG/07.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.892,
+       "text": "JIYMPIAN",
+       "y": 37
+      },
+      {
+       "conf": 0.782,
+       "text": "pue",
+       "y": 182
+      }
+     ],
+     "y0": 0,
+     "y1": 860
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 269328,
+   "height": 860,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_125/1602141495292rzwPH_JPEG/06.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 860
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 73946,
+   "height": 517,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_140/1602141509453fU7NH_JPEG/15.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 517
+    }
+   ],
+   "status": "read",
+   "width": 517
+  },
+  {
+   "bytes": 251466,
+   "height": 850,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_238/1602141525088ghW0p_JPEG/00.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.739,
+       "text": "Masachuse / writi",
+       "y": 10
+      },
+      {
+       "conf": 0.912,
+       "text": "their houses / cred very",
+       "y": 20
+      },
+      {
+       "conf": 0.86,
+       "text": "arks of tres / I from thc",
+       "y": 29
+      },
+      {
+       "conf": 0.813,
+       "text": "the sap is ur / nade into",
+       "y": 48
+      },
+      {
+       "conf": 0.858,
+       "text": "h, and arcal",
+       "y": 92
+      },
+      {
+       "conf": 0.915,
+       "text": "the former",
+       "y": 110
+      },
+      {
+       "conf": 0.983,
+       "text": "Kraines",
+       "y": 191
+      },
+      {
+       "conf": 0.977,
+       "text": "World and Ideas of Ernst Freund",
+       "y": 204
+      },
+      {
+       "conf": 0.581,
+       "text": ".Ithtoks Chsomas Eve sad term",
+       "y": 426
+      },
+      {
+       "conf": 0.796,
+       "text": "at tost track ot the date, they ",
+       "y": 439
+      },
+      {
+       "conf": 0.779,
+       "text": "ume. puling bim torwar / because she weached tor ht.",
+       "y": 508
+      },
+      {
+       "conf": 0.897,
+       "text": "r. she stopped dead.",
+       "y": 527
+      },
+      {
+       "conf": 0.742,
+       "text": "Y.lookl",
+       "y": 540
+      },
+      {
+       "conf": 0.83,
+       "text": "sarue or tdree people a man with unudy halr ana / instormed. Instead ot an obelisk covered in",
+       "y": 555
+      },
+      {
+       "conf": 0.856,
+       "text": "Nufty. white caps. / otting in his mother's arms. Snow lay upon ali dheir",
+       "y": 584
+      },
+      {
+       "conf": 0.863,
+       "text": "never imagined that there would be a statue .. how s / miarry drew closer, gazing up tmto his parens tae",
+       "y": 606
+      },
+      {
+       "conf": 0.905,
+       "text": "on his forehead ... / to see himself represented im stone, a happy baby w",
+       "y": 630
+      },
+      {
+       "conf": 0.945,
+       "text": "turned again towards the church. As they crossed / C'mon, said Harry. when he had looked his",
+       "y": 656
+      },
+      {
+       "conf": 0.962,
+       "text": "glanced over his shoulder; the statue had turned ba / memorial.",
+       "y": 680
+      },
+      {
+       "conf": 0.973,
+       "text": "made Harry's throat constrict, it reminded him / The singing grew louder as they approached",
+       "y": 709
+      },
+      {
+       "conf": 0.955,
+       "text": "suits of armour, of the Great Hall's twelve Ch / Hogwarts, of Peeves bellowing rude versions of c",
+       "y": 739
+      },
+      {
+       "conf": 0.971,
+       "text": "a hand-knitted sweater / Dumbledore wearing a bonnet he had won in a",
+       "y": 769
+      }
+     ],
+     "y0": 0,
+     "y1": 850
+    }
+   ],
+   "status": "read",
+   "width": 850
+  },
+  {
+   "bytes": 288725,
+   "height": 860,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_100/1602141550930mzVSe_JPEG/05.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.894,
+       "text": "ritin",
+       "y": 330
+      },
+      {
+       "conf": 0.975,
+       "text": "from the",
+       "y": 355
+      }
+     ],
+     "y0": 0,
+     "y1": 860
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 256731,
+   "height": 860,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20201008_12/1602141550934WKo5s_JPEG/14.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.987,
+       "text": "broad.",
+       "y": 14
+      },
+      {
+       "conf": 0.774,
+       "text": "ns, / nd the",
+       "y": 33
+      },
+      {
+       "conf": 0.536,
+       "text": "4-wro",
+       "y": 76
+      },
+      {
+       "conf": 0.653,
+       "text": "1c",
+       "y": 130
+      },
+      {
+       "conf": 0.996,
+       "text": "Kraines",
+       "y": 232
+      },
+      {
+       "conf": 0.796,
+       "text": "I Ideas of Ernst Freund / GODRIC's HOLOW",
+       "y": 293
+      },
+      {
+       "conf": 0.761,
+       "text": "65",
+       "y": 364
+      },
+      {
+       "conf": 0.854,
+       "text": "street lamps They heard a snatch of Laughter and popy / be",
+       "y": 369
+      },
+      {
+       "conf": 0.81,
+       "text": "pub d / opened and closed: then they heard a car",
+       "y": 386
+      },
+      {
+       "conf": 0.818,
+       "text": "insi / ome church.",
+       "y": 394
+      },
+      {
+       "conf": 0.737,
+       "text": "think it's Christmas Evel' said / ane",
+       "y": 408
+      },
+      {
+       "conf": 0.915,
+       "text": "Ilost track of the date; they had n",
+       "y": 432
+      },
+      {
+       "conf": 0.89,
+       "text": "are it is: sald Hermione, her cye",
+       "y": 456
+      },
+      {
+       "conf": 0.909,
+       "text": "hey'l be in there, won't they? Youi",
+       "y": 473
+      },
+      {
+       "conf": 0.95,
+       "text": "graveyard behind it\"",
+       "y": 486
+      },
+      {
+       "conf": 0.949,
+       "text": "felt a thrill of something that was beye",
+       "y": 497
+      },
+      {
+       "conf": 0.927,
+       "text": "c fear. Now that he war / nd",
+       "y": 512
+      },
+      {
+       "conf": 0.932,
+       "text": "to see, after all. Perh",
+       "y": 527
+      },
+      {
+       "conf": 0.945,
+       "text": "because she reached foe",
+       "y": 537
+      },
+      {
+       "conf": 0.92,
+       "text": "o. she stopped dead. / uime, pulling him forwars",
+       "y": 552
+      },
+      {
+       "conf": 0.722,
+       "text": "y.lookr",
+       "y": 579
+      },
+      {
+       "conf": 0.54,
+       "text": "5z",
+       "y": 603
+      },
+      {
+       "conf": 0.974,
+       "text": "ansformed. Instead o",
+       "y": 611
+      },
+      {
+       "conf": 0.911,
+       "text": "man with long hair and a kind, pre / statue of three people: a man M",
+       "y": 624
+      },
+      {
+       "conf": 0.928,
+       "text": "Sitting in his mother's arms. Snow lay upol. / fluffy, white caps.",
+       "y": 655
+      },
+      {
+       "conf": 0.966,
+       "text": "Harry drew closer, gazing up into his parents",
+       "y": 688
+      },
+      {
+       "conf": 0.924,
+       "text": "never imagined that there would be a statue .. how strarge it / to see himself represented in stone, a happy baby without a",
+       "y": 701
+      },
+      {
+       "conf": 0.953,
+       "text": "on his forehead..",
+       "y": 737
+      },
+      {
+       "conf": 0.93,
+       "text": "C'mon, said Harry, when he had looked his fll, and",
+       "y": 753
+      },
+      {
+       "conf": 0.974,
+       "text": "turned again towards the church. As they crossed the ros",
+       "y": 773
+      },
+      {
+       "conf": 0.963,
+       "text": "glanced over his shoulder, the statue had turned back into t",
+       "y": 789
+      },
+      {
+       "conf": 0.992,
+       "text": "memorial.",
+       "y": 812
+      },
+      {
+       "conf": 0.95,
+       "text": "The singing grew louder as they approached the chu",
+       "y": 827
+      }
+     ],
+     "y0": 0,
+     "y1": 860
+    }
+   ],
+   "status": "read",
+   "width": 860
+  }
+ ],
+ "key": "chouxcandles:naver:100242545:5152737142",
+ "links_sha256": "340979622154ca62b51a5d193cbcc00eef8174b7bd767255f14bad9ba0cfa7cc",
+ "product_id": "5152737142",
+ "seconds": 16.3,
+ "skipped": []
+}

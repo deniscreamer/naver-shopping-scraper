@@ -1,0 +1,1065 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 1688408,
+   "height": 1714,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210131_2/1612088682491AUm0q_JPEG/movie_image.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.836,
+       "text": "어 쩌 겠 어 요",
+       "y": 603
+      },
+      {
+       "conf": 0.983,
+       "text": "이렇게 / 른",
+       "y": 938
+      },
+      {
+       "conf": 0.948,
+       "text": "걸 ?",
+       "y": 1059
+      },
+      {
+       "conf": 0.698,
+       "text": " 제작 영사업 공영사인",
+       "y": 1476
+      },
+      {
+       "conf": 0.825,
+       "text": "문소리/김선영/장윤주감독이승원 / 2021.01.27 / 15세이상관람가",
+       "y": 1498
+      }
+     ],
+     "y0": 0,
+     "y1": 1714
+    }
+   ],
+   "status": "read",
+   "width": 1200
+  },
+  {
+   "bytes": 468812,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210131_95/1612088674609RwVOs_JPEG/a_31g5e5_a_0j6Ud018svc1qsnqs6q4au3t_me5o4a.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.587,
+       "text": "08",
+       "y": 385
+      },
+      {
+       "conf": 0.717,
+       "text": "기",
+       "y": 462
+      },
+      {
+       "conf": 1.0,
+       "text": "114",
+       "y": 530
+      },
+      {
+       "conf": 0.905,
+       "text": "과리대왕 / 성채 / 윤홍길",
+       "y": 600
+      },
+      {
+       "conf": 0.991,
+       "text": "파리의노트르담 / 조조평전",
+       "y": 588
+      },
+      {
+       "conf": 0.776,
+       "text": "장마",
+       "y": 723
+      },
+      {
+       "conf": 0.998,
+       "text": "2",
+       "y": 776
+      },
+      {
+       "conf": 0.672,
+       "text": "비토르위고",
+       "y": 811
+      },
+      {
+       "conf": 0.869,
+       "text": "THE LEGEND / AND RID VAN",
+       "y": 897
+      },
+      {
+       "conf": 0.997,
+       "text": "OF",
+       "y": 954
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 187067,
+   "height": 960,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210131_37/1612088674599pO8dD_JPEG/a_31g562_8_9j6Ud018svcgh8z4vd6edou_ju5ipr.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.801,
+       "text": "LUCIDOT",
+       "y": 30
+      },
+      {
+       "conf": 0.867,
+       "text": "SMOK",
+       "y": 124
+      },
+      {
+       "conf": 0.537,
+       "text": "RU",
+       "y": 730
+      }
+     ],
+     "y0": 0,
+     "y1": 960
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 295548,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_75/1576410525172YMM3q_JPEG/20191126_091032.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.598,
+       "text": "-",
+       "y": 764
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1678417,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_132/1576410526318B8cNH_JPEG/20191129_083938.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.544,
+       "text": "C",
+       "y": 936
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 178579,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_181/1576410525160tWij5_JPEG/20191126_110510.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2212211,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_18/1576410525209ehRpt_JPEG/20191126_090601.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 317150,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_274/1576410527174G8mKy_JPEG/20191129_085223.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 312364,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_30/1576410527007Vma6B_JPEG/20191129_084951.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 271500,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_80/1576410525158WV904_JPEG/20191126_091005.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 684051,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_97/1576410525174z0ibG_JPEG/20191126_082156.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1936168,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_282/1576410526331BKSwf_JPEG/20191129_084038.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.704,
+       "text": "7",
+       "y": 529
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 333570,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_91/15764105256583WfNs_JPEG/20191126_125544.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 177453,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_133/1576410525157uv9CF_JPEG/20191126_125207.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 376651,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_207/1576410525699Mp7Gt_JPEG/20191126_125754.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.842,
+       "text": "기기",
+       "y": 402
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 222145,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_231/15764105257436EzXx_JPEG/20191128_074618.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 137059,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_300/1576410525742l4fyd_JPEG/20191128_082100.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 836663,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_92/1576410526348KUdzS_JPEG/20191129_084110.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.641,
+       "text": "|",
+       "y": 482
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1557870,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_266/1576410525815SR8Fi_JPEG/20191129_083545.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "|",
+       "y": 370
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 325098,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_23/1576410527016IEQ1G_JPEG/20191129_085101.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 749200,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_4/1576410527260QJalA_JPEG/20191129_085247.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 792975,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_23/1576410527609dYd1u_JPEG/20191129_085249.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 948753,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_157/1576410525977yBEx7_JPEG/20191129_083808.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1516486,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_151/1576410526551MSECO_JPEG/20191129_084535.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 305754,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_107/1576410526626IMOW6_JPEG/20191129_084929.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2163668,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_295/15764105264257EKrT_JPEG/20191129_084147.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 276063,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_267/1576410527224DbHqV_JPEG/20191129_085235.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 288893,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_206/1576410527019NlAKP_JPEG/20191129_085116.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 574426,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_244/1576410527629ysJX8_JPEG/20191129_085515.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 271496,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191215_32/15764105276184GLXX_JPEG/20191129_085551.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.822,
+       "text": "←",
+       "y": 265
+      },
+      {
+       "conf": 0.816,
+       "text": "-",
+       "y": 604
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 184646,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191231_271/15777963050470kDUs_JPEG/IMG_20191222_130800_951.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 48301,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191231_43/1577796305017quor0_JPEG/IMG_20191223_194732_285.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.693,
+       "text": "CRAID RUA",
+       "y": 703
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 57020,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191231_230/1577796305059kqRNs_JPEG/IMG_20191224_081839_769.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.927,
+       "text": "Love yoursel. / Trust yoursel",
+       "y": 711
+      },
+      {
+       "conf": 0.96,
+       "text": "Then,",
+       "y": 784
+      },
+      {
+       "conf": 0.827,
+       "text": "youllaways",
+       "y": 797
+      },
+      {
+       "conf": 0.923,
+       "text": "shine.",
+       "y": 828
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 101705,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191231_58/1577796305020XWE2g_JPEG/IMG_20191225_090220_334.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.653,
+       "text": "TNG",
+       "y": 490
+      },
+      {
+       "conf": 0.765,
+       "text": "TVG",
+       "y": 547
+      },
+      {
+       "conf": 0.801,
+       "text": "Trust yoursels. / Love yourselt.",
+       "y": 622
+      },
+      {
+       "conf": 0.965,
+       "text": "Handmade. / Candle.",
+       "y": 619
+      },
+      {
+       "conf": 0.757,
+       "text": "Then,",
+       "y": 655
+      },
+      {
+       "conf": 0.785,
+       "text": "you'llalways",
+       "y": 662
+      },
+      {
+       "conf": 0.958,
+       "text": "shine.",
+       "y": 677
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 80410,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191231_240/15777963050603chFk_JPEG/IMG_20191226_213008_979.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "Everyday is a D-day",
+       "y": 586
+      },
+      {
+       "conf": 0.999,
+       "text": "2020",
+       "y": 630
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 176461,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191231_279/1577796305073rmf0D_JPEG/IMG_20191231_091357_198.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.548,
+       "text": "M",
+       "y": 890
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 200088,
+   "height": 1076,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191231_185/15777963054244INiI_JPEG/Screenshot_20191224-103143_Instagram.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.66,
+       "text": "170년의 세이은지까지확슬러가최고자리에있을수있는 건언나원 / 하라Pedtect evety tome로 소비가 하드시생신다는 학",
+       "y": 163
+      },
+      {
+       "conf": 0.654,
+       "text": "나완벽하라 / 을지켜기때문이다. 휘슬려는 들기 좋은 제이아닌적 일요한 건을면들고 / 가전제과 도구이 입일이개되는 시대에가장기본이되는 리도구에 집 / 중으로써다양한 조리도구 및을 원하는 사의 육구를 승족시다",
+       "y": 191
+      },
+      {
+       "conf": 0.528,
+       "text": "리시원벽한전공상대를민들어재의영임소를대한 유지하는 유사 / 스 바닥을 보리한 노보그일 기기나수분이있는 식을따라 / 때비의 의에 내용이 모지않고자기 오양으로어지게하는 어힘",
+       "y": 232
+      },
+      {
+       "conf": 0.617,
+       "text": "honte 등위습러의 하신적인기용로 생한세 하만 도 200 에달 / 한다 개선 정도가 이닌 산이 업무의 플준이다 그론어니라 무게 1의 놓비 / 1만500번에 검처 시하는 손잡이 중정변테스트 자동차타이어 목발데",
+       "y": 270
+      },
+      {
+       "conf": 0.645,
+       "text": "스트보다억2이상의 감력한 조건에서실시하는 폭발업력테스트 분 동안변 / 건디는 입력을 변험스트등수은 제테스트가연제 / 으고을 한성하는 휘리의정신을높어",
+       "y": 312
+      },
+      {
+       "conf": 0.66,
+       "text": "업이 3r",
+       "y": 357
+      },
+      {
+       "conf": 0.787,
+       "text": "40",
+       "y": 378
+      },
+      {
+       "conf": 0.695,
+       "text": "인어드바있다 과기능서 / 영성을 이어가고 있는 것은 디자인덕분이다.이는세",
+       "y": 399
+      },
+      {
+       "conf": 0.596,
+       "text": "아답고 쓸오있는 디자? /  집력션은 시계 15개국에서 이러 권위있는 제적 디자인상을수 / 이루는 슬의은 수은 디자인성있다.희 1992",
+       "y": 425
+      },
+      {
+       "conf": 0.543,
+       "text": "식수 있어 현제지도 구단제 동 있규오 시에사용 / 고다 이 리는 사 일상속러다임을 바으며새 화를 / 고 인자션도드닷드비그리드",
+       "y": 448
+      },
+      {
+       "conf": 0.527,
+       "text": "~등의 디자인 어워드에서 최고의 디자인상을 발었다 단은하지만 모 / 하는 합 디더기업이간한디자인은 하리의유하고 / 생영을 어는다 이만 어도 고기 끄력이지고,",
+       "y": 483
+      },
+      {
+       "conf": 0.789,
+       "text": "만들고 있다",
+       "y": 515
+      },
+      {
+       "conf": 0.66,
+       "text": "간이선시한 그한기는유을 는 그인의  / 게어어니에게서말로 다시 그들의발로이어지는영이되인다",
+       "y": 525
+      },
+      {
+       "conf": 0.918,
+       "text": "depound",
+       "y": 566
+      }
+     ],
+     "y0": 0,
+     "y1": 1076
+    }
+   ],
+   "status": "read",
+   "width": 1074
+  },
+  {
+   "bytes": 202626,
+   "height": 1072,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20191231_42/1577796305436PUSGN_JPEG/Screenshot_20191225-121706_Instagram.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.889,
+       "text": "C",
+       "y": 448
+      },
+      {
+       "conf": 0.928,
+       "text": "Trust yourself. / Love yourself.",
+       "y": 757
+      },
+      {
+       "conf": 0.995,
+       "text": "Then,",
+       "y": 850
+      },
+      {
+       "conf": 0.949,
+       "text": "you'll always",
+       "y": 860
+      },
+      {
+       "conf": 0.995,
+       "text": "shine.",
+       "y": 901
+      }
+     ],
+     "y0": 0,
+     "y1": 1072
+    }
+   ],
+   "status": "read",
+   "width": 1069
+  },
+  {
+   "bytes": 364059,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_122/1583563577449MKLyJ_JPEG/%BB%F3%C0%DA_%B0%D1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "pepe mood",
+       "y": 560
+      },
+      {
+       "conf": 0.986,
+       "text": "페페무드",
+       "y": 606
+      },
+      {
+       "conf": 0.939,
+       "text": "Instagram, pepe. mood",
+       "y": 878
+      },
+      {
+       "conf": 0.927,
+       "text": "Kakao. 페페무드",
+       "y": 896
+      },
+      {
+       "conf": 0.954,
+       "text": "www. pepemood.com",
+       "y": 917
+      },
+      {
+       "conf": 0.95,
+       "text": "Scent / Objet / Homedeco",
+       "y": 953
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 311779,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_276/15835635774468Elrk_JPEG/%BC%B1%B9%B0%C6%F7%C0%E5_%BE%C8.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "pepe moud / pepe mood",
+       "y": 674
+      },
+      {
+       "conf": 0.923,
+       "text": "SCENT  OBJET  HOMEDECO",
+       "y": 716
+      },
+      {
+       "conf": 0.873,
+       "text": "pepe mood / SCENT I OBJET  HOMEDECO",
+       "y": 726
+      },
+      {
+       "conf": 0.932,
+       "text": "SCENT  OBJET  HOMEDECO",
+       "y": 765
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 326619,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200307_119/1583563577433Yxef4_JPEG/%BC%EE%C7%CE%B9%E9.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.861,
+       "text": "pepe mood",
+       "y": 411
+      },
+      {
+       "conf": 0.954,
+       "text": "페페무드",
+       "y": 444
+      },
+      {
+       "conf": 0.883,
+       "text": "pepe mood",
+       "y": 580
+      },
+      {
+       "conf": 0.877,
+       "text": "페페무드",
+       "y": 612
+      },
+      {
+       "conf": 0.962,
+       "text": "Instagram, pepe,mood",
+       "y": 632
+      },
+      {
+       "conf": 0.825,
+       "text": "Kakao. 페케무드",
+       "y": 643
+      },
+      {
+       "conf": 0.981,
+       "text": "www.pepemood.com",
+       "y": 658
+      },
+      {
+       "conf": 0.981,
+       "text": "Scent/Objet /Homedeco",
+       "y": 684
+      },
+      {
+       "conf": 0.925,
+       "text": "Instagram, pepe, mood",
+       "y": 733
+      },
+      {
+       "conf": 0.808,
+       "text": "Kakao. 페제무드",
+       "y": 747
+      },
+      {
+       "conf": 0.988,
+       "text": "www.pepemood.com",
+       "y": 760
+      },
+      {
+       "conf": 0.884,
+       "text": "Scent/Objet / Homedeco",
+       "y": 782
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:4761040584",
+ "links_sha256": "6fd8a0094cdcdd634dee61f30eeba033838756f87fcd5fad8fdeb5ccafb9fd7b",
+ "product_id": "4761040584",
+ "seconds": 58.9,
+ "skipped": []
+}

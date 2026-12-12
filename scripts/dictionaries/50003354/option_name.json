@@ -1,11 +1,15 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-12-12T07:09:13Z",
+ "backed_up": "2026-12-12T10:02:12Z",
  "entries": {
   "디자인": "Design",
+  "모양": "Shape",
   "사이즈": "Size",
+  "석고트레이 type": "Style",
+  "우드촛대선택": "Size",
   "종류": "Type",
+  "채색": "Paint Finish",
   "컬러": "Color",
   "타입": "Type"
  }

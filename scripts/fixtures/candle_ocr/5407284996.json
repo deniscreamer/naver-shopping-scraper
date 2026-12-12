@@ -1,0 +1,581 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 1125926,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_288/16137844458810dccx_JPEG/20210205_135559.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 169440,
+   "height": 629,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_27/1613786005116U8s8i_JPEG/%EA%B0%90%EC%84%B1_%EC%9C%A0%EB%A6%AC_%EC%B4%9B%EB%8C%80.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.902,
+       "text": "1.버블글라스 / 2.2구유리 촛대",
+       "y": 426
+      },
+      {
+       "conf": 0.997,
+       "text": "사이즈(cm) / 사이즈(cm)",
+       "y": 472
+      },
+      {
+       "conf": 0.917,
+       "text": "전체 지름8.5홀지름5.7높이9.5 / 가로 14 높이 12밑지름9",
+       "y": 506
+      },
+      {
+       "conf": 0.904,
+       "text": "유리 소재 / 유리소재",
+       "y": 537
+      }
+     ],
+     "y0": 0,
+     "y1": 629
+    }
+   ],
+   "status": "read",
+   "width": 860
+  },
+  {
+   "bytes": 237350,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_26/1613786046044BP4IV_JPEG/20210205_135614.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 243988,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_33/1613786241303ijNmR_JPEG/20210205_143615.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 359645,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_285/1613786241323FviMd_JPEG/20210205_160616.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.945,
+       "text": "LOVEMYSI",
+       "y": 655
+      },
+      {
+       "conf": 0.957,
+       "text": "you'll always / Then, / Love yourself. / Trust yourself.",
+       "y": 1004
+      },
+      {
+       "conf": 0.995,
+       "text": "shine.",
+       "y": 1107
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 750187,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_181/1613786519692deb9T_JPEG/1440_5.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1719102,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_257/1613786559993QnxbK_JPEG/20210205_143343.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LOEWE",
+       "y": 880
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1157690,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_71/1613786559850gkMX5_JPEG/20210205_145720.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.792,
+       "text": "ppe m",
+       "y": 756
+      },
+      {
+       "conf": 0.947,
+       "text": "DECODED",
+       "y": 764
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2069397,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_248/1613786781991aP4XK_JPEG/20210205_140249.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LOEWE",
+       "y": 877
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2561753,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_27/16137867831701kphy_JPEG/20210205_160622.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "LOVEMYSELF",
+       "y": 813
+      },
+      {
+       "conf": 0.984,
+       "text": "Love yourself. / Trust yourself.",
+       "y": 1023
+      },
+      {
+       "conf": 0.982,
+       "text": "shine. / Then,",
+       "y": 1071
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1751113,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_141/1613786782715TJj8c_JPEG/20210205_160629.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.676,
+       "text": "IM3CT",
+       "y": 746
+      },
+      {
+       "conf": 0.966,
+       "text": "Love / Trust ",
+       "y": 1099
+      },
+      {
+       "conf": 0.972,
+       "text": "yourself. / yourself.",
+       "y": 1121
+      },
+      {
+       "conf": 0.993,
+       "text": "Then,",
+       "y": 1154
+      },
+      {
+       "conf": 0.997,
+       "text": "shine.",
+       "y": 1189
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1690071,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_162/1613786782582rXSF6_JPEG/20210205_143455.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.611,
+       "text": "A",
+       "y": 80
+      },
+      {
+       "conf": 0.79,
+       "text": "A",
+       "y": 937
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1389448,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_227/1613786781899KgYEW_JPEG/20210205_135610.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1231486,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_148/1613786781886DQqNg_JPEG/20210205_140332.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LOEWE",
+       "y": 820
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2122905,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_246/1613786783172dfffc_JPEG/20210205_162121.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.594,
+       "text": "33",
+       "y": 996
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1847100,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_49/1613786782041IonIp_JPEG/20210205_141924.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LOEWE",
+       "y": 906
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1010674,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_280/1613786782652qakLb_JPEG/20210205_144651.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2682977,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_201/1613786782022zXiIj_JPEG/20210205_140633.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1133391,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_126/1613786781994x56D4_JPEG/20210205_142038.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LOEWE",
+       "y": 950
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4296628,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_41/1613786782981tIF8F_JPEG/20210205_152256.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.639,
+       "text": "way,",
+       "y": 1005
+      },
+      {
+       "conf": 0.878,
+       "text": "Id have",
+       "y": 1109
+      },
+      {
+       "conf": 0.519,
+       "text": "0",
+       "y": 1174
+      },
+      {
+       "conf": 0.764,
+       "text": "that",
+       "y": 1205
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2233804,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_104/1613786783290WQbkS_JPEG/20210205_162201.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.503,
+       "text": "6",
+       "y": 265
+      },
+      {
+       "conf": 0.731,
+       "text": "VA",
+       "y": 765
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1594374,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_30/1613786782486c382X_JPEG/20210205_143259.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "LOEWE",
+       "y": 561
+      },
+      {
+       "conf": 0.998,
+       "text": "LOEWE",
+       "y": 1028
+      },
+      {
+       "conf": 0.831,
+       "text": "POWER AND EMPIRE",
+       "y": 1101
+      },
+      {
+       "conf": 0.856,
+       "text": "THEBRTHRENIOHNCRISHAM ~]",
+       "y": 1123
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1151239,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_139/16137867824449pKjx_JPEG/20210205_142056.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.509,
+       "text": "4",
+       "y": 866
+      },
+      {
+       "conf": 0.999,
+       "text": "LOEWE",
+       "y": 886
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2936313,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210220_156/1613786783421in2zK_JPEG/20210205_164001.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:5407284996",
+ "links_sha256": "0981d57f54d97fdd9931fa8c644b87235a12fe7e00864f9256f4d04019bf808a",
+ "product_id": "5407284996",
+ "seconds": 35.1,
+ "skipped": []
+}

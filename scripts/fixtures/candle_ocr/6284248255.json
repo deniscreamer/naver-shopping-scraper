@@ -1,0 +1,628 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 5084733,
+   "height": 19619,
+   "host": "seller",
+   "link": "https://ai.esmplus.com/eleanorco1/lyublyushop/232_acrylic_coaster/acrylic_coaster_1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.961,
+       "text": "TABLE OBJECT",
+       "y": 190
+      },
+      {
+       "conf": 0.968,
+       "text": "CLEARLY, DISTINCTIVE.",
+       "y": 253
+      },
+      {
+       "conf": 0.998,
+       "text": "투명하지만,존재감은 확실하게.",
+       "y": 366
+      },
+      {
+       "conf": 0.991,
+       "text": "아크릴 코스터",
+       "y": 1524
+      },
+      {
+       "conf": 0.942,
+       "text": "CLEAR ACRYLIC COASTER",
+       "y": 1594
+      }
+     ],
+     "y0": 0,
+     "y1": 2053
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.942,
+       "text": "평범한 코스터는 / 조금 심심하니까,",
+       "y": 604
+      },
+      {
+       "conf": 0.994,
+       "text": "자유로운 곡선으로 / 테이블에 감각적인 포인트를 더해보세요.",
+       "y": 681
+      },
+      {
+       "conf": 0.986,
+       "text": "TABLE / OBJECT / LYUBLYUSHOP",
+       "y": 1208
+      },
+      {
+       "conf": 0.978,
+       "text": "CLEAR ACRYLIC",
+       "y": 1262
+      },
+      {
+       "conf": 0.999,
+       "text": "COASTER",
+       "y": 1357
+      }
+     ],
+     "y0": 2053,
+     "y1": 3514
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "맑고 투명한 아크릴 소재로 제작해 어떤 공간에도",
+       "y": 1097
+      },
+      {
+       "conf": 0.969,
+       "text": "자연스럽게 어우러집니다.",
+       "y": 1173
+      },
+      {
+       "conf": 0.995,
+       "text": "컵을 올려두는 일상적인 순간부터 작은 소품을 놓아두는 순간까지,",
+       "y": 1269
+      },
+      {
+       "conf": 0.987,
+       "text": "테이블 위에 나만의 취향을 담아보세요.",
+       "y": 1347
+      }
+     ],
+     "y0": 3514,
+     "y1": 5142
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.959,
+       "text": "FREE FORM, SUBTLE CHARM.",
+       "y": 752
+      },
+      {
+       "conf": 0.982,
+       "text": "형태는 자유롭게,분위기는 섬세하게.",
+       "y": 933
+      },
+      {
+       "conf": 0.613,
+       "text": "Silm / smal cutin the prateetive / suchasaknife,to makea",
+       "y": 1561
+      },
+      {
+       "conf": 0.801,
+       "text": "fim with the blade / hook upthe protectire",
+       "y": 1631
+      }
+     ],
+     "y0": 5142,
+     "y1": 7121
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "PRODUCT INFO",
+       "y": 312
+      },
+      {
+       "conf": 0.973,
+       "text": "비정형 클리어 아크릴 코스터",
+       "y": 430
+      },
+      {
+       "conf": 0.983,
+       "text": "사이즈 / 가로:18cm,세로:16.5cm,두께:0.5cm",
+       "y": 1593
+      },
+      {
+       "conf": 0.975,
+       "text": "구성 / 아크릴 코스터 1개",
+       "y": 1663
+      },
+      {
+       "conf": 0.908,
+       "text": "컬러 / 단일 컬러 (투명)",
+       "y": 1732
+      },
+      {
+       "conf": 1.0,
+       "text": "소재 / 아크릴",
+       "y": 1800
+      },
+      {
+       "conf": 0.969,
+       "text": "※위의 실측 사이즈는 단면의 길이이며,측정 방법에 따라 오차가 있을 수 있습니다.(±0.5cm)",
+       "y": 1915
+      }
+     ],
+     "y0": 7121,
+     "y1": 9143
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.968,
+       "text": "*필름 제거 전 / *필름 제거후",
+       "y": 98
+      },
+      {
+       "conf": 0.939,
+       "text": "IDESIGNI",
+       "y": 1244
+      },
+      {
+       "conf": 0.977,
+       "text": "투명하지만 평범하지 않은 자유로운 곡선",
+       "y": 1367
+      }
+     ],
+     "y0": 9143,
+     "y1": 10799
+    },
+    {
+     "rows": [],
+     "y0": 10799,
+     "y1": 12312
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.991,
+       "text": "정형화되지 않은 유려한 실루엣,",
+       "y": 1104
+      },
+      {
+       "conf": 0.976,
+       "text": "어디에 두어도 자연스럽게 어우러지는 투명한 오브제.",
+       "y": 1179
+      },
+      {
+       "conf": 0.99,
+       "text": "반듯한 형태 대신 부드럽고 유기적인 곡선을 담았습니다.",
+       "y": 1290
+      },
+      {
+       "conf": 0.969,
+       "text": "투명한 소재가 주변의 빛과 색을 은은하게 비추며",
+       "y": 1363
+      },
+      {
+       "conf": 0.967,
+       "text": "어디에 두어도 조화롭게 어우러집니다.",
+       "y": 1439
+      }
+     ],
+     "y0": 12312,
+     "y1": 13950
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.946,
+       "text": "I MULTIUSE I",
+       "y": 313
+      },
+      {
+       "conf": 0.954,
+       "text": "컵받침그 이상의 활용",
+       "y": 434
+      },
+      {
+       "conf": 0.998,
+       "text": "좋아하는 / 작은 물건들을 올려두는 것만으로도",
+       "y": 1705
+      },
+      {
+       "conf": 0.956,
+       "text": "공간에 자연스러운 포인트가 됩니다.",
+       "y": 1777
+      }
+     ],
+     "y0": 13950,
+     "y1": 16020
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "01/TRA COASTER",
+       "y": 169
+      },
+      {
+       "conf": 0.975,
+       "text": "컵과 잔을 올려두는 코스터로,투명한 소재와 자유로운 곡선이",
+       "y": 1718
+      },
+      {
+       "conf": 0.974,
+       "text": "테이블 위에 은은한 포인트를 더해줍니다.",
+       "y": 1792
+      }
+     ],
+     "y0": 16020,
+     "y1": 18012
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "02/OBJECT TRAY",
+       "y": 158
+      },
+      {
+       "conf": 0.93,
+       "text": "ROOM",
+       "y": 474
+      },
+      {
+       "conf": 0.991,
+       "text": "SPRAY",
+       "y": 487
+      },
+      {
+       "conf": 0.999,
+       "text": "악세서리부터 향수,인센스,소품까지.",
+       "y": 1463
+      },
+      {
+       "conf": 0.959,
+       "text": "나만의 취향을 담아내는 작은 공간으로 활용해 보세요.",
+       "y": 1540
+      }
+     ],
+     "y0": 18012,
+     "y1": 19619
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 6942484,
+   "height": 18958,
+   "host": "seller",
+   "link": "https://ai.esmplus.com/eleanorco1/lyublyushop/232_acrylic_coaster/acrylic_coaster_2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LYUBLYUSHOP",
+       "y": 642
+      },
+      {
+       "conf": 0.964,
+       "text": "CLEAR ACRYLIC COASTER",
+       "y": 715
+      },
+      {
+       "conf": 0.637,
+       "text": "ENRAN",
+       "y": 1617
+      },
+      {
+       "conf": 0.879,
+       "text": "dneuinq",
+       "y": 1808
+      }
+     ],
+     "y0": 0,
+     "y1": 1902
+    },
+    {
+     "rows": [],
+     "y0": 1902,
+     "y1": 3361
+    },
+    {
+     "rows": [],
+     "y0": 3361,
+     "y1": 5032
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "A LITTLE SPACE FOR YOUR FAVORITES.",
+       "y": 1205
+      },
+      {
+       "conf": 0.995,
+       "text": "작은 공간에 담아내는 나만의 취향.",
+       "y": 1272
+      }
+     ],
+     "y0": 5032,
+     "y1": 6603
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.549,
+       "text": "TIOV",
+       "y": 899
+      },
+      {
+       "conf": 0.523,
+       "text": "MILEN",
+       "y": 1132
+      }
+     ],
+     "y0": 6603,
+     "y1": 8080
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.9,
+       "text": "-",
+       "y": 550
+      }
+     ],
+     "y0": 8080,
+     "y1": 10056
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "PLEASE NOTICE",
+       "y": 1314
+      }
+     ],
+     "y0": 10056,
+     "y1": 11489
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.93,
+       "text": "보호 필름제거 전 / 보호필름제거후",
+       "y": 1105
+      },
+      {
+       "conf": 0.98,
+       "text": "※사용 전 보호필름을 제거해 주세요.",
+       "y": 1342
+      },
+      {
+       "conf": 0.984,
+       "text": "표면의 스크래치 방지를 위해 앞·뒷면에 보호필름이 부착되어 있습니다.",
+       "y": 1447
+      },
+      {
+       "conf": 0.983,
+       "text": "수령 시 표면이 뿌영게 보일 수 있으며,양면의 보호필름을 제거하면",
+       "y": 1506
+      },
+      {
+       "conf": 0.976,
+       "text": "투명한 아크릴 본연의 모습을 확인하실 수 있습니다.",
+       "y": 1566
+      }
+     ],
+     "y0": 11489,
+     "y1": 13174
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.769,
+       "text": "/",
+       "y": 674
+      },
+      {
+       "conf": 0.558,
+       "text": "-",
+       "y": 1643
+      }
+     ],
+     "y0": 13174,
+     "y1": 15211
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.988,
+       "text": "* 아크릴 소재 특성상 고온의 물체나 불꽃을 직접 올려두지 마시고,",
+       "y": 31
+      },
+      {
+       "conf": 0.953,
+       "text": "인센스 및 캔들 사용 시에는 별도의 받침을 사용해 주세요.",
+       "y": 95
+      },
+      {
+       "conf": 0.987,
+       "text": "* 제품 측면(모서리)에는 보호필름이 부착되어 있지 않아",
+       "y": 204
+      },
+      {
+       "conf": 0.992,
+       "text": "제작 및 포장 과정에서 미세한 이염이나 스크래치가 발생할 수 있습니다.",
+       "y": 265
+      },
+      {
+       "conf": 0.996,
+       "text": "IADD OPTION",
+       "y": 930
+      },
+      {
+       "conf": 0.973,
+       "text": "골드 인센스 홀더를 추가 옵션으로 만나보세요.",
+       "y": 1173
+      },
+      {
+       "conf": 0.978,
+       "text": "취향에 맞는 테이블 스타일링을 완성할 수 있습니다.",
+       "y": 1232
+      }
+     ],
+     "y0": 15211,
+     "y1": 16634
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.922,
+       "text": "골드 인센스 홀더",
+       "y": 452
+      },
+      {
+       "conf": 0.94,
+       "text": "1.5 ×1cm(1.8mm)",
+       "y": 551
+      },
+      {
+       "conf": 0.641,
+       "text": "OPP봉투에 / 담0 / 발송됩니다.",
+       "y": 636
+      },
+      {
+       "conf": 0.947,
+       "text": "tbcm over the / * / *추가구성상품",
+       "y": 740
+      },
+      {
+       "conf": 0.758,
+       "text": "th / driver's palm almont lodged on the horm,the in- / re on the highway with full lights blazing / precipice. The md / edomcl",
+       "y": 816
+      },
+      {
+       "conf": 0.94,
+       "text": "h / dicator rarely fell below I3o kilometers per bour. \"We",
+       "y": 870
+      },
+      {
+       "conf": 0.508,
+       "text": "U",
+       "y": 902
+      },
+      {
+       "conf": 0.865,
+       "text": "the / hcat thcm to the border,\"he kept repcating as he / hree men b / his fist on the leather dashboard. Anter they / ed one hundr4",
+       "y": 816
+      },
+      {
+       "conf": 0.871,
+       "text": "Valchck was able to p / ach,but it wa / tilometers in ifty-five min-",
+       "y": 965
+      },
+      {
+       "conf": 0.948,
+       "text": "never le / be them, about a kilometci up the hill.\" / \"Force / hirty kilome / ching ahead of them for",
+       "y": 1057
+      },
+      {
+       "conf": 0.913,
+       "text": "across, f / overtak / d and shou / efore",
+       "y": 1117
+      },
+      {
+       "conf": 0.852,
+       "text": "and swerve / the road,\"said Romal / s. The embassy driver swung out to / just",
+       "y": 1135
+      },
+      {
+       "conf": 0.93,
+       "text": "the coach driver to slow dow / side.Valch / Oach driver t- / he was in front immediately cut / cyes",
+       "y": 1260
+      },
+      {
+       "conf": 0.958,
+       "text": "ne,\" said Romanov,\"and rem. / vehicle just off the road on / \"Don't either of you spea / ow on his brakes",
+       "y": 1278
+      },
+      {
+       "conf": 0.973,
+       "text": "ictatorially at / stopped the",
+       "y": 1400
+      },
+      {
+       "conf": 0.975,
+       "text": "ere's trouble.\" Romanov jumpea out of the car and / verything to / mountain.",
+       "y": 1497
+      },
+      {
+       "conf": 0.942,
+       "text": "b and the big doors swung o / ed on the door impatiently until the driv / I toward the coach, his eyes already searching for any- / who might be attempting to leave the coach. H / driver in case",
+       "y": 1448
+      },
+      {
+       "conf": 0.948,
+       "text": "th the other two followi / t his passport",
+       "y": 1630
+      },
+      {
+       "conf": 0.765,
+       "text": "Iten.",
+       "y": 1735
+      },
+      {
+       "conf": 0.946,
+       "text": "<5종 구성>",
+       "y": 1808
+      }
+     ],
+     "y0": 16634,
+     "y1": 18572
+    },
+    {
+     "rows": [],
+     "y0": 18572,
+     "y1": 18958
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100093812:6284248255",
+ "links_sha256": "acd1a1ab55800ae547c630d4680eb5f9b64bd154a49137189685ff71a189de40",
+ "product_id": "6284248255",
+ "seconds": 12.2,
+ "skipped": [
+  {
+   "link": "https://ai.esmplus.com/eleanorco1/lyublyushop/lyublyushop_copyright.png",
+   "rule": "boilerplate_name"
+  },
+  {
+   "link": "https://gi.esmplus.com/eleanorco/lyublyushop/notice.jpg",
+   "rule": "boilerplate_name"
+  }
+ ]
+}

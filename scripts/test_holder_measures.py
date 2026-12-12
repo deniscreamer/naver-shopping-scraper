@@ -45,6 +45,17 @@ TAPER = {"product_weight_g": {"low": 80, "central": 250, "high": 900},
       "판매중인 크레용캔들(지름3.2cm), 긴막대초(지름3.5cm)"], [60, 60, 45]),                       # 4800220385
     (["사이즈 (cm)", "지름 14.9 높이 1.5", "오목한 곳 지름 5", "재질"], [149, 149, 15]),           # 4249052159: its hollow
     (["지름 약 10cm 내외", "굴피나무 코스터는 지름이 7-8cm인 작은 사이즈로"], [100, 100, None]),   # 3370758683: a range
+    # the review of the 63 of 24 new sources (2026-12-12): sides by their letters, a base's diameter, a total length,
+    # an opening written 직경 or "Hole Size", a width under a whole size, a length beside a width, a cross-sell's sizes
+    (["Size / Weight / Material", "(W) 15 (L) 15 (H) 6cm / 260g (±15g) / Clay, Glaze"], [150, 150, 60]),  # 8868987945
+    (["(W) 8 (L) 8 (H) 12.5cm", "Hole Size 2.1cm", "120g"], [80, 80, 125]),                              # 8868907114
+    (["사이즈 / 윗지름내경 4.5cm ×밑면8cm ×높이18.5cm", "중량 / 약115g"], [80, 80, 185]),                   # 9718261842
+    (["사이즈는 / 윗지름3.5cm(내경2.2cm),밑지름7.5cm / 총길이 10.5cm입니다."], [75, 75, 105]),             # 5430315812
+    (["총높이16.5cm×입구내경6cm×밑면9cm", "가로넓이10.5cm/중량약99g"], [105, 90, 165]),                   # 9984426899
+    (["사이즈 / 가로:18cm,세로:16.5cm,두께:0.5cm", "1.5  x 1cm(1.8mm)"], [180, 165, 5]),                   # 6284248255
+    (["사이즈(cm)", "가로 13.2", "세로 13.5", "높이 1", "재질", "유리"], [132, 135, 10]),                   # 5893643744
+    (["사이즈", "16  x 25cm", "함께 사용하기 좋은 추가 상품", "클래식 레이스매트", "30  x 20 cm"], [160, 160, 250]),  # 9403605734
+    (["가로 : 9cm 세로 : 4.5cm 높이 : 5.5cm", "홀더지름 : 약 4cm"], [90, 45, 55]),                          # 6953065171: its cup
 ])
 def test_a_holders_stated_size(lines, sides):
     got, how = hm.bind(lines, [[]])
@@ -116,6 +127,64 @@ def test_a_numbered_row_of_names_and_its_sizes_cell_by_cell():
                                ["미니 세라믹 테이퍼 촛대 (그레이)"], ["8.스퀘어 다크 글라스 테이퍼 촛대"]])
     assert how == "names"
     assert [g and g["sides"] for g in got] == [[70, 70, 65], [68, 68, 195], [50, 50, 55], [75, 75, 30], None]
+
+
+def test_a_long_trays_length_beside_its_width():
+    # 5423574387: "폭12cm,길이30cm"; a total length is a height ("총길이 10.5cm" above), never this footprint side
+    got, how = hm.bind(["원목 롱트레이 입니다. / 폭12cm,길이30cm의 넉넉한사이즈로"], [[]])
+    assert how == "partial" and got[0]["sides"] == [120, 300, None]
+
+
+def test_a_round_products_width_is_its_diameter():
+    # 4866240251: "너비5.5 / 높이6" under its spec row 형태 원형; without the row a width stays one side
+    lines = ["사이즈(cm)", "너비5.5 / 높이6"]
+    assert hm.bind(lines + ["형태 원형"], [[]])[0][0]["sides"] == [55, 55, 60]
+    assert hm.bind(lines, [[]])[0][0]["sides"] == [55, None, 60]
+
+
+def test_a_flat_pieces_pair_is_flagged():
+    # 6364454499's "18.5cm X 16.5cm": a pair read as diameter x height, which transform reads as a flat piece's sides
+    got, _ = hm.bind(["[ 소재 ]", "아크릴", "[ 사이즈 ]", "18.5cm X 16.5cm"], [[]])
+    assert got[0]["sides"] == [185, 185, 165] and got[0].get("pair")
+
+
+def test_named_footprints_colour_brackets_and_choices():
+    # 9224570494: a numbered name row over each plaster tray's two footprint sides
+    lines = ["1.엣지 타원형 석고트레이 L size", "가로17.5cm*세로9cm", "2.라운드 타원형 석고트레이 L size",
+             "가로16.5cm *세로11.8cm"]
+    got, how = hm.bind(lines, [["라운드 타원형 석고트레이 L size"], ["엣지 타원형 석고트레이 L size"]])
+    assert how == "names" and [g["sides"] for g in got] == [[165, 118, None], [175, 90, None]]
+    # 10563218369: the holder's own size, then each colour's in a bracket; a colour no bracket names takes the own one
+    lines = ["사이즈(cm)", "지름10.7", "높이16", "1.버섯 티라이트 홀더(레드) / 2.버섯 티라이트 홀더(핑크)",
+             "사이즈(cm)지름10높이 17.5 / 사이즈(cm)지름10높이 16"]
+    got, how = hm.bind(lines, [["투명"], ["핑크"]])
+    assert how == "names" and [g["sides"] for g in got] == [[107, 107, 160], [100, 100, 160]]
+    # 2391550531: "선택1) ... 선택2)" in the options' order
+    lines = ["사이즈:선택1)가로3.5cm*높이11cm*홀지름2.5cm", "선택2)가로4.5cm*높이9cm*홀지름3cm"]
+    got, how = hm.bind(lines, [["월넛 촛대(톨)"], ["월넛 촛대(와이드)"]])
+    assert how == "names" and [g["sides"] for g in got] == [[35, None, 110], [45, None, 90]]
+
+
+def test_blocks_without_cm_name_rows_and_columns():
+    # 7400837114 (Allure Room): a "size" header, each type's name row over its rows of their own units
+    lines = ["size", "동글동글", "가로 : 19cm 세로 : 18.5cm 높이 : 2cm", "내부지름 : 14cm, 15cm", "길쭉",
+             "가로 : 24cm 세로 : 17cm 높이 : 2cm"]
+    got, how = hm.bind(lines, [["길쭉", "채색"], ["동글동글", "채색안함"]])
+    assert how == "names" and [g["sides"] for g in got] == [[240, 170, 20], [190, 185, 20]]
+    # 4761040584: "종류 / 사이즈(cm)", numbered name rows
+    lines = ["종류 / 사이즈(cm)", "1. 클래식 촛대-라지", "홀 지름 2.2 밑지름 8.5 높이 16.5", "2. 클래식 촛대-스몰",
+             "홀 지름 2.2 밑지름 7.5 높이 13"]
+    got, how = hm.bind(lines, [["A 네츄럴", "클래식 촛대-스몰"], ["A 네츄럴", "클래식 촛대-라지"]])
+    assert how == "names" and [g["sides"] for g in got] == [[75, 75, 130], [85, 85, 165]]
+    # 5407284996: each column's "사이즈(cm)" label row over its sizes; "2.2구유리 촛대" a name
+    lines = ["1.버블글라스 / 2.2구유리 촛대", "사이즈(cm) / 사이즈(cm)", "전체 지름8.5홀지름5.7높이9.5 / 가로 14 높이 12밑지름9"]
+    got, how = hm.bind(lines, [["버블 글라스"], ["2구 유리 촛대"]])
+    assert how == "names" and [g["sides"] for g in got] == [[85, 85, 95], [140, 90, 120]]
+    # 9984426899: a short name row over its rows, bound by the option's first word
+    lines = ["펌킨 캔들홀더", "총높이16.5cm×입구내경6cm×밑면9cm", "가로넓이10.5cm/중량약99g", "브라운 / 핑크",
+             "테이퍼 캔들홀더", "총높이5.5cm ×입구내경4.8cm ×밑면7cm", "가로넓이10cm/중량약34g"]
+    got, how = hm.bind(lines, [["펌킨-브라운"], ["테이퍼-핑크"]])
+    assert how == "names" and [g["sides"] for g in got] == [[105, 90, 165], [100, 70, 55]]
 
 
 def test_one_footprint_several_heights_take_the_largest():

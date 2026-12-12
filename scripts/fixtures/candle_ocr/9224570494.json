@@ -1,0 +1,1812 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 560799,
+   "height": 1600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230827_58/1693114530741BKdam_JPEG/94246923156251287_549146044.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.912,
+       "text": "4m.Thal's 760 holes, And each one lakes 160",
+       "y": 3
+      },
+      {
+       "conf": 0.7,
+       "text": "drll.",
+       "y": 26
+      },
+      {
+       "conf": 0.9,
+       "text": "The dtlls weren't designed tot constutlon",
+       "y": 39
+      },
+      {
+       "conf": 0.881,
+       "text": "Ywete Intended tor qulck Iock samples. The",
+       "y": 53
+      },
+      {
+       "conf": 0.897,
+       "text": "last 240 seconds. You do have Imo dtitls,",
+       "y": 72
+      },
+      {
+       "conf": 0.916,
+       "text": "nly get 3 holes done belote needing to",
+       "y": 86
+      },
+      {
+       "conf": 0.921,
+       "text": "echatging takes 41 mInutes.",
+       "y": 104
+      },
+      {
+       "conf": 0.789,
+       "text": "JUts ol wotk, ImIted 1o 8 EVA houts",
+       "y": 119
+      },
+      {
+       "conf": 0.82,
+       "text": "I1 days of dtiling, and thal's jut too",
+       "y": 136
+      },
+      {
+       "conf": 0.82,
+       "text": "et ldeas hinge on thIs cut woting.It t",
+       "y": 152
+      },
+      {
+       "conf": 0.897,
+       "text": "need tlme to come up wlth new ones.",
+       "y": 170
+      },
+      {
+       "conf": 0.753,
+       "text": "Sowe want you to witre a dtll diteclyto Hb power.",
+       "y": 184
+      },
+      {
+       "conf": 0.765,
+       "text": "The tilexpecs28.8Vandpulls9mps.The only",
+       "y": 199
+      },
+      {
+       "conf": 0.563,
+       "text": "s taetel",
+       "y": 214
+      },
+      {
+       "conf": 0.849,
+       "text": "They'te 36v.10 amp max.SInce you have lwo,we'te",
+       "y": 229
+      },
+      {
+       "conf": 0.893,
+       "text": "comlottable wlt you modlying one.",
+       "y": 248
+      },
+      {
+       "conf": 0.816,
+       "text": "We'l send you Instuctlons on how to sle domn the",
+       "y": 262
+      },
+      {
+       "conf": 0.721,
+       "text": "vollge an puta new breate Inthe lne,butl'n sate",
+       "y": 277
+      },
+      {
+       "conf": 0.944,
+       "text": "you alteady tnow how.",
+       "y": 298
+      },
+      {
+       "conf": 0.516,
+       "text": "layig hgh-v oe tow.Cat mge",
+       "y": 324
+      },
+      {
+       "conf": 0.94,
+       "text": "anything going wrong with that!",
+       "y": 340
+      },
+      {
+       "conf": 0.94,
+       "text": "218  ANDYWEIR",
+       "y": 371
+      },
+      {
+       "conf": 0.989,
+       "text": "GOUTAL",
+       "y": 400
+      },
+      {
+       "conf": 0.734,
+       "text": "PARID",
+       "y": 417
+      },
+      {
+       "conf": 0.968,
+       "text": "YLAN / ROSE",
+       "y": 452
+      },
+      {
+       "conf": 0.98,
+       "text": "PLENDIDE",
+       "y": 461
+      },
+      {
+       "conf": 0.678,
+       "text": "oau do P",
+       "y": 485
+      },
+      {
+       "conf": 0.848,
+       "text": "natural",
+       "y": 495
+      },
+      {
+       "conf": 0.889,
+       "text": "Cormpounded:",
+       "y": 518
+      },
+      {
+       "conf": 0.744,
+       "text": "Fresh: / BUOBERRYLBAY / N3",
+       "y": 532
+      }
+     ],
+     "y0": 0,
+     "y1": 1600
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 453631,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240127_113/1706295431206Yh1tT_JPEG/95918143132709977_305388607.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.534,
+       "text": "18",
+       "y": 4
+      },
+      {
+       "conf": 0.92,
+       "text": "Cellarmoon candle / →",
+       "y": 188
+      },
+      {
+       "conf": 0.981,
+       "text": ":",
+       "y": 223
+      },
+      {
+       "conf": 0.901,
+       "text": "Like alazy spring day",
+       "y": 252
+      },
+      {
+       "conf": 0.614,
+       "text": "hi yoxr dall.n",
+       "y": 268
+      },
+      {
+       "conf": 0.995,
+       "text": "Conqratulation!",
+       "y": 263
+      },
+      {
+       "conf": 0.798,
+       "text": "Handalde",
+       "y": 343
+      },
+      {
+       "conf": 0.785,
+       "text": "Prealun fragrasce 011",
+       "y": 355
+      },
+      {
+       "conf": 0.531,
+       "text": "Soyvar",
+       "y": 381
+      },
+      {
+       "conf": 0.904,
+       "text": "Scent; Love spel]. / wedding candle. / collarmoon candle",
+       "y": 404
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1243707,
+   "height": 1426,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240127_220/1706295377556AvMYw_JPEG/KakaoTalk_20240127_024455997_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.585,
+       "text": "RVO",
+       "y": 649
+      },
+      {
+       "conf": 0.994,
+       "text": "day",
+       "y": 670
+      },
+      {
+       "conf": 0.845,
+       "text": "TER",
+       "y": 895
+      }
+     ],
+     "y0": 0,
+     "y1": 1426
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 861686,
+   "height": 1426,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240127_171/1706295415195357Nn_JPEG/KakaoTalk_20240127_035305038.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "ES",
+       "y": 164
+      },
+      {
+       "conf": 0.999,
+       "text": "R",
+       "y": 292
+      },
+      {
+       "conf": 0.762,
+       "text": "eriooron",
+       "y": 546
+      },
+      {
+       "conf": 0.932,
+       "text": "ALL-IN-ONB",
+       "y": 562
+      },
+      {
+       "conf": 0.932,
+       "text": "PINK CLAY",
+       "y": 610
+      },
+      {
+       "conf": 0.621,
+       "text": "100102",
+       "y": 672
+      },
+      {
+       "conf": 0.96,
+       "text": "Teddy bear",
+       "y": 697
+      }
+     ],
+     "y0": 0,
+     "y1": 1426
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 447804,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230915_235/16947841188276pWW9_JPEG/95918142851956705_1426691100.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.912,
+       "text": "PLR-CLIP",
+       "y": 1075
+      },
+      {
+       "conf": 0.511,
+       "text": "GLAIY",
+       "y": 1118
+      },
+      {
+       "conf": 0.631,
+       "text": "Callc",
+       "y": 1266
+      },
+      {
+       "conf": 0.516,
+       "text": "on Au snob",
+       "y": 1398
+      }
+     ],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1053911,
+   "height": 1556,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20241031_216/1730304130462J593i_JPEG/64436885383642379_660926276.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.533,
+       "text": "Of / omamce",
+       "y": 247
+      },
+      {
+       "conf": 0.913,
+       "text": "Kay",
+       "y": 483
+      },
+      {
+       "conf": 0.786,
+       "text": "Chateau Lafftte1.255",
+       "y": 1036
+      }
+     ],
+     "y0": 0,
+     "y1": 1556
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2459342,
+   "height": 1477,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240203_19/1706935869039M7N0w_JPEG/1.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "석고트레이 5가지 type",
+       "y": 87
+      },
+      {
+       "conf": 0.953,
+       "text": "1.엣지 타원형 석고트레이 L size",
+       "y": 250
+      },
+      {
+       "conf": 0.966,
+       "text": "가로17.5cm*세로9cm",
+       "y": 306
+      },
+      {
+       "conf": 0.976,
+       "text": "IS. / Paris",
+       "y": 409
+      },
+      {
+       "conf": 0.897,
+       "text": "Parisian clu)",
+       "y": 486
+      },
+      {
+       "conf": 0.851,
+       "text": "samed",
+       "y": 539
+      },
+      {
+       "conf": 0.997,
+       "text": "RMILK",
+       "y": 669
+      }
+     ],
+     "y0": 0,
+     "y1": 1477
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1597216,
+   "height": 2476,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240129_8/17064978521438ylbq_JPEG/SE-c4efc815-ce8b-4df6-aac2-1c23f3e3bf8c.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.985,
+       "text": "1.엣지 타원형",
+       "y": 180
+      },
+      {
+       "conf": 0.985,
+       "text": "석고트레이 / 9cm",
+       "y": 239
+      },
+      {
+       "conf": 0.969,
+       "text": "L size",
+       "y": 304
+      },
+      {
+       "conf": 0.998,
+       "text": "17.5cm",
+       "y": 441
+      },
+      {
+       "conf": 0.985,
+       "text": "IS / Paris",
+       "y": 588
+      },
+      {
+       "conf": 0.834,
+       "text": "Parisian clu)",
+       "y": 626
+      },
+      {
+       "conf": 0.991,
+       "text": "samed",
+       "y": 659
+      },
+      {
+       "conf": 0.863,
+       "text": "RMILK!",
+       "y": 727
+      },
+      {
+       "conf": 0.564,
+       "text": "ave Tee trll",
+       "y": 1172
+      },
+      {
+       "conf": 0.586,
+       "text": "oe seeting te",
+       "y": 1182
+      },
+      {
+       "conf": 0.618,
+       "text": "that'tyat toe",
+       "y": 1210
+      },
+      {
+       "conf": 0.596,
+       "text": "cet wtrting ",
+       "y": 1220
+      },
+      {
+       "conf": 0.66,
+       "text": "Kiy te ab preet",
+       "y": 1240
+      },
+      {
+       "conf": 0.645,
+       "text": "enps. The orly",
+       "y": 1251
+      },
+      {
+       "conf": 0.73,
+       "text": "et techatge tis",
+       "y": 1261
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [],
+     "y0": 1720,
+     "y1": 2476
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2123182,
+   "height": 1264,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240203_62/1706935876874IgdnX_JPEG/2.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "2.라운드 타원형 석고트레이 L size",
+       "y": 45
+      },
+      {
+       "conf": 0.965,
+       "text": "가로16.5cm *세로11.8cm",
+       "y": 100
+      },
+      {
+       "conf": 0.999,
+       "text": "DANS",
+       "y": 170
+      },
+      {
+       "conf": 0.995,
+       "text": "LENCRIER",
+       "y": 231
+      },
+      {
+       "conf": 0.722,
+       "text": "nrf",
+       "y": 436
+      },
+      {
+       "conf": 0.981,
+       "text": "GALLIMARD",
+       "y": 552
+      }
+     ],
+     "y0": 0,
+     "y1": 1264
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4660677,
+   "height": 1816,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240127_298/17062938811474bneQ_JPEG/%EC%83%81%EC%84%B8%EC%82%AC%EC%A7%842.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "2.라운드 타원형",
+       "y": 155
+      },
+      {
+       "conf": 0.992,
+       "text": "석고트레이 / 11.8cm",
+       "y": 219
+      },
+      {
+       "conf": 0.969,
+       "text": "L size",
+       "y": 281
+      },
+      {
+       "conf": 0.997,
+       "text": "16.5cm",
+       "y": 444
+      },
+      {
+       "conf": 0.996,
+       "text": "DANS",
+       "y": 529
+      },
+      {
+       "conf": 0.985,
+       "text": "LENCRIER",
+       "y": 561
+      },
+      {
+       "conf": 0.736,
+       "text": "nrf",
+       "y": 692
+      },
+      {
+       "conf": 0.973,
+       "text": "CALLIMARD",
+       "y": 764
+      },
+      {
+       "conf": 0.911,
+       "text": "IES ÉTOLES",
+       "y": 1138
+      },
+      {
+       "conf": 0.99,
+       "text": "DANS",
+       "y": 1170
+      },
+      {
+       "conf": 0.985,
+       "text": "LENCRIER",
+       "y": 1194
+      },
+      {
+       "conf": 0.949,
+       "text": "GALLIMARD",
+       "y": 1339
+      },
+      {
+       "conf": 0.743,
+       "text": "Tedy bear / Telyy",
+       "y": 1410
+      }
+     ],
+     "y0": 0,
+     "y1": 1816
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1528766,
+   "height": 1275,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240203_271/1706935887767CrNAH_JPEG/3.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.937,
+       "text": "3.웨이브 석고트레이 L size",
+       "y": 47
+      },
+      {
+       "conf": 0.937,
+       "text": "가로16.6cm * 세로11.8cm",
+       "y": 107
+      },
+      {
+       "conf": 0.968,
+       "text": "Teddy bear",
+       "y": 699
+      }
+     ],
+     "y0": 0,
+     "y1": 1275
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4028422,
+   "height": 1816,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240127_3/1706333154754Nd4WW_JPEG/%EC%83%81%EC%84%B8%EC%82%AC%EC%A7%843.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "3.웨이브 타원형",
+       "y": 155
+      },
+      {
+       "conf": 0.993,
+       "text": "석고트레이 / 11.8cm",
+       "y": 219
+      },
+      {
+       "conf": 0.969,
+       "text": "L size",
+       "y": 281
+      },
+      {
+       "conf": 0.989,
+       "text": "16.6cm",
+       "y": 441
+      },
+      {
+       "conf": 0.956,
+       "text": "LES ETOLES",
+       "y": 534
+      },
+      {
+       "conf": 0.996,
+       "text": "DANS",
+       "y": 577
+      },
+      {
+       "conf": 0.987,
+       "text": "LENCRIER",
+       "y": 606
+      },
+      {
+       "conf": 0.804,
+       "text": "nrf",
+       "y": 727
+      },
+      {
+       "conf": 0.903,
+       "text": "CALLIMARD",
+       "y": 783
+      },
+      {
+       "conf": 0.961,
+       "text": "Teddy bear",
+       "y": 866
+      },
+      {
+       "conf": 0.799,
+       "text": "Cellar",
+       "y": 902
+      },
+      {
+       "conf": 0.883,
+       "text": "LES ÉTOLES",
+       "y": 1164
+      },
+      {
+       "conf": 0.984,
+       "text": "DANS",
+       "y": 1196
+      },
+      {
+       "conf": 0.953,
+       "text": "DILES / LENCRIER",
+       "y": 1222
+      },
+      {
+       "conf": 0.634,
+       "text": "S",
+       "y": 1258
+      },
+      {
+       "conf": 0.984,
+       "text": "RIER",
+       "y": 1283
+      },
+      {
+       "conf": 0.688,
+       "text": "nyf",
+       "y": 1328
+      },
+      {
+       "conf": 0.913,
+       "text": "GALLIMARD",
+       "y": 1376
+      },
+      {
+       "conf": 0.988,
+       "text": "IMARD",
+       "y": 1427
+      }
+     ],
+     "y0": 0,
+     "y1": 1816
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2005847,
+   "height": 1262,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240203_175/1706935894626AeKVp_JPEG/4.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.977,
+       "text": "4.물결 원형 석고트레이 XL size",
+       "y": 38
+      },
+      {
+       "conf": 0.948,
+       "text": "가로18cm* 세로18.5cm",
+       "y": 93
+      },
+      {
+       "conf": 0.824,
+       "text": "I the line, but Im sure",
+       "y": 159
+      },
+      {
+       "conf": 0.964,
+       "text": "power tomorrow.Can't imagine",
+       "y": 225
+      },
+      {
+       "conf": 0.966,
+       "text": "BONJOUR",
+       "y": 424
+      },
+      {
+       "conf": 0.611,
+       "text": "STYLE",
+       "y": 479
+      },
+      {
+       "conf": 0.531,
+       "text": "KIOMSISMPVCOMF / YASYRAHAA",
+       "y": 540
+      },
+      {
+       "conf": 0.962,
+       "text": "ABSENCE",
+       "y": 603
+      },
+      {
+       "conf": 0.996,
+       "text": "GOUTTER",
+       "y": 678
+      }
+     ],
+     "y0": 0,
+     "y1": 1262
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4831890,
+   "height": 1809,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240127_75/1706293991769BfvR8_JPEG/%EC%83%81%EC%84%B8%EC%82%AC%EC%A7%844.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "4.물결 원형",
+       "y": 157
+      },
+      {
+       "conf": 0.995,
+       "text": "18.5cm",
+       "y": 208
+      },
+      {
+       "conf": 1.0,
+       "text": "석고트레이",
+       "y": 218
+      },
+      {
+       "conf": 0.971,
+       "text": "XL size",
+       "y": 281
+      },
+      {
+       "conf": 0.995,
+       "text": "18cm",
+       "y": 426
+      },
+      {
+       "conf": 0.598,
+       "text": "Iworting.I",
+       "y": 529
+      },
+      {
+       "conf": 0.724,
+       "text": "ew ones. / V 2d puls9 aps.The osly",
+       "y": 547
+      },
+      {
+       "conf": 0.555,
+       "text": "ly to Hab powet. / batate thet Tgel.",
+       "y": 554
+      },
+      {
+       "conf": 0.565,
+       "text": "anps. The 6nly / 22.SInce yow hare two,wt",
+       "y": 567
+      },
+      {
+       "conf": 0.753,
+       "text": "Erecharge llres. / moditylng ont.",
+       "y": 579
+      },
+      {
+       "conf": 0.66,
+       "text": "ire two, we're / tTuclens  w 10 step dnthe",
+       "y": 593
+      },
+      {
+       "conf": 0.588,
+       "text": "raket e the n,bea sate",
+       "y": 608
+      },
+      {
+       "conf": 0.858,
+       "text": "10 step down the",
+       "y": 618
+      },
+      {
+       "conf": 0.597,
+       "text": "Use, botIa sate",
+       "y": 629
+      },
+      {
+       "conf": 0.805,
+       "text": "ah thatl",
+       "y": 656
+      },
+      {
+       "conf": 0.803,
+       "text": "vet tomorow Can't inugine",
+       "y": 664
+      },
+      {
+       "conf": 0.599,
+       "text": "YLANG 49 / oco",
+       "y": 710
+      },
+      {
+       "conf": 0.55,
+       "text": "LOUM",
+       "y": 726
+      },
+      {
+       "conf": 0.728,
+       "text": "natural sar4y / ANEL",
+       "y": 736
+      },
+      {
+       "conf": 0.632,
+       "text": "Dorpondet Iin out",
+       "y": 754
+      },
+      {
+       "conf": 0.55,
+       "text": "Gou",
+       "y": 807
+      },
+      {
+       "conf": 0.523,
+       "text": "ng.1",
+       "y": 1146
+      },
+      {
+       "conf": 0.711,
+       "text": "b powet.",
+       "y": 1169
+      },
+      {
+       "conf": 0.681,
+       "text": "he only",
+       "y": 1181
+      },
+      {
+       "conf": 0.798,
+       "text": ".we'te",
+       "y": 1204
+      },
+      {
+       "conf": 0.723,
+       "text": "Ddsan the",
+       "y": 1228
+      },
+      {
+       "conf": 0.605,
+       "text": "MTa wte",
+       "y": 1238
+      },
+      {
+       "conf": 0.595,
+       "text": "corro Cat inugie",
+       "y": 1267
+      },
+      {
+       "conf": 0.817,
+       "text": "BONOUR",
+       "y": 1367
+      },
+      {
+       "conf": 0.671,
+       "text": "MAELLE",
+       "y": 1419
+      },
+      {
+       "conf": 0.687,
+       "text": "\"It's warm here\" / CNCE",
+       "y": 1440
+      },
+      {
+       "conf": 0.817,
+       "text": "Collarmown caude / GOUTTER",
+       "y": 1489
+      }
+     ],
+     "y0": 0,
+     "y1": 1809
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2285514,
+   "height": 1265,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240203_24/17069359009066kmRH_JPEG/5.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.978,
+       "text": "5.물결 타원형 석고트레이 XL size",
+       "y": 39
+      },
+      {
+       "conf": 0.972,
+       "text": "로24cm*세로16cm",
+       "y": 95
+      },
+      {
+       "conf": 0.88,
+       "text": "baltetles only1ast240 seconds.You do have two dtlls,",
+       "y": 157
+      },
+      {
+       "conf": 0.852,
+       "text": "but yo'd stll only get 3 holes done betore needing to",
+       "y": 176
+      },
+      {
+       "conf": 0.891,
+       "text": "recthatge. And recharging takes 41 mInutes.",
+       "y": 195
+      },
+      {
+       "conf": 0.897,
+       "text": "That's 173 houts of wotk, ImIted to 8 EVA houts",
+       "y": 213
+      },
+      {
+       "conf": 0.818,
+       "text": "pet day.That's 21day of dtiling, and thal's Just too",
+       "y": 229
+      },
+      {
+       "conf": 0.78,
+       "text": "long.Allour other deas hInge on thIscut woting.It",
+       "y": 248
+      },
+      {
+       "conf": 0.946,
+       "text": "doesn't, we need tlme to come up with new ones.",
+       "y": 267
+      },
+      {
+       "conf": 0.771,
+       "text": "So we want you to wire a dtlditetlyto ab powet.",
+       "y": 284
+      },
+      {
+       "conf": 0.814,
+       "text": "The dill expecls 28.8Vand pulls9 amps. The only",
+       "y": 302
+      },
+      {
+       "conf": 0.767,
+       "text": "Hnes that canhande that ate the Tover echarge lies.",
+       "y": 319
+      },
+      {
+       "conf": 0.908,
+       "text": "They'te 36v,10 ampmax.SInce you have two,we'te",
+       "y": 337
+      },
+      {
+       "conf": 0.895,
+       "text": "comtorlable with you modyIng one.",
+       "y": 357
+      },
+      {
+       "conf": 0.812,
+       "text": "We'll sendyou Instutlons on how to ste dom the",
+       "y": 372
+      },
+      {
+       "conf": 0.673,
+       "text": "vollge anput anwbeake Ithe ne,butsote",
+       "y": 389
+      },
+      {
+       "conf": 0.959,
+       "text": "you alteady know how.",
+       "y": 411
+      },
+      {
+       "conf": 0.931,
+       "text": "anything going wrong with that!",
+       "y": 459
+      },
+      {
+       "conf": 0.909,
+       "text": "218  ANDYWEIR",
+       "y": 491
+      },
+      {
+       "conf": 0.959,
+       "text": "cellarmoon candle",
+       "y": 529
+      }
+     ],
+     "y0": 0,
+     "y1": 1265
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 6313522,
+   "height": 2450,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240127_163/1706294972558wiG6G_JPEG/%EC%83%81%EC%84%B8%EC%82%AC%EC%A7%845.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "5.물결 타원형",
+       "y": 155
+      },
+      {
+       "conf": 0.997,
+       "text": "16cm",
+       "y": 215
+      },
+      {
+       "conf": 1.0,
+       "text": "석고트레이",
+       "y": 219
+      },
+      {
+       "conf": 0.98,
+       "text": "XL size",
+       "y": 279
+      },
+      {
+       "conf": 0.962,
+       "text": "24cm",
+       "y": 413
+      },
+      {
+       "conf": 0.558,
+       "text": "PobThe  C",
+       "y": 564
+      },
+      {
+       "conf": 0.872,
+       "text": "te",
+       "y": 597
+      },
+      {
+       "conf": 0.871,
+       "text": "Can't inagine",
+       "y": 627
+      },
+      {
+       "conf": 0.552,
+       "text": "yhingpg wh",
+       "y": 728
+      },
+      {
+       "conf": 0.537,
+       "text": "Vand pum",
+       "y": 1140
+      },
+      {
+       "conf": 0.56,
+       "text": "e te t re l",
+       "y": 1145
+      },
+      {
+       "conf": 0.833,
+       "text": "o. Slnce you have two, we'te",
+       "y": 1159
+      },
+      {
+       "conf": 0.621,
+       "text": "ctlos how tosth / dityisg oe.",
+       "y": 1173
+      },
+      {
+       "conf": 0.749,
+       "text": "breaket In the nt,butTa se",
+       "y": 1193
+      },
+      {
+       "conf": 0.763,
+       "text": "ith thatl",
+       "y": 1243
+      },
+      {
+       "conf": 0.97,
+       "text": "coco",
+       "y": 1373
+      },
+      {
+       "conf": 0.67,
+       "text": "MADIMOSELE",
+       "y": 1386
+      },
+      {
+       "conf": 0.988,
+       "text": "CHANEL",
+       "y": 1400
+      },
+      {
+       "conf": 0.941,
+       "text": "coco / PARIS",
+       "y": 1415
+      },
+      {
+       "conf": 0.634,
+       "text": "OE AAU",
+       "y": 1424
+      },
+      {
+       "conf": 0.993,
+       "text": "CHANEL",
+       "y": 1438
+      }
+     ],
+     "y0": 0,
+     "y1": 1656
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.577,
+       "text": "btesya24 secns.To6srets.",
+       "y": 99
+      },
+      {
+       "conf": 0.5,
+       "text": "b",
+       "y": 110
+      },
+      {
+       "conf": 0.505,
+       "text": "hate. As techaig t mlees.",
+       "y": 120
+      },
+      {
+       "conf": 0.528,
+       "text": "Tt's 13 hots ot w, Uted 1o BEVA M",
+       "y": 132
+      },
+      {
+       "conf": 0.537,
+       "text": "t day ha21ay o  ",
+       "y": 142
+      },
+      {
+       "conf": 0.517,
+       "text": "ees' wt ed ne te tom  w ew b.",
+       "y": 165
+      },
+      {
+       "conf": 0.5,
+       "text": "S11 / TM 2YP.",
+       "y": 174
+      },
+      {
+       "conf": 0.54,
+       "text": "Wsed 1 ",
+       "y": 226
+      },
+      {
+       "conf": 0.631,
+       "text": "2ything gig wing weh the / Ilbe playing wih high-vage",
+       "y": 267
+      }
+     ],
+     "y0": 1656,
+     "y1": 2450
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1109480,
+   "height": 1619,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230827_141/1693115526828tpbMi_JPEG/SE-1d601612-6acf-42d8-ad79-6e3617dd70cc.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.711,
+       "text": "cellarmoen andle",
+       "y": 494
+      },
+      {
+       "conf": 0.84,
+       "text": "cellareor",
+       "y": 720
+      },
+      {
+       "conf": 0.529,
+       "text": "'e'",
+       "y": 1080
+      }
+     ],
+     "y0": 0,
+     "y1": 1619
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1339479,
+   "height": 1607,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230827_148/1693115518714Hj4SG_JPEG/SE-4968f1f9-c885-48ab-8f23-a50779695e8a.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.839,
+       "text": "cellarmoo candle / cellrmoo candle",
+       "y": 276
+      },
+      {
+       "conf": 0.852,
+       "text": "cellarmoonca",
+       "y": 658
+      }
+     ],
+     "y0": 0,
+     "y1": 1607
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1509675,
+   "height": 1707,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230915_145/1694781913764RM7eC_JPEG/SE-9dad6f34-4228-408d-8802-6da2fb4d77b4.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1707
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1717816,
+   "height": 1706,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230915_6/1694781988566I5uwC_JPEG/SE-de350b8a-78bd-4037-acd4-1e498688029c.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.958,
+       "text": "though the hull. Wear and teat on the bit is minimal",
+       "y": 0
+      },
+      {
+       "conf": 0.908,
+       "text": "(tocks are hatder than catbon composite). You can cut",
+       "y": 14
+      },
+      {
+       "conf": 0.939,
+       "text": "holes In a llne, then chisel out the remaining chunks",
+       "y": 36
+      },
+      {
+       "conf": 0.977,
+       "text": "belween them.",
+       "y": 58
+      },
+      {
+       "conf": 0.833,
+       "text": "I hope you llike dtiling. The dill blt is 1 cm wlde,",
+       "y": 75
+      },
+      {
+       "conf": 0.71,
+       "text": "thehleswbe.5mpatantheengthetol",
+       "y": 91
+      },
+      {
+       "conf": 0.872,
+       "text": "ut is11.4m.That's760holes.And eachone 1akes160",
+       "y": 111
+      },
+      {
+       "conf": 0.931,
+       "text": "seconds to dtill.",
+       "y": 135
+      },
+      {
+       "conf": 0.905,
+       "text": "Problem: The drlls weten't deslgned for consttuctlon",
+       "y": 155
+      },
+      {
+       "conf": 0.919,
+       "text": "prolects. They were Intended tor qulck zock samples. The",
+       "y": 171
+      },
+      {
+       "conf": 0.838,
+       "text": "batterles onlylast240seconds.You do have two dills,",
+       "y": 192
+      },
+      {
+       "conf": 0.751,
+       "text": "butyoudtl onyget holes one betote needng to",
+       "y": 211
+      },
+      {
+       "conf": 0.863,
+       "text": "Techarge. And Techarging takes 41 mInutes.",
+       "y": 228
+      },
+      {
+       "conf": 0.756,
+       "text": "That's 173 houts of wotk lmIted to 8 Evhouts",
+       "y": 248
+      },
+      {
+       "conf": 0.578,
+       "text": "pe y.Tha'1as o tl, ad thats ut to",
+       "y": 265
+      },
+      {
+       "conf": 0.758,
+       "text": "long.Alou othe Ies hinge on thIs cut woring.It",
+       "y": 285
+      },
+      {
+       "conf": 0.886,
+       "text": "doesn't,we need tlme to come up wlth new ones.",
+       "y": 305
+      },
+      {
+       "conf": 0.756,
+       "text": "Sowe wantyou to wite a il diteclyto ab power.",
+       "y": 325
+      },
+      {
+       "conf": 0.78,
+       "text": "The dillexpects 8. V and puls 9 amps. The only",
+       "y": 343
+      },
+      {
+       "conf": 0.604,
+       "text": "s thtca ndette terove echage lnes",
+       "y": 359
+      },
+      {
+       "conf": 0.848,
+       "text": "They're 36v.10 amp max.Since you have two.wete",
+       "y": 377
+      },
+      {
+       "conf": 0.933,
+       "text": "comottable with you modtyIng one.",
+       "y": 396
+      },
+      {
+       "conf": 0.974,
+       "text": "you already know how.",
+       "y": 451
+      },
+      {
+       "conf": 0.944,
+       "text": "anything going wrong with that!",
+       "y": 502
+      },
+      {
+       "conf": 0.96,
+       "text": "218  ANDYWEIR",
+       "y": 532
+      },
+      {
+       "conf": 0.668,
+       "text": "co",
+       "y": 640
+      },
+      {
+       "conf": 0.664,
+       "text": "DE AU",
+       "y": 653
+      },
+      {
+       "conf": 0.99,
+       "text": "CHAN",
+       "y": 677
+      },
+      {
+       "conf": 0.745,
+       "text": "PAAIS",
+       "y": 692
+      }
+     ],
+     "y0": 0,
+     "y1": 1706
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 263681,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230915_138/1694783622308SuCeo_JPEG/95918556856569597_149436184.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2256929,
+   "height": 1604,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20230924_161/1695538284572BvIhT_JPEG/SE-2c0b58d6-e72b-41b7-8121-96b2bda9ad7d.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.843,
+       "text": "roncandle",
+       "y": 233
+      },
+      {
+       "conf": 0.967,
+       "text": "Cellarn",
+       "y": 534
+      },
+      {
+       "conf": 0.808,
+       "text": "ron candle",
+       "y": 565
+      },
+      {
+       "conf": 0.665,
+       "text": "9",
+       "y": 1193
+      }
+     ],
+     "y0": 0,
+     "y1": 1604
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 780800,
+   "height": 1597,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220625_279/16561142626319JwLY_JPEG/57249898391718875_57840040.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.946,
+       "text": "shes were the marshes, the river the river, and so / INTRODUCTION / upon",
+       "y": 358
+      },
+      {
+       "conf": 0.907,
+       "text": "t altogether a new thing,but rather a thing peeled / shirt-",
+       "y": 375
+      },
+      {
+       "conf": 0.951,
+       "text": "landscape Pip has inhabited since birth.'A / rava-",
+       "y": 395
+      },
+      {
+       "conf": 0.864,
+       "text": "sis), that- / ed in water, and smothered in mud, and / ants,",
+       "y": 414
+      },
+      {
+       "conf": 0.948,
+       "text": "yfints, and stung by nettles, and torn by / 246",
+       "y": 434
+      },
+      {
+       "conf": 0.919,
+       "text": "vered, and glared and growled; and whose / I as he seized me by the chin' (p. 4). / a condition, not a moral dilemma. He",
+       "y": 421
+      },
+      {
+       "conf": 0.742,
+       "text": "ld",
+       "y": 471
+      },
+      {
+       "conf": 0.985,
+       "text": "he",
+       "y": 492
+      },
+      {
+       "conf": 0.866,
+       "text": "ne. By the river stands a gibbet, with / which had once held a pirate. Pip's last / first encounter, is of him 'limping on / 1g",
+       "y": 476
+      },
+      {
+       "conf": 0.945,
+       "text": "Break the / ere the pirate come to life, and come / f",
+       "y": 527
+      },
+      {
+       "conf": 0.813,
+       "text": "416 Dan Brown / bottom of the basin thrust with a force that left no doubt / defenseman ever had two / himself up again' (p.7). / Pip's sister, Mrs Joe Gargery, who,",
+       "y": 493
+      },
+      {
+       "conf": 0.96,
+       "text": "that it intended to kill. / instinctively / nvincing of his abori- / to be a blacksmith's",
+       "y": 587
+      },
+      {
+       "conf": 0.706,
+       "text": "',need / 's mother (P. 9). / suaded him that",
+       "y": 632
+      },
+      {
+       "conf": 0.934,
+       "text": "Langdon / .but nonetheless, his grip held firm. / he was not coming up. / east. Marshaling / 'y reawakened",
+       "y": 627
+      },
+      {
+       "conf": 0.74,
+       "text": "ard butterly / 'oppressed' / yapter I.",
+       "y": 676
+      },
+      {
+       "conf": 0.896,
+       "text": "This damn / seem inter / the last of his strength, Langdon dolphin-kicked his legs / y thing he could think o / ake the / been a / re",
+       "y": 690
+      },
+      {
+       "conf": 0.574,
+       "text": "d his / 5i aiu / rent",
+       "y": 733
+      },
+      {
+       "conf": 0.871,
+       "text": "playing La / Waiting / He did the only t / trying to surface. If you can't go north, / and pulled his arms beneath him in a / stroke. His body lurched forward. / The / INTR",
+       "y": 705
+      },
+      {
+       "conf": 0.774,
+       "text": "positionin / The wea / switch in directir / in hn.",
+       "y": 775
+      },
+      {
+       "conf": 0.743,
+       "text": "suddenly / for. He's / ghsleer / dually",
+       "y": 817
+      },
+      {
+       "conf": 0.819,
+       "text": "by a sur / The sudden / sideways, / tasize",
+       "y": 835
+      },
+      {
+       "conf": 0.537,
+       "text": "4-",
+       "y": 874
+      },
+      {
+       "conf": 0.896,
+       "text": "enough / move. / captor's armss / inversion of responsi-",
+       "y": 863
+      },
+      {
+       "conf": 0.866,
+       "text": "The / for the surface. A single breath was all e got.",
+       "y": 899
+      },
+      {
+       "conf": 0.858,
+       "text": "ing aga / tablei / shoulders, al of his weight bearing down. Langda / uble. Dickens knew",
+       "y": 914
+      },
+      {
+       "conf": 0.711,
+       "text": "was / s9 / bled to plant his feet beneath him but the Hassassin / .Through the",
+       "y": 953
+      },
+      {
+       "conf": 0.91,
+       "text": "torchl / swung out, cutting Langdon down. / Langdon's muscles burned as he twisted beneath the /  fullment of",
+       "y": 936
+      },
+      {
+       "conf": 0.624,
+       "text": "1 / t",
+       "y": 990
+      },
+      {
+       "conf": 0.773,
+       "text": "the / i vers.",
+       "y": 998
+      },
+      {
+       "conf": 0.919,
+       "text": "table / the / He went under again.",
+       "y": 1004
+      },
+      {
+       "conf": 0.88,
+       "text": "instin / dong / water. This time his maneuvers were in vain. / bubbling water Langdon scanned the bottom, loking for / here.A blinding light flashed in his face as the killer wres- / tled him deeper, toward a submerged spotlight bolted on / the floor of the fountain. Langdon reached out, grabbing",
+       "y": 981
+      },
+      {
+       "conf": 0.923,
+       "text": "19",
+       "y": 1085
+      },
+      {
+       "conf": 0.975,
+       "text": "eted",
+       "y": 1091
+      },
+      {
+       "conf": 0.951,
+       "text": "the canister. It was hot. Langdon tried to pull himself free,",
+       "y": 1049
+      }
+     ],
+     "y0": 0,
+     "y1": 1597
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100915662:9224570494",
+ "links_sha256": "eda62a744eb00aa03a7dd8e39a872c7bbbff22d15d372a5efdc5fa0514bdbe98",
+ "product_id": "9224570494",
+ "seconds": 44.5,
+ "skipped": []
+}

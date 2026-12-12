@@ -1,0 +1,968 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 564864,
+   "height": 7116,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231020_83/1697782860031eL6kv_JPEG/%EC%83%811.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.932,
+       "text": "ANJ SHOP",
+       "y": 125
+      },
+      {
+       "conf": 0.996,
+       "text": "홈스윗홈메탈트레이",
+       "y": 218
+      },
+      {
+       "conf": 0.841,
+       "text": "CAIRT",
+       "y": 479
+      },
+      {
+       "conf": 0.861,
+       "text": "WEET",
+       "y": 497
+      },
+      {
+       "conf": 0.856,
+       "text": "HoMe Is WHeRe",
+       "y": 799
+      },
+      {
+       "conf": 0.986,
+       "text": "SWEF",
+       "y": 1440
+      },
+      {
+       "conf": 0.913,
+       "text": "스테인리스로제작 된 넉녁한사이즈의 트레이입니다",
+       "y": 1826
+      },
+      {
+       "conf": 0.962,
+       "text": "악세서리/캔들/오브제등다양한물품보관이 가능해요",
+       "y": 1889
+      },
+      {
+       "conf": 0.92,
+       "text": "그림과 레터링이 새겨진 디자인으로",
+       "y": 1951
+      },
+      {
+       "conf": 0.935,
+       "text": "포인트 인테리어 소품으로 추천 드려요!",
+       "y": 2013
+      }
+     ],
+     "y0": 0,
+     "y1": 2125
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.579,
+       "text": "NR",
+       "y": 182
+      },
+      {
+       "conf": 0.866,
+       "text": "HeART Is",
+       "y": 318
+      },
+      {
+       "conf": 0.859,
+       "text": "HoMe Is WHeRe",
+       "y": 472
+      },
+      {
+       "conf": 0.88,
+       "text": "Te HeART",
+       "y": 862
+      },
+      {
+       "conf": 0.989,
+       "text": "with a modern atmosphere",
+       "y": 1494
+      },
+      {
+       "conf": 0.975,
+       "text": "Metal Stainless Steel Tray",
+       "y": 1534
+      }
+     ],
+     "y0": 2125,
+     "y1": 3777
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.891,
+       "text": "Is WteRe",
+       "y": 217
+      },
+      {
+       "conf": 0.581,
+       "text": "H",
+       "y": 420
+      },
+      {
+       "conf": 0.754,
+       "text": "HEART / EE",
+       "y": 425
+      },
+      {
+       "conf": 0.856,
+       "text": "He",
+       "y": 470
+      },
+      {
+       "conf": 0.538,
+       "text": "HH",
+       "y": 879
+      },
+      {
+       "conf": 0.944,
+       "text": "THe HeART / IS",
+       "y": 979
+      },
+      {
+       "conf": 0.915,
+       "text": "SWEET HO",
+       "y": 1014
+      }
+     ],
+     "y0": 3777,
+     "y1": 5341
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.9,
+       "text": "OE WE",
+       "y": 215
+      },
+      {
+       "conf": 0.88,
+       "text": "Urbönl",
+       "y": 384
+      },
+      {
+       "conf": 0.941,
+       "text": "HeRe",
+       "y": 797
+      },
+      {
+       "conf": 0.819,
+       "text": "흐르는 촛놓을받아 줄캔들 홀더로",
+       "y": 1537
+      },
+      {
+       "conf": 0.923,
+       "text": "차키,립스틱,에어팟일상 소품트레이로",
+       "y": 1599
+      },
+      {
+       "conf": 0.977,
+       "text": "다양하게 활용해보세요!",
+       "y": 1658
+      }
+     ],
+     "y0": 5341,
+     "y1": 7116
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 523987,
+   "height": 6742,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231020_23/1697782860020qBlf1_JPEG/%EC%83%812.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.615,
+       "text": "HaNIs WHeRe",
+       "y": 701
+      },
+      {
+       "conf": 0.902,
+       "text": "THeHART",
+       "y": 1038
+      },
+      {
+       "conf": 0.999,
+       "text": "HOME",
+       "y": 1173
+      },
+      {
+       "conf": 0.971,
+       "text": "[INFORMATION ]",
+       "y": 1504
+      },
+      {
+       "conf": 1.0,
+       "text": "소재",
+       "y": 1616
+      },
+      {
+       "conf": 0.998,
+       "text": "메탈(스테인리스)",
+       "y": 1677
+      },
+      {
+       "conf": 1.0,
+       "text": "사이즈",
+       "y": 1733
+      },
+      {
+       "conf": 0.903,
+       "text": "16 X 25cm",
+       "y": 1791
+      }
+     ],
+     "y0": 0,
+     "y1": 1897
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.537,
+       "text": "LS / NAE",
+       "y": 226
+      },
+      {
+       "conf": 0.885,
+       "text": "wsinlike",
+       "y": 476
+      },
+      {
+       "conf": 0.641,
+       "text": "onus",
+       "y": 957
+      },
+      {
+       "conf": 0.818,
+       "text": "HOME SWE / IHe HeART Is",
+       "y": 1036
+      },
+      {
+       "conf": 0.943,
+       "text": "함께코디된캔들/소품/식물 모두안제이에서 만나보세요!",
+       "y": 1500
+      }
+     ],
+     "y0": 1897,
+     "y1": 3500
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "LOEWE",
+       "y": 127
+      },
+      {
+       "conf": 0.946,
+       "text": "Urbönlike",
+       "y": 297
+      },
+      {
+       "conf": 0.745,
+       "text": "cNteRe",
+       "y": 479
+      }
+     ],
+     "y0": 3500,
+     "y1": 4982
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.845,
+       "text": "TleART / WEE7",
+       "y": 190
+      },
+      {
+       "conf": 0.853,
+       "text": "HoMe Is WHieRe",
+       "y": 497
+      },
+      {
+       "conf": 0.914,
+       "text": "E SWEF",
+       "y": 1021
+      },
+      {
+       "conf": 0.993,
+       "text": "ANJ SHOP",
+       "y": 1534
+      }
+     ],
+     "y0": 4982,
+     "y1": 6742
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 951328,
+   "height": 11026,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20231020_87/1697782870854qUOys_JPEG/%EC%B6%94%EA%B0%80%EC%98%B5%EC%85%98.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.96,
+       "text": "함께 사용하기 좋은 추가 상품",
+       "y": 141
+      },
+      {
+       "conf": 0.558,
+       "text": " dtan dlel alacoes prope",
+       "y": 364
+      },
+      {
+       "conf": 0.503,
+       "text": "3",
+       "y": 550
+      },
+      {
+       "conf": 0.944,
+       "text": "0",
+       "y": 749
+      },
+      {
+       "conf": 0.554,
+       "text": "80",
+       "y": 958
+      },
+      {
+       "conf": 0.737,
+       "text": "Yanlee",
+       "y": 969
+      },
+      {
+       "conf": 0.75,
+       "text": "V",
+       "y": 1010
+      },
+      {
+       "conf": 0.549,
+       "text": "0 / 1021",
+       "y": 1070
+      },
+      {
+       "conf": 0.742,
+       "text": "bels / Acorn.",
+       "y": 1076
+      },
+      {
+       "conf": 0.55,
+       "text": "funeral / ,thie / pat pu",
+       "y": 1103
+      },
+      {
+       "conf": 0.967,
+       "text": "$",
+       "y": 1151
+      },
+      {
+       "conf": 0.838,
+       "text": "wine of / the gor",
+       "y": 1165
+      },
+      {
+       "conf": 0.768,
+       "text": "c",
+       "y": 1188
+      },
+      {
+       "conf": 0.964,
+       "text": "dros",
+       "y": 1200
+      },
+      {
+       "conf": 0.842,
+       "text": "and / bride",
+       "y": 1201
+      },
+      {
+       "conf": 0.509,
+       "text": "4",
+       "y": 1225
+      },
+      {
+       "conf": 0.809,
+       "text": "owner / crowd. / they",
+       "y": 1230
+      },
+      {
+       "conf": 0.837,
+       "text": "werc / not / hen",
+       "y": 1256
+      },
+      {
+       "conf": 0.841,
+       "text": "But / called this / Holms was ten,t",
+       "y": 1268
+      },
+      {
+       "conf": 0.751,
+       "text": "But / was on. / ther",
+       "y": 1300
+      },
+      {
+       "conf": 0.994,
+       "text": "영문페이퍼7장",
+       "y": 1380
+      },
+      {
+       "conf": 0.998,
+       "text": "(사이즈랜덤)",
+       "y": 1442
+      }
+     ],
+     "y0": 0,
+     "y1": 1561
+    },
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "우드코스터",
+       "y": 1139
+      },
+      {
+       "conf": 0.999,
+       "text": "(사이즈랜덤)",
+       "y": 1203
+      },
+      {
+       "conf": 0.91,
+       "text": "ben o.ww.b.",
+       "y": 1406
+      },
+      {
+       "conf": 0.901,
+       "text": "Was Bom",
+       "y": 1428
+      },
+      {
+       "conf": 0.985,
+       "text": "89",
+       "y": 1490
+      },
+      {
+       "conf": 0.982,
+       "text": "hat autumn.",
+       "y": 1512
+      },
+      {
+       "conf": 0.955,
+       "text": "Imes, born October 20, / They named",
+       "y": 1537
+      },
+      {
+       "conf": 0.972,
+       "text": "very busy. Holmes / more verses. The",
+       "y": 1561
+      },
+      {
+       "conf": 0.955,
+       "text": "had established / sion. The town",
+       "y": 1599
+      },
+      {
+       "conf": 0.947,
+       "text": "on a chair to / dinner, given",
+       "y": 1641
+      },
+      {
+       "conf": 0.913,
+       "text": "is adulation; / pt. \"I shan't",
+       "y": 1680
+      },
+      {
+       "conf": 0.913,
+       "text": "y.\"I can't",
+       "y": 1718
+      },
+      {
+       "conf": 0.853,
+       "text": "irer a ma",
+       "y": 1745
+      },
+      {
+       "conf": 0.514,
+       "text": "ked / lmn",
+       "y": 1770
+      },
+      {
+       "conf": 0.546,
+       "text": "S",
+       "y": 1799
+      }
+     ],
+     "y0": 1561,
+     "y1": 3441
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.664,
+       "text": "shan't / on",
+       "y": 0
+      },
+      {
+       "conf": 0.834,
+       "text": "irer a ma / \"I can't",
+       "y": 5
+      },
+      {
+       "conf": 0.983,
+       "text": "ked",
+       "y": 65
+      },
+      {
+       "conf": 0.873,
+       "text": "had",
+       "y": 105
+      },
+      {
+       "conf": 0.877,
+       "text": "Chosen. / d been",
+       "y": 127
+      },
+      {
+       "conf": 0.6,
+       "text": "rIe Wroro / was",
+       "y": 166
+      },
+      {
+       "conf": 0.751,
+       "text": "arves every hour / oaoout thr / The / was",
+       "y": 189
+      },
+      {
+       "conf": 0.735,
+       "text": "traighr furn / Place. Theyre / hao / path",
+       "y": 204
+      },
+      {
+       "conf": 0.873,
+       "text": "wind was favon / grew / Two / ed.H",
+       "y": 252
+      },
+      {
+       "conf": 0.888,
+       "text": "bor / and",
+       "y": 288
+      },
+      {
+       "conf": 0.944,
+       "text": "ning her",
+       "y": 306
+      },
+      {
+       "conf": 0.666,
+       "text": "ei",
+       "y": 358
+      },
+      {
+       "conf": 0.808,
+       "text": "nckson H",
+       "y": 357
+      },
+      {
+       "conf": 0.969,
+       "text": "uring wind,",
+       "y": 433
+      },
+      {
+       "conf": 0.931,
+       "text": "bo",
+       "y": 513
+      },
+      {
+       "conf": 0.95,
+       "text": "시나몬스틱 한 묶음",
+       "y": 704
+      },
+      {
+       "conf": 0.944,
+       "text": "The World and",
+       "y": 1605
+      },
+      {
+       "conf": 0.941,
+       "text": "CHINA-",
+       "y": 1625
+      },
+      {
+       "conf": 0.989,
+       "text": "SPINELLI",
+       "y": 1696
+      }
+     ],
+     "y0": 3281,
+     "y1": 5294
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.99,
+       "text": "클래식 레이스매트",
+       "y": 24
+      },
+      {
+       "conf": 0.948,
+       "text": "30 x 20 cm",
+       "y": 85
+      },
+      {
+       "conf": 0.701,
+       "text": "Belie tbn",
+       "y": 292
+      },
+      {
+       "conf": 0.784,
+       "text": "an",
+       "y": 322
+      },
+      {
+       "conf": 0.944,
+       "text": "일상 포토 엽서10장 SET",
+       "y": 1329
+      },
+      {
+       "conf": 0.932,
+       "text": "10 x 15 cm",
+       "y": 1393
+      }
+     ],
+     "y0": 5294,
+     "y1": 6794
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.52,
+       "text": "T80",
+       "y": 53
+      },
+      {
+       "conf": 0.991,
+       "text": "EWE",
+       "y": 24
+      },
+      {
+       "conf": 0.944,
+       "text": "Jrbänlike",
+       "y": 59
+      },
+      {
+       "conf": 0.975,
+       "text": "투명아크릴트레이",
+       "y": 1129
+      },
+      {
+       "conf": 0.902,
+       "text": "18 x 16 cm",
+       "y": 1194
+      },
+      {
+       "conf": 0.524,
+       "text": "unaplo",
+       "y": 1704
+      },
+      {
+       "conf": 0.679,
+       "text": "Pu.",
+       "y": 1736
+      },
+      {
+       "conf": 0.745,
+       "text": "Dunom",
+       "y": 1759
+      }
+     ],
+     "y0": 6794,
+     "y1": 8674
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.67,
+       "text": "Pu.",
+       "y": 17
+      },
+      {
+       "conf": 0.509,
+       "text": "Tou",
+       "y": 24
+      },
+      {
+       "conf": 0.77,
+       "text": "punom",
+       "y": 40
+      },
+      {
+       "conf": 0.775,
+       "text": "7",
+       "y": 77
+      },
+      {
+       "conf": 0.834,
+       "text": "2",
+       "y": 120
+      },
+      {
+       "conf": 0.987,
+       "text": "플리츠요거트볼",
+       "y": 697
+      },
+      {
+       "conf": 0.868,
+       "text": "9 x8cm",
+       "y": 762
+      },
+      {
+       "conf": 0.883,
+       "text": "don't b",
+       "y": 1131
+      },
+      {
+       "conf": 0.945,
+       "text": "ing you",
+       "y": 1158
+      },
+      {
+       "conf": 0.92,
+       "text": "that's al",
+       "y": 1177
+      },
+      {
+       "conf": 0.517,
+       "text": "w",
+       "y": 1205
+      },
+      {
+       "conf": 0.971,
+       "text": "The World and Ideas of Ernst Freund",
+       "y": 1183
+      },
+      {
+       "conf": 0.923,
+       "text": "Kraines",
+       "y": 1307
+      },
+      {
+       "conf": 0.538,
+       "text": "Io luo ui do puins au san",
+       "y": 1585
+      },
+      {
+       "conf": 0.784,
+       "text": "701",
+       "y": 1617
+      },
+      {
+       "conf": 0.524,
+       "text": "spuy os asdn nim sods",
+       "y": 1624
+      },
+      {
+       "conf": 0.575,
+       "text": "on pue ojod ian sous soa / mop",
+       "y": 1672
+      },
+      {
+       "conf": 0.519,
+       "text": "Helokatiwahaftareb / eue f22 / sunw0a / oul oo umop is ou sayew pue so / pue oiqen bussaip ou wo lonsea dn- / Gonepunoy seus ous se aeyiou uo.",
+       "y": 1620
+      },
+      {
+       "conf": 0.508,
+       "text": "spepAW / An6opuq / ous uou ops a opis sanlasino io yoo",
+       "y": 1712
+      },
+      {
+       "conf": 0.678,
+       "text": "les",
+       "y": 1875
+      },
+      {
+       "conf": 0.927,
+       "text": "앤틱크리스탈 보석함",
+       "y": 2014
+      },
+      {
+       "conf": 0.915,
+       "text": "10 x 12 cm",
+       "y": 2077
+      }
+     ],
+     "y0": 8514,
+     "y1": 10676
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.993,
+       "text": "ANJ SHOP",
+       "y": 101
+      }
+     ],
+     "y0": 10676,
+     "y1": 11026
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 891950,
+   "height": 2226,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220519_43/16529240989500G5sY_JPEG/%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.979,
+       "text": "주문 전 확인해 주세요!",
+       "y": 157
+      },
+      {
+       "conf": 0.998,
+       "text": "NOTICE",
+       "y": 250
+      },
+      {
+       "conf": 0.97,
+       "text": "캔들 사용시 주의사항",
+       "y": 505
+      },
+      {
+       "conf": 0.973,
+       "text": "* 안제이는 천연 소이왁스를 사용하며,이러한 제품의 특성상",
+       "y": 602
+      },
+      {
+       "conf": 0.934,
+       "text": "연소시간이 타 왁스에비해 빠를 수있습니다.",
+       "y": 652
+      },
+      {
+       "conf": 0.974,
+       "text": "* 용기가 따로 없는 오브제 캔들은 꼭 촛농을 받쳐줄 소품위에 올린 후 사용해 주세요.",
+       "y": 746
+      },
+      {
+       "conf": 0.964,
+       "text": "* 캔들을 태우기전,심지를3mm 정도로 짧게 잘라주신 후사용해주세요.",
+       "y": 841
+      },
+      {
+       "conf": 0.987,
+       "text": "*불을 사용하는 캔들의 특성상,취침 혹은 부재중에 절대 사용하지 마세요.",
+       "y": 937
+      },
+      {
+       "conf": 0.988,
+       "text": "* 대용량 캔들 첫 연소시,표면 전체가 고르게 녹을 수 있도록2시간 이상 태워 녹여주세요.",
+       "y": 1035
+      },
+      {
+       "conf": 0.991,
+       "text": "교환/환불 불가사유 안내",
+       "y": 1179
+      },
+      {
+       "conf": 0.967,
+       "text": "* 안제이는 천연왁스를 사용하는 천연캔들입니다.",
+       "y": 1277
+      },
+      {
+       "conf": 0.979,
+       "text": "이러한 원료의 특성상 표면이 다소 매끄럽지 못하거나 작은 갈라짐,",
+       "y": 1327
+      },
+      {
+       "conf": 0.988,
+       "text": "수축현상이 발생할 수 있습니다.",
+       "y": 1377
+      },
+      {
+       "conf": 0.985,
+       "text": "* 주문 후 제작되는 핸드메이드 제품으로,모양 및 사이즈,컬러가 조금씩 차이 날 수 있습니다.",
+       "y": 1472
+      },
+      {
+       "conf": 0.971,
+       "text": "* 주문 제작 제품특성상,단순변심에 의한 교환/환불이 불가하니 신중한 구매 부탁드립니다.",
+       "y": 1567
+      }
+     ],
+     "y0": 0,
+     "y1": 1666
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "제품 누락/파손건",
+       "y": 52
+      },
+      {
+       "conf": 0.991,
+       "text": "택배수령시 상품이 누락,혹은 파손되어 도착한 경우,",
+       "y": 157
+      },
+      {
+       "conf": 0.987,
+       "text": "수령 후 24시간 내에패킹되어온 박스와 제품사진을 첨부하여 기재된 as번호로 문의해주세요.",
+       "y": 207
+      },
+      {
+       "conf": 0.976,
+       "text": "24시간 경과 후 파손/ 누락건은 악용되는 사례를 방지하기 위해 처리가 불가능합니다.",
+       "y": 256
+      }
+     ],
+     "y0": 1666,
+     "y1": 2226
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100242545:9403605734",
+ "links_sha256": "7cef28e5f17326f2c044224dd5a06e6bcf5a203b5b4dbbac74c304e612a7d35f",
+ "product_id": "9403605734",
+ "seconds": 10.1,
+ "skipped": []
+}

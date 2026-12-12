@@ -332,7 +332,11 @@ def _picks_one(kind: Mapping[str, Any], title: str, variant: str, siblings: Sequ
     if not found or re.search(r"세트|셋트|(?i:set)", title or ""):
         return False
     rest = re.sub(pattern, " ", title or "")
-    return re.search(match, rest) is None and len({s for s in siblings if s}) == int(found.group(1))
+    n = int(found.group(1))
+    # or N designs by the first option, each in a second one ("석고트레이 7종": 7 shapes x painted / unpainted, 14
+    # variants, 7528712042, 2026-12-12)
+    return re.search(match, rest) is None and n in (len({s for s in siblings if s}),
+                                                    len({s.split(" / ")[0] for s in siblings if s}))
 
 
 def _spec_says(kind: Mapping[str, Any], spec_rows: Sequence[Mapping[str, Any]] | None) -> bool:

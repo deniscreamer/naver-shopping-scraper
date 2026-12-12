@@ -1,0 +1,572 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 193467,
+   "height": 1312,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210329_127/1617025332259o5EUJ_JPEG/intro01.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "빛나는당신께",
+       "y": 168
+      },
+      {
+       "conf": 0.942,
+       "text": "빛을 선물합니다",
+       "y": 196
+      },
+      {
+       "conf": 0.808,
+       "text": "MY / CAN!",
+       "y": 415
+      },
+      {
+       "conf": 0.786,
+       "text": "YV",
+       "y": 496
+      },
+      {
+       "conf": 0.74,
+       "text": "1",
+       "y": 581
+      },
+      {
+       "conf": 0.98,
+       "text": "You are a very",
+       "y": 594
+      },
+      {
+       "conf": 0.982,
+       "text": "loving person",
+       "y": 621
+      },
+      {
+       "conf": 0.986,
+       "text": "NOTICE.",
+       "y": 878
+      },
+      {
+       "conf": 0.975,
+       "text": "주문전반드시읽어주세요",
+       "y": 904
+      },
+      {
+       "conf": 0.964,
+       "text": "-저희[디어마이캔들]은고객님의 주문이들어오면제작에들어가는",
+       "y": 965
+      },
+      {
+       "conf": 0.951,
+       "text": "핸드메이드오더제품입니다.",
+       "y": 996
+      },
+      {
+       "conf": 0.912,
+       "text": "-주문 확인 후1일~3일 정도의 상품 제작 기간이 필요합니다.(주말/공휴일 제외)",
+       "y": 1028
+      },
+      {
+       "conf": 0.939,
+       "text": "-주문제작상품으로교환및 반품이불가능한점양해 부탁드립니다.",
+       "y": 1057
+      },
+      {
+       "conf": 0.909,
+       "text": "-배송시의 파손 및불량 제품의경우문의 남겨 주시면 빠르게 처리해드리겠습니다.",
+       "y": 1088
+      }
+     ],
+     "y0": 0,
+     "y1": 1312
+    }
+   ],
+   "status": "read",
+   "width": 900
+  },
+  {
+   "bytes": 30930,
+   "height": 266,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210331_65/1617196645559CW26K_JPEG/intro.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "DEAR",
+       "y": 52
+      },
+      {
+       "conf": 1.0,
+       "text": "MY",
+       "y": 101
+      },
+      {
+       "conf": 0.998,
+       "text": "CANDLE",
+       "y": 151
+      }
+     ],
+     "y0": 0,
+     "y1": 266
+    }
+   ],
+   "status": "read",
+   "width": 900
+  },
+  {
+   "bytes": 118805,
+   "height": 603,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210406_214/1617715068681zjSNG_JPEG/sticker02.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "DEAR MY CANDLE",
+       "y": 94
+      },
+      {
+       "conf": 0.98,
+       "text": "DEAR MY CANDLE",
+       "y": 202
+      },
+      {
+       "conf": 0.992,
+       "text": "DEAR MY CANDLE",
+       "y": 492
+      }
+     ],
+     "y0": 0,
+     "y1": 603
+    }
+   ],
+   "status": "read",
+   "width": 960
+  },
+  {
+   "bytes": 280070,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220302_14/1646226974932FjGCT_JPEG/KakaoTalk_20220302_194956491_01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "diptyque",
+       "y": 169
+      },
+      {
+       "conf": 0.967,
+       "text": "parisse",
+       "y": 359
+      },
+      {
+       "conf": 0.856,
+       "text": "interior scent",
+       "y": 454
+      },
+      {
+       "conf": 0.999,
+       "text": "pa",
+       "y": 497
+      },
+      {
+       "conf": 0.992,
+       "text": "pancake",
+       "y": 593
+      },
+      {
+       "conf": 0.59,
+       "text": "JELLO Rudding / for gely ithdayy",
+       "y": 843
+      },
+      {
+       "conf": 0.559,
+       "text": "TAPIOCA PARTY TREAT / CAND)",
+       "y": 979
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 961
+  },
+  {
+   "bytes": 309709,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220302_101/1646227109402IoMXU_JPEG/KakaoTalk_20220302_194956491.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.981,
+       "text": "To decline is to accept the",
+       "y": 0
+      },
+      {
+       "conf": 0.949,
+       "text": "Are you nearer to your port today than you were yesterday? / Yes,you must be a litle nearer to some port or other,",
+       "y": 6
+      },
+      {
+       "conf": 0.949,
+       "text": "\"Let's run through the rain !\"She repeated. / for since your ship was launched upon the sea of life, / you have never been still for a single moment- the sea",
+       "y": 34
+      },
+      {
+       "conf": 0.939,
+       "text": "We allstood there under the awning and just inside the door / there can be no pause until you come into port. / is too deep; you could not find an anchorage if you would;",
+       "y": 59
+      },
+      {
+       "conf": 0.939,
+       "text": "of the Wal-Mart. We waited,some patiently,othersimitated / because nature messed up their hurried day. I am always",
+       "y": 79
+      },
+      {
+       "conf": 0.957,
+       "text": "he heavens washing away the dirt and dust of the world. / mesmerized by rainfall.I get lost in the sound and sight oft / She had been shopping with her Mom in Wal-Mart. / Run Through the Rain",
+       "y": 104
+      },
+      {
+       "conf": 0.974,
+       "text": "Memories of running, splashing so carefree as a child come",
+       "y": 142
+      },
+      {
+       "conf": 0.996,
+       "text": "diptyque",
+       "y": 505
+      },
+      {
+       "conf": 0.727,
+       "text": "BA / basics",
+       "y": 536
+      },
+      {
+       "conf": 0.95,
+       "text": "pariss / of",
+       "y": 616
+      },
+      {
+       "conf": 0.995,
+       "text": "pancak",
+       "y": 658
+      },
+      {
+       "conf": 0.928,
+       "text": "arfum d'interieur",
+       "y": 709
+      },
+      {
+       "conf": 0.879,
+       "text": "brporatlon same.d offl / pancake company",
+       "y": 722
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 961
+  },
+  {
+   "bytes": 339961,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220302_59/1646227123046VNNs4_JPEG/KakaoTalk_20220302_195033606_27.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.976,
+       "text": "RA7",
+       "y": 11
+      },
+      {
+       "conf": 0.979,
+       "text": "t, tout sur le ticket au Musée de la Publicité.",
+       "y": 315
+      },
+      {
+       "conf": 0.99,
+       "text": "ars au 30 Avril-18,rue de Paradis - 75010 PARIS.",
+       "y": 357
+      },
+      {
+       "conf": 0.996,
+       "text": "basics",
+       "y": 650
+      },
+      {
+       "conf": 0.877,
+       "text": "of",
+       "y": 704
+      },
+      {
+       "conf": 0.994,
+       "text": "pancake",
+       "y": 716
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 961
+  },
+  {
+   "bytes": 373878,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220302_264/1646227150050lST7h_JPEG/KakaoTalk_20220122_012244753_06.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.894,
+       "text": "The enginee started tying to lure her up to his fat. Sher",
+       "y": 0
+      },
+      {
+       "conf": 0.824,
+       "text": "Afer herusua stand-uplunchin thekitchenshe set",
+       "y": 22
+      },
+      {
+       "conf": 0.864,
+       "text": "was just before two. / As she approached his house, she could fee her l",
+       "y": 49
+      },
+      {
+       "conf": 0.907,
+       "text": "ing down of their own accord. / But then it occurred to her that she was actuall",
+       "y": 72
+      },
+      {
+       "conf": 0.769,
+       "text": "to him by Tomas. Hadn't he old her time and as / and sexuality had nothing in common? Well, sh",
+       "y": 90
+      },
+      {
+       "conf": 0.607,
+       "text": "ewcnteSecoulda / say,\"I understand you. I now what you want.",
+       "y": 117
+      },
+      {
+       "conf": 0.655,
+       "text": "evenYous whenyp the / Yes,all she was doing wasfollowing Tomas",
+       "y": 144
+      },
+      {
+       "conf": 0.871,
+       "text": "long enough to feelwhatitwas like to reach the / She wouln't stay long: long enough for a",
+       "y": 170
+      },
+      {
+       "conf": 0.675,
+       "text": "Gneate t V / indeliyShewouphherboduptothebe / tn thereforaentas athestak,and then",
+       "y": 192
+      },
+      {
+       "conf": 0.612,
+       "text": "nginceteoputhsroune,shewoul / said to the man with the rife on Petrin Hl,t",
+       "y": 217
+      },
+      {
+       "conf": 0.598,
+       "text": "HAYY / chokce.\" / Whremwer",
+       "y": 249
+      },
+      {
+       "conf": 0.626,
+       "text": "ne voie wntourchoiceIando",
+       "y": 265
+      },
+      {
+       "conf": 0.926,
+       "text": "Volume 2 / haven't the right.\" / And she would tun her face to the bark of the tre",
+       "y": 287
+      },
+      {
+       "conf": 0.964,
+       "text": "19-s0-195 / burst into tears.",
+       "y": 305
+      },
+      {
+       "conf": 0.784,
+       "text": "IES ar",
+       "y": 326
+      },
+      {
+       "conf": 0.851,
+       "text": "chat's mot / morning.",
+       "y": 364
+      },
+      {
+       "conf": 0.891,
+       "text": "ut her Mom's arm.",
+       "y": 371
+      },
+      {
+       "conf": 0.953,
+       "text": "moments of our existence. We are not at rest;",
+       "y": 422
+      },
+      {
+       "conf": 0.958,
+       "text": "ajoumey, Our life is a movement,",
+       "y": 434
+      },
+      {
+       "conf": 0.956,
+       "text": "rdency, a steady, ceaseless progress",
+       "y": 445
+      },
+      {
+       "conf": 0.962,
+       "text": "towards an unseen goal. We are gaining something, or",
+       "y": 453
+      },
+      {
+       "conf": 0.863,
+       "text": "losing something, every day Bven when our position and",
+       "y": 462
+      },
+      {
+       "conf": 0.978,
+       "text": "our character seem to remain precisely the same, they",
+       "y": 474
+      },
+      {
+       "conf": 0.961,
+       "text": "are changing, for the mere advance of time is a change.",
+       "y": 486
+      },
+      {
+       "conf": 0.969,
+       "text": "It is not the same thing to have a bare feld in",
+       "y": 513
+      },
+      {
+       "conf": 0.777,
+       "text": "Januay and in Juy, The season makes the difference. / The limitations that are childike in thechild are childish",
+       "y": 522
+      },
+      {
+       "conf": 0.933,
+       "text": "in the man.Everthing that we do is a step in one direction",
+       "y": 544
+      },
+      {
+       "conf": 0.901,
+       "text": "or another. Even the ailure to do something is in itself a",
+       "y": 552
+      },
+      {
+       "conf": 0.911,
+       "text": "deed I sets us forward or backward. The action of the",
+       "y": 563
+      },
+      {
+       "conf": 0.884,
+       "text": "To decline is to / ceptthe other alternativy",
+       "y": 590
+      },
+      {
+       "conf": 0.89,
+       "text": "Are you neare",
+       "y": 612
+      },
+      {
+       "conf": 0.85,
+       "text": "Yes, you m",
+       "y": 623
+      },
+      {
+       "conf": 0.752,
+       "text": "I hop / you",
+       "y": 657
+      },
+      {
+       "conf": 0.988,
+       "text": "laugh / ore.",
+       "y": 677
+      },
+      {
+       "conf": 0.985,
+       "text": "You / ill",
+       "y": 695
+      },
+      {
+       "conf": 0.951,
+       "text": "be ha / ier.",
+       "y": 718
+      },
+      {
+       "conf": 0.619,
+       "text": "CILULIANO",
+       "y": 810
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 961
+  },
+  {
+   "bytes": 16662,
+   "height": 80,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210403_204/1617459362264g7qAh_JPEG/information.jpg",
+   "reused": true,
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "INFORMATION",
+       "y": 13
+      }
+     ],
+     "y0": 0,
+     "y1": 80
+    }
+   ],
+   "status": "read",
+   "width": 960
+  }
+ ],
+ "key": "chouxcandles:naver:101058047:6364454499",
+ "links_sha256": "64681d917c4d869ab6ef9005c80ece1447a658b49e1869a5205764857cc27dd1",
+ "product_id": "6364454499",
+ "seconds": 6.8,
+ "skipped": []
+}

@@ -1,0 +1,564 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 2343206,
+   "height": 5003,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210305_122/1614923714601DAvt4_JPEG/01.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.994,
+       "text": "make my mood, An.j",
+       "y": 289
+      }
+     ],
+     "y0": 0,
+     "y1": 1814
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.542,
+       "text": "NOOINNBH",
+       "y": 754
+      },
+      {
+       "conf": 0.659,
+       "text": "1ㅅ8",
+       "y": 842
+      },
+      {
+       "conf": 0.569,
+       "text": "03Z",
+       "y": 884
+      },
+      {
+       "conf": 0.993,
+       "text": "클래식 플레이트",
+       "y": 1407
+      },
+      {
+       "conf": 0.99,
+       "text": "잔무늬와 투명한 유리의 클래식 감성,",
+       "y": 1554
+      }
+     ],
+     "y0": 1814,
+     "y1": 3632
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.989,
+       "text": "A BA",
+       "y": 662
+      },
+      {
+       "conf": 0.961,
+       "text": "BY HENRE",
+       "y": 709
+      }
+     ],
+     "y0": 3632,
+     "y1": 5003
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 5842819,
+   "height": 4921,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210305_297/1614923714709VmKtp_JPEG/02.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.938,
+       "text": "Olassie plate",
+       "y": 276
+      },
+      {
+       "conf": 0.549,
+       "text": "Wssulp / uma",
+       "y": 651
+      },
+      {
+       "conf": 0.965,
+       "text": "varius",
+       "y": 763
+      },
+      {
+       "conf": 0.959,
+       "text": "S",
+       "y": 785
+      },
+      {
+       "conf": 0.998,
+       "text": "NE",
+       "y": 821
+      },
+      {
+       "conf": 0.964,
+       "text": "B / your kids!",
+       "y": 1427
+      },
+      {
+       "conf": 0.806,
+       "text": "nb 'os pip",
+       "y": 1676
+      },
+      {
+       "conf": 0.846,
+       "text": "ppising",
+       "y": 1723
+      },
+      {
+       "conf": 0.538,
+       "text": "unt",
+       "y": 1734
+      }
+     ],
+     "y0": 0,
+     "y1": 1880
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.848,
+       "text": "ppising",
+       "y": 5
+      },
+      {
+       "conf": 0.579,
+       "text": "uny / 40",
+       "y": 15
+      }
+     ],
+     "y0": 1720,
+     "y1": 3878
+    },
+    {
+     "rows": [],
+     "y0": 3878,
+     "y1": 4921
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3100219,
+   "height": 5333,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210305_253/1614923714635xsoyL_JPEG/03.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.94,
+       "text": "볼수록예쁜,",
+       "y": 476
+      },
+      {
+       "conf": 0.993,
+       "text": "잔잔한 클래식 패턴",
+       "y": 578
+      }
+     ],
+     "y0": 0,
+     "y1": 1421
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.551,
+       "text": "T",
+       "y": 765
+      }
+     ],
+     "y0": 1421,
+     "y1": 3142
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "투명한 유리와 패턴 조화가 너무 예쁜 플레이트입니다.",
+       "y": 149
+      },
+      {
+       "conf": 0.942,
+       "text": "지름15 cm의 적당한 크기로,",
+       "y": 290
+      },
+      {
+       "conf": 0.982,
+       "text": "인센스,캔들,악세사리 등 다양한 아이템들을",
+       "y": 366
+      },
+      {
+       "conf": 0.977,
+       "text": "더욱 무드있게 만들어줄 아이템입니다.",
+       "y": 439
+      },
+      {
+       "conf": 0.968,
+       "text": "함께 디피된 소품들 모두 안제이에서 둘러보세요3",
+       "y": 581
+      }
+     ],
+     "y0": 3142,
+     "y1": 5022
+    },
+    {
+     "rows": [],
+     "y0": 4862,
+     "y1": 5333
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3218959,
+   "height": 4795,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210305_270/1614923714945g1cR9_JPEG/04.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "mood,",
+       "y": 454
+      },
+      {
+       "conf": 0.913,
+       "text": "An.",
+       "y": 635
+      },
+      {
+       "conf": 0.899,
+       "text": "B A / B A",
+       "y": 1582
+      },
+      {
+       "conf": 0.58,
+       "text": "A / HENRE",
+       "y": 1661
+      }
+     ],
+     "y0": 0,
+     "y1": 2005
+    },
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "then",
+       "y": 1190
+      },
+      {
+       "conf": 0.854,
+       "text": "ie roo",
+       "y": 1212
+      },
+      {
+       "conf": 0.976,
+       "text": "ains",
+       "y": 1228
+      },
+      {
+       "conf": 0.932,
+       "text": "Vhen t",
+       "y": 1240
+      },
+      {
+       "conf": 0.952,
+       "text": "the po",
+       "y": 1252
+      },
+      {
+       "conf": 0.995,
+       "text": "sidered",
+       "y": 1269
+      },
+      {
+       "conf": 0.702,
+       "text": "der word",
+       "y": 1287
+      },
+      {
+       "conf": 0.899,
+       "text": "B A R E Y",
+       "y": 1644
+      },
+      {
+       "conf": 0.997,
+       "text": "ON",
+       "y": 1752
+      }
+     ],
+     "y0": 2005,
+     "y1": 3866
+    },
+    {
+     "rows": [],
+     "y0": 3866,
+     "y1": 4795
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3618792,
+   "height": 4552,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210305_131/1614923714663dnPHx_JPEG/05.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.987,
+       "text": "다양한 소품과 함께 꾸미는",
+       "y": 681
+      },
+      {
+       "conf": 0.983,
+       "text": "나만의 감성공간,",
+       "y": 768
+      },
+      {
+       "conf": 0.738,
+       "text": "B A RB F P I 3O R E Y",
+       "y": 1709
+      },
+      {
+       "conf": 0.532,
+       "text": "Na",
+       "y": 1741
+      },
+      {
+       "conf": 0.76,
+       "text": "NEWS / REALIZED / NDON",
+       "y": 1763
+      }
+     ],
+     "y0": 0,
+     "y1": 2102
+    },
+    {
+     "rows": [],
+     "y0": 2102,
+     "y1": 4144
+    },
+    {
+     "rows": [],
+     "y0": 4144,
+     "y1": 4552
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2205116,
+   "height": 3783,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210305_99/1614923714644j6wfS_JPEG/06.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 1.0,
+       "text": "Instagram",
+       "y": 1014
+      },
+      {
+       "conf": 0.917,
+       "text": "@ an.j_shop",
+       "y": 1140
+      },
+      {
+       "conf": 0.997,
+       "text": "을팔로우하시면",
+       "y": 1193
+      },
+      {
+       "conf": 0.985,
+       "text": "가장 빠른 신상 소식 및",
+       "y": 1242
+      },
+      {
+       "conf": 0.957,
+       "text": "이벤트 확인이가능합니다''",
+       "y": 1292
+      },
+      {
+       "conf": 0.956,
+       "text": "B A R B E R A B A R",
+       "y": 1527
+      },
+      {
+       "conf": 0.973,
+       "text": "REALIZED BY HENREDON",
+       "y": 1591
+      }
+     ],
+     "y0": 0,
+     "y1": 2100
+    },
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "안제이 페이지에방문하셔서",
+       "y": 862
+      },
+      {
+       "conf": 0.997,
+       "text": "함께 데코할 소품도 둘러보세요",
+       "y": 925
+      },
+      {
+       "conf": 0.952,
+       "text": "나만의 무드를 만드는 소품삽,",
+       "y": 982
+      },
+      {
+       "conf": 0.961,
+       "text": "makemy mood, 안제이",
+       "y": 1042
+      }
+     ],
+     "y0": 2100,
+     "y1": 3783
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 295195,
+   "height": 1693,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210222_239/1613984912323V3BeA_JPEG/%EC%A3%BC%EB%AC%B8%EC%A0%84%ED%99%95%EC%9D%B8%EC%82%AC%ED%95%AD.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.947,
+       "text": "make my mood, An.j",
+       "y": 317
+      },
+      {
+       "conf": 0.978,
+       "text": "캔들 주문 전 꼭 확인해주세요.",
+       "y": 521
+      },
+      {
+       "conf": 0.999,
+       "text": "천연캔들",
+       "y": 653
+      },
+      {
+       "conf": 0.933,
+       "text": "안제이는 천연 소이 왁스를 사용합니다.",
+       "y": 714
+      },
+      {
+       "conf": 0.941,
+       "text": "천연확스 특성상,환경에 따라표면이 매끄럽지 못하거나 수축현상",
+       "y": 761
+      },
+      {
+       "conf": 0.896,
+       "text": "작은 크랙 혹은 이슬맺힘 현상이 있을 수 있습니다.",
+       "y": 805
+      },
+      {
+       "conf": 0.926,
+       "text": "이는 자연스러운 현상으로불량이 아니며,환불이나 반품의 사유가 되지 않습니다.",
+       "y": 847
+      },
+      {
+       "conf": 1.0,
+       "text": "배송기간",
+       "y": 1018
+      },
+      {
+       "conf": 0.912,
+       "text": "안제이의 캔들은모두 주문 후 바로 제작되는 핸드메이드상품입니다.",
+       "y": 1088
+      },
+      {
+       "conf": 0.905,
+       "text": "주문량에따라 주문 후 발송까지(주말 및 공휴일 제외)",
+       "y": 1131
+      },
+      {
+       "conf": 0.969,
+       "text": "2-4일 정도 소요될 수 있습니다.",
+       "y": 1177
+      },
+      {
+       "conf": 0.999,
+       "text": "교환/반품",
+       "y": 1321
+      },
+      {
+       "conf": 0.904,
+       "text": "주문 후 제작되는 오더메이드 제품으로 주문후 취소가 불가할 수 있으니",
+       "y": 1380
+      },
+      {
+       "conf": 0.938,
+       "text": "신중한 구매 부탁드리며,단순변심으로 인한교환/환불은불가합니다.",
+       "y": 1426
+      },
+      {
+       "conf": 0.921,
+       "text": "받아보신 제품에 이상이 있거나 파손된 경우,",
+       "y": 1467
+      },
+      {
+       "conf": 0.947,
+       "text": "수령 후24시간 이내 기재된a/s 연락처로 연락부탁드립니다.",
+       "y": 1514
+      },
+      {
+       "conf": 0.899,
+       "text": "수령 후24시간이후 파손 및 누락건은 추후 처리가 어려울 수 있습니다.",
+       "y": 1558
+      }
+     ],
+     "y0": 0,
+     "y1": 1693
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100242545:5435188093",
+ "links_sha256": "07e1e088d402d5b84e1e3fab441c3322b5911b2ca60fc3a2ecd6c77f33b58e09",
+ "product_id": "5435188093",
+ "seconds": 15.2,
+ "skipped": []
+}
