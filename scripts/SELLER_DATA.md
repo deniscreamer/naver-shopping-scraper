@@ -376,6 +376,8 @@ Code: `transform.options_and_variants`.
   - "N종" with one shape a variant in a second option (7 shapes x painted / unpainted) is one shape of N, not a set
     (pick_one by the first option); its title says no "7 pcs": a correction row, like "4종" read "4 pcs";
   - Offord (오포드, store offord, legal name 오포드(offord)) was spelled Opod by the model: the live brand entry.
+  - Dear My Candle's option "티라이트SET구매(티라이트4개/향X)" is one holder with four tealights: in a holder
+    category a count after a candle word is no pack (package_measures.PACK_NOT_CONSUMABLES).
 - The Home Scents pilot of 30 (2026-12-11, job chouxcandles-50003356-20261211T103850Z; fixtures in
   `fixtures/candle_collected/` and `candle_ocr/`):
   - a seller's pick badge on a value, "화이트 선샤인(V's pick)" (OPTATUM 8719908880, 9385718381) -> 화이트 선샤인

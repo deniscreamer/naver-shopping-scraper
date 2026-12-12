@@ -1455,3 +1455,13 @@ def test_the_candle_accessories_kinds_after_the_pilot_of_30():
     assert kind("크림 세라믹 테이퍼 촛대 캔들홀더 받침 미니 도자기") == "taper_holder"
     ceramic = next(k for k in row["kinds"] if k["kind"] == "ceramic")
     assert ceramic["fields"]["package_height_mm"]["central"] == 100
+
+
+def test_a_holders_option_counting_its_tealights_is_no_pack():
+    """5888042117 (2026-12-12): "티라이트SET구매(티라이트4개/향X)" is one holder with four tealights; a candle row
+    (50003353) still counts its tealights."""
+    from package_measures import load_table, pack_count
+    rows = {r["category_id"]: r for r in load_table()["rows"]}
+    assert pack_count(rows["50003354"], "티라이트 램프캔들홀더", "화이트 / 티라이트SET구매(티라이트4개/향X)") is None
+    assert pack_count(rows["50003354"], "캔들 홀더", "캔들 홀더 2개 세트") == (2, "variant 2개 세트")
+    assert pack_count(rows["50003353"], "티라이트 캔들", "티라이트 4개입")[0] == 4

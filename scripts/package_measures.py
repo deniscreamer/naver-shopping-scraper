@@ -587,6 +587,13 @@ def _pack_in(text: str, unit: str, variant: bool, words: Sequence[str] = ()) -> 
     return None
 
 
+# a holder's option counting the candles that come with it is no pack of holders (2026-12-12, the Candle
+# Accessories review: Dear My Candle 5888042117 "티라이트SET구매(티라이트4개/향X)", one lamp holder and four tealights,
+# was boxed and priced as four holders)
+PACK_NOT_CONSUMABLES = frozenset({"50003354"})
+PACK_CONSUMABLE = re.compile(r"(?:티라이트|양초|캔들|심지|(?<![가-힣])초)\s*\d{1,3}\s*(?:개입|개|ea|p)", re.I)
+
+
 def pack_count(row: Mapping[str, Any] | None, title: str | None,
                variant_name: str | None, alone: bool = False) -> tuple[int, str] | None:
     """How many of the item one order of this variant sells -> (n, "title 1+1" | "variant 2개입"), None: no count
@@ -596,6 +603,8 @@ def pack_count(row: Mapping[str, Any] | None, title: str | None,
     product sells this one variant only; then the row's PACK_ALONE_WORDS read the title too (2026-12-11, home scents:
     "종이 방향제 2개")."""
     unit, words = row_unit(row), pack_words(row)
+    if row is not None and str(row.get("category_id")) in PACK_NOT_CONSUMABLES:
+        variant_name = PACK_CONSUMABLE.sub(" ", variant_name or "")
     own = _pack_in(variant_name or "", unit, True, words)
     if own:
         return own[0], f"variant {own[1]}"
