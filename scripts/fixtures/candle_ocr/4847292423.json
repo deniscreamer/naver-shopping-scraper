@@ -1,0 +1,1514 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 55341,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_228/1772545628992WpKma_PNG/106675901721322492_735969838.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "siwolhyang",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "HANDMADE SCENTED / CANDLE",
+       "y": 290
+      },
+      {
+       "conf": 0.99,
+       "text": "our / motto / is to / present you a 1 / fragrant day.",
+       "y": 378
+      },
+      {
+       "conf": 0.945,
+       "text": "we make / handmade / scented  / candles",
+       "y": 408
+      },
+      {
+       "conf": 0.846,
+       "text": "with natural / wax  / and / high / quality / fragrance oil.",
+       "y": 441
+      },
+      {
+       "conf": 0.958,
+       "text": "SINCE 2018",
+       "y": 525
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 2663887,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_7/1772545629008DntBm_PNG/106675901836877355_1183761184.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "siwolhyang",
+       "y": 213
+      },
+      {
+       "conf": 0.952,
+       "text": "콩에서 추출한 식물성 원료 소이왁스(NO 파라핀)",
+       "y": 644
+      },
+      {
+       "conf": 0.977,
+       "text": "벌집에서추출한 비즈(밀랍)왁스",
+       "y": 769
+      },
+      {
+       "conf": 0.974,
+       "text": "프리미엄 향수에 쓰이는 높은 등급의 고급",
+       "y": 901
+      },
+      {
+       "conf": 0.962,
+       "text": "프래그런스오일(프탈레이트 FREE)",
+       "y": 957
+      },
+      {
+       "conf": 0.999,
+       "text": "안전기준 적합 확인을 완료한 믿을 수 있는 제품",
+       "y": 1085
+      },
+      {
+       "conf": 0.991,
+       "text": "왁스 최대치의 향료를 넣어 풍부한 발향",
+       "y": 1213
+      },
+      {
+       "conf": 0.971,
+       "text": "주문 후 즉시 제작하는1:1 오더메이드",
+       "y": 1343
+      },
+      {
+       "conf": 0.994,
+       "text": "모든 제품 추가 비용 없이 개별 선물포장",
+       "y": 1475
+      },
+      {
+       "conf": 0.902,
+       "text": "made sceny",
+       "y": 1743
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 366423,
+   "height": 1281,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200309_218/1583692327949hf7f6_JPEG/IMG_20200309_024522_019.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1281
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 275574,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200309_197/1583690644739Bdco3_JPEG/IMG_20200309_024116_117.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.83,
+       "text": "nteman of spirt combiened wih properry, / which",
+       "y": 293
+      },
+      {
+       "conf": 0.763,
+       "text": "strckhim,that he nlonger asked meifhemigh shakeh / me, but said be really must-and id.",
+       "y": 336
+      },
+      {
+       "conf": 0.868,
+       "text": "over and over agin to keep Joseph up to the mark(I don / We drank all the wine, and Me Pumblechook pled",
+       "y": 357
+      },
+      {
+       "conf": 0.765,
+       "text": "mylife,and cerainly afer havingkp is secret w",
+       "y": 398
+      },
+      {
+       "conf": 0.867,
+       "text": "mark me, his fortun' will be no common fortun' He s / tearfal smile that it was a singular thing to think of now",
+       "y": 421
+      },
+      {
+       "conf": 0.817,
+       "text": "there was somethingunwonted in thecondact of the / so too.Finally,I went out into the air,witha dimp",
+       "y": 441
+      },
+      {
+       "conf": 0.864,
+       "text": "found that t had slumberoualy / taken any account of the road.",
+       "y": 462
+      },
+      {
+       "conf": 0.794,
+       "text": "long way down the sunny street and was making",
+       "y": 495
+      },
+      {
+       "conf": 0.543,
+       "text": "ohNTt / whouttatabioyorpatMayno",
+       "y": 527
+      },
+      {
+       "conf": 0.785,
+       "text": "Well-wisher? May I?",
+       "y": 549
+      },
+      {
+       "conf": 0.83,
+       "text": "Weshookhandsfor thehundredth timeatleast,andbeo",
+       "y": 561
+      },
+      {
+       "conf": 0.613,
+       "text": "youngtofmyiheiiglon.",
+       "y": 572
+      },
+      {
+       "conf": 0.785,
+       "text": "crook in the road;and then I amed into a feld and fad al / under a hedge before I pursued my way home.",
+       "y": 593
+      },
+      {
+       "conf": 0.696,
+       "text": "Ende I posessedws adaped tomy new tdion.But, / Iad scnt lggge to ke whme to Londan,for lin",
+       "y": 615
+      },
+      {
+       "conf": 0.993,
+       "text": "145",
+       "y": 647
+      }
+     ],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 323255,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200421_151/1587463502601MlTI2_JPEG/IMG_20200421_184553_295.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 240049,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200309_287/1583690695212tw4QD_JPEG/IMG_20200309_024318_150.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.782,
+       "text": "Tl",
+       "y": 857
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 315475,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200309_246/1583690669077xkYHs_JPEG/IMG_20200309_024605_665.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 532318,
+   "height": 1305,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200309_252/1583690584464BPYxp_JPEG/IMG_20200309_025318_139.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.729,
+       "text": "_",
+       "y": 98
+      },
+      {
+       "conf": 0.589,
+       "text": "1",
+       "y": 221
+      },
+      {
+       "conf": 0.62,
+       "text": "_",
+       "y": 532
+      }
+     ],
+     "y0": 0,
+     "y1": 1305
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 275574,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200309_245/1583692698698xtC1F_JPEG/IMG_20200309_024116_117.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.83,
+       "text": "nteman of spirt combiened wih properry, / which",
+       "y": 293
+      },
+      {
+       "conf": 0.763,
+       "text": "strckhim,that he nlonger asked meifhemigh shakeh / me, but said be really must-and id.",
+       "y": 336
+      },
+      {
+       "conf": 0.868,
+       "text": "over and over agin to keep Joseph up to the mark(I don / We drank all the wine, and Me Pumblechook pled",
+       "y": 357
+      },
+      {
+       "conf": 0.765,
+       "text": "mylife,and cerainly afer havingkp is secret w",
+       "y": 398
+      },
+      {
+       "conf": 0.867,
+       "text": "mark me, his fortun' will be no common fortun' He s / tearfal smile that it was a singular thing to think of now",
+       "y": 421
+      },
+      {
+       "conf": 0.817,
+       "text": "there was somethingunwonted in thecondact of the / so too.Finally,I went out into the air,witha dimp",
+       "y": 441
+      },
+      {
+       "conf": 0.864,
+       "text": "found that t had slumberoualy / taken any account of the road.",
+       "y": 462
+      },
+      {
+       "conf": 0.794,
+       "text": "long way down the sunny street and was making",
+       "y": 495
+      },
+      {
+       "conf": 0.543,
+       "text": "ohNTt / whouttatabioyorpatMayno",
+       "y": 527
+      },
+      {
+       "conf": 0.785,
+       "text": "Well-wisher? May I?",
+       "y": 549
+      },
+      {
+       "conf": 0.83,
+       "text": "Weshookhandsfor thehundredth timeatleast,andbeo",
+       "y": 561
+      },
+      {
+       "conf": 0.613,
+       "text": "youngtofmyiheiiglon.",
+       "y": 572
+      },
+      {
+       "conf": 0.785,
+       "text": "crook in the road;and then I amed into a feld and fad al / under a hedge before I pursued my way home.",
+       "y": 593
+      },
+      {
+       "conf": 0.696,
+       "text": "Ende I posessedws adaped tomy new tdion.But, / Iad scnt lggge to ke whme to Londan,for lin",
+       "y": 615
+      },
+      {
+       "conf": 0.993,
+       "text": "145",
+       "y": 647
+      }
+     ],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 411008,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200309_176/1583692824869c0G4V_JPEG/IMG_20200309_024655_129.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 240049,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20200309_126/1583692728996oW1W1_JPEG/IMG_20200309_024318_150.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.782,
+       "text": "Tl",
+       "y": 857
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1439178,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_52/1772545947605tR5Ij_JPEG/tmp5859258757970776821.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.998,
+       "text": "hyang / siwolhyang / siwolhyang",
+       "y": 2
+      },
+      {
+       "conf": 0.956,
+       "text": "to is to present you a / Our motto is to present you a / Our motto is to present you",
+       "y": 98
+      },
+      {
+       "conf": 0.956,
+       "text": "day. We make handmade / fragrant day. We make handmade / fragrant day. We make hand",
+       "y": 119
+      },
+      {
+       "conf": 0.958,
+       "text": "candles with natural soy / scented candles with natural soy / scented candles with natural",
+       "y": 137
+      },
+      {
+       "conf": 0.964,
+       "text": "high quality fragrance oil. / wax and high quality fragrance oil. / wax and high quality fragran",
+       "y": 153
+      },
+      {
+       "conf": 0.996,
+       "text": "olhyang / siwolhyang",
+       "y": 383
+      },
+      {
+       "conf": 0.999,
+       "text": "siwolhyang",
+       "y": 414
+      },
+      {
+       "conf": 0.931,
+       "text": "motto is to present you a / Our motto is to present you a",
+       "y": 470
+      },
+      {
+       "conf": 0.937,
+       "text": "ant day. We make handmade / fragrant day. We make handmade",
+       "y": 488
+      },
+      {
+       "conf": 0.959,
+       "text": "ted candles with natural soy / Our motto is to present you a",
+       "y": 501
+      },
+      {
+       "conf": 0.952,
+       "text": "scented candles with natural soy / fragrant day. We make handme",
+       "y": 519
+      },
+      {
+       "conf": 0.95,
+       "text": "and high quality fragrance oil. / wax and high quality fragrance oil. / scented candles with natural se",
+       "y": 526
+      },
+      {
+       "conf": 0.976,
+       "text": "wax and high quality fragrance",
+       "y": 558
+      },
+      {
+       "conf": 0.999,
+       "text": "siwolhyang / siwolhyang / siwolhyang",
+       "y": 735
+      },
+      {
+       "conf": 0.962,
+       "text": "Our motto is to present you a / Our motto is to present you a",
+       "y": 823
+      },
+      {
+       "conf": 0.94,
+       "text": "Our motto is to present you a / fragrant day. We make handmade",
+       "y": 834
+      },
+      {
+       "conf": 0.951,
+       "text": "fragrant day. We make handmade / fragrant day. We make handm",
+       "y": 845
+      },
+      {
+       "conf": 0.955,
+       "text": "scented candles with natural soy / scented candles with natural s",
+       "y": 861
+      },
+      {
+       "conf": 0.966,
+       "text": "scented candles with natural soy / wax and high quality fragrance oil.",
+       "y": 870
+      },
+      {
+       "conf": 0.954,
+       "text": "wax and high quality fragrance oil. / wax and high quality fragrance",
+       "y": 883
+      },
+      {
+       "conf": 0.968,
+       "text": "siwolhyang / siwolhyang / siwolhyang",
+       "y": 1078
+      },
+      {
+       "conf": 0.951,
+       "text": "Our motto is to present you a / Our motto is to present you a / Our motto is to present you a",
+       "y": 1168
+      },
+      {
+       "conf": 0.974,
+       "text": "fragrant day. We make handmade / fragrant day. We make handmade / fragrant day. We make handmade",
+       "y": 1183
+      },
+      {
+       "conf": 0.967,
+       "text": "scented candles with natural soy / scented candles with natural soy / scented candles with natural soy",
+       "y": 1204
+      },
+      {
+       "conf": 0.937,
+       "text": "wax and high quality fragrance oil. / wax and high quality fragrance oil. / wax and high quality fragrance oil.",
+       "y": 1219
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1493574,
+   "height": 1600,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_33/1772545946623vfV3X_JPEG/tmp9112282366015053865.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.575,
+       "text": "^6",
+       "y": 258
+      },
+      {
+       "conf": 0.776,
+       "text": "e / traggant",
+       "y": 268
+      },
+      {
+       "conf": 0.713,
+       "text": "Your",
+       "y": 299
+      },
+      {
+       "conf": 0.532,
+       "text": "la",
+       "y": 403
+      },
+      {
+       "conf": 0.91,
+       "text": "Your day i",
+       "y": 415
+      },
+      {
+       "conf": 0.785,
+       "text": "Yout",
+       "y": 512
+      },
+      {
+       "conf": 0.994,
+       "text": "agrant",
+       "y": 568
+      },
+      {
+       "conf": 0.649,
+       "text": "46",
+       "y": 590
+      },
+      {
+       "conf": 0.773,
+       "text": "wolh / agrant / siwc",
+       "y": 600
+      },
+      {
+       "conf": 0.962,
+       "text": "Your day is",
+       "y": 618
+      },
+      {
+       "conf": 0.943,
+       "text": "Our mo",
+       "y": 686
+      },
+      {
+       "conf": 0.922,
+       "text": "siwolhyang / scented / fragrant",
+       "y": 705
+      },
+      {
+       "conf": 0.936,
+       "text": "wax and",
+       "y": 739
+      },
+      {
+       "conf": 0.923,
+       "text": "int you a",
+       "y": 765
+      },
+      {
+       "conf": 0.956,
+       "text": "fragrant / scented candles wit natural soy / Our motto is to pre / fragrance oil.",
+       "y": 790
+      },
+      {
+       "conf": 0.972,
+       "text": "Your day / fragrant day.",
+       "y": 829
+      },
+      {
+       "conf": 0.984,
+       "text": "wax and high quali",
+       "y": 849
+      },
+      {
+       "conf": 0.972,
+       "text": "siwolhyalg",
+       "y": 930
+      },
+      {
+       "conf": 0.956,
+       "text": "aake handmade / esent you a",
+       "y": 993
+      },
+      {
+       "conf": 0.902,
+       "text": "Our motto is to / we / th natural soy / fragrance oil.",
+       "y": 1028
+      },
+      {
+       "conf": 0.916,
+       "text": "1",
+       "y": 1083
+      },
+      {
+       "conf": 0.865,
+       "text": "fragrant day. / scented candles / ity / siwolhy",
+       "y": 1068
+      },
+      {
+       "conf": 0.932,
+       "text": "wax and high qu'",
+       "y": 1095
+      },
+      {
+       "conf": 0.901,
+       "text": "V",
+       "y": 1183
+      },
+      {
+       "conf": 0.909,
+       "text": "fragrant day. / candles",
+       "y": 1184
+      },
+      {
+       "conf": 0.878,
+       "text": "wax and high",
+       "y": 1211
+      },
+      {
+       "conf": 0.997,
+       "text": "siwolhyang",
+       "y": 1260
+      },
+      {
+       "conf": 0.829,
+       "text": "it you a",
+       "y": 1316
+      },
+      {
+       "conf": 0.89,
+       "text": "soy",
+       "y": 1350
+      },
+      {
+       "conf": 0.924,
+       "text": "We mal / magrance oil. / atural",
+       "y": 1355
+      },
+      {
+       "conf": 0.986,
+       "text": "with",
+       "y": 1381
+      },
+      {
+       "conf": 0.917,
+       "text": "wax and high qualioy / scented candles",
+       "y": 1396
+      },
+      {
+       "conf": 0.946,
+       "text": "siwolhyan5",
+       "y": 1500
+      },
+      {
+       "conf": 0.998,
+       "text": "dmade",
+       "y": 1563
+      }
+     ],
+     "y0": 0,
+     "y1": 1600
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1306677,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_237/1772545853833qB37B_PNG/106675901490839211_1270150402.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.996,
+       "text": "SCENT LIST",
+       "y": 60
+      },
+      {
+       "conf": 0.999,
+       "text": "유칼립투스",
+       "y": 144
+      },
+      {
+       "conf": 0.966,
+       "text": "Lemon, Floral Ozone Accord",
+       "y": 216
+      },
+      {
+       "conf": 0.984,
+       "text": "Lily,Cotton / Blossom, / Coumarin",
+       "y": 262
+      },
+      {
+       "conf": 0.963,
+       "text": "Oakmoss, / Eucalyptus, / Pine",
+       "y": 309
+      },
+      {
+       "conf": 0.912,
+       "text": "나무가 우거진 / 청명한숲 / 숲 속에 있는 것 같이",
+       "y": 352
+      },
+      {
+       "conf": 0.942,
+       "text": "기분을 맑고 상쾌하게 ㅎ / 해주는 향",
+       "y": 396
+      },
+      {
+       "conf": 0.999,
+       "text": "라임바질만다린",
+       "y": 478
+      },
+      {
+       "conf": 0.925,
+       "text": "Lime, / , Mandarin",
+       "y": 545
+      },
+      {
+       "conf": 0.999,
+       "text": "White / Thyme,Basil",
+       "y": 594
+      },
+      {
+       "conf": 0.988,
+       "text": "Oakmoss",
+       "y": 638
+      },
+      {
+       "conf": 0.988,
+       "text": "상큼한 라임과 / 만다린,독특한 바질향이",
+       "y": 684
+      },
+      {
+       "conf": 0.986,
+       "text": "어우러져 생기 넘치는 느낌의 시트러스 향",
+       "y": 727
+      },
+      {
+       "conf": 1.0,
+       "text": "잉글리쉬페어앤프리지아",
+       "y": 806
+      },
+      {
+       "conf": 0.983,
+       "text": "Pear, / Bergamot, Rose",
+       "y": 879
+      },
+      {
+       "conf": 0.961,
+       "text": "Oud, / Quince, Berry / Blossom",
+       "y": 925
+      },
+      {
+       "conf": 0.985,
+       "text": "Vetiver, Musk, Vanilla",
+       "y": 966
+      },
+      {
+       "conf": 0.994,
+       "text": "잘익은 / 배의 달달함과 프리지아의 / 싱그러운",
+       "y": 1011
+      },
+      {
+       "conf": 0.97,
+       "text": "플로럴 / 향이 / 조화를 이루는 깨끗한 향",
+       "y": 1062
+      },
+      {
+       "conf": 1.0,
+       "text": "피오니",
+       "y": 1137
+      },
+      {
+       "conf": 0.985,
+       "text": "White Citrus, Pink Peony",
+       "y": 1205
+      },
+      {
+       "conf": 0.969,
+       "text": "Muguet, Ylang, / Rose, Raspberry",
+       "y": 1254
+      },
+      {
+       "conf": 0.967,
+       "text": "Maple Leaves, / Balsam",
+       "y": 1299
+      },
+      {
+       "conf": 0.996,
+       "text": "소담한 / 핑크빛 / 작약을 / 연상시키는 은은하고",
+       "y": 1345
+      },
+      {
+       "conf": 0.998,
+       "text": "우아한 / 여성스러운 플로럴 향",
+       "y": 1390
+      },
+      {
+       "conf": 1.0,
+       "text": "화이트머스크",
+       "y": 1465
+      },
+      {
+       "conf": 0.949,
+       "text": "Lemon, White( / Orchid",
+       "y": 1537
+      },
+      {
+       "conf": 0.965,
+       "text": "Carnation, / Night Jasmine",
+       "y": 1585
+      },
+      {
+       "conf": 0.998,
+       "text": "Almond Blossom",
+       "y": 1629
+      },
+      {
+       "conf": 0.971,
+       "text": "Musk, Oakmoss",
+       "y": 1675
+      },
+      {
+       "conf": 0.87,
+       "text": "부드러운 / 머스크 형 / 향이 따뜻하고 포근한 느낌",
+       "y": 1719
+      },
+      {
+       "conf": 0.951,
+       "text": "을 주는 중성적인 / 파우더리 향",
+       "y": 1762
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 825939,
+   "height": 1080,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_38/1772545853833lXvce_PNG/106675902152897061_2068381986.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.957,
+       "text": "Package - box",
+       "y": 74
+      },
+      {
+       "conf": 0.687,
+       "text": "wiwolhyang",
+       "y": 162
+      },
+      {
+       "conf": 0.842,
+       "text": "siwolhyar",
+       "y": 276
+      },
+      {
+       "conf": 0.584,
+       "text": "언니 / 시월향 / Yrur tay is thegearl",
+       "y": 311
+      },
+      {
+       "conf": 0.714,
+       "text": "항상",
+       "y": 327
+      },
+      {
+       "conf": 0.686,
+       "text": "siwolhyang / xisothya",
+       "y": 367
+      },
+      {
+       "conf": 1.0,
+       "text": "기본 패키지는 선물박스 포장이에요",
+       "y": 554
+      },
+      {
+       "conf": 0.951,
+       "text": "Package - bag",
+       "y": 698
+      },
+      {
+       "conf": 0.947,
+       "text": "hyang",
+       "y": 764
+      },
+      {
+       "conf": 0.999,
+       "text": "필요하시면 추가상품에서",
+       "y": 768
+      },
+      {
+       "conf": 1.0,
+       "text": "구매해주세요",
+       "y": 819
+      },
+      {
+       "conf": 1.0,
+       "text": "종이봉투|종이쇼핑백",
+       "y": 925
+      },
+      {
+       "conf": 0.963,
+       "text": "12*22*6cm 18*23*9cm",
+       "y": 968
+      }
+     ],
+     "y0": 0,
+     "y1": 1080
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 411378,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_208/177254585382918aFW_PNG/106675902612629921_360463241.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.949,
+       "text": "안전기준 / 안전확인대상생활화학제품 표시사항",
+       "y": 53
+      },
+      {
+       "conf": 0.994,
+       "text": "확인",
+       "y": 67
+      },
+      {
+       "conf": 0.949,
+       "text": "신고번호: HB21-26-1472 품목: 초 용도: 방향용 제형: 연소형 제조연월:",
+       "y": 213
+      },
+      {
+       "conf": 0.989,
+       "text": "별도표기 중량:상세페이지참고 제조자,주소,연락처:시월향,경기도 고양시",
+       "y": 254
+      },
+      {
+       "conf": 0.98,
+       "text": "일산동구 백석로 119 백송마을 211동 1502호,010-7340-6066",
+       "y": 297
+      },
+      {
+       "conf": 0.993,
+       "text": "제품명:시월향 소이캔들(유칼립투스)",
+       "y": 380
+      },
+      {
+       "conf": 0.994,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 422
+      },
+      {
+       "conf": 0.987,
+       "text": "알레르기물질 리모넷,벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 465
+      },
+      {
+       "conf": 0.998,
+       "text": "기타물질1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 507
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 546
+      },
+      {
+       "conf": 0.999,
+       "text": "제품명:시월향 소이캔들(라임바질)",
+       "y": 629
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 674
+      },
+      {
+       "conf": 0.998,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,알파-이소",
+       "y": 717
+      },
+      {
+       "conf": 0.999,
+       "text": "메칠이오논,하이드록시시트로넬알,헥실신남알",
+       "y": 758
+      },
+      {
+       "conf": 0.965,
+       "text": "제품명:시월향 소이캔들(잉글리쉬)",
+       "y": 842
+      },
+      {
+       "conf": 0.992,
+       "text": "사용물질:주요물질 소이왁스,향료(부틸페닐메칠프로피오날 등)",
+       "y": 882
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 부틸페닐메칠프로피오날",
+       "y": 927
+      },
+      {
+       "conf": 0.979,
+       "text": "제품명:시월향 소이캔들(피오니)",
+       "y": 1010
+      },
+      {
+       "conf": 0.994,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 1052
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,이소유제놀,",
+       "y": 1093
+      },
+      {
+       "conf": 0.999,
+       "text": "제라니올",
+       "y": 1133
+      },
+      {
+       "conf": 0.999,
+       "text": "제품명:시월향 소이캔들(머스크)",
+       "y": 1218
+      },
+      {
+       "conf": 0.993,
+       "text": "사용물질:주요물질 소이왁스,향료(벤질벤조에이트 등)",
+       "y": 1262
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 1305
+      },
+      {
+       "conf": 0.988,
+       "text": "기타물질 1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 1346
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 1386
+      },
+      {
+       "conf": 0.995,
+       "text": "제품명:시월향 필라캔들(유칼립투스)",
+       "y": 1472
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 1512
+      },
+      {
+       "conf": 0.986,
+       "text": "알레르기물질:리모넷,벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 1555
+      },
+      {
+       "conf": 0.994,
+       "text": "기타물질:1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 1600
+      },
+      {
+       "conf": 0.998,
+       "text": "[g]-2-벤조피란",
+       "y": 1638
+      },
+      {
+       "conf": 0.988,
+       "text": "제품명:시월향 필라캔들(라임바질)",
+       "y": 1724
+      },
+      {
+       "conf": 0.988,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 1766
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,알파-이소",
+       "y": 1809
+      },
+      {
+       "conf": 0.999,
+       "text": "메칠이오논,하이드록시시트로넬알,헥실신남알",
+       "y": 1849
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 425726,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_105/17725458538201pBuB_PNG/106675902408208844_2115915129.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "제품명:시월향 필라캔들(잉글리쉬)",
+       "y": 29
+      },
+      {
+       "conf": 0.99,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(부틸페닐메칠프로피오",
+       "y": 69
+      },
+      {
+       "conf": 0.998,
+       "text": "날등)",
+       "y": 109
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 부틸페닐메칠프로피오날",
+       "y": 153
+      },
+      {
+       "conf": 0.963,
+       "text": "제품명:시월향 필라캔들(피오니)",
+       "y": 237
+      },
+      {
+       "conf": 0.993,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 277
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 리날로올,벤질벤조에이트,부틸페닐메칠프로피오날,이소유제놀,",
+       "y": 320
+      },
+      {
+       "conf": 0.999,
+       "text": "제라니올",
+       "y": 360
+      },
+      {
+       "conf": 0.967,
+       "text": "제품명:시월향 필라캔들(머스크)",
+       "y": 447
+      },
+      {
+       "conf": 0.991,
+       "text": "사용물질:주요물질 왁스(식물성왁스 등),비즈왁스,향료(벤질벤조에이트 등)",
+       "y": 488
+      },
+      {
+       "conf": 0.999,
+       "text": "알레르기물질 벤질벤조에이트,부틸페닐메칠프로피오날",
+       "y": 533
+      },
+      {
+       "conf": 0.998,
+       "text": "기타물질1,3,4,6,7,8-헥사하이드로-4,6,6,7,8,8-헥사메틸사이클로펜타",
+       "y": 574
+      },
+      {
+       "conf": 0.992,
+       "text": "[g]-2-벤조피란",
+       "y": 613
+      },
+      {
+       "conf": 1.0,
+       "text": "사용방법",
+       "y": 694
+      },
+      {
+       "conf": 0.952,
+       "text": "-심지를 5mm이하로 잘라 연소시켜 주시오.",
+       "y": 737
+      },
+      {
+       "conf": 0.992,
+       "text": "사용상 주의사항",
+       "y": 821
+      },
+      {
+       "conf": 0.963,
+       "text": "-불에 타지 않는 초 받침대를 사용하시오.",
+       "y": 865
+      },
+      {
+       "conf": 0.996,
+       "text": "-반려동물 및 어린이의 손이 닿지 않는 곳에 보관해 주시오.",
+       "y": 903
+      },
+      {
+       "conf": 0.959,
+       "text": "-용기를 던지거나 떨어뜨리지 마시오.",
+       "y": 949
+      },
+      {
+       "conf": 0.977,
+       "text": "-화재의 위험이 있으니 취침 및 부재시에는 반드시 불을 꺼주시오.",
+       "y": 990
+      },
+      {
+       "conf": 0.995,
+       "text": "-사용시 충분한 환기를 해주시고 용도 이외에는 사용하지 마시오.",
+       "y": 1029
+      },
+      {
+       "conf": 0.994,
+       "text": "피부가 민감하거나 손상된 사람은 제품을 장기간 접촉하지 않도록 주의하시오.",
+       "y": 1074
+      },
+      {
+       "conf": 1.0,
+       "text": "응급처치",
+       "y": 1155
+      },
+      {
+       "conf": 0.985,
+       "text": "-내용물을 먹거나 삼킨 경우 응급조치를 하고 즉시 의사와 상의하시오.",
+       "y": 1197
+      },
+      {
+       "conf": 0.996,
+       "text": "-피부자극 반응 또는 붉은 반점이 나타나면 의학적 조치를 받으시오.",
+       "y": 1241
+      },
+      {
+       "conf": 0.994,
+       "text": "연번 / 확인항목 / 단위 / 확인기준 / 확인결과 / 판정 / 비고",
+       "y": 1361
+      },
+      {
+       "conf": 0.918,
+       "text": "납(1) / mg/kg / 600 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1403
+      },
+      {
+       "conf": 1.0,
+       "text": "1",
+       "y": 1420
+      },
+      {
+       "conf": 0.995,
+       "text": "(함유)",
+       "y": 1430
+      },
+      {
+       "conf": 0.92,
+       "text": "2 / 폼알데하이드 / mg/kg / 12 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1462
+      },
+      {
+       "conf": 0.986,
+       "text": "(함유)",
+       "y": 1489
+      },
+      {
+       "conf": 0.909,
+       "text": "3 / 글리옥살 / mg/kg / 30 이하 / 불검출 / 적합 / 함량제한물질",
+       "y": 1520
+      },
+      {
+       "conf": 0.995,
+       "text": "(함유)",
+       "y": 1547
+      },
+      {
+       "conf": 0.944,
+       "text": "함유금지물질 / mg/kg / 비함유 / 비함유 / 적합 / 비함유·비사용",
+       "y": 1578
+      },
+      {
+       "conf": 0.991,
+       "text": "4 / 확약서제출",
+       "y": 1595
+      },
+      {
+       "conf": 0.959,
+       "text": "5 / 함량제한물질(사용물질) / 해당없음 / 해당없음 / 해당없음 / 비함유·비사용",
+       "y": 1636
+      },
+      {
+       "conf": 0.99,
+       "text": "확약서제출",
+       "y": 1660
+      },
+      {
+       "conf": 0.995,
+       "text": "[안전확인대상생활화학제품 안전기준 적합확인 완료]",
+       "y": 1726
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 194604,
+   "height": 908,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20260303_54/1772545853818q24ma_PNG/106675902737220613_1326425097.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "배송/교환/반품 안내",
+       "y": 37
+      },
+      {
+       "conf": 0.967,
+       "text": "소이캔들은 직사광선,온도나 습도 등 환경요인에 매우 민감합니다.캔들",
+       "y": 126
+      },
+      {
+       "conf": 0.983,
+       "text": "표면이 매끄럽지 않거나 수축 또는 갈라지거나 이슬이 맺히거나,용기와",
+       "y": 173
+      },
+      {
+       "conf": 0.993,
+       "text": "왁스 사이가 들뜨거나 캔들이 하얗게 변하는 등의 현상이 나타날 수 있습",
+       "y": 217
+      },
+      {
+       "conf": 0.972,
+       "text": "니다.또한 화이트 컬러 캔들의 경우 향료에 따라 시간이 지나면서 변색이",
+       "y": 263
+      },
+      {
+       "conf": 0.984,
+       "text": "될 수 있습니다.이런 점들은 불량이 아니라 보조제 등의 화학성분이 들어",
+       "y": 309
+      },
+      {
+       "conf": 0.988,
+       "text": "가지 않은 소이캔들의 자연스러운 특성이므로 참고해주세요.",
+       "y": 356
+      },
+      {
+       "conf": 0.997,
+       "text": "시월향 캔들은 주문 후 제작하는 오더메이드 방식으로 일반적으로 주문",
+       "y": 445
+      },
+      {
+       "conf": 0.957,
+       "text": "후 발송까지 약 3일 정도 소요됩니다(주말 및 공휴일 제외).",
+       "y": 491
+      },
+      {
+       "conf": 0.988,
+       "text": "대량주문은 제작시간이 더 소요되므로 필요하신 날로부터 최소한 2-3주",
+       "y": 541
+      },
+      {
+       "conf": 0.997,
+       "text": "전 여유있게 문의 및 주문 부탁드립니다.최대한 안전하고 빠르게 받아보",
+       "y": 586
+      },
+      {
+       "conf": 0.966,
+       "text": "실 수 있도록 노력하니 조금만 기다려주세요.",
+       "y": 628
+      },
+      {
+       "conf": 0.986,
+       "text": "제품 파손이나 오배송인 경우에는 제품을 받으신 즉시 연락주시면 빠르게",
+       "y": 678
+      },
+      {
+       "conf": 0.998,
+       "text": "처리 도와드리겠습니다.",
+       "y": 721
+      }
+     ],
+     "y0": 0,
+     "y1": 908
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  }
+ ],
+ "key": "chouxcandles:naver:100212142:4847292423",
+ "links_sha256": "94c5f9918a210acbe006e6fcc81932c7738c423045678be5d49d480769739333",
+ "product_id": "4847292423",
+ "seconds": 31.8,
+ "skipped": []
+}

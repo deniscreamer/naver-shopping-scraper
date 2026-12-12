@@ -2870,8 +2870,19 @@ def _packed_from_piece(ov: dict[str, Any], row: dict[str, Any], title: str, text
         # (a wax outside the vessel's limits: the code review 2026-12-09)
         jar_packing = block["kinds"][kind_name] if jar else packing
         own = prod.get("source") in ("source_stated", SOURCE, COMPOSED) and "value" in prod
+        if jar and kind_name == "seller_set" and set_found and (whole := _parts_sum(kind_name, title, t, texts, lines,
+                                                                                    set_found)) \
+                and whole[2] in ("count", "named") and not any(jar_measures.named_class(block, [p["name"]]) is not None
+                                                               or _VESSEL_PART.search(p["name"]) for p in whole[1]):
+            # every part weighed and none a vessel: no jar's set, whatever a set's colour name says ("세라믹 세트":
+            # Siwolhyang 4847292423's four wax shapes, 2026-12-12)
+            jar = False
         summed_set = _parts_sum(kind_name, title, t, texts, lines, set_found) \
-            if set_found and not packed and not jar and kind_name not in _SET_JARS else None
+            if set_found and not jar and kind_name not in _SET_JARS else None
+        # a "4p 세트" of four different shapes, each weighed ("기하학 오브제캔들 4p 세트": 무지개 85 + 계단 100 + 원형 125
+        # + 사각타원형 195, Siwolhyang 4847292423, 2026-12-12) is their sum; any other pack is its pieces' grid
+        if packed and not (summed_set and summed_set[2] == "count" and counted and len(summed_set[1]) == counted[0]):
+            summed_set = None
         if summed_set and lo <= summed_set[0] <= hi and (not own or summed_set[0] >= prod["value"]["max"]) \
                 and limits["package_weight_g"][0] <= round(summed_set[0] + set_packing) \
                 <= limits["package_weight_g"][1]:
@@ -3237,6 +3248,8 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
     counts = _off_count(ov, row, title, texts)
     # a piece category's size words name its sizes ("소 : 170", "Small" over "중량 : 약 50g"; 2026-12-10, the Sculptural
     # 100 review): description_measures.bind_weights(sizes=True); golf's S / M / L never do
+    if str(category_id) in CANDLE_SIZES:
+        facts = _shapes_as_weights(facts, ov, typed_lines)
     binding, bind_notes = _bound_weights(ov, facts, profile, row, title, sizes=str(category_id) in PIECE_G)
     for k, v in enumerate(ov["variants"]):
         if not v.get("package"):
@@ -3418,6 +3431,25 @@ def _holder_size_box(ov: dict[str, Any], lines: list[str], candle: bool = False,
                          "quote": size["quote"][:200],
                          "compared": {"value": f.get("central"), "source": "category_default", "confidence": 1}}
         v["package"] = pkg
+
+
+# a part named by its vessel, glued or not ("틴케이스캔들 / 약 75g": 9406377041's tin): its set stays a jar's set
+_VESSEL_PART = re.compile(r"틴|케이스|컵|글라스|유리|도자기|세라믹|(?<![a-z])(?:tin|jar|glass|cup)(?![a-z])", re.I)
+
+
+def _shapes_as_weights(facts: dict[str, Any], ov: dict[str, Any], typed_lines: list[str]) -> dict[str, Any]:
+    """A table of shapes, each its sides and grams, whose names are the variants' choices: each shape's weight its
+    variant's ("무지개 / 약 10.5*5.5*2.5cm / 약 85g" ... "사각타원형 / ... / 약 195g" over the options 무지개, 계단, 원형,
+    사각타원형: Siwolhyang 4847281235, 2026-12-12, sat on the pillar's 550 g default). Only with no weight read."""
+    if facts.get("product_weights"):
+        return facts
+    tables = set_parts(typed_lines, PIECE_G["50003353"])["tables"]
+    values = {_set_norm(o) for v in ov["variants"] for o in v.get("options_ko") or []}
+    named = [t for t in tables if len(t) >= 2 and all(_set_norm(p["name"]) in values for p in t)]
+    if len(named) != 1:
+        return facts
+    return {**facts, "product_weights": [{"from": "description_text", "row": 0, "quote": p["quote"], "g": p["g"]}
+                                         for p in named[0]]}
 
 
 # a weight under 20 g (2026-12-12, the Tapers pilot's weights: PIECE_G's floor went from 20 to 10 for a mini candle's

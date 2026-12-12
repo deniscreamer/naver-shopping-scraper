@@ -3693,3 +3693,19 @@ def test_a_set_s_parts_from_its_contents_line():
     assert transform._parts_sum("seller_set", "트리캔들 세트", "", [""], ["구성", "트리캔들 + 글라스돔"], found) is None
     assert transform._set_sources("", "", ["구성 : 웨딩캔들 (신랑+신부+박스포장)"]) == [["신랑", "신부", "박스포장"]]
     assert transform._set_sources("", "", ["구성 : 캔들 (대) + 받침"]) == [[": 캔들 (대)", "받침"]]   # unchanged
+
+
+def test_a_table_of_shapes_binds_each_shape_s_weight_to_its_variant():
+    """Siwolhyang 4847281235 (2026-12-12): "무지개 / 약 10.5*5.5*2.5cm / 약 85g" ... over the options 무지개, 계단,
+    원형, 사각타원형: each shape its own weight (was the pillar's 450 g default)."""
+    p = _choux_real("4847281235", paid=True)
+    got = {(v["options_ko"][0], v["package"]["product_weight_g"]["value"]["max"]) for v in p["product"]["variants"]}
+    assert got == {("무지개", 85), ("계단", 100), ("원형", 125), ("사각타원형", 195)}
+
+
+def test_a_4p_set_of_four_weighed_shapes_is_their_sum_whatever_its_colour_name():
+    """Siwolhyang 4847292423 (2026-12-12): "기하학 오브제캔들 4p 세트" of the four shapes, 85 + 100 + 125 + 195 g;
+    its "세라믹 세트" is a colour, no ceramic vessel."""
+    p = _choux_real("4847292423", paid=True)
+    assert {v["package"]["product_weight_g"]["value"]["max"] for v in p["product"]["variants"]} == {505}
+    assert transform._VESSEL_PART.search("틴케이스캔들") and not transform._VESSEL_PART.search("사각타원형")

@@ -370,6 +370,10 @@ Code: `transform.options_and_variants`.
   / 약 40g" beside "산타캔들 / 약 45g" (Siwolhyang 4688327844, 6010073181, 6010077500; never "(소)", "(2개)", "(100g)");
   "용량" over "캔들 각 약 60g" times the contents line's candles ("꼬마 눈사람캔들 + 동글 트리캔들 + 선물박스포장": 120 g,
   11088527517, 11084181140); a contents chain in brackets, "구성 : 웨딩캔들 (신랑+신부+박스포장)" (11626285975, 53 g).
+  Shapes (the run after the pilot, 2026-12-12): a table "무지개 / 약 10.5*5.5*2.5cm / 약 85g" ... whose names are the
+  variants' choices binds each its weight (4847281235, `transform._shapes_as_weights`; 5973087426, 8472675746 too); a
+  "4p 세트" of those four is their sum, 505 g, its "세라믹 세트" a colour, not a jar (4847292423), but a set with a part
+  named by its vessel ("틴케이스캔들 / 약 75g", 9406377041) stays a jar's set (`_VESSEL_PART`).
 - Tapers, Pillars & Tealights, the pilot of 30 (2026-12-12, job chouxcandles-50003353-20261212T112312Z, 29
   published as drafts, 1 not taken, 1 held: Allure Room 9755209294, a 2025 New Year design):
   - counts after the candle's word: Pepe Mood "티라이트 소이 캔들 6구 세트", Allure Room "티라이트 4구", Yankee
