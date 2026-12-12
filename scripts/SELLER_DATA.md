@@ -356,6 +356,18 @@ Code: `transform.options_and_variants`.
   - a collection's title names its first variant ("Tulip Glass Tealight Holder" over eight taper candlesticks): a
     title correction row naming the collection;
   - a seller's "occasional scratches, no free return" note on a regular listing is not the held clearance flaw.
+- Tapers, Pillars & Tealights, the pilot of 30 (2026-12-12, job chouxcandles-50003353-20261212T112312Z, 29
+  published as drafts, 1 not taken, 1 held: Allure Room 9755209294, a 2025 New Year design):
+  - counts after the candle's word: Pepe Mood "티라이트 소이 캔들 6구 세트", Allure Room "티라이트 4구", Yankee
+    "보티브캔들 3개 홀더 세트" and its scents "레몬 라벤더 X5" (pack words candle_n, times_n); Noo's "티라이트 2구 홀더" is
+    a holder's slots;
+  - Vermeer lists "Weight / 348 /579 /733 g" over Small / Medium / Tall, 2343650519 "WEIGHT : 350g /550g" over 소 / 대
+    (bound by size_order); Lyublyu's "M (2 x 11CM) /L (2 x 22CM)" and Vermeer's sizes are not bound yet (default boxes);
+  - Lumie's "글라스 필라 캔들" is a jar (the kind decides over the tapers source); Vermeer's 아워글라스 no glass;
+  - Dear My Candle offers a paid twist candle whose scent group is free ("트위스트캔들[1]/향"): left out;
+  - Offord's "🫶리뷰 이벤트🫶" (a tealight for a review) never shows on the site;
+  - titles fixed by hand: Lumie "(8900원)", Allure Room "4-Slot Tealight Holder" (a 4-pack of tealights), Lumie
+    "Scented" on unscented shapes, Vermeer's dropped "Pillar"; Pie Day (store pieday), not "Pai Day".
 - Tapers, Pillars & Tealights, the pilot of 5 (2026-12-12, job chouxcandles-50003353-20261212T104306Z): a
   tealight or a votive is a kind of its own (category_measures 49); Aronica writes a bag's count after a comma
   ("오일버너용 13g, 50개"): counted, up to 60, the pieces laid in a block (pack.grid); Offord puts the weight's first

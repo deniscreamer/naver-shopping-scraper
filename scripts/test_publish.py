@@ -520,6 +520,16 @@ def test_a_buy_two_get_one_group_never_reaches_the_site():
     assert json.loads(_mf(out["metafields"], "fairwardgolf", "addons")["value"])["groups"][0]["groupKo"] == "2+1구매시/컬러선택"
 
 
+def test_a_review_event_never_reaches_the_site():
+    """2026-12-12, the Tapers pilot of 30: Offord 11114634919's tealight for a review on Naver."""
+    prepared, translated, placement = _product()
+    prepared["product"]["addons"] = [{"group_ko": "🫶리뷰 이벤트🫶", "name_ko": "리뷰 이벤트 참여 O (기본 티라이트 1구 증정)",
+                                      "price_krw": 0, "required": False}]
+    translated["en"].update(_en([("addon_group", "🫶리뷰 이벤트🫶", "Review Event"),
+                                 ("addon_name", "리뷰 이벤트 참여 O (기본 티라이트 1구 증정)", "Join (1 Tealight Free)")]))
+    assert _mf(_build(prepared, translated, placement)["metafields"], "custom", "optional_addons") is None
+
+
 def test_a_retry_after_a_failed_create_updates_the_product_it_made(tmp_path):
     shop = _shop(tmp_path)
     products = FakeProducts()

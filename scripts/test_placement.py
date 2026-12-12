@@ -468,11 +468,12 @@ def candle(kind=None, section=None):
     (None, "gifts", ["sculptural-candles", "gifts"], "Sculptural Candles"),
     ("mini", "gifts", ["sculptural-candles", "gifts"], "Sculptural Candles"),
     # 2026-12-12, Tapers, Pillars & Tealights: a tealight and a votive the tapers' kinds; collected for the section, a
-    # candle of another kind is there too (as Jar Candles)
+    # candle no kind names is there, one of another kind only in its own (the pilot of 30: a glass "필라" a jar)
     ("tealight", None, ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),
     ("votive", "christmas", ["pillar-taper-candles", "christmas"], "Tapers, Pillars & Tealights"),
     (None, "pillar-taper-candles", ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),
-    ("mini", "pillar-taper-candles", ["sculptural-candles", "pillar-taper-candles"], "Sculptural Candles"),
+    ("mini", "pillar-taper-candles", ["sculptural-candles"], "Sculptural Candles"),
+    ("container", "pillar-taper-candles", ["jar-candles"], "Jar Candles"),
     ("seller_set", "pillar-taper-candles", ["gifts", "pillar-taper-candles"], "Gifts"),
 ])
 def test_candles_go_to_their_kinds_section_and_the_tabs_theme(kind, section, leaves, product_type):

@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "option_name",
- "backed_up": "2026-12-12T10:02:12Z",
+ "backed_up": "2026-12-12T12:38:31Z",
  "entries": {
   "(워머전용)소이 캔들 370g/향선택": "Warmer-Only Soy Candle 370 g, Scent",
   "01. 뚜껑있는라지자": "01. Large Jar With Lid",
@@ -11,9 +11,11 @@
   "02.향 선택": "02. Scent",
   "03.향 선택": "03. Scent",
   "1+1 컵캔들": "1+1 Scent",
+  "1.모양 선택": "1. Shape",
   "1.세트구성 선택": "1. Set",
   "1.플라워 컬러 선택": "1. Flower Color",
   "1번 향(선택)": "Scent #1",
+  "2.컬러 선택": "2. Color",
   "2.플라워 컬러 선택": "2. Flower Color",
   "2.향 선택": "2. Scent",
   "2번 향(선택)": "Scent #2",
@@ -75,6 +77,7 @@
   "상품": "Style",
   "색상": "Color",
   "석고방향제향(캔들은 클린코튼으로만 제작됩니다)": "Plaster Diffuser Scent (Candle Made in Clean Cotton Only)",
+  "선물세트 선택": "Set",
   "선물세트 종류": "Set",
   "선인장 타입": "Cactus Type",
   "세번째 칸 알파벳 혹은 하트컬러": "Third Letter or Heart Color",
@@ -124,6 +127,7 @@
   "컬러/향선택": "Color / Scent",
   "컬러선택": "Color",
   "큐브 캔들 컬러를 선택해주세요": "Cube Candle Color",
+  "크기": "Size",
   "클로버 캔들": "Clover Candle",
   "키링 컬러": "Keychain Color",
   "키링컬러": "Keyring Color",
@@ -164,6 +168,8 @@
   "향기": "Scent",
   "향선택": "Scent",
   "향을 선택해주세요": "Scent",
+  "향종": "Scent",
+  "향종 선택": "Scent",
   "훌라베어/컬러선택": "Color"
  }
 }

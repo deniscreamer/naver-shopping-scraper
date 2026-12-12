@@ -1467,7 +1467,38 @@ def guess(facts: dict[str, Any], profile: Profile | None = None) -> dict[str, di
 # R2 title_model, the left weight's label names two words of the title (Nike 10121431552 "나이키골프스포츠 라이트");
 # R3 two_models, an axis of two values, one bound and the other not (Titleist, Keiro).
 _BIND_CONFIDENCE = {"same_row": 4, "label_above": 4, "typed_label": 4, "row_default": 4, "title_model": 4,
-                    "image_heading": 3, "two_models": 3, "option_value": 4}
+                    "image_heading": 3, "two_models": 3, "option_value": 4, "size_order": 3}
+# size_order (2026-12-12, the Tapers pilot of 30): one row listing as many weights as an axis has sizes, lightest first,
+# "Weight / 348 /579 /733 g" over Vermeer 8581270654's Small / Medium / Tall pillars, "WEIGHT : 350g /550g" over
+# 2343650519's 소 / 대: the k-th lightest is the k-th smallest size; a value of no size (세트) binds none
+_SIZE_RANK = (("xs", r"(?i:\bxs\b)|엑스\s*스몰"), ("s", r"(?i:\bs\b|small)|스몰|(?<![가-힣])소(?![가-힣])"),
+              ("m", r"(?i:\bm\b|medium)|미디움|미디엄|(?<![가-힣])중(?![가-힣])"),
+              ("l", r"(?i:\bl\b|large|tall)|라지|(?<![가-힣])톨(?![가-힣])|(?<![가-힣])대(?![가-힣])"),
+              ("xl", r"(?i:\bxl\b)|엑스\s*라지"))
+
+
+def _size_rank(value: str) -> int | None:
+    """An option value's place among the sizes (_SIZE_RANK), None: it names none or two (Small and Large)."""
+    hits = {k for k, (_, pattern) in enumerate(_SIZE_RANK) if re.search(pattern, value)}
+    return hits.pop() if len(hits) == 1 else None
+
+
+def _by_size_order(pool: list[dict[str, Any]], stated: list[int], opts: list[list[str]],
+                   axes: list[int]) -> list[dict[str, Any]] | None:
+    """The stated weights of one row bound by the sizes' order (size_order above); None: not that case."""
+    if len({f.get("quote") for f in pool}) != 1:
+        return None
+    for j in axes:
+        ranks = [_size_rank(o[j]) for o in opts]
+        sized = sorted({r for r in ranks if r is not None})
+        if len(sized) != len(stated) or len(sized) < 2:
+            continue
+        g_of = dict(zip(sized, stated))
+        fact_of = {g: next(f for f in pool if _same(f["g"], g)) for g in stated}
+        return [{"g": fact_of[g_of[r]]["g"], "by": "size_order", "label": o[j], "weights": stated,
+                 "confidence": _BIND_CONFIDENCE["size_order"], "fact": fact_of[g_of[r]]}
+                if r is not None else {"g": None, "by": "unbound"} for r, o in zip(ranks, opts)]
+    return None
 # R0 option_value (sizes only, a piece category): an axis whose every value is a weight ("100g" / "200g") names each
 # variant's own weight; when every value is a weight the page states, it binds before any label (Ein.D 7630803789,
 # 7637756360: a caption "LEMON LAVENDER" over "100g / 200g" in the 200 g row's label bound the 100 g lavenders to 200;
@@ -1767,7 +1798,9 @@ def bind_weights(facts: dict[str, Any], options: list[list[str]], title: str,
                         "confidence": _BIND_CONFIDENCE[rest[1]], "fact": rest[0]})
         else:
             out.append({"g": None, "by": "unbound"})
-    return out if any(o["by"] in ("same_row", "label_above", "typed_label", "image_heading") for o in out) else None
+    if any(o["by"] in ("same_row", "label_above", "typed_label", "image_heading") for o in out):
+        return out
+    return _by_size_order(pool, stated, opts, axes)
 
 
 def _part(name: str, value: float, source: str, fact: dict[str, Any] | None = None, **more: Any) -> dict[str, Any]:

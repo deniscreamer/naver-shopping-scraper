@@ -171,9 +171,18 @@ def check_row(row: dict[str, Any]) -> None:
         named = f"{where} kind {kind.get('kind')}"
         if not kind.get("kind") or not kind.get("basis") or set(kind) - {"kind", "match", "alone", "unless",
                                                                           "strong", "always", "lofts", "fields",
-                                                                          "basis", "spec", "pick_one"}:
+                                                                          "basis", "spec", "pick_one", "light"}:
             raise CategoryDefaultsInvalid(f"{named}: needs kind, match, fields and basis (alone, unless, strong, "
-                                          "always, lofts, spec, pick_one optional)")
+                                          "always, lofts, spec, pick_one, light optional)")
+        light = kind.get("light")
+        if light is not None:
+            if not (isinstance(light, dict) and set(light) == {"match", "fields"}):
+                raise CategoryDefaultsInvalid(f"{named}: light must be {{match, fields}}")
+            try:
+                re.compile(light["match"])
+            except (TypeError, re.error) as e:
+                raise CategoryDefaultsInvalid(f"{named}: light match: {e}") from None
+            _check_fields(f"{named} light", light["fields"])
         pick = kind.get("pick_one")
         if pick is not None and not (isinstance(pick, str) and re.compile(pick).groups >= 1):
             raise CategoryDefaultsInvalid(f"{named}: pick_one must be a regular expression with a count as group 1")
@@ -318,8 +327,18 @@ def default_kind(row: Mapping[str, Any], title: str | None, variant_name: str | 
         if _picks_one(kind, t, v, siblings):
             continue
         if (has("match", t) or has("match", v) or _spec_says(kind, spec_rows)) and not blocked:
-            return dict(kind)
+            return _lightened(kind, t, v)
     return None
+
+
+def _lightened(kind: Mapping[str, Any], title: str, variant: str) -> dict[str, Any]:
+    """The kind, with its `light` fields when its `light.match` is in the title or the variant (2026-12-12, the
+    Tapers pilot of 30: a seller's set of two tealights in a pulp box, Allure Room 9755209294 "2025 새해 티라이트
+    캔들세트", took the set's 400 g default; the kind's name stays, placement reads it)."""
+    light = kind.get("light")
+    if light and (re.search(light["match"], title) or re.search(light["match"], variant)):
+        return {**{k: v for k, v in kind.items() if k != "light"}, "fields": light["fields"]}
+    return dict(kind)
 
 
 def _picks_one(kind: Mapping[str, Any], title: str, variant: str, siblings: Sequence[str | None] | None) -> bool:
@@ -530,6 +549,15 @@ PACK_ROW_WORDS: dict[str, re.Pattern[str]] = {
                           r"|,?\s*(\d{1,2})\s*개(?![가-힣A-Za-z]))", re.I),
     "comma_g": re.compile(r"(?<![\d.,])\d{1,4}(?:\.\d+)?\s*(?:g|ml)\s*,\s*(\d{1,2})\s*개(?![가-힣A-Za-z])", re.I),
     "p": re.compile(r"(?<![\d.A-Za-z])(\d{1,2})\s*p(?![a-z])", re.I),
+    # 2026-12-12, the Tapers pilot of 30: candle_n a tealight's or votive's count after its word ("티라이트 4구"
+    # Allure Room 6953458857, "티라이트 소이 캔들 6구 세트" Pepe Mood 4587999717, "보티브캔들 3개 홀더 세트" 9204095173,
+    # its holder's 개 counted, "3개 홀더 세트"), never a holder's slots ("티라이트 2구 홀더" 2013945742) nor across a
+    # holder's word, nor a set's kinds ("보티브4종 선물세트A": the set's own default holds them);
+    # times_n a count after an x at a word's end ("레몬 라벤더 X5", Yankee 13891575531), never a size's "5 x 5"
+    "candle_n": re.compile(r"(?:보티브|티\s*라이트)(?:(?!홀더|촛대)[가-힣\s]){0,8}?(\d{1,2})\s*"
+                           r"(?:(?:개입|개)(?![가-힣A-Za-z]|\s*(?:이상|구매|중|택))"
+                           r"|구(?![가-힣A-Za-z]|\s*(?:홀더|촛대|캔들\s*홀더)))", re.I),
+    "times_n": re.compile(r"(?:(?<=[가-힣])|(?<=[가-힣]\s))[xX×]\s*(\d{1,2})(?![\d가-힣A-Za-z.]|\s*(?:\d|cm|mm))"),
 }
 # a row's count word read in the title only when the product sells one variant and that variant names no count
 # (2026-12-11, the Home Scents probe: Lumie 11659514170 "르미에 아이엠퍼퓸택 종이 방향제 2개 ...", one variant

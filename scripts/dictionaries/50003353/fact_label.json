@@ -1,7 +1,7 @@
 {
  "format": "dictionary/1",
  "kind": "fact_label",
- "backed_up": "2026-12-12T10:02:12Z",
+ "backed_up": "2026-12-12T12:38:31Z",
  "entries": {
   "01.르미에 라지자 캔들 570g": "01. Lemier Large Jar Candle 570 g",
   "01.리퍼제품 용량 선택": "01. Refurbished Product Size",
@@ -14,6 +14,7 @@
   "630g 라지자 캔들": "630 g Large Jar Candle",
   "MZ눈사람/컬러선택": "MZ Snowman / Color",
   "구성": "Contents",
+  "구성 선택": "Set Selection",
   "꼬마눈사람 컬러": "Little Snowman Color",
   "눈사람캔들 컬러": "Snowman Candle Color",
   "도자기캔들": "Ceramic Candle",
@@ -23,6 +24,7 @@
   "르미에 라지자 캔들 570g": "Lemier Large Jar Candle 570 g",
   "미니눈사람 컬러": "Mini Snowman Color",
   "사이즈": "Size",
+  "상품선택": "Product Selection",
   "웨딩베어 캔들 풀패키지": "Wedding Bear Candle Full Package",
   "이벤트혜택사항확인하기": "Promotion Details",
   "종류": "Type",
@@ -38,6 +40,7 @@
   "타입선택": "Type",
   "품명": "Product Name",
   "향": "Scent",
-  "향 선택": "Scent Selection"
+  "향 선택": "Scent Selection",
+  "향종": "Scent"
  }
 }

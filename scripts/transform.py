@@ -2116,6 +2116,15 @@ def _hand_from_description(text: str | None, title: str, ov: dict[str, Any],
     return {"label_ko": "사용방향", "value_ko": "왼손용"}
 
 
+def _item_head(group: str) -> str | None:
+    """An add-on group's item before its choice, "트위스트캔들[1]/컬러" -> "트위스트캔들[1]"; None: no "/" in it.
+    2026-12-12, the Tapers pilot of 30: Dear My Candle 10840740120 sells a twist candle as a paid extra, its colour
+    group paid ("트위스트캔들[1]/컬러", 7900 KRW), its scent group free ("트위스트캔들[1]/향"): the free scents of the
+    extra left out were described as this taper's."""
+    head, sep, _ = group.partition("/")
+    return head.strip() or None if sep else None
+
+
 def addons(specs: dict[str, Any], krw_per_usd: int, paid: bool = False) -> list[PreparedAddon]:
     """Add-ons on sale and in stock: free ones only, paid ones too with the category's `paid_addons`. A group
     named (필수) / (필수선택) must be chosen: `required`, the decoration dropped. In a group of paid ones a free entry
@@ -2123,6 +2132,7 @@ def addons(specs: dict[str, Any], krw_per_usd: int, paid: bool = False) -> list[
     out: list[PreparedAddon] = []
     supplements = (specs.get("options") or {}).get("supplements") or []
     paid_groups = _paid_groups(supplements)
+    paid_heads = {h for g in paid_groups if (h := _item_head(g))}
     for s in supplements:
         price = s.get("price") or 0
         if _contact_only(s.get("name") or ""):     # "특주주문시 연락주세요(02-...)": a note, not an add-on
@@ -2130,6 +2140,8 @@ def addons(specs: dict[str, Any], krw_per_usd: int, paid: bool = False) -> list[
         if not price and (s.get("group") or "") in paid_groups \
                 and (_FRAMED_RE.match(s.get("name") or "") or _HEADS_ONLY_RE.search(s.get("name") or "")):
             continue                                # "▣ KBS ▣" over paid KBS shafts, "◈ 헤드만 구매 ◈" (C57)
+        if not price and not paid and _item_head(s.get("group") or "") in paid_heads:
+            continue                                # "트위스트캔들[1]/향": a free choice of a paid extra left out
         if (price == 0 or paid) and s.get("status") in (None, "SALE") and (s.get("stock_quantity") or 0) > 0:
             group = s.get("group") or ""
             out.append({"group_ko": _plain(_LABEL_DECOR_RE.sub("", group)), "name_ko": _plain(s.get("name") or ""),

@@ -258,7 +258,8 @@ a seller's review event (리뷰 / 후기 with 이벤트, 증정, 사은품 or �
 2026-12-11: ohzeti 11457589242) never, a gift's own choice ("사은품 장갑사이즈", golf) kept,
 `maxLength` only when the seller set one), `optional_addons` (product-optional-addons/v1: complimentary choices
 only, `{key, label, priceKrw: 0}` and nothing more; never a seller's buy-N-get-one group, "2+1구매시/컬러선택", which
-showed a free candle the shop never gives: 2026-12-07, 7902487729). The site reads these through strict schemas (naver-harvester
+showed a free candle the shop never gives: 2026-12-07, 7902487729; nor a seller's review event, "🫶리뷰 이벤트🫶",
+a tealight for a review on Naver: 2026-12-12, Offord 11114634919). The site reads these through strict schemas (naver-harvester
 `store-scripts/shared/src/product-*.ts`, `shared/product-configuration/limits.ts`, `shared/reviews/`): an extra key
 or a paid choice hides the whole block (seen on the site 2026-11-08). Ours (`<shop>.*`, here `fairwardgolf.*`; the schemaVersion names say fairwardgolf in every shop, not on the storefront, one JSON per
 concern with a `schemaVersion`; a new value is a new field there, a new concern a new key):

@@ -95,6 +95,17 @@ def test_free_addons_only():
     assert [a["name_ko"] for a in prep("12973087370", gift)["product"]["addons"]] == ["장갑", "우드"]
 
 
+def test_a_free_choice_of_a_paid_extra_is_no_addon():
+    """2026-12-12, the Tapers pilot of 30 (Dear My Candle 10840740120): the free scents of a paid twist candle."""
+    sold = {"price": 0, "stock_quantity": 5, "status": "SALE"}
+    supplements = {"options": {"supplements": [
+        {**sold, "id": "1", "group": "트위스트캔들[1]/컬러", "name": "[트위스트1]크림", "price": 7900},
+        {**sold, "id": "2", "group": "트위스트캔들[1]/향", "name": "피오니"},
+        {**sold, "id": "3", "group": "Satin리본", "name": "애플그린(Apple Green)"},
+        {**sold, "id": "4", "group": "포장/쇼핑백", "name": "쇼핑백"}]}}
+    assert [a["name_ko"] for a in transform.addons(supplements, 1400)] == ["애플그린(Apple Green)", "쇼핑백"]
+
+
 def test_spec_rows_shown():
     rows = prep("12945108653")["product"]["specs"]
     labels = [r["label_ko"] for r in rows]

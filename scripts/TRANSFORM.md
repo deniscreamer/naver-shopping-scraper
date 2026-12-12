@@ -311,7 +311,8 @@ published, SKUs and prices equal on 201 of 201 variants):
   stay ([PACKAGE.md](PACKAGE.md)).
 - **Rows that are not versions**: a row asking for a delivery message (배송메세지) is dropped, and so is a row or an
   add-on choice that only asks the buyer to contact the seller (문의, 연락주세요, 톡톡 with no club, shaft or count:
-  2026-11-15); a phone number or a "(문의...)" note leaves an option name, and a seller's note leaves the values
+  2026-11-15); a free add-on group of a paid extra left out, by the item before its "/" ("트위스트캔들[1]/향" beside
+  the paid "트위스트캔들[1]/컬러": Dear My Candle 10840740120, 2026-12-12, its scents described as the taper's); a phone number or a "(문의...)" note leaves an option name, and a seller's note leaves the values
   when they stay different ("L/세금미포함", "A(주문전문의)", "(오늘출발)" -> "L", "A"), and so does Naver's trailing
   price hint ("골프거리측정기 단품(+0)", "(+5,000원)" -> "골프거리측정기 단품"; Dormie 11863876681, 2026-11-30; a value
   that would equal another keeps it); a one-value axis named like a hidden row (상품번호) is not a fact.

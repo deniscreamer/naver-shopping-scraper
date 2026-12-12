@@ -2663,3 +2663,20 @@ def test_a_weight_head_with_its_first_part_on_its_line():
                       (10, 3000))
     assert [(p["name"], p["g"]) for p in got["tables"][0]] == [("머랭트리", 25.0), ("눈사람", 20.0)]
     assert D.set_parts(["·중량:머랭트리 약25g", "포장 후 발송"], (10, 3000))["tables"] == []   # one part: no table
+
+
+def test_a_weight_list_bound_by_the_sizes_order():
+    """2026-12-12, the Tapers pilot of 30 (size_order): Vermeer 8581270654's "Weight / 348 /579 /733 g" over its
+    Small / Medium / Tall pillars and a set, 2343650519's "WEIGHT : 350g /550g" over 소 / 대."""
+    rows = ["Classic Pillar", "Dimensions / 7 x 13/7  x 20/7  x 25.5 cm", "Weight / 348 /579 /733 g"]
+    options = ["스몰 클래식 필라 (Small) / 무향", "미디움 클래식 필라 (Medium) / 무향", "톨 클래식필라 (Tall) / 무향",
+               "세트 (SET) / 무향", "톨 클래식필라 (Tall) / 라벤더 솝"]
+    def bind_candle(images, opts, title):
+        facts = D.read_rows(images, piece_g=D.PIECE_G["50003353"])
+        return D.bind_weights(facts, [o.split(" / ") for o in opts], title, (20, 3000), sizes=True)
+    got = bind_candle([rows], options, "Vermeer 클래식 필라캔들")
+    assert per(got) == [(348, "size_order"), (579, "size_order"), (733, "size_order"), (None, "unbound"),
+                        (733, "size_order")]
+    two = bind_candle([["* SIZE:소-58 x 58 x 168mm | 대 | 1-68 x 68 x 198mm", "* WEIGHT : 350g /550g"]],
+                      ["소 / 골드", "대 / 골드", "소 / 브라운"], "팜필라 향초")
+    assert per(two) == [(350, "size_order"), (550, "size_order"), (350, "size_order")]

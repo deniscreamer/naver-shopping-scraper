@@ -788,7 +788,10 @@ def personalization(prepared: dict[str, Any], en: English) -> dict[str, Any] | N
 # a seller's "buy N, get one free" group (2026-12-07, the Christmas pilot of 30: Dear My Candle 7902487729's
 # "2+1구매시/컬러선택" and "2+1구매시/향선택", the third candle's free colour and scent): its choices showed on the site as
 # free extras, a candle the shop never gives (it sells its own sets at set prices)
-_PROMO_GROUP_RE = re.compile(r"\d\s*\+\s*1\s*(?:구매|주문|이벤트|행사)|(?:구매|주문)\s*시\s*(?:1개\s*)?(?:증정|추가\s*증정)")
+# ; a seller's review event (2026-12-12, the Tapers pilot of 30: Offord 11114634919's "🫶리뷰 이벤트🫶" / "리뷰 이벤트
+# 참여 O (기본 티라이트 1구 증정)", a tealight for a review on Naver) neither
+_PROMO_GROUP_RE = re.compile(r"\d\s*\+\s*1\s*(?:구매|주문|이벤트|행사)|(?:구매|주문)\s*시\s*(?:1개\s*)?(?:증정|추가\s*증정)"
+                             r"|리뷰\s*이벤트|후기\s*이벤트")
 
 
 def addons(prepared: dict[str, Any], en: English, pricing: Policy) -> tuple[dict[str, Any] | None,

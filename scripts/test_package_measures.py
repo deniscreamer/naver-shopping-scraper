@@ -214,7 +214,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 49 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 50 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -339,13 +339,13 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     defaults_version 46. 2026-12-11: the row of 50003354 (candle accessories, one piece for a shared carton) to 47, its
     own defaults_version 47. 2026-12-12: its kind plate and incense_holder never a coaster, no other kind's number moved,
     to 48, its defaults_version kept 47. 2026-12-12: 50003353's kinds tealight and votive (the Tapers, Pillars &
-    Tealights pilot), to 49, its defaults_version 49."""
+    Tealights pilot), to 49, its defaults_version 49; the pilot of 30 to 50."""
     table = load_table()
-    assert table["version"] == 49 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 50 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 37, "50003353": 49,
+        "50002814": 33, "50002819": 37, "50003353": 50,
         **{leaf: 46 for leaf in HOME_SCENTS}, "50003354": 47}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
@@ -1497,3 +1497,39 @@ def test_a_candle_pack_is_laid_in_a_block():
     assert max(sides) <= 300 and sides[0] * sides[1] * sides[2] == 50 * 42 * 42 * 18 and fifty[FIELDS[0]]["central"] == 700
     six = pack_of(_stamped("50003353", "tealight"), 6, _row("50003353"))
     assert [six[n]["central"] for n in FIELDS[2:]] == [84, 54, 42]          # 2 x 3 x 1, as small as the stack
+
+
+@pytest.mark.parametrize("title, kind", [
+    ("Vermeer 버미어 선물용 천연향초 인테리어캔들 - 아워글라스 (Hourglass) 세트 SET", "seller_set"),
+    ("Vermeer 버미어 천연향초 아워글라스 캔들", None),                 # an hourglass is no glass jar
+    ("파이데이 미니 청키캔들 캔디스틱 오브제 웨딩 개업 답례품", "mini"),    # Pie Day 9113182965: four shapes
+    ("긴초 심플 캔들 향초", "taper"), ("글라스 캔들 200g", "container"),
+])
+def test_an_hourglass_is_no_glass_and_a_long_candle_a_taper(title, kind):
+    """2026-12-12, the Tapers pilot of 30: Vermeer 8581279308's 아워글라스 set went to Jar Candles; 긴초 is a taper,
+    Pie Day's mini shapes with one 캔디스틱 among them stay minis."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == "50003353")
+    assert (default_kind(row, title, None, None) or {}).get("kind") == kind
+
+
+@pytest.mark.parametrize("title, variant, n", [
+    ("티라이트 소이 캔들 6구 세트 홈파티", None, 6), ("티라이트 4구 인테리어소품 집꾸미기", None, 4),
+    ("양키캔들 보티브캔들 3개 홀더 세트 블랙체리", None, 3), ("양키캔들 보티브캔들 향초 레몬라벤더 5개", "레몬 라벤더 X5", 5),
+    ("마블 티라이트 2구 홀더 (블루) + 티라이트", None, None), ("캔들 선물세트 A 홀더", "보티브4종 선물세트A", None),
+    ("필라 캔들 5 x 5 cm", None, None),
+])
+def test_a_tealight_or_votive_count(title, variant, n):
+    """2026-12-12, the Tapers pilot of 30 (pack words candle_n, times_n): Pepe Mood 4587999717, Allure Room
+    6953458857, Yankee 9204095173 and 13891575531 were boxed and priced as one candle; a holder's slots and a set's
+    kinds are no count."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == "50003353")
+    assert (pack_count(row, title, variant) or (None,))[0] == n
+
+
+def test_a_sellers_tealight_set_is_light():
+    """2026-12-12 (seller_set light): Allure Room 9755209294, two tealights in a pulp box, took a set's 400 g."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == "50003353")
+    light = default_kind(row, "2025 새해 티라이트 캔들세트 신년 복", None)
+    votives = default_kind(row, "양키캔들 보티브캔들 선물세트 A 홀더", "보티브4종 선물세트A")
+    assert light["kind"] == votives["kind"] == "seller_set" and "light" not in light
+    assert light["fields"]["package_weight_g"]["central"] == 110 and votives["fields"]["package_weight_g"]["central"] == 400

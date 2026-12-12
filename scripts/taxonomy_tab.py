@@ -43,7 +43,7 @@ SECTION_WORDS: dict[tuple[str, str], str] = {
     # "소이캔들 460g" is a jar): 229 of the 238 jars the job's screen keeps, no other card of them; none of the shop's
     # 129 sculptural candles.
     # 자캔들 / 병캔들 only after a jar's or a bottle's own word (never 피자 캔들, 모자캔들), 스틸 never before 캔들
-    ("chouxcandles", "jar-candles"): r"글라스|유리|컨테이너|캐니스터|(?<![가-힣])틴|틴\s*케이스"
+    ("chouxcandles", "jar-candles"): r"(?<!아워)(?<!아워\s)글라스|유리|컨테이너|캐니스터|(?<![가-힣])틴|틴\s*케이스"
                                      r"|(?:(?<![가-힣])|(?<=라지|스몰|미니|미듐)|(?<=미디움))자\s*캔들"
                                      r"|(?:(?<![가-힣])|(?<=갈색|앰버|유리))병\s*캔들"
                                      r"|갈색\s*병|앰버\s*병|(?:라지|미듐|미디움|스몰|미니)\s*자(?![가-힣])|텀블러|컵\s*캔들"

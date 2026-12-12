@@ -279,6 +279,7 @@ without one, apparel, binds nothing, so a model's "Weight : 52kg" opens nothing)
 | `row_default` | the unlabelled value of a row that labels its other value | 4 | Vessel's other 14 colours 3.8 kg |
 | `title_model` | the weight left names two words of the title | 4 | Nike 10121431552 블랙 / 카키 2.01 kg ("나이키골프스포츠 라이트") |
 | `two_models` | an axis of two values, one bound, the other left | 3 | Titleist's Sport bag 2.6 kg, Keiro 11012444977's 14분할 2.4 kg |
+| `size_order` | when no words bind: one row listing as many weights as an axis has size words (Small / Medium / Tall, 소 / 중 / 대, S / M / L), the k-th lightest to the k-th smallest; a value of no size (세트) binds none (2026-12-12, the Tapers pilot of 30) | 3 | Vermeer 8581270654 "Weight / 348 /579 /733 g"; 2343650519 "WEIGHT : 350g /550g" |
 
 A value names the words by its model code (J135, CB-137), its text (Hangul of 2+ letters; Latin of 3+ on word bounds:
 "BL" in "fashionable" is not CB-947 BL, WinWin 5941086854), all its words, or, all-Hangul in Latin text, by its
@@ -1281,4 +1282,10 @@ tealight (14 g, 4.2 x 4.2 x 1.8 cm a piece) and votive (55 g, 5.5 x 5.5 x 6 cm),
 mini (version 49). The row's `pack` block counts "13g, 50개" (comma_g) up to 60 pieces and lays them in a block
 (`grid`: the least volume with its longest side at most 30 cm, or the piece's own; a short stack stays a stack), never
 a tube of 50 stacked on one side.
+
+**Counts of tealights and votives, a tealight set (2026-12-12, the Tapers pilot of 30, version 50).** 50003353's pack
+words `candle_n` (a count after 티라이트 / 보티브: "티라이트 4구", "티라이트 소이 캔들 6구 세트", "보티브캔들 3개 홀더 세트";
+never a holder's "2구 홀더", never a set's "보티브4종") and `times_n` ("레몬 라벤더 X5"); the seller_set kind's `light`
+fields (60 g in a 12 x 10 x 5 cm box) for a tealight set, a holder with its tealight; votive sets keep the set's 400 g.
+아워글라스 (an hourglass) is no glass jar; 긴초 a taper.
 
