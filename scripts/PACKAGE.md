@@ -1275,3 +1275,10 @@ dearer), 5 50002788 sets' product to 5.85-9.07 kg, 4 published 50002787 products
 against each variant's count of wedges (50002783: [A weight against the variant's count](#a-weight-against-the-variants-count));
 no product weight is kept above the package (every category: [No product weight above the package](#no-product-weight-above-the-package)).
 The `below_contents` flag stays only where the product weight is not the seller's. No table change (version 7).
+
+**Tealights, votives and a bag of 50 (2026-12-12, the Tapers, Pillars & Tealights pilot of 5).** 50003353's kinds
+tealight (14 g, 4.2 x 4.2 x 1.8 cm a piece) and votive (55 g, 5.5 x 5.5 x 6 cm), read before small_jar, container and
+mini (version 49). The row's `pack` block counts "13g, 50개" (comma_g) up to 60 pieces and lays them in a block
+(`grid`: the least volume with its longest side at most 30 cm, or the piece's own; a short stack stays a stack), never
+a tube of 50 stacked on one side.
+

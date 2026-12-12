@@ -158,11 +158,13 @@ def check_row(row: dict[str, Any]) -> None:
                 f"{where}: own_box needs {', '.join(OWN_BOX)} (numbers > 0), {', '.join(OWN_BOX_BANDS)} ([min, max], "
                 "0 < min < max), approved_by, approved_at and basis, and nothing else; never beside baselines")
     pack = row.get("pack")
-    if pack is not None and not (isinstance(pack, dict) and set(pack) <= {"max", "words", "basis"} and pack.get("basis")
+    if pack is not None and not (isinstance(pack, dict) and set(pack) <= {"max", "words", "grid", "basis"} and pack.get("basis")
+                                 and pack.get("grid") in (None, True)
                                  and (pack.get("max") is None or type(pack["max"]) is int and pack["max"] >= 2)
                                  and set(pack.get("words") or ()) <= {*PACK_ROW_WORDS, *PACK_ALONE_WORDS}):
-        raise CategoryDefaultsInvalid(f"{where}: pack needs basis, max (a whole number >= 2) and words (of "
-                                      f"{', '.join([*PACK_ROW_WORDS, *PACK_ALONE_WORDS])}), and nothing else")
+        raise CategoryDefaultsInvalid(f"{where}: pack needs basis, max (a whole number >= 2), words (of "
+                                      f"{', '.join([*PACK_ROW_WORDS, *PACK_ALONE_WORDS])}) and grid (true), and "
+                                      "nothing else")
     _check_fields(where, row.get("fields"))
     _check_compose(where, row.get("compose_by_count"))
     for kind in row.get("kinds") or []:
@@ -657,6 +659,34 @@ def _walled(f: Mapping[str, Any]) -> bool:
         return False
 
 
+GRID_MM = 300        # a block's longest side at most this (or the piece's own longest side)
+
+
+def _grid(fields: Mapping[str, Any], n: int) -> list[tuple[dict[str, Any], int]] | None:
+    """n pieces laid in a block (a row's `pack.grid`, 2026-12-12, the Tapers pilot of 5: a bag of 50 tealights, 42 x
+    42 x 18 mm each, stacked on its short side made a 90 cm tube): k pieces along each side of the piece, the block's
+    least volume (no empty place, or the fewest) whose longest side is at most GRID_MM or the piece's own, then the
+    shortest longest side -> [(side's field, k)], longest side first; None: a side without a number. A short stack
+    stays a stack (three tins 195 x 68 x 68)."""
+    sides = sorted((dict(fields[k]) for k in SIDES), key=lambda f: -(_one(f) or 0))
+    mm = [_one(f) for f in sides]
+    if not all(isinstance(x, (int, float)) and x > 0 for x in mm):
+        return None
+    best: tuple[float, float, tuple[int, int, int]] | None = None
+    for a in range(1, n + 1):
+        for b in range(1, n // a + 2):
+            c = -(-n // (a * b))
+            dims = (a * mm[0], b * mm[1], c * mm[2])
+            if max(dims) > max(GRID_MM, mm[0]):
+                continue
+            key = (dims[0] * dims[1] * dims[2], max(dims), (a, b, c))
+            best = key if best is None or key[:2] < best[:2] else best
+    if best is None:
+        return None
+    laid = sorted(zip(sides, best[2]), key=lambda fk: -((_one(fk[0]) or 0) * fk[1]))
+    return laid
+
+
 def pack_of(fields: dict[str, Any], n: int, row: Mapping[str, Any] | None = None) -> dict[str, Any]:
     """One variant's five fields for n pieces in one carton (2026-11-28): the product weight n x the piece's; the
     package weight n pieces plus one piece's carton overhead (package + (n - 1) x product); the box's shortest side x
@@ -681,7 +711,11 @@ def pack_of(fields: dict[str, Any], n: int, row: Mapping[str, Any] | None = None
                           "pack": {"count": n, "one": _one(package)}}
     else:
         out[FIELDS[1]] = {**_times(package, 1, (n - 1) * one_g), "pack": {"count": n, "one": _one(package)}}
-    if not any(_packed(fields[k]) for k in SIDES):
+    if not any(_packed(fields[k]) for k in SIDES) and ((row or {}).get("pack") or {}).get("grid") \
+            and (grid := _grid(fields, n)) is not None:
+        for name, (f, k) in zip(SIDES, grid):
+            out[name] = {**_times(f, k), "pack": {"count": n, "one": _one(f)}} if k > 1 else f
+    elif not any(_packed(fields[k]) for k in SIDES):
         sides = [dict(fields[k]) for k in SIDES]
         low = min(range(len(sides)), key=lambda i: (_one(sides[i]) or 0, -i))     # the shortest, the last of equals
         # a side no thicker than its two walls holds no contents to stack (2026-12-11, home scents: a 20 mm sachet

@@ -413,6 +413,9 @@ SHOP_STORE=chouxcandles .venv/bin/python scripts/job.py new --section christmas 
   page, then none answered; read by hand 3 minutes later) the product is an `adapter error:` (waited for, tried
   again, then `failed`, taken again by the next `run`); the next product hanging as well stops the run.
 - `--seller-category <the tab's link>` (repeatable) reads given categories whole instead, for a one-off.
+  Beside `--section` (2026-12-12, the owner: «Пометь их готовыми и тоже собирай»; the tab is never edited from here)
+  it names rows of that section taken though not marked ready, each read as a ready row of the section (whole when
+  its name is the section's, else only its titles with the section's words); a link of no row of the section stops.
 
 ## Two ways to run a job: which one when
 

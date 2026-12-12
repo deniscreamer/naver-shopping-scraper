@@ -616,8 +616,8 @@ def read_seller_categories(api: Any, store: Any, links: list[Any], category: str
 def _source_stop(shop: str, queries: list[str] | None, seller_categories: list[str] | None,
                  section: str | None = None) -> str | None:
     """Why the job's source is refused before any call, or None."""
-    if sum(map(bool, (queries, seller_categories, section))) > 1:
-        return "stop: --section, --seller-category and --query: one source, one or the other"
+    if queries and (seller_categories or section):
+        return "stop: --query and --section / --seller-category: one source, one or the other"
     if shop in SELLER_CATEGORY_ONLY and queries:
         return (f"stop: {shop} takes products only from seller categories of the taxonomy tab (the owner "
                 "2026-12-06): --section <section> (every source of the tab) or --seller-category <the tab's link>, "
@@ -682,7 +682,9 @@ def cmd_new(args: argparse.Namespace) -> int:
     if section:                                           # 2026-12-06: every source of the section, from the tab
         import taxonomy_tab
         try:
-            picked, left = taxonomy_tab.sources(taxonomy_tab.load(), store.id.value, section)
+            # --seller-category beside --section: the section's rows of these links taken though not marked ready
+            picked, left = taxonomy_tab.sources(taxonomy_tab.load(), store.id.value, section,
+                                                also=args.seller_category or ())
         except taxonomy_tab.SectionMissing as e:
             print(f"stop: {e}")
             return 2
@@ -2418,7 +2420,8 @@ def main(argv: list[str] | None = None) -> int:
                    "word only (taxonomy_tab.py; the owner 2026-12-06)")
     n.add_argument("--seller-category", action="append", help="a seller's category link from the taxonomy tab "
                    "(NAVER_CATEGORY_SHEET_URL), read whole; several alternated; instead of --query (chouxcandles: "
-                   "the only source, the owner 2026-12-06)")
+                   "the only source, the owner 2026-12-06); beside --section: a row of the section taken though not "
+                   "marked ready, read as the section's (2026-12-12)")
     n.add_argument("--category", required=True)
     n.add_argument("--count", type=int, default=0, help="keep the first N screened products (0: all of the "
                    "first read)")

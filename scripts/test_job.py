@@ -1822,5 +1822,8 @@ def test_new_section_reads_every_ready_source_of_the_tab(tmp_path, monkeypatch, 
 def test_section_is_one_source_of_three(tmp_path, monkeypatch, capsys):
     monkeypatch.setenv("SHOP_STORE", CHOUX)
     monkeypatch.setattr(J, "JOBS_ROOT", str(tmp_path / "jobs"))
-    assert J.main(["new", "--section", "christmas", "--seller-category", TAB_LINK, "--category", "50003353"]) == 2
+    # 2026-12-12: --seller-category beside --section names the section's rows taken though not ready (taxonomy_tab
+    # sources' `also`); --query beside either stays one source too many
+    assert J.main(["new", "--section", "christmas", "--query", "캔들", "--category", "50003353"]) == 2
     assert "one source" in capsys.readouterr().out
+    assert J._source_stop(CHOUX, None, [TAB_LINK], "christmas") is None

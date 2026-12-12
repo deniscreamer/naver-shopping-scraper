@@ -23,7 +23,7 @@ import io
 import os
 import re
 import unicodedata
-from typing import Any, Callable
+from typing import Any, Callable, Iterable
 from urllib.parse import parse_qs, urlparse
 
 DEFAULT_TAB = "https://docs.google.com/spreadsheets/d/1V2XD-SPDEQg9y7cacwL2nFRPF7wFDtn5V0yaOOsSM58/edit?gid=618180734"
@@ -69,6 +69,13 @@ SECTION_WORDS: dict[tuple[str, str], str] = {
                                r"|복\s*주머니|(?<![가-힣])복\s*(?:캔들|돼지|들어)|행운|럭키|lucky|good\s*luck|액막이|새해|설날"
                                r"|신년|뉴이어|[갑을병정무기경신임계]\S년|[쥐소범토용뱀말양닭개돼]띠|청룡|청뱀|소원\s*성취|대박\s*기원|합격"
                                r"|카네이션",
+    # 2026-12-12, Tapers, Pillars & Tealights (the section's 21 seller categories, 13 not ready read live: 2-140
+    # products each): a taper (테이퍼, 막대초, 긴초, 롱캔들, a candlestick-shaped 캔디스틱), a pillar (필라, 필러, 기둥초),
+    # a tealight or a votive; its general sources (Lumie "캔들", siwol_hyang "디자인캔들", Pepe Mood "X-mas") hold
+    # figures and jars, and the holders of the same words are another Naver category (50003354: the job's screen)
+    ("chouxcandles", "pillar-taper-candles"): r"테이퍼|막대\s*초|(?<![가-힣])긴\s*초|롱\s*캔들|캔디\s*스틱|필라(?!테스)"
+                                              r"|필러\s*(?:캔들|향초)|팜\s*필라|기둥\s*초|봉\s*초|티\s*라이트|보티브"
+                                              r"|\btaper|\bpillar|tea\s*-?\s*light|votive",
 }
 
 # a title that names the section's word yet is another kind of product (2026-12-07, the Christmas pilot of 30: Yeseldam
@@ -76,6 +83,12 @@ SECTION_WORDS: dict[tuple[str, str], str] = {
 # snowflake texture taken for winter): never the section, from a general category
 SECTION_NOT: dict[tuple[str, str], str] = {
     ("chouxcandles", "christmas"): r"탄생석|birthstone",
+    # 2026-12-12, Tapers, Pillars & Tealights: siwol_hyang's figures are "오브제 필라" by keyword (눈사람캔들 크리스마스
+    # 오브제 필라, 쉘 조개캔들 오브제 필라: Sculptural Candles' run), a jar named by its wax (자캔들), a holder alone,
+    # a mains warmer lamp
+    ("chouxcandles", "pillar-taper-candles"): r"오브제\s*필라|(?<![가-힣])자\s*캔들|(?:라지|미듐|미디움|스몰|미니)\s*자(?![가-힣])"
+                                              r"|워머(?!\s*(?:전용|겸용))|디퓨저|디퓨져"
+                                              r"|^(?![\s\S]*(?:캔들|향초|양초|(?<![가-힣])초|티라이트(?!\s*\d?\s*구\s*홀더)|candle))",
     # 2026-12-08, the Jar Candles sources: a jar sold with a mains warmer lamp (워머, not 워머전용 / 워머겸용: a candle
     # for one; 높이조절, a lamp named for its height), a diffuser, a topper or burning cap, a pillar, a holder, Ohzeti's
     # canister + clover figure set; the review of the words: a jar's accessories (르미에 "자캔들 액세서리": a shopping
@@ -174,11 +187,16 @@ SECTION_MIXED: dict[tuple[str, str], frozenset[str]] = {
 # a section's own category that mixes year-round goods (SECTION_MIXED) is still read as a general one
 SECTION_NAME: dict[tuple[str, str], str] = {
     ("chouxcandles", "gifts"): r"선물|기프트|gift|답례|웨딩|결혼",
+    # 2026-12-12: the seller's own category of the form, taken whole (Pepe Mood "테이퍼 캔들", "티라이트 캔들", Noo
+    # "필러 향초", "티라이트 & 홀더", Dear my candle "Taper Candle", Lumie "막대초캔들", Aronica "무향티라이트", Vermeer
+    # "Pillar Series"); its holders are 50003354 and left by the job's screen
+    ("chouxcandles", "pillar-taper-candles"): r"테이퍼|막대\s*초|티\s*라이트|필러|필라|taper|pillar|tea\s*light",
 }
 
 # the sections whose NOT screens a source taken whole too (2026-12-11, Gifts: a gift-named category holds Honey
 # Flamingo's refill pack of 7 "5735 리필용 캔들 (7개입)" and its shopping bag, Pepe Mood's one 단품)
-SECTION_NOT_WHOLE: frozenset[tuple[str, str]] = frozenset({("chouxcandles", "gifts")})
+SECTION_NOT_WHOLE: frozenset[tuple[str, str]] = frozenset({("chouxcandles", "gifts"),
+                                                           ("chouxcandles", "pillar-taper-candles")})
 
 
 class SectionMissing(ValueError):
@@ -248,9 +266,13 @@ def _named(shop: str, section: str, name: str) -> bool:
     return fits(shop, section, name)
 
 
-def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def sources(rows: list[dict[str, str]], shop: str, section: str,
+            also: Iterable[str] = ()) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """(the ready sources, the rows left with their reason) of `<shop>:leaf:<section>`, in the tab's order, one per
-    link. A source: link, store, name, whole (taken whole, or only the titles with a section word)."""
+    link. A source: link, store, name, whole (taken whole, or only the titles with a section word). `also`: links of
+    the section's rows taken though not marked ready (2026-12-12, the owner: «Пометь их готовыми и тоже собирай»; the
+    tab is never edited from here), read as a ready row; a link that is no row of the section is a SectionMissing."""
+    also = set(also)
     prefix = f"{shop}:leaf:"
     mine = [r for r in rows if r["tag"] == prefix + section]
     if not mine:
@@ -266,7 +288,7 @@ def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[d
         source = {"link": r["link"], "store": r["store"], "name": r["name"]}
         if urlparse(r["link"]).hostname not in NAVER_HOSTS:
             left.append({**source, "why": "not a Naver store link"})
-        elif r["ready"].lower() not in ("да", "yes"):
+        elif r["ready"].lower() not in ("да", "yes") and r["link"] not in also:
             left.append({**source, "why": r["why"] or f"not ready ({r['ready'] or 'empty'})"})
         else:
             mixed = r["link"] in SECTION_MIXED.get((shop, section), frozenset())
@@ -275,4 +297,6 @@ def sources(rows: list[dict[str, str]], shop: str, section: str) -> tuple[list[d
             ready.append({**source, "whole": words is None and (shop, section) not in SECTION_NOT
                           or r["link"] in SECTION_WHOLE.get((shop, section), frozenset())
                           or words is not None and _named(shop, section, r["name"]) and not mixed})
+    if stray := sorted(also - {r["link"] for r in mine}):
+        raise SectionMissing(f"not a row of {prefix}{section} in the taxonomy tab: {', '.join(stray)}")
     return ready, left

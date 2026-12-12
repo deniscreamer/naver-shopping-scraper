@@ -356,6 +356,12 @@ Code: `transform.options_and_variants`.
   - a collection's title names its first variant ("Tulip Glass Tealight Holder" over eight taper candlesticks): a
     title correction row naming the collection;
   - a seller's "occasional scratches, no free return" note on a regular listing is not the held clearance flaw.
+- Tapers, Pillars & Tealights, the pilot of 5 (2026-12-12, job chouxcandles-50003353-20261212T104306Z): a
+  tealight or a votive is a kind of its own (category_measures 49); Aronica writes a bag's count after a comma
+  ("오일버너용 13g, 50개"): counted, up to 60, the pieces laid in a block (pack.grid); Offord puts the weight's first
+  part on its label's line ("·중량:머랭트리 약25g / 눈사람약20g"): both parts summed; Lumie numbers its option names
+  ("01.향 선택"): the step number left out of the option's English; siwol_hyang writes 필라 on its figures
+  ("눈사람캔들 크리스마스 오브제 필라"): no pillar for the section.
 - The Candle Accessories of 24 new sources (2026-12-12, job chouxcandles-50003354-20261212T080108Z, 63 published;
   fixtures 8868987945, 9224570494, 10563218369, 7528712042, 9403605734, 4761040584, 9984426899, 5407284996,
   6364454499, 5435188093, 5152737142, 6284248255):

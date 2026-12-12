@@ -97,3 +97,15 @@ def test_a_sellers_lowercase_latin_option_name_is_capitalised():
     product = {"options": [{"name_ko": "color", "values_ko": ["레드", "그린"]}]}
     out, _ = P._options(product, lambda kind, ko: {"레드": "Red", "그린": "Green"}.get(ko, ko))
     assert out[0]["name"] == "Color"
+
+
+def test_a_sellers_step_number_is_no_part_of_the_option_name():
+    """2026-12-12, the Tapers pilot of 5: Lumie 5569649053's "01.향 선택" went out as "01. Scent"; two numbered
+    steps of one word stay two options."""
+    import shopify_payload as P
+    product = {"options": [{"name_ko": "01.향 선택", "values_ko": ["라벤더"]}, {"name_ko": "02.향 선택", "values_ko": ["자스민"]}]}
+    names = {"01.향 선택": "01. Scent", "02.향 선택": "02. Scent", "라벤더": "Lavender", "자스민": "Jasmine"}
+    out, _ = P._options(product, lambda kind, ko: names.get(ko, ko))
+    assert [o["name"] for o in out] == ["Scent", "Scent 2"]
+    one = {"options": [{"name_ko": "3구 홀더", "values_ko": ["블랙"]}]}
+    assert P._options(one, lambda kind, ko: {"3구 홀더": "3-Hole Holder"}.get(ko, ko))[0][0]["name"] == "3-Hole Holder"

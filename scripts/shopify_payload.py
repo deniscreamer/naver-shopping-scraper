@@ -158,6 +158,9 @@ def alt(brand: str, title: str, n: int) -> str:
 
 _OPTION_NAME_RE = re.compile(r"\s+/\s+")      # Shopify refuses " / " in an option name (it joins variant titles)
 _SELECT_RE = re.compile(r"^(?:Select|Choose|Choice of|Pick)\s+(?=\S)", re.I)    # "Select Driver (REAX MR 50)"
+# a seller's step number before an option's name ("01.향 선택" -> "01. Scent", Lumie 5569649053, the Tapers pilot of
+# 5, 2026-12-12; "1.세트구성 선택", "2.플라워 컬러 선택"): the buyer sees the name, never the order of the seller's form
+_STEP_NUMBER_RE = re.compile(r"^\s*\d{1,2}\s*[.)]\s*(?=[A-Za-z])")
 _LEGAL_RE = re.compile(r"(?:[\s,]*(?:Co\.?,?\s*Ltd\.?|Ltd\.?|Inc\.?|Corp\.?|Corporation|Co\.|Company|\(주\)|주식회사))+$",
                        re.I)
 
@@ -588,7 +591,7 @@ def _options(product: dict[str, Any], en: English) -> tuple[list[dict[str, Any]]
             values_en.append(names)
             continue
         name = _OPTION_NAME_RE.sub("/", en("option_name", o["name_ko"])).strip()
-        name = _SELECT_RE.sub("", name).strip() or FALLBACK_OPTION[0]
+        name = _STEP_NUMBER_RE.sub("", _SELECT_RE.sub("", name).strip()) or FALLBACK_OPTION[0]
         if name.islower():                             # a seller's Latin name passed through, "color" (AN.J 10973557311,
             name = name[0].upper() + name[1:]          # 4742999356, 2026-12-07): "Color" as every other product's
         values = [_value(en("option_value", v)) for v in o["values_ko"]]

@@ -467,6 +467,13 @@ def candle(kind=None, section=None):
     # 2026-12-11: Gifts is a theme, never a form for an unknown kind (the Gifts pilot of 5 went to Gifts alone)
     (None, "gifts", ["sculptural-candles", "gifts"], "Sculptural Candles"),
     ("mini", "gifts", ["sculptural-candles", "gifts"], "Sculptural Candles"),
+    # 2026-12-12, Tapers, Pillars & Tealights: a tealight and a votive the tapers' kinds; collected for the section, a
+    # candle of another kind is there too (as Jar Candles)
+    ("tealight", None, ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),
+    ("votive", "christmas", ["pillar-taper-candles", "christmas"], "Tapers, Pillars & Tealights"),
+    (None, "pillar-taper-candles", ["pillar-taper-candles"], "Tapers, Pillars & Tealights"),
+    ("mini", "pillar-taper-candles", ["sculptural-candles", "pillar-taper-candles"], "Sculptural Candles"),
+    ("seller_set", "pillar-taper-candles", ["gifts", "pillar-taper-candles"], "Gifts"),
 ])
 def test_candles_go_to_their_kinds_section_and_the_tabs_theme(kind, section, leaves, product_type):
     got = PL.place(candle(kind, section), profile_for("chouxcandles"))

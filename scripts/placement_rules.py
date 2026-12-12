@@ -245,17 +245,19 @@ PROFILES = {
             # figure, the row's own fields) goes to sculptural; the section it was collected for decides first when it
             # is a form section (gifts is none: theme_only, 2026-12-11). The tab's christmas and gifts sections are
             # added to the form section (the seller's X-mas category, or a general one's titles with a Christmas word:
-            # taxonomy_tab). Tealights and votives
-            # name no kind yet (no 티라이트 in the measures row): they fall to sculptural, unless collected for
-            # pillar-taper-candles.
+            # taxonomy_tab). Tealights and votives are the measures row's kinds tealight and votive (2026-12-12, the
+            # Tapers, Pillars & Tealights pilot), the tapers' section; a candle collected for that section is shown
+            # there too, whatever its kind sends it to as well (as Jar Candles).
             "50003353": CategoryPlacement(
                 parent="candles", split_by="kind", unresolved=CC_SCULPTURAL.handle,
                 leaves={"container": CC_JAR, "small_jar": CC_JAR, "taper": CC_PILLAR_TAPER,
-                        "pillar": CC_PILLAR_TAPER, "mini": CC_SCULPTURAL, "seller_set": CC_GIFTS},
+                        "pillar": CC_PILLAR_TAPER, "tealight": CC_PILLAR_TAPER, "votive": CC_PILLAR_TAPER,
+                        "mini": CC_SCULPTURAL, "seller_set": CC_GIFTS},
                 # 2026-12-08 (the Jar Candles sources): a product collected for Jar Candles is a jar there too, whatever
                 # its kind sends it to as well (a seller's 2-jar gift set: Gifts and Jar; taxonomy_tab's jar words
                 # took only jars from a general category)
-                source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS, "jar-candles": CC_JAR},
+                source_leaves={"christmas": CC_CHRISTMAS, "gifts": CC_GIFTS, "jar-candles": CC_JAR,
+                               "pillar-taper-candles": CC_PILLAR_TAPER},
                 # 2026-12-11: Gifts is a theme added on top like Christmas; only a seller's set (kind seller_set) makes
                 # it a form section. A candle of unknown kind collected for gifts is sculptural and a gift (the Gifts
                 # pilot of 5: 13394501396, 12437255725, ... went to Gifts alone); Jar Candles, a form, still decides

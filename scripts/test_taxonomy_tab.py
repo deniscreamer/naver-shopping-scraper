@@ -198,3 +198,37 @@ def test_a_gift_named_category_is_taken_whole_but_for_the_sections_not():
     assert not T.keeps("chouxcandles", "gifts", "토르소캔들 비너스 조각상 오브제", False)   # general: the words
     # another section's whole source is never screened by its NOT (Christmas: a birthstone in an X-mas category)
     assert T.keeps("chouxcandles", "christmas", "7월 탄생석 루비 팜캔들 눈꽃", True)
+
+
+@pytest.mark.parametrize("title, fits", [
+    ("티라이트캔들 미니양초 미니캔들 티라이트양초 오일버너용 13g, 50개", True), ("긴초 심플 테이퍼 캔들 향초", True),
+    ("[류블류샵] 핸드메이드 인테리어초 테이퍼초 소이캔들", True), ("르미에 600g 대용량 필라 캔들", True), ("팜필라 향초", True),
+    ("양키캔들 보티브캔들 향초 핑크샌즈", True), ("파이데이 미니 청키캔들 캔디스틱 오브제", True),
+    ("마블 티라이트 2구 홀더 (블루) + 티라이트", True),
+    # siwol_hyang's figures by keyword, a holder alone, a jar, a figure, Pilates
+    ("눈사람캔들 크리스마스 오브제 필라 향초", False), ("마블 티라이트 3구 홀더 (블랙)", False),
+    ("양키캔들 라지자 자캔들(대)", False), ("곰돌이 캔들", False), ("필라테스 캔들", False),
+])
+def test_a_taper_pillar_or_tealight_title(title, fits):
+    """2026-12-12, Tapers, Pillars & Tealights: the section's words over its general sources' titles."""
+    assert T.fits("chouxcandles", "pillar-taper-candles", title) is fits
+
+
+def test_a_taper_category_of_its_own_is_taken_whole():
+    s = "chouxcandles:leaf:pillar-taper-candles"
+    tsv = "\n".join(["\t".join(HEAD), line(s, "Pepe Mood", "CANDLE > 테이퍼 캔들", A), line(s, "Lumie Candle", "캔들", B)])
+    ready, _ = T.sources(T.parse(tsv), "chouxcandles", "pillar-taper-candles")
+    assert [r["whole"] for r in ready] == [True, False]
+    assert T.keeps("chouxcandles", "pillar-taper-candles", "마블 티라이트 3구 홀더 (블랙)", True) is False
+
+
+def test_a_section_takes_the_named_rows_not_marked_ready():
+    """2026-12-12 (the owner: «Пометь их готовыми и тоже собирай», the tab never edited from here): a link of the
+    section's own rows is read as ready; a link of no row of the section stops."""
+    s = "chouxcandles:leaf:pillar-taper-candles"
+    tsv = "\n".join(["\t".join(HEAD), line(s, "Pepe Mood", "CANDLE > 테이퍼 캔들", A, "нет", "сначала одна живая страница"),
+                     line(s, "Lumie Candle", "캔들", B, "нет", "сначала одна живая страница")])
+    ready, left = T.sources(T.parse(tsv), "chouxcandles", "pillar-taper-candles", also=[A])
+    assert [r["link"] for r in ready] == [A] and ready[0]["whole"] and [r["link"] for r in left] == [B]
+    with pytest.raises(T.SectionMissing):
+        T.sources(T.parse(tsv), "chouxcandles", "pillar-taper-candles", also=[A + "x"])

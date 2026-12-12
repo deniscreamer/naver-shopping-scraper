@@ -214,7 +214,7 @@ def test_baselines_block_is_optional_and_the_operators():
     table = load_table()
     block = table["rows"][0]["baselines"]
     assert {k: block[k] for k in BASE if k != "basis"} == {k: v for k, v in BASE.items() if k != "basis"}
-    assert table["version"] == 48 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
+    assert table["version"] == 49 and set(block["basis"]) >= {*BASELINES, *BASELINE_SIDES}
     check_row(ROW)                                                    # a row without the block: no composition
     check_row({**ROW, "baselines": BASE})
 
@@ -338,13 +338,14 @@ def test_a_restamped_default_carries_its_rows_version_not_the_tables():
     Scents (50003356, 50000968, 50003357, 50002677, 50002682, 50006997; the agent's, confidence 1) to 46, their own
     defaults_version 46. 2026-12-11: the row of 50003354 (candle accessories, one piece for a shared carton) to 47, its
     own defaults_version 47. 2026-12-12: its kind plate and incense_holder never a coaster, no other kind's number moved,
-    to 48, its defaults_version kept 47."""
+    to 48, its defaults_version kept 47. 2026-12-12: 50003353's kinds tealight and votive (the Tapers, Pillars &
+    Tealights pilot), to 49, its defaults_version 49."""
     table = load_table()
-    assert table["version"] == 48 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
+    assert table["version"] == 49 and {r["category_id"]: r["defaults_version"] for r in table["rows"]} == {
         "50002788": 7, "50002787": 7, "50002670": 7, "50002783": 7, "50002784": 9, "50002797": 28, "50002798": 28,
         "50002799": 28, "50002796": 28, "50002802": 28, "50002801": 28, "50002816": 28,
         "50001740": 24, "50002791": 22, "50002793": 27, "50002790": 32,
-        "50002814": 33, "50002819": 37, "50003353": 43,
+        "50002814": 33, "50002819": 37, "50003353": 49,
         **{leaf: 46 for leaf in HOME_SCENTS}, "50003354": 47}
     assert row_version(table, JUNIOR) == 7 and row_version({"version": 9}, {k: v for k, v in JUNIOR.items()
                                                                             if k != "defaults_version"}) == 9
@@ -1376,10 +1377,11 @@ def test_a_home_scents_kind_by_its_words(title, kind):
 ])
 def test_a_home_scents_pack_as_its_sellers_write_it(title, variant, expected):
     """The row's `pack.words` (2026-12-11, a1_draft.json pack_count_gaps_offline): a one-digit weight's count, a comma
-    before the count, N P; the candles' row reads none of them (its live products unmoved)."""
+    before the count, N P; the candles' row reads none of them but the comma (comma_g, 2026-12-12: a bag of 50
+    tealights, "13g, 50개")."""
     assert pack_count(_row("50003356"), title, variant) == expected
     if expected and expected[0] != 15:
-        assert pack_count(_row("50003353"), title, variant) is None
+        assert pack_count(_row("50003353"), title, variant) == (expected if ", " in expected[1] else None)
 
 
 LUMIE_TAG = "르미에 아이엠퍼퓸택 종이 방향제 2개 실내용 차량용 걸이형 냄새제거 페이퍼 디퓨저"
@@ -1408,7 +1410,7 @@ def test_a_home_scents_pack_multiplies_up_to_its_own_max():
     fifteen = pack_of(sachet, 15, _row("50003356"))
     assert fifteen["product_weight_g"]["central"] == 15 * 15
     assert pack_of(sachet, 48, _row("50003356")) == sachet
-    assert pack_of(_stamped("50003353"), 15, _row("50003353")) == _stamped("50003353")
+    assert pack_of(_stamped("50003353"), 61, _row("50003353")) == _stamped("50003353")   # its pack.max 60
 
 
 def test_a_side_no_thicker_than_its_walls_stacks_whole():
@@ -1465,3 +1467,33 @@ def test_a_holders_option_counting_its_tealights_is_no_pack():
     assert pack_count(rows["50003354"], "티라이트 램프캔들홀더", "화이트 / 티라이트SET구매(티라이트4개/향X)") is None
     assert pack_count(rows["50003354"], "캔들 홀더", "캔들 홀더 2개 세트") == (2, "variant 2개 세트")
     assert pack_count(rows["50003353"], "티라이트 캔들", "티라이트 4개입")[0] == 4
+
+
+@pytest.mark.parametrize("title, kind", [
+    ("티라이트캔들 미니양초 미니캔들 티라이트양초 오일버너용 13g, 50개", "tealight"),   # Aronica 4178839085
+    ("티라이트 소이 캔들 6구 세트 홈파티 테이블", "tealight"),                        # Pepe Mood 4587999717
+    ("양키캔들 보티브캔들 향초 핑크샌즈", "votive"),                                # Haribo's Yankee votive
+    ("통통 트위스트 테이퍼 캔들 막대초", "taper"), ("르미에 600g 대용량 필라 캔들", "pillar"),
+    ("티라이트Set (라벤더+캐모마일)", "seller_set"),                               # Noo: two scents, a set
+])
+def test_a_tealight_and_a_votive_are_kinds_of_their_own(title, kind):
+    """2026-12-12, the Tapers, Pillars & Tealights pilot: a tealight or a votive was boxed as the row's 140 g figure."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == "50003353")
+    assert default_kind(row, title, None, None)["kind"] == kind
+
+
+def test_a_candle_pack_after_a_comma_up_to_sixty():
+    """2026-12-12, the Tapers pilot of 5: Aronica 4178839085 "... 13g, 50개", a bag of 50 tealights boxed as one."""
+    row = next(r for r in load_table()["rows"] if r["category_id"] == "50003353")
+    assert pack_count(row, "티라이트캔들 미니양초 미니캔들 티라이트양초 오일버너용 13g, 50개", None) == (50, "title 13g, 50개")
+    assert pack_count(row, "르미에 600g 대용량 필라 캔들 아로마 향초", None) is None
+
+
+def test_a_candle_pack_is_laid_in_a_block():
+    """2026-12-12 (pack.grid): 50 tealights of 42 x 42 x 18 mm a block of no empty place under 30 cm, never a 90 cm
+    tube; six 2 x 3 x 1, no longer than their stack."""
+    fifty = pack_of(_stamped("50003353", "tealight"), 50, _row("50003353"))
+    sides = [fifty[n]["central"] for n in FIELDS[2:]]
+    assert max(sides) <= 300 and sides[0] * sides[1] * sides[2] == 50 * 42 * 42 * 18 and fifty[FIELDS[0]]["central"] == 700
+    six = pack_of(_stamped("50003353", "tealight"), 6, _row("50003353"))
+    assert [six[n]["central"] for n in FIELDS[2:]] == [84, 54, 42]          # 2 x 3 x 1, as small as the stack

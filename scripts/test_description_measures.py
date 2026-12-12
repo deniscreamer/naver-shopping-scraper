@@ -2654,3 +2654,12 @@ def test_a_flat_pieces_size_in_a_faq_answer_labelled_cells_or_a_bracketed_unit()
     # a question with its own numbers, or three axes, is no such row
     assert not D.read_rows([["사이즈 30 x 40 cm 가능?", "115 x 160(mm)"]], two_sides=True)["product_sizes"][1:]
     assert not D.read_rows([["가로 10cm 세로 13cm 높이 3cm"]], two_sides=True)["product_sizes"]
+
+
+def test_a_weight_head_with_its_first_part_on_its_line():
+    """2026-12-12, the Tapers pilot of 5: Offord 11114691382 "·중량:머랭트리 약25g / 눈사람약20g", a tree and a
+    snowman, read as the tree's 25 g."""
+    got = D.set_parts(["·구성:캔들+선물포장", "·사이즈:머랭트리 약4 x 4 x 5", "·중량:머랭트리 약25g", "눈사람약20g"],
+                      (10, 3000))
+    assert [(p["name"], p["g"]) for p in got["tables"][0]] == [("머랭트리", 25.0), ("눈사람", 20.0)]
+    assert D.set_parts(["·중량:머랭트리 약25g", "포장 후 발송"], (10, 3000))["tables"] == []   # one part: no table

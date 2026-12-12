@@ -833,9 +833,26 @@ def _table(parts: list[dict[str, Any]], band: tuple[float, float]) -> list[dict[
     return parts
 
 
+# a weight head with its first part on its own line, the next parts below (2026-12-12, the Tapers pilot of 5: Offord
+# 11114691382 "·중량:머랭트리 약25g / 눈사람약20g", a tree and a snowman read as the tree's 25 g): the head and the part
+# as two rows
+_PART_HEAD_INLINE = re.compile(r"^\s*[•·*\-]?\s*(?:무\s*게|중\s*량)\s*[:：]\s*(.+)$")
+
+
+def _head_split(rows: list[str]) -> list[str]:
+    out: list[str] = []
+    for i, row in enumerate(rows):
+        m = _PART_HEAD_INLINE.match(row)
+        if m and _PART_ROW.match(m.group(1)) and i + 1 < len(rows) and _PART_ROW.match(rows[i + 1]):
+            out += ["중량", m.group(1).strip()]
+        else:
+            out.append(row)
+    return out
+
+
 def set_parts(lines: list[str], band: tuple[float, float]) -> dict[str, Any]:
     """The parts' tables the rows state (see above) -> {"tables": [[{name, g, quote}, ...], ...], "each": [g, ...]}."""
-    rows = [str(r).strip() for r in lines]
+    rows = _head_split([str(r).strip() for r in lines])
     tables: list[list[dict[str, Any]]] = []
     for i, row in enumerate(rows):                      # a weight head, then a part per row (or per two rows)
         if not _PART_HEAD.match(row):
