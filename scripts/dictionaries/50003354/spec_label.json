@@ -1,0 +1,14 @@
+{
+ "format": "dictionary/1",
+ "kind": "spec_label",
+ "backed_up": "2026-12-12T04:37:55Z",
+ "entries": {
+  "모델명": "Model Name",
+  "브랜드": "Brand",
+  "소재": "Material",
+  "원산지": "Country of Origin",
+  "제조사": "Manufacturer",
+  "형태": "Shape",
+  "홀더 형태": "Holder Shape"
+ }
+}

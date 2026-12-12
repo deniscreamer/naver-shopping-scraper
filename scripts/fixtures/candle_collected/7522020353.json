@@ -1,0 +1,1882 @@
+{
+ "key": "chouxcandles:naver:100311052:7522020353",
+ "listing": {
+  "product_id": "7522020353",
+  "link": "https://smartstore.naver.com/pepecandle/products/7522020353",
+  "name": "앤틱 롱 테이퍼 촛대 (3sizes) 캔들 양초 향초 받침 받침대 크리스마스 인테리어",
+  "store": {
+   "name": "페페무드",
+   "slug": "pepecandle",
+   "link": "https://smartstore.naver.com/pepecandle",
+   "channel_no": "100311052"
+  },
+  "pricing": {
+   "sale_price": 13900,
+   "discounted_price": 13900,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 139,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "category_id": "50003354",
+  "reviews": {
+   "count": 8,
+   "average_score": 4.88,
+   "premium_count": 0
+  },
+  "stock_quantity": 4,
+  "image": "https://shop-phinf.pstatic.net/20221106_78/1667733454141w0DOy_JPEG/68869281914589683_1523348155.jpg",
+  "is_ad": false,
+  "query": null,
+  "seller_category": {
+   "link": "https://smartstore.naver.com/pepecandle/category/b610f777715d4ccea4d5746463343efd",
+   "id": "b610f777715d4ccea4d5746463343efd",
+   "name": "X-mas",
+   "store": "pepecandle",
+   "page": 2
+  },
+  "key": "chouxcandles:naver:100311052:7522020353",
+  "section": "candle-accessories"
+ },
+ "details": {
+  "id": "7522020353",
+  "origin_product_id": "7486381724",
+  "name": "앤틱 롱 테이퍼 촛대 (3sizes) 캔들 양초 향초 받침 받침대 크리스마스 인테리어",
+  "link": "https://smartstore.naver.com/pepecandle/products/7522020353",
+  "catalog_id": "85066520675",
+  "catalog_link": "https://search.shopping.naver.com/catalog/85066520675",
+  "status": "SALE",
+  "sale_type": "NEW",
+  "is_displayed": true,
+  "pricing": {
+   "sale_price": 13900,
+   "discounted_price": 13900,
+   "discount_ratio": 0,
+   "seller_discount": 0,
+   "manager_discount": 0,
+   "currency": "KRW",
+   "points": {
+    "purchase": 139,
+    "text_review": 0,
+    "photo_video_review": 0,
+    "after_use_text_review": 0,
+    "after_use_photo_video_review": 0,
+    "store_member_review": 0
+   }
+  },
+  "stock_quantity": 4,
+  "has_options": true,
+  "has_supplements": true,
+  "images": [
+   "https://shop-phinf.pstatic.net/20221106_78/1667733454141w0DOy_JPEG/68869281914589683_1523348155.jpg",
+   "https://shop-phinf.pstatic.net/20221027_252/1666856982933FQAg1_JPEG/67992810741374269_441129948.jpg",
+   "https://shop-phinf.pstatic.net/20221106_143/1667733409950zVgnR_JPEG/68869298626890302_1870906424.jpg",
+   "https://shop-phinf.pstatic.net/20221106_281/1667733410270JyP70_JPEG/68869298917732625_899436687.jpg",
+   "https://shop-phinf.pstatic.net/20221106_86/16677334105924cAFO_JPEG/68869299240300421_1574659768.jpg",
+   "https://shop-phinf.pstatic.net/20221106_5/1667733462417dhb6F_JPEG/68869351083840511_565221026.jpg",
+   "https://shop-phinf.pstatic.net/20221106_206/1667733462786TR9yd_JPEG/68869351448696166_1814828197.jpg",
+   "https://shop-phinf.pstatic.net/20221106_192/16677334630306xCfM_JPEG/68869351706093769_369354770.jpg",
+   "https://shop-phinf.pstatic.net/20221106_132/1667733463271guESA_JPEG/68869351945517219_1561719296.jpg",
+   "https://shop-phinf.pstatic.net/20221106_132/1667733463585a07ec_JPEG/68869352255151306_593208872.jpg"
+  ],
+  "category": {
+   "id": "50003354",
+   "name": "촛대/홀더",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "촛대/홀더"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003354"
+   ]
+  },
+  "brand": "페페무드",
+  "brand_id": null,
+  "manufacturer": "페페무드 oem",
+  "model_name": "앤틱 롱 테이퍼 촛대 (3sizes)",
+  "tags": [
+   "인테리어장식",
+   "촛대장식",
+   "크리스마스장식",
+   "크리스마스소품",
+   "캔들소품",
+   "집들이선물",
+   "크리스마스캔들",
+   "크리스마스캔들홀더",
+   "크리스마스용품",
+   "크리스마스데코"
+  ],
+  "page_title": "앤틱 롱 테이퍼 촛대 (3sizes)",
+  "reviews": {
+   "count": 8,
+   "average_score": 4.88,
+   "premium_count": 0
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": null,
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": null,
+   "company": "롯데택배",
+   "extra_fee_area2": null,
+   "extra_fee_area3": null,
+   "extra_fee_text": null
+  },
+  "is_free_delivery": false,
+  "is_today_delivery": true,
+  "has_arrival_guarantee": false,
+  "has_regular_subscription": false,
+  "has_free_return_insurance": false,
+  "is_minor_purchasable": true,
+  "is_adult_restricted": false,
+  "is_in_naver_shopping": true,
+  "option_groups": null,
+  "variants": null,
+  "supplements": null,
+  "description": {
+   "html": "<div class=\"se-viewer se-theme-default\" lang=\"ko-KR\">\n    <!-- SE_DOC_HEADER_START -->\n    <!--@CONTENTS_HEADER-->\n    <!-- SE_DOC_HEADER_END -->\n    <div class=\"se-main-container\">\n                <div class=\"se-component se-sectionTitle se-l-default\" id=\"SE-72037029-ff8e-46c2-add6-9df5c768f467\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-sectionTitle se-l-default\">\n                            <div class=\"se-module se-module-text\"><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b8660776-10d4-424f-9298-530f4196a67e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e79250d7-421b-44d1-aa12-2f99cf633068\"><b>앤틱 롱 테이퍼 촛대 (3sizes)</b></span></p><!-- } SE-TEXT --></div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-d1482161-ece1-43dc-9a39-62510ae7036b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-d1482161-ece1-43dc-9a39-62510ae7036b&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_92/1667733647681Yjufn_JPEG/20221024_153352.jpg&quot;,&quot;originalWidth&quot;:&quot;1000&quot;,&quot;originalHeight&quot;:&quot;1000&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_92/1667733647681Yjufn_JPEG/20221024_153352.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-f4352f0c-8c6e-45d4-aeef-c8e2870fc79e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-72dbee34-4425-4807-8597-c987b7878a33\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d2967efb-0c0a-4ec7-9fe3-833de3137416\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-07fe4d8e-c777-43e5-8469-11794ba94a89\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ac657fb9-9bda-4e6c-9cdf-198733dfbbd9\">크리스마스 감성 물씬 풍기는 촛대를 데려 왔어요!</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f8080196-2745-489c-a46d-8b543d211958\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-cc44356c-c4ca-47b9-9d27-57e0edee6a69\">테이퍼 캔들 촛대 중에 가장 클래식하고 멋스러운 제품인 것 같아요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d6aa3617-73d3-4623-b47f-766c56f99682\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-80715a4f-1452-4227-a991-8b50eb42e04f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-78d6b06c-6ecf-4cfd-8a2c-0410d276e963\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-65d27c3a-a865-426e-90b4-9542fc95302e\">화이트, 골드 브라운 2가지 컬러로 준비했는데요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a67dfbc2-2daf-4bae-a6dc-a8a7bf9af718\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-7f1d5243-aef3-4596-a9ce-684fe4fc37f6\">화이트 컬러는 빈티지함을 살리기 위해 스크래치 자국이 들어가 있습니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-0ee26318-37aa-40e0-90f0-dfc9e9e0d2c1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ee9a64d5-3879-41d2-bfd4-36db8277a6c1\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-9f173cd0-6d54-4415-a54f-70917e0f1404\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9e6efdfe-d800-4f84-85d3-1b427af333e2\">초를 꽂지 않고 장식으로 두어도 예쁘고요,</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a45402d3-d835-4ff8-a90b-e73a5b34dc7f\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-882a2d9e-2fac-4355-b41e-d005480c4bc8\">크리스마스 홈파티 테이블이나 협탁 위에 두어 크리스마스 무드를 만끽해 보세요 :)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-0d99ebcd-7ff1-4528-8caa-5015d76db8a9\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-31740ff8-e94c-4d8f-bd6c-6e2d84daa29e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-15af788c-8e24-45ec-8953-46ebad5dfa31\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b50c7b07-ec5d-414e-bd84-9fbe2f481fa2\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-6712affa-0a29-497f-b911-54e1a4066ab3\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-27bb6b2e-d511-4570-a978-d54a6500d68d\"><b>컬러</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-7071446e-58b9-4c3c-a4ba-da61e1349c0f\"><span style=\"\" class=\"se-fs- se-ff- se-weight-unset  \" id=\"SE-2301e79c-1720-4034-840b-75e3f326b224\">화이트, 골드 브라운</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f707c1af-9928-425c-ac5a-28e0e31f8890\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-806c70e8-e525-46ab-9d5d-581461779618\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-2488a67a-3577-4b50-a386-8f751b5d76e6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-e639522d-37f2-403b-bec4-278ad9c3e730\"><b>​</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-b5b80ab1-bb30-4b8a-8ba1-e99d4cf35531\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8e6303fa-2f2a-4750-9f2c-2ba14f00c6b1\"><b>사이즈(cm)</b></span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-8134aef9-a54b-42e9-88ba-1b8d6a6d8d86\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-8134aef9-a54b-42e9-88ba-1b8d6a6d8d86&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_299/1667734509381Y1JpY_JPEG/%EC%82%AC%EC%9D%B4%EC%A6%88.jpg&quot;,&quot;originalWidth&quot;:&quot;2520&quot;,&quot;originalHeight&quot;:&quot;2176&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_299/1667734509381Y1JpY_JPEG/%EC%82%AC%EC%9D%B4%EC%A6%88.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-9e8d4651-0c74-47ca-b1a9-eac26e767734\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a37e5293-f8d5-4ae3-8384-86a97c408db0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-97d255a0-ad16-4e70-88ac-6614078b946e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-793764ce-20a1-4fd1-82f1-3c63ac3c99b6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a9cc02d9-b44a-49cd-821f-9918e9458093\"><b>재질</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e6f441cb-2d47-45a9-b6c6-b87e85c987c7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-8a852eb2-7254-4b1b-9467-cd04493ce3c4\">금속 철</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-3e580eb0-4ceb-4847-b7f0-b4cf04bb1163\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-20ad4e2f-e161-4fd3-a715-5c9bb83279a8\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-56b534a2-e0ea-4da0-a841-da6fa030418c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-db484e46-1cf1-4308-aaf1-72817158f571\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-3cf106c9-8991-436a-ade6-b6cbfb7ba2f8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-d2640e55-fbe6-4680-a06b-30ff1ec710c7\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line4\" id=\"SE-c23064d4-21f1-44df-ba86-7f560239d2fa\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line4 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-a7194afc-d67c-4c26-8ab8-613f4ed0efdf\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-a7194afc-d67c-4c26-8ab8-613f4ed0efdf&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_24/1667734948133EcEwf_JPEG/20221024_153145.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_24/1667734948133EcEwf_JPEG/20221024_153145.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            <div class=\"se-module se-module-text se-caption\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-fb4f5f32-173b-48fc-905f-df89caab83b3\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-6a1ceb1d-b0d0-4fb4-9370-834055dfd7cf\">화이트</span></p></div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ee828d8c-661d-43b4-88d7-03d803ac3975\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-591c2ae8-a9cb-4015-b20b-57855678a112\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2ace9a43-1e85-43a2-a373-eb4ab35baf32\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-098a0c99-6eae-4412-9df1-50c3dad8dbc6\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-098a0c99-6eae-4412-9df1-50c3dad8dbc6&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_24/16677349481562AyLW_JPEG/20221024_153216.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_24/16677349481562AyLW_JPEG/20221024_153216.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            <div class=\"se-module se-module-text se-caption\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-480d4b94-70da-4617-8eab-8558c54ebd48\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a65633e3-7431-4f90-acee-e728b5d9a9bd\">골드 브라운</span></p></div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-sectionTitle se-l-default\" id=\"SE-3726fcef-13bc-4949-838a-614ae89d4c3a\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-sectionTitle se-l-default\">\n                            <div class=\"se-module se-module-text\"><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-fdc0e9e8-9557-4f10-abdd-179b7d116541\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-962bb85c-d484-4b82-918b-30ab50f3ad2d\"><b>​</b></span></p><!-- } SE-TEXT --></div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-sectionTitle se-l-default\" id=\"SE-6e0b0ec4-d31f-45de-aa9e-97d1ea11c5a8\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-sectionTitle se-l-default\">\n                            <div class=\"se-module se-module-text\"><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a07876d8-34cd-4a0a-ab99-5131931324c7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-9dfb6977-c603-40f7-93b3-f2c742ed6ebd\"><b>- Detail -</b></span></p><!-- } SE-TEXT --></div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-23ab86d2-989c-4212-93a6-0584db429980\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-8825dc75-1b4f-4b48-b5b6-9504076076f0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-085bd32b-54c6-4d38-ac35-79cadfe4c5d1\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-imageStrip se-imageStrip2 se-l-default\" id=\"SE-57476943-c4fc-4f1c-afe9-33fa810aaf64\">\n                    <div class=\"se-component-content se-component-content-extend\">\n                        <div class=\"se-section se-section-imageStrip se-l-default\">\n                            <div class=\"se-imageStrip-container se-imageStrip-col-2\">\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-122a1339-1a70-4616-93bb-673aba73dd76&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_191/1667734874134QgDld_JPEG/20221024_153125.jpg&quot;,&quot;originalWidth&quot;:&quot;2832&quot;,&quot;originalHeight&quot;:&quot;2832&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_191/1667734874134QgDld_JPEG/20221024_153125.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                                <div class=\"se-module se-module-image\" style=\"width:50.0%;\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-ad5f1efa-f52f-4a91-a44b-527cb9e485ca&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_203/1667734874268AT5zp_JPEG/20221024_153119.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_203/1667734874268AT5zp_JPEG/20221024_153119.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-16544786-50ce-499f-a5cb-044234b0243a\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f727a48e-eb8c-4e68-9d5a-4555caf396e7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-193056b9-b3f7-484b-a57f-8d786b9ee96e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f8cf4cd1-8b45-414b-91fa-54f634c50c0e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-abce7de3-a163-4db3-aa80-bf2b8c3e569f\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-64941c2a-d223-44fc-8f5f-933eddc28313\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-671629ca-50bc-4c7f-a7c0-148d19add707\">화이트 컬러 제품은 위 사진들 처럼 빈티지함을 살리기 위해</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-50b7b199-1930-4ebf-a947-1f4d2bdb55aa\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f1487265-3077-4131-918b-8f4ddb9fa876\">사포로 긁은 듯한 스크래치 효과가 들어가 있습니다 :)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-18b071f6-e4c6-49c3-ac51-6ccddbe90811\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c8308bd3-cf5a-4c54-9f9d-54ff69b754e8\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-bc5564d2-8337-427c-91db-717d4638546d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-88af63d4-350b-4d2e-a001-73bcb2fb7701\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-be88e9bc-d82b-40fc-b926-d30725fbc149\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-5eca653e-d6a0-4dc5-8b3a-87345c9cd1a4\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-8384b085-1cce-4e13-bb18-66c7256c179b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-8384b085-1cce-4e13-bb18-66c7256c179b&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_221/1667734874132F7OLS_JPEG/20221024_153132.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_221/1667734874132F7OLS_JPEG/20221024_153132.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-1a9019e6-7d66-44f2-8165-a898578c8ec0\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-4f75c93f-6331-468b-ab05-31b730ae4d1b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-2c022c0b-c91d-4ff3-9672-f3aca5cd4cdd\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line4\" id=\"SE-5703ee82-c91e-4cf3-9133-a7ac827d7e74\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line4 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-47e9168e-2a8e-4b0c-9dbe-8172e10dc03b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-47e9168e-2a8e-4b0c-9dbe-8172e10dc03b&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_230/1667734994810l3uCE_JPEG/20221024_152957.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_230/1667734994810l3uCE_JPEG/20221024_152957.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-ebb6d491-91d3-4aa0-9409-d0a6b5433a3a\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-42a3f27c-8dd2-4a8c-8f70-26f126102646\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-df1d3e07-065f-4ad7-bbe9-cbcd9a9f68eb\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-da56593c-d7ca-4972-8849-b15209617f15\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-da56593c-d7ca-4972-8849-b15209617f15&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_64/1667734994997UBdSK_JPEG/20221024_153050.jpg&quot;,&quot;originalWidth&quot;:&quot;2928&quot;,&quot;originalHeight&quot;:&quot;2928&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_64/1667734994997UBdSK_JPEG/20221024_153050.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-da56593c-d7ca-4972-8849-b15209617f15&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;860&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;32.6797385620915&quot;, &quot;y&quot; : &quot;31.045751633986928&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/5973087426&quot;, &quot;title&quot;: &quot;트위스트 테이퍼 캔들 2type/ 향초 양초 소이 아로마 인테리어 오브제 크리스마스 돌상&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;7,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:5945233050} }   ] } ,  { &quot;point&quot; : { &quot;x&quot; : &quot;75.16339869281046&quot;, &quot;y&quot; : &quot;41.17647058823529&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/4745663574&quot;, &quot;title&quot;: &quot;테이퍼 캔들 /향초 양초 소이 아로마 인테리어 오브제 홈데코 크리스마스 집들이 돌상&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;6,500원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:4733010107} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-54fe5599-1cb1-497d-875c-e5b691a060c3\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-d0f6e990-7bc6-40e2-b777-b00d07c3a842\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-775a2bea-ee14-460f-839a-17aa4cc2ebc5\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-847d37bd-260b-4bcc-bf00-5e0a2a623e6b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c8fa381d-0e0e-421f-9a52-384294262992\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-da086901-bbfb-484c-baaf-4be0ffd0c36e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-da086901-bbfb-484c-baaf-4be0ffd0c36e&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_24/1667734995118URHQi_JPEG/20221024_153250.jpg&quot;,&quot;originalWidth&quot;:&quot;2965&quot;,&quot;originalHeight&quot;:&quot;2965&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_24/1667734995118URHQi_JPEG/20221024_153250.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                            <div class=\"se-module se-module-text se-caption\"><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-803aa568-35ec-4bc5-9d84-2548fda615d1\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-de37e773-5893-43e6-9bf0-941539a9288a\">S, M, L</span></p></div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a7650ce8-6d5e-4ef0-9323-a61f28508a22\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-df284be4-7f70-497f-be01-7eea33d3b083\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4886d71a-ebea-468c-9b43-49a6ecdee7b2\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e62d3c1f-f579-445e-b1f0-2433b3226713\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-882eb3a7-5f4b-4817-9c88-77cd0e1fc0a4\">골드 브라운 컬러는 쨍한 컬러가 아니라</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-69afe691-05b7-4520-a131-0910b4ed049d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-3c8fcac0-194c-4ad0-9d40-f61d5cfeedbf\">톤 다운된 고급스럽고 감성적인 컬러감의 제품입니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-835feb5c-3315-438d-bcae-3460c218d3c6\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-ff4b4ffd-969a-4c05-95aa-f6e6710fb1db\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-3e2cb380-3037-4dd6-86a4-faa40321aa74\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-f14ece26-1676-4509-b6ec-bec3d9596ce3\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-e06e1f64-1a71-40ce-bd1d-fe27c21c320e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-e06e1f64-1a71-40ce-bd1d-fe27c21c320e&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_20/16677349952265ndOS_JPEG/20221024_153631.jpg&quot;,&quot;originalWidth&quot;:&quot;2872&quot;,&quot;originalHeight&quot;:&quot;2872&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_20/16677349952265ndOS_JPEG/20221024_153631.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-e06e1f64-1a71-40ce-bd1d-fe27c21c320e&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;859&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;58.82352941176471&quot;, &quot;y&quot; : &quot;25.816993464052292&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/7466592285&quot;, &quot;title&quot;: &quot;크리스마스 미니 리스 4types/ 성탄절 파티 테이블 소품 선물 장식 홈파티 데코 용품&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;5,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:7431542265} }   ] } ,  { &quot;point&quot; : { &quot;x&quot; : &quot;49.673202614379086&quot;, &quot;y&quot; : &quot;86.60130718954248&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/7498987112&quot;, &quot;title&quot;: &quot;크리스마스 포인세티아 투톤 캔들 선물 세트 (선물상자포장) / 향초 오브제 집들이 양초&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;20,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:7463826716} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-6a4efca8-df27-4e50-b5ac-c53f0184d6a6\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a133ddd9-8034-4b80-b658-f32fa32bbcba\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-52f3ac47-af2c-45d1-833b-b74da284837e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-613dce03-bb21-4553-8205-15898044c3ec\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-416b7891-b94c-4e0a-9404-a7b215cd193b\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-3d6f32b5-2a5b-44d7-b436-868352c07ed8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-22c243b2-75e8-450a-87b2-36aab987bf53\">함께 연출한 대부분의 제품은 페페무드 제품입니다 :)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-4910b3db-6487-4416-8501-0d5de548968c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-34d8cfc1-5b34-4636-a0c8-09dd559769bb\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-9257cfdd-c1cb-4d1c-aa20-85626293bbd5\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-a9c0aa2f-568c-45f4-89db-2ef099576b4d\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-998fd8cf-539d-4bc2-b90d-2ad4e1dae15d\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-998fd8cf-539d-4bc2-b90d-2ad4e1dae15d&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_82/1667735029850tXSkT_JPEG/20221023_154248.jpg&quot;,&quot;originalWidth&quot;:&quot;2920&quot;,&quot;originalHeight&quot;:&quot;2920&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_82/1667735029850tXSkT_JPEG/20221023_154248.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-998fd8cf-539d-4bc2-b90d-2ad4e1dae15d&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;860&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;59.150326797385624&quot;, &quot;y&quot; : &quot;37.58169934640523&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/5973087426&quot;, &quot;title&quot;: &quot;트위스트 테이퍼 캔들 2type/ 향초 양초 소이 아로마 인테리어 오브제 크리스마스 돌상&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;7,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:5945233050} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-425fba74-aa61-4544-a235-23c3942799a2\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-7246e517-1b7f-4bc9-8175-f95c04a67f5d\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c9339166-f44c-4feb-86e9-e85a9b28f6ea\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-material se-l-default\" id=\"SE-1e40df94-7536-4232-9599-bd5f1e20c027\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-material se-section-align-center se-l-default\">\n                            <a href=\"https://smartstore.naver.com/main/products/5973087426\" target=\"_blank\" class=\"se-module se-module-material se-material-shopping __se_link se-material-shopping-bSize\" data-linktype=\"material\" data-linkdata=\"{&quot;id&quot; : &quot;SE-1e40df94-7536-4232-9599-bd5f1e20c027&quot;, &quot;type&quot; : &quot;shopping&quot;, &quot;title&quot; : &quot;트위스트 테이퍼 캔들 2type/ 향초 양초 소이 아로마 인테리어 오브제 크리스마스 돌상&quot;, &quot;link&quot; : &quot;https://smartstore.naver.com/main/products/5973087426&quot;, &quot;dataId&quot; : &quot;83517586914&quot;, &quot;thumbnail&quot; : &quot;https://shopping-phinf.pstatic.net/main_8351758/83517586914.1.jpg&quot; }\">\n                                    <div class=\"se-material-thumbnail\">\n                                        <img class=\"se-material-thumbnail-resource\" src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shopping-phinf.pstatic.net/main_8351758/83517586914.1.jpg\"  alt=\"\">\n                                    </div>\n                                <div class=\"se-material-info\">\n                                    <div class=\"se-material-info-container\">\n                                        <strong class=\"se-material-title\">트위스트 테이퍼 캔들 2type/ 향초 양초 소이 아로마 인테리어 오브제 크리스마스 돌상 </strong>\n                                        <dl class=\"se-material-detail\">\n                                        </dl>\n                                    </div>\n                                </div>\n                            </a>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;:&quot;v2_material_shopping&quot;, &quot;id&quot; :&quot;SE-1e40df94-7536-4232-9599-bd5f1e20c027&quot; , &quot;data&quot; : { &quot;materialId&quot; : &quot;83517586914&quot;, &quot;subId&quot; : &quot;&quot;, &quot;shoppingInfo&quot; : {&quot;mallName&quot;:&quot;페페무드&quot;,&quot;nPayPcType&quot;:&quot;2&quot;,&quot;price&quot;:&quot;7,900&quot;,&quot;isMatchSale&quot;:false,&quot;nPayMblType&quot;:&quot;2&quot;} }}\"></script>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-9189fea5-2e68-4fbf-b4de-3101734e3305\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-7200bc91-f798-41a8-84f5-a81eb856eaa8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-05d884a4-e4f2-474e-8fcd-9050d3764b7e\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-d8089ea9-382c-4e91-b9bd-dfdb60cca1ff\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-daf7cd52-c0af-4a49-b307-6ce7d78b3e52\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-8880a1e5-4137-42f6-89fa-571b2b482864\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-8880a1e5-4137-42f6-89fa-571b2b482864&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_110/1667735030114mAG6C_JPEG/20221023_154407.jpg&quot;,&quot;originalWidth&quot;:&quot;2828&quot;,&quot;originalHeight&quot;:&quot;2828&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_110/1667735030114mAG6C_JPEG/20221023_154407.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-a8491c60-4bfc-4dd2-bc4b-499b9cc68370\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-f7344d83-7549-4d6e-90bc-5db3ed2b63a4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-6cf6933e-3a85-4eb7-a18c-5f59905f3a8e\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line4\" id=\"SE-ff4525c1-eb92-4e56-8b08-288894289734\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line4 se-section-align-center\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-68b8d9a5-72f9-4be4-8e99-b29030f63c70\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align- \" style=\"\" id=\"SE-9d677702-7681-46d7-83f4-414889981bb7\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b5b655d4-fe97-4771-947a-c5e3ad2e2079\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-c64809e3-f04f-4a5b-bba6-ec919885494b\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c64809e3-f04f-4a5b-bba6-ec919885494b&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_124/1667735108988L6aBY_JPEG/20221104_151622.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_124/1667735108988L6aBY_JPEG/20221104_151622.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-c64809e3-f04f-4a5b-bba6-ec919885494b&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;860&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;56.5359477124183&quot;, &quot;y&quot; : &quot;41.17647058823529&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/5973087426&quot;, &quot;title&quot;: &quot;트위스트 테이퍼 캔들 2type/ 향초 양초 소이 아로마 인테리어 오브제 크리스마스 돌상&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;7,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:5945233050} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-2cccbaf0-a326-41bf-9efd-1225f573d9bd\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-1495b0b9-3ada-4810-b645-1cc22c0452a8\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-671d4e41-5b23-4ffe-966a-6d96abd3daef\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-c363f216-59e0-42ce-b009-5e07eb2c0ab0\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-c363f216-59e0-42ce-b009-5e07eb2c0ab0&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_139/16677351074257efRU_JPEG/20221104_151829.jpg&quot;,&quot;originalWidth&quot;:&quot;3024&quot;,&quot;originalHeight&quot;:&quot;3024&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_139/16677351074257efRU_JPEG/20221104_151829.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-c363f216-59e0-42ce-b009-5e07eb2c0ab0&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;860&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;48.36601307189542&quot;, &quot;y&quot; : &quot;20.588235294117645&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/4745663574&quot;, &quot;title&quot;: &quot;테이퍼 캔들 /향초 양초 소이 아로마 인테리어 오브제 홈데코 크리스마스 집들이 돌상&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;6,500원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:4733010107} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-4d99998c-853f-4abb-ba55-21f51adebde7\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-be695e5c-7fb3-4c8f-8ef8-e97a1840660c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-c1881d8e-c39e-4de4-af58-bd10fb4e2638\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-cc7c9b22-c4d8-4228-a269-fcd443604860\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-cc7c9b22-c4d8-4228-a269-fcd443604860&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_59/1667735107627tQBau_JPEG/20221104_151842.jpg&quot;,&quot;originalWidth&quot;:&quot;2977&quot;,&quot;originalHeight&quot;:&quot;2977&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_59/1667735107627tQBau_JPEG/20221104_151842.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-cc7c9b22-c4d8-4228-a269-fcd443604860&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;859&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;56.5359477124183&quot;, &quot;y&quot; : &quot;39.869281045751634&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/7521474709&quot;, &quot;title&quot;: &quot;유칼립투스 크리스마스 리스 / 성탄절 테이블 소품 장식 홈파티 x-mas 인테리어 용품&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;16,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:7485840817} }   ] } ,  { &quot;point&quot; : { &quot;x&quot; : &quot;91.50326797385621&quot;, &quot;y&quot; : &quot;70.91503267973856&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/7521839999&quot;, &quot;title&quot;: &quot;스트라이프 손잡이 테이퍼 촛대 (3colors) 캔들 양초 향초 받침 받침대 크리스마스&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;18,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:7486202678} }   ] } ,  { &quot;point&quot; : { &quot;x&quot; : &quot;44.771241830065364&quot;, &quot;y&quot; : &quot;90.19607843137256&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/7356619858&quot;, &quot;title&quot;: &quot;크리스마스 큐브 캔들 선물 세트 (선물상자포장) 향초 오브제 크리스마스 집들이 양초 봉봉&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;15,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:7321952302} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-50107e56-bd44-4f6a-b01a-3b7c5e27fa24\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-f91d5aaa-f60d-4c4b-be5e-6fd4efb370f0\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-77e8acb6-42a4-4d28-956d-9174e141d247\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-51e901b1-8250-4491-92ac-4155c0335d47\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-51e901b1-8250-4491-92ac-4155c0335d47&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_1/1667735107923iNqhM_JPEG/20221104_152354.jpg&quot;,&quot;originalWidth&quot;:&quot;2852&quot;,&quot;originalHeight&quot;:&quot;2852&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_1/1667735107923iNqhM_JPEG/20221104_152354.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-51e901b1-8250-4491-92ac-4155c0335d47&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;860&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;83.33333333333334&quot;, &quot;y&quot; : &quot;51.9607843137255&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/5142957966&quot;, &quot;title&quot;: &quot;돔 캔들 /향초 양초 소이 아로마 인테리어 선물 오브제 크리스마스 집들이 홈데코 신혼&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;14,500원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:5123799550} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-05ebb410-424d-4d2a-b983-993ea0189113\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e3fb86d8-15a5-4fbd-b339-856ccb7c006e\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-41897e7a-8fc9-492b-8762-68ed5f750481\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-2ad1c7ee-c3aa-43c0-a7f6-5f48a26d7aaf\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-2ad1c7ee-c3aa-43c0-a7f6-5f48a26d7aaf&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_85/1667735108875hTNCF_JPEG/20221104_152401.jpg&quot;,&quot;originalWidth&quot;:&quot;2936&quot;,&quot;originalHeight&quot;:&quot;2936&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_85/1667735108875hTNCF_JPEG/20221104_152401.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-2ad1c7ee-c3aa-43c0-a7f6-5f48a26d7aaf&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;860&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;9.15032679738562&quot;, &quot;y&quot; : &quot;91.83006535947712&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/6406854478&quot;, &quot;title&quot;: &quot;무드등 티라이트 촛대 (실버) / 캔들 유럽 오브제 감성 홀더 예쁜 크리스마스 양초 초&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;15,900원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:6376338081} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-6ba189cf-3a09-41dd-bbdf-cf8ae4c56dc1\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-e371b9f9-903d-43d6-8d4c-f94c8aa70eb4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-88b56bf5-72fc-4ffc-97ed-5692e8e9ce49\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-08bd20ce-4ef0-4592-ad85-e3b36d794f69\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-08bd20ce-4ef0-4592-ad85-e3b36d794f69&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_250/1667735108591pWqWT_JPEG/20221104_152538.jpg&quot;,&quot;originalWidth&quot;:&quot;2920&quot;,&quot;originalHeight&quot;:&quot;2920&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_250/1667735108591pWqWT_JPEG/20221104_152538.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                    <script type=\"text/data\" class=\"__se_module_data\" data-module=\"{&quot;type&quot;: &quot;v2_image&quot;, &quot;id&quot;: &quot;SE-08bd20ce-4ef0-4592-ad85-e3b36d794f69&quot;, &quot;data&quot;: {&quot;width&quot; : &quot;860&quot;, &quot;height&quot; : &quot;860&quot;, &quot;mediaTags&quot; : [  { &quot;point&quot; : { &quot;x&quot; : &quot;57.51633986928104&quot;, &quot;y&quot; : &quot;49.01960784313725&quot; }, &quot;links&quot; : [  { &quot;url&quot;: &quot;https://smartstore.naver.com/main/products/5896382581&quot;, &quot;title&quot;: &quot;영문 인테리어 북 / 소품 가짜책 촬영 디스플레이 노트 감성 영자 영어 책 데코 꾸미기&quot;, &quot;iconType&quot;: &quot;none&quot;, &quot;description&quot; : &quot;7,000원&quot;, &quot;meta&quot;: {&quot;productNo&quot;:5869187134} }   ] }   ] }}\"></script>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-65b9df56-12fd-4abe-a048-d38d243a4360\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-bd46afe1-6817-4e57-8ba6-de52b790e66b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-72485ef7-21d3-48ed-b39f-e4ebd7cdccf0\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-image se-l-default\" id=\"SE-2bde00fb-ccba-47dd-9c99-b1baf7ed60c5\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-2bde00fb-ccba-47dd-9c99-b1baf7ed60c5&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_115/1667735109703TJkiE_JPEG/20221104_152543.jpg&quot;,&quot;originalWidth&quot;:&quot;2624&quot;,&quot;originalHeight&quot;:&quot;2624&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_115/1667735109703TJkiE_JPEG/20221104_152543.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-image se-l-default\" id=\"SE-4ec4c949-6206-44c9-89ce-547c677c6f0e\">\n                    <div class=\"se-component-content se-component-content-fit\">\n                        <div class=\"se-section se-section-image se-l-default se-section-align-center\">\n                                <div class=\"se-module se-module-image\" style=\"\">\n                                    <a class=\"se-module-image-link __se_image_link __se_link\" style=\"\" onclick=\"return false;\" data-linktype=\"img\" data-linkdata=\"{&quot;id&quot;:&quot;SE-4ec4c949-6206-44c9-89ce-547c677c6f0e&quot;,&quot;src&quot;:&quot;https://shop-phinf.pstatic.net/20221106_6/1667735109888CqRPn_JPEG/20221104_152547.jpg&quot;,&quot;originalWidth&quot;:&quot;2920&quot;,&quot;originalHeight&quot;:&quot;2920&quot;,&quot;linkUse&quot;:&quot;false&quot;,&quot;link&quot;:&quot;&quot;}\">\n                                        <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=' data-src=\"https://shop-phinf.pstatic.net/20221106_6/1667735109888CqRPn_JPEG/20221104_152547.jpg?type=w848\"  alt=\"\" class=\"se-image-resource\">\n                                    </a>\n                                </div>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"se-component se-text se-l-default\" id=\"SE-2d3e838a-1213-42a6-8bb9-65818b88c90d\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-a67718c4-50b9-4dc5-9abe-881073f3e6e4\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-b3c84704-2a52-459e-9222-de46389e2f1d\">​</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-86f19386-333b-4750-b1e0-7ceb47dffd1b\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-dd03b214-f423-4ffb-9e61-366723b8c16c\">올 크리스마스도 페페무드와 함께..:)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"\" id=\"SE-5f3c5dea-7cc2-4820-a419-4c81e28e2c3c\"><span style=\"\" class=\"se-fs- se-ff-   \" id=\"SE-4029215f-abfc-4448-b871-ad5ffda5626c\">​</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-horizontalLine se-l-line1\" id=\"SE-19f9c045-d6b8-448e-bfac-684f82108c3e\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-horizontalLine se-l-line1 se-section-align-\">\n                            <div class=\"se-module se-module-horizontalLine\">\n                                <hr class=\"se-hr\">\n                            </div>\n                        </div>\n                    </div>\n                </div>                <div class=\"se-component se-text se-l-default\" id=\"SE-06b9b715-3f9b-4025-b28d-19c3bb3b7da4\">\n                    <div class=\"se-component-content\">\n                        <div class=\"se-section se-section-text se-l-default\">\n                            <div class=\"se-module se-module-text\">\n                                    <!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-a9f03441-a1b3-4ea0-9591-bee8329b8fa1\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-bb8e4f5a-c478-43c4-81c7-3379f91e11de\"><b>교환 및 반품</b></span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-f1995f51-beac-4c8f-b8af-2385428e39a4\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-4bc706f8-baca-419d-a590-4d345a8d6088\">- 캔들, 디퓨저 제품은 주문 후 제작하는 오더메이드 상품이라 단순변심으로 인한, 주문 취소, 교환, 반품이 불가능합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-ac841246-cb9f-473e-97a9-ec1e4e3caa8f\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-1bda2717-a121-4dc2-8049-f3746004558b\">(소이왁스 특성상 표면이 다소 매끄럽지 않거나 작은 크랙, 수축현상, 이슬맺힘 현상, 하얗게 되는 버짐현상(프로스팅)은 불량이 아닌 소이왁스의 자연적 특징입니다. 위와 같은 사유로 인한 교환 및 환불은 불가능합니다.)</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-4600bd5b-27cd-4a01-86cf-72d44cc28e7d\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-52fc18d1-8290-4ec3-8106-b9289e07e2e6\">- 제품을 받아보셨을 시, 파손되어있을 경우 수령일로부터 3일 이내에 연락주세요.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-d71ac79a-54f4-436a-8e12-6676b270f4b9\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-cd88d67d-185d-4996-af08-7e1f23830ba1\">- 제품의 누락이 있을 경우, 수령일로부터 7일 이내에 연락주세요. 7일까지는 CCTV확인이 가능하지만, 7일이 지난 후에는 확인이 불가하므로 제품누락에 관한 책임은 페페무드에서 질수가 없으니 유의해 주시기 바랍니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-c2c4e451-43c6-46e5-918b-9f96ee4b762b\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-70cc9ab6-eaa9-49fc-9d6b-95d869210266\">- 소품류(캔들, 디퓨저 제외)의 단순변심에 의한 교환반품의 경우, 수령일로부터 7일 이내에 연락주세요. 이 경우 배송비용은 고객님께서 부담하셔야 합니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-4b59c257-6317-4976-9026-5e7a2062ab28\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-43241b11-c89f-4311-829b-06c91e15dcef\">- 제품포장에 신문지가 완충제 역할로 많이 들어가기 때문에 신문지 속까지 충분한 확인 부탁드립니다.</span></p><!-- } SE-TEXT --><!-- SE-TEXT { --><p class=\"se-text-paragraph se-text-paragraph-align-center \" style=\"line-height:1.8;\" id=\"SE-2e5d7ca4-e3b0-4b60-9332-760950b109a8\"><span style=\"color:#000000;\" class=\"se-fs- se-ff-   \" id=\"SE-d10bb53c-7ec7-49f5-a1d4-2ddeea6c3858\">- 연락 방법: 네이버 톡톡이나 카카오톡(@페페무드)으로 제품사진과 주문자명 함께 보내주세요.</span></p><!-- } SE-TEXT -->\n                            </div>\n                        </div>\n                    </div>\n                </div>    </div>\n</div>\n",
+   "text": "앤틱 롱 테이퍼 촛대 (3sizes)\n\n크리스마스 감성 물씬 풍기는 촛대를 데려 왔어요!\n테이퍼 캔들 촛대 중에 가장 클래식하고 멋스러운 제품인 것 같아요.\n화이트, 골드 브라운 2가지 컬러로 준비했는데요.\n화이트 컬러는 빈티지함을 살리기 위해 스크래치 자국이 들어가 있습니다.\n초를 꽂지 않고 장식으로 두어도 예쁘고요,\n크리스마스 홈파티 테이블이나 협탁 위에 두어 크리스마스 무드를 만끽해 보세요 :)\n컬러\n화이트, 골드 브라운\n사이즈(cm)\n\n재질\n금속 철\n\n화이트\n\n골드 브라운\n\n- Detail -\n\n화이트 컬러 제품은 위 사진들 처럼 빈티지함을 살리기 위해\n사포로 긁은 듯한 스크래치 효과가 들어가 있습니다 :)\n\nS, M, L\n\n골드 브라운 컬러는 쨍한 컬러가 아니라\n톤 다운된 고급스럽고 감성적인 컬러감의 제품입니다.\n\n함께 연출한 대부분의 제품은 페페무드 제품입니다 :)\n\n올 크리스마스도 페페무드와 함께..:)\n\n교환 및 반품\n- 캔들, 디퓨저 제품은 주문 후 제작하는 오더메이드 상품이라 단순변심으로 인한, 주문 취소, 교환, 반품이 불가능합니다.\n(소이왁스 특성상 표면이 다소 매끄럽지 않거나 작은 크랙, 수축현상, 이슬맺힘 현상, 하얗게 되는 버짐현상(프로스팅)은 불량이 아닌 소이왁스의 자연적 특징입니다. 위와 같은 사유로 인한 교환 및 환불은 불가능합니다.)\n- 제품을 받아보셨을 시, 파손되어있을 경우 수령일로부터 3일 이내에 연락주세요.\n- 제품의 누락이 있을 경우, 수령일로부터 7일 이내에 연락주세요. 7일까지는 CCTV확인이 가능하지만, 7일이 지난 후에는 확인이 불가하므로 제품누락에 관한 책임은 페페무드에서 질수가 없으니 유의해 주시기 바랍니다.\n- 소품류(캔들, 디퓨저 제외)의 단순변심에 의한 교환반품의 경우, 수령일로부터 7일 이내에 연락주세요. 이 경우 배송비용은 고객님께서 부담하셔야 합니다.\n- 제품포장에 신문지가 완충제 역할로 많이 들어가기 때문에 신문지 속까지 충분한 확인 부탁드립니다.\n- 연락 방법: 네이버 톡톡이나 카카오톡(@페페무드)으로 제품사진과 주문자명 함께 보내주세요.",
+   "editor_type": "SEONE",
+   "images": [
+    "https://shop-phinf.pstatic.net/20221106_92/1667733647681Yjufn_JPEG/20221024_153352.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_299/1667734509381Y1JpY_JPEG/%EC%82%AC%EC%9D%B4%EC%A6%88.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_24/1667734948133EcEwf_JPEG/20221024_153145.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_24/16677349481562AyLW_JPEG/20221024_153216.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_191/1667734874134QgDld_JPEG/20221024_153125.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_203/1667734874268AT5zp_JPEG/20221024_153119.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_221/1667734874132F7OLS_JPEG/20221024_153132.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_230/1667734994810l3uCE_JPEG/20221024_152957.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_64/1667734994997UBdSK_JPEG/20221024_153050.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_24/1667734995118URHQi_JPEG/20221024_153250.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_20/16677349952265ndOS_JPEG/20221024_153631.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_82/1667735029850tXSkT_JPEG/20221023_154248.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_110/1667735030114mAG6C_JPEG/20221023_154407.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_124/1667735108988L6aBY_JPEG/20221104_151622.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_139/16677351074257efRU_JPEG/20221104_151829.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_59/1667735107627tQBau_JPEG/20221104_151842.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_1/1667735107923iNqhM_JPEG/20221104_152354.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_85/1667735108875hTNCF_JPEG/20221104_152401.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_250/1667735108591pWqWT_JPEG/20221104_152538.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_115/1667735109703TJkiE_JPEG/20221104_152543.jpg?type=w848",
+    "https://shop-phinf.pstatic.net/20221106_6/1667735109888CqRPn_JPEG/20221104_152547.jpg?type=w848"
+   ]
+  },
+  "notice": {
+   "type": "ETC",
+   "items": [
+    {
+     "label": "품명 / 모델명",
+     "value": "상품상세참조 / 상품상세참조",
+     "is_see_description": true
+    },
+    {
+     "label": "법에 의한 인증, 허가 등을 받았음을 확인할 수 있는 경우 그에 대한 사항",
+     "value": "해당사항 없음",
+     "is_see_description": false
+    },
+    {
+     "label": "제조자(사)",
+     "value": "페페무드 협력업체",
+     "is_see_description": false
+    },
+    {
+     "label": "제조국",
+     "value": "중국산(페페무드)",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 책임자",
+     "value": "01097762015",
+     "is_see_description": false
+    },
+    {
+     "label": "A/S 전화번호",
+     "value": null,
+     "is_see_description": false
+    }
+   ],
+   "terms": [
+    {
+     "label": "재화등의 배송방법에 관한 정보",
+     "value": "택배",
+     "is_see_description": false
+    },
+    {
+     "label": "주문 이후 예상되는 배송기간",
+     "value": "대금 지급일로부터 3일 이내에 발송",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자·오배송 등에 따른 청약철회 등의 경우 청약철회 등의 기한 및 통신판매업자가 부담하는 반품비용 등에 관한 정보",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 제품의 하자 또는 오배송 등으로 인한 청약철회의 경우에는 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내에 청약철회를 할 수 있으며, 반품 비용은 통신판매업자가 부담합니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회 시 소비자가 부담하는 반품비용 등에 관한 정보",
+     "value": "편도 4000원 (최초 배송비 무료인 경우 8000원 부과)",
+     "is_see_description": false
+    },
+    {
+     "label": "제품하자가 아닌 소비자의 단순변심에 따른 청약철회가 불가능한 경우 그 구체적 사유와 근거",
+     "value": "전자상거래 등에서의 소비자보호에 관한 법률 등에 의한 청약철회 제한 사유에 해당하는 경우 및 기타 객관적으로 이에 준하는 것으로 인정되는 경우 청약철회가 제한될 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 교환·반품·보증 조건 및 품질보증기준",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "재화등의 A/S 관련 전화번호",
+     "value": null,
+     "is_see_description": false
+    },
+    {
+     "label": "대금을 환불받기 위한 방법과 환불이 지연될 경우 지연배상금을 지급받을 수 있다는 지연배상금 지급의 구체적인 조건·절차",
+     "value": "주문취소 및 대금의 환불은 네이버페이 마이페이지에서 신청할 수 있으며, 전자상거래 등에서의 소비자보호에 관한 법률에 따라 소비자의 청약철회 후 판매자가 재화 등을 반환 받은 날로부터 3영업일 이내에 지급받은 대금의 환급을 정당한 사유 없이 지연하는 때에는 소비자는 지연기간에 대해서 연 15%의 지연배상금을 판매자에게 청구할 수 있습니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "소비자피해보상의 처리, 재화등에 대한 불만 처리 및 소비자와 사업자 사이의 분쟁처리에 관한 사항",
+     "value": "소비자분쟁해결기준(공정거래위원회 고시) 및 관계법령에 따릅니다.",
+     "is_see_description": false
+    },
+    {
+     "label": "거래에 관한 약관의 내용 또는 확인할 수 있는 방법",
+     "value": "상품상세 페이지 및 페이지 하단의 이용약관 링크를 통해 확인할 수 있습니다.",
+     "is_see_description": false
+    }
+   ]
+  },
+  "facts": {
+   "brand": {
+    "value": "페페무드",
+    "source": "search_info.brandName"
+   },
+   "manufacturer": {
+    "value": "페페무드 oem",
+    "source": "search_info.manufacturerName"
+   },
+   "model_name": {
+    "value": "앤틱 롱 테이퍼 촛대 (3sizes)",
+    "source": "search_info.modelName"
+   },
+   "origin": {
+    "value": "중국산(페페무드)",
+    "source": "notice:제조국"
+   }
+  },
+  "store": {
+   "id": "100311052",
+   "uid": "2sWDxXNurw1bTnBf8prqp",
+   "name": "페페무드",
+   "slug": "pepecandle",
+   "link": "https://smartstore.naver.com/pepecandle",
+   "type": "smart_store",
+   "grade": "FOURTH",
+   "sale_count": 167,
+   "merchant_id": "510289711",
+   "business": {
+    "legal_name": "페페무드",
+    "representative": "박희진",
+    "type": "PRIVATE",
+    "is_business": true,
+    "is_overseas": false,
+    "phone": null,
+    "email": null,
+    "address": null
+   }
+  }
+ },
+ "specs": {
+  "id": "7522020353",
+  "name": "앤틱 롱 테이퍼 촛대 (3sizes) 캔들 양초 향초 받침 받침대 크리스마스 인테리어",
+  "link": "https://smartstore.naver.com/pepecandle/products/7522020353",
+  "query": null,
+  "category": {
+   "id": "50003354",
+   "name": "촛대/홀더",
+   "path": [
+    "가구/인테리어",
+    "인테리어소품",
+    "아로마/캔들용품",
+    "촛대/홀더"
+   ],
+   "path_ids": [
+    "50000004",
+    "50000108",
+    "50001122",
+    "50003354"
+   ]
+  },
+  "specs": [
+   {
+    "label": "상품번호",
+    "value": "7522020353"
+   },
+   {
+    "label": "제조사",
+    "value": "페페무드 oem"
+   },
+   {
+    "label": "브랜드",
+    "value": "페페무드"
+   },
+   {
+    "label": "모델명",
+    "value": "앤틱 롱 테이퍼 촛대 (3sizes)"
+   },
+   {
+    "label": "원산지",
+    "value": "중국산(페페무드)"
+   },
+   {
+    "label": "형태",
+    "value": "테이퍼"
+   }
+  ],
+  "is_complete": true,
+  "facts": {
+   "brand": {
+    "value": "페페무드",
+    "source": "specs:브랜드"
+   },
+   "manufacturer": {
+    "value": "페페무드 oem",
+    "source": "specs:제조사"
+   },
+   "model_name": {
+    "value": "앤틱 롱 테이퍼 촛대 (3sizes)",
+    "source": "specs:모델명"
+   },
+   "origin": {
+    "value": "중국산(페페무드)",
+    "source": "specs:원산지"
+   }
+  },
+  "options": {
+   "has_options": true,
+   "status": "SALE",
+   "is_sold_out": false,
+   "stock_quantity": 4,
+   "purchase_limit": null,
+   "option_groups": [
+    {
+     "id": "7118963567",
+     "name": "컬러",
+     "type": "COMBINATION"
+    },
+    {
+     "id": "7118963568",
+     "name": "사이즈",
+     "type": "COMBINATION"
+    },
+    {
+     "id": "7118963569",
+     "name": "종류",
+     "type": "COMBINATION"
+    }
+   ],
+   "variants": [
+    {
+     "id": "26771218511",
+     "name": "화이트 / S / 일반제품",
+     "options": [
+      "화이트",
+      "S",
+      "일반제품"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26771218513",
+     "name": "화이트 / S / B급(하자)제품",
+     "options": [
+      "화이트",
+      "S",
+      "B급(하자)제품"
+     ],
+     "extra_price": -4000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26771218515",
+     "name": "화이트 / M / 일반제품",
+     "options": [
+      "화이트",
+      "M",
+      "일반제품"
+     ],
+     "extra_price": 1000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26771218518",
+     "name": "화이트 / M / B급(하자)제품",
+     "options": [
+      "화이트",
+      "M",
+      "B급(하자)제품"
+     ],
+     "extra_price": -3000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26771218520",
+     "name": "화이트 / L / 일반제품",
+     "options": [
+      "화이트",
+      "L",
+      "일반제품"
+     ],
+     "extra_price": 2000,
+     "stock_quantity": 2,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26771218522",
+     "name": "화이트 / L / B급(하자)제품",
+     "options": [
+      "화이트",
+      "L",
+      "B급(하자)제품"
+     ],
+     "extra_price": -2000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26779192280",
+     "name": "골드 브라운 / S / 일반제품",
+     "options": [
+      "골드 브라운",
+      "S",
+      "일반제품"
+     ],
+     "extra_price": 0,
+     "stock_quantity": 1,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26779192281",
+     "name": "골드 브라운 / S / B급(하자)제품",
+     "options": [
+      "골드 브라운",
+      "S",
+      "B급(하자)제품"
+     ],
+     "extra_price": -4000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26779192282",
+     "name": "골드 브라운 / M / 일반제품",
+     "options": [
+      "골드 브라운",
+      "M",
+      "일반제품"
+     ],
+     "extra_price": 1000,
+     "stock_quantity": 1,
+     "is_available": true,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26779192283",
+     "name": "골드 브라운 / M / B급(하자)제품",
+     "options": [
+      "골드 브라운",
+      "M",
+      "B급(하자)제품"
+     ],
+     "extra_price": -3000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26779192284",
+     "name": "골드 브라운 / L / 일반제품",
+     "options": [
+      "골드 브라운",
+      "L",
+      "일반제품"
+     ],
+     "extra_price": 2000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    },
+    {
+     "id": "26779192285",
+     "name": "골드 브라운 / L / B급(하자)제품",
+     "options": [
+      "골드 브라운",
+      "L",
+      "B급(하자)제품"
+     ],
+     "extra_price": -2000,
+     "stock_quantity": 0,
+     "is_available": false,
+     "is_today_dispatch": true,
+     "registered_at": "2022-11-06"
+    }
+   ],
+   "simple_options": [],
+   "text_options": [],
+   "supplements": [
+    {
+     "id": "2029819270",
+     "group": "캔들소품",
+     "name": "캔들라이터",
+     "price": 4500,
+     "stock_quantity": 991,
+     "status": "SALE"
+    },
+    {
+     "id": "2029819271",
+     "group": "캔들소품",
+     "name": "윅디퍼(연기없이 불끄는도구)",
+     "price": 1500,
+     "stock_quantity": 992,
+     "status": "SALE"
+    },
+    {
+     "id": "2029819272",
+     "group": "캔들소품",
+     "name": "윅트리머(캔들전용가위)",
+     "price": 9500,
+     "stock_quantity": 999,
+     "status": "SALE"
+    },
+    {
+     "id": "2029819273",
+     "group": "캔들소품",
+     "name": "빈티지 영문페이퍼 2p",
+     "price": 1000,
+     "stock_quantity": 997,
+     "status": "SALE"
+    }
+   ]
+  },
+  "delivery": {
+   "fee_type": "CONDITIONAL_FREE",
+   "base_fee": 3000,
+   "is_free": false,
+   "policy_text": "100,000원 이상 구매 시 무료 / 제주,도서지역 추가 3,000원",
+   "method_types": [
+    "DELIVERY"
+   ],
+   "attribute": "TODAY",
+   "is_today_delivery": true,
+   "company": "롯데택배",
+   "extra_fee_area2": 3000,
+   "extra_fee_area3": null,
+   "extra_fee_text": null,
+   "is_overseas": false,
+   "scope": "domestic",
+   "customs_tax_type": null,
+   "lead_time": {
+    "seller_average_days": 2.4285715,
+    "product_average_days": null,
+    "today_cutoff": null,
+    "today_off": true,
+    "arrival_days": null,
+    "arrival_date_text": "12.16.(수)",
+    "arrival_probability": 96,
+    "ship_date_text": "12.14.(월)"
+   }
+  },
+  "catalog": {
+   "id": null,
+   "nsin": null
+  },
+  "measures": {
+   "is_set": false,
+   "weights": [],
+   "dimensions": [],
+   "references": [],
+   "review": []
+  },
+  "read_at": "2026-12-12T01:43:11Z"
+ },
+ "variants": {
+  "paid": true,
+  "base_price": 13900,
+  "variants": [
+   {
+    "id": "26771218511",
+    "name": "화이트 / S / 일반제품",
+    "options": [
+     "화이트",
+     "S",
+     "일반제품"
+    ],
+    "extra_price": 0,
+    "price": 13900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   },
+   {
+    "id": "26771218513",
+    "name": "화이트 / S / B급(하자)제품",
+    "options": [
+     "화이트",
+     "S",
+     "B급(하자)제품"
+    ],
+    "extra_price": -4000,
+    "price": 9900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   },
+   {
+    "id": "26771218515",
+    "name": "화이트 / M / 일반제품",
+    "options": [
+     "화이트",
+     "M",
+     "일반제품"
+    ],
+    "extra_price": 1000,
+    "price": 14900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   },
+   {
+    "id": "26771218518",
+    "name": "화이트 / M / B급(하자)제품",
+    "options": [
+     "화이트",
+     "M",
+     "B급(하자)제품"
+    ],
+    "extra_price": -3000,
+    "price": 10900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   },
+   {
+    "id": "26771218520",
+    "name": "화이트 / L / 일반제품",
+    "options": [
+     "화이트",
+     "L",
+     "일반제품"
+    ],
+    "extra_price": 2000,
+    "price": 15900,
+    "price_in_name": null,
+    "stock_quantity": 2,
+    "is_available": true
+   },
+   {
+    "id": "26771218522",
+    "name": "화이트 / L / B급(하자)제품",
+    "options": [
+     "화이트",
+     "L",
+     "B급(하자)제품"
+    ],
+    "extra_price": -2000,
+    "price": 11900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   },
+   {
+    "id": "26779192280",
+    "name": "골드 브라운 / S / 일반제품",
+    "options": [
+     "골드 브라운",
+     "S",
+     "일반제품"
+    ],
+    "extra_price": 0,
+    "price": 13900,
+    "price_in_name": null,
+    "stock_quantity": 1,
+    "is_available": true
+   },
+   {
+    "id": "26779192281",
+    "name": "골드 브라운 / S / B급(하자)제품",
+    "options": [
+     "골드 브라운",
+     "S",
+     "B급(하자)제품"
+    ],
+    "extra_price": -4000,
+    "price": 9900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   },
+   {
+    "id": "26779192282",
+    "name": "골드 브라운 / M / 일반제품",
+    "options": [
+     "골드 브라운",
+     "M",
+     "일반제품"
+    ],
+    "extra_price": 1000,
+    "price": 14900,
+    "price_in_name": null,
+    "stock_quantity": 1,
+    "is_available": true
+   },
+   {
+    "id": "26779192283",
+    "name": "골드 브라운 / M / B급(하자)제품",
+    "options": [
+     "골드 브라운",
+     "M",
+     "B급(하자)제품"
+    ],
+    "extra_price": -3000,
+    "price": 10900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   },
+   {
+    "id": "26779192284",
+    "name": "골드 브라운 / L / 일반제품",
+    "options": [
+     "골드 브라운",
+     "L",
+     "일반제품"
+    ],
+    "extra_price": 2000,
+    "price": 15900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   },
+   {
+    "id": "26779192285",
+    "name": "골드 브라운 / L / B급(하자)제품",
+    "options": [
+     "골드 브라운",
+     "L",
+     "B급(하자)제품"
+    ],
+    "extra_price": -2000,
+    "price": 11900,
+    "price_in_name": null,
+    "stock_quantity": 0,
+    "is_available": false
+   }
+  ],
+  "available": 3,
+  "sold_out": 9,
+  "skipped_paid": 0,
+  "name_mismatches": [],
+  "simple_options": [],
+  "text_options": [],
+  "supplements": [
+   {
+    "id": "2029819270",
+    "group": "캔들소품",
+    "name": "캔들라이터",
+    "price": 4500,
+    "stock_quantity": 991,
+    "status": "SALE"
+   },
+   {
+    "id": "2029819271",
+    "group": "캔들소품",
+    "name": "윅디퍼(연기없이 불끄는도구)",
+    "price": 1500,
+    "stock_quantity": 992,
+    "status": "SALE"
+   },
+   {
+    "id": "2029819272",
+    "group": "캔들소품",
+    "name": "윅트리머(캔들전용가위)",
+    "price": 9500,
+    "stock_quantity": 999,
+    "status": "SALE"
+   },
+   {
+    "id": "2029819273",
+    "group": "캔들소품",
+    "name": "빈티지 영문페이퍼 2p",
+    "price": 1000,
+    "stock_quantity": 997,
+    "status": "SALE"
+   }
+  ]
+ },
+ "package": [
+  {
+   "variant_id": "26771218511",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26771218513",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26771218515",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26771218518",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26771218520",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26771218522",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26779192280",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26779192281",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26779192282",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26779192283",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26779192284",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  },
+  {
+   "variant_id": "26779192285",
+   "fields": {
+    "product_weight_g": {
+     "low": 80,
+     "central": 250,
+     "high": 900,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_weight_g": {
+     "low": 150,
+     "central": 380,
+     "high": 1200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_length_mm": {
+     "low": 100,
+     "central": 170,
+     "high": 320,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_width_mm": {
+     "low": 80,
+     "central": 110,
+     "high": 200,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    },
+    "package_height_mm": {
+     "low": 70,
+     "central": 100,
+     "high": 150,
+     "source": "category_default",
+     "confidence": 1,
+     "kind": "taper_holder",
+     "reliability": "estimated_average",
+     "table_version": 47,
+     "approved_by": "agent",
+     "approved_at": "2026-12-11"
+    }
+   },
+   "product_size": []
+  }
+ ],
+ "reviews": {
+  "product": {
+   "id": "7522020353",
+   "name": "앤틱 롱 테이퍼 촛대 (3sizes) 캔들 양초 향초 받침 받침대 크리스마스 인테리어",
+   "link": "https://smartstore.naver.com/pepecandle/products/7522020353"
+  },
+  "summary": null,
+  "mode": "small_source",
+  "count": 0,
+  "scanned": 0,
+  "passes": [
+   {
+    "media": "all",
+    "pages": 1,
+    "total_count": null,
+    "is_exhausted": true
+   }
+  ],
+  "is_complete": true,
+  "results": []
+ },
+ "photos": {
+  "store": "chouxcandles",
+  "total": 10,
+  "files": [
+   {
+    "position": 0,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_78/1667733454141w0DOy_JPEG/68869281914589683_1523348155.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_78/1667733454141w0DOy_JPEG/68869281914589683_1523348155.jpg",
+    "source_sha256": "2af9c95f62270fb69de75629c46d7b731fb159f944001b248c62d4841d7ef639",
+    "source_bytes": 474487,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-001-a36ecac64b9d6217.webp",
+    "sha256": "a36ecac64b9d6217b9a490eafaddc0ae782015672204403af06674fbfeb47d2d",
+    "bytes": 55554,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 1,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221027_252/1666856982933FQAg1_JPEG/67992810741374269_441129948.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221027_252/1666856982933FQAg1_JPEG/67992810741374269_441129948.jpg",
+    "source_sha256": "4226626cb0cd7014beae95dbb67d5f71f29ca3ce796be2f436cdc029f587223f",
+    "source_bytes": 486498,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-002-a89846484a761ea9.webp",
+    "sha256": "a89846484a761ea97bba6bc021be957788deb78db8b10135908896cf7399f653",
+    "bytes": 56102,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 2,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_143/1667733409950zVgnR_JPEG/68869298626890302_1870906424.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_143/1667733409950zVgnR_JPEG/68869298626890302_1870906424.jpg",
+    "source_sha256": "d213574080624cfa69609dd9117095d31656b66dfa16b5a1f00e44e914712652",
+    "source_bytes": 427694,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-003-559723dafd91827d.webp",
+    "sha256": "559723dafd91827d603e27cba6410988e0deeac3228decf38493dda47dd111de",
+    "bytes": 56404,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 3,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_281/1667733410270JyP70_JPEG/68869298917732625_899436687.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_281/1667733410270JyP70_JPEG/68869298917732625_899436687.jpg",
+    "source_sha256": "5e043d1010a97e3d652fe8735d60e6f110b736038d6c49341d6985c360ea9751",
+    "source_bytes": 642504,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-004-e22f48b9a6a434d1.webp",
+    "sha256": "e22f48b9a6a434d141a8a3c852bdb809512ab4e474377e7030a1fca8a09a0909",
+    "bytes": 137492,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 4,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_86/16677334105924cAFO_JPEG/68869299240300421_1574659768.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_86/16677334105924cAFO_JPEG/68869299240300421_1574659768.jpg",
+    "source_sha256": "ec2140fc0241ec90d490ea425b64ea31853353078313da00fd1e2ab5d3f5de4e",
+    "source_bytes": 712911,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-005-e1a62760290bc6ae.webp",
+    "sha256": "e1a62760290bc6aef9e4e4cb8379a578cbb8b7d09922877f3ea4d53b40518b11",
+    "bytes": 208470,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 5,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_5/1667733462417dhb6F_JPEG/68869351083840511_565221026.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_5/1667733462417dhb6F_JPEG/68869351083840511_565221026.jpg",
+    "source_sha256": "b6e021128a8851c138ec56140907bc06ca020575941df78979806267fdcad36a",
+    "source_bytes": 447883,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-006-a635ad5ae1845252.webp",
+    "sha256": "a635ad5ae1845252f88bd1a5c467310650166ccc8d6c4c0d2f6398b5178f0b7e",
+    "bytes": 50860,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 6,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_206/1667733462786TR9yd_JPEG/68869351448696166_1814828197.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_206/1667733462786TR9yd_JPEG/68869351448696166_1814828197.jpg",
+    "source_sha256": "cc5e14ce758b5637d4c1a44f51340161e9fb60ff98670c6c2bd233557964bd0e",
+    "source_bytes": 444382,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-007-ff6430f94cafbf34.webp",
+    "sha256": "ff6430f94cafbf34023f60e296642ff5e292c4630c8b561b891fb40164579539",
+    "bytes": 49888,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 7,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_192/16677334630306xCfM_JPEG/68869351706093769_369354770.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_192/16677334630306xCfM_JPEG/68869351706093769_369354770.jpg",
+    "source_sha256": "7524149f410424926830890aea899a8535b44e0ec687b600f88c1c46a573024f",
+    "source_bytes": 412135,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-008-dae9a8cdda550395.webp",
+    "sha256": "dae9a8cdda5503956b7ce2b382da7bb975587254469f5a24bbf67c44e6531efe",
+    "bytes": 43190,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 8,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_132/1667733463271guESA_JPEG/68869351945517219_1561719296.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_132/1667733463271guESA_JPEG/68869351945517219_1561719296.jpg",
+    "source_sha256": "73adf443cedcb3996d473b1f2d7002dbac32175b0a3c6e04357857a75be24b41",
+    "source_bytes": 409039,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-009-695a565006d19aa2.webp",
+    "sha256": "695a565006d19aa2b0b694da7e17c1e0fb9c5d2acdb02f0f1582a0a7d3017cea",
+    "bytes": 43896,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   },
+   {
+    "position": 9,
+    "alt": null,
+    "url": "https://shop-phinf.pstatic.net/20221106_132/1667733463585a07ec_JPEG/68869352255151306_593208872.jpg",
+    "rendition": "original",
+    "source": "https://shop-phinf.pstatic.net/20221106_132/1667733463585a07ec_JPEG/68869352255151306_593208872.jpg",
+    "source_sha256": "9a3c7de62fb767a0d4f11f7a5d1254209e8755652064e498a5f0d82603cc0f44",
+    "source_bytes": 458933,
+    "source_format": "JPEG",
+    "source_width": 1000,
+    "source_height": 1000,
+    "first_frame_of": null,
+    "file": "/Users/rentamac/Desktop/naver-shopping-scraper/scripts/output/jobs/chouxcandles-50003354-20261212T010532Z/tmp/7522020353/images/7522020353/chouxcandles-7522020353-010-6f6731a7c84a4471.webp",
+    "sha256": "6f6731a7c84a447195f2916844345fb43341e4527e7cfbd7509769e6e493a42c",
+    "bytes": 54746,
+    "width": 1000,
+    "height": 1000,
+    "quality": 85
+   }
+  ],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true,
+  "originals": 10
+ },
+ "review_media": {
+  "store": "chouxcandles",
+  "files": [],
+  "failed": [],
+  "stopped": null,
+  "is_complete": true
+ }
+}

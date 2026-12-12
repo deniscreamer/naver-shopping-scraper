@@ -1,0 +1,11 @@
+{
+ "format": "dictionary/1",
+ "kind": "fact_label",
+ "backed_up": "2026-12-12T04:37:55Z",
+ "entries": {
+  "상태": "Condition",
+  "상품": "Product",
+  "종류": "Type",
+  "타입": "Type"
+ }
+}

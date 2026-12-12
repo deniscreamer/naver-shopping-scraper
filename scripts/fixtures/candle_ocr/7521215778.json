@@ -1,0 +1,371 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 454606,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_227/1667715350748WmHuY_JPEG/20221030_144224_2.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 2339281,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_275/1667715415781KvK1h_JPEG/20221030_144332.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1797302,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_218/1667715415598T9DeU_JPEG/20221030_144327.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.556,
+       "text": "Lofanofar",
+       "y": 477
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1465616,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_56/1667715414036efM7m_JPEG/20221030_144228.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2121807,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_260/1667715414546WPPtl_JPEG/20221030_144231.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.694,
+       "text": "GJ",
+       "y": 646
+      },
+      {
+       "conf": 0.704,
+       "text": "444",
+       "y": 1089
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2283575,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_24/16677154156413L79M_JPEG/20221030_144234.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2195948,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_164/1667715415127jmqrA_JPEG/20221030_144253.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.59,
+       "text": "tooy",
+       "y": 571
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1406044,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_256/16677154138745kj8W_JPEG/20221030_144224.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1194777,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_245/16677154140323j7V0_JPEG/20221030_144129.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1582809,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_241/1667715437703dlumw_JPEG/20221013_153720.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2252936,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_187/16677154378392hzqU_JPEG/20221013_153749.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1699527,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_109/16677154377486OWLu_JPEG/20221013_153838.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.836,
+       "text": "Chaveaua",
+       "y": 765
+      },
+      {
+       "conf": 0.838,
+       "text": "OES BEUCH",
+       "y": 798
+      },
+      {
+       "conf": 0.713,
+       "text": "NE 2019",
+       "y": 808
+      },
+      {
+       "conf": 0.736,
+       "text": "Fays d Heranll",
+       "y": 824
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2154610,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_4/1667715468166XvFg3_JPEG/20221024_150214.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2292409,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_155/1667715468247zBJAO_JPEG/20221024_150233.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1608411,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_130/1667715468117Y8BBN_JPEG/20221024_152000.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1857715,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_274/1667715414138Gu2ga_JPEG/20221030_143019.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1434217,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_185/1667715413792wAmiy_JPEG/20221030_143107.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.621,
+       "text": "2",
+       "y": 998
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1795804,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_14/1667715414163lcpWr_JPEG/20221030_143147.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.963,
+       "text": "Leaye",
+       "y": 913
+      },
+      {
+       "conf": 0.922,
+       "text": "it all",
+       "y": 964
+      },
+      {
+       "conf": 0.994,
+       "text": "behind.",
+       "y": 1000
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1141448,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_214/1667715437686Yob2n_JPEG/20221013_153800.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:7521215778",
+ "links_sha256": "b086675cdbc516ce7187e3b898b387364fe8e0a8af09984c8295e260762959f4",
+ "product_id": "7521215778",
+ "seconds": 28.6,
+ "skipped": []
+}

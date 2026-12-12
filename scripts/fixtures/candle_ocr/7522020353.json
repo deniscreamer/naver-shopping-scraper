@@ -1,0 +1,663 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 474487,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_92/1667733647681Yjufn_JPEG/20221024_153352.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "Office",
+       "y": 447
+      },
+      {
+       "conf": 0.865,
+       "text": "Romance",
+       "y": 506
+      },
+      {
+       "conf": 0.95,
+       "text": "phstographs",
+       "y": 576
+      },
+      {
+       "conf": 0.784,
+       "text": "ky",
+       "y": 628
+      },
+      {
+       "conf": 0.783,
+       "text": "athy Ryan",
+       "y": 647
+      },
+      {
+       "conf": 0.924,
+       "text": "aporturc",
+       "y": 718
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 950385,
+   "height": 1105,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_299/1667734509381Y1JpY_JPEG/%EC%82%AC%EC%9D%B4%EC%A6%88.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.884,
+       "text": "M / L",
+       "y": 181
+      },
+      {
+       "conf": 0.981,
+       "text": "홀 입구 지름 2.8cm(안으로 갈 수록 좁아짐)",
+       "y": 364
+      },
+      {
+       "conf": 0.897,
+       "text": "Office / 높이23cm",
+       "y": 366
+      },
+      {
+       "conf": 0.761,
+       "text": "OMaMl / 높이17cm",
+       "y": 494
+      },
+      {
+       "conf": 0.916,
+       "text": "phstographs",
+       "y": 574
+      },
+      {
+       "conf": 0.825,
+       "text": "by / 이12cm",
+       "y": 639
+      },
+      {
+       "conf": 0.902,
+       "text": "aty Ryan",
+       "y": 674
+      },
+      {
+       "conf": 0.908,
+       "text": "aperture",
+       "y": 766
+      },
+      {
+       "conf": 0.983,
+       "text": "지름9cm / 지름9cm / 지름9cm",
+       "y": 940
+      }
+     ],
+     "y0": 0,
+     "y1": 1105
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1152519,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_24/1667734948133EcEwf_JPEG/20221024_153145.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.973,
+       "text": "Office",
+       "y": 571
+      },
+      {
+       "conf": 0.867,
+       "text": "Romance",
+       "y": 637
+      },
+      {
+       "conf": 0.945,
+       "text": "photographs",
+       "y": 736
+      },
+      {
+       "conf": 0.855,
+       "text": "by",
+       "y": 799
+      },
+      {
+       "conf": 0.802,
+       "text": "aty Ryan",
+       "y": 832
+      },
+      {
+       "conf": 0.963,
+       "text": "aperture",
+       "y": 923
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1239571,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_24/16677349481562AyLW_JPEG/20221024_153216.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.984,
+       "text": "Office",
+       "y": 642
+      },
+      {
+       "conf": 0.982,
+       "text": "Romance",
+       "y": 703
+      },
+      {
+       "conf": 0.936,
+       "text": "phstographs",
+       "y": 788
+      },
+      {
+       "conf": 0.657,
+       "text": "b'y",
+       "y": 844
+      },
+      {
+       "conf": 0.809,
+       "text": "Kathy Ryan",
+       "y": 869
+      },
+      {
+       "conf": 0.823,
+       "text": "aporture",
+       "y": 946
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 768881,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_191/1667734874134QgDld_JPEG/20221024_153125.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1269958,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_203/1667734874268AT5zp_JPEG/20221024_153119.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1154181,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_221/1667734874132F7OLS_JPEG/20221024_153132.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1322805,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_230/1667734994810l3uCE_JPEG/20221024_152957.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.905,
+       "text": "Office",
+       "y": 640
+      },
+      {
+       "conf": 0.74,
+       "text": "Mamce",
+       "y": 710
+      },
+      {
+       "conf": 0.928,
+       "text": "photographs",
+       "y": 767
+      },
+      {
+       "conf": 0.681,
+       "text": "ky",
+       "y": 821
+      },
+      {
+       "conf": 0.843,
+       "text": "athy Ryan",
+       "y": 839
+      },
+      {
+       "conf": 0.949,
+       "text": "aperture",
+       "y": 912
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1244404,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_64/1667734994997UBdSK_JPEG/20221024_153050.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.941,
+       "text": "ffice",
+       "y": 713
+      },
+      {
+       "conf": 0.845,
+       "text": "aMce",
+       "y": 787
+      },
+      {
+       "conf": 0.973,
+       "text": "tographs",
+       "y": 855
+      },
+      {
+       "conf": 0.931,
+       "text": "y Ryan",
+       "y": 928
+      },
+      {
+       "conf": 0.868,
+       "text": "aporture",
+       "y": 1001
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2189125,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_24/1667734995118URHQi_JPEG/20221024_153250.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.646,
+       "text": "Vl",
+       "y": 587
+      },
+      {
+       "conf": 0.855,
+       "text": "yphs",
+       "y": 690
+      },
+      {
+       "conf": 0.82,
+       "text": "yam",
+       "y": 823
+      },
+      {
+       "conf": 0.986,
+       "text": "aperture",
+       "y": 910
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2048517,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_20/16677349952265ndOS_JPEG/20221024_153631.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2556053,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_82/1667735029850tXSkT_JPEG/20221023_154248.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.641,
+       "text": "OR",
+       "y": 276
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2989071,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_110/1667735030114mAG6C_JPEG/20221023_154407.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2886126,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_124/1667735108988L6aBY_JPEG/20221104_151622.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.818,
+       "text": "MATTHN 2728 / 53",
+       "y": 458
+      },
+      {
+       "conf": 0.916,
+       "text": "Every Thing",
+       "y": 739
+      },
+      {
+       "conf": 0.812,
+       "text": "yonCan / imagine",
+       "y": 826
+      },
+      {
+       "conf": 0.785,
+       "text": "is Real / \"’",
+       "y": 930
+      },
+      {
+       "conf": 0.858,
+       "text": "1981.10.25- 1973.04.08 / PICASSO",
+       "y": 1045
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1475058,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_139/16677351074257efRU_JPEG/20221104_151829.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2120822,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_59/1667735107627tQBau_JPEG/20221104_151842.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.8,
+       "text": "*",
+       "y": 990
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3642610,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_1/1667735107923iNqhM_JPEG/20221104_152354.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4445475,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_85/1667735108875hTNCF_JPEG/20221104_152401.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 4132318,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_250/1667735108591pWqWT_JPEG/20221104_152538.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.938,
+       "text": "Office",
+       "y": 707
+      },
+      {
+       "conf": 0.978,
+       "text": "Romance",
+       "y": 761
+      },
+      {
+       "conf": 0.914,
+       "text": "tographs",
+       "y": 845
+      },
+      {
+       "conf": 0.821,
+       "text": "Ryan",
+       "y": 924
+      },
+      {
+       "conf": 0.956,
+       "text": "aperture",
+       "y": 994
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3339159,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_115/1667735109703TJkiE_JPEG/20221104_152543.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.954,
+       "text": "Off",
+       "y": 511
+      },
+      {
+       "conf": 0.642,
+       "text": "OMa",
+       "y": 632
+      },
+      {
+       "conf": 0.917,
+       "text": "toa",
+       "y": 740
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 3775511,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_6/1667735109888CqRPn_JPEG/20221104_152547.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.909,
+       "text": "Office",
+       "y": 631
+      },
+      {
+       "conf": 0.918,
+       "text": "Romance",
+       "y": 700
+      },
+      {
+       "conf": 0.931,
+       "text": "hotographs",
+       "y": 806
+      },
+      {
+       "conf": 0.904,
+       "text": "by",
+       "y": 880
+      },
+      {
+       "conf": 0.91,
+       "text": "Ryan",
+       "y": 911
+      },
+      {
+       "conf": 0.966,
+       "text": "aperture",
+       "y": 989
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:7522020353",
+ "links_sha256": "5dfb3f7b439facddb7162d2325044dab8cfa869a76593369864f3db274ee3ad3",
+ "product_id": "7522020353",
+ "seconds": 33.6,
+ "skipped": []
+}

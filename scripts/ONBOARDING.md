@@ -315,8 +315,9 @@ research/candle-accessories PLAN.md): one Naver leaf, 50003354 (촛대/홀더), 
 collection existed), no split, the tab's Christmas and Gifts added (A3); A2 the home scents' plus `character_ip`
 (the headcovers' IP words and Wallace & Gromit) and `variant_drop=("used",)`, not reviewed; A5 the candles' ladders
 with no goods floor (the 2026-12-06 rule, one or two at 8 %, sold 50 of the 144 holders the screen keeps); A1 table
-version 47, the agent's ten kinds (seller_set, cloche, wreath (the pilot of 5), plaster_tray, taper_holder, ceramic, candle_tool,
-incense_holder, coaster, tray), the row's own fields a glass tealight holder (200 g, 300 g packed, 13 x 12 x 10 cm),
+version 47, the agent's eleven kinds (seller_set, cloche, wreath (the pilot of 5), plaster_tray, taper_holder (also by
+the spec row 형태: 테이퍼, the pilot of 30), mini_dish (the pilot of 30), ceramic (10 cm high after the pilot of 30),
+candle_tool, incense_holder, coaster, tray), each holder's box from its stated size (`holder_measures.py`, 2026-12-12), the row's own fields a glass tealight holder (200 g, 300 g packed, 13 x 12 x 10 cm),
 confidence 1 from a live probe of 10 pages (research/candle-accessories/probe.md), to restamp on the pilots; A14 read
 on the 157 titles of the leaf in the 29 seller categories (143 kept; matches, lighters, warmers, liquids,
 incense-only holders, B급 / 미세하자 pieces, an unlicensed character, a title with no holder word out); `PIECE_G` (5,

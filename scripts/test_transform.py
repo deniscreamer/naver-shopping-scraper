@@ -3576,17 +3576,38 @@ def test_the_fold_is_off_until_the_site_carries_a_required_field_to_the_cart():
 
 
 @pytest.mark.parametrize("pid, kind, box", [
-    # the Candle Accessories pilots (2026-12-11/12, real lines): a 16 cm candle wreath, a 15 cm iron holder whose
-    # only taper word is its spec row 형태: 테이퍼, a 7.5 cm mini ceramic dish
-    ("12694734470", "wreath", (200, 200, 80, 250)),
-    ("11057891986", "taper_holder", (170, 110, 100, 380)),
-    ("4887881558", "mini_dish", (100, 90, 50, 150)),
+    # the Candle Accessories pilots (2026-12-11/12, real lines), each box from the holder's stated size + 15 mm
+    # (holder_measures, 2026-12-12): a 16 x 16 x 5.5 cm wreath ("16 x 16 x 5.5cm내경7.5cm"), a 15 cm iron holder
+    # whose only taper word is its spec row 형태: 테이퍼 ("지름8cm,높이 15cm,홀지름2.2"), a 7.5 cm mini dish ("약
+    # 7.5*7*2cm", not the seller's banner "12 x 22 x 6cm 18 x 23 x 9cm"), a 6 x 6 cm glass taper holder (it sat in
+    # the taper kind's 170 x 110 x 100 mm at 380 g), a diameter and a height on two lines, a 3-arm candelabra's width
+    # and height (its depth the kind's, its weight the kind's)
+    ("12694734470", "wreath", (175, 175, 70, 120, 220)),
+    ("11057891986", "taper_holder", (165, 95, 95, 220, 350)),
+    ("4887881558", "mini_dish", (90, 85, 35, 60, 130)),
+    ("7522073621", "taper_holder", (75, 75, 75, 101, 231)),
+    ("5865956020", None, (67, 67, 48, 60, 160)),
+    ("7521215778", "taper_holder", (285, 275, 100, 250, 380)),
 ])
-def test_a_candle_accessorys_box_is_its_kinds(pid, kind, box):
+def test_a_candle_accessorys_box_is_its_stated_size(pid, kind, box):
+    from shop_pricing import package_number
     p = _choux_real(pid, paid=True)
     assert p["status"] == "ready" and p["source"]["category_id"] == "50003354"
     for v in p["product"]["variants"]:
         pk = v["package"]
         assert {pk[f].get("kind") for f in ("package_length_mm", "package_weight_g")} == {kind}
-        assert tuple(pk[f]["central"] for f in ("package_length_mm", "package_width_mm", "package_height_mm",
-                                                 "package_weight_g")) == box
+        assert tuple(package_number(pk[f]) for f in ("package_length_mm", "package_width_mm", "package_height_mm",
+                                                      "product_weight_g", "package_weight_g")) == box
+        assert pk["package_length_mm"]["source"] == transform.COMPOSED
+
+
+def test_a_holders_diameter_alone_never_shrinks_its_box():
+    """7522020353, Pepe Mood's 3-size long taper holder: "지름9cm" read, its heights 23 / 17 / 12 cm on OCR rows
+    under 0.9 (2026-12-12): its box is not known whole, so the taper kind's 170 x 110 x 100 mm stays (a 105 mm
+    footprint would have left the 23 cm L lying in a 105 mm box)."""
+    from shop_pricing import package_number
+    p = _choux_real("7522020353", paid=True)
+    for v in p["product"]["variants"]:
+        pk = v["package"]
+        assert [package_number(pk[f]) for f in ("package_length_mm", "package_width_mm", "package_height_mm",
+                                                 "package_weight_g")] == [170, 110, 100, 380]

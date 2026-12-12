@@ -1,0 +1,921 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 55341,
+   "height": 640,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240728_102/1722152166952kIDwG_PNG/tmp5614763427928714345.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "siwolhyang",
+       "y": 116
+      },
+      {
+       "conf": 0.99,
+       "text": "HANDMADE SCENTED / CANDLE",
+       "y": 290
+      },
+      {
+       "conf": 0.99,
+       "text": "our / motto / is to / present you a 1 / fragrant day.",
+       "y": 378
+      },
+      {
+       "conf": 0.945,
+       "text": "we make / handmade / scented  / candles",
+       "y": 408
+      },
+      {
+       "conf": 0.846,
+       "text": "with natural / wax  / and / high / quality / fragrance oil.",
+       "y": 441
+      },
+      {
+       "conf": 0.958,
+       "text": "SINCE 2018",
+       "y": 525
+      }
+     ],
+     "y0": 0,
+     "y1": 640
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 2663887,
+   "height": 1920,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240728_99/1722152167427nkmvw_PNG/tmp9210034320154480604.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "siwolhyang",
+       "y": 213
+      },
+      {
+       "conf": 0.952,
+       "text": "콩에서 추출한 식물성 원료 소이왁스(NO 파라핀)",
+       "y": 644
+      },
+      {
+       "conf": 0.977,
+       "text": "벌집에서추출한 비즈(밀랍)왁스",
+       "y": 769
+      },
+      {
+       "conf": 0.974,
+       "text": "프리미엄 향수에 쓰이는 높은 등급의 고급",
+       "y": 901
+      },
+      {
+       "conf": 0.962,
+       "text": "프래그런스오일(프탈레이트 FREE)",
+       "y": 957
+      },
+      {
+       "conf": 0.999,
+       "text": "안전기준 적합 확인을 완료한 믿을 수 있는 제품",
+       "y": 1085
+      },
+      {
+       "conf": 0.991,
+       "text": "왁스 최대치의 향료를 넣어 풍부한 발향",
+       "y": 1213
+      },
+      {
+       "conf": 0.971,
+       "text": "주문 후 즉시 제작하는1:1 오더메이드",
+       "y": 1343
+      },
+      {
+       "conf": 0.994,
+       "text": "모든 제품 추가 비용 없이 개별 선물포장",
+       "y": 1475
+      },
+      {
+       "conf": 0.902,
+       "text": "made sceny",
+       "y": 1743
+      }
+     ],
+     "y0": 0,
+     "y1": 1920
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  },
+  {
+   "bytes": 774218,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210915_59/1631685178463PzYzj_JPEG/tmp888377155550146219.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.992,
+       "text": "SAS.",
+       "y": 17
+      },
+      {
+       "conf": 0.939,
+       "text": "EN EL",
+       "y": 141
+      },
+      {
+       "conf": 0.969,
+       "text": "TIVO",
+       "y": 263
+      },
+      {
+       "conf": 0.662,
+       "text": "ther / LUIIION,",
+       "y": 688
+      },
+      {
+       "conf": 0.887,
+       "text": "with / with se",
+       "y": 718
+      },
+      {
+       "conf": 0.998,
+       "text": "an",
+       "y": 748
+      },
+      {
+       "conf": 0.928,
+       "text": "Addrer / Estevan",
+       "y": 755
+      },
+      {
+       "conf": 0.994,
+       "text": "Gasco",
+       "y": 793
+      },
+      {
+       "conf": 0.983,
+       "text": "'arreao",
+       "y": 815
+      },
+      {
+       "conf": 0.959,
+       "text": " resonance to Pane",
+       "y": 894
+      },
+      {
+       "conf": 0.915,
+       "text": "and / generatior / t heiped me chast",
+       "y": 942
+      },
+      {
+       "conf": 0.899,
+       "text": "ences, especially Nigel",
+       "y": 962
+      },
+      {
+       "conf": 0.95,
+       "text": "d, Martin Fitzpatrick,",
+       "y": 987
+      },
+      {
+       "conf": 0.787,
+       "text": "-ford, J.elie",
+       "y": 1020
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 545147,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210915_78/1631685315508FAJPJ_JPEG/tmp5034588598422760535.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.874,
+       "text": "L1ON, with s",
+       "y": 776
+      },
+      {
+       "conf": 0.782,
+       "text": "KEPS",
+       "y": 819
+      },
+      {
+       "conf": 0.978,
+       "text": "nce to Paine",
+       "y": 854
+      },
+      {
+       "conf": 0.876,
+       "text": "be free to acl / heiped me chast",
+       "y": 883
+      },
+      {
+       "conf": 0.533,
+       "text": "1",
+       "y": 912
+      },
+      {
+       "conf": 0.93,
+       "text": "atior / nces, especially Nigel",
+       "y": 918
+      },
+      {
+       "conf": 0.944,
+       "text": "d, Martin Fitzpatrick,",
+       "y": 952
+      },
+      {
+       "conf": 0.81,
+       "text": "-ford, I.eclie",
+       "y": 985
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1050681,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210915_150/1631685315584HqCgp_JPEG/tmp2006118707553002913.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.934,
+       "text": "instantar / Appendix",
+       "y": 481
+      },
+      {
+       "conf": 0.882,
+       "text": "othe",
+       "y": 506
+      },
+      {
+       "conf": 0.804,
+       "text": "tb / once and answerad it In me divine magnanimities are spontaneous and / cateh them",
+       "y": 532
+      },
+      {
+       "conf": 0.885,
+       "text": "ase of unspeakal / -your heart beat in my rihs / te comes up. So now I ca / 515",
+       "y": 525
+      },
+      {
+       "conf": 0.857,
+       "text": "less as tho / raving unde / le you can. The world goes round, and the / write what I felt. But I felt pantheistic",
+       "y": 540
+      },
+      {
+       "conf": 0.851,
+       "text": "with yo / amb. Ineffable socialies / Dod the book. Ir. / ine in yours, / his momer",
+       "y": 601
+      },
+      {
+       "conf": 0.58,
+       "text": "D0o0 ho / and li the gods in old Rome's / n a wic' / th in God's.A",
+       "y": 632
+      },
+      {
+       "conf": 0.547,
+       "text": "filness is in it, no despair. Conte / me.I / U / af your",
+       "y": 670
+      },
+      {
+       "conf": 0.67,
+       "text": "t without licentious inclination. / thee",
+       "y": 699
+      },
+      {
+       "conf": 0.771,
+       "text": "flage / nce come you, Hawthorne?P / ife? And when I pit it / fbeing, not of an incidental feel / —that is x",
+       "y": 696
+      },
+      {
+       "conf": 0.841,
+       "text": "mine.T / peak now of I",
+       "y": 749
+      },
+      {
+       "conf": 0.824,
+       "text": "sympathizing Wi. / and that we / lthas the Godhen",
+       "y": 772
+      },
+      {
+       "conf": 0.927,
+       "text": "ips—lo, they are yours and not / It right do you drink from u. / SIWOLHYANG",
+       "y": 794
+      },
+      {
+       "conf": 0.947,
+       "text": "not care a penny for the book. But, now and then as you read, you under- / -angel turns over another page. You did / s infinite fraternity of feeling. Now, / up like the bread at the Supper,",
+       "y": 843
+      },
+      {
+       "conf": 0.825,
+       "text": "stood thepervading thought that impelled the bookand that you / wat so? You were archangel enough to despise the",
+       "y": 838
+      },
+      {
+       "conf": 0.943,
+       "text": "d the hely Socrates",
+       "y": 1020
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1793630,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240627_173/1719495913280A4TDp_JPEG/tmp2731667411761450134.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.646,
+       "text": "meolie",
+       "y": 587
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1258198,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240627_128/1719497187946x8C4b_JPEG/tmp1092209990274684957.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.62,
+       "text": "NoL / mang",
+       "y": 137
+      },
+      {
+       "conf": 0.657,
+       "text": "AAASED C",
+       "y": 169
+      },
+      {
+       "conf": 0.843,
+       "text": "heiped me / cnase",
+       "y": 766
+      },
+      {
+       "conf": 0.904,
+       "text": "ford / Leslie",
+       "y": 838
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 905500,
+   "height": 1279,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210915_145/1631685315590h5X4r_JPEG/tmp5104693808302911668.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.857,
+       "text": " resonance to Paine",
+       "y": 834
+      },
+      {
+       "conf": 0.913,
+       "text": "tion must be free to aet",
+       "y": 850
+      },
+      {
+       "conf": 0.926,
+       "text": "L1ONwith st / and generatior-",
+       "y": 873
+      },
+      {
+       "conf": 0.917,
+       "text": "KEPO /  heiped me chase",
+       "y": 918
+      },
+      {
+       "conf": 0.887,
+       "text": "inces, especially Nigel",
+       "y": 940
+      },
+      {
+       "conf": 0.915,
+       "text": "'d, Martin Fitzpatrick,",
+       "y": 967
+      },
+      {
+       "conf": 0.811,
+       "text": "-ford, J.eolie",
+       "y": 994
+      }
+     ],
+     "y0": 0,
+     "y1": 1279
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 983602,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210915_27/1631685315589pNK8C_JPEG/tmp6234531673576043106.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.721,
+       "text": "wRenee",
+       "y": 307
+      },
+      {
+       "conf": 0.813,
+       "text": "amd ehat we / mine I feef",
+       "y": 336
+      },
+      {
+       "conf": 0.898,
+       "text": "not care  pet / sympaehising",
+       "y": 376
+      },
+      {
+       "conf": 0.554,
+       "text": "1y / the",
+       "y": 434
+      },
+      {
+       "conf": 0.841,
+       "text": ".ION. / with",
+       "y": 451
+      },
+      {
+       "conf": 0.952,
+       "text": "an / Addre",
+       "y": 486
+      },
+      {
+       "conf": 0.991,
+       "text": "to / to",
+       "y": 725
+      },
+      {
+       "conf": 0.982,
+       "text": "be",
+       "y": 752
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 573218,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210915_285/1631685315578AsEIi_JPEG/tmp7613138081928290548.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.997,
+       "text": "IEL",
+       "y": 0
+      },
+      {
+       "conf": 0.941,
+       "text": "10",
+       "y": 116
+      },
+      {
+       "conf": 0.874,
+       "text": "the Work. To which is / with / iON,with se",
+       "y": 584
+      },
+      {
+       "conf": 0.907,
+       "text": "an Addre",
+       "y": 631
+      },
+      {
+       "conf": 0.918,
+       "text": "-stevan",
+       "y": 672
+      },
+      {
+       "conf": 0.996,
+       "text": "asco",
+       "y": 694
+      },
+      {
+       "conf": 0.851,
+       "text": "reao",
+       "y": 716
+      },
+      {
+       "conf": 0.908,
+       "text": "resonance to Painie",
+       "y": 796
+      },
+      {
+       "conf": 0.949,
+       "text": "tion must be free to ac",
+       "y": 822
+      },
+      {
+       "conf": 0.922,
+       "text": "and / generatior / t heiped me chast",
+       "y": 853
+      },
+      {
+       "conf": 0.944,
+       "text": "ences, especially Nigel",
+       "y": 876
+      },
+      {
+       "conf": 0.924,
+       "text": "Id, Martin Fitzpatrick,",
+       "y": 900
+      },
+      {
+       "conf": 0.891,
+       "text": "-ford, J.eclie",
+       "y": 936
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1365010,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210915_139/1631685315620GyeJe_JPEG/tmp624315851133363.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.966,
+       "text": "once and answered it. / instantaneous—catch them while",
+       "y": 0
+      },
+      {
+       "conf": 0.956,
+       "text": "other side comes up. So now I. / then-your heart beat in my ril",
+       "y": 25
+      },
+      {
+       "conf": 0.864,
+       "text": "sense of unspeakable security / having understood the book. I ha / less as the lamb.Ineffable socialitie / fsit,and",
+       "y": 73
+      },
+      {
+       "conf": 0.906,
+       "text": "with you and all the gods in old Rome sP / Ayeak now of m",
+       "y": 134
+      },
+      {
+       "conf": 0.892,
+       "text": "no hopefulness is in it,no despair.Conte / ity;but without licensious inclination. / *idental feeli / hat right do you",
+       "y": 148
+      },
+      {
+       "conf": 0.78,
+       "text": "ne?By / ns-lo, they a / e the br",
+       "y": 213
+      },
+      {
+       "conf": 0.939,
+       "text": "sense of being, no / to my / ken up",
+       "y": 253
+      },
+      {
+       "conf": 0.892,
+       "text": "Whence cor / infinite f / tns over ar",
+       "y": 282
+      },
+      {
+       "conf": 0.897,
+       "text": "flagon of lis / mine. I fee.",
+       "y": 307
+      },
+      {
+       "conf": 0.95,
+       "text": "and that we are / sympathizing witu. / SIWOL",
+       "y": 329
+      },
+      {
+       "conf": 0.933,
+       "text": "not care a penny for / stood the pervading",
+       "y": 389
+      },
+      {
+       "conf": 0.785,
+       "text": "it not so?",
+       "y": 433
+      },
+      {
+       "conf": 0.507,
+       "text": "1919",
+       "y": 984
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1309631,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240627_141/1719495913245dbTiJ_JPEG/tmp8854845984504520084.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.601,
+       "text": "?",
+       "y": 157
+      },
+      {
+       "conf": 0.885,
+       "text": "lgel",
+       "y": 646
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1558144,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20220420_85/1650443975778IPDSV_JPEG/tmp4126314143277404901.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.98,
+       "text": "you a fragrant day. / our motto is to present",
+       "y": 692
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1009747,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20210915_57/1631685316053XxTnN_JPEG/tmp8061543026274450934.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.968,
+       "text": "resonance to Pane",
+       "y": 363
+      },
+      {
+       "conf": 0.899,
+       "text": "ition must be free t o",
+       "y": 387
+      },
+      {
+       "conf": 0.986,
+       "text": "and generatior",
+       "y": 424
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 237548,
+   "height": 477,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240728_225/1722152196859KAbhN_PNG/tmp1014056788269939321.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.943,
+       "text": "Package - bag",
+       "y": 91
+      },
+      {
+       "conf": 0.912,
+       "text": "siwol",
+       "y": 152
+      },
+      {
+       "conf": 0.501,
+       "text": "hyan",
+       "y": 160
+      },
+      {
+       "conf": 0.982,
+       "text": "필요하시면 추가상품에서",
+       "y": 169
+      },
+      {
+       "conf": 1.0,
+       "text": "구매해주세요",
+       "y": 218
+      },
+      {
+       "conf": 0.706,
+       "text": "siwol",
+       "y": 269
+      },
+      {
+       "conf": 0.63,
+       "text": "byang",
+       "y": 276
+      },
+      {
+       "conf": 0.999,
+       "text": "종이봉투|종이쇼핑백",
+       "y": 323
+      },
+      {
+       "conf": 0.975,
+       "text": "12*22*6cm 18*23*9cm",
+       "y": 367
+      }
+     ],
+     "y0": 0,
+     "y1": 477
+    }
+   ],
+   "status": "read",
+   "width": 1079
+  },
+  {
+   "bytes": 194604,
+   "height": 908,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20240728_33/1722152196827fkJX4_PNG/tmp7746251276767034866.png",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.969,
+       "text": "배송/교환/반품 안내",
+       "y": 37
+      },
+      {
+       "conf": 0.967,
+       "text": "소이캔들은 직사광선,온도나 습도 등 환경요인에 매우 민감합니다.캔들",
+       "y": 126
+      },
+      {
+       "conf": 0.983,
+       "text": "표면이 매끄럽지 않거나 수축 또는 갈라지거나 이슬이 맺히거나,용기와",
+       "y": 173
+      },
+      {
+       "conf": 0.993,
+       "text": "왁스 사이가 들뜨거나 캔들이 하얗게 변하는 등의 현상이 나타날 수 있습",
+       "y": 217
+      },
+      {
+       "conf": 0.972,
+       "text": "니다.또한 화이트 컬러 캔들의 경우 향료에 따라 시간이 지나면서 변색이",
+       "y": 263
+      },
+      {
+       "conf": 0.984,
+       "text": "될 수 있습니다.이런 점들은 불량이 아니라 보조제 등의 화학성분이 들어",
+       "y": 309
+      },
+      {
+       "conf": 0.988,
+       "text": "가지 않은 소이캔들의 자연스러운 특성이므로 참고해주세요.",
+       "y": 356
+      },
+      {
+       "conf": 0.997,
+       "text": "시월향 캔들은 주문 후 제작하는 오더메이드 방식으로 일반적으로 주문",
+       "y": 445
+      },
+      {
+       "conf": 0.957,
+       "text": "후 발송까지 약 3일 정도 소요됩니다(주말 및 공휴일 제외).",
+       "y": 491
+      },
+      {
+       "conf": 0.988,
+       "text": "대량주문은 제작시간이 더 소요되므로 필요하신 날로부터 최소한 2-3주",
+       "y": 541
+      },
+      {
+       "conf": 0.997,
+       "text": "전 여유있게 문의 및 주문 부탁드립니다.최대한 안전하고 빠르게 받아보",
+       "y": 586
+      },
+      {
+       "conf": 0.966,
+       "text": "실 수 있도록 노력하니 조금만 기다려주세요.",
+       "y": 628
+      },
+      {
+       "conf": 0.986,
+       "text": "제품 파손이나 오배송인 경우에는 제품을 받으신 즉시 연락주시면 빠르게",
+       "y": 678
+      },
+      {
+       "conf": 0.998,
+       "text": "처리 도와드리겠습니다.",
+       "y": 721
+      }
+     ],
+     "y0": 0,
+     "y1": 908
+    }
+   ],
+   "status": "read",
+   "width": 1080
+  }
+ ],
+ "key": "chouxcandles:naver:100212142:5865956020",
+ "links_sha256": "303ba83984169ec7fee4c235ecb3f15c1c97969614ee23c34c73eb2385385008",
+ "product_id": "5865956020",
+ "seconds": 31.4,
+ "skipped": []
+}

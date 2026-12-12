@@ -1,0 +1,454 @@
+{
+ "engine": {
+  "name": "rapidocr PP-OCRv5 korean mobile",
+  "onnxruntime": "1.31.1",
+  "params": {
+   "Global.log_level": "warning",
+   "Global.max_side_len": 10000,
+   "Global.use_cls": false
+  },
+  "version": "3.10.0"
+ },
+ "format": "description_images/1",
+ "images": [
+  {
+   "bytes": 593597,
+   "height": 1000,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_72/16677360756575Byws_JPEG/20221104_154942.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.886,
+       "text": "yan",
+       "y": 288
+      },
+      {
+       "conf": 0.999,
+       "text": "aperture",
+       "y": 427
+      }
+     ],
+     "y0": 0,
+     "y1": 1000
+    }
+   ],
+   "status": "read",
+   "width": 1000
+  },
+  {
+   "bytes": 1216791,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_246/1667737792437aj3KQ_JPEG/20221104_154934.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.999,
+       "text": "aperture",
+       "y": 71
+      },
+      {
+       "conf": 0.584,
+       "text": "TIN",
+       "y": 783
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1736543,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_177/16677377908189vzL4_JPEG/20221104_151910.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2117666,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_239/1667737791095Q4iHh_JPEG/20221104_151914.jpg",
+   "slices": [
+    {
+     "rows": [],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1796430,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_234/16677377910465SSXy_JPEG/20221104_154234.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.737,
+       "text": "Ml",
+       "y": 397
+      },
+      {
+       "conf": 0.851,
+       "text": "yraphs",
+       "y": 555
+      },
+      {
+       "conf": 0.69,
+       "text": "Ryanv",
+       "y": 747
+      },
+      {
+       "conf": 0.993,
+       "text": "aperture",
+       "y": 881
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2149929,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_219/1667737791260aTLMO_JPEG/20221104_154252.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.842,
+       "text": "Office",
+       "y": 466
+      },
+      {
+       "conf": 0.892,
+       "text": "Romamce",
+       "y": 551
+      },
+      {
+       "conf": 0.915,
+       "text": "photographs",
+       "y": 680
+      },
+      {
+       "conf": 0.693,
+       "text": "athy Ryan",
+       "y": 786
+      },
+      {
+       "conf": 0.917,
+       "text": "apertui",
+       "y": 905
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2713177,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_43/1667737791134bjCxp_JPEG/20221104_154454.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.914,
+       "text": "eave",
+       "y": 179
+      },
+      {
+       "conf": 1.0,
+       "text": "all",
+       "y": 311
+      },
+      {
+       "conf": 0.993,
+       "text": "hind.",
+       "y": 447
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2780081,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_136/1667737791329lMVtl_JPEG/20221104_154500.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.961,
+       "text": "MATTHEW 27, 28 / 53",
+       "y": 51
+      },
+      {
+       "conf": 0.811,
+       "text": "dile and the other Mary / But the angel said to the / women,\"Do not be afrad; for",
+       "y": 77
+      },
+      {
+       "conf": 0.795,
+       "text": "wete there, sitting opposite / who was cruciied.He is not / I know that you seek Jesus",
+       "y": 101
+      },
+      {
+       "conf": 0.909,
+       "text": "the sepulchre. / 62 Nert day, that is, after / here; for he has risen, as he / said. Come, see the place",
+       "y": 122
+      },
+      {
+       "conf": 0.776,
+       "text": "the day of Preparation, the / qucky and tel his disiples / where her lay / Then80",
+       "y": 130
+      },
+      {
+       "conf": 0.862,
+       "text": "that he has risen from the / dead, and behold, he is going",
+       "y": 164
+      },
+      {
+       "conf": 0.73,
+       "text": "htimpostor said, while he / bou wil see him. Lo I have / before you to Galle; there",
+       "y": 174
+      },
+      {
+       "conf": 0.7,
+       "text": "Therfore orer the sepul- / he thind day, let his dis- / Pear and great joy, and ran to",
+       "y": 206
+      },
+      {
+       "conf": 0.856,
+       "text": "tell his disiples. And be-",
+       "y": 239
+      },
+      {
+       "conf": 0.636,
+       "text": "up nd to hld or his t",
+       "y": 268
+      },
+      {
+       "conf": 0.931,
+       "text": "Do not",
+       "y": 293
+      },
+      {
+       "conf": 0.729,
+       "text": "bem, / there they willsee me.\"",
+       "y": 318
+      },
+      {
+       "conf": 0.704,
+       "text": "1and said,",
+       "y": 418
+      },
+      {
+       "conf": 0.915,
+       "text": "and stole him away while we",
+       "y": 431
+      },
+      {
+       "conf": 0.784,
+       "text": "the i,tards trembled",
+       "y": 486
+      },
+      {
+       "conf": 0.943,
+       "text": "hing",
+       "y": 518
+      },
+      {
+       "conf": 0.9,
+       "text": "an",
+       "y": 613
+      },
+      {
+       "conf": 0.991,
+       "text": "ine",
+       "y": 696
+      },
+      {
+       "conf": 0.974,
+       "text": "al",
+       "y": 767
+      },
+      {
+       "conf": 0.728,
+       "text": "\"’",
+       "y": 842
+      },
+      {
+       "conf": 0.994,
+       "text": "1973.04.08",
+       "y": 949
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2696484,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_220/1667737791821K0gbu_JPEG/20221104_154654.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.965,
+       "text": "Office",
+       "y": 330
+      },
+      {
+       "conf": 0.885,
+       "text": "Romance",
+       "y": 422
+      },
+      {
+       "conf": 0.966,
+       "text": "tographs",
+       "y": 571
+      },
+      {
+       "conf": 0.725,
+       "text": "Ryan",
+       "y": 716
+      },
+      {
+       "conf": 0.976,
+       "text": "aperture",
+       "y": 819
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 2556494,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_102/1667737792112p8zGQ_JPEG/20221104_154904.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.975,
+       "text": "Office",
+       "y": 446
+      },
+      {
+       "conf": 0.937,
+       "text": "Rmance",
+       "y": 501
+      },
+      {
+       "conf": 0.83,
+       "text": "tographs",
+       "y": 567
+      },
+      {
+       "conf": 0.84,
+       "text": "Y Ryan",
+       "y": 625
+      },
+      {
+       "conf": 0.935,
+       "text": "aperture",
+       "y": 697
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  },
+  {
+   "bytes": 1910790,
+   "height": 1280,
+   "host": "naver",
+   "link": "https://shop-phinf.pstatic.net/20221106_14/1667737792372huMpr_JPEG/20221104_154915.jpg",
+   "slices": [
+    {
+     "rows": [
+      {
+       "conf": 0.939,
+       "text": "Office",
+       "y": 456
+      },
+      {
+       "conf": 0.813,
+       "text": "omamce",
+       "y": 538
+      },
+      {
+       "conf": 0.798,
+       "text": "hstor-aphs",
+       "y": 628
+      },
+      {
+       "conf": 0.992,
+       "text": "V",
+       "y": 748
+      },
+      {
+       "conf": 0.874,
+       "text": "erture",
+       "y": 798
+      }
+     ],
+     "y0": 0,
+     "y1": 1280
+    }
+   ],
+   "status": "read",
+   "width": 1280
+  }
+ ],
+ "key": "chouxcandles:naver:100311052:7522073621",
+ "links_sha256": "76032cd09ee7864666ae59515d5404ee2ac5f34f06940d1d978f85c271530363",
+ "product_id": "7522073621",
+ "seconds": 21.7,
+ "skipped": []
+}

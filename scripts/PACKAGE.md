@@ -936,11 +936,33 @@ a glass tealight, votive or pillar holder or a candle plate (200 g, 300 g packed
 kinds read in this order: seller_set (the whole set, 400 g, 20 x 15 x 12 cm; N종 over N variants is a pick, not a
 set), cloche (350 g, 17 x 17 x 20 cm), wreath (a candle wreath of artificial pine, 150 g, 20 x 20 x 8 cm; the pilot of
 5: Pepe Mood 12694734470's 16 cm wreath had taken the 13 cm glass holder's box; not after 크, 인 or 파), plaster_tray (400 g, 23 x 16 x 5 cm), taper_holder (250 g, 17 x 11 x 10 cm;
-N구 candelabra), ceramic (300 g, 15 x 13 x 8 cm), candle_tool (70 g, 20 x 7 x 3 cm), incense_holder (60 g), coaster
+N구 candelabra; also by the spec row 형태: 테이퍼, the pilot of 30: Pepe Mood's iron 15 cm holders named no taper
+in the title), mini_dish (80 g, 150 g packed, 10 x 9 x 5 cm: a 미니 tray, dish or plate, not a 미니 holder; the pilot
+of 30: a 7.5 cm ceramic dish had taken the ceramic kind's 300 g), ceramic (300 g, 15 x 13 x 10 cm: 8 cm high until
+the pilot of 30, a 9.5 cm ceramic holder over it), candle_tool (70 g, 20 x 7 x 3 cm), incense_holder (60 g), coaster
 (40 g, 11 x 11 x 2 cm), tray (180 g, 20 x 14 x 3 cm; a glass, ceramic or plaster one takes its material's kind).
 Written offline from the 157 cards of the leaf, restamped from a live probe of 10 pages (research/candle-accessories/
 probe.md: one stated weight, Pepe Mood 4136275131 60 g, under the row's 200 g); confidence 1, to restamp from the
 pilots of 5 and 30. `PIECE_G` reads a piece of 5-3000 g there.
+
+A holder's stated size (`holder_measures.py`, `transform._holder_size_box`, `HOLDER_SIZES`, 2026-12-12, the pilot of
+30's review: every holder had sat on its kind's box, Pepe Mood's 6 x 6 cm glass taper holder 7522073621 in 17 x 11 x
+10 cm at 380 g, $244 for twelve). The holder's outer size from its description's text, spec rows and images (rows at
+OCR 0.9 and over): labelled sides ("지름8cm / 높이15.5cm / 홀지름2.15cm", "가로7.5/세로9/높이13" under "사이즈(cm)"), a
+triple ("16 x 16 x 5.5cm내경7.5cm", "약 9 x 5 x 7.3" under a "(cm)" label), a pair as diameter x height ("약 12cm*1.5cm",
+"약 6*7cm"), one number under a size label ("크기" / "약 12cm"), a diameter and a height on two lines. Never read: an
+opening or inner diameter (홀지름, 입구, 안지름, 내경, a size named by the candle it takes: "티라이트 홀더 지름 약
+4.5cm"), a line of two triples (the seller banner "12 x 22 x 6cm 18 x 23 x 9cm" of 100212142), a box or parcel, a
+range, the candle's or another item's size, a tolerance note, bare numbers of a drawing. The box: the sides + 15 mm
+each (a jar's wrap), longest first; the product weight the kind's central x (the size's surface / the kind's reference
+piece's, its default box less the wrap) ** 0.75 (a shell of glass, ceramic or metal, a small one's walls relatively
+thicker) inside the kind's low-high, the package that + the kind's packing; e.g. 7522073621 7.5 x 7.5 x 7.5 cm, 101 /
+231 g ($244 -> $189 for twelve). Some sides only ("크기 약 12cm", "가로 26, 높이 27cm" of a 3-arm candelabra,
+7521215778): those sides only raise the default's (a floor; 7521215778 28.5 x 27.5 x 10 cm, its weight the kind's),
+never lower them (7522020353's "지름9cm", its 23 cm height on an OCR row under 0.9: the taper box stays). Several sizes:
+bound to S / M / L (소 / 중 / 대) variants by size when the counts agree, the largest when one footprint carries several
+heights, else none (a listing of eight different holders, 5738924480). Only over category defaults, never a
+seller_set's; a weight the seller states (the title's, an option's: `_over_package` runs first) stays, the sides still follow the size. Also never read (the review of 2026-12-12): an opening worded 안쪽 지름 or 구멍; a triple of sides it cannot read gives no pair; a lone number under a label row when a column of lone numbers follows (a drawing's, 7608297059); each number takes the unit written after it ("지름 6cm 높이 45mm"), 3 digits for mm; a pair under a shape word is a footprint ("육각형 약 11*10cm"). Measured on the 31 collected holders: 23 packages from their sizes (21 boxes and weights, 2 floors), all 23 among the 28 published.
 
 ### A candle in a vessel (`jar_measures.py`, table version 43, the owner 2026-12-09)
 

@@ -80,6 +80,7 @@ import brand_fallback
 import character_ip
 import listing_filter
 import fire_starters
+import holder_measures
 import jar_measures
 import power
 import shoe_sizes
@@ -3262,6 +3263,11 @@ def _image_measures(ov: dict[str, Any], sidecar: dict[str, Any] | None, title: s
                   typed_lines + [f"{r.get('label') or ''} {r.get('value') or ''}" for r in spec_rows_raw]
                   + [r if isinstance(r, str) else r[0] for rows in images for r in rows
                      if isinstance(r, str) or r[1] >= NUMBER_CONF])
+    # after _over_package: a weight it took from the title, the options or a notice row stays the seller's
+    if str(category_id) in HOLDER_SIZES:
+        _holder_size_box(ov, typed_lines + [f"{r.get('label') or ''} {r.get('value') or ''}" for r in spec_rows_raw]
+                         + [r if isinstance(r, str) else r[0] for rows in images for r in rows
+                            if isinstance(r, str) or r[1] >= NUMBER_CONF])
     bind_notes = _summed_notes(ov, binding, _stated_said(facts, row) if bind_notes else "", bind_notes)
     # the note counts the fields as they now stand: a statement refused for the count or above the package is back
     taken = {name: n for name in FIELDS if (n := sum((v.get("package") or {}).get(name, {}).get("source")
@@ -3300,6 +3306,53 @@ def _scent_size_floor(ov: dict[str, Any], facts: dict[str, Any]) -> None:
                           "compared": {"value": f.get("central"), "source": "category_default", "confidence": 1}}
         if pkg:
             v["package"] = pkg
+
+
+# a candle holder's box from the size its seller states (holder_measures, 2026-12-12, the Candle Accessories pilot of
+# 30's review): Pepe Mood's 6 x 6 cm glass taper holder (7522073621) sat in the taper kind's 170 x 110 x 100 mm, 380 g
+HOLDER_SIZES = frozenset({"50003354"})
+_HOLDER_LENGTHS = ("package_length_mm", "package_width_mm", "package_height_mm")
+
+
+def _holder_size_box(ov: dict[str, Any], lines: list[str]) -> None:
+    """Each variant's default box and weights from its stated size (holder_measures.bind / box): only fields still
+    the category default (a seller's weight stays, the sides still follow the size), never a seller_set's (its parts'
+    sizes); a size stated in part only raises a side."""
+    sizes, how = holder_measures.bind(lines, [v.get("options_ko") or [] for v in ov["variants"]])
+    for v, size in zip(ov["variants"], sizes):
+        pkg = v.get("package") or {}
+        fields = {f: pkg.get(f) or {} for f in FIELDS}
+        default = {f: fields[f].get("source") == "category_default" and "central" in fields[f] for f in FIELDS}
+        if size is None or not all(default[f] for f in _HOLDER_LENGTHS) \
+                or fields["package_length_mm"].get("kind") == "seller_set":
+            continue
+        weighed = default["product_weight_g"] and default["package_weight_g"]
+        # a weight the seller states (the title's, an option's: _over_package) stays, and the sides still follow
+        stand_in = {"central": 1, "low": 1, "high": 1}
+        made, unstated = holder_measures.box(size["sides"], fields if weighed else
+                                             {**fields, "product_weight_g": stand_in, "package_weight_g": stand_in})
+        if not weighed:
+            made = {k: x for k, x in made.items() if k in _HOLDER_LENGTHS}
+        partial = None in size["sides"]
+        for name, value in made.items():
+            f = fields[name]
+            if name in unstated:                       # a side the page does not state stays the default
+                continue
+            # some sides only ("지름9cm", the height the OCR lost: 7522020353's 23 cm L): its box is not known
+            # whole, so a stated side only raises the default's (a floor), never lowers it
+            if partial and value <= (f.get("central") or 0):
+                continue
+            stated = name in _HOLDER_LENGTHS
+            pkg[name] = {"value": {"min": value, "max": value}, "source": COMPOSED, "confidence": 2 if stated else 1,
+                         "kind": f.get("kind"),
+                         "how": ("a floor: the holder's stated side + the wrap" if partial
+                                 else "the holder's stated size + the wrap") if stated
+                         else "the kind's weight by the holder's stated size",
+                         "parts": {"product_mm": [s for s in size["sides"]], "wrap_mm": holder_measures.WRAP_MM,
+                                   "bound": how},
+                         "quote": size["quote"][:200],
+                         "compared": {"value": f.get("central"), "source": "category_default", "confidence": 1}}
+        v["package"] = pkg
 
 
 def _pack_piece_facts(facts: dict[str, Any], row: dict[str, Any], title: str, v: dict[str, Any],
